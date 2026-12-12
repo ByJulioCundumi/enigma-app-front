@@ -11,7 +11,9 @@ body{width:1024px;height:1024px;overflow:hidden;background:transparent;font-fami
   box-shadow:0 22px 0 #0003,0 34px 40px #04103080}
 .pista::before{content:"";position:absolute;left:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:#ffffff59}
 .pista::after{content:"";position:absolute;right:-34px;bottom:-34px;width:130px;height:130px;border-radius:50%;background:#ffffff38}
-.pista b{position:absolute;inset:0;display:grid;place-items:center;font-size:250px;line-height:1;color:#ffffff5c;transform:translateY(-4%)}
+/* La lupa de las pistas del juego, con el mango hacia fuera para que el medallón no lo tape. */
+.lupa{position:absolute;top:44px;width:212px;height:212px;opacity:.5;fill:none;stroke:#fff;stroke-linecap:round}
+.azul .lupa,.morada .lupa{left:14px;transform:scaleX(-1)}.amarilla .lupa,.verde .lupa{right:14px}
 /* Palabras-pista (MEOW, PAWS, PET, FUR → CAT), lejos del medallón: arriba en las de arriba y abajo en las de abajo. */
 .pista em{position:absolute;left:0;right:0;text-align:center;font-style:normal;font-size:44px;line-height:1;color:#fff;
   letter-spacing:1px;text-shadow:0 4px 0 #00000033,0 0 10px #0000001a}
@@ -29,15 +31,16 @@ body{width:1024px;height:1024px;overflow:hidden;background:transparent;font-fami
 .brillo{position:absolute;width:60px;height:60px}
 body.mono #arte *{box-shadow:none!important;text-shadow:none!important}
 body.mono .pista{background:none;border-color:#fff} body.mono .pista::before,body.mono .pista::after{display:none}
-body.mono .pista b{color:#ffffff66} body.mono .medalla{background:#fff;border-color:#fff} body.mono .medalla b{color:#000}
+body.mono .lupa{opacity:.45} body.mono .medalla{background:#fff;border-color:#fff} body.mono .medalla b{color:#000}
 body.mono .corona path{fill:#fff;stroke:none} body.mono .brillo{display:none}
 </style>
 <div id="fondo"></div>
+<svg width="0" height="0" style="position:absolute"><g id="lupa"><circle cx="42" cy="42" r="30" fill="#fff" fill-opacity=".35" stroke-width="9"/><path d="M25 41A17 17 0 0 1 41 25" stroke-width="5"/><path d="M68 68L88 88" stroke-width="14"/></g></svg>
 <div id="arte">
-  <div class="pista azul"><b>?</b><em class="arriba">MEOW</em></div>
-  <div class="pista amarilla"><b>?</b><em class="arriba">PAWS</em></div>
-  <div class="pista morada"><b>?</b><em class="abajo">PET</em></div>
-  <div class="pista verde"><b>?</b><em class="abajo">FUR</em></div>
+  <div class="pista azul"><svg class="lupa" viewBox="0 0 100 100"><use href="#lupa"/></svg><em class="arriba">MEOW</em></div>
+  <div class="pista amarilla"><svg class="lupa" viewBox="0 0 100 100"><use href="#lupa"/></svg><em class="arriba">PAWS</em></div>
+  <div class="pista morada"><svg class="lupa" viewBox="0 0 100 100"><use href="#lupa"/></svg><em class="abajo">PET</em></div>
+  <div class="pista verde"><svg class="lupa" viewBox="0 0 100 100"><use href="#lupa"/></svg><em class="abajo">FUR</em></div>
   <div class="medalla"><b>?</b></div>
   <svg class="corona" viewBox="0 0 160 120">
     <path d="M14 104 L6 34 L48 66 L80 10 L112 66 L154 34 L146 104 Z" fill="#ffd21f" stroke="#b9760a" stroke-width="8" stroke-linejoin="round"/>
