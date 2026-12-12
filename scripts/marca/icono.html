@@ -1,0 +1,58 @@
+<!doctype html><meta charset="utf-8">
+<!-- Icono de Enigma, 1024x1024: las cuatro pistas del juego alrededor de la palabra secreta.
+     ?capa=completo | fondo y frente (capas del icono adaptable) | mono (silueta). -->
+<style>
+*{margin:0;box-sizing:border-box}
+body{width:1024px;height:1024px;overflow:hidden;background:transparent;font-family:"Arial Rounded MT Bold","Segoe UI Black",sans-serif}
+#fondo{position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#47a6ff 0,#1f7cf0 38%,#0f4fc4 70%,#0a2f86 100%)}
+#fondo::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 50%,#ffffff10 0 7.5deg,#ffffff00 7.5deg 15deg)}
+#arte{position:absolute;inset:0}
+.pista{position:absolute;width:300px;height:300px;border-radius:70px;border:12px solid #ffffffe6;overflow:hidden;
+  box-shadow:0 22px 0 #0003,0 34px 40px #04103080}
+.pista::before{content:"";position:absolute;left:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:#ffffff59}
+.pista::after{content:"";position:absolute;right:-34px;bottom:-34px;width:130px;height:130px;border-radius:50%;background:#ffffff38}
+.pista b{position:absolute;inset:0;display:grid;place-items:center;font-size:250px;line-height:1;color:#ffffff5c;transform:translateY(-4%)}
+/* Palabras-pista (MEOW, PAWS, PET, FUR → CAT), lejos del medallón: arriba en las de arriba y abajo en las de abajo. */
+.pista em{position:absolute;left:0;right:0;text-align:center;font-style:normal;font-size:44px;line-height:1;color:#fff;
+  letter-spacing:1px;text-shadow:0 4px 0 #00000033,0 0 10px #0000001a}
+.pista em.arriba{top:44px}.pista em.abajo{bottom:44px}
+.azul{left:182px;top:182px;background:linear-gradient(#84d4ff,#2bb4ff)}
+.amarilla{left:542px;top:182px;background:linear-gradient(#ffef9a,#ffcc2f)}
+.morada{left:182px;top:542px;background:linear-gradient(#dcb8ff,#a979ff)}
+.verde{left:542px;top:542px;background:linear-gradient(#9dffc0,#47de80)}
+.medalla{position:absolute;left:362px;top:362px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle at 50% 35%,#24407e,#0b1a42 70%);border:22px solid #ffd21f;
+  box-shadow:0 0 0 12px #b9760a,0 24px 0 #7a4b04,0 40px 50px #020818b0,inset 0 10px 0 #ffffff26}
+.medalla b{position:absolute;inset:0;display:grid;place-items:center;font-size:230px;line-height:1;color:#ffd21f;
+  text-shadow:0 12px 0 #b9760a;transform:translateY(-3%)}
+.corona{position:absolute;left:432px;top:262px;width:160px;height:120px}
+.brillo{position:absolute;width:60px;height:60px}
+body.mono #arte *{box-shadow:none!important;text-shadow:none!important}
+body.mono .pista{background:none;border-color:#fff} body.mono .pista::before,body.mono .pista::after{display:none}
+body.mono .pista b{color:#ffffff66} body.mono .medalla{background:#fff;border-color:#fff} body.mono .medalla b{color:#000}
+body.mono .corona path{fill:#fff;stroke:none} body.mono .brillo{display:none}
+</style>
+<div id="fondo"></div>
+<div id="arte">
+  <div class="pista azul"><b>?</b><em class="arriba">MEOW</em></div>
+  <div class="pista amarilla"><b>?</b><em class="arriba">PAWS</em></div>
+  <div class="pista morada"><b>?</b><em class="abajo">PET</em></div>
+  <div class="pista verde"><b>?</b><em class="abajo">FUR</em></div>
+  <div class="medalla"><b>?</b></div>
+  <svg class="corona" viewBox="0 0 160 120">
+    <path d="M14 104 L6 34 L48 66 L80 10 L112 66 L154 34 L146 104 Z" fill="#ffd21f" stroke="#b9760a" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M18 104 H142" stroke="#b9760a" stroke-width="10"/>
+    <circle cx="80" cy="74" r="13" fill="#ff3d7f"/><circle cx="40" cy="84" r="9" fill="#4fd2ff"/><circle cx="120" cy="84" r="9" fill="#4fd2ff"/>
+  </svg>
+  <svg class="brillo" style="left:150px;top:140px" viewBox="0 0 60 60"><path d="M30 0 C33 22 38 27 60 30 C38 33 33 38 30 60 C27 38 22 33 0 30 C22 27 27 22 30 0Z" fill="#fff"/></svg>
+  <svg class="brillo" style="left:820px;top:830px;width:48px;height:48px" viewBox="0 0 60 60"><path d="M30 0 C33 22 38 27 60 30 C38 33 33 38 30 60 C27 38 22 33 0 30 C22 27 27 22 30 0Z" fill="#fff"/></svg>
+</div>
+<script>
+const capa = new URLSearchParams(location.search).get("capa") ?? "completo";
+const arte = document.getElementById("arte");
+if (capa === "mono") document.body.className = "mono";
+if (capa === "frente" || capa === "mono") document.getElementById("fondo").remove();
+if (capa === "fondo") arte.remove();
+// El icono adaptable recorta los bordes: su frente va más pequeño, dentro de la zona segura.
+else arte.style.transform = capa === "completo" ? "scale(1.12)" : "scale(0.78)";
+</script>

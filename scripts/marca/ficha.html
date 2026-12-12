@@ -1,0 +1,63 @@
+<!doctype html><meta charset="utf-8">
+<!-- Imágenes de la ficha de Play. Las genera scripts/marca/graficos.py, que rellena ICONOS y pasa los parámetros:
+     ?tipo=captura&n=0..4&idioma=es|en&pantalla=url (1080x1920)  |  ?tipo=grafico&idioma=es|en&carpeta=url&logo=url (1024x500) -->
+<style>
+*{margin:0;box-sizing:border-box}
+body{overflow:hidden;color:#fff;font-family:"Segoe UI Black","Segoe UI",sans-serif;font-weight:900}
+.hoja{position:relative;overflow:hidden;background:radial-gradient(circle at 30% 16%,#8fd4ff99,#8fd4ff00 60%),linear-gradient(160deg,#2f9bff,#1759d6 50%,#0a2a86)}
+.hoja::before{content:"";position:absolute;inset:-50%;background:repeating-conic-gradient(from 0deg at 50% 50%,#ffffff0d 0 7.5deg,#ffffff00 7.5deg 15deg)}
+/* Pistas sueltas, con los colores del juego. */
+.pista{position:absolute;border-radius:26%;border:solid #ffffffe0;display:grid;place-items:center;overflow:hidden;
+  box-shadow:0 14px 0 #0003,0 26px 40px #04103088}
+.pista::before{content:"";position:absolute;left:-18%;top:-18%;width:52%;height:52%;border-radius:50%;background:#ffffff59}
+.pista b{font-family:"Arial Rounded MT Bold",sans-serif;font-weight:400;color:#ffffff6b;line-height:1}
+.azul{background:linear-gradient(#84d4ff,#2bb4ff)}.amarilla{background:linear-gradient(#ffef9a,#ffcc2f)}
+.morada{background:linear-gradient(#dcb8ff,#a979ff)}.verde{background:linear-gradient(#9dffc0,#47de80)}
+h1{position:absolute;left:50px;right:50px;top:64px;height:250px;display:grid;place-content:center;text-align:center;
+  font-size:88px;line-height:1.08;letter-spacing:-1px;text-shadow:0 6px 0 #06214f55,0 12px 30px #06214f66}
+h1 em,.lema em{font-style:normal;color:#ffd44d}
+.movil{position:absolute;left:50%;top:360px;width:686px;transform:translateX(-50%);padding:15px;border-radius:92px;
+  background:linear-gradient(150deg,#42506f,#0b1226 22%,#0b1226 78%,#36435f);box-shadow:0 50px 90px #020a2a99,0 0 0 3px #7f9cd455}
+.movil img{display:block;width:100%;border-radius:78px}
+.grafico{width:1024px;height:500px}
+.grafico .logo{position:absolute;left:40px;top:34px;width:430px;filter:drop-shadow(0 10px 18px #06214f88)}
+.lema{position:absolute;left:46px;top:192px;font-size:33px;line-height:1.25;letter-spacing:-.3px;text-shadow:0 3px 0 #06214f66}
+ul{position:absolute;left:46px;top:300px;padding:0;list-style:none;display:grid;gap:10px;font:700 21px "Segoe UI",sans-serif}
+li{display:flex;align-items:center;gap:13px;text-shadow:0 2px 3px #06214f99}
+li i{width:35px;height:35px;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 2px 0 #ffffff55,0 4px 8px #06214f66}
+li svg{width:21px;height:21px;fill:#fff}
+.tel{position:absolute;padding:7px;border-radius:36px;background:linear-gradient(160deg,#6fc3ff,#1b4fc4 30%,#123a9c 75%,#5fb4ff);
+  box-shadow:0 0 22px #58b4ff88,0 24px 40px #020a2a99}
+.tel img{display:block;width:100%;border-radius:30px}
+</style>
+<body></body>
+<script>
+const ICONOS = /*ICONOS*/{};
+const q = new URLSearchParams(location.search), idioma = q.get("idioma"), n = +q.get("n");
+const TITULOS = {
+  es: ["4 pistas,<br><em>1 palabra secreta</em>", "Escríbela<br><em>antes del tiempo</em>", "Supera<br><em>1500 niveles</em>",
+    "VIP sin anuncios<br><em>con un solo pago</em>", "Juega en<br><em>10 idiomas</em>"],
+  en: ["4 clues,<br><em>1 secret word</em>", "Type it<br><em>before time runs out</em>", "Beat<br><em>1,500 levels</em>",
+    "VIP with no ads,<br><em>one single payment</em>", "Play in<br><em>10 languages</em>"],
+}[idioma];
+const GRAFICO = {
+  es: { lema: "4 pistas. 1 palabra.<br><em>¿Puedes adivinarla?</em>", lista: ["Entrena tu mente", "1500 niveles", "10 idiomas", "Pistas y tiempo extra"] },
+  en: { lema: "4 clues. 1 word.<br><em>Can you guess it?</em>", lista: ["Train your brain", "1,500 levels", "10 languages", "Hints and extra time"] },
+}[idioma];
+const pista = (x, y, s, color, giro) =>
+  `<div class="pista ${color}" style="left:${x - s / 2}px;top:${y - s / 2}px;width:${s}px;height:${s}px;border-width:${s * .045}px;transform:rotate(${giro}deg)"><b style="font-size:${s * .78}px">?</b></div>`;
+
+if (q.get("tipo") === "captura") {
+  const par = n % 2, x = (v) => (par ? 1080 - v : v), g = par ? -1 : 1;
+  const sueltas = pista(x(60), 640, 190, "azul", -14 * g) + pista(x(1040), 1010, 170, "amarilla", 12 * g) +
+    pista(x(50), 1420, 160, "verde", 10 * g) + pista(x(1030), 1720, 190, "morada", -10 * g);
+  document.body.innerHTML = `<div class="hoja" style="width:1080px;height:1920px">${sueltas}<h1>${TITULOS[n]}</h1><div class="movil"><img src="${q.get("pantalla")}"></div></div>`;
+} else {
+  const iconos = [["#22b573", "hint"], ["#f5a623", "star"], ["#ef4668", "language"], ["#8b5cf6", "timer"]];
+  const tel = (nombre, x, y, giro) => `<div class="tel" style="left:${x}px;top:${y}px;width:246px;transform:rotate(${giro}deg)"><img src="${q.get("carpeta")}/${idioma}-${nombre}.png"></div>`;
+  const sueltas = pista(520, 250, 88, "azul", 8) + pista(470, 400, 76, "amarilla", -7) + pista(555, 455, 70, "verde", 9);
+  document.body.innerHTML = `<div class="hoja grafico">${sueltas}${tel("1-inicio", 590, -14, 5)}${tel("3-nivel", 812, -44, 9)}
+    <img class="logo" src="${q.get("logo")}"><p class="lema">${GRAFICO.lema}</p>
+    <ul>${GRAFICO.lista.map((texto, i) => `<li><i style="background:${iconos[i][0]}"><svg viewBox="0 0 480 480"><path d="${ICONOS[iconos[i][1]]}"/></svg></i>${texto}</li>`).join("")}</ul></div>`;
+}
+</script>

@@ -1,574 +1,384 @@
-import React, { useEffect, useRef, useState } from "react";
-import {
-  View,
-  StyleSheet,
-  TouchableOpacity,
-  ScrollView,
-  Animated,
-  Vibration,
-  Dimensions,
-  Modal,
-} from "react-native";
-import { Ionicons } from "@expo/vector-icons";
-import { LinearGradient } from "expo-linear-gradient";
 import { useRouter } from "expo-router";
-import { useDispatch, useSelector } from "react-redux";
+import { useEffect, useEffectEvent, useMemo, useRef, useState } from "react";
+import { Animated, BackHandler, StyleSheet, useWindowDimensions, Vibration, View } from "react-native";
 
-/* ================= COMPONENTS ================= */
-import LevelCard from "@/components/LevelCard";
-import EnergyStat from "@/components/EnergyStat";
-import LevelResultPopup from "@/components/LevelResultPopup";
-import TimeBar from "@/components/TimeBar";
-import WordInputBox from "@/components/WordInputBox";
 import GameActions from "@/components/GameActions";
-import GameKeyboard from "@/components/GameKeyboard";
-import VipButton from "@/components/VipButton";
-import ConfettiCannon from "react-native-confetti-cannon";
+import GameKeyboard, { type Key } from "@/components/GameKeyboard";
+import LevelCard, { cardSize, LevelBadge } from "@/components/LevelCard";
+import Page from "@/components/Page";
+import { LoseScreen, WinScreen } from "@/components/ResultScreen";
+import TimeBar from "@/components/TimeBar";
+import TopBar from "@/components/TopBar";
+import WordInputBox, { type ValidationState } from "@/components/WordInputBox";
+import { ENERGY_COST } from "@/data/energy";
+import { buildKeyboard, getFillers, getLevel, isGameCompleted, KEYBOARD_ROWS, levelTime } from "@/data/levels";
+import { useAppActive } from "@/hooks/useAppActive";
+import { useLevelTimer } from "@/hooks/useLevelTimer";
+import { maybeShowInterstitial } from "@/services/ads";
+import { playEffect, setMusicTrack } from "@/services/sound";
+import { spendEnergy } from "@/store/actions";
+import { levelCompleted, openModal } from "@/store/slices";
+import { useAppDispatch, useAppSelector } from "@/store/store";
 
-/* ================= STORE ================= */
-import {
-  nextLevel,
-  resetSelectedTopic,
-} from "@/store/reducers/topicsSlice";
-import {
-  addEnergy,
-  consumeEnergy,
-} from "@/store/reducers/energySlice";
-import {
-  addExtraTimeToTimer,
-  resetTimer,
-  startLevelTimer,
-} from "@/store/reducers/timerSlice";
-import {
-  selectCurrentLevel,
-  selectIsTopicCompleted,
-} from "@/store/selectors/topicSelectors";
-import { IRootState } from "@/store/rootState";
-import { setCurrentPage } from "@/store/reducers/currentPageSlice";
+const EXTRA_SECONDS = 60;
+const MAX_EXTRA_TIMES = 3;
+/** Tiempo para ver la palabra en verde antes de la pantalla de nivel superado. */
+const CELEBRATE_MS = 900;
 
-/* ================= HOOKS / UTILS ================= */
-import { useSoundEffect } from "@/hooks/useSoundEffect";
-import { useTimeSound } from "@/hooks/useTimeSound";
+type Status = "playing" | "solved" | "lost";
 
-
-/* ================= CONSTANTS ================= */
-const ALPHABET = "ABCDEFGHIJKLMNÑOPQRSTUVWXYZ".split("");
-
-const shuffle = (array: string[]) =>
-  [...array].sort(() => Math.random() - 0.5);
-
-
-const TOTAL_TIME = 60;
-const EXTRA_TIME = 60;
-const MAX_TIME = 180;
-const MAX_TIME_USES = 3;
-
-/* ================= HELPERS ================= */
-const generateKeyboardLetters = (word: string) => {
-  const cleanWord = word.replace(/ /g, "");
-  const wordLetters = cleanWord.split("");
-
-  // 🎯 1. asegurar letras de la palabra
-  let pool = [...wordLetters];
-
-  // 🎯 2. rellenar hasta 27
-  while (pool.length < 22) {
-    const randomLetter =
-      ALPHABET[Math.floor(Math.random() * ALPHABET.length)];
-
-    // evita exceso de repetición
-    const count = pool.filter((l) => l === randomLetter).length;
-
-    if (count < 2) {
-      pool.push(randomLetter);
-    }
+/** Reparte las teclas en filas de 8, 8 y 6 (o de 8 si la palabra es muy larga). */
+const toRows = (keys: Key[]): Key[][] => {
+  const sizes = keys.length <= 22 ? KEYBOARD_ROWS : Array(Math.ceil(keys.length / 8)).fill(8);
+  const rows: Key[][] = [];
+  let start = 0;
+  for (const size of sizes) {
+    rows.push(keys.slice(start, start + size));
+    start += size;
   }
-
-  // 🎯 3. mezclar
-  const shuffled = shuffle(pool);
-
-  // 🎯 4. convertir a keys
-  const keys = shuffled.map((l) => ({
-    letter: l,
-    used: false,
-  }));
-
-  // 🎯 5. dividir en 3 filas de 9
-  return [
-    keys.slice(0, 8),
-    keys.slice(8, 16),
-    keys.slice(16, 22),
-  ];
+  return rows.filter((r) => r.length > 0);
 };
 
-/* ================= COMPONENT ================= */
 export default function GameRoom() {
-  const dispatch = useDispatch();
   const router = useRouter();
-  const { width } = Dimensions.get("window");
-
-  /* ---------- STATE ---------- */
-  const [showResult, setShowResult] = useState(false);
-  const [levelSuccess, setLevelSuccess] = useState(false);
-  const [timerActive, setTimerActive] = useState(true);
-  const [timeLeft, setTimeLeft] = useState<number>(TOTAL_TIME);
-  const [selectedIndex, setSelectedIndex] = useState<number>(0);
-  const [validationState, setValidationState] = useState<
-    "idle" | "correct" | "incorrect"
-  >("idle");
-  const [letters, setLetters] = useState<string[]>([]);
-
-  /* ================= STATE ================= */
-  const [keyboardLetters, setKeyboardLetters] = useState<
-    { letter: string; used: boolean }[][]
-  >([]);
-
-  const shakeAnim = useRef(new Animated.Value(0)).current;
-
-  /* ---------- SELECTORS ---------- */
-  const levelData = useSelector(selectCurrentLevel);
-  
-  const { startTimestamp, endTimestamp, extraTimeUsed } = useSelector(
-    (state: IRootState) => state.timer
-  );
-  
-  const { isVip } = useSelector((state: IRootState) => state.vip);
-  const [showConfetti, setShowConfetti] = useState(false);
-  
-  const word = levelData?.word ?? "";
-  const cleanWordLength = word.replace(/ /g, "").length;
-  const energy = useSelector((state: any) => state.energy.energy);
-  const shouldShowArrows = cleanWordLength > 7;
-  
-  const isTopicCompleted = useSelector(selectIsTopicCompleted);
-
-  /* ---------- DERIVED ---------- */
-  const remainingLetters = letters.filter(
-    (l, i) => word[i] !== " " && l === ""
-  ).length;
-
-  const hintDisabled = remainingLetters <= 1 || energy <= 1;
-  const timeDisabled = extraTimeUsed >= MAX_TIME_USES || energy <= 1;
-
-  const windSound = useSoundEffect(require("@/assets/sounds/soundWind.mp3"));
-  const actionSound = useSoundEffect(require("@/assets/sounds/soundDistorted.mp3"));
-  const failedLevel = useSoundEffect(require("@/assets/sounds/soundError3.mp3"));
-  const errorSound = useSoundEffect(require("@/assets/sounds/soundError2.mp3"));
-  const timeSound = useTimeSound(require("@/assets/sounds/soundTime.mp3"));
-  const levelUpSound = useSoundEffect(require("@/assets/sounds/soundLevelUp.mp3"));
-  const clickSound = useSoundEffect(require("@/assets/sounds/soundClick2.mp3"));
-  const clickSoundTwo = useSoundEffect(require("@/assets/sounds/soundClick5.mp3"));
-  const clickSoundThree = useSoundEffect(require("@/assets/sounds/soundClick6.mp3"));
-
-  const gameEnabled = !isTopicCompleted && timerActive;
-
-  /* ================= EFFECTS ================= */
-  useEffect(() => {
-  dispatch(setCurrentPage("gameMode"));
-
-  if (!isTopicCompleted) {
-    timeSound.play();
-  }
-
-  return () => {
-    dispatch(resetTimer());
-    dispatch(resetSelectedTopic());
-    timeSound.pause();
-  };
-}, [isTopicCompleted]);
-
-  useEffect(() => {
-  if (!word || isTopicCompleted) return;
-
-  dispatch(startLevelTimer(TOTAL_TIME));
-
-  setLetters(
-    word.split("").map((l) => (l === " " ? " " : ""))
-  );
-
-  setSelectedIndex(0);
-  setKeyboardLetters(generateKeyboardLetters(word));
-  setValidationState("idle");
-}, [word, isTopicCompleted]);
-
-  /* ================= HELPERS INTERNOS ================= */
-
-  // 🔍 Buscar letra en teclado
-  const findKey = (
-    letter: string,
-    onlyUsed?: boolean
-  ): { row: number; col: number } | null => {
-    for (let row = 0; row < keyboardLetters.length; row++) {
-      for (let col = 0; col < keyboardLetters[row].length; col++) {
-        const key = keyboardLetters[row][col];
-
-        if (
-          key.letter === letter &&
-          (onlyUsed === undefined || key.used === onlyUsed)
-        ) {
-          return { row, col };
-        }
-      }
-    }
-    return null;
-  };
-
-  // 🧠 Clonar teclado
-  const cloneKeyboard = () =>
-    keyboardLetters.map((row) =>
-      row.map((k) => ({ ...k }))
-    );
-
-useEffect(() => {
-  if (!timerActive || isTopicCompleted) return;
-  if (!startTimestamp || !endTimestamp) return;
-
-    const interval = setInterval(() => {
-      const now = Date.now();
-      const elapsed = (now - startTimestamp) / 1000;
-      const remaining = Math.ceil((endTimestamp - now) / 1000);
-
-      if (elapsed > MAX_TIME || remaining <= 0) {
-        failedLevel.play()
-
-        clearInterval(interval);
-        setTimerActive(false);
-        setLevelSuccess(false);
-        setShowResult(true);
-        setTimeLeft(0);
-
-        timeSound.pause()
-        return;
-      }
-
-      setTimeLeft(remaining);
-    }, 250);
-
-    return () => clearInterval(interval);
-  }, [timerActive, startTimestamp, endTimestamp]);
-
-  /* ================= LOGIC ================= */
-
-  const triggerShake = () => {
-    shakeAnim.setValue(0);
-
-    Animated.timing(shakeAnim, {
-      toValue: 1,
-      duration: 400,
-      useNativeDriver: true,
-    }).start(() => shakeAnim.setValue(0));
-  };
-
-  const moveCursorNext = (start: number) => {
-    for (let i = start + 1; i < letters.length; i++) {
-      if (letters[i] !== " " && letters[i] === "") {
-        setSelectedIndex(i);
-        return;
-      }
-    }
-  };
-
-  const checkWordCompletion = (currentLetters: string[]) => {
-    const allFilled = currentLetters.every(
-      (l, i) => l === " " || l !== ""
-    );
-
-    if (!allFilled) return setValidationState("idle");
-
-    const formedWord = currentLetters.join("");
-
-    if (formedWord !== word) {
-      errorSound.play();
-      setValidationState("incorrect");
-      triggerShake();
-      Vibration.vibrate(100);
-    } else {
-      setValidationState("correct");
-      setTimerActive(false);
-      setLevelSuccess(true);
-      
-      levelUpSound.play();
-      timeSound.pause();
-      setTimeout(() => {
-    setShowConfetti(true);
-  }, 300);
-    }
-  };
-
-  /* ================= LOGIC ================= */
-
-  const addLetter = (
-    letter: string,
-    row: number,
-    col: number
-  ) => {
-    if (!timerActive || isTopicCompleted) return;
-    const newLetters = [...letters];
-    if (newLetters[selectedIndex] === " ") return;
-
-    const previousLetter = newLetters[selectedIndex];
-    const newKeyboard = cloneKeyboard();
-
-    // liberar letra previa
-    if (previousLetter) {
-      const prev = findKey(previousLetter, true);
-      if (prev) {
-        newKeyboard[prev.row][prev.col].used = false;
-      }
-    }
-
-    // asignar nueva letra
-    newLetters[selectedIndex] = letter;
-    setLetters(newLetters);
-
-    newKeyboard[row][col].used = true;
-    setKeyboardLetters(newKeyboard);
-
-    moveCursorNext(selectedIndex);
-    checkWordCompletion(newLetters);
-
-    clickSound.play();
-  };
-
-  const removeLetter = (index: number) => {
-    if (!gameEnabled) return;
-    const removedLetter = letters[index];
-
-    if (!removedLetter || removedLetter === " ") return;
-
-    const newLetters = [...letters];
-    newLetters[index] = "";
-
-    setLetters(newLetters);
-    setSelectedIndex(index);
-    setValidationState("idle");
-
-    const newKeyboard = cloneKeyboard();
-    const pos = findKey(removedLetter, true);
-
-    if (pos) {
-      newKeyboard[pos.row][pos.col].used = false;
-    }
-
-    setKeyboardLetters(newKeyboard);
-
-    clickSoundTwo.play();
-  };
-
-  const clearLetters = (sound: boolean) => {
-    if (!gameEnabled) return;
-    setLetters(
-      word.split("").map((l) => (l === " " ? " " : ""))
-    );
-
-    setSelectedIndex(0);
-    setKeyboardLetters(generateKeyboardLetters(word));
-    setValidationState("idle");
-
-    if (sound) {
-      clickSoundThree.play();
-    }
-  };
-
-  const useHint = () => {
-    if (energy <= 1 || remainingLetters <= 1) return;
-    if (!gameEnabled) return;
-
-    const availableIndexes = letters
-      .map((l, i) =>
-        word[i] !== " " && l !== word[i] ? i : -1
-      )
-      .filter((i) => i !== -1);
-
-    if (!availableIndexes.length) return;
-
-    const randomIndex =
-      availableIndexes[
-        Math.floor(Math.random() * availableIndexes.length)
-      ];
-
-    const correctLetter = word[randomIndex];
-    const newLetters = [...letters];
-    newLetters[randomIndex] = correctLetter;
-
-    setLetters(newLetters);
-
-    const newKeyboard = cloneKeyboard();
-    const pos = findKey(correctLetter, false);
-
-    if (pos) {
-      newKeyboard[pos.row][pos.col].used = true;
-    }
-
-    setKeyboardLetters(newKeyboard);
-
-    dispatch(consumeEnergy(2));
-
-    moveCursorNext(randomIndex);
-    checkWordCompletion(newLetters);
-
-    actionSound.play();
-  };
-
-  const addExtraTime = () => {
-    if (energy <= 1 || extraTimeUsed >= MAX_TIME_USES) return;
-    if (!gameEnabled) return;
-
-    dispatch(addExtraTimeToTimer(EXTRA_TIME));
-    dispatch(consumeEnergy(2));
-
-    actionSound.play();
-  };
-
-  /* ================= HANDLERS ================= */
-
-  const handleContinue = () => {
-    if (isTopicCompleted) return;
-
-    dispatch(nextLevel());
-    dispatch(startLevelTimer(TOTAL_TIME));
-
-    setShowResult(false);
-    setTimerActive(true);
-
-    timeSound.play();
-    windSound.play();
-  };
-
-  const handleRetry = () => {
-    clearLetters(false);
-    dispatch(startLevelTimer(TOTAL_TIME));
-
-    setShowResult(false);
-    setTimerActive(true);
-
-    timeSound.play();
-    windSound.play();
-  };
-
-  const handleHome = () => {
-    if (levelSuccess && !isTopicCompleted) {
-      dispatch(nextLevel());
-    }
-
-    windSound.play();
-    dispatch(resetTimer());
+  const dispatch = useAppDispatch();
+  const { width, height } = useWindowDimensions();
+  const appActive = useAppActive();
+  const language = useAppSelector((s) => s.language.language);
+  const isVip = useAppSelector((s) => s.vip.isVip);
+  const modalOpen = useAppSelector((s) => s.ui.modal !== null);
+  const savedLevel = useAppSelector((s) => s.progress.level);
+  const tutorialSeen = useAppSelector((s) => s.tutorial.seen);
+
+  // El avance se guarda al acertar; el nivel en pantalla cambia tras la celebración.
+  const [index, setIndex] = useState(() => getLevel(language, savedLevel).index);
+  const level = getLevel(language, index);
+  const fillers = getFillers(language);
+
+  const [status, setStatus] = useState<Status>("playing");
+  const [boxes, setBoxes] = useState<string[]>(() => level.letters.map(() => ""));
+  /** Tecla que llenó cada casilla (null si está vacía o la puso una pista). */
+  const [sources, setSources] = useState<(number | null)[]>(() => level.letters.map(() => null));
+  const [locked, setLocked] = useState<boolean[]>(() => level.letters.map(() => false));
+  const [keys, setKeys] = useState<Key[]>(() => buildKeyboard(level.letters, fillers).map((letter) => ({ letter, used: false })));
+  const [selected, setSelected] = useState(0);
+  const [validation, setValidation] = useState<ValidationState>("idle");
+  const [extraTimes, setExtraTimes] = useState(0);
+  const [changing, setChanging] = useState(false);
+  const [hintsUsed, setHintsUsed] = useState(0);
+  /** Segundos que se tardó en acertar; se muestra en la pantalla de nivel superado. */
+  const [solvedIn, setSolvedIn] = useState(0);
+  const [showWin, setShowWin] = useState(false);
+  const [shake] = useState(() => new Animated.Value(0));
+  const keyboardRows = useMemo(() => toRows(keys), [keys]);
+
+  const baseTime = levelTime(level.letters.length);
+  const timer = useLevelTimer(baseTime, status === "playing" && !modalOpen && appActive && !changing, () => {
+    setStatus("lost");
+    setMusicTrack(null);
+    playEffect("fail");
+    Vibration.vibrate(300);
+  });
+  const totalTime = baseTime + extraTimes * EXTRA_SECONDS;
+  const cost = isVip ? "free" : ENERGY_COST;
+
+  /* ---------- Ciclo de vida ---------- */
+
+  const goHome = () => {
+    if (changing) return;
+    playEffect("wind");
     router.replace("/");
   };
+  const onBack = useEffectEvent(goHome);
 
-  /* ================= RENDER ================= */
+  useEffect(() => {
+    setMusicTrack("game");
+    const subscription = BackHandler.addEventListener("hardwareBackPress", () => {
+      onBack();
+      return true;
+    });
+    return () => subscription.remove();
+  }, []);
+
+  useEffect(() => {
+    if (!tutorialSeen) dispatch(openModal("tutorial"));
+  }, [tutorialSeen, dispatch]);
+
+  /** Deja el nivel `i` listo para jugar desde cero. */
+  const setup = (i: number) => {
+    const next = getLevel(language, i);
+    setBoxes(next.letters.map(() => ""));
+    setSources(next.letters.map(() => null));
+    setLocked(next.letters.map(() => false));
+    setKeys(buildKeyboard(next.letters, fillers).map((letter) => ({ letter, used: false })));
+    setSelected(0);
+    setValidation("idle");
+    setExtraTimes(0);
+    setHintsUsed(0);
+    setShowWin(false);
+    timer.reset(levelTime(next.letters.length));
+    setStatus("playing");
+    setMusicTrack("game");
+  };
+
+  // Si cambian el idioma desde un popup, el nivel se rehace en el idioma nuevo.
+  const firstLanguage = useRef(language);
+  useEffect(() => {
+    if (firstLanguage.current === language) return;
+    firstLanguage.current = language;
+    setup(index);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [language]);
+
+  /* ---------- Escritura ---------- */
+
+  const nextEmpty = (from: number, current: string[]) => {
+    for (let k = 1; k <= current.length; k++) {
+      const i = (from + k) % current.length;
+      if (current[i] === "") return i;
+    }
+    return from;
+  };
+
+  const check = (current: string[]) => {
+    if (current.some((l) => l === "")) return setValidation("idle");
+    if (current.join("") !== level.word) {
+      playEffect("error");
+      setValidation("incorrect");
+      shake.setValue(0);
+      Animated.timing(shake, { toValue: 1, duration: 400, useNativeDriver: true }).start(() => shake.setValue(0));
+      Vibration.vibrate(100);
+      return;
+    }
+    setValidation("correct");
+    setStatus("solved");
+    setSolvedIn(Math.max(0, totalTime - timer.left));
+    setMusicTrack(null);
+    playEffect("win");
+    dispatch(levelCompleted(index));
+  };
+
+  /** Escribe `letter` (de la tecla `key`, o de una pista si key es null) en la casilla `box`. */
+  const place = (box: number, letter: string, key: number | null) => {
+    const nextBoxes = [...boxes];
+    const nextSources = [...sources];
+    const nextKeys = keys.map((k) => ({ ...k }));
+    const previous = nextSources[box];
+    if (previous !== null) nextKeys[previous].used = false;
+    if (key !== null) nextKeys[key].used = true;
+    nextBoxes[box] = letter;
+    nextSources[box] = key;
+    setBoxes(nextBoxes);
+    setSources(nextSources);
+    setKeys(nextKeys);
+    setSelected(nextEmpty(box, nextBoxes));
+    check(nextBoxes);
+  };
+
+  const pressKey = (row: number, col: number) => {
+    if (status !== "playing") return;
+    const flat = keyboardRows.slice(0, row).reduce((a, r) => a + r.length, 0) + col;
+    const target = locked[selected] ? nextEmpty(selected, boxes) : selected;
+    if (locked[target]) return;
+    playEffect("key");
+    place(target, keys[flat].letter, flat);
+  };
+
+  const pressBox = (box: number) => {
+    if (status !== "playing" || locked[box]) return;
+    setSelected(box);
+    if (boxes[box] === "") return;
+    const nextBoxes = [...boxes];
+    const nextSources = [...sources];
+    const nextKeys = keys.map((k) => ({ ...k }));
+    const source = nextSources[box];
+    if (source !== null) nextKeys[source].used = false;
+    nextBoxes[box] = "";
+    nextSources[box] = null;
+    setBoxes(nextBoxes);
+    setSources(nextSources);
+    setKeys(nextKeys);
+    setValidation("idle");
+    playEffect("remove");
+  };
+
+  const clear = () => {
+    if (status !== "playing") return;
+    playEffect("clear");
+    // Las letras de las pistas se quedan, con sus teclas.
+    const kept = new Set(sources.filter((s, i) => locked[i] && s !== null));
+    setBoxes(boxes.map((l, i) => (locked[i] ? l : "")));
+    setSources(sources.map((s, i) => (locked[i] ? s : null)));
+    setKeys(keys.map((k, i) => ({ ...k, used: kept.has(i) })));
+    setSelected(Math.max(0, locked.findIndex((l) => !l)));
+    setValidation("idle");
+  };
+
+  /* ---------- Ayudas ---------- */
+
+  const wrongBoxes = level.letters.map((l, i) => i).filter((i) => boxes[i] !== level.letters[i]);
+  const hintDisabled = wrongBoxes.length <= 1;
+  const timeDisabled = extraTimes >= MAX_EXTRA_TIMES;
+
+  const hint = () => {
+    if (status !== "playing" || hintDisabled || !dispatch(spendEnergy())) return;
+    playEffect("action");
+    const box = wrongBoxes[Math.floor(Math.random() * wrongBoxes.length)];
+    const letter = level.letters[box];
+    // Si todas las teclas de esa letra están usadas, alguna está en una casilla equivocada: se libera.
+    const workingBoxes = [...boxes];
+    const workingSources = [...sources];
+    const workingKeys = keys.map((k) => ({ ...k }));
+    const release = (b: number) => {
+      const s = workingSources[b];
+      if (s !== null) workingKeys[s].used = false;
+      workingBoxes[b] = "";
+      workingSources[b] = null;
+    };
+    release(box);
+    let key = workingKeys.findIndex((k) => k.letter === letter && !k.used);
+    if (key === -1) {
+      const holder = workingBoxes.findIndex((l, i) => l === letter && level.letters[i] !== letter && workingSources[i] !== null);
+      if (holder !== -1) {
+        key = workingSources[holder]!;
+        release(holder);
+      }
+    }
+    if (key !== -1) workingKeys[key].used = true;
+    workingBoxes[box] = letter;
+    workingSources[box] = key === -1 ? null : key;
+    const nextLocked = [...locked];
+    nextLocked[box] = true;
+    setLocked(nextLocked);
+    setHintsUsed(hintsUsed + 1);
+    setBoxes(workingBoxes);
+    setSources(workingSources);
+    setKeys(workingKeys);
+    setSelected(nextEmpty(box, workingBoxes));
+    check(workingBoxes);
+  };
+
+  const addTime = () => {
+    if (status !== "playing" || timeDisabled || !dispatch(spendEnergy())) return;
+    playEffect("action");
+    setExtraTimes(extraTimes + 1);
+    timer.add(EXTRA_SECONDS);
+  };
+
+  /* ---------- Fin del nivel ---------- */
+
+  const next = async () => {
+    if (changing) return;
+    setChanging(true);
+    if (isGameCompleted(language, index + 1)) {
+      router.replace("/");
+      return;
+    }
+    await maybeShowInterstitial(isVip);
+    setIndex(index + 1);
+    setup(index + 1);
+    setChanging(false);
+  };
+
+  useEffect(() => {
+    if (status !== "solved") return;
+    const timeout = setTimeout(() => setShowWin(true), CELEBRATE_MS);
+    return () => clearTimeout(timeout);
+  }, [status]);
+
+  // 3 estrellas sin ayudas; una menos por usar pistas y otra por pedir tiempo.
+  const stars = 3 - (hintsUsed > 0 ? 1 : 0) - (extraTimes > 0 ? 1 : 0);
+
+  const retry = () => {
+    if (!dispatch(spendEnergy())) return;
+    setup(index);
+  };
+
+  /* ---------- Medidas ---------- */
+
+  const short = height < 700;
+  const [cardArea, setCardArea] = useState({ width: 0, height: 0 });
+  const card = cardSize(Math.min(width - 28, 500), cardArea.height);
+  /** Ancho útil dentro de los paneles. */
+  const inner = Math.min(width - 28, 520) - 2 * PANEL_PADDING;
 
   return (
-    <LinearGradient
-      colors={["#0f1a31", "#0f172a", "#111829", "#141a29"]}
-      locations={[0, 0.35, 0.7, 1]}
-      start={{ x: 0, y: 0 }}
-      end={{ x: 0, y: 1 }}
-      style={styles.screen}
+    <Page
+      look="game"
+      overlay={
+        <>
+          {status === "solved" && showWin && (
+            <WinScreen
+              number={level.number}
+              word={level.word}
+              stars={stars}
+              seconds={solvedIn}
+              hints={hintsUsed}
+              last={isGameCompleted(language, index + 1)}
+              busy={changing}
+              onNext={next}
+              onHome={goHome}
+            />
+          )}
+          {status === "lost" && (
+            <LoseScreen number={level.number} word={level.word} cost={cost} onRetry={retry} onHome={goHome} />
+          )}
+        </>
+      }
     >
-
-      {/* 🎉 CONFETTI */}
-      <Modal transparent visible={showConfetti} animationType="none">
-        <View style={{ flex: 1 }}>
-          <ConfettiCannon
-            count={60}
-            origin={{ x: width / 2, y: 0 }}
-            fadeOut
-            fallSpeed={1800}
-            onAnimationEnd={() => {
-              setShowConfetti(false);
-
-              // pequeño delay opcional para suavidad
-              setTimeout(() => {
-                handleContinue();
-              }, 200);
-            }}
-          />
+      <TopBar onBack={goHome} />
+      <View style={[styles.body, { gap: short ? 10 : 14, paddingTop: short ? 8 : 14 }]}>
+        <View style={styles.cardArea} onLayout={(e) => setCardArea(e.nativeEvent.layout)}>
+          {cardArea.height > 0 && (
+            <LevelCard number={level.number} clues={level.clues} showBadge={false} width={card.width} height={card.height} />
+          )}
         </View>
-      </Modal>
-
-      <View style={styles.container}>
-        {/* HEADER */}
-        <View style={styles.header}>
-          <TouchableOpacity
-            style={styles.backButton}
-            onPress={() => router.replace("/")}
-          >
-            <Ionicons name="arrow-back" size={24} color="#fff" />
-          </TouchableOpacity>
-
-          <View style={{ flexDirection: "row", gap: 15 }}>
-            <VipButton />
-            <EnergyStat />
+        <View style={[styles.panel, { gap: short ? 10 : 12 }]}>
+          <View style={styles.timeRow}>
+            <LevelBadge number={level.number} compact />
+            <TimeBar timeLeft={timer.left} totalTime={Math.max(totalTime, timer.left)} />
           </View>
-        </View>
-
-        {/* CONTENT */}
-        <ScrollView contentContainerStyle={styles.scrollContent}>
-          <LevelCard />
-
-          <TimeBar timeLeft={timeLeft} totalTime={TOTAL_TIME} />
-
           <WordInputBox
-            letters={letters}
-            word={word}
-            selectedIndex={selectedIndex}
-            setSelectedIndex={setSelectedIndex}
-            validationState={validationState}
-            onRemoveLetter={removeLetter}
-            shouldShowArrows={shouldShowArrows}
-            shakeAnim={shakeAnim}
+            letters={boxes}
+            selectedIndex={selected}
+            validationState={validation}
+            width={inner}
+            disabled={status !== "playing"}
+            onPressBox={pressBox}
+            shakeAnim={shake}
           />
-
-          <View style={styles.bottom}>
-            <GameActions
-            onClear={() => clearLetters(true)}
-            onHint={useHint}
-            onAddTime={addExtraTime}
+        </View>
+        <View style={[styles.panel, styles.keys, { gap: short ? 10 : 14 }]}>
+          <GameActions
+            cost={cost}
+            disabled={status !== "playing"}
             hintDisabled={hintDisabled}
             timeDisabled={timeDisabled}
+            onClear={clear}
+            onHint={hint}
+            onAddTime={addTime}
           />
-
           <GameKeyboard
-            letters={keyboardLetters}
-            onPressKey={addLetter}
+            rows={keyboardRows}
+            width={inner}
+            maxKeyHeight={short ? 40 : 50}
+            disabled={status !== "playing"}
+            onPressKey={pressKey}
           />
-          </View>
-        </ScrollView>
+        </View>
       </View>
-
-      <LevelResultPopup
-        visible={showResult}
-        energy={energy}
-        onRetry={handleRetry}
-        onHome={handleHome}
-      />
-    </LinearGradient>
+    </Page>
   );
 }
 
-/* ================= STYLES ================= */
+const PANEL_PADDING = 12;
 
 const styles = StyleSheet.create({
-  screen: { flex: 1, backgroundColor: "#0f172a" },
-  container: { flex: 1, paddingTop: 30,  },
-  scrollContent: { flexGrow: 1, alignItems: "center", height: 740},
-  header: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-    marginBottom: 26,
-    width: "90%",
-    marginHorizontal: "auto"
+  body: { flex: 1, width: "100%", maxWidth: 520, alignSelf: "center" },
+  cardArea: { flex: 1, minHeight: 170, alignItems: "center", justifyContent: "center" },
+  panel: {
+    padding: PANEL_PADDING, borderRadius: 22, backgroundColor: "#ffffff0d", borderWidth: 1, borderColor: "#ffffff12",
   },
-  backButton: {
-    backgroundColor: "#1e293b",
-    padding: 10,
-    borderRadius: 12,
-  },
-  bottom:{
-    position: "absolute",
-    left: 0,
-    right: 0,
-    bottom: 0
-  }
+  keys: { backgroundColor: "#0b1222cc" },
+  timeRow: { flexDirection: "row", alignItems: "center", gap: 12 },
 });

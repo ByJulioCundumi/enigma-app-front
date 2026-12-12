@@ -1,149 +1,77 @@
-import React from "react";
-import { View, StyleSheet, TouchableOpacity, Text } from "react-native";
-import { MaterialCommunityIcons } from "@expo/vector-icons";
+import { Pressable, StyleSheet, Text, View } from "react-native";
+
+import { useText } from "@/i18n/useText";
+import Icon from "./Icon";
 
 type Props = {
+  /** Energía de cada ayuda; "free" para VIP. */
+  cost: number | "free";
+  disabled?: boolean;
+  hintDisabled: boolean;
+  timeDisabled: boolean;
   onClear: () => void;
   onHint: () => void;
   onAddTime: () => void;
-
-  hintDisabled: boolean;
-  timeDisabled: boolean;
 };
 
-export default function GameActions({
-  onClear,
-  onHint,
-  onAddTime,
-  hintDisabled,
-  timeDisabled,
-}: Props) {
+export default function GameActions({ cost, disabled, hintDisabled, timeDisabled, onClear, onHint, onAddTime }: Props) {
+  const t = useText();
+  const price = (
+    <View style={styles.badge}>
+      <Icon name="bolt" size={10} color="#fff" />
+      {cost === "free" ? <Icon name="infinite" size={13} color="#fff" /> : <Text style={styles.badgeText}>{cost}</Text>}
+    </View>
+  );
+
   return (
     <View style={styles.container}>
-      {/* Borrar */}
-      <TouchableOpacity style={styles.clearButton} onPress={onClear}>
-        <MaterialCommunityIcons name="delete-sweep" size={24} color="#fff" />
-      </TouchableOpacity>
-
-      {/* Pista */}
-      <View style={styles.actionWrapper}>
-        <TouchableOpacity
-          style={[styles.hintButton, hintDisabled && styles.disabledButton]}
+      <Pressable
+        accessibilityRole="button"
+        accessibilityLabel={t("clear")}
+        disabled={disabled}
+        onPress={onClear}
+        style={({ pressed }) => [styles.button, styles.clear, disabled && styles.off, pressed && styles.pressed]}
+      >
+        <Icon name="clearAll" size={24} color="#fff" />
+      </Pressable>
+      <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={t("hint")}
+          disabled={disabled || hintDisabled}
           onPress={onHint}
-          disabled={hintDisabled}
+          style={({ pressed }) => [styles.button, styles.hint, (disabled || hintDisabled) && styles.off, pressed && styles.pressed]}
         >
-          <MaterialCommunityIcons name="lightbulb-on" size={24} color="#fff" />
-        </TouchableOpacity>
-
-        <View style={styles.badge}>
-          <MaterialCommunityIcons
-            name="lightning-bolt"
-            size={10}
-            color="#fff"
-          />
-          <Text style={styles.badgeText}>2</Text>
-        </View>
-      </View>
-
-      {/* Tiempo */}
-      <View style={styles.actionWrapper}>
-        <TouchableOpacity
-          style={[styles.timeButton, timeDisabled && styles.disabledButton]}
+          <Icon name="hint" size={24} color="#fff" />
+          {price}
+        </Pressable>
+      <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={t("moreTime")}
+          disabled={disabled || timeDisabled}
           onPress={onAddTime}
-          disabled={timeDisabled}
+          style={({ pressed }) => [styles.button, styles.time, (disabled || timeDisabled) && styles.off, pressed && styles.pressed]}
         >
-          <MaterialCommunityIcons name="timer-plus" size={24} color="#fff" />
-        </TouchableOpacity>
-
-        <View style={styles.timeBadge}>
-          <MaterialCommunityIcons
-            name="lightning-bolt"
-            size={10}
-            color="#fff"
-          />
-          <Text style={styles.badgeText}>2</Text>
-        </View>
-      </View>
+          <Icon name="addTime" size={23} color="#fff" />
+          {price}
+        </Pressable>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
-    flexDirection: "row",
-    justifyContent: "center",
-    gap: 10,
-    marginBottom: 18,
-    width: "auto",
-    marginTop: 10,
-    paddingVertical: 8,
-    paddingTop: 11,
-    paddingHorizontal: 14,
-    borderRadius: 15,
-    backgroundColor: "#ffffff13",
-    alignSelf: "center"
+  container: { flexDirection: "row", gap: 10, width: "100%" },
+  button: {
+    flex: 1, height: 42, borderRadius: 12, flexDirection: "row", justifyContent: "center", alignItems: "center", gap: 8,
+    borderBottomWidth: 4,
   },
-  actionWrapper: {
-    position: "relative",
-  },
-  clearButton: {
-    width: 38,
-    height: 38,
-    borderRadius: 10,
-    backgroundColor: "#ef4444",
-    justifyContent: "center",
-    alignItems: "center",
-  },
-  hintButton: {
-    width: 38,
-    height: 38,
-    borderRadius: 10,
-    backgroundColor: "#f59e0b",
-    justifyContent: "center",
-    alignItems: "center",
-  },
-  timeButton: {
-    width: 38,
-    height: 38,
-    borderRadius: 10,
-    backgroundColor: "#22c55e",
-    justifyContent: "center",
-    alignItems: "center",
-  },
-  disabledButton: {
-    backgroundColor: "#334155",
-    opacity: 0.6,
-  },
+  clear: { backgroundColor: "#ef4444", borderBottomColor: "#b91c1c" },
+  hint: { backgroundColor: "#f59e0b", borderBottomColor: "#b45309" },
+  time: { backgroundColor: "#22c55e", borderBottomColor: "#15803d" },
+  off: { backgroundColor: "#334155", borderBottomColor: "#1e293b", opacity: 0.6 },
+  pressed: { opacity: 0.85, borderBottomWidth: 1, marginTop: 3 },
   badge: {
-    position: "absolute",
-    top: -5,
-    right: -5,
-    flexDirection: "row",
-    alignItems: "center",
-    backgroundColor: "#fac000",
-    paddingHorizontal: 6,
-    paddingVertical: 1.5,
-    borderRadius: 8,
-    minWidth: 28,
-    justifyContent: "center",
+    flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 2, paddingHorizontal: 7, paddingVertical: 2,
+    borderRadius: 9, backgroundColor: "#00000033",
   },
-  timeBadge: {
-    position: "absolute",
-    top: -5,
-    right: -5,
-    flexDirection: "row",
-    alignItems: "center",
-    backgroundColor: "#16a34a",
-    paddingHorizontal: 6,
-    paddingVertical: 1.5,
-    borderRadius: 8,
-    minWidth: 28,
-    justifyContent: "center",
-  },
-  badgeText: {
-    color: "#fff",
-    fontSize: 9,
-    fontWeight: "700",
-    marginLeft: 2,
-  },
+  badgeText: { color: "#fff", fontSize: 10, fontWeight: "800" },
 });

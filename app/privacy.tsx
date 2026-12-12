@@ -1,0 +1,51 @@
+import { useRouter } from "expo-router";
+import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+
+import Page from "@/components/Page";
+import { colors } from "@/components/theme";
+import { PRIVACY } from "@/i18n/privacy";
+import { useText } from "@/i18n/useText";
+import { useAppSelector } from "@/store/store";
+import Icon from "@/components/Icon";
+
+export default function Privacy() {
+  const t = useText();
+  const router = useRouter();
+  const language = useAppSelector((s) => s.language.language);
+  const policy = PRIVACY[language === "es" ? "es" : "en"];
+
+  return (
+    <Page>
+      <View style={styles.header}>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={t("back")}
+          onPress={() => (router.canGoBack() ? router.back() : router.replace("/"))}
+          style={({ pressed }) => [styles.back, pressed && { opacity: 0.7 }]}
+        >
+          <Icon name="back" size={24} color="#fff" />
+        </Pressable>
+        <Text style={styles.title}>{t("privacyPolicy")}</Text>
+      </View>
+      <ScrollView contentContainerStyle={styles.body}>
+        <Text style={styles.text}>{policy.updated}</Text>
+        {policy.sections.map(({ title, text }) => (
+          <View key={title} style={styles.section}>
+            <Text style={styles.heading}>{title}</Text>
+            <Text style={styles.text}>{text}</Text>
+          </View>
+        ))}
+      </ScrollView>
+    </Page>
+  );
+}
+
+const styles = StyleSheet.create({
+  header: { flexDirection: "row", alignItems: "center", gap: 14, paddingBottom: 12 },
+  back: { padding: 10, borderRadius: 12, backgroundColor: colors.panel },
+  title: { flex: 1, color: colors.text, fontSize: 21, fontWeight: "900" },
+  body: { width: "100%", maxWidth: 680, alignSelf: "center", gap: 18, paddingBottom: 24 },
+  section: { gap: 6 },
+  heading: { color: colors.text, fontSize: 17, fontWeight: "800" },
+  text: { color: "#cdd8ee", fontSize: 15, lineHeight: 22 },
+});

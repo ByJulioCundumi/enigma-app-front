@@ -2,40 +2,58 @@
   "expo": {
     "name": "Enigma: Guess the Word",
     "slug": "enigma-app",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "orientation": "portrait",
     "icon": "./assets/images/appIcon.png",
     "scheme": "enigmaapp",
-    "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0c1f48",
     "android": {
+      "package": "com.enigma.guesstheword",
+      "versionCode": 18,
+      "predictiveBackGestureEnabled": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-foreground.png",
+        "monochromeImage": "./assets/images/adaptive-monochrome.png",
+        "backgroundImage": "./assets/images/adaptive-background.png",
+        "backgroundColor": "#0f4fc4"
+      },
       "blockedPermissions": [
         "android.permission.RECORD_AUDIO",
-        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
-      ],
-      "package": "com.enigma.guesstheword",
-      "versionCode": 17,
-      "adaptiveIcon": {},
-      "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
     },
     "web": {
-      "output": "static",
+      "output": "single",
       "favicon": "./assets/images/appIcon.png"
     },
     "plugins": [
+      "./plugins/withGameCategory",
+      "./plugins/withEdgeToEdgeFix",
       "expo-router",
       "expo-iap",
+      "expo-asset",
+      "expo-font",
+      "expo-localization",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/icon.png",
-          "imageWidth": 220,
+          "image": "./assets/images/splash.png",
+          "imageWidth": 180,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
-          "dark": {
-            "backgroundColor": "#ffffff"
-          }
+          "backgroundColor": "#0c1f48"
         }
       ],
       [
@@ -43,8 +61,7 @@
         {
           "androidAppId": "ca-app-pub-4432010611800941~4288560604"
         }
-      ],
-      "expo-audio"
+      ]
     ],
     "experiments": {
       "typedRoutes": true,

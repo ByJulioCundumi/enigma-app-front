@@ -1,49 +1,44 @@
-import { configureStore, combineReducers } from "@reduxjs/toolkit";
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import {
-  persistStore,
-  persistReducer,
-} from "redux-persist";
+import { combineReducers, configureStore, type ThunkAction, type UnknownAction } from "@reduxjs/toolkit";
+import { useDispatch, useSelector } from "react-redux";
+import { persistReducer, persistStore } from "redux-persist";
 
-// 👇 tus slices
-import currentPageSlice from "@/store/reducers/currentPageSlice";
-import energySlice from "@/store/reducers/energySlice";
-import languageSlice from "@/store/reducers/languageSlice";
-import musicSlice from "@/store/reducers/musicSlice";
-import vipSlice from "@/store/reducers/vipSlice";
-import topicSlice from "@/store/reducers/topicsSlice";
-import timerSlice from "@/store/reducers/timerSlice";
+import { migrateSavedGame, SAVE_VERSION } from "./migrate";
+import { energyReducer, languageReducer, musicReducer, progressReducer, tutorialReducer, uiReducer, vipReducer } from "./slices";
 
-// 🔥 combinas reducers
 const rootReducer = combineReducers({
-  currentPage: currentPageSlice,
-  energy: energySlice,
-  language: languageSlice,
-  music: musicSlice,
-  vip: vipSlice,
-  topics: topicSlice,
-  timer: timerSlice,
+  energy: energyReducer,
+  language: languageReducer,
+  music: musicReducer,
+  progress: progressReducer,
+  tutorial: tutorialReducer,
+  vip: vipReducer,
+  ui: uiReducer,
 });
 
-// 🔥 config de persistencia
-const persistConfig = {
-  key: "root",
-  storage: AsyncStorage,
-  // opcional: excluir cosas
-  // blacklist: ["timer"]
-};
+export type RootState = ReturnType<typeof rootReducer>;
 
-// 🔥 reducer persistido
-const persistedReducer = persistReducer(persistConfig, rootReducer);
+const persistedReducer = persistReducer<RootState>(
+  {
+    key: "root",
+    version: SAVE_VERSION,
+    storage: AsyncStorage,
+    // "ui" queda fuera: ninguna ventana debe reaparecer al abrir la app.
+    whitelist: ["energy", "language", "music", "progress", "tutorial", "vip"],
+    migrate: async (saved) => migrateSavedGame(saved) as any,
+  },
+  rootReducer as any
+);
 
-// 🔥 store
 export const store = configureStore({
   reducer: persistedReducer,
-  middleware: (getDefaultMiddleware) =>
-    getDefaultMiddleware({
-      serializableCheck: false, // necesario para evitar warnings
-    }),
+  middleware: (getDefault) => getDefault({ serializableCheck: false }),
 });
 
-// 🔥 persistor
 export const persistor = persistStore(store);
+
+export type AppDispatch = typeof store.dispatch;
+export type AppThunk<T = void> = ThunkAction<T, RootState, unknown, UnknownAction>;
+
+export const useAppDispatch = useDispatch.withTypes<AppDispatch>();
+export const useAppSelector = useSelector.withTypes<RootState>();

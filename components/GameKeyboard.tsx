@@ -1,71 +1,47 @@
-import React from "react";
-import {
-  StyleSheet,
-  Text,
-  TouchableOpacity,
-  View,
-  useWindowDimensions,
-} from "react-native";
+import { Pressable, StyleSheet, Text, View } from "react-native";
 
-type Key = {
-  letter: string;
-  used: boolean;
-};
+export type Key = { letter: string; used: boolean };
 
 type Props = {
-  letters: Key[][];
-  onPressKey: (
-    letter: string,
-    row: number,
-    col: number
-  ) => void;
+  rows: Key[][];
+  /** Ancho disponible; las teclas se ajustan para que quepan 8 por fila. */
+  width: number;
+  /** Alto máximo de cada tecla (pantallas bajas). */
+  maxKeyHeight?: number;
+  disabled?: boolean;
+  onPressKey: (row: number, col: number) => void;
 };
 
-export default function GameKeyboard({
-  letters,
-  onPressKey,
-}: Props) {
-  const { width } = useWindowDimensions();
+const GAP = 6;
 
-  // 🔹 Ancho base (Samsung A15 aprox)
-  const BASE_WIDTH = 360;
-
-  // 🔹 Escala proporcional (con límites para que no se rompa)
-  const scale = Math.min(Math.max(width / BASE_WIDTH, 0.85), 1.6);
-
-  const dynamicFontSize = 18 * scale;
-  const dynamicKeyWidth = 32 * scale;
-  const dynamicKeyHeight = 38 * scale;
+export default function GameKeyboard({ rows, width, maxKeyHeight = 54, disabled, onPressKey }: Props) {
+  const perRow = Math.max(8, ...rows.map((r) => r.length));
+  const keyWidth = Math.max(26, Math.min(52, (Math.min(width, 500) + GAP) / perRow - GAP));
+  const keyHeight = Math.max(32, Math.min(keyWidth * 1.18, maxKeyHeight));
+  const fontSize = Math.min(keyWidth, keyHeight) * 0.52;
 
   return (
     <View style={styles.container}>
-      {letters.map((row, rowIndex) => (
-        <View key={rowIndex} style={styles.row}>
-          {row.map((key, colIndex) => (
-            <TouchableOpacity
-              key={`${rowIndex}-${colIndex}`}
-              style={[
+      {rows.map((row, r) => (
+        <View key={r} style={styles.row}>
+          {row.map((key, c) => (
+            <Pressable
+              key={`${r}-${c}`}
+              accessibilityRole="button"
+              accessibilityLabel={key.letter}
+              disabled={disabled || key.used}
+              onPress={() => onPressKey(r, c)}
+              style={({ pressed }) => [
                 styles.key,
-                {
-                  width: dynamicKeyWidth,
-                  height: dynamicKeyHeight,
-                },
-                key.used && styles.keyUsed,
+                { width: keyWidth, height: keyHeight },
+                key.used && styles.used,
+                pressed && styles.pressed,
               ]}
-              disabled={key.used}
-              onPress={() =>
-                onPressKey(key.letter, rowIndex, colIndex)
-              }
             >
-              <Text
-                style={[
-                  styles.keyText,
-                  { fontSize: dynamicFontSize },
-                ]}
-              >
+              <Text allowFontScaling={false} style={[styles.text, { fontSize }]}>
                 {key.letter}
               </Text>
-            </TouchableOpacity>
+            </Pressable>
           ))}
         </View>
       ))}
@@ -74,38 +50,13 @@ export default function GameKeyboard({
 }
 
 const styles = StyleSheet.create({
-  container: {
-    width: "100%",
-    maxWidth: 500,
-    alignSelf: "center",
-    borderRadius: 16,
-    paddingVertical: 20,
-    paddingBottom: 25,
-    backgroundColor: "#1a2433",
-    gap: 8,
-  },
-
-  row: {
-    flexDirection: "row",
-    justifyContent: "center",
-  },
-
+  container: { width: "100%", alignSelf: "center", gap: 7 },
+  row: { flexDirection: "row", justifyContent: "center", gap: GAP },
   key: {
-    marginHorizontal: 3.5,
-    borderRadius: 8,
-    backgroundColor: "#334155",
-    justifyContent: "center",
-    alignItems: "center",
-    borderWidth: 1,
-    borderColor: "#ffffff1a"
+    borderRadius: 9, backgroundColor: "#3b4a63", justifyContent: "center", alignItems: "center",
+    borderBottomWidth: 3, borderBottomColor: "#1c2638",
   },
-
-  keyUsed: {
-    opacity: 0.25,
-  },
-
-  keyText: {
-    color: "#fff",
-    fontWeight: "bold",
-  },
+  used: { opacity: 0.22 },
+  pressed: { backgroundColor: "#4d5f7d", borderBottomWidth: 1 },
+  text: { color: "#fff", fontWeight: "bold" },
 });

@@ -1,208 +1,106 @@
-import React, { useRef, useEffect } from "react";
-import {
-  View,
-  Text,
-  TouchableOpacity,
-  ScrollView,
-  StyleSheet,
-  Animated,
-} from "react-native";
-import { Ionicons } from "@expo/vector-icons";
+import { useEffect, useRef } from "react";
+import { Animated, Pressable, ScrollView, StyleSheet, Text, View, type ScrollViewInstance } from "react-native";
+import Icon from "./Icon";
 
-type ValidationState = "idle" | "correct" | "incorrect";
+export type ValidationState = "idle" | "correct" | "incorrect";
 
 type Props = {
+  /** Una casilla por letra; "" si está vacía. */
   letters: string[];
-  word: string;
   selectedIndex: number;
-  setSelectedIndex: (index: number) => void;
   validationState: ValidationState;
-  onRemoveLetter: (index: number) => void;
-  shouldShowArrows: boolean;
+  /** Ancho disponible para las casillas. */
+  width: number;
+  disabled?: boolean;
+  onPressBox: (index: number) => void;
   shakeAnim: Animated.Value;
 };
 
-export default function WordInputBox({
-  letters,
-  word,
-  selectedIndex,
-  setSelectedIndex,
-  validationState,
-  onRemoveLetter,
-  shouldShowArrows,
-  shakeAnim,
-}: Props) {
-  const scrollRef = useRef<ScrollView | null>(null);
+const GAP = 6;
+const ARROW = 40;
 
-  // 👉 medidas FIJAS (coinciden con styles)
-  const LETTER_WIDTH = 34;
-  const LETTER_MARGIN = 8; // 4 + 4
-  const ITEM_SIZE = LETTER_WIDTH + LETTER_MARGIN;
+export default function WordInputBox({ letters, selectedIndex, validationState, width, disabled, onPressBox, shakeAnim }: Props) {
+  const scrollRef = useRef<ScrollViewInstance | null>(null);
+  const inner = Math.min(width, 500);
+  // Casillas grandes si caben; si no, se achican hasta 28 y, como último recurso, hay flechas.
+  const fit = (inner - GAP * letters.length) / letters.length;
+  const boxWidth = Math.max(28, Math.min(50, fit));
+  const scrolls = fit < 28;
+  const item = boxWidth + GAP;
 
-  const scrollToIndex = (index: number) => {
-    if (!scrollRef.current) return;
-
-    const x = index * ITEM_SIZE;
-
-    scrollRef.current.scrollTo({
-      x: Math.max(0, x - 80), // offset para que se vea el siguiente espacio
-      animated: true,
-    });
-  };
-
-  // 🔥 auto scroll cuando cambia el cursor
   useEffect(() => {
-    scrollToIndex(selectedIndex);
-  }, [selectedIndex]);
+    if (!scrolls) return;
+    scrollRef.current?.scrollTo({ x: Math.max(0, selectedIndex * item - (inner - 2 * ARROW) / 2), animated: true });
+  }, [selectedIndex, scrolls, item, inner]);
 
-  const scrollLeft = () => {
-    scrollRef.current?.scrollTo({ x: 0, animated: true });
-  };
-
-  const scrollRight = () => {
-    scrollRef.current?.scrollToEnd({ animated: true });
-  };
+  const boxes = letters.map((letter, index) => (
+    <Pressable
+      key={index}
+      accessibilityRole="button"
+      accessibilityLabel={letter || "_"}
+      disabled={disabled}
+      onPress={() => onPressBox(index)}
+      style={[
+        styles.box,
+        { width: boxWidth, height: boxWidth * 1.1 },
+        selectedIndex === index && !disabled && styles.selected,
+        validationState === "correct" && styles.correct,
+        validationState === "incorrect" && styles.incorrect,
+      ]}
+    >
+      <Text allowFontScaling={false} style={[styles.text, { fontSize: boxWidth * 0.46 }]}>
+        {letter}
+      </Text>
+    </Pressable>
+  ));
 
   return (
     <Animated.View
       style={[
-        styles.wordContainer,
+        styles.container,
+        scrolls && styles.full,
         {
           transform: [
-            {
-              translateX: shakeAnim.interpolate({
-                inputRange: [0, 0.25, 0.5, 0.75, 1],
-                outputRange: [0, -12, 12, -8, 0],
-              }),
-            },
+            { translateX: shakeAnim.interpolate({ inputRange: [0, 0.25, 0.5, 0.75, 1], outputRange: [0, -12, 12, -8, 0] }) },
           ],
         },
-        !shouldShowArrows && { alignSelf: "center", width: "auto" },
       ]}
     >
-      {/* Flecha izquierda */}
-      {shouldShowArrows && (
-        <TouchableOpacity onPress={scrollLeft} style={styles.arrowButton}>
-          <Ionicons name="chevron-back" size={22} color="#fff" />
-        </TouchableOpacity>
-      )}
-
-      {/* Scroll */}
-      <ScrollView
-        ref={scrollRef}
-        horizontal
-        showsHorizontalScrollIndicator={false}
-        style={!shouldShowArrows && { flexGrow: 0 }}
-        contentContainerStyle={[
-          styles.wordScrollContent,
-          !shouldShowArrows && {
-            justifyContent: "center",
-            flexGrow: 0,
-          },
-        ]}
-      >
-        {letters.map((l, index) => {
-          if (word[index] === " ") {
-            return <View key={index} style={{ width: 12 }} />;
-          }
-
-          return (
-            <TouchableOpacity
-              key={index}
-              onPress={() => {
-                setSelectedIndex(index);
-                onRemoveLetter(index);
-              }}
-              style={[
-                styles.letterBox,
-                selectedIndex === index && styles.selectedLetterBox,
-                validationState === "correct" && styles.correctBox,
-                validationState === "incorrect" && styles.incorrectBox,
-              ]}
-            >
-              <Text style={styles.letterText}>{l}</Text>
-            </TouchableOpacity>
-          );
-        })}
-      </ScrollView>
-
-      {/* Flecha derecha */}
-      {shouldShowArrows && (
-        <TouchableOpacity onPress={scrollRight} style={styles.arrowButton}>
-          <Ionicons name="chevron-forward" size={22} color="#fff" />
-        </TouchableOpacity>
+      {scrolls ? (
+        <>
+          <Pressable onPress={() => scrollRef.current?.scrollTo({ x: 0, animated: true })} style={styles.arrow}>
+            <Icon name="prev" size={22} color="#fff" />
+          </Pressable>
+          <ScrollView ref={scrollRef} horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.row}>
+            {boxes}
+          </ScrollView>
+          <Pressable onPress={() => scrollRef.current?.scrollToEnd({ animated: true })} style={styles.arrow}>
+            <Icon name="next" size={22} color="#fff" />
+          </Pressable>
+        </>
+      ) : (
+        <View style={styles.row}>{boxes}</View>
       )}
     </Animated.View>
   );
 }
 
 const styles = StyleSheet.create({
-  wordContainer: {
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "center",
-    marginBottom: 24,
-    backgroundColor: "#ffffff11",
-    borderRadius: 12,
-    paddingVertical: 10,
-    paddingHorizontal: 8,
-    width: "85%",
-    maxWidth: 500
+  container: {
+    flexDirection: "row", alignItems: "center", justifyContent: "center", alignSelf: "center", maxWidth: 500,
   },
-
-  wordScrollContent: {
-    flexDirection: "row",
-    alignItems: "center",
-    flexGrow: 1,
-    justifyContent: "center",
+  full: { width: "100%" },
+  row: { flexDirection: "row", alignItems: "center", gap: GAP },
+  arrow: {
+    width: 34, height: 34, borderRadius: 10, backgroundColor: "#1e293b", justifyContent: "center", alignItems: "center",
+    marginHorizontal: 3,
   },
-
-  arrowButton: {
-    width: 34,
-    height: 34,
-    borderRadius: 10,
-    backgroundColor: "#1e293b",
-    justifyContent: "center",
-    alignItems: "center",
-    marginHorizontal: 6,
-  },
-
-  letterBox: {
-    width: 32,
-    height: 35,
-    marginHorizontal: 4,
-    borderRadius: 8,
-    backgroundColor: "#2a374d",
-    borderWidth: 2,
-    borderColor: "#33415500",
-    justifyContent: "center",
+  box: {
+    borderRadius: 10, backgroundColor: "#0b1222", borderWidth: 2, borderColor: "#ffffff1f", justifyContent: "center",
     alignItems: "center",
   },
-
-  selectedLetterBox: {
-    borderWidth: 2,
-    borderBottomWidth: 2,
-    borderBottomColor: "#a5a5a585",
-    backgroundColor: "#2a374d",
-  },
-
-  correctBox: {
-    borderColor: "#22c55e94",
-    borderBottomColor: "#22c55e94",
-    borderBottomWidth: 2,
-    backgroundColor: "#22c55e22",
-  },
-
-  incorrectBox: {
-    borderColor: "#ef444477",
-    borderBottomColor: "#ef444477",
-    borderBottomWidth: 2,
-    backgroundColor: "#ef444422",
-  },
-
-  letterText: {
-    color: "#fff",
-    fontSize: 15,
-    fontWeight: "700",
-  },
+  selected: { borderColor: "#7ff0e4", backgroundColor: "#17ccbd1f" },
+  correct: { borderColor: "#22c55e94", backgroundColor: "#22c55e22" },
+  incorrect: { borderColor: "#ef444477", backgroundColor: "#ef444422" },
+  text: { color: "#fff", fontWeight: "700" },
 });

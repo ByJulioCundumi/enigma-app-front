@@ -1,62 +1,48 @@
-import { IRootState } from "@/store/rootState";
-import {
-  selectCurrentLevel,
-  selectIsTopicCompleted,
-} from "@/store/selectors/topicSelectors";
 import { LinearGradient } from "expo-linear-gradient";
-import React, { useEffect, useRef } from "react";
-import {
-  Animated,
-  Easing,
-  StyleSheet,
-  Text,
-  View,
-  useWindowDimensions,
-} from "react-native";
-import { useSelector } from "react-redux";
-import LevelInfo from "./LevelInfo";
-export default function LevelCard() {
-  const { width, height } = useWindowDimensions();
-  const MAX_WIDTH = 500;
+import { memo, useEffect, useRef, useState } from "react";
+import { Animated, Easing, StyleSheet, Text, View } from "react-native";
+import Reanimated, {
+  cancelAnimation, Easing as REasing, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
+} from "react-native-reanimated";
 
-const cardWidth = Math.min(width * 0.9, MAX_WIDTH);
+import { useText } from "@/i18n/useText";
+import Icon from "./Icon";
 
-  // 🔥 ESCALA BASE
-  let scale = 1;
-  if (height < 700) {
-  scale = 1; // 🔥 mucho más pequeño
-} else if (height < 812) {
-  scale = 1; // 🔥 pequeño moderado
-} else if (height > 900) {
-  scale = 1.15; // 🔥 grande
-}
+type Props = {
+  number: number;
+  clues: readonly string[];
+  completed?: boolean;
+  /** Insignia "Nv. n" encima de la tarjeta; en el juego va junto al tiempo. */
+  showBadge?: boolean;
+  /** Medidas de la tarjeta; las calcula la pantalla según el espacio libre. */
+  width: number;
+  height: number;
+};
 
-  const levelData = useSelector(selectCurrentLevel);
+const CLUE_COLORS = [
+  ["#84d4ff", "#3dc2ff"],
+  ["#ffec8e", "#ffd54f"],
+  ["#92ffb6", "#59e78f"],
+  ["#d0a7ff", "#b388ff"],
+] as const;
 
-  const topicProgress = useSelector(
-    (state: IRootState) => state.topics.progress[state.topics.selectedTopic],
-  );
+/** Medidas de una tarjeta que quepa en el hueco dado (ancho x alto, sin contar la insignia del nivel). */
+export const cardSize = (maxWidth: number, maxHeight: number) => {
+  // Casi cuadrada (alto = 90 % del ancho): si falta alto, se estrecha en vez de aplastarse.
+  const height = Math.max(150, Math.min(maxWidth * 0.9, maxHeight, 430));
+  const width = Math.min(maxWidth, 480, height / 0.9);
+  return { width, height };
+};
 
-  const currentLevelIndex = topicProgress?.currentLevel ?? 0;
-  const { language } = useSelector((state: IRootState) => state.language);
+export const LEVEL_BADGE_HEIGHT = 46;
 
-  const prevLevelRef = useRef(currentLevelIndex);
-  const currentOrderRef = useRef([0, 1, 2, 3]);
-
-  // 🔥 tamaños escalados
-  const cardHeight = 250 * scale;
-
-  const boxWidth = cardWidth * 0.42;
-  const boxHeight = 100 * scale;
-
-  const gapX = (cardWidth - boxWidth * 2) / 3;
-  const gapY = (cardHeight - boxHeight * 2) / 3;
-
-  const words = levelData?.words ?? ["Casa", "Perro", "Sol", "Árbol"];
-
-  const isEs = language === "es";
-    const isTopicCompleted = useSelector(selectIsTopicCompleted);
-    const showCongrats = isTopicCompleted;
+export default memo(function LevelCard({ number, clues, completed, showBadge = true, width, height }: Props) {
+  const t = useText();
+  const boxWidth = width * 0.42;
+  const boxHeight = height * 0.4;
+  const gapX = (width - boxWidth * 2) / 3;
+  const gapY = (height - boxHeight * 2) / 3;
+  const scale = Math.min(1.25, Math.max(0.8, boxHeight / 100));
 
   const positions = [
     { x: gapX, y: gapY },
@@ -65,295 +51,180 @@ const cardWidth = Math.min(width * 0.9, MAX_WIDTH);
     { x: gapX, y: gapY * 2 + boxHeight },
   ];
 
-  const items = [
-    { content: words[0] },
-    { content: words[1] },
-    { content: words[2] },
-    { content: words[3] },
-  ];
+  // Cada tarjeta guarda en qué hueco está; al cambiar de nivel giran una posición.
+  const order = useRef([0, 1, 2, 3]);
+  const [animated] = useState(() => positions.map((p) => new Animated.ValueXY(p)));
+  const previous = useRef(number);
 
-  const colors = [
-    ["#84d4ff", "#3dc2ff"],
-    ["#ffec8e", "#ffd54f"],
-    ["#92ffb6", "#59e78f"],
-    ["#d0a7ff", "#b388ff"],
-  ];
-
-  const floatAnims = useRef(items.map(() => new Animated.Value(0))).current;
-  const shineAnim = useRef(new Animated.Value(0)).current;
-
-  const animatedPositions = useRef(
-    positions.map((pos) => new Animated.ValueXY(pos)),
-  ).current;
+  // Si cambia el tamaño de la pantalla, las tarjetas se recolocan sin animación.
+  useEffect(() => {
+    order.current.forEach((item, slot) => animated[item].setValue(positions[slot]));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [width, height]);
 
   useEffect(() => {
-    floatAnims.forEach((anim, i) => {
-      const loop = () => {
-        Animated.sequence([
-          Animated.timing(anim, {
-            toValue: -5 * scale,
-            duration: 1200 + i * 120,
-            easing: Easing.inOut(Easing.sin),
-            useNativeDriver: true,
-          }),
-          Animated.timing(anim, {
-            toValue: 5 * scale,
-            duration: 1200 + i * 120,
-            easing: Easing.inOut(Easing.sin),
-            useNativeDriver: true,
-          }),
-        ]).start(() => loop());
-      };
-      loop();
-    });
-
-    Animated.loop(
-      Animated.sequence([
-        Animated.timing(shineAnim, {
-          toValue: 1,
-          duration: 2600,
-          useNativeDriver: true,
-        }),
-        Animated.timing(shineAnim, {
-          toValue: 0,
-          duration: 2600,
-          useNativeDriver: true,
-        }),
-      ]),
-    ).start();
-  }, []);
-
-  useEffect(() => {
-    if (prevLevelRef.current !== currentLevelIndex) {
-      prevLevelRef.current = currentLevelIndex;
-
-      const prevOrder = currentOrderRef.current;
-      const newOrder = [prevOrder[3], prevOrder[0], prevOrder[1], prevOrder[2]];
-
-      const animations = newOrder.map((itemIndex, newPosIndex) =>
-        Animated.timing(animatedPositions[itemIndex], {
-          toValue: positions[newPosIndex],
-          duration: 1000,
+    if (previous.current === number) return;
+    previous.current = number;
+    const prev = order.current;
+    const next = [prev[3], prev[0], prev[1], prev[2]];
+    order.current = next;
+    Animated.parallel(
+      next.map((item, slot) =>
+        Animated.timing(animated[item], {
+          toValue: positions[slot],
+          duration: 900,
           easing: Easing.inOut(Easing.ease),
-          useNativeDriver: false,
-        }),
-      );
-
-      Animated.parallel(animations).start();
-      currentOrderRef.current = newOrder;
-    }
-  }, [currentLevelIndex, scale]);
+          useNativeDriver: true,
+        })
+      )
+    ).start();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [number]);
 
   return (
     <View style={styles.wrapper}>
-      <LevelInfo />
+      {showBadge && <LevelBadge number={number} />}
 
-      <View style={[styles.card, { width: cardWidth, height: cardHeight }]}>
-        <View style={styles.topics}>
-          <View style={styles.circle}></View>
-        </View>
-        {
-         showCongrats ? (
-            <View style={styles.congratsContainer}>
-              <Text style={styles.congratsTitle}>{isEs ? "🎉 ¡Felicidades! 🎉" : "🎉 Congratulations! 🎉"}</Text>
-              <Text style={styles.congratsSubtitle}>
-                {isEs ? "Has completado todo el juego :)" : "You've completed the entire game :)"}
-              </Text>
-            </View>
-          ) : 
-        items.map((item, index) => {
-          return (
+      <View style={[styles.card, { width, height }]}>
+        {completed ? (
+          <View style={styles.congrats}>
+            <Text style={styles.congratsTitle}>{`🎉 ${t("congrats")} 🎉`}</Text>
+            <Text style={styles.congratsText}>{t("allDone")}</Text>
+          </View>
+        ) : (
+          clues.slice(0, 4).map((clue, index) => (
             <Animated.View
               key={index}
               style={[
-                styles.clueBox,
+                styles.clue,
                 {
                   width: boxWidth,
                   height: boxHeight,
                   borderRadius: 16 * scale,
-                  transform: [
-                    { translateX: animatedPositions[index].x },
-                    { translateY: animatedPositions[index].y },
-                  ],
+                  transform: [{ translateX: animated[index].x }, { translateY: animated[index].y }],
                 },
               ]}
             >
-              <LinearGradient style={styles.gradient} colors={colors[index] as [string, string]}>
-                <Animated.View
-                  style={[
-                    styles.shine,
-                    {
-                      width: 50 * scale,
-                      height: 50 * scale,
-                      borderRadius: 25 * scale,
-                    },
-                  ]}
-                />
-
-                <Animated.View
-                  style={[
-                    styles.shineB,
-                    {
-                      width: 50 * scale,
-                      height: 50 * scale,
-                      borderRadius: 25 * scale,
-                    },
-                  ]}
-                />
-
-                <View style={styles.questionBackground}>
-                  <Animated.Text
-                    style={[
-                      styles.backgroundQuestionMark,
-                      {
-                        fontSize: 85 * scale,
-                        transform: [
-                          {
-                            scale: floatAnims[index].interpolate({
-                              inputRange: [-5 * scale, 5 * scale],
-                              outputRange: [0.95, 1.05],
-                            }),
-                          },
-                          { translateY: floatAnims[index] },
-                        ],
-                      },
-                    ]}
-                  >
-                    ?
-                  </Animated.Text>
+              <LinearGradient style={styles.gradient} colors={CLUE_COLORS[index]}>
+                <View style={[styles.shine, { width: 50 * scale, height: 50 * scale, borderRadius: 25 * scale }]} />
+                <View style={[styles.shineB, { width: 50 * scale, height: 50 * scale, borderRadius: 25 * scale }]} />
+                <View style={styles.question}>
+                  <FloatingMark size={85 * scale} duration={1200 + index * 120} />
                 </View>
-
-                <View style={styles.wordContainer}>
+                <View style={styles.wordBox}>
                   <Text
-                    style={[styles.wordText, { fontSize: 16 * scale }]}
+                    style={[styles.word, { fontSize: 16 * scale }]}
                     numberOfLines={2}
+                    adjustsFontSizeToFit
+                    minimumFontScale={0.7}
                   >
-                    {item.content}
+                    {clue}
                   </Text>
                 </View>
               </LinearGradient>
             </Animated.View>
-          );
-        })}
+          ))
+        )}
+        {!completed && <Medallion size={Math.round(Math.max(34, Math.min(54, Math.min(gapX, gapY) * 2.4)))} />}
+      </View>
+    </View>
+  );
+});
+
+/** Insignia con el número de nivel. */
+export function LevelBadge({ number, compact }: { number: number; compact?: boolean }) {
+  const t = useText();
+  return (
+    <View style={[styles.badge, compact && styles.badgeCompact]}>
+      <Icon name="rank" size={compact ? 13 : 15} color="#FFD700" />
+      <View style={styles.levelChip}>
+        <Text style={styles.levelText}>{t("levelShort", { n: number })}</Text>
       </View>
     </View>
   );
 }
 
+/** "?" de fondo de cada pista: sube y baja sin fin, de ida y vuelta, sin saltos al repetir. */
+function FloatingMark({ size, duration }: { size: number; duration: number }) {
+  const float = useSharedValue(0);
+
+  useEffect(() => {
+    float.set(withRepeat(withTiming(1, { duration, easing: REasing.inOut(REasing.sin) }), -1, true));
+    return () => cancelAnimation(float);
+  }, [float, duration]);
+
+  const style = useAnimatedStyle(() => ({
+    transform: [{ translateY: -5 + float.get() * 10 }, { scale: 0.95 + float.get() * 0.1 }],
+  }));
+
+  return <Reanimated.Text style={[styles.questionMark, { fontSize: size }, style]}>?</Reanimated.Text>;
+}
+
+/** Medallón dorado con "?" en el centro de las pistas, como el del ícono: flota y brilla suavemente. */
+function Medallion({ size }: { size: number }) {
+  const float = useSharedValue(0);
+
+  useEffect(() => {
+    float.set(withRepeat(withTiming(1, { duration: 1600, easing: REasing.inOut(REasing.sin) }), -1, true));
+    return () => cancelAnimation(float);
+  }, [float]);
+
+  const body = useAnimatedStyle(() => ({
+    transform: [{ translateY: -3 + float.get() * 6 }, { rotate: `${-6 + float.get() * 12}deg` }],
+  }));
+  const glow = useAnimatedStyle(() => ({ opacity: 0.35 + float.get() * 0.4, transform: [{ scale: 1 + float.get() * 0.18 }] }));
+
+  return (
+    <View style={styles.center} pointerEvents="none">
+      <Reanimated.View style={[styles.glow, { width: size * 1.5, height: size * 1.5, borderRadius: size }, glow]} />
+      <Reanimated.View style={body}>
+        <LinearGradient
+          colors={["#25397a", "#0d1838"]}
+          style={[styles.medallion, { width: size, height: size, borderRadius: size / 2, borderWidth: Math.max(2.5, size / 16) }]}
+        >
+          <Text allowFontScaling={false} style={[styles.medallionText, { fontSize: size * 0.62, lineHeight: size * 0.78 }]}>
+            ?
+          </Text>
+        </LinearGradient>
+      </Reanimated.View>
+    </View>
+  );
+}
+
 const styles = StyleSheet.create({
-  wrapper: { width: "100%", alignItems: "center" },
-
+  wrapper: { alignItems: "center" },
+  badge: {
+    flexDirection: "row", alignItems: "center", gap: 8, paddingHorizontal: 14, paddingVertical: 6, marginBottom: 12,
+    borderRadius: 999, backgroundColor: "rgba(255,255,255,0.08)", borderWidth: 1, borderColor: "rgba(255,255,255,0.15)",
+  },
+  badgeCompact: { marginBottom: 0, paddingHorizontal: 8, paddingVertical: 4, gap: 6 },
+  levelChip: { backgroundColor: "rgba(255,255,255,0.15)", paddingHorizontal: 10, paddingVertical: 3, borderRadius: 10 },
+  levelText: { color: "#fff", fontSize: 11, fontWeight: "700", letterSpacing: 0.3 },
   card: {
-    borderRadius: 26,
-    overflow: "hidden",
-    backgroundColor: "#ffffff18",
-    borderWidth: 1,
-    borderColor: "rgba(0,0,0,0.04)",
-    marginBottom: -10,
+    borderRadius: 26, overflow: "hidden", backgroundColor: "#ffffff18", borderWidth: 1, borderColor: "rgba(0,0,0,0.04)",
   },
-
-  topics: {
-  ...StyleSheet.absoluteFillObject,
-  justifyContent: "center",
-  alignItems: "center",
-  zIndex: 100
-},
-
-circle:{
-  width: 27,
-  height: 27,
-  borderRadius: 100,
-  backgroundColor: "#ffffff1c"
-},
-
-congratsContainer: {
-  position: "absolute",
-  width: "100%",
-  height: "100%",
-  justifyContent: "center",
-  alignItems: "center",
-  padding: 20,
-},
-
-congratsTitle: {
-  fontSize: 25,
-  fontWeight: "900",
-  color: "#17ccbd",
-  marginBottom: 10,
-},
-
-congratsSubtitle: {
-  fontSize: 14,
-  color: "#ffffff",
-  textAlign: "center",
-},
-
-  clueBox: {
-    position: "absolute",
-    overflow: "hidden",
-    borderWidth: 2,
-    borderColor: "rgba(255,255,255,0.85)",
+  center: { ...StyleSheet.absoluteFill, justifyContent: "center", alignItems: "center", zIndex: 100 },
+  glow: { position: "absolute", backgroundColor: "#ffd70040" },
+  medallion: {
+    alignItems: "center", justifyContent: "center", borderColor: "#ffc400", elevation: 6,
+    shadowColor: "#000", shadowOpacity: 0.35, shadowRadius: 6, shadowOffset: { width: 0, height: 3 },
   },
-
+  medallionText: {
+    color: "#ffd000", fontWeight: "900", textAlign: "center",
+    textShadowColor: "#a35f00", textShadowOffset: { width: 0, height: 2 }, textShadowRadius: 0,
+  },
+  congrats: { ...StyleSheet.absoluteFill, justifyContent: "center", alignItems: "center", padding: 20 },
+  congratsTitle: { fontSize: 25, fontWeight: "900", color: "#17ccbd", marginBottom: 10, textAlign: "center" },
+  congratsText: { fontSize: 14, color: "#fff", textAlign: "center" },
+  clue: { position: "absolute", overflow: "hidden", borderWidth: 2, borderColor: "rgba(255,255,255,0.85)" },
   gradient: { flex: 1 },
-
-  questionBackground: {
-    ...StyleSheet.absoluteFillObject,
-    justifyContent: "center",
-    alignItems: "center",
+  question: { ...StyleSheet.absoluteFill, justifyContent: "center", alignItems: "center" },
+  questionMark: { fontWeight: "900", color: "rgba(255,255,255,0.35)", marginTop: -12 },
+  wordBox: { flex: 1, justifyContent: "center", alignItems: "center", paddingHorizontal: 10 },
+  word: {
+    fontWeight: "900", textAlign: "center", color: "#fff",
+    textShadowColor: "rgba(0,0,0,0.16)", textShadowOffset: { width: 0, height: 2 }, textShadowRadius: 4,
   },
-
-  backgroundQuestionMark: {
-    fontWeight: "900",
-    color: "rgba(255,255,255,0.35)",
-    marginTop: -12
-  },
-
-  wordContainer: {
-    flex: 1,
-    justifyContent: "center",
-    alignItems: "center",
-    paddingHorizontal: 10,
-  },
-
-  wordText: {
-    fontWeight: "900",
-    textAlign: "center",
-    color: "#ffffff",
-    textShadowColor: "rgba(0, 0, 0, 0.16)",
-    textShadowOffset: { width: 0, height: 2 },
-    textShadowRadius: 4,
-  },
-
-  badgeWrapper: {
-    position: "absolute",
-    top: "50%",
-    left: "50%",
-    zIndex: 10,
-  },
-
-  badgeOuterRing: {
-    justifyContent: "center",
-    alignItems: "center",
-  },
-
-  badgeCore: {
-    justifyContent: "center",
-    alignItems: "center",
-    borderWidth: 6,
-    borderColor: "#ffffff56",
-  },
-
-  shine: {
-    position: "absolute",
-    top: -20,
-    left: -20,
-    backgroundColor: "rgba(255,255,255,0.35)",
-  },
-  shineB: {
-    position: "absolute",
-    bottom: -18,
-    right: -18,
-    backgroundColor: "rgba(255,255,255,0.25)",
-  },
+  shine: { position: "absolute", top: -20, left: -20, backgroundColor: "rgba(255,255,255,0.35)" },
+  shineB: { position: "absolute", bottom: -18, right: -18, backgroundColor: "rgba(255,255,255,0.25)" },
 });

@@ -1,0 +1,154 @@
+import { loadAdsSdk } from "./adsNative";
+import { isTestMode } from "./runtime";
+
+type AdsSdk = NonNullable<ReturnType<typeof loadAdsSdk>>;
+type Kind = "rewarded" | "interstitial";
+
+const UNIT_IDS: Record<Kind, string> = {
+  rewarded: "ca-app-pub-4432010611800941/7009959268",
+  interstitial: "ca-app-pub-4432010611800941/8763755918",
+};
+
+/** El intersticial solo sale entre niveles: tras 2 niveles y 2 minutos sin anuncios. */
+const MIN_LEVELS = 2;
+const MIN_GAP_MS = 2 * 60 * 1000;
+const LOAD_TIMEOUT_MS = 15_000;
+
+let sdk: AdsSdk | null = null;
+let ready = false;
+let starting: Promise<boolean> | null = null;
+let levelsSinceAd = 0;
+let lastAdAt = Date.now();
+
+const prepareSdk = async (onPrivacyOptions: (required: boolean) => void) => {
+  if (isTestMode) return false;
+  try {
+    sdk = loadAdsSdk() as AdsSdk;
+    const { AdsConsent, AdsConsentPrivacyOptionsRequirementStatus, MaxAdContentRating, default: mobileAds } = sdk;
+
+    // El consentimiento (Europa, Reino Unido…) va antes que cualquier anuncio.
+    await AdsConsent.gatherConsent().catch(() => null);
+    const consent = await AdsConsent.getConsentInfo();
+    onPrivacyOptions(
+      consent.privacyOptionsRequirementStatus === AdsConsentPrivacyOptionsRequirementStatus.REQUIRED
+    );
+    if (!consent.canRequestAds) return false;
+
+    await mobileAds().setRequestConfiguration({ maxAdContentRating: MaxAdContentRating.PG });
+    await mobileAds().initialize();
+    return true;
+  } catch (error) {
+    console.warn("Anuncios no disponibles:", error);
+    return false;
+  }
+};
+
+export const startAds = (onPrivacyOptions: (required: boolean) => void = () => {}): Promise<boolean> => {
+  starting ??= prepareSdk(onPrivacyOptions).then((ok) => {
+    ready = ok;
+    if (ok) interstitial.load().catch(() => {});
+    else starting = null; // Sin red no hay consentimiento: se reintenta al pedir un anuncio.
+    return ok;
+  });
+  return starting;
+};
+
+export const showPrivacyOptions = async () => {
+  await sdk?.AdsConsent.showPrivacyOptionsForm().catch(() => null);
+};
+
+/** Un anuncio de pantalla completa: se carga antes, se muestra una vez y se repone. */
+const createSlot = (kind: Kind) => {
+  let show: (() => Promise<boolean>) | null = null;
+  let loading: Promise<void> | null = null;
+
+  const request = () =>
+    new Promise<void>((resolve, reject) => {
+      if (!sdk || !ready) return reject(new Error("SDK sin iniciar"));
+      const { AdEventType, InterstitialAd, RewardedAd, RewardedAdEventType, TestIds } = sdk;
+      const options = { requestNonPersonalizedAdsOnly: true };
+      const test = kind === "rewarded" ? TestIds.REWARDED : TestIds.INTERSTITIAL;
+      // En desarrollo siempre anuncios de prueba: los reales pueden costar la cuenta.
+      const unitId = __DEV__ ? test : UNIT_IDS[kind];
+      const isRewarded = kind === "rewarded";
+      const ad = isRewarded
+        ? RewardedAd.createForAdRequest(unitId, options)
+        : InterstitialAd.createForAdRequest(unitId, options);
+
+      let earned = false;
+      let finish: ((earned: boolean) => void) | null = null;
+      const timeout = setTimeout(() => {
+        ad.removeAllListeners();
+        reject(new Error("Tiempo agotado"));
+      }, LOAD_TIMEOUT_MS);
+
+      const end = () => {
+        show = null;
+        ad.removeAllListeners();
+        finish?.(earned);
+      };
+
+      const on = ad.addAdEventListener.bind(ad) as (type: string, listener: () => void) => () => void;
+      on(isRewarded ? RewardedAdEventType.LOADED : AdEventType.LOADED, () => {
+        clearTimeout(timeout);
+        show = () =>
+          new Promise<boolean>((done) => {
+            finish = done;
+            lastAdAt = Date.now();
+            levelsSinceAd = 0;
+            ad.show().catch(end);
+          });
+        resolve();
+      });
+      if (isRewarded) on(RewardedAdEventType.EARNED_REWARD, () => (earned = true));
+      on(AdEventType.CLOSED, () => {
+        lastAdAt = Date.now();
+        end();
+      });
+      on(AdEventType.ERROR, () => {
+        clearTimeout(timeout);
+        end();
+        reject(new Error("Sin anuncio"));
+      });
+      ad.load();
+    });
+
+  const load = async () => {
+    if (show) return;
+    loading ??= request().finally(() => (loading = null));
+    return loading;
+  };
+
+  return { load, isReady: () => show !== null, present: () => show?.() ?? Promise.resolve(false) };
+};
+
+const rewarded = createSlot("rewarded");
+const interstitial = createSlot("interstitial");
+
+/** Deja listo el anuncio al abrir la ventana de energía, para no esperar al tocar. */
+export const preloadRewarded = async () => {
+  if (isTestMode) return;
+  if (await startAds()) await rewarded.load().catch(() => {});
+};
+
+export type RewardResult = "earned" | "closed" | "failed";
+
+/** Muestra el anuncio con premio. La espera máxima es solo para cargarlo, no para verlo. */
+export const showRewarded = async (): Promise<RewardResult> => {
+  if (isTestMode) return "earned";
+  try {
+    if (!(await startAds())) return "failed";
+    await rewarded.load();
+    return (await rewarded.present()) ? "earned" : "closed";
+  } catch {
+    return "failed";
+  }
+};
+
+/** Se llama al pasar de nivel. Nunca hace esperar: si no hay anuncio listo, sigue. */
+export const maybeShowInterstitial = async (isVip: boolean) => {
+  levelsSinceAd += 1;
+  if (isVip || !ready || levelsSinceAd < MIN_LEVELS || Date.now() - lastAdAt < MIN_GAP_MS) return;
+  if (interstitial.isReady()) await interstitial.present();
+  interstitial.load().catch(() => {});
+};
