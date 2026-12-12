@@ -34,7 +34,7 @@ def main():
     icon("fondo").convert("RGB").save(OUT / "adaptive-background.png", optimize=True)
     front.save(OUT / "adaptive-foreground.png", optimize=True)
     icon("mono").save(OUT / "adaptive-monochrome.png", optimize=True)
-    front.crop((140, 140, 884, 884)).resize((540, 540), Image.LANCZOS).save(OUT / "splash.png", optimize=True)
+    front.crop((207, 207, 817, 817)).resize((540, 540), Image.LANCZOS).save(OUT / "splash.png", optimize=True)
 
 
 if __name__ == "__main__":

@@ -56,6 +56,6 @@ const arte = document.getElementById("arte");
 if (capa === "mono") document.body.className = "mono";
 if (capa === "frente" || capa === "mono") document.getElementById("fondo").remove();
 if (capa === "fondo") arte.remove();
-// El icono adaptable recorta los bordes: su frente va más pequeño, dentro de la zona segura.
-else arte.style.transform = capa === "completo" ? "scale(1.12)" : "scale(0.78)";
+// El icono adaptable recorta los bordes: su frente cabe entero en el círculo seguro (66 de 108 dp).
+else arte.style.transform = capa === "completo" ? "scale(1.12)" : "scale(0.64)";
 </script>

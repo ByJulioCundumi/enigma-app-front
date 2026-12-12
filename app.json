@@ -10,7 +10,7 @@
     "backgroundColor": "#0c1f48",
     "android": {
       "package": "com.enigma.guesstheword",
-      "versionCode": 18,
+      "versionCode": 19,
       "predictiveBackGestureEnabled": false,
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-foreground.png",
@@ -34,6 +34,7 @@
     "plugins": [
       "./plugins/withGameCategory",
       "./plugins/withEdgeToEdgeFix",
+      "./plugins/withR8Rules",
       "expo-router",
       "expo-iap",
       "expo-asset",
