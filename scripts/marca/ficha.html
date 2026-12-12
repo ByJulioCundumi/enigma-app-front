@@ -10,7 +10,7 @@ body{overflow:hidden;color:#fff;font-family:"Segoe UI Black","Segoe UI",sans-ser
 .pista{position:absolute;border-radius:26%;border:solid #ffffffe0;display:grid;place-items:center;overflow:hidden;
   box-shadow:0 14px 0 #0003,0 26px 40px #04103088}
 .pista::before{content:"";position:absolute;left:-18%;top:-18%;width:52%;height:52%;border-radius:50%;background:#ffffff59}
-.pista b{font-family:"Arial Rounded MT Bold",sans-serif;font-weight:400;color:#ffffff6b;line-height:1}
+.pista svg{width:66%;opacity:.5;fill:none;stroke:#fff;stroke-linecap:round}
 .azul{background:linear-gradient(#84d4ff,#2bb4ff)}.amarilla{background:linear-gradient(#ffef9a,#ffcc2f)}
 .morada{background:linear-gradient(#dcb8ff,#a979ff)}.verde{background:linear-gradient(#9dffc0,#47de80)}
 h1{position:absolute;left:50px;right:50px;top:64px;height:250px;display:grid;place-content:center;text-align:center;
@@ -44,8 +44,10 @@ const GRAFICO = {
   es: { lema: "4 pistas. 1 palabra.<br><em>¿Puedes adivinarla?</em>", lista: ["Entrena tu mente", "1500 niveles", "10 idiomas", "Pistas y tiempo extra"] },
   en: { lema: "4 clues. 1 word.<br><em>Can you guess it?</em>", lista: ["Train your brain", "1,500 levels", "10 languages", "Hints and extra time"] },
 }[idioma];
+// La misma lupa que llevan las pistas en el juego (components/LevelCard.tsx).
+const LUPA = `<svg viewBox="0 0 100 100"><circle cx="42" cy="42" r="30" fill="#fff" fill-opacity=".35" stroke-width="9"/><path d="M25 41A17 17 0 0 1 41 25" stroke-width="5"/><path d="M68 68L88 88" stroke-width="14"/></svg>`;
 const pista = (x, y, s, color, giro) =>
-  `<div class="pista ${color}" style="left:${x - s / 2}px;top:${y - s / 2}px;width:${s}px;height:${s}px;border-width:${s * .045}px;transform:rotate(${giro}deg)"><b style="font-size:${s * .78}px">?</b></div>`;
+  `<div class="pista ${color}" style="left:${x - s / 2}px;top:${y - s / 2}px;width:${s}px;height:${s}px;border-width:${s * .045}px;transform:rotate(${giro}deg)">${LUPA}</div>`;
 
 if (q.get("tipo") === "captura") {
   const par = n % 2, x = (v) => (par ? 1080 - v : v), g = par ? -1 : 1;

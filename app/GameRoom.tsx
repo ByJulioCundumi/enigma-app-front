@@ -13,6 +13,7 @@ import WordInputBox, { type ValidationState } from "@/components/WordInputBox";
 import { ENERGY_COST } from "@/data/energy";
 import { buildKeyboard, getFillers, getLevel, isGameCompleted, KEYBOARD_ROWS, levelTime } from "@/data/levels";
 import { useAppActive } from "@/hooks/useAppActive";
+import { useArea } from "@/hooks/useArea";
 import { useLevelTimer } from "@/hooks/useLevelTimer";
 import { maybeShowInterstitial } from "@/services/ads";
 import { playEffect, setMusicTrack } from "@/services/sound";
@@ -297,7 +298,7 @@ export default function GameRoom() {
   /* ---------- Medidas ---------- */
 
   const short = height < 700;
-  const [cardArea, setCardArea] = useState({ width: 0, height: 0 });
+  const { ref: cardAreaRef, area: cardArea, onLayout } = useArea();
   const card = cardSize(Math.min(width - 28, 500), cardArea.height);
   /** Ancho útil dentro de los paneles. */
   const inner = Math.min(width - 28, 520) - 2 * PANEL_PADDING;
@@ -328,7 +329,7 @@ export default function GameRoom() {
     >
       <TopBar onBack={goHome} />
       <View style={[styles.body, { gap: short ? 10 : 14, paddingTop: short ? 8 : 14 }]}>
-        <View style={styles.cardArea} onLayout={(e) => setCardArea(e.nativeEvent.layout)}>
+        <View ref={cardAreaRef} style={styles.cardArea} onLayout={onLayout}>
           {cardArea.height > 0 && (
             <LevelCard number={level.number} clues={level.clues} showBadge={false} width={card.width} height={card.height} />
           )}

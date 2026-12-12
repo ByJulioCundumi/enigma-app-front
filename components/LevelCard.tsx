@@ -4,6 +4,7 @@ import { Animated, Easing, StyleSheet, Text, View } from "react-native";
 import Reanimated, {
   cancelAnimation, Easing as REasing, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
 } from "react-native-reanimated";
+import Svg, { Circle, Path } from "react-native-svg";
 
 import { useText } from "@/i18n/useText";
 import Icon from "./Icon";
@@ -108,8 +109,8 @@ export default memo(function LevelCard({ number, clues, completed, showBadge = t
               <LinearGradient style={styles.gradient} colors={CLUE_COLORS[index]}>
                 <View style={[styles.shine, { width: 50 * scale, height: 50 * scale, borderRadius: 25 * scale }]} />
                 <View style={[styles.shineB, { width: 50 * scale, height: 50 * scale, borderRadius: 25 * scale }]} />
-                <View style={styles.question}>
-                  <FloatingMark size={85 * scale} duration={1200 + index * 120} />
+                <View style={styles.mark}>
+                  <FloatingLens size={72 * scale} duration={1200 + index * 120} />
                 </View>
                 <View style={styles.wordBox}>
                   <Text
@@ -144,8 +145,8 @@ export function LevelBadge({ number, compact }: { number: number; compact?: bool
   );
 }
 
-/** "?" de fondo de cada pista: sube y baja sin fin, de ida y vuelta, sin saltos al repetir. */
-function FloatingMark({ size, duration }: { size: number; duration: number }) {
+/** Lupa de fondo de cada pista: sube y baja sin fin, de ida y vuelta, sin saltos al repetir. */
+function FloatingLens({ size, duration }: { size: number; duration: number }) {
   const float = useSharedValue(0);
 
   useEffect(() => {
@@ -157,7 +158,15 @@ function FloatingMark({ size, duration }: { size: number; duration: number }) {
     transform: [{ translateY: -5 + float.get() * 10 }, { scale: 0.95 + float.get() * 0.1 }],
   }));
 
-  return <Reanimated.Text style={[styles.questionMark, { fontSize: size }, style]}>?</Reanimated.Text>;
+  return (
+    <Reanimated.View style={[styles.lens, style]}>
+      <Svg width={size} height={size} viewBox="0 0 100 100">
+        <Circle cx={42} cy={42} r={30} fill="#fff" fillOpacity={0.35} stroke="#fff" strokeWidth={9} />
+        <Path d="M25 41A17 17 0 0 1 41 25" fill="none" stroke="#fff" strokeWidth={5} strokeLinecap="round" />
+        <Path d="M68 68L88 88" stroke="#fff" strokeWidth={14} strokeLinecap="round" />
+      </Svg>
+    </Reanimated.View>
+  );
 }
 
 /** Medallón dorado con "?" en el centro de las pistas, como el del ícono: flota y brilla suavemente. */
@@ -218,8 +227,8 @@ const styles = StyleSheet.create({
   congratsText: { fontSize: 14, color: "#fff", textAlign: "center" },
   clue: { position: "absolute", overflow: "hidden", borderWidth: 2, borderColor: "rgba(255,255,255,0.85)" },
   gradient: { flex: 1 },
-  question: { ...StyleSheet.absoluteFill, justifyContent: "center", alignItems: "center" },
-  questionMark: { fontWeight: "900", color: "rgba(255,255,255,0.35)", marginTop: -12 },
+  mark: { ...StyleSheet.absoluteFill, justifyContent: "center", alignItems: "center" },
+  lens: { opacity: 0.4 },
   wordBox: { flex: 1, justifyContent: "center", alignItems: "center", paddingHorizontal: 10 },
   word: {
     fontWeight: "900", textAlign: "center", color: "#fff",

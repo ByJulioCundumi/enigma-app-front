@@ -1,5 +1,5 @@
 import { useRouter } from "expo-router";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import { Image, StyleSheet, Text, useWindowDimensions, View } from "react-native";
 import Animated, {
   cancelAnimation, Easing, interpolate, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
@@ -11,6 +11,7 @@ import PlayButton from "@/components/PlayButton";
 import TopBar from "@/components/TopBar";
 import { ENERGY_COST } from "@/data/energy";
 import { getLevel, isGameCompleted } from "@/data/levels";
+import { useArea } from "@/hooks/useArea";
 import { useText } from "@/i18n/useText";
 import { playEffect, setMusicTrack } from "@/services/sound";
 import { spendEnergy } from "@/store/actions";
@@ -30,7 +31,7 @@ export default function Home() {
   const completed = isGameCompleted(language, progress);
   const level = getLevel(language, progress);
   const leaving = useRef(false);
-  const [area, setArea] = useState({ width: 0, height: 0 });
+  const { ref: areaRef, area, onLayout } = useArea();
 
   const short = height < 680;
   // Como en WordAlign: deja aire a los lados y cede sitio a las pistas en pantallas bajas.
@@ -56,7 +57,7 @@ export default function Home() {
       <TopBar compact={short} />
       <View style={styles.body}>
         <Logo width={logoWidth} />
-        <View style={styles.cardArea} onLayout={(e) => setArea(e.nativeEvent.layout)}>
+        <View ref={areaRef} style={styles.cardArea} onLayout={onLayout}>
           {area.height > 0 && (
             <LevelCard number={level.number} clues={level.clues} completed={completed} width={card.width} height={card.height} />
           )}
