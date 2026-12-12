@@ -5,7 +5,8 @@ import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-const OUT = process.argv[2], APP = "http://localhost:8081/";
+// Con "web" como segundo argumento: teléfono de 360x800 (9:20), el formato de las capturas de jctoolsdev.com.
+const OUT = process.argv[2], WEB = process.argv[3] === "web", APP = "http://localhost:8081/";
 const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
 // Nivel 31: GATO / CAT. En la partida se ven las dos primeras letras escritas; luego se completa para el nivel superado.
 const LEVEL = 30;
@@ -56,7 +57,9 @@ try {
   };
 
   await send("Page.enable");
-  await send("Emulation.setDeviceMetricsOverride", { width: 405, height: 720, deviceScaleFactor: 1080 / 405, mobile: true });
+  await send("Emulation.setDeviceMetricsOverride", WEB
+    ? { width: 360, height: 800, deviceScaleFactor: 2, mobile: true }
+    : { width: 405, height: 720, deviceScaleFactor: 1080 / 405, mobile: true });
   const type = async (letters) => {
     for (const letter of letters) {
       await press(letter);
@@ -66,14 +69,16 @@ try {
   for (const [language, { play, word, vip, language: languageLabel }] of Object.entries(SHOTS)) {
     await open(language);
     await shot(`${language}-1-inicio`);
-    await press(vip);
-    await wait(1200);
-    await shot(`${language}-4-plus`);
-    await open(language);
-    await press(languageLabel);
-    await wait(1200);
-    await shot(`${language}-5-idiomas`);
-    await open(language);
+    if (!WEB) {
+      await press(vip);
+      await wait(1200);
+      await shot(`${language}-4-plus`);
+      await open(language);
+      await press(languageLabel);
+      await wait(1200);
+      await shot(`${language}-5-idiomas`);
+      await open(language);
+    }
     await press(play);
     await wait(2500);
     await type(word.slice(0, 2));

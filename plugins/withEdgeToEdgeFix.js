@@ -14,51 +14,49 @@ const { withAppBuildGradle, withDangerousMod } = require("expo/config-plugins");
  */
 const HELPER = "CutoutCompat";
 
-const gradleScript = (helperClass) => `// Generado por plugins/withEdgeToEdgeFix.js: ver la explicación allí.
-import com.android.build.api.instrumentation.AsmClassVisitorFactory
-import com.android.build.api.instrumentation.ClassContext
-import com.android.build.api.instrumentation.ClassData
-import com.android.build.api.instrumentation.InstrumentationParameters
-import com.android.build.api.instrumentation.InstrumentationScope
-import org.objectweb.asm.ClassVisitor
-import org.objectweb.asm.MethodVisitor
-import org.objectweb.asm.Opcodes
+const MARKER = "// edge-to-edge-fix";
 
-abstract class EdgeToEdgeFix implements AsmClassVisitorFactory<InstrumentationParameters.None> {
+/**
+ * Va dentro de app/build.gradle (no en un script aparte con "apply from": ese no ve las clases del plugin de Android).
+ * Por eso no hay imports: todos los nombres van completos.
+ */
+const gradleCode = (helperClass) => `
+${MARKER}: generado por plugins/withEdgeToEdgeFix.js, ver la explicación allí.
+abstract class EdgeToEdgeFix implements com.android.build.api.instrumentation.AsmClassVisitorFactory<com.android.build.api.instrumentation.InstrumentationParameters.None> {
   static final List<String> SKIP = [
     "com.google.android.gms.", "com.google.android.ump.", "com.android.billingclient.", "com.google.ads.",
     "${helperClass.replace(/\//g, ".")}",
   ]
 
   @Override
-  ClassVisitor createClassVisitor(ClassContext classContext, ClassVisitor next) {
+  org.objectweb.asm.ClassVisitor createClassVisitor(com.android.build.api.instrumentation.ClassContext classContext, org.objectweb.asm.ClassVisitor next) {
     return new EdgeToEdgeClassVisitor(next)
   }
 
   @Override
-  boolean isInstrumentable(ClassData classData) {
+  boolean isInstrumentable(com.android.build.api.instrumentation.ClassData classData) {
     return !SKIP.any { classData.className.startsWith(it) }
   }
 }
 
-class EdgeToEdgeClassVisitor extends ClassVisitor {
-  EdgeToEdgeClassVisitor(ClassVisitor next) { super(Opcodes.ASM9, next) }
+class EdgeToEdgeClassVisitor extends org.objectweb.asm.ClassVisitor {
+  EdgeToEdgeClassVisitor(org.objectweb.asm.ClassVisitor next) { super(org.objectweb.asm.Opcodes.ASM9, next) }
 
   @Override
-  MethodVisitor visitMethod(int access, String name, String descriptor, String signature, String[] exceptions) {
+  org.objectweb.asm.MethodVisitor visitMethod(int access, String name, String descriptor, String signature, String[] exceptions) {
     return new EdgeToEdgeMethodVisitor(super.visitMethod(access, name, descriptor, signature, exceptions))
   }
 }
 
-class EdgeToEdgeMethodVisitor extends MethodVisitor {
-  EdgeToEdgeMethodVisitor(MethodVisitor next) { super(Opcodes.ASM9, next) }
+class EdgeToEdgeMethodVisitor extends org.objectweb.asm.MethodVisitor {
+  EdgeToEdgeMethodVisitor(org.objectweb.asm.MethodVisitor next) { super(org.objectweb.asm.Opcodes.ASM9, next) }
 
   @Override
   void visitMethodInsn(int opcode, String owner, String name, String descriptor, boolean isInterface) {
-    if (opcode == Opcodes.INVOKEVIRTUAL && owner == "android/view/Window" && descriptor == "(I)V"
+    if (opcode == org.objectweb.asm.Opcodes.INVOKEVIRTUAL && owner == "android/view/Window" && descriptor == "(I)V"
         && (name == "setStatusBarColor" || name == "setNavigationBarColor")) {
       // Saca de la pila la ventana y el color: la llamada desaparece sin cambiar nada más.
-      super.visitInsn(Opcodes.POP2)
+      super.visitInsn(org.objectweb.asm.Opcodes.POP2)
       return
     }
     super.visitMethodInsn(opcode, owner, name, descriptor, isInterface)
@@ -66,8 +64,8 @@ class EdgeToEdgeMethodVisitor extends MethodVisitor {
 
   @Override
   void visitFieldInsn(int opcode, String owner, String name, String descriptor) {
-    if (opcode == Opcodes.PUTFIELD && owner == "android/view/WindowManager\\$LayoutParams" && name == "layoutInDisplayCutoutMode") {
-      super.visitMethodInsn(Opcodes.INVOKESTATIC, "${helperClass}", "set", "(Landroid/view/WindowManager\\$LayoutParams;I)V", false)
+    if (opcode == org.objectweb.asm.Opcodes.PUTFIELD && owner == "android/view/WindowManager\\$LayoutParams" && name == "layoutInDisplayCutoutMode") {
+      super.visitMethodInsn(org.objectweb.asm.Opcodes.INVOKESTATIC, "${helperClass}", "set", "(Landroid/view/WindowManager\\$LayoutParams;I)V", false)
       return
     }
     super.visitFieldInsn(opcode, owner, name, descriptor)
@@ -76,7 +74,7 @@ class EdgeToEdgeMethodVisitor extends MethodVisitor {
 
 androidComponents {
   onVariants(selector().all(), { variant ->
-    variant.instrumentation.transformClassesWith(EdgeToEdgeFix, InstrumentationScope.ALL) {}
+    variant.instrumentation.transformClassesWith(EdgeToEdgeFix, com.android.build.api.instrumentation.InstrumentationScope.ALL) {}
   })
 }
 `;
@@ -106,7 +104,6 @@ module.exports = (config) => {
     "android",
     (mod) => {
       const app = path.join(mod.modRequest.platformProjectRoot, "app");
-      fs.writeFileSync(path.join(app, "edge-to-edge.gradle"), gradleScript(helperClass));
       const dir = path.join(app, "src/main/java", ...pkg.split("."));
       fs.mkdirSync(dir, { recursive: true });
       fs.writeFileSync(path.join(dir, `${HELPER}.java`), helperJava(pkg));
@@ -115,9 +112,7 @@ module.exports = (config) => {
   ]);
 
   return withAppBuildGradle(config, (mod) => {
-    if (!mod.modResults.contents.includes("edge-to-edge.gradle")) {
-      mod.modResults.contents += '\napply from: "edge-to-edge.gradle"\n';
-    }
+    if (!mod.modResults.contents.includes(MARKER)) mod.modResults.contents += gradleCode(helperClass);
     return mod;
   });
 };
