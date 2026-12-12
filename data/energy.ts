@@ -4,7 +4,7 @@ export const ENERGY_COST = 2;
 /** Espera al quedarse sin energía. */
 export const COOLDOWN_MS = 10 * 60 * 1000;
 /** Energía por ver un anuncio (opcional). */
-export const AD_REWARD = 20;
+export const AD_REWARD = 10;
 
 export interface EnergyState {
   energy: number;
