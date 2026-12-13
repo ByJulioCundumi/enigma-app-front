@@ -18,7 +18,7 @@ export const levelReward = (isVip: boolean) => LEVEL_REWARD * (isVip ? VIP_LEVEL
 /** Energía por ver un anuncio (opcional). */
 export const AD_REWARD = 10;
 /** Regalo de energía de Plus: como no ven anuncios con premio, cada cierto tiempo pueden reclamar esta energía a mano. */
-export const GIFT_REWARD = 10;
+export const GIFT_REWARD = 30;
 export const GIFT_INTERVAL_MS = 30 * 60 * 1000;
 /** Regalo único para quien compró el VIP cuando incluía energía ilimitada. */
 export const LEGACY_VIP_GIFT = 500;

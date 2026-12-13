@@ -101,7 +101,7 @@ function EnergyModal({ onClose }: ModalProps) {
     <Popup
       icon="bolt"
       title={t("getEnergy")}
-      subtitle={isVip ? t("giftPitch", { m: GIFT_INTERVAL_MS / 60000 }) : t("adPitch")}
+      subtitle={isVip ? t("giftPitch", { m: GIFT_INTERVAL_MS / 60000, r: GIFT_REWARD }) : t("adPitch")}
       closable={!busy && !storeBusy}
       onClose={onClose}
     >
@@ -258,12 +258,12 @@ export function PlusOffer({ disabled, onPress }: { disabled?: boolean; onPress: 
   );
 }
 
-/** Lo que da el VIP: ningún anuncio, la energía de vuelta en 10 segundos, x5 por nivel y un regalo de energía cada 30 minutos. */
-const BENEFITS: { icon: IconName; text: TextKey }[] = [
-  { icon: "ban", text: "noAds" },
-  { icon: "timer", text: "fastRefill" },
-  { icon: "bolt", text: "levelBoost" },
-  { icon: "star", text: "giftPerk" },
+/** Lo que da el VIP: ningún anuncio, la espera de 10 segundos al quedarse sin energía, x5 por nivel y un regalo cada 30 minutos. */
+const BENEFITS: { icon: IconName; title: TextKey; detail: TextKey }[] = [
+  { icon: "ban", title: "noAds", detail: "noAdsDesc" },
+  { icon: "timer", title: "refillTitle", detail: "refillDesc" },
+  { icon: "bolt", title: "boostTitle", detail: "boostDesc" },
+  { icon: "star", title: "giftTitle", detail: "giftDesc" },
 ];
 
 function VipModal({ onClose }: ModalProps) {
@@ -271,6 +271,7 @@ function VipModal({ onClose }: ModalProps) {
   const dispatch = useAppDispatch();
   const isVip = useAppSelector((s) => s.vip.isVip);
   const { vipPrice, storeMessage, storeBusy } = useAppSelector((s) => s.ui);
+  const giftSeconds = useGiftCountdown();
 
   return (
     <Popup
@@ -280,21 +281,44 @@ function VipModal({ onClose }: ModalProps) {
       closable={!storeBusy}
       onClose={onClose}
     >
-      <View style={styles.group}>
-        {BENEFITS.map(({ icon, text }, i) => (
-          <View key={text} style={[styles.line, i > 0 && styles.divider]}>
-            <IconTile icon={icon} />
-            <Txt style={styles.lineText} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8}>
-              {t(text)}
-            </Txt>
-            <Icon name="check" size={20} color={isVip ? colors.green : "#ffffff40"} />
+      {isVip && (
+        <View style={styles.plusOn}>
+          <Icon name="check" size={16} color={colors.navy} />
+          <Txt style={styles.plusOnText}>{t("plusOn")}</Txt>
+        </View>
+      )}
+      <View style={styles.perks}>
+        {BENEFITS.map(({ icon, title, detail }) => (
+          <View key={title} style={styles.perk} accessible accessibilityLabel={`${t(title)}. ${t(detail)}`}>
+            <Tile size={44} look="gold">
+              <Icon name={icon} size={22} color={colors.navy} />
+            </Tile>
+            <View style={styles.perkTexts}>
+              <Txt style={styles.perkTitle} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8}>
+                {t(title)}
+              </Txt>
+              <Txt style={styles.perkDetail} numberOfLines={2}>
+                {t(detail)}
+              </Txt>
+            </View>
           </View>
         ))}
       </View>
       {storeMessage && <Message text={t(storeMessage.key)} ok={storeMessage.ok} />}
-      {!isVip && (
+      {isVip ? (
+        <Button
+          big
+          label={giftSeconds > 0 ? t("nextGift", { t: formatTime(giftSeconds) }) : t("claimGift")}
+          icon="star"
+          disabled={giftSeconds > 0}
+          onPress={() => {
+            playEffect("win");
+            dispatch(claimEnergyGift());
+          }}
+        />
+      ) : (
         <View>
-          <Button label={t("buy", { p: vipPrice ?? DEFAULT_PRICE })} busy={storeBusy} onPress={() => dispatch(buyVip())} />
+          <Button big label={t("buy", { p: vipPrice ?? DEFAULT_PRICE })} icon="crown" busy={storeBusy} onPress={() => dispatch(buyVip())} />
           <Txt style={styles.oneTime}>{t("oneTime")}</Txt>
           <TextButton label={t("restore")} disabled={storeBusy} onPress={() => dispatch(restoreVip())} />
         </View>
@@ -481,6 +505,19 @@ function Message({ text, ok }: { text: string; ok: boolean }) {
 }
 
 const styles = StyleSheet.create({
+  perks: { gap: 8 },
+  perk: {
+    flexDirection: "row", alignItems: "center", gap: 12, padding: 10, paddingRight: 12, borderRadius: 18,
+    backgroundColor: colors.well, borderWidth: 1, borderColor: colors.line,
+  },
+  perkTexts: { flex: 1, gap: 2 },
+  perkTitle: { color: colors.text, fontSize: 16, fontWeight: "900" },
+  perkDetail: { color: colors.muted, fontSize: 13, lineHeight: 17, fontWeight: "700" },
+  plusOn: {
+    alignSelf: "center", flexDirection: "row", alignItems: "center", gap: 6, paddingHorizontal: 14, paddingVertical: 6,
+    borderRadius: 16, backgroundColor: colors.green, marginTop: -2,
+  },
+  plusOnText: { color: colors.navy, fontSize: 14, fontWeight: "900", textTransform: "uppercase", letterSpacing: 0.5 },
   group: { borderRadius: 20, backgroundColor: colors.well, paddingHorizontal: 14 },
   line: { minHeight: 56, flexDirection: "row", alignItems: "center", gap: 12, paddingVertical: 8 },
   divider: { borderTopWidth: 1, borderTopColor: colors.line },

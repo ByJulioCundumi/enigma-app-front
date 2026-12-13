@@ -25,9 +25,9 @@ const LOGO_RATIO = 300 / 1000;
 
 const PERKS: { icon: IconName; text: TextKey }[] = [
   { icon: "ban", text: "noAds" },
-  { icon: "timer", text: "fastRefill" },
-  { icon: "bolt", text: "levelBoost" },
-  { icon: "star", text: "giftPerk" },
+  { icon: "timer", text: "refillTitle" },
+  { icon: "bolt", text: "boostTitle" },
+  { icon: "star", text: "giftTitle" },
 ];
 
 /**
