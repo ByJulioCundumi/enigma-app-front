@@ -17,6 +17,9 @@ export const VIP_LEVEL_MULTIPLIER = 5;
 export const levelReward = (isVip: boolean) => LEVEL_REWARD * (isVip ? VIP_LEVEL_MULTIPLIER : 1);
 /** Energía por ver un anuncio (opcional). */
 export const AD_REWARD = 10;
+/** Regalo de energía de Plus: como no ven anuncios con premio, cada cierto tiempo pueden reclamar esta energía a mano. */
+export const GIFT_REWARD = 10;
+export const GIFT_INTERVAL_MS = 30 * 60 * 1000;
 /** Regalo único para quien compró el VIP cuando incluía energía ilimitada. */
 export const LEGACY_VIP_GIFT = 500;
 /** Cuántas compras acreditadas se recuerdan para no sumar dos veces la misma. */
@@ -40,6 +43,8 @@ export interface EnergyState {
   fastRefill?: boolean;
   /** Compras de energía ya sumadas (id de la compra de Google Play). */
   credited?: string[];
+  /** Momento (ms) desde el que se puede reclamar el regalo de Plus; null o ya pasado: listo. */
+  giftReadyAt?: number | null;
 }
 
 /**
@@ -66,4 +71,13 @@ export const creditPurchase = (state: EnergyState, purchaseId: string, amount: n
     { ...state, energy: state.energy + amount, credited: [...credited, purchaseId].slice(-CREDITED_LIMIT) },
     now
   );
+};
+
+/** Cuándo estará listo el regalo. Si atrasan el reloj del teléfono, la espera nunca pasa del intervalo. */
+export const giftTime = (state: EnergyState, now: number) => Math.min(state.giftReadyAt ?? 0, now + GIFT_INTERVAL_MS);
+
+/** Reclama el regalo de Plus si ya está listo; si no, no cambia nada. */
+export const claimGift = (state: EnergyState, now: number): EnergyState => {
+  if (giftTime(state, now) > now) return state;
+  return settleEnergy({ ...state, energy: state.energy + GIFT_REWARD, giftReadyAt: now + GIFT_INTERVAL_MS }, now);
 };

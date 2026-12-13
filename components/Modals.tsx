@@ -6,10 +6,11 @@ import Animated, {
   cancelAnimation, Easing, interpolate, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
 } from "react-native-reanimated";
 
-import { AD_REWARD, ENERGY_PACKS, MAX_ENERGY, type EnergyPack } from "@/data/energy";
+import { AD_REWARD, ENERGY_PACKS, GIFT_INTERVAL_MS, GIFT_REWARD, MAX_ENERGY, type EnergyPack } from "@/data/energy";
 import { LANGUAGES, type LanguageCode } from "@/data/languages";
 import { getLevel } from "@/data/levels";
 import { useCountdown } from "@/hooks/useCountdown";
+import { useGiftCountdown } from "@/hooks/useGiftCountdown";
 import { useShareImage } from "@/hooks/useShareImage";
 import type { TextKey } from "@/i18n/texts";
 import { useText } from "@/i18n/useText";
@@ -19,7 +20,7 @@ import { connectCloud, restoreCloudNow, saveCloudNow } from "@/services/cloud";
 import { shareWithLink } from "@/services/share";
 import { buyPack, buyVip, DEFAULT_PRICE, restoreVip } from "@/services/vip";
 import { playRewarded } from "@/store/actions";
-import { addEnergy, closeModal, finishTutorial, openModal, setLanguage, toggleMusic } from "@/store/slices";
+import { addEnergy, claimEnergyGift, closeModal, finishTutorial, openModal, setLanguage, toggleMusic } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 import Button, { TextButton } from "./Button";
 import CloudStatus from "./CloudStatus";
@@ -69,13 +70,21 @@ function EnergyModal({ onClose }: ModalProps) {
   const isVip = useAppSelector((s) => s.vip.isVip);
   const { packPrices, storeMessage, storeBusy } = useAppSelector((s) => s.ui);
   const seconds = useCountdown(cooldownEndsAt);
+  const giftSeconds = useGiftCountdown();
+  // Plus no ve anuncios: en su lugar, un regalo de energía que se reclama a mano cada cierto tiempo.
+  const reward = isVip ? GIFT_REWARD : AD_REWARD;
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<TextKey | null>(null);
   const waiting = cooldownEndsAt !== null;
 
   useEffect(() => {
-    preloadRewarded();
-  }, []);
+    if (!isVip) preloadRewarded();
+  }, [isVip]);
+
+  const claim = () => {
+    playEffect("win");
+    dispatch(claimEnergyGift());
+  };
 
   const watch = async () => {
     setBusy(true);
@@ -89,19 +98,25 @@ function EnergyModal({ onClose }: ModalProps) {
   };
 
   return (
-    <Popup icon="bolt" title={t("getEnergy")} subtitle={t("adPitch")} closable={!busy && !storeBusy} onClose={onClose}>
+    <Popup
+      icon="bolt"
+      title={t("getEnergy")}
+      subtitle={isVip ? t("giftPitch", { m: GIFT_INTERVAL_MS / 60000 }) : t("adPitch")}
+      closable={!busy && !storeBusy}
+      onClose={onClose}
+    >
       <View style={styles.reward}>
         <Tile size={74} look="gold">
           <Icon name="bolt" size={36} color={colors.navy} />
         </Tile>
         <View style={styles.rewardTexts}>
-          <Txt style={styles.rewardLabel}>{t("reward")}</Txt>
-          <Txt style={styles.rewardBig}>{`+${AD_REWARD}`}</Txt>
-          <View style={styles.fromTo} accessible accessibilityLabel={`${energy} → ${energy + AD_REWARD}`}>
+          <Txt style={styles.rewardLabel}>{t(isVip ? "gift" : "reward")}</Txt>
+          <Txt style={styles.rewardBig}>{`+${reward}`}</Txt>
+          <View style={styles.fromTo} accessible accessibilityLabel={`${energy} → ${energy + reward}`}>
             <Icon name="bolt" size={14} color={colors.gold} />
             <Txt style={styles.fromToText}>{formatNumber(energy)}</Txt>
             <Icon name="next" size={14} color={colors.muted} />
-            <Txt style={[styles.fromToText, styles.fromToGold]}>{formatNumber(energy + AD_REWARD)}</Txt>
+            <Txt style={[styles.fromToText, styles.fromToGold]}>{formatNumber(energy + reward)}</Txt>
           </View>
         </View>
       </View>
@@ -112,7 +127,17 @@ function EnergyModal({ onClose }: ModalProps) {
           <Txt style={styles.countdown}>{formatTime(seconds)}</Txt>
         </View>
       )}
-      <Button big label={t("watchAd")} icon="play" busy={busy} disabled={storeBusy} onPress={watch} />
+      {isVip ? (
+        <Button
+          big
+          label={giftSeconds > 0 ? t("nextGift", { t: formatTime(giftSeconds) }) : t("claimGift")}
+          icon="star"
+          disabled={giftSeconds > 0 || storeBusy}
+          onPress={claim}
+        />
+      ) : (
+        <Button big label={t("watchAd")} icon="play" busy={busy} disabled={storeBusy} onPress={watch} />
+      )}
       {error && <Message text={t(error)} ok={false} />}
       <View style={styles.or}>
         <View style={styles.orLine} />
@@ -233,12 +258,12 @@ export function PlusOffer({ disabled, onPress }: { disabled?: boolean; onPress: 
   );
 }
 
-/** Lo que da el VIP: ningún anuncio, la energía de vuelta en 10 segundos y x5 por nivel, para siempre. */
+/** Lo que da el VIP: ningún anuncio, la energía de vuelta en 10 segundos, x5 por nivel y un regalo de energía cada 30 minutos. */
 const BENEFITS: { icon: IconName; text: TextKey }[] = [
   { icon: "ban", text: "noAds" },
   { icon: "timer", text: "fastRefill" },
   { icon: "bolt", text: "levelBoost" },
-  { icon: "crown", text: "forever" },
+  { icon: "star", text: "giftPerk" },
 ];
 
 function VipModal({ onClose }: ModalProps) {

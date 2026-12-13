@@ -1,7 +1,7 @@
 import { createAction, createSlice, type PayloadAction } from "@reduxjs/toolkit";
 import { getLocales } from "expo-localization";
 
-import { creditPurchase, ENERGY_COST, MAX_ENERGY, settleEnergy, type EnergyState } from "@/data/energy";
+import { claimGift, creditPurchase, ENERGY_COST, MAX_ENERGY, settleEnergy, type EnergyState } from "@/data/energy";
 import { isLanguage, type LanguageCode } from "@/data/languages";
 import { randomSeed } from "@/data/levels";
 import type { TextKey } from "@/i18n/texts";
@@ -31,7 +31,7 @@ type Timed<T> = PayloadAction<T, string, { now: number }>;
 
 const energySlice = createSlice({
   name: "energy",
-  initialState: { energy: MAX_ENERGY, cooldownEndsAt: null, fastRefill: false, credited: [] } as EnergyState,
+  initialState: { energy: MAX_ENERGY, cooldownEndsAt: null, fastRefill: false, credited: [], giftReadyAt: null } as EnergyState,
   reducers: {
     addEnergy: {
       prepare: (amount: number) => withNow(amount),
@@ -49,6 +49,11 @@ const energySlice = createSlice({
       reducer: (state, { payload, meta }: Timed<{ purchaseId: string; amount: number }>) =>
         creditPurchase(state, payload.purchaseId, payload.amount, meta.now),
     },
+    /** Regalo de Plus: suma la energía y vuelve a contar el intervalo (solo si ya estaba listo). */
+    claimEnergyGift: {
+      prepare: () => withNow(null),
+      reducer: (state, { meta }: Timed<null>) => claimGift(state, meta.now),
+    },
     /** Revisa la espera: al abrir la app, al volver a ella y al cumplirse el plazo. */
     refreshEnergy: {
       prepare: () => withNow(null),
@@ -62,7 +67,10 @@ const energySlice = createSlice({
       .addCase(restoreSave, (state, { payload, meta }) => {
         const credited = [...new Set([...(state.credited ?? []), ...payload.energy.credited])].slice(-100);
         return settleEnergy(
-          { energy: payload.energy.energy, cooldownEndsAt: null, fastRefill: state.fastRefill || payload.vip.isVip, credited },
+          {
+            energy: payload.energy.energy, cooldownEndsAt: null, fastRefill: state.fastRefill || payload.vip.isVip, credited,
+            giftReadyAt: state.giftReadyAt ?? null,
+          },
           meta.now
         );
       });
@@ -221,7 +229,7 @@ const uiSlice = createSlice({
   },
 });
 
-export const { addEnergy, consumeEnergy, creditPack, refreshEnergy } = energySlice.actions;
+export const { addEnergy, claimEnergyGift, consumeEnergy, creditPack, refreshEnergy } = energySlice.actions;
 export const { levelCompleted } = progressSlice.actions;
 export const { finishTutorial } = tutorialSlice.actions;
 export const { setLanguage } = languageSlice.actions;

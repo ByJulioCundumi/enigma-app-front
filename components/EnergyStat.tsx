@@ -1,6 +1,7 @@
 import { Pressable, StyleSheet, View } from "react-native";
 
 import { useCountdown } from "@/hooks/useCountdown";
+import { useGiftCountdown } from "@/hooks/useGiftCountdown";
 import { useText } from "@/i18n/useText";
 import { playEffect } from "@/services/sound";
 import { openModal } from "@/store/slices";
@@ -15,6 +16,10 @@ export default function EnergyStat() {
   const dispatch = useAppDispatch();
   const { energy, cooldownEndsAt } = useAppSelector((s) => s.energy);
   const seconds = useCountdown(cooldownEndsAt);
+  const isVip = useAppSelector((s) => s.vip.isVip);
+  // Aviso de que el regalo de Plus está listo: se reclama a mano en la ventana de energía.
+  const giftSeconds = useGiftCountdown();
+  const giftReady = isVip && giftSeconds === 0;
 
   return (
     <Pressable
@@ -32,6 +37,7 @@ export default function EnergyStat() {
       <View style={styles.plus}>
         <Icon name="add" size={15} color="#fff" />
       </View>
+      {giftReady && <View style={styles.dot} accessibilityLabel={t("claimGift")} />}
     </Pressable>
   );
 }
@@ -43,5 +49,9 @@ const styles = StyleSheet.create({
   },
   pressed: { opacity: 0.8 },
   value: { color: colors.text, fontSize: 15, fontWeight: "900", fontVariant: ["tabular-nums"] },
+  dot: {
+    position: "absolute", top: -3, right: -3, width: 14, height: 14, borderRadius: 7, backgroundColor: colors.red,
+    borderWidth: 2, borderColor: colors.well,
+  },
   plus: { width: 22, height: 22, borderRadius: 11, alignItems: "center", justifyContent: "center", backgroundColor: colors.blue },
 });

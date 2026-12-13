@@ -1,0 +1,26 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { claimGift, GIFT_INTERVAL_MS, GIFT_REWARD, giftTime } from "../data/energy.ts";
+
+const base = { energy: 4, cooldownEndsAt: null };
+
+test("el regalo de Plus está listo la primera vez y suma su energía", () => {
+  const after = claimGift({ ...base, giftReadyAt: null }, 1000);
+  assert.equal(after.energy, 4 + GIFT_REWARD);
+  assert.equal(after.giftReadyAt, 1000 + GIFT_INTERVAL_MS);
+});
+
+test("no se puede reclamar dos veces antes del intervalo", () => {
+  const once = claimGift({ ...base, giftReadyAt: null }, 1000);
+  assert.equal(claimGift(once, 1000 + GIFT_INTERVAL_MS - 1), once);
+  assert.equal(claimGift(once, 1000 + GIFT_INTERVAL_MS).energy, 4 + 2 * GIFT_REWARD);
+});
+
+test("si atrasan el reloj, la espera nunca pasa del intervalo", () => {
+  assert.equal(giftTime({ ...base, giftReadyAt: 10 ** 12 }, 0), GIFT_INTERVAL_MS);
+});
+
+test("reclamar el regalo cancela la espera si ya alcanza para jugar", () => {
+  const after = claimGift({ energy: 0, cooldownEndsAt: 5000, giftReadyAt: 0 }, 100);
+  assert.equal(after.cooldownEndsAt, null);
+});

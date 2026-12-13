@@ -27,7 +27,7 @@ const PERKS: { icon: IconName; text: TextKey }[] = [
   { icon: "ban", text: "noAds" },
   { icon: "timer", text: "fastRefill" },
   { icon: "bolt", text: "levelBoost" },
-  { icon: "crown", text: "forever" },
+  { icon: "star", text: "giftPerk" },
 ];
 
 /**
