@@ -1,6 +1,7 @@
 """Genera los iconos de la app desde icono.html.
 Uso: python scripts/marca/generar.py  (necesita Chrome y Pillow)."""
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 
@@ -26,6 +27,11 @@ def icon(layer):
     return chrome(f"{(HERE / 'icono.html').as_uri()}?capa={layer}", 1024, 1024)
 
 
+def logo():
+    image = chrome(f"{(HERE / 'logo.html').as_uri()}", 1000, 300)
+    image.save(OUT / "logo.webp", "WEBP", quality=92, method=6)
+
+
 def main():
     STORE.mkdir(parents=True, exist_ok=True)
     full, front = icon("completo").convert("RGB"), icon("frente")
@@ -38,4 +44,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    logo() if "--logo" in sys.argv else main()

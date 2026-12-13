@@ -8,7 +8,7 @@ import type { TextKey } from "@/i18n/texts";
 
 const PRODUCT_ID = "enigma_vip_unlock";
 /** Precio de referencia. El que se cobra es el de Play Console y sustituye a este. */
-export const DEFAULT_PRICE = "US$7.99";
+export const DEFAULT_PRICE = "US$4.99";
 
 type IapSdk = NonNullable<ReturnType<typeof loadIapSdk>>;
 let sdk: IapSdk | null = null;

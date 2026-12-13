@@ -1,65 +1,62 @@
 import { LinearGradient } from "expo-linear-gradient";
 import type { ReactNode } from "react";
-import { Modal, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { Modal, Pressable, ScrollView, StyleSheet, View } from "react-native";
 
 import { useText } from "@/i18n/useText";
 import Icon, { type IconName } from "./Icon";
+import Tile from "./Tile";
+import Txt from "./Txt";
 import { colors, gradients } from "./theme";
 
 type Props = {
   title: string;
   subtitle?: string;
-  /** Icono de la cabecera destacada (energía y VIP). Sin él, la cabecera es una línea. */
-  hero?: IconName;
+  /** Icono de la ficha dorada que asoma arriba. */
+  icon: IconName;
   /** Mientras es false, ni el fondo ni la X cierran la ventana (p. ej. cargando un anuncio). */
   closable?: boolean;
   onClose: () => void;
   children: ReactNode;
 };
 
-/** Ventana con los colores de WordAlign: tarjeta oscura y cabecera de azul a turquesa. */
-export default function Popup({ title, subtitle, hero, closable = true, onClose, children }: Props) {
+const MEDAL = 72;
+
+/** Ventana añil con una ficha dorada asomando por arriba. */
+export default function Popup({ title, subtitle, icon, closable = true, onClose, children }: Props) {
   const t = useText();
   const close = () => {
     if (closable) onClose();
   };
-  const closeButton = (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityLabel={t("close")}
-      hitSlop={10}
-      disabled={!closable}
-      onPress={close}
-      style={({ pressed }) => [styles.close, hero && styles.heroClose, pressed && styles.pressed]}
-    >
-      <Icon name="close" size={20} color="#fff" />
-    </Pressable>
-  );
 
   return (
     <Modal visible transparent animationType="fade" statusBarTranslucent navigationBarTranslucent onRequestClose={close}>
       <View style={styles.overlay}>
-        <Pressable style={StyleSheet.absoluteFill} onPress={close} accessibilityRole="button" accessibilityLabel={t("close")} />
-        <View style={styles.card}>
-          {!hero && (
-            <View style={styles.header}>
-              <Text style={styles.title}>{title}</Text>
-              {closeButton}
-            </View>
-          )}
-          <ScrollView bounces={false}>
-            {hero && (
-              <LinearGradient colors={gradients.hero} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.hero}>
-                <View style={styles.medal}>
-                  <Icon name={hero} size={34} color={colors.gold} />
-                </View>
-                <Text style={styles.heroTitle}>{title}</Text>
-                {subtitle && <Text style={styles.subtitle}>{subtitle}</Text>}
-              </LinearGradient>
-            )}
-            <View style={[styles.body, hero && styles.heroBody]}>{children}</View>
-          </ScrollView>
-          {hero && closeButton}
+        <Pressable style={StyleSheet.absoluteFill} onPress={close} accessibilityElementsHidden importantForAccessibility="no" />
+        <View style={styles.wrap}>
+          <View style={styles.card}>
+            <LinearGradient colors={gradients.popup} style={StyleSheet.absoluteFill} />
+            <ScrollView bounces={false} contentContainerStyle={styles.body}>
+              <Txt style={styles.title}>{title}</Txt>
+              {subtitle && <Txt style={styles.subtitle}>{subtitle}</Txt>}
+              {children}
+            </ScrollView>
+          </View>
+          <View style={styles.medal}>
+            <Tile size={MEDAL} look="gold">
+              <Icon name={icon} size={MEDAL * 0.5} color={colors.navy} />
+            </Tile>
+          </View>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={t("close")}
+            accessibilityState={{ disabled: !closable }}
+            hitSlop={10}
+            disabled={!closable}
+            onPress={close}
+            style={({ pressed }) => [styles.close, (pressed || !closable) && styles.dim]}
+          >
+            <Icon name="close" size={20} color={colors.text} />
+          </Pressable>
         </View>
       </View>
     </Modal>
@@ -67,28 +64,18 @@ export default function Popup({ title, subtitle, hero, closable = true, onClose,
 }
 
 const styles = StyleSheet.create({
-  overlay: { flex: 1, alignItems: "center", justifyContent: "center", padding: 22, backgroundColor: "rgba(2,6,23,0.78)" },
+  overlay: { flex: 1, alignItems: "center", justifyContent: "center", padding: 20, backgroundColor: "#040a30cc" },
+  wrap: { width: "100%", maxWidth: 390, maxHeight: "94%", paddingTop: MEDAL / 2 },
   card: {
-    width: "100%", maxWidth: 380, maxHeight: "94%", borderRadius: 26, borderWidth: 1, borderColor: "#ffffff1f",
-    backgroundColor: colors.card, overflow: "hidden",
+    flexShrink: 1, borderRadius: 34, borderWidth: 2.5, borderColor: "#7fa6ffb3", backgroundColor: "#1b41c4", overflow: "hidden",
   },
-  header: {
-    flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: 12, paddingHorizontal: 20,
-    paddingTop: 18, paddingBottom: 14,
-  },
-  title: { flexShrink: 1, color: colors.text, fontSize: 20, fontWeight: "800" },
+  body: { paddingTop: MEDAL / 2 + 14, paddingHorizontal: 18, paddingBottom: 18, gap: 12 },
+  medal: { position: "absolute", top: 0, left: 0, right: 0, alignItems: "center", pointerEvents: "none" },
+  title: { color: colors.text, fontSize: 24, fontWeight: "900", textAlign: "center" },
+  subtitle: { color: colors.muted, fontSize: 15, lineHeight: 21, textAlign: "center", marginTop: -4 },
   close: {
-    width: 34, height: 34, borderRadius: 17, alignItems: "center", justifyContent: "center", backgroundColor: "#ffffff1a",
+    position: "absolute", top: MEDAL / 2 + 12, right: 12, width: 34, height: 34, borderRadius: 17, alignItems: "center",
+    justifyContent: "center", backgroundColor: colors.navy,
   },
-  heroClose: { position: "absolute", top: 12, right: 12, backgroundColor: "#0000003d" },
-  pressed: { opacity: 0.6 },
-  hero: { alignItems: "center", paddingTop: 26, paddingBottom: 22, paddingHorizontal: 28 },
-  medal: {
-    width: 68, height: 68, borderRadius: 34, alignItems: "center", justifyContent: "center", marginBottom: 12,
-    backgroundColor: "#0f172a99", borderWidth: 1, borderColor: "#ffffff40",
-  },
-  heroTitle: { color: "#fff", fontSize: 23, fontWeight: "900", textAlign: "center" },
-  subtitle: { color: "#e6f4ff", fontSize: 14, lineHeight: 20, textAlign: "center", marginTop: 6 },
-  body: { paddingHorizontal: 20, paddingBottom: 20, gap: 10 },
-  heroBody: { paddingTop: 20, gap: 14 },
+  dim: { opacity: 0.5 },
 });

@@ -14,8 +14,8 @@ const EFFECTS = {
   win: require("@/assets/sounds/soundLevelUp.mp3"),
 };
 const TRACKS = {
-  home: require("@/assets/sounds/music2.mp3"),
-  game: require("@/assets/sounds/soundTime.mp3"),
+  home: require("@/assets/sounds/musicHome.mp3"),
+  game: require("@/assets/sounds/musicGame.mp3"),
 };
 
 type Effect = keyof typeof EFFECTS;

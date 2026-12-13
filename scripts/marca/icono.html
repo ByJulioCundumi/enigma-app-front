@@ -1,61 +1,108 @@
 <!doctype html><meta charset="utf-8">
-<!-- Icono de Enigma, 1024x1024: las cuatro pistas del juego alrededor de la palabra secreta.
-     ?capa=completo | fondo y frente (capas del icono adaptable) | mono (silueta). -->
+<!-- Icono de Enigma, 1024x1024, con el estilo del juego: una lupa dorada y gruesa que descubre la ficha del «?»
+     (la misma del logo), con dos fichas de letras detrás, sobre el azul de la portada y su pared de fichas.
+     ?capa=completo | fondo y frente (capas del icono adaptable) | mono (silueta).
+     Lo convierte en los iconos de la app: python scripts/marca/generar.py -->
 <style>
 *{margin:0;box-sizing:border-box}
-body{width:1024px;height:1024px;overflow:hidden;background:transparent;font-family:"Arial Rounded MT Bold","Segoe UI Black",sans-serif}
-#fondo{position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#47a6ff 0,#1f7cf0 38%,#0f4fc4 70%,#0a2f86 100%)}
-#fondo::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 50%,#ffffff10 0 7.5deg,#ffffff00 7.5deg 15deg)}
-#arte{position:absolute;inset:0}
-.pista{position:absolute;width:300px;height:300px;border-radius:70px;border:12px solid #ffffffe6;overflow:hidden;
-  box-shadow:0 22px 0 #0003,0 34px 40px #04103080}
-.pista::before{content:"";position:absolute;left:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:#ffffff59}
-.pista::after{content:"";position:absolute;right:-34px;bottom:-34px;width:130px;height:130px;border-radius:50%;background:#ffffff38}
-/* La lupa de las pistas del juego, con el mango hacia fuera para que el medallón no lo tape. */
-.lupa{position:absolute;top:44px;width:212px;height:212px;opacity:.5;fill:none;stroke:#fff;stroke-linecap:round}
-.azul .lupa,.morada .lupa{left:14px;transform:scaleX(-1)}.amarilla .lupa,.verde .lupa{right:14px}
-/* Palabras-pista (MEOW, PAWS, PET, FUR → CAT), lejos del medallón: arriba en las de arriba y abajo en las de abajo. */
-.pista em{position:absolute;left:0;right:0;text-align:center;font-style:normal;font-size:44px;line-height:1;color:#fff;
-  letter-spacing:1px;text-shadow:0 4px 0 #00000033,0 0 10px #0000001a}
-.pista em.arriba{top:44px}.pista em.abajo{bottom:44px}
-.azul{left:182px;top:182px;background:linear-gradient(#84d4ff,#2bb4ff)}
-.amarilla{left:542px;top:182px;background:linear-gradient(#ffef9a,#ffcc2f)}
-.morada{left:182px;top:542px;background:linear-gradient(#dcb8ff,#a979ff)}
-.verde{left:542px;top:542px;background:linear-gradient(#9dffc0,#47de80)}
-.medalla{position:absolute;left:362px;top:362px;width:300px;height:300px;border-radius:50%;
-  background:radial-gradient(circle at 50% 35%,#24407e,#0b1a42 70%);border:22px solid #ffd21f;
-  box-shadow:0 0 0 12px #b9760a,0 24px 0 #7a4b04,0 40px 50px #020818b0,inset 0 10px 0 #ffffff26}
-.medalla b{position:absolute;inset:0;display:grid;place-items:center;font-size:230px;line-height:1;color:#ffd21f;
-  text-shadow:0 12px 0 #b9760a;transform:translateY(-3%)}
-.corona{position:absolute;left:432px;top:262px;width:160px;height:120px}
-.brillo{position:absolute;width:60px;height:60px}
-body.mono #arte *{box-shadow:none!important;text-shadow:none!important}
-body.mono .pista{background:none;border-color:#fff} body.mono .pista::before,body.mono .pista::after{display:none}
-body.mono .lupa{opacity:.45} body.mono .medalla{background:#fff;border-color:#fff} body.mono .medalla b{color:#000}
-body.mono .corona path{fill:#fff;stroke:none} body.mono .brillo{display:none}
+body{width:1024px;height:1024px;overflow:hidden;background:transparent}
+svg{display:block}
+text{font-family:"Arial Rounded MT Bold","Segoe UI Black",sans-serif}
 </style>
-<div id="fondo"></div>
-<svg width="0" height="0" style="position:absolute"><g id="lupa"><circle cx="42" cy="42" r="30" fill="#fff" fill-opacity=".35" stroke-width="9"/><path d="M25 41A17 17 0 0 1 41 25" stroke-width="5"/><path d="M68 68L88 88" stroke-width="14"/></g></svg>
-<div id="arte">
-  <div class="pista azul"><svg class="lupa" viewBox="0 0 100 100"><use href="#lupa"/></svg><em class="arriba">MEOW</em></div>
-  <div class="pista amarilla"><svg class="lupa" viewBox="0 0 100 100"><use href="#lupa"/></svg><em class="arriba">PAWS</em></div>
-  <div class="pista morada"><svg class="lupa" viewBox="0 0 100 100"><use href="#lupa"/></svg><em class="abajo">PET</em></div>
-  <div class="pista verde"><svg class="lupa" viewBox="0 0 100 100"><use href="#lupa"/></svg><em class="abajo">FUR</em></div>
-  <div class="medalla"><b>?</b></div>
-  <svg class="corona" viewBox="0 0 160 120">
-    <path d="M14 104 L6 34 L48 66 L80 10 L112 66 L154 34 L146 104 Z" fill="#ffd21f" stroke="#b9760a" stroke-width="8" stroke-linejoin="round"/>
-    <path d="M18 104 H142" stroke="#b9760a" stroke-width="10"/>
-    <circle cx="80" cy="74" r="13" fill="#ff3d7f"/><circle cx="40" cy="84" r="9" fill="#4fd2ff"/><circle cx="120" cy="84" r="9" fill="#4fd2ff"/>
-  </svg>
-  <svg class="brillo" style="left:150px;top:140px" viewBox="0 0 60 60"><path d="M30 0 C33 22 38 27 60 30 C38 33 33 38 30 60 C27 38 22 33 0 30 C22 27 27 22 30 0Z" fill="#fff"/></svg>
-  <svg class="brillo" style="left:820px;top:830px;width:48px;height:48px" viewBox="0 0 60 60"><path d="M30 0 C33 22 38 27 60 30 C38 33 33 38 30 60 C27 38 22 33 0 30 C22 27 27 22 30 0Z" fill="#fff"/></svg>
-</div>
+<svg id="icono" width="1024" height="1024" viewBox="0 0 1024 1024"></svg>
 <script>
 const capa = new URLSearchParams(location.search).get("capa") ?? "completo";
-const arte = document.getElementById("arte");
-if (capa === "mono") document.body.className = "mono";
-if (capa === "frente" || capa === "mono") document.getElementById("fondo").remove();
-if (capa === "fondo") arte.remove();
+const mono = capa === "mono";
+const NAVY = "#14256e";
+
+/* ---------- Fondo: degradado de la portada, luz detrás de la lupa y pared de fichas ---------- */
+const CELL = 170, SIDE = CELL * 0.78;
+let wall = "";
+for (let r = -2; r < 10; r++)
+  for (let c = -2; c < 10; c++) {
+    const x = c * CELL + (r % 2 ? CELL / 2 : 0), y = r * CELL;
+    wall += `<rect x="${x}" y="${y}" width="${SIDE}" height="${SIDE}" rx="${SIDE * 0.26}" fill="none" stroke="#fff" stroke-width="7" stroke-opacity="${Math.max(0.025, 0.08 - r * 0.007).toFixed(3)}"/>`;
+  }
+const fondo = `
+  <rect width="1024" height="1024" fill="url(#cielo)"/>
+  <rect width="1024" height="1024" fill="url(#luz)"/>
+  <g transform="rotate(-14 512 512)">${wall}</g>`;
+
+/* ---------- Ficha con canto, como las del juego ---------- */
+const ficha = ({ cx, cy, size, rot, face, edge, shine, letter, ink, outline }) => {
+  const d = size * 0.09, r = size * 0.26, h = size / 2, o = size * 0.075;
+  if (mono) return `<g transform="translate(${cx} ${cy}) rotate(${rot})"><rect x="${-h}" y="${-h}" width="${size}" height="${size + d}" rx="${r}" fill="#fff"/></g>`;
+  return `<g transform="translate(${cx} ${cy}) rotate(${rot})">
+    ${outline ? `<rect x="${-h - o}" y="${-h - o}" width="${size + o * 2}" height="${size + d + o * 2}" rx="${r + o}" fill="${NAVY}" filter="url(#sombra)"/>` : ""}
+    <rect x="${-h}" y="${-h}" width="${size}" height="${size + d}" rx="${r}" fill="${edge}" ${outline ? "" : `filter="url(#sombra)"`}/>
+    <rect x="${-h}" y="${-h}" width="${size}" height="${size}" rx="${r}" fill="${face}"/>
+    <rect x="${-h + size * 0.09}" y="${-h + size * 0.07}" width="${size * 0.82}" height="${size * 0.28}" rx="${size * 0.14}" fill="#fff" opacity="${shine}"/>
+    <text x="0" y="${size * 0.3}" text-anchor="middle" font-size="${size * 0.8}" fill="${ink}">${letter}</text>
+  </g>`;
+};
+
+/* ---------- Lupa ---------- */
+const C = { x: 448, y: 440 };            // centro del cristal
+const RING = 252, GLASS = 200;          // radio exterior del aro y del cristal
+const ang = Math.PI / 4;                 // el mango sale hacia abajo a la derecha
+const hx = (d) => C.x + Math.cos(ang) * d, hy = (d) => C.y + Math.sin(ang) * d;
+
+const mango = mono
+  ? `<g transform="translate(${hx(RING - 20)} ${hy(RING - 20)}) rotate(45)"><rect x="0" y="-64" width="320" height="128" rx="64" fill="#fff"/></g>`
+  : `<g transform="translate(${hx(RING - 20)} ${hy(RING - 20)}) rotate(45)" filter="url(#sombra)">
+      <rect x="-14" y="-82" width="352" height="164" rx="82" fill="${NAVY}"/>
+      <rect x="0" y="-64" width="96" height="128" rx="30" fill="url(#oroLado)"/>
+      <rect x="84" y="-64" width="240" height="128" rx="64" fill="url(#azulLado)"/>
+      <rect x="110" y="-44" width="180" height="26" rx="13" fill="#fff" opacity=".35"/>
+    </g>`;
+
+const destello = (sx, sy, r) =>
+  `<path d="M${sx} ${sy - r}Q${sx + r * 0.16} ${sy - r * 0.16} ${sx + r} ${sy}Q${sx + r * 0.16} ${sy + r * 0.16} ${sx} ${sy + r}Q${sx - r * 0.16} ${sy + r * 0.16} ${sx - r} ${sy}Q${sx - r * 0.16} ${sy - r * 0.16} ${sx} ${sy - r}Z" fill="#fff" stroke="${NAVY}" stroke-width="10" stroke-linejoin="round" paint-order="stroke"/>`;
+
+const lupa = mono
+  ? `<mask id="hueco"><rect width="1024" height="1024" fill="#fff"/>
+       <circle cx="${C.x}" cy="${C.y}" r="${GLASS}" fill="#000"/></mask>
+     <circle cx="${C.x}" cy="${C.y}" r="${RING}" fill="#fff" mask="url(#hueco)"/>
+     <g transform="translate(${C.x} ${C.y + 6}) rotate(-8)">
+       <mask id="signo"><rect x="-200" y="-200" width="400" height="400" fill="#fff"/>
+         <text x="0" y="${232 * 0.3}" text-anchor="middle" font-size="${232 * 0.8}" fill="#000">?</text></mask>
+       <rect x="-116" y="-116" width="232" height="253" rx="60" fill="#fff" mask="url(#signo)"/>
+     </g>`
+  : `<circle cx="${C.x}" cy="${C.y}" r="${RING + 18}" fill="${NAVY}" filter="url(#sombra)"/>
+     <circle cx="${C.x}" cy="${C.y + 12}" r="${RING}" fill="#d48700"/>
+     <circle cx="${C.x}" cy="${C.y}" r="${RING}" fill="url(#oroAro)"/>
+     <circle cx="${C.x}" cy="${C.y}" r="${GLASS + 16}" fill="${NAVY}"/>
+     <circle cx="${C.x}" cy="${C.y}" r="${GLASS}" fill="url(#cristal)"/>
+     ${ficha({ cx: C.x, cy: C.y - 4, size: 232, rot: -8, face: "url(#oro)", edge: "#d48700", shine: 0.45, letter: "?", ink: NAVY, outline: true })}
+     <path d="M${C.x - 150} ${C.y - 40}A160 160 0 0 1 ${C.x - 40} ${C.y - 152}" fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round" opacity=".75"/>
+     <circle cx="${C.x - 160}" cy="${C.y - 2}" r="13" fill="#fff" opacity=".75"/>
+     <path d="M${C.x - RING + 34} ${C.y - 60}A${RING - 26} ${RING - 26} 0 0 1 ${C.x - 60} ${C.y - RING + 34}" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" opacity=".55"/>`;
+
+const fichas = `
+  ${ficha({ cx: 790, cy: 214, size: 214, rot: 12, face: "url(#papel)", edge: "#9fbaf5", shine: 0.55, letter: "A", ink: NAVY })}
+  ${ficha({ cx: 222, cy: 790, size: 196, rot: -10, face: "url(#papel)", edge: "#9fbaf5", shine: 0.55, letter: "Z", ink: NAVY })}`;
+
+const brillos = mono ? "" : `${destello(742, 470, 40)}${destello(806, 410, 18)}${destello(150, 230, 26)}`;
+
 // El icono adaptable recorta los bordes: su frente cabe entero en el círculo seguro (66 de 108 dp).
-else arte.style.transform = capa === "completo" ? "scale(1.12)" : "scale(0.64)";
+const escala = capa === "completo" ? 1 : 0.6;
+const arte = `<g transform="translate(512 512) scale(${escala}) translate(-512 -512)">${fichas}${mango}${lupa}${brillos}</g>`;
+
+document.getElementById("icono").innerHTML = `<defs>
+    <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#4a8dff"/><stop offset=".35" stop-color="#2560f5"/><stop offset=".7" stop-color="#1a43cf"/><stop offset="1" stop-color="#0f2a92"/>
+    </linearGradient>
+    <radialGradient id="luz" cx=".44" cy=".43" r=".55"><stop stop-color="#8fc1ff" stop-opacity=".6"/><stop offset="1" stop-color="#8fc1ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="papel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#e4ecff"/></linearGradient>
+    <linearGradient id="oro" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffdf6e"/><stop offset="1" stop-color="#ffb81c"/></linearGradient>
+    <linearGradient id="oroAro" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe680"/><stop offset=".55" stop-color="#ffc928"/><stop offset="1" stop-color="#f0a010"/></linearGradient>
+    <linearGradient id="oroLado" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe680"/><stop offset="1" stop-color="#e09400"/></linearGradient>
+    <linearGradient id="azulLado" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6fa6ff"/><stop offset=".6" stop-color="#3f86ff"/><stop offset="1" stop-color="#1f4fc9"/></linearGradient>
+    <radialGradient id="cristal" cx=".38" cy=".32" r=".8"><stop stop-color="#e9f3ff"/><stop offset=".6" stop-color="#a9cdff"/><stop offset="1" stop-color="#6f9ff0"/></radialGradient>
+    <filter id="sombra" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#061040" flood-opacity=".5"/>
+    </filter>
+  </defs>
+  ${capa === "frente" || mono ? "" : fondo}
+  ${capa === "fondo" ? "" : arte}`;
 </script>

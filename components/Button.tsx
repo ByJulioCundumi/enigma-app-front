@@ -1,116 +1,121 @@
-import { LinearGradient } from "expo-linear-gradient";
-import { useEffect } from "react";
-import { ActivityIndicator, Pressable, StyleSheet, Text, View } from "react-native";
-import Animated, {
-  cancelAnimation, Easing, interpolate, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
-} from "react-native-reanimated";
+import { ActivityIndicator, Pressable, StyleSheet, View } from "react-native";
 
 import { playEffect } from "@/services/sound";
 import Icon, { type IconName } from "./Icon";
+import Txt from "./Txt";
 import { colors } from "./theme";
+
+const LOOKS = {
+  primary: { face: colors.blue, edge: colors.blueEdge, text: "#fff" },
+  gold: { face: colors.gold, edge: colors.goldEdge, text: colors.navy },
+  blue: { face: colors.blue, edge: colors.blueEdge, text: "#fff" },
+  green: { face: colors.green, edge: colors.greenEdge, text: "#fff" },
+  soft: { face: colors.soft, edge: colors.softEdge, text: colors.text },
+} as const;
 
 type Props = {
   label: string;
   onPress: () => void;
+  look?: keyof typeof LOOKS;
   icon?: IconName;
-  color?: string;
-  textColor?: string;
   /** Energía que cuesta; "free" con energía ilimitada. */
   cost?: number | "free";
+  big?: boolean;
+  /** Menos margen, para tres botones en una fila. */
+  tight?: boolean;
+  /** Solo el icono; `label` queda para lectores de pantalla. */
+  iconOnly?: boolean;
   busy?: boolean;
   disabled?: boolean;
-  /** Solo texto, sin fondo. */
-  plain?: boolean;
-  /** Botón principal: redondeado, con borde y brillo que lo recorre. */
-  shine?: boolean;
 };
 
-export default function Button({
-  label, onPress, icon, color = colors.blue, textColor = "#fff", cost, busy, disabled, plain, shine,
-}: Props) {
+/** Botón con canto, como una ficha: al pulsarlo se hunde. */
+export default function Button({ label, onPress, look = "gold", icon, cost, big, tight, iconOnly, busy, disabled }: Props) {
+  const { face, edge, text } = LOOKS[look];
+  const off = disabled || busy;
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityState={{ disabled: disabled || busy, busy }}
-      disabled={disabled || busy}
+      accessibilityLabel={label}
+      accessibilityState={{ disabled: off, busy }}
+      disabled={off}
       onPress={() => {
         playEffect("wind");
         onPress();
       }}
-      style={({ pressed }) => [
-        styles.button,
-        plain ? styles.plain : { backgroundColor: color },
-        shine && styles.main,
-        pressed && styles.pressed,
-        disabled && styles.disabled,
-      ]}
+      style={[styles.edge, { backgroundColor: edge }, disabled && styles.off]}
     >
-      {shine && <Shine />}
-      {busy ? (
-        <ActivityIndicator color={textColor} />
-      ) : (
-        <>
-          {icon && <Icon name={icon} size={20} color={textColor} />}
-          <Text style={[styles.label, plain && styles.plainLabel, shine && styles.mainLabel, { color: textColor }]}>
-            {label}
-          </Text>
-          {cost !== undefined && (
-            <View style={styles.cost}>
-              <Icon name="bolt" size={13} color="#fff" />
-              {cost === "free" ? (
-                <Icon name="infinite" size={17} color="#fff" />
-              ) : (
-                <Text style={styles.costText}>-{cost}</Text>
+      {({ pressed }) => (
+        <View style={[styles.face, big && styles.big, tight && styles.tight, { backgroundColor: face }, pressed && styles.pressed]}>
+          {busy ? (
+            <ActivityIndicator color={text} />
+          ) : (
+            <>
+              {icon && <Icon name={icon} size={big || iconOnly ? 24 : 20} color={text} />}
+              {!iconOnly && (
+                <Txt style={[styles.label, big && styles.bigLabel, { color: text }]} numberOfLines={1} adjustsFontSizeToFit>
+                  {label}
+                </Txt>
               )}
-            </View>
+              {cost !== undefined && <Cost cost={cost} tight={tight} />}
+            </>
           )}
-        </>
+        </View>
       )}
     </Pressable>
   );
 }
 
-function Shine() {
-  const progress = useSharedValue(0);
-
-  useEffect(() => {
-    progress.set(withRepeat(withTiming(1, { duration: 2500, easing: Easing.linear }), -1));
-    return () => cancelAnimation(progress);
-  }, [progress]);
-
-  const style = useAnimatedStyle(() => ({
-    transform: [{ translateX: interpolate(progress.get(), [0, 1], [-260, 260]) }, { rotate: "25deg" }],
-  }));
-
+/** Píldora azul marino con lo que cuesta en energía. */
+export function Cost({ cost, tight }: { cost: number | "free"; tight?: boolean }) {
   return (
-    <Animated.View style={[styles.shine, style]}>
-      <LinearGradient
-        colors={["rgba(255,255,255,0.27)", "rgba(255,255,255,0.05)", "rgba(255,255,255,0.27)", "rgba(255,255,255,0.08)", "rgba(255,255,255,0.3)"]}
-        start={{ x: 0, y: 0 }}
-        end={{ x: 1, y: 1 }}
-        style={styles.fill}
-      />
-    </Animated.View>
+    <View style={[styles.cost, tight && styles.tightCost]}>
+      <Icon name="bolt" size={13} color={colors.gold} />
+      {cost === "free" ? <Icon name="infinite" size={18} color="#fff" /> : <Txt style={styles.costText}>{`-${cost}`}</Txt>}
+    </View>
+  );
+}
+
+/** Acción secundaria: solo texto. */
+export function TextButton({ label, icon, disabled, onPress }: Pick<Props, "label" | "icon" | "disabled" | "onPress">) {
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      accessibilityState={{ disabled }}
+      disabled={disabled}
+      onPress={() => {
+        playEffect("wind");
+        onPress();
+      }}
+      style={({ pressed }) => [styles.plain, (pressed || disabled) && styles.dim]}
+    >
+      {icon && <Icon name={icon} size={18} color={colors.muted} />}
+      <Txt style={styles.plainLabel}>{label}</Txt>
+    </Pressable>
   );
 }
 
 const styles = StyleSheet.create({
-  button: {
-    minHeight: 50, flexDirection: "row", alignItems: "center", justifyContent: "center",
-    gap: 8, paddingHorizontal: 14, paddingVertical: 10, borderRadius: 16,
+  edge: { borderRadius: 22, paddingBottom: 5 },
+  off: { opacity: 0.5 },
+  // Sin flexGrow: en Android estiraría el botón hasta llenar la pantalla (en la web no se nota).
+  face: {
+    minHeight: 50, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 8, paddingHorizontal: 18,
+    paddingVertical: 10, borderRadius: 22,
   },
-  main: { minHeight: 56, borderRadius: 24, borderWidth: 1, borderColor: "#ffffff6e", overflow: "hidden" },
-  plain: { minHeight: 46 },
-  pressed: { transform: [{ scale: 0.97 }], opacity: 0.9 },
-  disabled: { opacity: 0.45 },
+  big: { minHeight: 60, paddingHorizontal: 16 },
+  tight: { paddingHorizontal: 8, gap: 6 },
+  tightCost: { paddingHorizontal: 6, gap: 2 },
+  pressed: { transform: [{ translateY: 4 }] },
   label: { fontSize: 16, fontWeight: "900", textAlign: "center", flexShrink: 1 },
-  mainLabel: { fontSize: 18, letterSpacing: 1 },
-  plainLabel: { fontSize: 14, fontWeight: "700" },
+  bigLabel: { fontSize: 21, letterSpacing: 0.3 },
   cost: {
-    flexDirection: "row", alignItems: "center", gap: 4, paddingHorizontal: 8, paddingVertical: 3,
-    borderRadius: 10, backgroundColor: "rgba(0,0,0,0.25)",
+    flexDirection: "row", alignItems: "center", gap: 4, paddingHorizontal: 9, paddingVertical: 4, borderRadius: 12,
+    backgroundColor: colors.navy,
   },
-  costText: { color: "#fff", fontWeight: "800", fontSize: 13 },
-  shine: { position: "absolute", width: 20, height: 200, top: -72, pointerEvents: "none" },
-  fill: { flex: 1 },
+  costText: { color: "#fff", fontSize: 14, fontWeight: "900" },
+  plain: { minHeight: 46, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 8, paddingHorizontal: 12 },
+  plainLabel: { color: colors.muted, fontSize: 15, fontWeight: "800", textAlign: "center", flexShrink: 1 },
+  dim: { opacity: 0.6 },
 });

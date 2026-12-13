@@ -1,36 +1,52 @@
-/** Paleta original de Enigma. */
+/**
+ * Paleta de Enigma, la misma familia que Focus y GridAlign: azul eléctrico, fichas blancas con canto azul,
+ * paneles azul marino translúcidos y el dorado del «?».
+ */
 export const colors = {
-  bg: "#0c1f48",
-  card: "#0f172a",
-  cardAlt: "#1B273E",
-  panel: "#1e293b",
-  line: "#334155",
-  text: "#f1f5f9",
-  muted: "#cbd5e1",
-  gold: "#FFD700",
-  amber: "#ffc400",
-  energy: "#df405d",
-  energyDark: "#be2a45",
-  energyDeep: "#b41633",
-  green: "#22c55e",
-  red: "#ef4444",
-  orange: "#f59e0b",
-  teal: "#17ccbd",
-  blue: "#2a7ffd",
-  sky: "#00a2ff",
-  dark: "#1a1a1a",
-};
+  bg: "#0b1b63",
+  navy: "#14256e",
+  text: "#ffffff",
+  muted: "#c3d3ff",
+  /** Paneles sobre el azul. */
+  well: "#07124a8c",
+  /** Bandejas (respuesta, teclado): como los paneles. */
+  tray: "#07124a8c",
+  /** Huecos vacíos (casillas, teclas usadas, barra del reloj). */
+  hole: "#050d3ab3",
+  line: "#ffffff24",
+  blue: "#3f86ff",
+  blueEdge: "#1f4fc9",
+  /** Botones secundarios: el azul de «Salvavidas» en Focus. */
+  soft: "#2f62e6",
+  softEdge: "#1a3a9e",
+  sky: "#8fc1ff",
+  gold: "#ffc928",
+  goldEdge: "#d48700",
+  tile: "#f3f7ff",
+  tileEdge: "#9fbaf5",
+  green: "#3ddc84",
+  greenEdge: "#1c9a55",
+  red: "#ff5a6b",
+  redEdge: "#b3243a",
+} as const;
 
-/** Turquesa claro para iconos sobre fondos oscuros o translúcidos (como en WordAlign). */
-export const SOFT_TEAL = "#7ff0e4";
+/** Sin sombras: sobre el azul, los paneles se separan por color. */
+export const shadow = {} as const;
 
 export const gradients = {
-  // Translúcido sobre `colors.bg`, igual que en la versión 1.0.
-  home: ["#0084ff7c", "#008cff9d", "#008cffc9", "#0084ffa6"],
-  game: ["#0f1a31", "#0f172a", "#111829", "#141a29"],
-  /** Cabecera destacada de los popups (energía, VIP), de azul a turquesa. */
-  hero: ["#2a62d9", "#0b7f94"],
+  home: ["#4a8dff", "#2560f5", "#1a43cf", "#0f2a92"],
+  game: ["#2a5cf0", "#1c44cc", "#122c96", "#0b1b63"],
+  popup: ["#2c63f2", "#1b41c4", "#142f98"],
+  win: ["#3fb6ff", "#2a6ef0", "#1a43cf"],
+  lose: ["#24357f", "#131f5c", "#0a1138"],
 } as const;
+
+/** Las cuatro pistas son fichas blancas, como las de Focus; el «?» dorado del centro es la ficha especial. */
+const CLUE = { face: "#f3f7ff", edge: "#9fbaf5", ink: "#14256e", accent: "#14256e" } as const;
+export const CLUE_LOOKS = [CLUE, CLUE, CLUE, CLUE] as const;
 
 export const formatTime = (seconds: number) =>
   `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
+
+export const formatNumber = (n: number) =>
+  n < 10_000 ? String(n) : n < 1_000_000 ? `${Math.floor(n / 100) / 10}K` : `${Math.floor(n / 100_000) / 10}M`;

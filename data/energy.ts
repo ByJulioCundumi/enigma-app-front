@@ -1,6 +1,10 @@
 export const MAX_ENERGY = 10;
-/** Costo de jugar, reintentar o pedir tiempo. */
+/** Costo de jugar o reintentar. */
 export const ENERGY_COST = 2;
+/** Lo que cuesta la primera pista o el primer tiempo extra de cada nivel. */
+export const HELP_COST = 5;
+/** Precio de una ayuda según cuántas veces se usó ya en el nivel: se duplica con cada uso (5, 10, 20…). */
+export const helpPrice = (uses: number) => HELP_COST * 2 ** uses;
 /** Espera al quedarse sin energía. */
 export const COOLDOWN_MS = 10 * 60 * 1000;
 /** Energía por ver un anuncio (opcional). */

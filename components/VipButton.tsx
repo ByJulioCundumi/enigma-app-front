@@ -1,13 +1,15 @@
-import { Pressable, StyleSheet, Text } from "react-native";
+import { LinearGradient } from "expo-linear-gradient";
+import { Pressable, StyleSheet } from "react-native";
 
 import { useText } from "@/i18n/useText";
 import { playEffect } from "@/services/sound";
 import { openModal } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 import Icon from "./Icon";
-import { SOFT_TEAL } from "./theme";
+import Txt from "./Txt";
+import { colors } from "./theme";
 
-/** Botón "Plus" que abre la compra única, con el estilo de WordAlign. Con VIP muestra la insignia. */
+/** Botón azul «Plus», que abre la compra única. Con VIP muestra la insignia. */
 export default function VipButton() {
   const t = useText();
   const dispatch = useAppDispatch();
@@ -17,24 +19,27 @@ export default function VipButton() {
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={t("vipTitle")}
-      hitSlop={8}
+      hitSlop={6}
       onPress={() => {
         playEffect("wind");
         dispatch(openModal("vip"));
       }}
-      style={({ pressed }) => [styles.button, pressed && styles.pressed]}
+      style={({ pressed }) => [styles.edge, pressed && styles.pressed]}
     >
-      <Icon name={isVip ? "member" : "basket"} size={isVip ? 18 : 14} color={SOFT_TEAL} />
-      <Text style={styles.text}>{isVip ? "VIP" : "Plus"}</Text>
+      <LinearGradient colors={["#7fb0ff", "#3f86ff"]} style={styles.face}>
+        <Icon name="crown" size={18} color="#fff" />
+        <Txt style={styles.text}>{isVip ? "VIP" : "Plus"}</Txt>
+      </LinearGradient>
     </Pressable>
   );
 }
 
 const styles = StyleSheet.create({
-  button: {
-    height: 36, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 6, paddingHorizontal: 11,
-    borderRadius: 18, backgroundColor: "#17ccbd2e", borderWidth: 1, borderColor: "#17ccbd73",
+  edge: { borderRadius: 20, backgroundColor: colors.blueEdge, paddingBottom: 3 },
+  face: {
+    height: 37, flexDirection: "row", alignItems: "center", gap: 5, paddingHorizontal: 12, borderRadius: 20, borderWidth: 1,
+    borderColor: "#ffffff73", overflow: "hidden",
   },
-  pressed: { opacity: 0.8 },
-  text: { color: "#e6fffb", fontSize: 13, fontWeight: "800" },
+  pressed: { transform: [{ translateY: 2 }], opacity: 0.9 },
+  text: { color: "#fff", fontSize: 14, fontWeight: "900" },
 });

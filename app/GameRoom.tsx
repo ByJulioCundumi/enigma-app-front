@@ -4,25 +4,27 @@ import { Animated, BackHandler, StyleSheet, useWindowDimensions, Vibration, View
 
 import GameActions from "@/components/GameActions";
 import GameKeyboard, { type Key } from "@/components/GameKeyboard";
-import LevelCard, { cardSize, LevelBadge } from "@/components/LevelCard";
+import LevelCard, { cardSize } from "@/components/LevelCard";
 import Page from "@/components/Page";
+import Ribbon from "@/components/Ribbon";
 import { LoseScreen, WinScreen } from "@/components/ResultScreen";
 import TimeBar from "@/components/TimeBar";
 import TopBar from "@/components/TopBar";
+import { colors } from "@/components/theme";
 import WordInputBox, { type ValidationState } from "@/components/WordInputBox";
-import { ENERGY_COST } from "@/data/energy";
+import { ENERGY_COST, helpPrice } from "@/data/energy";
 import { buildKeyboard, getFillers, getLevel, isGameCompleted, KEYBOARD_ROWS, levelTime } from "@/data/levels";
 import { useAppActive } from "@/hooks/useAppActive";
 import { useArea } from "@/hooks/useArea";
 import { useLevelTimer } from "@/hooks/useLevelTimer";
-import { maybeShowInterstitial } from "@/services/ads";
+import { useText } from "@/i18n/useText";
+import { GAME_AD_EVERY_MS } from "@/services/ads";
 import { playEffect, setMusicTrack } from "@/services/sound";
-import { spendEnergy } from "@/store/actions";
+import { playInterstitial, spendEnergy } from "@/store/actions";
 import { levelCompleted, openModal } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 
 const EXTRA_SECONDS = 60;
-const MAX_EXTRA_TIMES = 3;
 /** Tiempo para ver la palabra en verde antes de la pantalla de nivel superado. */
 const CELEBRATE_MS = 900;
 
@@ -41,6 +43,7 @@ const toRows = (keys: Key[]): Key[][] => {
 };
 
 export default function GameRoom() {
+  const t = useText();
   const router = useRouter();
   const dispatch = useAppDispatch();
   const { width, height } = useWindowDimensions();
@@ -48,6 +51,7 @@ export default function GameRoom() {
   const language = useAppSelector((s) => s.language.language);
   const isVip = useAppSelector((s) => s.vip.isVip);
   const modalOpen = useAppSelector((s) => s.ui.modal !== null);
+  const adShowing = useAppSelector((s) => s.ui.adShowing || s.ui.houseAd !== null);
   const savedLevel = useAppSelector((s) => s.progress.level);
   const tutorialSeen = useAppSelector((s) => s.tutorial.seen);
 
@@ -74,7 +78,9 @@ export default function GameRoom() {
   const keyboardRows = useMemo(() => toRows(keys), [keys]);
 
   const baseTime = levelTime(level.letters.length);
-  const timer = useLevelTimer(baseTime, status === "playing" && !modalOpen && appActive && !changing, () => {
+  // El reloj se detiene con una ventana abierta, un anuncio a la vista, la app en segundo plano o al cambiar de nivel.
+  const running = status === "playing" && !modalOpen && !adShowing && appActive && !changing;
+  const timer = useLevelTimer(baseTime, running, () => {
     setStatus("lost");
     setMusicTrack(null);
     playEffect("fail");
@@ -82,6 +88,9 @@ export default function GameRoom() {
   });
   const totalTime = baseTime + extraTimes * EXTRA_SECONDS;
   const cost = isVip ? "free" : ENERGY_COST;
+  // Cada ayuda duplica su precio con cada uso en el nivel; al pasar o reintentar vuelve a empezar.
+  const hintPrice = helpPrice(hintsUsed);
+  const timePrice = helpPrice(extraTimes);
 
   /* ---------- Ciclo de vida ---------- */
 
@@ -100,6 +109,13 @@ export default function GameRoom() {
     });
     return () => subscription.remove();
   }, []);
+
+  // Anuncio cada 2 minutos de juego; la cuenta vuelve a empezar con cada ventana, anuncio, pausa o nivel nuevo.
+  useEffect(() => {
+    if (isVip || !running) return;
+    const interval = setInterval(() => dispatch(playInterstitial()), GAME_AD_EVERY_MS);
+    return () => clearInterval(interval);
+  }, [isVip, running, dispatch]);
 
   useEffect(() => {
     if (!tutorialSeen) dispatch(openModal("tutorial"));
@@ -219,10 +235,9 @@ export default function GameRoom() {
 
   const wrongBoxes = level.letters.map((l, i) => i).filter((i) => boxes[i] !== level.letters[i]);
   const hintDisabled = wrongBoxes.length <= 1;
-  const timeDisabled = extraTimes >= MAX_EXTRA_TIMES;
 
   const hint = () => {
-    if (status !== "playing" || hintDisabled || !dispatch(spendEnergy())) return;
+    if (status !== "playing" || hintDisabled || !dispatch(spendEnergy(hintPrice))) return;
     playEffect("action");
     const box = wrongBoxes[Math.floor(Math.random() * wrongBoxes.length)];
     const letter = level.letters[box];
@@ -260,7 +275,8 @@ export default function GameRoom() {
   };
 
   const addTime = () => {
-    if (status !== "playing" || timeDisabled || !dispatch(spendEnergy())) return;
+    // El tiempo extra no tiene límite: solo hace falta energía para pagarlo.
+    if (status !== "playing" || !dispatch(spendEnergy(timePrice))) return;
     playEffect("action");
     setExtraTimes(extraTimes + 1);
     timer.add(EXTRA_SECONDS);
@@ -275,7 +291,6 @@ export default function GameRoom() {
       router.replace("/");
       return;
     }
-    await maybeShowInterstitial(isVip);
     setIndex(index + 1);
     setup(index + 1);
     setChanging(false);
@@ -301,7 +316,7 @@ export default function GameRoom() {
   const { ref: cardAreaRef, area: cardArea, onLayout } = useArea();
   const card = cardSize(Math.min(width - 28, 500), cardArea.height);
   /** Ancho útil dentro de los paneles. */
-  const inner = Math.min(width - 28, 520) - 2 * PANEL_PADDING;
+  const inner = Math.min(width - 28, 520) - 2 * (PANEL_PADDING + 2);
 
   return (
     <Page
@@ -322,47 +337,47 @@ export default function GameRoom() {
             />
           )}
           {status === "lost" && (
-            <LoseScreen number={level.number} word={level.word} cost={cost} onRetry={retry} onHome={goHome} />
+            <LoseScreen number={level.number} length={Array.from(level.word).length} cost={cost} onRetry={retry} onHome={goHome} />
           )}
         </>
       }
     >
-      <TopBar onBack={goHome} />
-      <View style={[styles.body, { gap: short ? 10 : 14, paddingTop: short ? 8 : 14 }]}>
+      <TopBar onBack={goHome} hideVip center={<Ribbon small label={t("levelLabel")} number={level.number} />} />
+      <View style={[styles.body, { gap: short ? 8 : 12, paddingTop: short ? 8 : 12 }]}>
+        <TimeBar timeLeft={timer.left} totalTime={Math.max(totalTime, timer.left)} />
         <View ref={cardAreaRef} style={styles.cardArea} onLayout={onLayout}>
           {cardArea.height > 0 && (
-            <LevelCard number={level.number} clues={level.clues} showBadge={false} width={card.width} height={card.height} />
+            <LevelCard number={level.number} clues={level.clues} width={card.width} height={card.height} />
           )}
         </View>
-        <View style={[styles.panel, { gap: short ? 10 : 12 }]}>
-          <View style={styles.timeRow}>
-            <LevelBadge number={level.number} compact />
-            <TimeBar timeLeft={timer.left} totalTime={Math.max(totalTime, timer.left)} />
-          </View>
+        <View style={styles.answer}>
           <WordInputBox
             letters={boxes}
+            locked={locked}
             selectedIndex={selected}
             validationState={validation}
             width={inner}
+            maxSide={short ? 42 : 56}
             disabled={status !== "playing"}
             onPressBox={pressBox}
             shakeAnim={shake}
           />
         </View>
-        <View style={[styles.panel, styles.keys, { gap: short ? 10 : 14 }]}>
-          <GameActions
-            cost={cost}
-            disabled={status !== "playing"}
-            hintDisabled={hintDisabled}
-            timeDisabled={timeDisabled}
-            onClear={clear}
-            onHint={hint}
-            onAddTime={addTime}
-          />
+        <GameActions
+          narrow={width < 390}
+          hintCost={isVip ? "free" : hintPrice}
+          timeCost={isVip ? "free" : timePrice}
+          disabled={status !== "playing"}
+          hintDisabled={hintDisabled}
+          onClear={clear}
+          onHint={hint}
+          onAddTime={addTime}
+        />
+        <View style={styles.keys}>
           <GameKeyboard
             rows={keyboardRows}
             width={inner}
-            maxKeyHeight={short ? 40 : 50}
+            maxKeyHeight={short ? 42 : 54}
             disabled={status !== "playing"}
             onPressKey={pressKey}
           />
@@ -372,14 +387,15 @@ export default function GameRoom() {
   );
 }
 
-const PANEL_PADDING = 12;
+const PANEL_PADDING = 10;
 
 const styles = StyleSheet.create({
   body: { flex: 1, width: "100%", maxWidth: 520, alignSelf: "center" },
-  cardArea: { flex: 1, minHeight: 170, alignItems: "center", justifyContent: "center" },
-  panel: {
-    padding: PANEL_PADDING, borderRadius: 22, backgroundColor: "#ffffff0d", borderWidth: 1, borderColor: "#ffffff12",
+  cardArea: { flex: 1, minHeight: 160, alignItems: "center", justifyContent: "center" },
+  // Respuesta y teclado, con el mismo marco que el tablero de pistas.
+  answer: {
+    paddingVertical: 8, paddingHorizontal: 4, borderRadius: 24, backgroundColor: colors.tray, borderWidth: 2,
+    borderColor: "#ffffff24",
   },
-  keys: { backgroundColor: "#0b1222cc" },
-  timeRow: { flexDirection: "row", alignItems: "center", gap: 12 },
+  keys: { padding: PANEL_PADDING, borderRadius: 26, backgroundColor: colors.tray, borderWidth: 2, borderColor: "#ffffff24" },
 });

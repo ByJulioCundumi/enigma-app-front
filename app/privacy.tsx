@@ -2,7 +2,7 @@ import { useRouter } from "expo-router";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 
 import Page from "@/components/Page";
-import { colors } from "@/components/theme";
+import { colors, shadow } from "@/components/theme";
 import { PRIVACY } from "@/i18n/privacy";
 import { useText } from "@/i18n/useText";
 import { useAppSelector } from "@/store/store";
@@ -23,7 +23,7 @@ export default function Privacy() {
           onPress={() => (router.canGoBack() ? router.back() : router.replace("/"))}
           style={({ pressed }) => [styles.back, pressed && { opacity: 0.7 }]}
         >
-          <Icon name="back" size={24} color="#fff" />
+          <Icon name="back" size={21} color={colors.text} />
         </Pressable>
         <Text style={styles.title}>{t("privacyPolicy")}</Text>
       </View>
@@ -42,10 +42,13 @@ export default function Privacy() {
 
 const styles = StyleSheet.create({
   header: { flexDirection: "row", alignItems: "center", gap: 14, paddingBottom: 12 },
-  back: { padding: 10, borderRadius: 12, backgroundColor: colors.panel },
+  back: {
+    width: 40, height: 40, borderRadius: 20, alignItems: "center", justifyContent: "center", backgroundColor: colors.well, ...shadow,
+    borderWidth: 1, borderColor: colors.line,
+  },
   title: { flex: 1, color: colors.text, fontSize: 21, fontWeight: "900" },
   body: { width: "100%", maxWidth: 680, alignSelf: "center", gap: 18, paddingBottom: 24 },
   section: { gap: 6 },
   heading: { color: colors.text, fontSize: 17, fontWeight: "800" },
-  text: { color: "#cdd8ee", fontSize: 15, lineHeight: 22 },
+  text: { color: colors.muted, fontSize: 15, lineHeight: 22 },
 });

@@ -25,7 +25,7 @@ const energySlice = createSlice({
         settleEnergy({ ...state, energy: state.energy + payload }, meta.now),
     },
     consumeEnergy: {
-      prepare: () => withNow(ENERGY_COST),
+      prepare: (amount: number = ENERGY_COST) => withNow(amount),
       reducer: (state, { payload, meta }: Timed<number>) =>
         settleEnergy({ ...state, energy: state.energy - payload }, meta.now),
     },
@@ -99,6 +99,8 @@ const vipSlice = createSlice({
 
 export type ModalName = "energy" | "vip" | "settings" | "language" | "tutorial";
 export type StoreMessage = { key: TextKey; ok: boolean };
+/** Anuncio propio a la vista (sin internet o en Expo Go): de pantalla completa o con premio. */
+export type HouseAdKind = "interstitial" | "rewarded";
 
 const uiSlice = createSlice({
   name: "ui",
@@ -108,6 +110,9 @@ const uiSlice = createSlice({
     storeMessage: null as StoreMessage | null,
     storeBusy: false,
     privacyOptions: false,
+    /** Hay un anuncio de pantalla completa a la vista: el reloj del nivel se detiene. */
+    adShowing: false,
+    houseAd: null as HouseAdKind | null,
   },
   reducers: {
     openModal: (state, { payload }: PayloadAction<ModalName>) => {
@@ -127,6 +132,12 @@ const uiSlice = createSlice({
     setStoreBusy: (state, { payload }: PayloadAction<boolean>) => {
       state.storeBusy = payload;
     },
+    setHouseAd: (state, { payload }: PayloadAction<HouseAdKind | null>) => {
+      state.houseAd = payload;
+    },
+    setAdShowing: (state, { payload }: PayloadAction<boolean>) => {
+      state.adShowing = payload;
+    },
     setPrivacyOptions: (state, { payload }: PayloadAction<boolean>) => {
       state.privacyOptions = payload;
     },
@@ -139,7 +150,7 @@ export const { finishTutorial } = tutorialSlice.actions;
 export const { setLanguage } = languageSlice.actions;
 export const { toggleMusic } = musicSlice.actions;
 export const { unlockVip } = vipSlice.actions;
-export const { openModal, closeModal, setVipPrice, setStoreMessage, setStoreBusy, setPrivacyOptions } =
+export const { openModal, closeModal, setVipPrice, setStoreMessage, setStoreBusy, setPrivacyOptions, setAdShowing, setHouseAd } =
   uiSlice.actions;
 
 export const energyReducer = energySlice.reducer;

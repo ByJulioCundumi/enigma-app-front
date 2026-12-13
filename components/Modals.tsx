@@ -1,23 +1,29 @@
+import { LinearGradient } from "expo-linear-gradient";
 import { useRouter } from "expo-router";
 import { useEffect, useState } from "react";
-import { Image, Pressable, StyleSheet, Switch, Text, View } from "react-native";
+import { Image, Pressable, Share, StyleSheet, Switch, View } from "react-native";
+import Animated, {
+  cancelAnimation, Easing, interpolate, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
+} from "react-native-reanimated";
 
 import { AD_REWARD, MAX_ENERGY } from "@/data/energy";
 import { LANGUAGES, type LanguageCode } from "@/data/languages";
 import { useCountdown } from "@/hooks/useCountdown";
 import type { TextKey } from "@/i18n/texts";
 import { useText } from "@/i18n/useText";
-import { preloadRewarded, showPrivacyOptions, showRewarded } from "@/services/ads";
-import { isTestMode } from "@/services/runtime";
+import { preloadRewarded, showPrivacyOptions } from "@/services/ads";
 import { playEffect } from "@/services/sound";
 import { buyVip, DEFAULT_PRICE, restoreVip } from "@/services/vip";
+import { playRewarded } from "@/store/actions";
 import { addEnergy, closeModal, finishTutorial, openModal, setLanguage, toggleMusic } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
-import Button from "./Button";
+import Button, { TextButton } from "./Button";
 import Icon, { type IconName } from "./Icon";
 import Popup from "./Popup";
+import Tile from "./Tile";
 import Tutorial from "./Tutorial";
-import { colors, formatTime, SOFT_TEAL } from "./theme";
+import Txt from "./Txt";
+import { colors, formatNumber, formatTime } from "./theme";
 
 const MODALS = { energy: EnergyModal, vip: VipModal, settings: SettingsModal, language: LanguageModal, tutorial: TutorialModal };
 
@@ -54,7 +60,7 @@ function TutorialModal({ onClose }: ModalProps) {
 function EnergyModal({ onClose }: ModalProps) {
   const t = useText();
   const dispatch = useAppDispatch();
-  const cooldownEndsAt = useAppSelector((s) => s.energy.cooldownEndsAt);
+  const { energy, cooldownEndsAt } = useAppSelector((s) => s.energy);
   const seconds = useCountdown(cooldownEndsAt);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<TextKey | null>(null);
@@ -67,48 +73,105 @@ function EnergyModal({ onClose }: ModalProps) {
   const watch = async () => {
     setBusy(true);
     setError(null);
-    const result = await showRewarded();
+    const result = await dispatch(playRewarded());
     setBusy(false);
-    if (result !== "earned") return setError(result === "failed" ? "adFailed" : "adClosed");
+    if (result !== "earned") return setError("adClosed");
+    playEffect("win");
     dispatch(addEnergy(AD_REWARD));
     dispatch(closeModal());
   };
 
   return (
-    <Popup hero="bolt" title={t("getEnergy")} subtitle={t("adPitch")} closable={!busy} onClose={onClose}>
-      <View style={styles.group}>
-        {waiting && (
-          <View style={styles.line}>
-            <IconTile icon="timer" />
-            <Text style={styles.lineText}>{t("refillIn", { n: MAX_ENERGY })}</Text>
-            <Text style={styles.countdown}>{formatTime(seconds)}</Text>
+    <Popup icon="bolt" title={t("getEnergy")} subtitle={t("adPitch")} closable={!busy} onClose={onClose}>
+      <View style={styles.reward}>
+        <Tile size={74} look="gold">
+          <Icon name="bolt" size={36} color={colors.navy} />
+        </Tile>
+        <View style={styles.rewardTexts}>
+          <Txt style={styles.rewardLabel}>{t("reward")}</Txt>
+          <Txt style={styles.rewardBig}>{`+${AD_REWARD}`}</Txt>
+          <View style={styles.fromTo} accessible accessibilityLabel={`${energy} → ${energy + AD_REWARD}`}>
+            <Icon name="bolt" size={14} color={colors.gold} />
+            <Txt style={styles.fromToText}>{formatNumber(energy)}</Txt>
+            <Icon name="next" size={14} color={colors.muted} />
+            <Txt style={[styles.fromToText, styles.fromToGold]}>{formatNumber(energy + AD_REWARD)}</Txt>
           </View>
-        )}
-        <View style={[styles.line, waiting && styles.divider]}>
-          <IconTile icon="bolt" />
-          <Text style={styles.lineText}>{t("reward")}</Text>
-          <Text style={styles.rewardText}>{`+${AD_REWARD}`}</Text>
         </View>
       </View>
-      <Button shine label={t(isTestMode ? "testReward" : "watchAd")} icon="play" busy={busy} onPress={watch} />
-      {error && <Message text={t(error)} ok={false} />}
-      <Pressable
-        accessibilityRole="button"
-        disabled={busy}
-        onPress={() => {
-          playEffect("wind");
-          dispatch(openModal("vip"));
-        }}
-        style={({ pressed }) => [styles.offer, pressed && styles.pressed]}
-      >
-        <Icon name="crown" size={24} color={colors.gold} />
-        <View style={styles.offerTexts}>
-          <Text style={styles.offerTitle}>{t("unlimited")}</Text>
-          <Text style={styles.offerText}>{t("noAds")}</Text>
+      {waiting && (
+        <View style={styles.wait}>
+          <Icon name="timer" size={20} color={colors.sky} />
+          <Txt style={styles.lineText}>{t("refillIn", { n: MAX_ENERGY })}</Txt>
+          <Txt style={styles.countdown}>{formatTime(seconds)}</Txt>
         </View>
-        <Icon name="next" size={18} color={colors.muted} />
-      </Pressable>
+      )}
+      <Button big label={t("watchAd")} icon="play" busy={busy} onPress={watch} />
+      {error && <Message text={t(error)} ok={false} />}
+      <View style={styles.or}>
+        <View style={styles.orLine} />
+        <Txt style={styles.orText}>{t("or")}</Txt>
+        <View style={styles.orLine} />
+      </View>
+      <UnlimitedOffer disabled={busy} onPress={() => dispatch(openModal("vip"))} />
     </Popup>
+  );
+}
+
+/** La compra de energía ilimitada, con el aspecto del botón «Plus» y un brillo que la recorre. */
+export function UnlimitedOffer({ disabled, onPress }: { disabled?: boolean; onPress: () => void }) {
+  const t = useText();
+  const price = useAppSelector((s) => s.ui.vipPrice) ?? DEFAULT_PRICE;
+  const [width, setWidth] = useState(0);
+  const shine = useSharedValue(0);
+
+  useEffect(() => {
+    shine.set(withRepeat(withTiming(1, { duration: 2800, easing: Easing.linear }), -1));
+    return () => cancelAnimation(shine);
+  }, [shine]);
+
+  // El brillo cruza en la primera parte de la vuelta y luego descansa fuera de la tarjeta.
+  const shineStyle = useAnimatedStyle(() => ({
+    transform: [{ translateX: interpolate(shine.get(), [0, 0.4], [-70, width + 30], "clamp") }, { rotate: "18deg" }],
+  }));
+
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={`${t("unlimited")}. ${t("noAds")}. ${price}`}
+      disabled={disabled}
+      onPress={() => {
+        playEffect("wind");
+        onPress();
+      }}
+      style={[styles.offerEdge, disabled && styles.dim]}
+    >
+      {({ pressed }) => (
+        <LinearGradient
+          colors={["#7fb0ff", "#4d8bff", "#2f63ef"]}
+          start={{ x: 0, y: 0 }}
+          end={{ x: 1, y: 1 }}
+          style={[styles.offerFace, pressed && styles.offerPressed]}
+          onLayout={(e) => setWidth(e.nativeEvent.layout.width)}
+        >
+          <Animated.View style={[styles.shine, shineStyle]} />
+          <Tile size={48} look="gold">
+            <Icon name="crown" size={26} color={colors.navy} />
+          </Tile>
+          <View style={styles.offerTexts}>
+            <Txt style={styles.offerTitle} numberOfLines={2}>
+              {t("unlimited")}
+            </Txt>
+            <View style={styles.offerPerk}>
+              <Icon name="ban" size={14} color="#e6e8ff" />
+              <Txt style={styles.offerText}>{t("noAds")}</Txt>
+            </View>
+          </View>
+          <View style={styles.pricePill}>
+            <Txt style={styles.priceText}>{price}</Txt>
+          </View>
+        </LinearGradient>
+      )}
+    </Pressable>
   );
 }
 
@@ -127,7 +190,7 @@ function VipModal({ onClose }: ModalProps) {
 
   return (
     <Popup
-      hero="crown"
+      icon="crown"
       title={t("vipTitle")}
       subtitle={t(isVip ? "vipActive" : "vipSubtitle")}
       closable={!storeBusy}
@@ -137,7 +200,9 @@ function VipModal({ onClose }: ModalProps) {
         {BENEFITS.map(({ icon, text }, i) => (
           <View key={text} style={[styles.line, i > 0 && styles.divider]}>
             <IconTile icon={icon} />
-            <Text style={styles.lineText}>{t(text)}</Text>
+            <Txt style={styles.lineText} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8}>
+              {t(text)}
+            </Txt>
             <Icon name="check" size={20} color={isVip ? colors.green : "#ffffff40"} />
           </View>
         ))}
@@ -145,14 +210,9 @@ function VipModal({ onClose }: ModalProps) {
       {storeMessage && <Message text={t(storeMessage.key)} ok={storeMessage.ok} />}
       {!isVip && (
         <View>
-          <Button
-            shine
-            label={t("buy", { p: vipPrice ?? DEFAULT_PRICE })}
-            busy={storeBusy}
-            onPress={() => dispatch(buyVip())}
-          />
-          <Text style={styles.oneTime}>{t("oneTime")}</Text>
-          <Button plain textColor={colors.muted} label={t("restore")} disabled={storeBusy} onPress={() => dispatch(restoreVip())} />
+          <Button label={t("buy", { p: vipPrice ?? DEFAULT_PRICE })} busy={storeBusy} onPress={() => dispatch(buyVip())} />
+          <Txt style={styles.oneTime}>{t("oneTime")}</Txt>
+          <TextButton label={t("restore")} disabled={storeBusy} onPress={() => dispatch(restoreVip())} />
         </View>
       )}
     </Popup>
@@ -167,21 +227,22 @@ function SettingsModal({ onClose }: ModalProps) {
   const privacyOptions = useAppSelector((s) => s.ui.privacyOptions);
 
   return (
-    <Popup title={t("settings")} onClose={onClose}>
+    <Popup icon="settings" title={t("settings")} onClose={onClose}>
       <View style={styles.option}>
         <IconTile icon="music" />
-        <Text style={styles.lineText}>{t("music")}</Text>
+        <Txt style={styles.lineText}>{t("music")}</Txt>
         <Switch
           accessibilityLabel={t("music")}
           value={musicEnabled}
           onValueChange={() => {
             dispatch(toggleMusic());
           }}
-          trackColor={{ false: colors.line, true: colors.green }}
+          trackColor={{ false: "#081866", true: colors.green }}
           thumbColor="#fff"
         />
       </View>
       <Option icon="help" text={t("howToPlay")} onPress={() => dispatch(openModal("tutorial"))} />
+      <Option icon="share" text={t("share")} onPress={() => shareGame(t("shareMessage"), t("share"))} />
       <Option
         icon="shield"
         text={t("privacyPolicy")}
@@ -214,7 +275,7 @@ function LanguageModal({ onClose }: ModalProps) {
   const current = useAppSelector((s) => s.language.language);
 
   return (
-    <Popup title={t("language")} onClose={onClose}>
+    <Popup icon="language" title={t("language")} onClose={onClose}>
       <View style={styles.languages}>
         {LANGUAGES.map(({ code, name }) => (
           <Pressable
@@ -228,10 +289,10 @@ function LanguageModal({ onClose }: ModalProps) {
             style={({ pressed }) => [styles.language, code === current && styles.languageActive, pressed && styles.pressed]}
           >
             <Image source={FLAGS[code]} style={styles.flag} fadeDuration={0} />
-            <Text style={styles.lineText} numberOfLines={1}>
+            <Txt style={styles.languageName} numberOfLines={1} adjustsFontSizeToFit>
               {name}
-            </Text>
-            {code === current && <Icon name="check" size={20} color={colors.green} style={styles.check} />}
+            </Txt>
+            {code === current && <Icon name="check" size={20} color={colors.gold} style={styles.check} />}
           </Pressable>
         ))}
       </View>
@@ -242,10 +303,19 @@ function LanguageModal({ onClose }: ModalProps) {
 function IconTile({ icon }: { icon: IconName }) {
   return (
     <View style={styles.tile}>
-      <Icon name={icon} size={18} color={SOFT_TEAL} />
+      <Icon name={icon} size={18} color={colors.sky} />
     </View>
   );
 }
+
+/** Enlace a la ficha de Enigma en Google Play. */
+const STORE_URL = "https://play.google.com/store/apps/details?id=com.enigma.guesstheword";
+
+/** Abre el menú de compartir del teléfono con un mensaje en el idioma del jugador y el enlace de Play. */
+const shareGame = (message: string, title: string) => {
+  // Si el jugador lo cierra o el navegador no sabe compartir, no pasa nada.
+  Share.share({ message: `${message}\n${STORE_URL}`, url: STORE_URL, title: "Enigma" }, { dialogTitle: title }).catch(() => {});
+};
 
 function Option({ icon, text, onPress }: { icon: IconName; text: string; onPress: () => void }) {
   return (
@@ -258,56 +328,84 @@ function Option({ icon, text, onPress }: { icon: IconName; text: string; onPress
       style={({ pressed }) => [styles.option, pressed && styles.pressed]}
     >
       <IconTile icon={icon} />
-      <Text style={styles.lineText}>{text}</Text>
+      <Txt style={styles.lineText}>{text}</Txt>
       <Icon name="next" size={18} color={colors.muted} />
     </Pressable>
   );
 }
 
 function Message({ text, ok }: { text: string; ok: boolean }) {
-  const color = ok ? "#4ade80" : "#ff9a9d";
+  const color = ok ? "#7dffb3" : "#ffc2c8";
   return (
     <View style={styles.message} accessibilityLiveRegion="polite">
       <Icon name={ok ? "check" : "alert"} size={18} color={color} />
-      <Text style={[styles.messageText, { color }]}>{text}</Text>
+      <Txt style={[styles.messageText, { color }]}>{text}</Txt>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  group: { borderRadius: 18, backgroundColor: colors.panel, paddingHorizontal: 14 },
+  group: { borderRadius: 20, backgroundColor: colors.well, paddingHorizontal: 14 },
   line: { minHeight: 56, flexDirection: "row", alignItems: "center", gap: 12, paddingVertical: 8 },
-  divider: { borderTopWidth: 1, borderTopColor: "#ffffff14" },
-  lineText: { flex: 1, color: "#e2e8f0", fontSize: 15, fontWeight: "700" },
-  tile: {
-    width: 36, height: 36, borderRadius: 11, alignItems: "center", justifyContent: "center", backgroundColor: "#17ccbd24",
+  divider: { borderTopWidth: 1, borderTopColor: colors.line },
+  lineText: { flex: 1, color: colors.text, fontSize: 15, fontWeight: "800" },
+  tile: { width: 36, height: 36, borderRadius: 11, alignItems: "center", justifyContent: "center", backgroundColor: "#3f86ff4d" },
+  countdown: { color: colors.text, fontSize: 20, fontWeight: "900", fontVariant: ["tabular-nums"] },
+  reward: {
+    flexDirection: "row", alignItems: "center", gap: 16, padding: 14, borderRadius: 22, backgroundColor: colors.well,
+    borderWidth: 1.5, borderColor: "#ffc92859",
   },
-  countdown: { color: "#fff", fontSize: 22, fontWeight: "900", fontVariant: ["tabular-nums"] },
-  rewardText: { color: colors.gold, fontSize: 22, fontWeight: "900" },
-  offer: {
-    flexDirection: "row", alignItems: "center", gap: 12, paddingHorizontal: 16, paddingVertical: 11, borderRadius: 18,
-    borderWidth: 1, borderColor: "#17ccbd59", backgroundColor: "#17ccbd1a",
+  rewardTexts: { flex: 1, gap: 2 },
+  rewardLabel: { color: colors.muted, fontSize: 13, fontWeight: "800", textTransform: "uppercase", letterSpacing: 1 },
+  rewardBig: { color: colors.gold, fontSize: 38, lineHeight: 42, fontWeight: "900" },
+  fromTo: {
+    flexDirection: "row", alignItems: "center", gap: 5, alignSelf: "flex-start", paddingHorizontal: 9, paddingVertical: 3,
+    borderRadius: 10, backgroundColor: colors.hole,
   },
-  offerTexts: { flex: 1 },
-  offerTitle: { color: "#fff", fontSize: 15, fontWeight: "800" },
-  offerText: { color: colors.muted, fontSize: 13, marginTop: 1 },
-  oneTime: { color: "#94a3b8", fontSize: 12, fontWeight: "600", textAlign: "center", marginTop: 8 },
+  fromToText: { color: colors.text, fontSize: 14, fontWeight: "900", fontVariant: ["tabular-nums"] },
+  fromToGold: { color: colors.gold },
+  wait: {
+    flexDirection: "row", alignItems: "center", gap: 10, paddingHorizontal: 14, paddingVertical: 10, borderRadius: 18,
+    backgroundColor: colors.well,
+  },
+  or: { flexDirection: "row", alignItems: "center", gap: 10, marginVertical: -2 },
+  orLine: { flex: 1, height: 1, backgroundColor: colors.line },
+  orText: { color: colors.muted, fontSize: 13, fontWeight: "800", textTransform: "uppercase" },
+  offerEdge: { borderRadius: 22, backgroundColor: colors.blueEdge, paddingBottom: 4 },
+  offerFace: {
+    flexDirection: "row", alignItems: "center", gap: 12, paddingHorizontal: 12, paddingVertical: 12, borderRadius: 22,
+    borderWidth: 1.5, borderColor: "#ffffff73", overflow: "hidden",
+  },
+  offerPressed: { transform: [{ translateY: 3 }] },
+  dim: { opacity: 0.5 },
+  shine: { position: "absolute", top: -30, bottom: -30, left: 0, width: 36, backgroundColor: "#ffffff38" },
+  offerTexts: { flex: 1, gap: 3 },
+  offerTitle: { color: "#fff", fontSize: 16, lineHeight: 20, fontWeight: "900" },
+  offerPerk: { flexDirection: "row", alignItems: "center", gap: 5 },
+  offerText: { color: "#dde3ff", fontSize: 13, fontWeight: "700" },
+  pricePill: {
+    paddingHorizontal: 10, paddingVertical: 6, borderRadius: 12, backgroundColor: colors.gold, borderBottomWidth: 3,
+    borderBottomColor: colors.goldEdge,
+  },
+  priceText: { color: colors.navy, fontSize: 14, fontWeight: "900" },
+  oneTime: { color: colors.muted, fontSize: 13, fontWeight: "700", textAlign: "center", marginTop: 8 },
   pressed: { opacity: 0.7 },
   option: {
     minHeight: 56, flexDirection: "row", alignItems: "center", gap: 12, paddingHorizontal: 14, paddingVertical: 8,
-    borderRadius: 18, backgroundColor: colors.panel,
+    borderRadius: 20, backgroundColor: colors.well,
   },
   languages: { flexDirection: "row", flexWrap: "wrap", gap: 10 },
   language: {
-    flexGrow: 1, flexBasis: "46%", minWidth: 132, minHeight: 50, flexDirection: "row", alignItems: "center", gap: 8,
-    paddingHorizontal: 10, borderRadius: 14, borderWidth: 1.5, borderColor: colors.line, backgroundColor: colors.panel,
+    flexGrow: 1, flexBasis: "46%", minWidth: 128, minHeight: 50, flexDirection: "row", alignItems: "center", gap: 8,
+    paddingHorizontal: 8, borderRadius: 16, borderWidth: 2, borderColor: "transparent", backgroundColor: colors.well,
   },
-  check: { position: "absolute", top: -8, right: -6, borderRadius: 10, backgroundColor: colors.card },
-  flag: { width: 28, height: 21, borderRadius: 4 },
-  languageActive: { borderColor: colors.green },
+  languageActive: { borderColor: colors.gold },
+  check: { position: "absolute", top: -8, right: -6, borderRadius: 10, backgroundColor: colors.navy },
+  flag: { width: 26, height: 19.5, borderRadius: 4 },
+  languageName: { flex: 1, color: colors.text, fontSize: 14, fontWeight: "800" },
   message: {
-    flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 8, padding: 10, borderRadius: 10,
-    borderWidth: 1, borderColor: colors.line, backgroundColor: "#020617",
+    flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 8, padding: 10, borderRadius: 14,
+    backgroundColor: colors.well,
   },
-  messageText: { flexShrink: 1, fontSize: 13, fontWeight: "800", textAlign: "center" },
+  messageText: { flexShrink: 1, fontSize: 14, fontWeight: "800", textAlign: "center" },
 });

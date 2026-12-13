@@ -1,24 +1,30 @@
 import { useRouter } from "expo-router";
 import { useEffect, useRef } from "react";
-import { Image, StyleSheet, Text, useWindowDimensions, View } from "react-native";
+import { Image, StyleSheet, useWindowDimensions, View } from "react-native";
 import Animated, {
-  cancelAnimation, Easing, interpolate, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
+  cancelAnimation, Easing, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
 } from "react-native-reanimated";
 
-import LevelCard, { cardSize, LEVEL_BADGE_HEIGHT } from "@/components/LevelCard";
+import Button from "@/components/Button";
+import LevelCard, { cardSize } from "@/components/LevelCard";
 import Page from "@/components/Page";
-import PlayButton from "@/components/PlayButton";
+import Icon from "@/components/Icon";
+import Ribbon from "@/components/Ribbon";
 import TopBar from "@/components/TopBar";
+import Txt from "@/components/Txt";
+import { colors, formatNumber } from "@/components/theme";
 import { ENERGY_COST } from "@/data/energy";
 import { getLevel, isGameCompleted } from "@/data/levels";
 import { useArea } from "@/hooks/useArea";
 import { useText } from "@/i18n/useText";
 import { playEffect, setMusicTrack } from "@/services/sound";
-import { spendEnergy } from "@/store/actions";
+import { useAppActive } from "@/hooks/useAppActive";
+import { HOME_AD_EVERY_MS } from "@/services/ads";
+import { playInterstitial, spendEnergy } from "@/store/actions";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 
-/** Proporción del logo de fichas (alto / ancho). */
-const LOGO_RATIO = 286 / 900;
+/** Proporción del logo (alto / ancho). */
+const LOGO_RATIO = 300 / 1000;
 
 export default function Home() {
   const t = useText();
@@ -33,13 +39,23 @@ export default function Home() {
   const leaving = useRef(false);
   const { ref: areaRef, area, onLayout } = useArea();
 
-  const short = height < 680;
-  // Como en WordAlign: deja aire a los lados y cede sitio a las pistas en pantallas bajas.
-  const logoWidth = Math.min(420, width * 0.78, (height * (short ? 0.15 : 0.19) - 22) / LOGO_RATIO);
-  // La tarjeta ocupa lo que dejan libre el logo y el botón.
-  const card = cardSize(area.width * 0.95, area.height - LEVEL_BADGE_HEIGHT);
+  const short = height < 700;
+  const logoWidth = Math.min(440, width * 0.9, (height * (short ? 0.14 : 0.18)) / LOGO_RATIO);
+  // El tablero ocupa lo que dejan libre el logo, el nivel y el botón (con aire para la inclinación).
+  const card = cardSize(Math.min(area.width, 460) * 0.86, area.height * 0.88);
 
   useEffect(() => setMusicTrack("home"), []);
+
+  // Anuncio de pantalla completa cada minuto en el inicio; la cuenta se reinicia con cada ventana, anuncio o salida de la app.
+  const active = useAppActive();
+  const busy = useAppSelector((s) => s.ui.modal !== null || s.ui.adShowing || s.ui.houseAd !== null);
+  useEffect(() => {
+    if (isVip || !active || busy) return;
+    const timer = setTimeout(() => {
+      if (!leaving.current) dispatch(playInterstitial());
+    }, HOME_AD_EVERY_MS);
+    return () => clearTimeout(timer);
+  }, [isVip, active, busy, dispatch]);
 
   const play = () => {
     if (leaving.current || completed) return;
@@ -47,68 +63,78 @@ export default function Home() {
       playEffect("error");
       return;
     }
-    playEffect("wind");
     leaving.current = true;
     router.replace("/GameRoom");
   };
 
   return (
     <Page look="home">
-      <TopBar compact={short} />
+      <TopBar />
       <View style={styles.body}>
-        <Logo width={logoWidth} />
+        <Logo width={logoWidth} top={Math.round(height * (short ? 0.025 : 0.045))} />
         <View ref={areaRef} style={styles.cardArea} onLayout={onLayout}>
           {area.height > 0 && (
-            <LevelCard number={level.number} clues={level.clues} completed={completed} width={card.width} height={card.height} />
+            <LevelCard
+              tilt
+              number={level.number}
+              clues={level.clues}
+              completed={completed}
+              width={card.width}
+              height={card.height}
+            />
           )}
         </View>
-        <View style={styles.bottom}>
-          <Text style={styles.cta}>{t("whatWord")}</Text>
-          <PlayButton label={t("play")} cost={isVip ? "free" : ENERGY_COST} disabled={completed} onPress={play} />
+        <View style={[styles.bottom, { gap: short ? 10 : 14 }]}>
+          {!completed && <Ribbon small={short} label={t("levelLabel")} number={formatNumber(level.number)} />}
+          <View style={styles.play}>
+            <Button big label={t("play")} cost={isVip ? "free" : ENERGY_COST} disabled={completed} onPress={play} />
+          </View>
+          <View style={styles.cta}>
+            <Icon name="help" size={20} color={colors.sky} />
+            <Txt style={styles.ctaText}>{t("whatWord")}</Txt>
+          </View>
         </View>
       </View>
     </Page>
   );
 }
 
-/** Logo de fichas que flota, con el subtítulo en el idioma del juego (como en WordAlign). */
-function Logo({ width }: { width: number }) {
+/** Logo con el lema debajo, flotando suavemente. */
+function Logo({ width, top }: { width: number; top: number }) {
   const t = useText();
   const float = useSharedValue(0);
 
   useEffect(() => {
-    float.set(withRepeat(withTiming(1, { duration: 2200, easing: Easing.inOut(Easing.ease) }), -1, true));
+    float.set(withRepeat(withTiming(1, { duration: 2800, easing: Easing.inOut(Easing.sin) }), -1, true));
     return () => cancelAnimation(float);
   }, [float]);
 
-  const style = useAnimatedStyle(() => ({
-    transform: [{ translateY: interpolate(float.get(), [0, 1], [0, -10]) }, { scale: interpolate(float.get(), [0, 1], [1, 1.03]) }],
-  }));
+  // Sube y baja unos pocos píxeles, despacio: se nota vivo sin distraer.
+  const style = useAnimatedStyle(() => ({ transform: [{ translateY: -5 + float.get() * 10 }] }));
 
   return (
-    <Animated.View style={[styles.logo, style]} accessible accessibilityRole="image" accessibilityLabel="Enigma">
+    <Animated.View style={[styles.logo, { marginTop: top }, style]} accessible accessibilityRole="image" accessibilityLabel="Enigma">
       <Image
         source={require("@/assets/images/logo.webp")}
         style={{ width, height: width * LOGO_RATIO }}
         resizeMode="contain"
         fadeDuration={0}
       />
-      <Text style={styles.tagline}>{t("tagline")}</Text>
+      <Txt style={styles.tagline}>{t("tagline")}</Txt>
     </Animated.View>
   );
 }
 
 const styles = StyleSheet.create({
-  body: { flex: 1, alignItems: "center" },
-  logo: { alignItems: "center", marginTop: 18 },
+  body: { flex: 1, width: "100%", maxWidth: 560, alignSelf: "center", alignItems: "center" },
+  logo: { alignItems: "center" },
   tagline: {
-    color: "#fff", fontSize: 17, fontWeight: "900", letterSpacing: 2, textAlign: "center", marginTop: 4,
-    textShadowColor: "#06214f", textShadowOffset: { width: 0, height: 2 }, textShadowRadius: 4,
+    color: "#fff", fontSize: 16, fontWeight: "900", letterSpacing: 3, textAlign: "center", marginTop: 2,
+    textShadowColor: "#0a2a7a", textShadowOffset: { width: 0, height: 2 }, textShadowRadius: 4,
   },
   cardArea: { flex: 1, alignSelf: "stretch", alignItems: "center", justifyContent: "center", minHeight: 190 },
-  bottom: { alignItems: "center", gap: 18, paddingTop: 12, paddingBottom: 18 },
-  cta: {
-    color: "#fff", fontWeight: "800", fontSize: 14, backgroundColor: "#ffffff15", paddingHorizontal: 15, paddingVertical: 5,
-    borderRadius: 15, overflow: "hidden",
-  },
+  bottom: { alignSelf: "stretch", alignItems: "center", paddingTop: 8, paddingBottom: 4 },
+  cta: { flexDirection: "row", alignItems: "center", gap: 8 },
+  ctaText: { color: colors.sky, fontSize: 16, fontWeight: "900" },
+  play: { width: "100%", maxWidth: 320 },
 });

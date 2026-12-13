@@ -5,6 +5,7 @@ import { Provider } from "react-redux";
 import { PersistGate } from "redux-persist/integration/react";
 
 import AppManager from "@/components/AppManager";
+import HouseAd from "@/components/HouseAd";
 import Modals from "@/components/Modals";
 import { colors } from "@/components/theme";
 import { persistor, store } from "@/store/store";
@@ -25,6 +26,7 @@ export default function RootLayout() {
           }}
         />
         <Modals />
+        <HouseAd />
       </PersistGate>
     </Provider>
   );

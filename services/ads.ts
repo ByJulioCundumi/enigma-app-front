@@ -9,16 +9,15 @@ const UNIT_IDS: Record<Kind, string> = {
   interstitial: "ca-app-pub-4432010611800941/8763755918",
 };
 
-/** El intersticial solo sale entre niveles: tras 2 niveles y 2 minutos sin anuncios. */
-const MIN_LEVELS = 2;
-const MIN_GAP_MS = 2 * 60 * 1000;
+/** El intersticial sale cada minuto en el inicio y cada 2 minutos durante la partida, como en Focus y GridAlign. */
+export const HOME_AD_EVERY_MS = 60 * 1000;
+export const GAME_AD_EVERY_MS = 2 * 60 * 1000;
 const LOAD_TIMEOUT_MS = 15_000;
 
 let sdk: AdsSdk | null = null;
 let ready = false;
 let starting: Promise<boolean> | null = null;
-let levelsSinceAd = 0;
-let lastAdAt = Date.now();
+let showing = false;
 
 const prepareSdk = async (onPrivacyOptions: (required: boolean) => void) => {
   if (isTestMode) return false;
@@ -94,15 +93,12 @@ const createSlot = (kind: Kind) => {
         show = () =>
           new Promise<boolean>((done) => {
             finish = done;
-            lastAdAt = Date.now();
-            levelsSinceAd = 0;
             ad.show().catch(end);
           });
         resolve();
       });
       if (isRewarded) on(RewardedAdEventType.EARNED_REWARD, () => (earned = true));
       on(AdEventType.CLOSED, () => {
-        lastAdAt = Date.now();
         end();
       });
       on(AdEventType.ERROR, () => {
@@ -135,7 +131,8 @@ export type RewardResult = "earned" | "closed" | "failed";
 
 /** Muestra el anuncio con premio. La espera máxima es solo para cargarlo, no para verlo. */
 export const showRewarded = async (): Promise<RewardResult> => {
-  if (isTestMode) return "earned";
+  // Expo Go y la web no tienen AdMob: se comportan como sin internet y sale el anuncio propio.
+  if (isTestMode) return "failed";
   try {
     if (!(await startAds())) return "failed";
     await rewarded.load();
@@ -145,10 +142,21 @@ export const showRewarded = async (): Promise<RewardResult> => {
   }
 };
 
-/** Se llama al pasar de nivel. Nunca hace esperar: si no hay anuncio listo, sigue. */
-export const maybeShowInterstitial = async (isVip: boolean) => {
-  levelsSinceAd += 1;
-  if (isVip || !ready || levelsSinceAd < MIN_LEVELS || Date.now() - lastAdAt < MIN_GAP_MS) return;
-  if (interstitial.isReady()) await interstitial.present();
+/**
+ * Anuncio de pantalla completa. Nunca hace esperar a que cargue: si no hay uno listo, devuelve false
+ * y deja otro cargando para la próxima vez.
+ */
+export const showInterstitial = async (): Promise<boolean> => {
+  if (isTestMode || showing) return false;
+  if (!ready) {
+    startAds().catch(() => {});
+    return false;
+  }
+  let shown = false;
+  if (interstitial.isReady()) {
+    showing = true;
+    shown = await interstitial.present().finally(() => (showing = false));
+  }
   interstitial.load().catch(() => {});
+  return shown;
 };
