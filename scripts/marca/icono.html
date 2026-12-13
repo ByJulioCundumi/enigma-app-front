@@ -1,6 +1,7 @@
 <!doctype html><meta charset="utf-8">
-<!-- Icono de Enigma, 1024x1024, con el estilo del juego: una lupa dorada y gruesa que descubre la ficha del «?»
-     (la misma del logo), con dos fichas de letras detrás, sobre el azul de la portada y su pared de fichas.
+<!-- Icono de Enigma, 1024x1024: el logo de la portada en dos filas de fichas, E N I / G M A. Fichas blancas con canto
+     azul y letra azul marino, cada una con un leve vaivén; la I es la ficha dorada con la lupa (el cristal con el «?»
+     es el punto y el mango, el palo). Sobre el azul de la portada y su pared de fichas.
      ?capa=completo | fondo y frente (capas del icono adaptable) | mono (silueta).
      Lo convierte en los iconos de la app: python scripts/marca/generar.py -->
 <style>
@@ -13,9 +14,10 @@ text{font-family:"Arial Rounded MT Bold","Segoe UI Black",sans-serif}
 <script>
 const capa = new URLSearchParams(location.search).get("capa") ?? "completo";
 const mono = capa === "mono";
-const NAVY = "#14256e";
+// Colores de components/theme.ts.
+const NAVY = "#14256e", OUTLINE = "#0a1a5c";
 
-/* ---------- Fondo: degradado de la portada, luz detrás de la lupa y pared de fichas ---------- */
+/* ---------- Fondo: degradado de la portada, luz en el centro y pared de fichas ---------- */
 const CELL = 170, SIDE = CELL * 0.78;
 let wall = "";
 for (let r = -2; r < 10; r++)
@@ -25,79 +27,69 @@ for (let r = -2; r < 10; r++)
   }
 const fondo = `
   <rect width="1024" height="1024" fill="url(#cielo)"/>
-  <rect width="1024" height="1024" fill="url(#luz)"/>
-  <g transform="rotate(-14 512 512)">${wall}</g>`;
+  <g transform="rotate(-14 512 512)">${wall}</g>
+  <rect width="1024" height="1024" fill="url(#luz)"/>`;
 
-/* ---------- Ficha con canto, como las del juego ---------- */
-const ficha = ({ cx, cy, size, rot, face, edge, shine, letter, ink, outline }) => {
-  const d = size * 0.09, r = size * 0.26, h = size / 2, o = size * 0.075;
-  if (mono) return `<g transform="translate(${cx} ${cy}) rotate(${rot})"><rect x="${-h}" y="${-h}" width="${size}" height="${size + d}" rx="${r}" fill="#fff"/></g>`;
-  return `<g transform="translate(${cx} ${cy}) rotate(${rot})">
-    ${outline ? `<rect x="${-h - o}" y="${-h - o}" width="${size + o * 2}" height="${size + d + o * 2}" rx="${r + o}" fill="${NAVY}" filter="url(#sombra)"/>` : ""}
-    <rect x="${-h}" y="${-h}" width="${size}" height="${size + d}" rx="${r}" fill="${edge}" ${outline ? "" : `filter="url(#sombra)"`}/>
-    <rect x="${-h}" y="${-h}" width="${size}" height="${size}" rx="${r}" fill="${face}"/>
-    <rect x="${-h + size * 0.09}" y="${-h + size * 0.07}" width="${size * 0.82}" height="${size * 0.28}" rx="${size * 0.14}" fill="#fff" opacity="${shine}"/>
-    <text x="0" y="${size * 0.3}" text-anchor="middle" font-size="${size * 0.8}" fill="${ink}">${letter}</text>
-  </g>`;
+/* ---------- Fichas ---------- */
+// Como components/Tile.tsx: contorno marino, canto, cara con degradado, brillo arriba y letra.
+const ficha = ({ s, oro = false, letra = "" }) => {
+  const h = s / 2, d = s * 0.085, r = s * 0.25, o = s * 0.06;
+  if (mono) return `<rect x="${-h}" y="${-h}" width="${s}" height="${s}" rx="${r}" fill="#fff"/>`;
+  return `
+    <rect x="${-h - o}" y="${-h - o}" width="${s + o * 2}" height="${s + o * 2}" rx="${r + o}" fill="${OUTLINE}" filter="url(#sombra)"/>
+    <rect x="${-h}" y="${-h}" width="${s}" height="${s}" rx="${r}" fill="${oro ? "#d48700" : "#9fbaf5"}"/>
+    <rect x="${-h}" y="${-h}" width="${s}" height="${s - d}" rx="${r}" fill="url(#${oro ? "oro" : "papel"})"/>
+    <rect x="${-h + s * 0.08}" y="${-h + s * 0.06}" width="${s * 0.84}" height="${s * 0.24}" rx="${s * 0.12}" fill="#fff" opacity="${oro ? 0.5 : 0.85}"/>
+    ${letra ? `<text x="0" y="${s * 0.23}" text-anchor="middle" font-size="${s * 0.66}" fill="${NAVY}">${letra}</text>` : ""}`;
 };
 
-/* ---------- Lupa ---------- */
-const C = { x: 448, y: 440 };            // centro del cristal
-const RING = 252, GLASS = 200;          // radio exterior del aro y del cristal
-const ang = Math.PI / 4;                 // el mango sale hacia abajo a la derecha
-const hx = (d) => C.x + Math.cos(ang) * d, hy = (d) => C.y + Math.sin(ang) * d;
+// La I: lupa marina dentro de la ficha dorada. En la silueta, la lupa se cala.
+const lupa = (s, tinta) => {
+  const h = s / 2, cara = s - s * 0.085, cy = -h + cara * 0.37, r = s * 0.23;
+  const top = cy + r + 2, bottom = -h + cara - s * 0.09;
+  return `
+    <rect x="${-s * 0.094}" y="${top - s * 0.04}" width="${s * 0.188}" height="${bottom - top + s * 0.04}" rx="${s * 0.094}" fill="${tinta}"/>
+    <rect x="${-s * 0.123}" y="${top - s * 0.058}" width="${s * 0.246}" height="${s * 0.116}" rx="${s * 0.043}" fill="${tinta}"/>
+    <circle cx="0" cy="${cy}" r="${r + s * 0.065}" fill="${tinta}"/>
+    ${mono ? "" : `<circle cx="0" cy="${cy}" r="${r}" fill="url(#cristal)"/>
+    <text x="0" y="${cy + r * 0.56}" text-anchor="middle" font-size="${r * 1.6}" fill="${NAVY}">?</text>
+    <path d="M${-r * 0.62} ${cy - r * 0.12}A${r * 0.64} ${r * 0.64} 0 0 1 ${-r * 0.12} ${cy - r * 0.62}" fill="none" stroke="#fff" stroke-width="${s * 0.036}" stroke-linecap="round" opacity=".9"/>`}`;
+};
 
-const mango = mono
-  ? `<g transform="translate(${hx(RING - 20)} ${hy(RING - 20)}) rotate(45)"><rect x="0" y="-64" width="320" height="128" rx="64" fill="#fff"/></g>`
-  : `<g transform="translate(${hx(RING - 20)} ${hy(RING - 20)}) rotate(45)" filter="url(#sombra)">
-      <rect x="-14" y="-82" width="352" height="164" rx="82" fill="${NAVY}"/>
-      <rect x="0" y="-64" width="96" height="128" rx="30" fill="url(#oroLado)"/>
-      <rect x="84" y="-64" width="240" height="128" rx="64" fill="url(#azulLado)"/>
-      <rect x="110" y="-44" width="180" height="26" rx="13" fill="#fff" opacity=".35"/>
-    </g>`;
+/* ---------- E N I / G M A ---------- */
+const S = 262, PASO = 290;
+const letras = ["E", "N", "I", "G", "M", "A"];
+const giros = [-6, 4, -3, 5, -4, 6];
+const pos = (i) => [512 + (i % 3 - 1) * PASO, 512 + (i < 3 ? -1 : 1) * (PASO / 2 + 8)];
+
+const fichas = letras.map((l, i) => {
+  const [x, y] = pos(i), s = l === "I" ? S + 10 : S;
+  if (!mono) {
+    const dentro = l === "I" ? `${ficha({ s, oro: true })}${lupa(s, NAVY)}` : ficha({ s, letra: l });
+    return `<g transform="translate(${x} ${y}) rotate(${giros[i]})">${dentro}</g>`;
+  }
+  // Silueta: ficha blanca con la letra (o la lupa) calada.
+  const marca = l === "I" ? lupa(s, "#000") : `<text x="0" y="${s * 0.23}" text-anchor="middle" font-size="${s * 0.66}" fill="#000">${l}</text>`;
+  return `<mask id="m${i}"><rect x="${-s}" y="${-s}" width="${s * 2}" height="${s * 2}" fill="#fff"/>${marca}</mask>
+    <g transform="translate(${x} ${y}) rotate(${giros[i]})"><g mask="url(#m${i})">${ficha({ s })}</g></g>`;
+}).join("");
 
 const destello = (sx, sy, r) =>
-  `<path d="M${sx} ${sy - r}Q${sx + r * 0.16} ${sy - r * 0.16} ${sx + r} ${sy}Q${sx + r * 0.16} ${sy + r * 0.16} ${sx} ${sy + r}Q${sx - r * 0.16} ${sy + r * 0.16} ${sx - r} ${sy}Q${sx - r * 0.16} ${sy - r * 0.16} ${sx} ${sy - r}Z" fill="#fff" stroke="${NAVY}" stroke-width="10" stroke-linejoin="round" paint-order="stroke"/>`;
-
-const lupa = mono
-  ? `<mask id="hueco"><rect width="1024" height="1024" fill="#fff"/>
-       <circle cx="${C.x}" cy="${C.y}" r="${GLASS}" fill="#000"/></mask>
-     <circle cx="${C.x}" cy="${C.y}" r="${RING}" fill="#fff" mask="url(#hueco)"/>
-     <g transform="translate(${C.x} ${C.y + 6}) rotate(-8)">
-       <mask id="signo"><rect x="-200" y="-200" width="400" height="400" fill="#fff"/>
-         <text x="0" y="${232 * 0.3}" text-anchor="middle" font-size="${232 * 0.8}" fill="#000">?</text></mask>
-       <rect x="-116" y="-116" width="232" height="253" rx="60" fill="#fff" mask="url(#signo)"/>
-     </g>`
-  : `<circle cx="${C.x}" cy="${C.y}" r="${RING + 18}" fill="${NAVY}" filter="url(#sombra)"/>
-     <circle cx="${C.x}" cy="${C.y + 12}" r="${RING}" fill="#d48700"/>
-     <circle cx="${C.x}" cy="${C.y}" r="${RING}" fill="url(#oroAro)"/>
-     <circle cx="${C.x}" cy="${C.y}" r="${GLASS + 16}" fill="${NAVY}"/>
-     <circle cx="${C.x}" cy="${C.y}" r="${GLASS}" fill="url(#cristal)"/>
-     ${ficha({ cx: C.x, cy: C.y - 4, size: 232, rot: -8, face: "url(#oro)", edge: "#d48700", shine: 0.45, letter: "?", ink: NAVY, outline: true })}
-     <path d="M${C.x - 150} ${C.y - 40}A160 160 0 0 1 ${C.x - 40} ${C.y - 152}" fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round" opacity=".75"/>
-     <circle cx="${C.x - 160}" cy="${C.y - 2}" r="13" fill="#fff" opacity=".75"/>
-     <path d="M${C.x - RING + 34} ${C.y - 60}A${RING - 26} ${RING - 26} 0 0 1 ${C.x - 60} ${C.y - RING + 34}" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" opacity=".55"/>`;
-
-const fichas = `
-  ${ficha({ cx: 790, cy: 214, size: 214, rot: 12, face: "url(#papel)", edge: "#9fbaf5", shine: 0.55, letter: "A", ink: NAVY })}
-  ${ficha({ cx: 222, cy: 790, size: 196, rot: -10, face: "url(#papel)", edge: "#9fbaf5", shine: 0.55, letter: "Z", ink: NAVY })}`;
-
-const brillos = mono ? "" : `${destello(742, 470, 40)}${destello(806, 410, 18)}${destello(150, 230, 26)}`;
+  `<path d="M${sx} ${sy - r}Q${sx + r * 0.16} ${sy - r * 0.16} ${sx + r} ${sy}Q${sx + r * 0.16} ${sy + r * 0.16} ${sx} ${sy + r}Q${sx - r * 0.16} ${sy + r * 0.16} ${sx - r} ${sy}Q${sx - r * 0.16} ${sy - r * 0.16} ${sx} ${sy - r}Z" fill="#fff" stroke="${OUTLINE}" stroke-width="10" stroke-linejoin="round" paint-order="stroke"/>`;
+// En el icono adaptable quedarían cortados por el recorte: solo van en el completo.
+const brillos = capa === "completo" ? `${destello(880, 150, 36)}${destello(140, 880, 26)}` : "";
 
 // El icono adaptable recorta los bordes: su frente cabe entero en el círculo seguro (66 de 108 dp).
-const escala = capa === "completo" ? 1 : 0.6;
-const arte = `<g transform="translate(512 512) scale(${escala}) translate(-512 -512)">${fichas}${mango}${lupa}${brillos}</g>`;
+const escala = capa === "completo" ? 0.93 : 0.6;
+const arte = `<g transform="translate(512 512) scale(${escala}) translate(-512 -512)">${fichas}${brillos}</g>`;
 
 document.getElementById("icono").innerHTML = `<defs>
     <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
       <stop stop-color="#4a8dff"/><stop offset=".35" stop-color="#2560f5"/><stop offset=".7" stop-color="#1a43cf"/><stop offset="1" stop-color="#0f2a92"/>
     </linearGradient>
-    <radialGradient id="luz" cx=".44" cy=".43" r=".55"><stop stop-color="#8fc1ff" stop-opacity=".6"/><stop offset="1" stop-color="#8fc1ff" stop-opacity="0"/></radialGradient>
-    <linearGradient id="papel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#e4ecff"/></linearGradient>
-    <linearGradient id="oro" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffdf6e"/><stop offset="1" stop-color="#ffb81c"/></linearGradient>
-    <linearGradient id="oroAro" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe680"/><stop offset=".55" stop-color="#ffc928"/><stop offset="1" stop-color="#f0a010"/></linearGradient>
-    <linearGradient id="oroLado" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe680"/><stop offset="1" stop-color="#e09400"/></linearGradient>
-    <linearGradient id="azulLado" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6fa6ff"/><stop offset=".6" stop-color="#3f86ff"/><stop offset="1" stop-color="#1f4fc9"/></linearGradient>
+    <radialGradient id="luz" cx=".5" cy=".47" r=".5"><stop stop-color="#a9d1ff" stop-opacity=".7"/><stop offset="1" stop-color="#8fc1ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="papel" x1="0" y1="0" x2="0" y2="1"><stop offset=".3" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe9ff"/></linearGradient>
+    <linearGradient id="oro" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe27a"/><stop offset=".55" stop-color="#ffc928"/><stop offset="1" stop-color="#ffad14"/></linearGradient>
     <radialGradient id="cristal" cx=".38" cy=".32" r=".8"><stop stop-color="#e9f3ff"/><stop offset=".6" stop-color="#a9cdff"/><stop offset="1" stop-color="#6f9ff0"/></radialGradient>
     <filter id="sombra" x="-30%" y="-30%" width="160%" height="170%">
       <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#061040" flood-opacity=".5"/>

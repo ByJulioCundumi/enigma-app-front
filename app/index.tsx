@@ -87,7 +87,7 @@ export default function Home() {
         <View style={[styles.bottom, { gap: short ? 10 : 14 }]}>
           {!completed && <Ribbon small={short} label={t("levelLabel")} number={formatNumber(level.number)} />}
           <View style={styles.play}>
-            <Button big label={t("play")} cost={isVip ? "free" : ENERGY_COST} disabled={completed} onPress={play} />
+            <Button big label={t("play")} cost={ENERGY_COST} disabled={completed} onPress={play} />
           </View>
           <View style={styles.cta}>
             <Icon name="help" size={20} color={colors.sky} />

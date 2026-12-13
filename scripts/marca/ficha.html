@@ -16,9 +16,12 @@ body{overflow:hidden;color:#fff;font-family:"Segoe UI Black","Segoe UI",sans-ser
 h1{position:absolute;left:50px;right:50px;top:64px;height:250px;display:grid;place-content:center;text-align:center;
   font-size:88px;line-height:1.08;letter-spacing:-1px;text-shadow:0 6px 0 #06214f55,0 12px 30px #06214f66}
 h1 em,.lema em{font-style:normal;color:#ffd44d}
-.movil{position:absolute;left:50%;top:360px;width:686px;transform:translateX(-50%);padding:15px;border-radius:92px;
+/* Teléfono actual (pantalla 20:9) con la cámara frontal arriba, en el centro. */
+.movil{position:absolute;left:50%;top:350px;width:664px;transform:translateX(-50%);padding:15px;border-radius:92px;
   background:linear-gradient(150deg,#42506f,#0b1226 22%,#0b1226 78%,#36435f);box-shadow:0 50px 90px #020a2a99,0 0 0 3px #7f9cd455}
 .movil img{display:block;width:100%;border-radius:78px}
+.movil::after{content:"";position:absolute;left:50%;top:40px;width:30px;height:30px;margin-left:-15px;border-radius:50%;
+  background:radial-gradient(circle at 40% 38%,#3a4a78,#05070f 60%);box-shadow:0 0 0 4px #05070fcc}
 .grafico{width:1024px;height:500px}
 .grafico .logo{position:absolute;left:40px;top:34px;width:430px;filter:drop-shadow(0 10px 18px #06214f88)}
 .lema{position:absolute;left:46px;top:192px;font-size:33px;line-height:1.25;letter-spacing:-.3px;text-shadow:0 3px 0 #06214f66}

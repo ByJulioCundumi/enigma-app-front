@@ -87,7 +87,8 @@ export default function GameRoom() {
     Vibration.vibrate(300);
   });
   const totalTime = baseTime + extraTimes * EXTRA_SECONDS;
-  const cost = isVip ? "free" : ENERGY_COST;
+  // El VIP ve los mismos precios que todos, para que la partida se vea igual, pero spendEnergy no le descuenta nada.
+  const cost = ENERGY_COST;
   // Cada ayuda duplica su precio con cada uso en el nivel; al pasar o reintentar vuelve a empezar.
   const hintPrice = helpPrice(hintsUsed);
   const timePrice = helpPrice(extraTimes);
@@ -365,8 +366,8 @@ export default function GameRoom() {
         </View>
         <GameActions
           narrow={width < 390}
-          hintCost={isVip ? "free" : hintPrice}
-          timeCost={isVip ? "free" : timePrice}
+          hintCost={hintPrice}
+          timeCost={timePrice}
           disabled={status !== "playing"}
           hintDisabled={hintDisabled}
           onClear={clear}

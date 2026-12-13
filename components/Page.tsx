@@ -109,5 +109,6 @@ export const TileWall = memo(function TileWall() {
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: colors.bg },
   content: { flex: 1 },
-  backdrop: { position: "absolute", left: 0, right: 0, top: 0, bottom: 0, pointerEvents: "none" },
+  // Recorta la pared girada, más grande que la pantalla: en la web ensancharía la página y descentraría las ventanas.
+  backdrop: { position: "absolute", left: 0, right: 0, top: 0, bottom: 0, overflow: "hidden", pointerEvents: "none" },
 });

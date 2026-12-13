@@ -175,10 +175,10 @@ export function UnlimitedOffer({ disabled, onPress }: { disabled?: boolean; onPr
   );
 }
 
+/** Lo que da el VIP: energía ilimitada (jugar, pistas y tiempo extra no gastan), ningún anuncio, y para siempre. */
 const BENEFITS: { icon: IconName; text: TextKey }[] = [
   { icon: "infinite", text: "unlimited" },
   { icon: "ban", text: "noAds" },
-  { icon: "hint", text: "freeHelp" },
   { icon: "crown", text: "forever" },
 ];
 

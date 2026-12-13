@@ -1,11 +1,11 @@
-/* Abre la versión web y guarda capturas para Google Play, como un teléfono de 1080x1920 (9:16, lo que acepta Play).
+/* Abre la versión web y guarda capturas para Google Play, como un teléfono actual de 1080x2400 (20:9, 360x800 a 3x).
    Uso: npx expo start  y, en otra terminal,  node scripts/marca/capturas.mjs <carpeta> */
 import { spawn } from "node:child_process";
 import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-// Con "web" como segundo argumento: teléfono de 360x800 (9:20), el formato de las capturas de jctoolsdev.com.
+// Con "web" como segundo argumento: el mismo teléfono a 2x (720x1600), el formato de las capturas de jctoolsdev.com.
 const OUT = process.argv[2], WEB = process.argv[3] === "web", APP = "http://localhost:8081/";
 const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
 // Nivel 31: GATO / CAT. En la partida se ven las dos primeras letras escritas; luego se completa para el nivel superado.
@@ -57,9 +57,7 @@ try {
   };
 
   await send("Page.enable");
-  await send("Emulation.setDeviceMetricsOverride", WEB
-    ? { width: 360, height: 800, deviceScaleFactor: 2, mobile: true }
-    : { width: 405, height: 720, deviceScaleFactor: 1080 / 405, mobile: true });
+  await send("Emulation.setDeviceMetricsOverride", { width: 360, height: 800, deviceScaleFactor: WEB ? 2 : 3, mobile: true });
   const type = async (letters) => {
     for (const letter of letters) {
       await press(letter);
