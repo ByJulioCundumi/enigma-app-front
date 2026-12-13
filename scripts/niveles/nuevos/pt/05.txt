@@ -1,0 +1,500 @@
+LOCOMOTIVA|Trem|Vapor|Máquina|Puxa
+ASPIRINA|Comprimido|Dor de cabeça|Febre|Farmácia
+POMADA|Creme|Passar|Pele|Farmácia
+ESPARADRAPO|Fita|Colar|Ferida|Farmácia
+GAZE|Ferida|Algodão|Atadura|Branca
+ESTETOSCÓPIO|Médico|Coração|Ouvir|Pescoço
+RADIOGRAFIA|Raio X|Ossos|Chapa|Hospital
+ECOGRAFIA|Gravidez|Bebê|Ultrassom|Gel
+MÁSCARA|Boca|Nariz|Cobrir|Pandemia
+CATAPORA|Bolinhas|Coceira|Crianças|Vírus
+SARAMPO|Manchas vermelhas|Vacina|Vírus|Febre
+GRIPE|Febre|Vírus|Inverno|Cama
+PIGARRO|Garganta|Raspar|Catarro|Fumante
+CEFALEIA|Dor de cabeça|Luz|Forte|Náusea
+INSOLAÇÃO|Sol|Calor|Tontura|Praia
+TONTURA|Barco|Voltas|Náusea|Vertigem
+SÍNCOPE|Cair|Perder os sentidos|Pálido|Fraqueza
+CONTRATURA|Músculo|Dor|Rígido|Massagem
+ENTORSE|Tornozelo|Torção|Inchaço|Atadura
+FRATURA|Osso|Quebrar|Gesso|Raio X
+OPERAÇÃO|Cirurgião|Centro cirúrgico|Anestesia|Cirurgia
+PACIENTE|Hospital|Doente|Médico|Espera
+EMERGÊNCIA|Hospital|Ambulância|Grave|Rápido
+PEDIATRA|Crianças|Médico|Vacinas|Consulta
+OCULISTA|Olhos|Óculos|Vista|Letras
+CARDIOLOGIA|Coração|Especialidade|Eletro|Batimentos
+CONGRESSO|Deputados|Leis|Plenário|Votar
+DEPUTADO|Congresso|Eleito|Cadeira|Partido
+SENADOR|Senado|Político|Eleito|Câmara alta
+MINISTRO|Governo|Pasta|Presidente|Ministério
+GOVERNADOR|Estado|Província|Governo|Eleito
+CONSTITUIÇÃO|Carta magna|Leis|Direitos|Nação
+REFERENDO|Votar|Consulta|Sim ou não|Povo
+CÉDULA|Urna|Eleições|Papel|Escolher
+URNA|Votos|Caixa|Eleições|Cinzas
+COMÍCIO|Palanque|Discurso|Candidato|Multidão
+PARTIDO|Político|Filiados|Eleições|Legenda
+DEBATE|Discussão|Candidatos|Argumentos|Televisão
+PIQUETE|Paralisação|Trabalhadores|Protesto|Portão
+SINDICALISTA|Trabalhadores|Greve|Direitos|Líder
+CARESTIA|Preços|Sobem|Custo de vida|Dinheiro
+CADERNETA|Guardar|Dinheiro|Banco|Futuro
+INVESTIMENTO|Dinheiro|Lucro|Bolsa|Risco
+HIPOTECA|Casa|Banco|Empréstimo|Parcelas
+TAXA|Banco|Porcentagem|Empréstimo|Cobrança
+BANQUEIRO|Banco|Dinheiro|Terno|Empréstimos
+PORTA MOEDAS|Moedas|Bolsa|Zíper|Pequeno
+COFRINHO|Porquinho|Moedas|Poupar|Fenda
+RECIBO|Comprovante|Pagamento|Papel|Loja
+DESCONTO|Abatimento|Porcentagem|Preço|Oferta
+PROMOÇÃO|Oferta|Preço|Loja|Liquidação
+LEILÃO|Martelo|Lance|Arrematar|Vendido
+ESCAMBO|Troca|Sem dinheiro|Trocar|Antigo
+GORJETA|Garçom|Obrigado|Moedas|Serviço
+ESMOLA|Mendigo|Caridade|Moedas|Pedir
+CANELEIRA|Futebol|Perna|Proteção|Meião
+JOELHEIRA|Joelho|Proteção|Patinar|Vôlei
+MUNHEQUEIRA|Pulso|Suor|Tênis|Faixa
+ANILHA|Academia|Barra|Disco|Ferro
+HALTERE|Peso|Braço|Academia|Mão
+COLCHONETE|Ginástica|Chão|Macio|Exercício
+TRAMPOLIM|Pular|Piscina|Quicar|Ginasta
+ARREMESSO|Lançar|Atletismo|Peso|Distância
+VARA|Salto|Atletismo|Altura|Pescar
+TEMPORIZADOR|Tempo|Contagem|Segundos|Alarme
+CARTÃO|Vermelho|Amarelo|Árbitro|Crédito
+TIRO DE META|Goleiro|Futebol|Área|Chute
+PEDALADA|Drible|Pernas|Futebol|Robinho
+PAPAI NOEL|Dezembro|Trenó|Presentes|Barba
+COELHINHO|Ovos|Chocolate|Orelhas|Abril
+HALLOWEEN|Fantasias|Abóboras|Doces|Outubro
+ANIVERSÁRIO|Velas|Bolo|Presentes|Anos
+BODAS|Data especial|Anos|Prata|Casal
+NÚPCIAS|Noivos|Alianças|Lua de mel|Banquete
+BATIZADO|Bebê|Água|Padrinhos|Igreja
+VELÓRIO|Falecido|Velar|Caixão|Luto
+PINHATA|Pau|Doces|Quebrar|Festa
+SERPENTINA|Papel|Carnaval|Jogar|Cores
+CONFETE|Papeizinhos|Festa|Cores|Jogar
+TORTA|Doce|Velas|Recheio|Creme
+PRESENTE|Embrulhado|Laço|Surpresa|Agora
+VILANCICO|Natal|Canção|Coral|Presépio
+DÉCIMO|Terceiro|Salário extra|Dezembro|Bônus
+RÉVEILLON|Uvas|Meia-noite|Fim de ano|Festa
+BOMBINHA|Explode|Barulho|Festas|Pavio
+ESTRELINHA|Faíscas|Luz|Fogos|Mão
+SOGRA|Mãe do cônjuge|Família|Piadas|Parente
+CUNHADO|Irmão do cônjuge|Família|Parente|Jantar
+GENRO|Marido da filha|Família|Sogros|Parente
+NORA|Esposa do filho|Família|Sogra|Parente
+PADRINHO|Batizado|Casamento|Protetor|Máfia
+MADRINHA|Batizado|Fada|Cinderela|Casamento
+NETO|Avós|Filho do filho|Família|Pequeno
+FILHO|Pais|Família|Descendente|Menino
+VIÚVA|Marido falecido|Negra|Luto|Sozinha
+ÓRFÃO|Sem pais|Orfanato|Oliver Twist|Criança
+NAMORADO|Par|Encontro|Amor|Noivo
+ESPOSA|Mulher|Matrimônio|Aliança|Casada
+IRMÃO GÊMEO|Irmão|Mesmo parto|Igual|Duplo
+SEGUNDA|Semana|Primeiro dia útil|Trabalho|Preguiça
+QUARTA|Meio da semana|Dia|Cinzas|Futebol
+QUINTA|Dia|Semana|Antes da sexta|Chácara
+SEXTA|Fim de semana|Dia|Feira|Festa
+JUNHO|Inverno|Mês|Sexto|Festa junina
+JULHO|Férias|Mês|César|Sétimo
+AGOSTO|Mês|Oitavo|Desgosto|Ventos
+SETEMBRO|Mês|Primavera|Independência|Nono
+OUTUBRO|Mês|Crianças|Halloween|Décimo
+NOVEMBRO|Mês|Finados|Chuvas|Penúltimo
+DEZEMBRO|Mês|Natal|Último|Calor
+MADRUGADA|Muito cedo|Noite|Escuro|Despertar
+MEIO DIA|Doze|Almoço|Sol alto|Metade
+MEIA NOITE|Doze|Cinderela|Escuro|Badaladas
+AMANHECER|Sol|Manhã|Galo|Luz
+ANOITECER|Crepúsculo|Noite|Escurecer|Ocaso
+TARDE|Sesta|Depois do almoço|Atraso|Lanche
+QUINZENA|Quinze dias|Pagamento|Meio do mês|Período
+TRIMESTRE|Três meses|Avaliação|Período|Notas
+SEMESTRE|Seis meses|Faculdade|Período|Curso
+LOSANGO|Diamante|Quatro lados|Figura|Geometria
+TRAPÉZIO|Quatro lados|Circo|Geometria|Acrobata
+PENTÁGONO|Cinco lados|Washington|Figura|Polígono
+HEXÁGONO|Seis lados|Favo|Figura|Abelha
+OCTÓGONO|Oito lados|Pare|Figura|Polígono
+ESFERA|Redonda|Bola|Globo|Três dimensões
+CUBO|Seis faces|Dado|Rubik|Gelo
+CILINDRO|Tubo|Lata|Redondo|Motor
+CONE|Sorvete|Trânsito|Ponta|Laranja
+POLÍGONO|Lados|Figura|Ângulos|Geometria
+HIPOTENUSA|Triângulo|Pitágoras|Lado maior|Reto
+VÉRTICE|Esquina|Ponto|Ângulo|Lados
+PARALELA|Nunca se cruzam|Linhas|Trilhos|Barras
+MULTIPLICAR|Vezes|Tabuada|Produto|Matemática
+DIVISÃO|Repartir|Quociente|Resto|Matemática
+POTÊNCIA|Expoente|Força|Matemática|Motor
+INFINITO|Sem fim|Oito deitado|Eterno|Ilimitado
+ZERO|Nada|Número|Nulo|Redondo
+MILHÃO|Seis zeros|Muito dinheiro|Número|Loteria
+DÚZIA|Doze|Ovos|Padeiro|Rosas
+RÓTULA|Joelho|Osso|Redondo|Perna
+MINDINHO|Dedo|Pequeno|Promessa|Mão
+INDICADOR|Dedo|Apontar|Índice|Mão
+ANELAR|Dedo|Anel|Quarto|Mão
+ESTERNO|Osso|Peito|Costelas|Centro
+PÉLVIS|Quadril|Osso|Dançar|Elvis
+VÉRTEBRA|Coluna|Osso|Costas|Disco
+ANTEBRAÇO|Braço|Cotovelo|Pulso|Entre
+PEITO DO PÉ|Pé|Em cima|Sapato|Chutar
+PUPILA|Olho|Preta|Dilatar|Luz
+ÍRIS|Olho|Cor|Pupila|Deusa
+RETINA|Olho|Fundo|Visão|Imagem
+TÍMPANO|Ouvido|Membrana|Som|Tambor
+LÓBULO|Orelha|Brinco|Cérebro|Mole
+AMÍGDALAS|Garganta|Operação|Inflamadas|Amigdalite
+ESÔFAGO|Tubo|Engolir|Estômago|Garganta
+PÂNCREAS|Insulina|Órgão|Digestão|Diabetes
+APENDICITE|Intestino|Operação|Dor|Inflamação
+BAÇO|Órgão|Sangue|Esquerda|Abdômen
+DIAFRAGMA|Músculo|Respirar|Soluço|Câmera
+ARTÉRIA|Sangue|Coração|Pulso|Vaso
+MENISCO|Joelho|Cartilagem|Jogador|Ruptura
+MEDULA|Osso|Espinhal|Interior|Coluna
+HORMÔNIO|Glândula|Adolescência|Insulina|Química
+SUOR|Calor|Gotas|Exercício|Axila
+SALIVA|Boca|Cuspir|Baba|Glândula
+MELECA|Nariz|Lenço|Resfriado|Verde
+AEROMOÇA|Avião|Uniforme|Passageiros|Segurança
+BARMAN|Bar|Coquetéis|Balcão|Servir
+PEIXEIRO|Peixe|Mercado|Gelo|Banca
+APICULTOR|Abelhas|Mel|Colmeia|Roupa
+GAÚCHO|Pampa|Cavalo|Chimarrão|Bombacha
+JÓQUEI|Cavalo|Montar|Corrida|Sela
+TOUREIRO|Touro|Capa|Arena|Espanha
+VENTRÍLOQUO|Boneco|Voz|Falar|Boca fechada
+ROMANCISTA|Romances|Escrever|Autor|Livros
+DRAMATURGO|Peças|Teatro|Escrever|Shakespeare
+CINEASTA|Filmes|Diretor|Câmera|Cinema
+ROTEIRISTA|Roteiro|Diálogos|Filme|Escrever
+EDITOR|Livros|Corrigir|Editora|Revisar
+ILUSTRADOR|Desenhos|Livros|Contos|Lápis
+INVENTOR|Invenções|Edison|Patente|Oficina
+MATEMÁTICO|Números|Equações|Teoremas|Quadro
+FÍSICO|Einstein|Leis|Partículas|Ciência
+BIÓLOGO|Vida|Seres vivos|Laboratório|Ciência
+GEÓLOGO|Rochas|Terra|Martelo|Ciência
+METEOROLOGIA|Tempo|Previsão|Mapa|Televisão
+ECONOMISTA|Economia|Mercados|Dados|Inflação
+EMBAIXADOR|Embaixada|País|Diplomata|Representar
+PRESO|Cadeia|Cela|Pena|Grades
+CARCEREIRO|Prisão|Chaves|Celas|Guarda
+ARGENTINA|Tango|Buenos Aires|Churrasco|Messi
+BOLÍVIA|La Paz|Uyuni|Titicaca|Altiplano
+PARAGUAI|Assunção|Guarani|Chipa|Sem mar
+URUGUAI|Montevidéu|Mate|Rio da Prata|Charrua
+VENEZUELA|Caracas|Arepa|Salto Ángel|Petróleo
+COLÔMBIA|Bogotá|Café|Cartagena|Cumbia
+HONDURAS|Tegucigalpa|Copán|Lempira|Catracho
+GUATEMALA|Tikal|Maia|Quetzal|Antígua
+NICARÁGUA|Manágua|Vulcões|Lagos|Nica
+PANAMÁ|Canal|Eclusas|Istmo|Chapéu
+CUBA|Havana|Ilha|Charuto|Salsa
+HAITI|Porto Príncipe|Crioulo|Ilha|Vodu
+JAMAICA|Reggae|Kingston|Bolt|Ilha
+CANADÁ|Bordo|Ottawa|Alce|Hóquei
+ALEMANHA|Berlim|Cerveja|Salsicha|Muro
+FRANÇA|Paris|Baguete|Torre Eiffel|Vinho
+ITÁLIA|Roma|Massa|Bota|Pizza
+GRÉCIA|Atenas|Partenon|Olimpo|Ilhas
+TURQUIA|Istambul|Kebab|Bósforo|Ancara
+EGITO|Pirâmides|Faraó|Nilo|Cairo
+MARROCOS|Rabat|Cuscuz|Marrakech|Mercado
+NIGÉRIA|Lagos|Abuja|Nollywood|África
+QUÊNIA|Nairóbi|Safári|Maratonistas|Savana
+ÍNDIA|Taj Mahal|Curry|Ganges|Bollywood
+JAPÃO|Tóquio|Samurai|Sushi|Sol nascente
+COREIA|Seul|Kimchi|K-pop|Península
+AUSTRÁLIA|Canguru|Sydney|Coala|Oceania
+NORUEGA|Fiordes|Oslo|Vikings|Auroras
+SUÉCIA|Estocolmo|Nobel|Ikea|Escandinávia
+FINLÂNDIA|Helsinque|Sauna|Lagos|Lapônia
+RÚSSIA|Moscou|Kremlin|Matrioska|Sibéria
+POLÔNIA|Varsóvia|Chopin|Cracóvia|Pierogi
+IRLANDA|Dublin|Trevo|São Patrício|Verde
+ESCÓCIA|Kilt|Gaita|Uísque|Edimburgo
+HOLANDA|Tulipas|Moinhos|Amsterdã|Tamancos
+SUÍÇA|Chocolate|Relógios|Alpes|Neutra
+PORTUGAL|Lisboa|Fado|Bacalhau|Porto
+BRASIL|Samba|Rio|Carnaval|Amazônia
+MÉXICO|Tacos|Mariachi|Astecas|Tequila
+MACHU PICCHU|Incas|Ruínas|Andes|Cusco
+CHILE|Santiago|Cueca|Comprido|Atacama
+MADRI|Capital|Prado|Retiro|Espanha
+PARIS|Sena|Louvre|Cidade Luz|Montmartre
+LONDRES|Big Ben|Tâmisa|Neblina|Capital
+VATICANO|Papa|Basílica|São Pedro|Capela Sistina
+LISBOA|Bonde|Fado|Tejo|Capital
+BERLIM|Muro|Portão|Brandemburgo|Capital
+TÓQUIO|Shibuya|Capital|Metrópole|Japão
+PEQUIM|Cidade Proibida|Capital|Pato laqueado|China
+MOSCOU|Praça Vermelha|Kremlin|Capital|Rússia
+ACRÓPOLE|Partenon|Colina|Grécia|Templos
+PRADARIA|Planície|Capim|Seca|Ásia
+ESTUÁRIO|Foz|Rio|Mar|Maré
+ENCOSTA|Ladeira|Morro|Declive|Monte
+CUME|Topo|Pico|Monte|Alto
+ILHOTA|Ilha pequena|Rocha|Mar|Penhasco
+ATOL|Coral|Ilha|Anel|Laguna
+LAGUNA|Água|Lago salgado|Mar|Margem
+ÁLAMO|Árvore|Choupo|Ribeira|Folhas
+OLMO|Árvore|Folhas|Madeira|Europa
+CIPRESTE|Árvore|Cemitério|Coluna|Conífera
+EUCALIPTO|Coala|Austrália|Aroma|Árvore
+SUMAÚMA|Árvore sagrada|Maia|Paina|Tropical
+JACARANDÁ|Flores lilás|Árvore|Roxo|Primavera
+BROMÉLIA|Planta|Tropical|Água|Folhas
+DÁLIA|Flor|México|Pétalas|Jardim
+LILÁS|Flor|Roxo|Cor|Arbusto
+AÇUCENA|Flor branca|Lírio|Pureza|Aroma
+BEGÔNIA|Flor|Vaso|Folhas|Sombra
+CRISÂNTEMO|Flor|Finados|Japão|Outono
+BUGANVÍLIA|Trepadeira|Fúcsia|Muro|Flores
+LÓTUS|Flor|Água|Buda|Índia
+NENÚFAR|Lago|Folha|Flutuar|Sapo
+GROSELHA|Fruta vermelha|Pequena|Geleia|Ácida
+LULO|Naranjilla|Fruta|Colômbia|Suco
+GRAVIOLA|Fruta|Espinhos|Polpa branca|Suco
+CHERIMÓIA|Fruta|Sementes pretas|Polpa|Doce
+LICHIA|Fruta|China|Casca vermelha|Polpa branca
+TAMAREIRA|Palmeira|Doce|Deserto|Oásis
+POMELO|Cítrico|Toranja|Amargo|Rosado
+MARMELO|Doce|Fruta|Marmelada|Queijo
+CAJÁ|Fruta|Amarela|Ácida|Suco
+JABUTICABA|Fruta|Tronco|Preta|Minas
+CUPUAÇU|Fruta|Amazônia|Polpa|Suco
+PITAIA|Fruta do dragão|Rosa|Cacto|Sementes
+TAMARINDO|Vagem|Agridoce|Suco|Polpa
+PÁPRICA|Vermelha|Pó|Linguiça|Pimentão
+CÚRCUMA|Amarela|Raiz|Curry|Açafrão-da-terra
+ANIS|Licor|Estrela|Semente|Doce
+CARDAMOMO|Especiaria|Vagem|Verde|Índia
+ALHO PORÓ|Verdura|Sopa|Cebola comprida|Verde
+CHICÓRIA|Folha|Verdura|Amarga|Salada
+CARÁ|Tubérculo|Raiz|Sopa|Roxo
+SABUGO|Milho|Grãos|Miolo|Pamonha
+LENTILHA|Grão|Ano novo|Sopa|Leguminosa
+FAVA|Leguminosa|Vagem|Verde|Grão
+AMARANTO|Grão|Andes|Cereal|Saudável
+CEVADA|Cereal|Cerveja|Grão|Malte
+CENTEIO|Cereal|Pão|Grão|Uísque
+PAINÇO|Cereal|Pássaros|Grão|Pequeno
+PÉ DE MOLEQUE|Doce|Festa junina|Rapadura|Crocante
+MACADÂMIA|Noz|Havaí|Redonda|Crocante
+PINHÃO|Araucária|Semente|Festa junina|Cozido
+GERGELIM|Semente|Pão|Óleo|Sésamo
+LINHAÇA|Linho|Semente|Fibra|Óleo
+CHIA|Semente|Pudim|Água|Ômega
+CHIHUAHUA|Cachorro|Pequeno|México|Latidor
+DÁLMATA|Cachorro|Manchas|101|Bombeiros
+POODLE|Cachorro|Cacheado|Francês|Tosa
+BULDOGUE|Cachorro|Rugas|Focinho chato|Inglês
+DOBERMANN|Cachorro|Guarda|Preto|Orelhas
+BEAGLE|Cachorro|Snoopy|Faro|Orelhas
+GALGO|Cachorro|Rápido|Corridas|Magro
+BOXER|Cachorro|Focinho|Alemão|Brincalhão
+DACHSHUND|Salsicha|Comprido|Patas curtas|Alemão
+HUSKY|Cachorro|Trenó|Olhos azuis|Neve
+LABRADOR|Cachorro|Guia|Dourado|Nadador
+MASTIM|Cachorro|Grande|Guarda|Gado
+COLLIE|Cachorro|Lassie|Pastor|Pelo longo
+TERRIER|Cachorro|Caçador|Pequeno|Escocês
+LESMA|Sem concha|Gosma|Alface|Lenta
+GIRINO|Sapo|Cauda|Lagoa|Larva
+AXOLOTE|México|Rosado|Regenera|Salamandra
+LAGARTIXA|Parede|Pequena|Insetos|Rabo
+JIBOIA|Serpente|Constritora|Abraça|Brasil
+PÍTON|Serpente|Grande|Asfixia|Constritora
+HASHI|Comida japonesa|Sushi|Par|Palitos
+CUMBUCA|Bol|Sopa|Cereal|Açaí
+MOEDOR|Café|Pimenta|Moer|Manivela
+TENAZ|Pinça|Ferreiro|Agarrar|Brasas
+GROSA|Lima|Madeira|Raspar|Carpinteiro
+FOICE|Ceifar|Curva|Trigo|Martelo
+GADANHA|Morte|Lâmina longa|Ceifar|Capim
+FACÃO|Mata|Cortar|Cana|Lâmina
+ARRUELA|Porca|Anel|Metal|Parafuso
+MASSA|Rachaduras|Parede|Tapar|Pasta
+MITENES|Mãos|Frio|Sem dedos|Lã
+GORRO|Lã|Cabeça|Frio|Pompom
+GRAVATINHA|Laço|Smoking|Elegante|Pescoço
+PONCHO|Andes|Lã|Cabeça|Manta
+CARDIGÃ|Botões|Lã|Agasalho|Tricô
+ROUPÃO|Felpudo|Banho|Casa|Cinto
+MEIA CALÇA|Pernas|Náilon|Fina|Saia
+BAINHA|Barra|Costurar|Calça|Borda
+LAPELA|Paletó|Broche|Gola|Dobra
+PUNHO|Mão|Fechada|Soco|Manga
+PESCOÇO|Cabeça|Girafa|Corpo|Gola
+MANGA CURTA|Braço|Camisa|Verão|Camiseta
+DORMIR|Cama|Sono|Travesseiro|Noite
+DESENHAR|Lápis|Papel|Traço|Esboço
+PINTAR|Pincel|Parede|Cor|Tela
+LAVAR|Água|Sabão|Roupa|Limpar
+PASSAR|Roupa|Rugas|Vapor|Ferro
+COSTURAR|Agulha|Linha|Botão|Costura
+TRICOTAR|Lã|Agulhas|Cachecol|Ponto
+BORDAR|Linha|Agulha|Tecido|Enfeite
+CAVAR|Pá|Buraco|Terra|Escavar
+SEMEAR|Sementes|Terra|Campo|Plantar
+REGAR|Água|Plantas|Mangueira|Jardim
+CEIFAR|Recolher|Campo|Trigo|Foice
+PESCAR|Vara|Anzol|Rio|Peixes
+CAÇAR|Presa|Espingarda|Animais|Armadilha
+ESQUIAR|Neve|Montanha|Pistas|Bastões
+PATINAR|Rodas|Gelo|Pista|Deslizar
+ESCALAR|Montanha|Corda|Rocha|Subir
+MERGULHAR|Mar|Snorkel|Debaixo d'água|Cilindro
+SURFAR|Ondas|Prancha|Praia|Mar
+TREPAR|Árvore|Macaco|Subir|Galho
+ENGATINHAR|Bebê|Joelhos|Quatro apoios|Chão
+SUSSURRAR|Ouvido|Baixinho|Segredo|Voz
+SORRIDENTE|Lábios|Alegria|Foto|Felicidade
+BOCEJAR|Sono|Boca|Tédio|Cansaço
+ESPIRRAR|Nariz|Atchim|Pimenta|Gripe
+RONCAR|Dormir|Barulho|Nariz|Noite
+ASSOBIAR|Lábios|Melodia|Apito|Soprar
+ABRAÇAR|Braços|Carinho|Apertar|Amigos
+BEIJAR|Lábios|Amor|Bochecha|Beijo
+CUMPRIMENTAR|Olá|Mão|Cortesia|Saudação
+MENTIR|Enganar|Pinóquio|Falso|Nariz
+PROMETER|Palavra|Jurar|Cumprir|Compromisso
+RESPONDER|Pergunta|Resposta|Contestar|Carta
+NEGOCIAR|Acordo|Trato|Pechinchar|Preço
+EMPRESTAR|Devolver|Livro|Dinheiro|Empréstimo
+ROUBAR|Ladrão|Furto|Butim|Crime
+ESCONDER|Ocultar|Tapar|Segredo|Esconde-esconde
+ENCONTRAR|Achar|Procurar|Descobrir|Tesouro
+GANHAR|Vitória|Prêmio|Troféu|Vencedor
+PERDER|Derrota|Extraviar|Perdedor|Jogo
+EMPATAR|Igualar|Placar|Zero a zero|Partida
+CONTAR|Números|História|Um dois|Somar
+MEDIR|Régua|Metro|Altura|Comprimento
+GRUDAR|Cola|Unir|Pegajoso|Adesivo
+QUEBRAR|Partir|Pedaços|Estilhaçar|Vidro
+CONSERTAR|Reparar|Ferramentas|Arrumar|Defeito
+CONSTRUIR|Edificar|Tijolos|Obra|Erguer
+DERRUBAR|Demolir|Tombar|Muro|Cair
+ARRASTAR|Puxar|Chão|Carga|Pesado
+LEVANTAR|Erguer|Subir|Pesos|Elevar
+BATER|Golpe|Punho|Martelo|Porta
+MORDER|Dentes|Cachorro|Mordida|Mandíbula
+ENGOLIR|Garganta|Deglutir|Pílula|Sapo
+LAMBER|Língua|Sorvete|Gato|Saborear
+SUSPIRAR|Ar|Amor|Ai|Saudade
+TREMER|Frio|Medo|Terremoto|Tiritar
+MADRUGAR|Cedo|Despertador|Alvorada|Galo
+VIRAR NOITE|Insônia|Noite|Festa|Olheiras
+VIAJAR|Mala|Turismo|Avião|Destino
+EMIGRAR|País|Emigrante|Partir|Fronteira
+MUDANÇA|Caixas|Casa nova|Caminhão|Endereço
+ALUGAR|Aluguel|Apartamento|Inquilino|Contrato
+GASTAR|Dinheiro|Comprar|Esbanjar|Gasto
+DOAR|Dar|Sangue|Caridade|Órgãos
+HERDAR|Testamento|Herança|Avô|Legado
+GENEROSO|Dar|Desprendido|Compartilhar|Bondade
+SOVINA|Avarento|Mesquinho|Unha de fome|Tio Patinhas
+HUMILDE|Modesto|Simples|Pobre|Sem orgulho
+TEIMOSO|Cabeça-dura|Mula|Obstinado|Turrão
+DISTRAÍDO|Desatento|Esquecido|Atenção|Lua
+PONTUAL|Hora|Relógio|Na hora|Britânico
+FURIOSO|Raiva|Bravo|Ira|Fora de si
+TRANQUILO|Calma|Sereno|Relaxado|Paz
+NERVOSO|Ansioso|Inquieto|Unhas|Prova
+ASSUSTADO|Medo|Susto|Tremor|Pânico
+CANSADO|Esgotado|Fadiga|Sono|Exausto
+ENTEDIADO|Tédio|Bocejo|Sem vontade|Monótono
+FAMINTO|Comer|Estômago|Apetite|Barriga
+SEDENTO|Água|Beber|Deserto|Sede
+RICO|Dinheiro|Milionário|Gostoso|Fortuna
+POBRE|Sem dinheiro|Humilde|Miséria|Necessitado
+JOVEM|Juventude|Rapaz|Adolescente|Idade
+IDOSO|Velho|Avô|Cabelos brancos|Idade
+RUGOSO|Áspero|Rugas|Casca|Textura
+LISO|Plano|Suave|Cabelo|Sem rugas
+SALGADO|Sal|Mar|Batata frita|Sabor
+ASSEADO|Banho|Sabão|Reluzente|Higiênico
+SUJO|Encardido|Manchas|Lama|Imundo
+NOVO|Estreia|Recente|Novinho|Novidade
+VELHO|Antigo|Gasto|Usado|Idade
+CHEIO|Completo|Lotado|Tanque|Repleto
+VAZIO|Oco|Nada|Desocupado|Deserto
+BRILHANTE|Luz|Diamante|Inteligente|Reluz
+TRANSPARENTE|Vidro|Água|Ver através|Claro
+INVISÍVEL|Fantasma|Capa|Não se vê|Homem
+REDONDO|Círculo|Bola|Esfera|Roda
+PONTIAGUDO|Afiado|Ponta|Agulha|Lápis
+ENORME|Gigante|Imenso|Colossal|Grande
+MINÚSCULO|Pequenino|Diminuto|Formiga|Mini
+CÉLEBRE|Celebridade|Fama|Estrela|Conhecido
+ANTIGO|Velho|Histórico|Ruínas|Clássico
+MODERNO|Atual|Novo|Tecnologia|Vanguarda
+SELVAGEM|Selva|Indomável|Feroz|Fera
+DOMÉSTICO|Caseiro|Mascote|Lar|Manso
+VENENOSO|Veneno|Cobra|Cogumelo|Tóxico
+SAGRADO|Santo|Templo|Divino|Religião
+PROIBIDO|Vetado|Proibição|Não entre|Ilegal
+GRÁTIS|Gratuito|Sem pagar|Presente|Livre
+CARO|Preço|Luxo|Custoso|Dinheiro
+BARATO|Econômico|Oferta|Liquidação|Preço
+PERFEITO|Impecável|Sem falhas|Ideal|Dez
+TRAIÇÃO|Judas|Punhalada|Traidor|Deslealdade
+CULPA|Culpado|Erro|Remorso|Responsável
+FÉ|Crer|Religião|Confiança|Igreja
+RAIVA|Ira|Zanga|Cachorro|Vacina
+PRESSA|Rápido|Urgência|Correria|Afobação
+RISCO|Perigo|Arriscar|Seguro|Acaso
+PERIGO|Risco|Alerta|Caveira|Cuidado
+SUCESSO|Triunfo|Conquista|Fama|Meta
+FRACASSO|Derrota|Falha|Erro|Fiasco
+FAMA|Famoso|Glória|Celebridade|Prestígio
+PODER|Força|Comando|Rei|Autoridade
+JUSTIÇA|Balança|Juiz|Lei|Tribunal
+ALFORRIA|Escravidão|Livre|Correntes|Carta
+GUERRA|Soldados|Batalha|Conflito|Paz
+META|Objetivo|Chegada|Alvo|Fim
+RASTRO|Pegada|Pista|Sinal|Vestígio
+HANDEBOL|Gol|Bola|Mão|Sete jogadores
+POLO|Cavalo|Taco|Camisa|Norte
+PETANCA|Bolas|Metal|França|Areia
+CROQUÊ|Taco|Arcos|Gramado|Bolas
+FRISBEE|Disco|Lançar|Praia|Cachorro
+SOBE E DESCE|Parque|Crianças|Tábua|Equilíbrio
+BUMBO|Tambor|Grande|Bateria|Escola de samba
+CHIMBAL|Bateria|Metal|Pedal|Baterista
+FLAUTA DE PÃ|Flauta|Andes|Canas|Sopro
+TIMBALES|Tambor|Orquestra|Cobre|Salsa
+PATINETE|Rodas|Guidão|Elétrico|Pé
+SKATISTA|Prancha|Rodinhas|Manobras|Pista
+SINTETIZADOR|Teclado|Eletrônico|Sons|Música
+ESPANHA|Madri|Paella|Flamenco|Touros
+INGLATERRA|Londres|Chá|Rainha|Futebol
+BÉLGICA|Bruxelas|Chocolate|Waffles|Cerveja
+ÁUSTRIA|Viena|Mozart|Valsa|Alpes
+DINAMARCA|Copenhague|Lego|Pequena Sereia|Vikings
+ISLÂNDIA|Reykjavik|Vulcões|Gêiseres|Gelo
+VIETNÃ|Hanói|Arroz|Pho|Ásia
+TAILÂNDIA|Bangcoc|Templos|Elefantes|Pad thai
+ÁFRICA DO SUL|Mandela|Cidade do Cabo|Safári|Rugby
+BOGOTÁ|Capital|Colômbia|Monserrate|Andes
+VENEZA|Gôndolas|Canais|Carnaval|Itália
+HAVANA|Cuba|Malecón|Capital|Charutos
+CUSCO|Incas|Peru|Andes|Machu Picchu
+PATAGÔNIA|Sul|Geleiras|Vento|Pinguins
+ANDES|Cordilheira|Condor|Aconcágua|Lhamas
+ALPES|Cordilheira|Suíça|Mont Blanc|Esqui
+SAARA|Deserto|Areia|Dunas|Camelos
+HIMALAIA|Everest|Cordilheira|Tibete|Sherpas
+ANTÁRTIDA|Polo Sul|Pinguins|Gelo|Continente
+CARIBE|Mar|Ilhas|Piratas|Praias
+NILO|Rio|Egito|Faraós|Crocodilos
+AMAZONAS|Rio|Selva|Piranhas|Manaus

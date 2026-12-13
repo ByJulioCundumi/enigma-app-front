@@ -1,0 +1,500 @@
+ALCE|Corna larghe|Canada|Bosco nordico|Cervo enorme
+ANTILOPE|Savana|Corna lunghe|Corre veloce|Branco
+YAK|Tibet|Pelo lungo|Bovino|Montagna
+BUFALO|Corna curve|Mozzarella|Branco|Bovino
+CAPODOGLIO|Balena|Moby Dick|Testa enorme|Abissi
+GECO|Si attacca ai muri|Lucertola|Notturno|Zampe adesive
+CAPIBARA|Roditore gigante|Fiume|Sudamerica|Tranquillo
+SCIACALLO|Spazzino|Deserto|Ulula|Simile al cane
+SCIMPANZE|Primate|Attrezzi|Africa|Intelligente
+MILLEPIEDI|Tante zampe|Lungo|Sotto i sassi|Insetto
+COBRA|Cappuccio|Veleno|Incantatore|India
+COYOTE|Ulula|Deserto|Beep Beep|Prateria
+CORNACCHIA|Nera|Gracchia|Uccello|Campi
+DROMEDARIO|Una gobba|Deserto|Carovana|Sabbia
+FAGIANO|Uccello|Coda lunga|Caccia|Piumaggio
+GAZZELLA|Agile|Savana|Salta|Preda del leone
+AIRONE|Zampe lunghe|Palude|Uccello grigio|Pesca
+RONDONE|Vola veloce|Estate|Uccello nero|Grida acute
+FRINGUELLO|Uccellino|Semi|Canta|Allegro
+CRICETO|Ruota|Domestico|Guance piene|Roditore
+IENA|Risata|Spazzina|Savana|Macchie
+FURETTO|Domestico|Allungato|Giocherellone|Tana
+CINGHIALE|Zanne|Bosco|Maiale selvatico|Grugno
+GIAGUARO|Felino|Macchie|Amazzonia|Ruggisce
+LUCCIOLA|Brilla|Notte|Insetto|Luce verde
+LAMANTINO|Mucca marina|Lento|Erbivoro|Acque calde
+MANTIDE|Religiosa|Insetto verde|Zampe anteriori|Cacciatrice
+MARMOTTA|Letargo|Fischia|Montagna|Tana
+PUZZOLA|Cattivo odore|Strisce bianche|Spruzzo|Notturna
+MULO|Carico|Testardo|Asino e cavalla|Ibrido
+ORCA|Balena assassina|Bianco e nero|Delfino grande|Pinna
+ORANGO|Pelo arancione|Giungla|Scimmia|Borneo
+ORNITORINCO|Becco d'anatra|Australia|Depone uova|Mammifero
+BRADIPO|Lento|Appeso|Albero|Dorme tanto
+PERNICE|Uccello|Campo|Caccia|Selvaggina
+PETTIROSSO|Petto rosso|Uccellino|Canta|Inverno
+PORCOSPINO|Aculei|Roditore|Si difende|Spine
+RENNA|Slitta|Natale|Lapponia|Corna
+RINOCERONTE|Corno|Pelle spessa|Savana|Pesante
+SALAMANDRA|Anfibio|Umido|Macchie|Fuoco mitico
+SANGUISUGA|Succhia sangue|Acqua dolce|Verme|Si attacca
+SEPPIA|Inchiostro|Mollusco|Nero|Osso
+TAPIRO|Proboscide corta|Giungla|Erbivoro|Nuota
+TASSO|Strisce|Tana|Notturno|Scava
+TERMITE|Mangia legno|Colonia|Parassita|Termitaio
+GAZZA|Bianco e nero|Ladra|Oggetti lucenti|Chiacchierona
+VIPERA|Velenosa|Rettile|Zanne|Zigzag
+ARMADILLO|Corazza|Si arrotola|Scava|America
+CONDOR|Ande|Grande ala|Avvoltoio|Plana
+SCARAFAGGIO|Infestante|Cucina|Antenne|Resistente
+IBIS|Becco curvo|Egitto|Uccello|Palude
+SCAMPO|Crostaceo|Rosa|Pinze|Sgusciare
+LEMURE|Madagascar|Coda ad anelli|Primate|Occhi grandi
+MASTODONTE|Estinto|Zanne|Elefante antico|Gigantesco
+PIDOCCHIO|Testa|Prurito|Lendini|Pettine fitto
+QUETZAL|Guatemala|Piume verdi|Uccello|Sacro
+USIGNOLO|Canta|Notte|Uccello|Melodia
+SURICATO|Sentinella|Deserto|In piedi|Tana
+CALABRONE|Ronza|Grosso|Punge|Vespa
+MANTA|Razza gigante|Pinne larghe|Mare|Piatta
+TIRANNOSAURO|Rettile enorme|Braccia corte|Giurassico|Predatore
+TORTORA|Colomba|Tuba|Coppia|Uccello
+STORIONE|Caviale|Pesce|Fiume|Antico
+NASELLO|Pesce|Bianco|Impanato|Mare
+ACCIUGA|Pesciolino|Salata|Pizza|Scatoletta
+CINCILLA|Pelliccia morbida|Roditore|Ande|Domestico
+OPOSSUM|Marsupiale|Fa il morto|Coda|Notturno
+NANDU|Uccello corridore|Pampa|Non vola|Struzzo americano
+CAPPERO|Sottaceto|Piccolo|Verde|Salato
+CARCIOFO|Foglie|Spine|Verde|Alla romana
+SEDANO|Gambo|Croccante|Insalata|Verde
+RIBES|Bacca|Rosso|Grappolo|Acido
+MELANZANA|Viola|Parmigiana|Ortaggio|Grigliata
+FINOCCHIO|Bianco|Anice|Croccante|Ortaggio
+AMARENA|Ciliegia acida|Sciroppo|Rossa|Gelato
+SUSINA|Prugna|Nocciolo|Viola|Estate
+CAVOLFIORE|Bianco|Ortaggio|Cimette|Gratinato
+ASPARAGO|Verde|Punta|Lungo|Primavera
+UVA SPINA|Bacca verde|Acida|Pelosa|Cespuglio
+FAVA|Baccello|Verde|Pecorino|Legume
+CACHI|Arancione|Autunno|Morbido|Frutto
+LIME|Agrume|Verde|Mojito|Acido
+MANDARINO|Agrume|Spicchi|Natale|Piccolo
+MANGO|Tropicale|Giallo|Dolce|India
+PANNOCCHIA|Mais|Chicchi|Gialla|Grigliata
+MORA|Rovo|Nera|Bacca|Marmellata
+PASTINACA|Radice|Bianca|Antica|Ortaggio
+GHERIGLIO|Noce|Interno|Cervello|Guscio
+PINOLO|Pino|Pesto|Piccolo|Bianco
+ANACARDO|Frutta secca|Curvo|Salato|Aperitivo
+NOCCIOLINE|Arachidi|Circo|Elefante|Salate
+MACADAMIA|Frutta secca|Hawaii|Rotonda|Cara
+CALDARROSTE|Castagne|Autunno|Fuoco|Bancarella
+PAPAYA|Tropicale|Arancione|Semi neri|Frutto
+MARACUJA|Frutto della passione|Semi|Tropicale|Succo
+PEPERONE|Rosso|Verde|Ripieno|Grigliato
+ZUCCHINA|Verde|Ortaggio|Fiori fritti|Lunga
+RAVANELLO|Rosso|Piccante|Radice|Insalata
+BARBABIETOLA|Viola|Radice|Zucchero|Insalata
+CAVOLO|Foglie|Verde|Ortaggio|Crauti
+PORCINO|Fungo|Bosco|Autunno|Risotto
+TARTUFO|Fungo pregiato|Alba|Cane|Profumo
+BATATA|Patata dolce|Arancione|Tubero|Arrosto
+QUINOA|Seme|Ande|Proteine|Piccola
+SOIA|Salsa|Tofu|Seme|Asia
+TOFU|Soia|Bianco|Vegano|Cubetti
+SUSHI|Giappone|Riso|Pesce crudo|Bacchette
+TACO|Messico|Tortilla|Piegato|Piccante
+BURRITO|Arrotolato|Tortilla|Messicano|Fagioli
+PAELLA|Riso|Valencia|Frutti di mare|Padella
+CANNELLONI|Pasta ripiena|Tubi|Forno|Besciamella
+TAGLIATELLE|Pasta lunga|Ragù|Bologna|Uovo
+TORTELLINI|Pasta ripiena|Brodo|Bologna|Ombelico
+ARANCINO|Sicilia|Riso fritto|Ragù|Palla
+GAZPACHO|Zuppa fredda|Pomodoro|Andalusia|Estate
+CEVICHE|Pesce|Limone|Perù|Crudo
+GUACAMOLE|Avocado|Messico|Verde|Salsa
+HUMMUS|Ceci|Spalmabile|Libanese|Tahina
+CROCCHETTA|Fritta|Patate|Impanata|Antipasto
+PANCAKE|Padella|Sciroppo|Colazione|Spesso
+WAFFLE|Griglia|Quadretti|Belgio|Colazione
+BRIOCHE|Colazione|Bar|Cappuccino|Dolce
+MADDALENA|Proust|Conchiglia|Dolcetto|Burro
+PAN DI SPAGNA|Torta|Soffice|Base|Uova
+BUDINO|Dolce|Tremolante|Cucchiaio|Cioccolato
+CONFETTURA|Frutta|Spalmare|Barattolo|Fetta
+SCIROPPO|Acero|Dolce|Pancake|Liquido
+MARGARINA|Spalmare|Gialla|Vegetale|Fetta
+TUORLO|Uovo|Giallo|Centro|Albume
+MASCARPONE|Tiramisù|Crema|Formaggio|Bianco
+STRACCHINO|Formaggio|Morbido|Piadina|Bianco
+CROCCANTE|Mandorle|Caramello|Duro|Sagra
+NACHOS|Tortillas|Formaggio|Messicano|Croccanti
+CHURROS|Fritti|Zucchero|Cioccolata|Spagna
+TORRONE|Natale|Mandorle|Miele|Duro
+MARZAPANE|Mandorle|Frutta finta|Sicilia|Dolce
+LIQUIRIZIA|Nera|Radice|Caramella|Rotella
+MARSHMALLOW|Morbido|Falò|Rosa e bianco|Spugnoso
+SALVIA|Erba|Burro|Aromatica|Foglie
+TIMO|Erba|Piccolo|Aromatico|Arrosto
+ALLORO|Foglia|Corona|Poeta|Vittoria
+ZAFFERANO|Risotto|Giallo|Costoso|Spezia
+CUMINO|Spezia|Semi|Chili|Curry
+CURRY|India|Giallo|Spezie|Piccante
+WASABI|Verde|Piccante|Sushi|Giapponese
+BRESAOLA|Salume|Valtellina|Manzo|Rucola
+KEBAB|Turchia|Carne|Pita|Spiedo
+MINESTRA|Zuppa|Verdure|Cucchiaio|Calda
+STUFATO|Cottura lenta|Carne|Pentola|Sugo
+PURE|Patate|Liscio|Schiacciato|Morbido
+BRACIOLA|Maiale|Osso|Griglia|Carne
+FILETTO|Manzo|Tenero|Costoso|Taglio
+ALETTE|Pollo|Fritte|Piccanti|Buffalo
+COSCIA|Pollo|Gamba|Carne|Arrosto
+DISPENSA|Cucina|Scaffali|Cibo|Armadio
+BATTITAPPETO|Polvere|Tappeto|Rumore|Pulire
+SVEGLIA|Mattina|Suona|Comodino|Allarme
+PIUMONE|Letto|Piume|Caldo|Coprire
+SCOLAPIATTI|Piatti|Asciugare|Cucina|Lavello
+ZERBINO|Ingresso|Piedi|Benvenuto|Porta
+GRUCCIA|Vestito|Appendere|Armadio|Gancio
+BOLLITORE|Acqua calda|Tè|Fischia|Elettrico
+BROCCA|Acqua|Versare|Tavola|Vetro
+SOPPALCO|Letto in alto|Scala|Camera|Spazio
+DONDOLO|Sedia|Nonna|Avanti e indietro|Giardino
+PENTOLA|Cucinare|Coperchio|Manici|Fuoco
+PADELLA|Friggere|Manico|Antiaderente|Uova
+CASSERUOLA|Pentola|Bassa|Sugo|Manici
+SPATOLA|Girare|Cucina|Piatta|Frittata
+MESTOLO|Zuppa|Servire|Grande|Manico lungo
+COLINO|Filtrare|Tè|Rete|Piccolo
+IMBUTO|Versare|Cono|Bottiglia|Liquido
+GRATTUGIA|Parmigiano|Fori|Cucina|Grattare
+APRISCATOLE|Lattina|Conserva|Girare|Attrezzo
+CAVATAPPI|Vino|Tappo|Spirale|Bottiglia
+MORTAIO|Pestare|Pesto|Pietra|Pestello
+VASSOIO|Portare|Bar|Piatti|Cameriere
+THERMOS|Caffè|Caldo|Viaggio|Mantiene
+PORTAPRANZO|Pranzo|Ufficio|Coperchio|Scuola
+TEIERA|Tè|Beccuccio|Porcellana|Caldo
+ZUCCHERIERA|Zucchero|Cucchiaino|Tavola|Caffè
+SALIERA|Sale|Tavola|Buchi|Condire
+CENTROTAVOLA|Fiori|Decorazione|Tavolo|Pranzo
+TAPPARELLA|Finestra|Abbassare|Luce|Cinghia
+TENDONE|Ombra|Terrazza|Tela|Sole
+TERMOSIFONE|Caldo|Ghisa|Parete|Inverno
+CALORIFERO|Calore|Riscaldare|Casa|Inverno
+STOVIGLIE|Piatti|Lavare|Lavello|Pentole
+CENTRIFUGA|Gira|Lavatrice|Strizzare|Veloce
+ASCIUGATRICE|Panni|Calore|Gira|Bucato
+FERRO DA STIRO|Stirare|Vapore|Pieghe|Camicia
+MOLLETTA|Panni|Filo|Stendere|Legno
+AMMORBIDENTE|Bucato|Profumo|Morbido|Lavatrice
+CANDEGGINA|Sbiancare|Cloro|Pulizia|Odore forte
+STRACCIO|Pulire|Tessuto|Polvere|Pavimento
+PIUMINO|Polvere|Piume|Pulire|Manico
+PALETTA|Raccogliere|Scopa|Polvere|Spazzatura
+PATTUMIERA|Rifiuti|Buttare|Sacco|Coperchio
+CESTINO|Carta|Ufficio|Buttare|Vimini
+CANDELABRO|Candele|Bracci|Luce|Antico
+ACCENDINO|Fiamma|Sigaretta|Tasca|Gas
+SPIONCINO|Porta|Guardare|Buco|Visitatore
+CARDINE|Porta|Girare|Metallo|Perno
+CHIAVISTELLO|Porta|Chiudere|Scorrere|Sicurezza
+PORTACHIAVI|Chiavi|Anello|Ciondolo|Tasca
+COMO|Cassetti|Camera|Mobile|Biancheria
+TOELETTA|Specchio|Trucco|Mobile|Camera
+PARAVENTO|Separare|Pieghevole|Cambiarsi|Pannelli
+ATTACCAPANNI|Cappotti|Ingresso|Appendere|In piedi
+OMBRELLO|Pioggia|Aprire|Manico|Bagnato
+CEROTTO|Ferita|Adesivo|Pelle|Piccolo
+TELECOMANDO|Tivù|Tasti|Divano|Canali
+TELEVISORE|Schermo|Canali|Salotto|Guardare
+ALTOPARLANTE|Suono|Musica|Volume|Bluetooth
+TOSAERBA|Giardino|Prato|Motore|Tagliare
+ANNAFFIATOIO|Piante|Acqua|Giardino|Beccuccio
+POMPA|Acqua|Giardino|Gomma|Bicicletta
+CARRIOLA|Ruota|Trasportare|Giardino|Cantiere
+RASTRELLO|Foglie|Giardino|Denti|Manico
+PALA|Scavare|Terra|Sabbia|Manico
+ZAPPA|Coltivare|Terra|Contadino|Orto
+TENAGLIE|Attrezzo|Stringere|Chiodo|Metallo
+BULINO|Incisore|Punta|Metallo|Incidere
+ASCIA|Legna|Tagliare|Boscaiolo|Lama
+MOTOSEGA|Albero|Motore|Catena|Rumore
+IMPALCATURA|Cantiere|Altezza|Struttura|Muratore
+TORNIO|Vasaio|Girare|Officina|Modellare
+FORGIA|Fabbro|Fuoco|Ferro|Martello
+MANTICE|Aria|Fuoco|Soffiare|Fisarmonica
+SALDATRICE|Metallo|Scintille|Maschera|Unire
+MANOVALE|Cantiere|Fatica|Mattoni|Aiutante
+ASTRONOMO|Stelle|Telescopio|Scienza|Notte
+BALLERINO|Danza|Palco|Ritmo|Passi
+BOTANICO|Piante|Scienza|Erbario|Fiori
+CAMIONISTA|Autostrada|Camion|Carico|Viaggio
+FERRAMENTA|Negozio|Viti|Attrezzi|Chiodi
+ANESTESISTA|Sala operatoria|Addormentare|Medico|Siringa
+PORTINAIO|Palazzo|Guardiola|Chiavi|Posta
+CONTABILE|Numeri|Tasse|Conti|Azienda
+STILISTA|Moda|Bozzetti|Creativo|Sfilata
+EBANISTA|Legno|Mobili|Intagliare|Mestiere
+ELETTRICISTA|Cavi|Luce|Impianto|Prese
+MISTER|Calcio|Panchina|Squadra|Tattica
+CERAMISTA|Argilla|Forno|Vasi|Smalto
+FARMACISTA|Medicine|Ricetta|Croce verde|Banco
+FIORAIO|Fiori|Mazzi|Negozio|Composizioni
+FOTOGRAFO|Macchina|Foto|Flash|Ritratto
+GUARDIA|Sorvegliare|Uniforme|Sicurezza|Turno
+CICERONE|Turisti|Spiegare|Visita|Monumenti
+MANISCALCO|Ferri|Cavallo|Zoccolo|Chiodi
+GIOIELLIERE|Anelli|Oro|Gioielli|Vetrina
+BOSCAIOLO|Ascia|Alberi|Bosco|Camicia a quadri
+ANNUNCIATORE|Radio|Voce|Microfono|Programma
+MOZZO|Nave|Giovane|Ponte|Equipaggio
+MINATORE|Miniera|Casco|Carbone|Piccone
+INDOSSATRICE|Sfilata|Moda|Passerella|Abiti
+MUSICISTA|Strumento|Note|Concerto|Band
+BABYSITTER|Bambini|Sera|Genitori|Badare
+OPERAIO|Fabbrica|Lavoro|Casco|Turno
+PALEONTOLOGO|Fossili|Dinosauri|Scavare|Ossa
+PASTORE|Pecore|Gregge|Cane|Bastone
+POLITICO|Governo|Elezioni|Discorso|Partito
+INFORMATICO|Codice|Computer|Software|Bug
+CHIMICO|Laboratorio|Provetta|Elementi|Formule
+FATTORINO|Pacchi|Motorino|Consegna|Ordine
+BAGNINO|Spiaggia|Salvataggio|Piscina|Fischietto
+SEGRETARIA|Agenda|Ufficio|Telefono|Capo
+TASSISTA|Taxi|Tassametro|Città|Corsa
+TRADUTTORE|Lingue|Parole|Testo|Interpretare
+VETERINARIO|Animali|Domestici|Clinica|Vaccini
+SOMMOZZATORE|Immergersi|Bombola|Mare|Profondità
+ACROBATA|Circo|Piroette|Trapezio|Equilibrio
+GIOCOLIERE|Palline|Circo|Lanciare|Abilità
+DOMATORE|Leoni|Circo|Frusta|Gabbia
+EGITTOLOGO|Piramidi|Mummie|Scavi|Faraoni
+STORICO|Passato|Documenti|Date|Libri
+SINDACO|Comune|Città|Fascia tricolore|Eletto
+COMANDANTE|Nave|Ordini|Capo|Grado
+SERGENTE|Militare|Urla|Grado|Truppa
+AMMIRAGLIO|Marina|Flotta|Grado|Nave
+REGINA|Corona|Monarchia|Scacchi|Moglie del re
+PRINCIPESSA|Castello|Fiaba|Corona|Principe
+ZAR|Russia|Impero|Trono|Corona
+GIULLARE|Re|Buffo|Sonagli|Corte
+BOIA|Condanna|Cappuccio|Ascia|Patibolo
+ATLETICA|Corsa|Pista|Salti|Olimpiadi
+BASKET|Canestro|Rimbalzo|Cinque|Palla a spicchi
+BASEBALL|Mazza|Fuoricampo|Guantone|Lanciatore
+BOWLING|Palla|Pista|Strike|Birilli
+CICLISMO|Bici|Giro d'Italia|Pedalare|Tappa
+SCHERMA|Fioretto|Maschera|Duello|Pedana
+SCI|Neve|Montagna|Bastoncini|Discesa
+CALCETTO|Cinque|Campo piccolo|Pallone|Amici
+GINNASTICA|Parallele|Piroette|Flessibile|Tappeto
+GOLF|Buca|Mazza|Green|Pallina
+HOCKEY|Disco|Ghiaccio|Bastone|Pattini
+JUDO|Giappone|Kimono|Cintura|Proiezione
+KARATE|Cintura nera|Calcio|Giappone|Dojo
+LOTTA|Combattere|Tappeto|Presa|Rivale
+MARATONA|Quarantadue km|Correre|Resistenza|Traguardo
+PATTINAGGIO|Ghiaccio|Pattini|Pista|Inverno
+CANOTTAGGIO|Barca|Acqua|Remi|Equipaggio
+RUGBY|Palla ovale|Meta|Mischia|Placcaggio
+SURF|Onde|Tavola|Spiaggia|Equilibrio
+TRIATHLON|Nuotare|Bici|Correre|Tre
+PALLAVOLO|Rete|Schiacciare|Sei|Battuta
+PALLANUOTO|Piscina|Cuffia|Pallone|Porta
+ALPINISMO|Montagna|Vetta|Corda|Scalare
+IMMERSIONE|Sott'acqua|Bombola|Pinne|Maschera
+EQUITAZIONE|Cavallo|Montare|Sella|Galoppo
+PARAPENDIO|Volare|Vento|Montagna|Ala
+FRECCETTE|Bersaglio|Lanciare|Pub|Punti
+STECCA|Biliardo|Gesso|Colpo|Bastone
+PINGPONG|Racchetta|Tavolo|Pallina|Rete
+PODIO|Vincitori|Medaglie|Primo|Gradini
+SCHIACCIATA|Canestro|Salto|Basket|Spettacolo
+PUNIZIONE|Fallo|Barriera|Palla ferma|Calcio
+TRIBUNA|Tifosi|Spalti|Posti|Stadio
+TABELLONE|Punteggio|Partita|Risultato|Schermo
+VINCITORE|Trofeo|Titolo|Primo|Oro
+VOLANO|Badminton|Piume|Racchetta|Leggero
+TRAVERSA|Porta|Palo|Tiro|Sopra
+ARPA|Corde|Angelo|Pizzicare|Grande
+BANJO|Corde|Country|Rotondo|Pizzicare
+CLARINETTO|Fiato|Legno|Ancia|Jazz
+CONTRABBASSO|Grave|Corde|Jazz|Enorme
+CORNETTA|Ottone|Pistoni|Banda|Piccola tromba
+FAGOTTO|Fiato|Grave|Legno|Orchestra
+CORNAMUSA|Scozia|Sacca|Fiato|Kilt
+GONG|Colpire|Metallo|Rotondo|Asia
+MANDOLINO|Corde|Napoli|Piccolo|Plettro
+OBOE|Fiato|Ancia doppia|Legno|Orchestra
+TAMBURELLO|Sonagli|Colpire|Tarantella|Rotondo
+SASSOFONO|Jazz|Ancia|Ottone|Curvo
+TAMBURO|Bacchette|Battere|Percussione|Banda
+TROMBONE|Coulisse|Ottone|Jazz|Scorrere
+TROMBA|Ottone|Fiato|Pistoni|Squillo
+TUBA|Grossa|Grave|Ottone|Fiato
+UKULELE|Hawaii|Piccolo|Quattro corde|Spiaggia
+VIOLONCELLO|Corde|Archetto|Grande|Seduto
+XILOFONO|Lamelle|Bacchette|Colori|Percussione
+NACCHERE|Flamenco|Legno|Mani|Schioccare
+ORGANO|Chiesa|Canne|Tastiera|Pedali
+BONGO|Percussione|Due tamburi|Mani|Cubano
+CHARANGO|Ande|Corde|Piccolo|Bolivia
+QUENA|Flauto andino|Canna|Fiato|Perù
+SITAR|India|Corde|Ravi Shankar|Manico lungo
+METRONOMO|Ritmo|Tic tac|Tempo|Musicista
+PENTAGRAMMA|Cinque righe|Note|Chiave|Musica
+DIAPASON|La|Accordare|Forchetta|Vibrare
+ASCELLA|Braccio|Sudore|Deodorante|Solletico
+MENTO|Viso|Barba|Sotto la bocca|Fossetta
+ANCA|Osso|Fianco|Ballare|Bacino
+CLAVICOLA|Osso|Spalla|Collo|Frattura
+VERTEBRA|Schiena|Osso|Colonna|Spina dorsale
+GENGIVA|Denti|Bocca|Rosa|Sanguina
+OSSATURA|Ossa|Struttura|Corpo|Sostegno
+FRONTE|Testa|Sopracciglia|Rughe|Sudore
+GOLA|Collo|Ingoiare|Mal di|Voce
+OSSO|Scheletro|Cane|Calcio|Duro
+LABBRO|Bocca|Rossetto|Bacio|Labbra
+MANDIBOLA|Masticare|Osso|Bocca|Denti
+GUANCIA|Viso|Arrossire|Bacio|Fossetta
+NUCA|Collo|Dietro|Testa|Capelli
+PALATO|Bocca|Gusto|Volta|Sapore
+POLPACCIO|Gamba|Muscolo|Dietro|Ciclisti
+TORACE|Petto|Costole|Respirare|Cuore
+BRONCHI|Polmoni|Aria|Tubi|Bronchite
+GINOCCHIO|Gamba|Piegare|Rotula|Inginocchiarsi
+CAVIGLIA|Piede|Storta|Articolazione|Gamba
+NOCCA|Dito|Bussare|Pugno|Articolazione
+TRACHEA|Aria|Gola|Tubo|Polmoni
+INTESTINO|Digestione|Lungo|Pancia|Tubo
+VESCICA|Urina|Organo|Piena|Bagno
+TENDINE|Muscolo|Osso|Achille|Fibra
+CARTILAGINE|Orecchio|Naso|Flessibile|Articolazione
+NEO|Pelle|Macchia|Scuro|Piccolo
+LENTIGGINE|Pelle|Sole|Rossi|Puntini
+CICATRICE|Ferita|Segno|Pelle|Taglio
+VERRUCA|Pelle|Strega|Bozzo|Virus
+BRUFOLO|Pelle|Adolescente|Viso|Acne
+ATOLLO|Corallo|Anello|Laguna|Pacifico
+POGGIO|Collinetta|Altura|Campagna|Toscana
+CORDIGLIERA|Montagne|Ande|Catena|Vette
+SAHARA|Africa|Deserto|Cammelli|Sabbia
+GEYSER|Acqua calda|Getto|Islanda|Vapore
+PIANURA|Piatta|Padana|Vasta|Campi
+ALTOPIANO|Piatto|Alto|Montagna|Tavolato
+CAROVANA|Cammelli|Deserto|Viaggio|Mercanti
+PRATERIA|Erba|Bisonti|Vasta|Pianura
+TUNDRA|Fredda|Artico|Muschio|Gelata
+VALLE|Tra monti|Fiume|Basso|Verde
+RUSCELLO|Acqua|Piccolo|Mormora|Bosco
+CAPO|Punta|Mare|Buona Speranza|Terra
+ISTMO|Panama|Stretto|Terra|Collega
+EQUATORE|Linea|Metà|Caldo|Globo
+TROPICO|Cancro|Capricorno|Caldo|Linea
+ORIZZONTE|Linea|Lontano|Tramonto|Cielo e mare
+BREZZA|Vento leggero|Mare|Fresca|Estate
+BURRASCA|Vento forte|Tempesta|Raffica|Mare
+PIOVIGGINE|Pioggia fine|Gocce|Grigio|Leggera
+TSUNAMI|Onda gigante|Terremoto|Costa|Giapponese
+MUSCHIO|Verde|Umido|Pietra|Presepe
+FELCE|Pianta|Fronde|Ombra|Bosco
+AGAVE|Pianta grassa|Tequila|Messico|Spinosa
+CANNA|Pianta|Fiume|Flessibile|Pesca
+FAGGIO|Albero|Bosco|Faggiola|Legno
+CIPRESSO|Albero|Toscana|Cimitero|Alto
+BANANO|Albero|Tropicale|Caschi|Foglie grandi
+PIOPPO|Albero|Alto|Fiume|Cotone
+LARICE|Conifera|Montagna|Autunno|Aghi
+CEDRO|Albero|Libano|Legno|Profumo
+SEQUOIA|Gigante|Albero|California|Antico
+BAOBAB|Albero|Africa|Tronco grosso|Piccolo Principe
+PEONIA|Fiore|Rosa|Petali grandi|Primavera
+PRATOLINA|Fiorellino|Bianca|Prato|Petali
+IBISCO|Fiore|Tropicale|Hawaii|Tisana rossa
+GAROFANO|Fiore|Rosso|Occhiello|Rivoluzione
+PAPAVERO|Rosso|Campo|Fiore|Oppio
+GIGLIO|Fiore|Bianco|Firenze|Purezza
+GELSOMINO|Profumo|Bianco|Fiore|Notte
+GLICINE|Lilla|Grappoli|Rampicante|Profumo
+GERANIO|Balcone|Fiore|Vaso|Rosso
+ORTENSIA|Fiore|Azzurra|Arbusto|Grande
+NARCISO|Fiore|Giallo|Mito|Vanitoso
+MAGNOLIA|Fiore|Albero|Bianca|Grande
+TRIFOGLIO|Quattro foglie|Fortuna|Verde|Irlanda
+ORTICA|Pizzica|Pianta|Bruciore|Verde
+EDERA|Rampicante|Muro|Verde|Foglie
+POLLINE|Fiore|Allergia|Api|Giallo
+NETTARE|Fiore|Dolce|Ape|Colibrì
+LINFA|Pianta|Liquido|Tronco|Vitale
+RESINA|Pino|Appiccicosa|Ambra|Albero
+CORTECCIA|Albero|Tronco|Dura|Esterno
+GHIANDA|Quercia|Scoiattolo|Frutto|Maiale
+FUNGO|Bosco|Cappello|Velenoso|Spore
+CRAVATTA|Nodo|Collo|Camicia|Elegante
+GONNA|Donna|Corta|Lunga|Vestito
+CAMICETTA|Bottoni|Donna|Seta|Leggera
+FELPA|Cappuccio|Sport|Cotone|Comoda
+CAPPOTTO|Inverno|Lungo|Caldo|Bottoni
+IMPERMEABILE|Pioggia|Detective|Lungo|Cintura
+MAGLIONE|Lana|Inverno|Maglia|Collo alto
+MAGLIETTA|Maniche corte|Cotone|Stampa|Estate
+MUTA|Sub|Neoprene|Surf|Aderente
+BIKINI|Due pezzi|Spiaggia|Estate|Abbronzarsi
+JEANS|Denim|Blu|Pantaloni|Tasche
+MOCASSINO|Scarpa|Senza lacci|Pelle|Elegante
+SCARPONI|Montagna|Lacci|Pesanti|Trekking
+TACCO|Alto|Scarpa|Elegante|A spillo
+INFRADITO|Spiaggia|Dita|Estate|Gomma
+PANTOFOLA|Casa|Morbida|Piedi|Comoda
+BASCO|Cappello|Francia|Pittore|Piatto
+ELMO|Cavaliere|Armatura|Testa|Medievale
+VISIERA|Sole|Berretto|Occhi|Fronte
+TURBANTE|Testa|Tessuto|Avvolto|India
+CAPPUCCIO|Testa|Felpa|Pioggia|Coprire
+BRETELLE|Pantaloni|Spalle|Reggere|Elastici
+BORSETTA|Donna|Portare|Manici|Portafoglio
+VALIGETTA|Ufficio|Documenti|Maniglia|Manager
+MARSUPIO|Vita|Zip|Canguro|Turista
+FAZZOLETTO|Naso|Stoffa|Tasca|Starnuto
+MONOCOLO|Occhio|Lente|Aristocratico|Rotondo
+BASTONE|Camminare|Nonno|Appoggio|Legno
+VENTAGLIO|Caldo|Aria|Pieghevole|Sventolare
+SPILLA|Appuntare|Gioiello|Bavero|Fermaglio
+CERCHIETTO|Testa|Capelli|Arco|Principessa
+FORCINA|Capelli|Tenere|Metallo|Chignon
+CHIGNON|Capelli|Raccolti|Ballerina|Nuca
+FRANGIA|Capelli|Fronte|Taglio|Tenda
+PARRUCCA|Capelli finti|Costume|Testa|Calvo
+SOCCORRITORE|Emergenza|Barella|Primo aiuto|Sirena
+PIROGA|Pagaia|Fiume|Stretta|Tronco
+CARAVELLA|Colombo|Vele|Nave|Scoperta
+PIROSCAFO|Nave|Vapore|Ciminiera|Traversata
+FURGONE|Consegne|Carico|Furgoncino|Porte scorrevoli
+VAPORETTO|Venezia|Canal Grande|Fermata|Battello
+KAYAK|Pagaia|Fiume|Doppia pala|Stretto
+LIMOUSINE|Lunga|Lusso|Autista|Celebrità
+CARRO ARMATO|Militare|Cannone|Cingoli|Blindato
+FUNIVIA|Cabina|Cavo|Montagna|Salire
+TRAM|Binari|Città|Elettrico|Cavi
+SLITTA|Neve|Babbo Natale|Renne|Scivolare
+VELIERO|Vento|Albero maestro|Mare|Navigare
+ZEPPELIN|Dirigibile|Aria|Gigante|Fluttuare
+GOMMONE|Gonfiabile|Motore|Mare|Gomma
+CARROZZA|Cavalli|Cenerentola|Ruote|Antica
+DILIGENZA|Far West|Cavalli|Viaggiatori|Banditi
+LETTIGA|Ospedale|Paziente|Portare|Ferito
+BULLDOZER|Cantiere|Lama|Spingere|Cingoli
+TRIVELLA|Perforare|Petrolio|Terreno|Punta
+CAZZUOLA|Muratore|Malta|Attrezzo|Spalmare
+SPILLO|Cucito|Pungere|Testa tonda|Sottile
+DITALE|Cucito|Dito|Ago|Proteggere
+GOMITOLO|Lana|Gatto|Maglia|Palla
+TELAIO|Tessere|Fili|Ordito|Artigiano
+SARTA|Fili|Aghi|Orlo|Cucire
+MANICHINO|Vetrina|Abiti|Pupazzo|Negozio
+CAMERINO|Negozio|Provare|Tenda|Specchio
+VETRINA|Negozio|Esporre|Strada|Merce

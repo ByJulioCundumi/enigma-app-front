@@ -1,0 +1,500 @@
+CITY HALL|Mayor|Council|Town square|Public building
+BASILICA|Saint Peter's|Pope|Dome|Pilgrims
+MOSQUE|Minaret|Islam|Prayer rugs|Dome
+SYNAGOGUE|Judaism|Rabbi|Torah|Temple
+CLOISTER|Monks|Courtyard|Arches|Quiet
+CONVENT|Nuns|Habit|Sisters|Vows
+HERMITAGE|Retreat|Solitude|Remote|Recluse
+SHRINE|Sacred|Offerings|Pilgrims|Altar
+MANSION|Huge house|Rich|Butler|Estate
+FORTRESS|Walls|Defense|Towers|Stronghold
+OBSERVATORY|Dome|Telescope|Stars|Mountain top
+PLANETARIUM|Dome|Projected stars|Solar system|Show
+AQUARIUM|Fish|Tanks|Sharks|Glass
+ZOO|Cages|Animals|Zookeeper|Visit
+HIPPODROME|Horses|Bets|Races|Jockeys
+BMX TRACK|Bikes|Jumps|Dirt|Ramps
+AUDITORIUM|Seats|Lecture|Stage|Acoustics
+ARENA|Crowd|Stadium|Fight|Concert
+COLOSSEUM|Rome|Gladiators|Ruins|Lions
+GALLERY|Paintings|Exhibition|Art|Walls
+GYM|Weights|Machines|Workout|Membership
+SUPERMARKET|Cart|Aisles|Groceries|Checkout
+GREENGROCER|Apples|Fresh|Vegetables|Shop
+FISHMONGER|Ice|Fresh catch|Market|Counter
+PATISSERIE|Cakes|Pastries|French|Display
+JEWELRY|Rings|Gold|Gems|Necklaces
+SHOE STORE|Footwear|Sizes|Try on|Boxes
+STATIONERY|Notebooks|Pens|Envelopes|Office supplies
+KIOSK|Magazines|Newspapers|Corner|Booth
+LODGE|Cabin|Ski|Hunting|Fireplace
+INN|Travelers|Old|Lodging|Tavern
+MOTEL|Highway|Room|Car|Night
+CAMPSITE|Tents|Campfire|Summer|Scouts
+HOSTEL|Backpackers|Bunks|Cheap|Shared room
+BARRACKS|Soldiers|Military|Bunks|Base
+PRECINCT|Police|Cops|Station|District
+COURTHOUSE|Judge|Trial|Verdict|Lawyers
+AVENUE|Wide|Trees|Traffic|Main street
+ALLEY|Narrow|Dead end|Dark|Back street
+BOULEVARD|Promenade|Trees|Paris|Avenue
+GAZEBO|Park|Pavilion|Bandstand|Garden
+PAVEMENT|Pedestrians|Street|Curb|Walk
+SEWER|Drain|Grate|Rats|Underground
+STREETLAMP|Street|Night|Light|Post
+BUS STOP|Wait|Shelter|Bench|Route
+DEPOT|Buses|Departures|Arrivals|Station
+SKYSCRAPER|Very tall|City|Floors|Manhattan
+SUBURB|Outskirts|Commute|Houses|Edge of city
+FLEA MARKET|Stalls|Bargains|Used items|Sunday
+FAIR|Rides|Cotton candy|Stalls|Funfair
+LIVING ROOM|Couch|TV|Family|Lounge
+DINING ROOM|Table|Chairs|Meals|Family
+BEDROOM|Bed|Sleep|Closet|Room
+CARPORT|Car|Roof|Shelter|Park
+LOFT|Top floor|Slanted roof|Studio|Upstairs
+SHINGLES|Roof|Tiles|Rain|Overlapping
+GUTTER|Rain|Roof edge|Water|Drain
+RUNG|Ladder|Step|Climb|Bar
+HANDRAIL|Stairs|Hold|Banister|Hand
+LOBBY|Entrance|Reception|Building|Hall
+LARDER|Food|Storage|Shelves|Kitchen
+STOREROOM|Old stuff|Boxes|Storage|Room
+POOL|Swim|Water|Summer|Diving board
+JACUZZI|Bubbles|Hot water|Relax|Tub
+FOUNTAIN|Water|Plaza|Coins|Spray
+WISHING WELL|Coins|Wish|Bucket|Deep
+GATE|Entrance|Fence|Big door|Driveway
+SKYLIGHT|Roof|Light|Window|Glass
+BEAM|Wood|Ceiling|Support|Construction
+COLUMN|Support|Greek|Bridge|Building
+PARTITION|Thin wall|Divides|Office|Room
+FLOOR TILE|Floor|Ceramic|Square|Kitchen
+BACKSPLASH|Kitchen wall|Tiles|Behind sink|Ceramic
+PARQUET|Wood|Floor|Strips|Varnish
+BLACKBOARD|Chalk|Classroom|Eraser|Teacher
+SCHOOL DESK|Pupil|Classroom|Seat|Lid
+PENCIL CASE|Pencils|Zipper|School|Pouch
+SHARPENER|Pencil|Shavings|School|Blade
+CARDSTOCK|Thick paper|Colors|Crafts|Cut
+PLAYDOUGH|Mold|Colors|Squishy|Kids
+OIL PASTEL|Coloring|Waxy|Kids|Drawing
+MARKER|Ink|Colors|Cap|Whiteboard
+HIGHLIGHTER|Neon|Underline|Yellow|Study
+PAPER CLIP|Papers|Metal|Hold|Office
+THUMBTACK|Corkboard|Pin|Notice|Push
+HOLE PUNCH|Holes|Papers|Office|Binder
+BINDER|Rings|Folders|Office|Documents
+DIPLOMA|Graduation|Degree|Signed|Frame
+REPORT CARD|Grades|Term|School|Parents
+RECESS|Playground|Break|Play|Bell
+ENROLLMENT|Registration|Course|Fee|School
+PRINCIPAL|Head|School|Office|Detention
+SCHOLARSHIP|Studies|Grant|Money|Merit
+THESIS|Doctorate|Research|Defense|University
+DICTATION|Write|Spelling|Teacher|Listen
+TYPO|Mistake|Keyboard|Spelling|Proofread
+SYNTAX|Sentences|Rules|Language|Structure
+GLOSSARY|Terms|Definitions|End of book|List
+SPELLING BEE|Contest|Letters|Words|Kids
+THESAURUS|Synonyms|Words|Reference|Book
+ENCYCLOPEDIA|Volumes|Knowledge|Articles|Wikipedia
+ATLAS|Maps|Book|Countries|Titan
+WORLD MAP|Continents|Wall|Globe|Flat
+DESKTOP|Computer|Tower|Monitor|Desk
+LAPTOP|Portable|Battery|Fold|Computer
+TABLET|Touch|Screen|iPad|Flat
+CELLPHONE|Call|Pocket|Apps|Mobile
+FLASH DRIVE|USB|Memory|Files|Small
+WEBCAM|Video call|Camera|Computer|Top
+MODEM|Internet|Lights|Connection|Router
+ANTENNA|Signal|Roof|TV|Insect
+CONSOLE|Video games|Controller|TV|PlayStation
+VIDEO GAME|Play|Levels|Console|Mario
+MICROCHIP|Silicon|Tiny|Circuit|Electronics
+PROCESSOR|CPU|Brain|Computer|Speed
+INBOX|Email|Messages|Unread|Folder
+USERNAME|Account|Login|Profile|Handle
+AVATAR|Profile|Character|Picture|Blue
+SEARCH ENGINE|Google|Search|Results|Web
+UPLOAD|Send|File|Progress|Cloud
+PROJECTOR|Screen|Presentation|Light|Cinema
+GPS|Satellite|Location|Map|Route
+WIFI|Wireless|Password|Internet|Signal
+HOLOGRAM|3D|Light|Futuristic|Image
+LASER|Beam|Light|Pointer|Red
+MICROSCOPE|Lenses|Cells|Lab|Magnify
+TEST TUBE|Tube|Lab|Glass|Rack
+FLASK|Glass|Chemistry|Neck|Lab
+PIPETTE|Drops|Lab|Tube|Suction
+PRISM|Rainbow|Glass|Light|Triangle
+MAGNIFIER|Enlarge|Detective|Lens|Handle
+BAROMETER|Pressure|Weather|Atmosphere|Needle
+SEISMOGRAPH|Earthquake|Measure|Waves|Shaking
+AMMONITE|Fossil|Spiral|Extinct|Shell
+MINERAL|Rock|Crystal|Earth|Water
+QUARTZ|Crystal|Watch|Rock|Clear
+GRANITE|Hard stone|Countertop|Rock|Gray
+MARBLE|Statues|White|Stone|Luxury
+OBSIDIAN|Volcanic glass|Black|Sharp|Stone
+SULFUR|Yellow|Rotten eggs|Volcano|Element
+EXOPLANET|Another star|Planet|Telescope|Distant
+TIN|Can|Metal|Soldier|Woodman
+COPPER|Wires|Metal|Reddish|Penny
+RUST|Iron|Orange|Corrosion|Old car
+STEEL|Metal|Strong|Stainless|Beams
+BRONZE|Third place|Medal|Metal|Statue
+SILVER|Second place|Metal|Shiny|Jewelry
+PLATINUM|Precious metal|Expensive|Record|Gray
+ALUMINUM|Cans|Foil|Light|Metal
+URANIUM|Radioactive|Nuclear|Element|Energy
+HELIUM|Balloons|Squeaky voice|Gas|Light
+NEON|Signs|Light|Gas|Glow
+CALCIUM|Bones|Milk|Teeth|Mineral
+ACID|Corrosive|Lemon|Chemistry|Burn
+ENZYME|Protein|Digestion|Reaction|Biology
+NEURON|Brain|Cell|Impulse|Nerve
+GENE|Heredity|DNA|Trait|Chromosome
+CHROMOSOME|Genes|Cell|Pair|DNA
+MICROBE|Tiny|Bacteria|Microscope|Germ
+PARASITE|Lives off another|Host|Tapeworm|Leech
+EVOLUTION|Darwin|Species|Change|Adaptation
+TRACTION|Grip|Tires|Slip|Pull
+INERTIA|Motion|Physics|Newton|Resistance
+LEVER|Fulcrum|Move|Archimedes|Force
+PULLEY|Rope|Wheel|Lift|Weight
+GEAR|Teeth|Wheels|Mechanism|Bike
+COIL|Spiral|Spring|Wire|Loop
+STARDUST|Cosmic|Particles|Glitter|Space
+SUPERNOVA|Explosion|Star|Bright|Universe
+METEORITE|Rock|Space|Impact|Crater
+SHOOTING STAR|Wish|Night sky|Streak|Fast
+BIG DIPPER|Stars|Ursa Major|Ladle|North
+GAS GIANT|Jupiter|Huge|Planet|Storms
+HALO|Ring of light|Angel|Around the moon|Glow
+EVENING STAR|Venus|Dusk|Bright|Planet
+ICE GIANT|Uranus|Cold|Planet|Blue
+TRIDENT|Three prongs|Neptune|Spear|Sea god
+CAPSULE|Spacecraft|Pill|Small|Time
+SPACESUIT|Astronaut|Helmet|Oxygen|Moonwalk
+EQUINOX|Equal day night|Spring|Autumn|Sun
+COSMOS|Universe|Order|Space|Galaxies
+MARTIAN|Mars|Green|Alien|Saucer
+STORM CLOUD|Dark|Thunder|Gray|Rain
+SQUALL|Sudden|Brief|Rain|Wind
+DOWNPOUR|Heavy rain|Soaked|Umbrella|Torrential
+WHITEOUT|Snow|Wind|Blind|Mountain
+SNOWFALL|Snow|White|Flakes|Winter
+FROST|Ice|Cold|Window|Crops
+HAZE|Dust|Mist|Heat|Smog
+THUNDERBOLT|Storm|Electric|Sky|Zeus
+LEAK|Roof|Drip|Bucket|Damp
+HEAT WAVE|Hot|Summer|August|Sweltering
+FORECAST|Weather|Tomorrow|Meteorologist|Prediction
+TENDERNESS|Affection|Sweetness|Baby|Gentle
+JITTERS|Exam|Anxiety|Shaky|Butterflies
+EUPHORIA|Joy|Intense|Shout|Celebrate
+MELANCHOLY|Sadness|Rain|Memories|Sigh
+BOREDOM|Yawn|Nothing to do|Tedium|Monday
+TIREDNESS|Sleepy|Exhausted|Fatigue|Rest
+ENTHUSIASM|Eager|Energy|Passion|Zeal
+GRATITUDE|Thanks|Grateful|Appreciate|Favor
+COMPASSION|Empathy|Pity|Help|Suffering
+TRUST|Faith|Rely|Friend|Confidence
+LETDOWN|Expectations|Fail|Sad|Anticlimax
+ILLUSION|Magic|Trick|Mirage|Eyes
+AFFECTION|Fondness|Cuddle|Hug|Care
+GRUDGE|Resentment|Offense|Hold|Bitter
+REVENGE|Payback|Eye for an eye|Vendetta|Punish
+BRAVERY|Courage|Hero|Fearless|Dare
+SHYNESS|Blush|Quiet|Timid|Introvert
+HATRED|Loathing|Grudge|Opposite of love|Anger
+LOVE|Heart|Couple|Valentine|Adore
+PASSION|Fire|Intense|Romance|Ardor
+WISH|Shooting star|Genie|Lamp|Birthday candles
+PAIN|Hurt|Suffer|Aspirin|Ouch
+FEAR|Scare|Dark|Tremble|Phobia
+DISGUST|Revulsion|Cockroach|Nausea|Yuck
+CENTAUR|Half horse|Half man|Archer|Mythology
+MINOTAUR|Labyrinth|Bull|Crete|Theseus
+PEGASUS|Winged horse|Mythology|White|Fly
+CYCLOPS|One eye|Giant|Ulysses|Mythology
+HYDRA|Many heads|Serpent|Hercules|Mythology
+CHIMERA|Monster|Lion and goat|Illusion|Mythology
+PHOENIX|Reborn|Ashes|Fire|Bird
+KRAKEN|Giant squid|Sea|Monster|Ships
+YETI|Abominable|Himalaya|Snow|Footprints
+OGRE|Giant|Green|Shrek|Eats children
+ELF|Pointy ears|Santa|Forest|Bow
+WARLOCK|Spells|Dark magic|Potions|Male witch
+GARGOYLE|Cathedral|Stone|Monster|Spout
+NYMPH|Forest|Rivers|Mythology|Maiden
+TITAN|Giant|Cronus|Mythology|Colossus
+OLYMPUS|Gods|Mount|Greece|Zeus
+ZEUS|Thunderbolt|God|Olympus|Father
+POSEIDON|Trident|Sea|God|Horses
+HADES|Underworld|God|Cerberus|Dead
+ATHENA|Wisdom|Owl|Goddess|Athens
+HERCULES|Twelve labors|Strength|Hero|Demigod
+ACHILLES|Heel|Troy|Hero|Warrior
+ULYSSES|Odyssey|Ithaca|Trojan horse|Voyage
+THOR|Hammer|Thunder|Norse|Avengers
+ODIN|Norse|One eye|Ravens|Allfather
+VALKYRIE|Norse|Warrior maiden|Valhalla|Winged
+BASILISK|Serpent|Deadly gaze|Harry Potter|King
+FIEF|Lord|Lands|Medieval|Vassal
+VASSAL|Feudal lord|Loyalty|Tribute|Serf
+CRUSADE|Jerusalem|Cross|Knights|Medieval
+CATAPULT|Hurl stones|Siege|Medieval|Wall
+BATTERING RAM|Gate|Smash|Log|Siege
+CROSSBOW|Bolt|Weapon|Shoot|Medieval
+HALBERD|Spear|Axe|Swiss Guard|Weapon
+BANNER|Flag|Army|Emblem|Carry
+HERALD|Messenger|Trumpet|News|King
+TROUBADOUR|Poet|Songs|Medieval|Lute
+MINSTREL|Juggle|Sing|Medieval|Wandering
+FRIAR|Tuck|Robe|Monk|Franciscan
+ABBEY|Abbot|Monks|Church|Westminster
+CODEX|Manuscript|Ancient|Pages|Maya
+EMPIRE|Emperor|Territories|Roman|Power
+KINGDOM|King|Crown|Realm|Subjects
+DYNASTY|Family|Rulers|Heirs|Ming
+TIARA|Jewels|Princess|Head|Pageant
+SCEPTER|Staff|King|Power|Gold
+SPARTACUS|Slave revolt|Gladiator|Rome|Thracian
+LEGION|Roman|Soldiers|Army|Eagle
+PRAETORIAN|Guard|Roman|Emperor|Elite
+HIEROGLYPH|Egypt|Symbol|Writing|Stone
+PAPYRUS|Egypt|Scroll|Writing|Reed
+SAMURAI|Japan|Katana|Honor|Warrior
+NINJA|Japan|Stealth|Black|Throwing stars
+CONQUISTADOR|Cortés|Americas|Sword|Ships
+AZTEC|Mexico|Tenochtitlan|Pyramids|Montezuma
+INCA|Peru|Machu Picchu|Empire|Cusco
+MAYA|Calendar|Yucatan|Pyramids|Civilization
+ANEMONE|Tentacles|Sea|Clownfish|Rock
+CONCH|Shell|Sea|Hear the ocean|Beach
+NAUTILUS|Spiral shell|Sea|Living fossil|Mollusk
+BARRACUDA|Teeth|Fish|Fast|Predator
+MORAY|Eel|Rock|Bite|Reef
+SOLE|Flatfish|Bottom|Dover|Fillet
+SEA BREAM|Fish|Big eyes|Grilled|Silvery
+HERRING|Fish|Smoked|Silver|Red
+SEAHORSE|Upright fish|Male pregnancy|Tail|Tiny
+KRILL|Whale food|Tiny|Crustacean|Swarm
+PLANKTON|Tiny|Drifts|Sea|Whales
+BARNACLE|Rock|Ship hull|Stuck|Crustacean
+CRAYFISH|River|Pincers|Crawfish|Boil
+SPIDER CRAB|Long legs|Big|Crab|Seafood
+CORMORANT|Sea bird|Black|Fishing|Dives
+FRIGATEBIRD|Bird|Red pouch|Soars|Tropical
+DUGONG|Sea cow|Seagrass|Slow|Sea
+BELUGA|White whale|Arctic|Canary of sea|Sturgeon
+LADYBUG|Red|Black spots|Luck|Insect
+BEDBUG|Bed|Bite|Insect|Infestation
+HORSEFLY|Fly|Bite|Horses|Big
+MITE|Dust|Allergy|Tiny|Mattress
+LARVA|Grub|Metamorphosis|Young|Insect
+CHRYSALIS|Cocoon|Butterfly|Metamorphosis|Silk
+WOODWORM|Wood|Holes|Furniture|Beetle
+WEEVIL|Grain|Rice|Pest|Snout
+GNAT|Tiny fly|Swarm|Annoying|Bite
+BLOWFLY|Big fly|Buzz|Blue|Annoying
+HAWK|Raptor|Prey|Bird|Eyes
+KESTREL|Small falcon|Hover|Bird|Raptor
+GOLDFINCH|Sings|Bird|Colors|Yellow
+BLACKBIRD|Black|Yellow beak|Sings|Pie
+STARLING|Flocks|Murmuration|Bird|Mimic
+LARK|Sings|Morning|Bird|Field
+GANDER|Male goose|Bird|Honk|Sauce
+COCKATOO|Crest|White|Parrot|Australia
+SPOONBILL|Pink|Flat beak|Wading bird|Spoon
+LLAMA|Andes|Spits|Wool|Pack animal
+ALPACA|Soft wool|Andes|Peru|Fluffy
+VICUNA|Andes|Fine wool|Wild|Camelid
+GUANACO|Patagonia|Camelid|Wild|Andes
+YAK|Tibet|Shaggy|Bovine|Mountain
+ZEBU|Hump|Cattle|India|Brahman
+OX|Plow|Cart|Yoke|Strong
+KID|Young goat|Leaping|Child|Billy
+PONY|Small horse|Kids|Ride|Mane
+WEASEL|Hens|Sneaky|Slim|Pop goes
+ERMINE|White|Winter|Fur|Nobility
+MINK|Coat|Fur|Luxury|Water
+DORMOUSE|Sleeps|Hibernation|Rodent|Alice
+MONGOOSE|Snakes|India|Rikki Tikki|Agile
+OKAPI|Stripes|Giraffe|Congo|Forest
+GNU|Migration|Savanna|Herd|Wildebeest
+IMPALA|Leaps|Savanna|Antelope|Chevy
+OCELOT|Feline|Spots|Jungle|Small
+CARACAL|Black ears|Feline|Desert|Leaps
+ANTEATER|Long tongue|Ants|Snout|Claws
+WOMBAT|Australia|Marsupial|Burrow|Chubby
+DINGO|Wild dog|Australia|Howl|Sandy
+PUPUSA|El Salvador|Corn dough|Cheese|Curtido
+MOLE POBLANO|Mexico|Chocolate|Sauce|Chicken
+POZOLE|Mexico|Hominy|Broth|Fiesta
+ENCHILADA|Tortilla|Sauce|Mexico|Spicy
+QUESADILLA|Tortilla|Cheese|Folded|Griddle
+CHILAQUILES|Tortilla chips|Salsa|Breakfast|Mexico
+FAJITA|Strips of meat|Peppers|Tortilla|Sizzling
+TOAST|Bread|Crunchy|Breakfast|Butter
+RATATOUILLE|Vegetables|Provence|Stew|Pixar
+CASSOULET|Beans|French|Sausage|Stew
+HOTPOT|Stew|Pot|Simmer|Lancashire
+TOSTONES|Plantain|Fried|Smashed|Crispy
+MOFONGO|Puerto Rico|Plantain|Mortar|Garlic
+LOCRO|Argentina|Stew|Squash|Corn
+ALFAJOR|Dulce de leche|Cookies|Argentina|Coconut
+DULCE DE LECHE|Caramel|Milk|Spread|Argentina
+BROWNIE|Chocolate|Square|Nuts|Fudgy
+TIRAMISU|Coffee|Mascarpone|Italian|Ladyfingers
+KING CAKE|Epiphany|Hidden figure|Ring|Mardi Gras
+SHORTBREAD|Butter|Crumbly|Scotland|Biscuit
+BREAD PUDDING|Bread|Milk|Baked|Raisins
+PORRIDGE|Oats|Goldilocks|Hot|Breakfast
+HORCHATA|Rice|White|Cinnamon|Cold drink
+CHICHA|Corn|Fermented|Andes|Drink
+MATE|Straw|Yerba|Argentina|Gourd
+COFFEE|Cup|Bean|Morning|Wake up
+TEA|Leaves|Kettle|British|Brew
+MILKSHAKE|Ice cream|Straw|Milk|Diner
+SMOOTHIE|Blender|Fruit|Thick|Healthy
+COLA|Fizzy|Can|Brown|Sweet
+CIDER|Apple|Fizzy|Orchard|Pressed
+SANGRIA|Wine|Fruit|Spain|Pitcher
+MOJITO|Mint|Rum|Cuba|Lime
+PISCO|Grape|Peru|Chile|Sour
+WHISKEY|Scotland|Ice|Malt|Barrel
+VODKA|Russia|Clear|Potato|Spirit
+GIN|Juniper|Tonic|Spirit|Martini
+SCONE|Clotted cream|Jam|Tea|British
+BAGEL|Hole|Cream cheese|New York|Boiled
+CRULLER|Twisted|Fried|Glazed|Pastry
+CRESCENT|Moon shape|Roll|Curve|Pastry
+CONCHA|Sweet bread|Mexico|Sugar shell|Bakery
+SPINNING TOP|Spin|String|Point|Toy
+YOYO|Up and down|String|Toy|Tricks
+KENDAMA|Ball|Cup|String|Japanese
+MARBLES|Glass|Roll|Shoot|Game
+TEDDY BEAR|Plush|Soft|Hug|Toy
+JIGSAW|Pieces|Puzzle|Picture|Fit
+HOPSCOTCH|Squares|Chalk|Hop|Stone
+HIDE AND SEEK|Count|Search|Hide|Game
+SWING|Park|Back and forth|Chains|Seat
+SLIDE|Park|Slip down|Ladder|Playground
+SEESAW|Park|Two kids|Up and down|Balance
+CAROUSEL|Horses|Spin|Fair|Music
+FERRIS WHEEL|Giant wheel|Fair|Cabins|View
+BUBBLE|Soap|Blow|Round|Pop
+DIABOLO|Strings|Sticks|Spin|Juggling
+LUDO|Pieces|Dice|Board|Four colors
+BINGO|Card|Numbers|Line|Prize
+SOCK PUPPET|Sock|Hand|Show|Eyes
+MARIONETTE|Strings|Puppet|Pinocchio|Theater
+KALEIDOSCOPE|Tube|Colors|Mirrors|Turn
+RATTLE|Baby|Sound|Shake|Toy
+WATERCOLOR|Paint|Water|Brush|Transparent
+OIL PAINT|Canvas|Tube|Slow drying|Artist
+CANVAS|Fabric|Paint|Frame|Easel
+EASEL|Painter|Canvas|Legs|Stand
+MOSAIC|Tiles|Pieces|Roman|Floor
+GRAFFITI|Wall|Spray|Street|Urban art
+MURAL|Wall|Painting|Big|Rivera
+SKETCH|Draft|Drawing|Outline|Pencil
+ENGRAVING|Plate|Ink|Print|Etch
+CERAMICS|Clay|Kiln|Glaze|Vase
+POTTER|Clay|Wheel|Pots|Harry
+STAINED GLASS|Cathedral|Colors|Glass|Window
+SCULPTURE|Statue|Marble|Art|Chisel
+SCALE MODEL|Miniature|Small|Architect|Replica
+ORIGAMI|Paper|Fold|Japan|Crane
+COLLAGE|Cutouts|Glue|Art|Magazines
+TAPESTRY|Wall|Woven|Decoration|Bayeux
+EMBROIDERY|Thread|Needle|Fabric|Cross stitch
+CROCHET|Hook|Yarn|Knit|Doily
+DOILY|Lace|Table|Round|Grandma
+BALLAD|Romantic|Slow|Song|Love
+BOLERO|Romantic|Ravel|Trio|Short jacket
+TANGO|Argentina|Dance|Bandoneon|Gardel
+MERENGUE|Dance|Dominican|Meringue|Fast
+CUMBIA|Dance|Colombia|Drums|Gaita
+VALLENATO|Accordion|Colombia|Caja|Guacharaca
+BACHATA|Dance|Dominican|Romantic|Guitar
+REGGAETON|Dembow|Puerto Rico|Urban|Perreo
+JOTA|Dance|Aragon|Castanets|Spain
+RANCHERA|Mexico|Mariachi|Song|Sombrero
+MARIACHI|Trumpets|Sombrero|Mexico|Serenade
+ARIA|Opera|Solo|Soprano|Song
+OPERETTA|Light opera|Gilbert|Sullivan|Comic
+OVERTURE|Opening|Orchestra|Opera|Prelude
+SONATA|Piano|Composition|Mozart|Movements
+CONCERTO|Soloist|Orchestra|Violin|Piano
+SOLOIST|Alone|Singer|Stands out|Orchestra
+DUET|Two|Sing|Pair|Voices
+TRIO|Three|Musicians|Group|Threesome
+QUARTET|Four|Strings|Musicians|Group
+REFRAIN|Chorus|Repeats|Song|Catchy
+TUNE|Melody|Hum|Whistle|Notes
+UNISON|Same note|Together|Voices|In sync
+CHORD|Notes|Guitar|Major|Minor
+GUITAR PICK|Plastic|Strum|Triangle|Plectrum
+MUSIC STAND|Sheet music|Stand|Musician|Read
+STAFF|Five lines|Notes|Clef|Music
+BLUES|Sadness|Guitar|Mississippi|Genre
+JAZZ|Improvise|Sax|New Orleans|Swing
+ROCK AND ROLL|Electric guitar|Elvis|Drums|Fifties
+REGGAE|Jamaica|Bob Marley|Rasta|Genre
+RUBY|Red|Gem|Jewel|Ring
+EMERALD|Green|Colombia|Jewel|Oz
+SAPPHIRE|Blue|Jewel|Gem|Ring
+TOPAZ|Yellow|Gem|Jewel|Stone
+AMETHYST|Purple|Quartz|Jewel|Stone
+JADE|Green|China|Stone|Amulet
+OPAL|Iridescent|Gem|Jewel|Australia
+TURQUOISE|Blue green|Stone|Jewel|Color
+IVORY|Tusk|Elephant|White|Keys
+PEARL|Oyster|White|Necklace|Gem
+AMBER|Fossil resin|Orange|Mosquito|Jewel
+BRASS|Copper and zinc|Golden|Metal|Trumpet
+VELVET|Soft|Fabric|Elegant|Curtain
+SILK|Worm|Fabric|Smooth|China
+WOOL|Sheep|Knit|Sweater|Yarn
+COTTON|Plant|White|Fabric|T-shirt
+LINEN|Fabric|Cool|Summer|Wrinkles
+LEATHER|Hide|Shoes|Belt|Jacket
+WICKER|Basket|Chair|Woven|Cane
+CORK|Bottle|Oak bark|Stopper|Floats
+PORCELAIN|China|White|Fine|Dishes
+CLAY|Mud|Mold|Bricks|Pottery
+ADOBE|Mud|Straw|Brick|House
+BONNET|Engine cover|Car|Front|Hat
+HATCHBACK|Rear door|Car|Lifts up|Compact
+WINDSHIELD|Glass|Front|Car|Wipers
+BUMPER|Crash|Car|Front|Rear
+GLOVEBOX|Car|Compartment|Documents|Passenger
+SEATBELT|Safety|Buckle up|Car|Strap
+AIRBAG|Crash|Inflates|Steering wheel|Safety
+TURN SIGNAL|Blinker|Light|Car|Indicate
+GAS PEDAL|Accelerate|Foot|Car|Speed
+PEDAL|Foot|Bicycle|Push|Brake
+SPARK PLUG|Spark|Engine|Ignition|Car
+CARBURETOR|Engine|Fuel|Air|Mix
+SPARE TIRE|Flat|Trunk|Wheel|Backup
+PATROL CAR|Police|Siren|Cruiser|Lights
+PICKUP|Truck|Bed|Cargo|Haul
+CAMPER|Motorhome|Travel|Camping|Van
+SIDECAR|Motorcycle|Passenger|Side|Wheel
+JEEP|Four by four|Mud|Off road|Rugged
+CONVERTIBLE|No roof|Car|Wind|Summer
+SEAPLANE|Plane|Water|Floats|Land on lake
+GLIDER|No engine|Fly|Wings|Wind
+FREIGHTER|Ship|Containers|Cargo|Port
+TANKER|Ship|Oil|Huge|Spill
+TUGBOAT|Boat|Harbor|Tow|Small
+ICEBREAKER|Ship|Arctic|Ice|Conversation
+BARGE|River|Cargo|Flat|Tow
+HOVERCRAFT|Air cushion|Water|Land|Fan
+PIROGUE|Paddle|River|Narrow|Canoe
+CATAMARAN|Two hulls|Boat|Sail|Fast
+FUNICULAR|Slope|Car|Cable|Hill

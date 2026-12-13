@@ -1,0 +1,500 @@
+ISTANBUL|Turkey|Bosphorus|Hagia Sophia|Bazaar
+CAIRO|Egypt|Capital|Nile|Pyramids
+SYDNEY|Opera House|Australia|Harbour|Bay
+ACAPULCO|Cliff divers|Mexico|Beach|Guerrero
+CANCUN|Caribbean|Mexico|Resorts|Spring break
+SANTIAGO|Chile|Capital|Andes|Chilean
+QUITO|Ecuador|Capital|Andes|Middle of world
+CARACAS|Venezuela|Capital|Avila|Caribbean
+MONTEVIDEO|Uruguay|Capital|Rambla|River Plate
+FLORENCE|Tuscany|Renaissance|Uffizi|David
+BARCELONA|Gaudi|Sagrada Familia|Ramblas|Catalonia
+SEVILLE|Giralda|Fair|Guadalquivir|Barber of
+TOLEDO|Swords|Marzipan|Tagus|El Greco
+DUBLIN|Ireland|Capital|Pint|Liffey
+VIENNA|Austria|Waltzes|Capital|Sachertorte
+PRAGUE|Czechia|Capital|Charles Bridge|Clock
+ARCTIC|North Pole|Polar bears|Ice|Ocean
+MARE NOSTRUM|Sea|Romans|Our sea|Europe
+PACIFIC|Ocean|Largest|Peaceful|Hawaii
+ATLANTIC|Ocean|Columbus|Cross|Titanic
+DANUBE|River|Blue|Vienna|Budapest
+UKRAINE|Kyiv|Wheat|Borscht|Eastern Europe
+HUNGARY|Budapest|Goulash|Paprika|Danube
+PHILIPPINES|Manila|Islands|Asia|Magellan
+INDONESIA|Jakarta|Bali|Islands|Java
+ETHIOPIA|Addis Ababa|Coffee|Africa|Marathon
+NEPAL|Kathmandu|Everest|Himalaya|Sherpas
+MONGOLIA|Ulaanbaatar|Genghis Khan|Steppe|Yurt
+CROATIA|Zagreb|Dubrovnik|Adriatic|Checkered
+ROMANIA|Bucharest|Dracula|Carpathians|Transylvania
+TUNISIA|Carthage|Maghreb|Medina|North Africa
+ALGERIA|Algiers|Sahara|Maghreb|Africa
+SENEGAL|Dakar|Africa|Baobab|Rally
+MADAGASCAR|Island|Lemurs|Baobabs|Antananarivo
+NEW ZEALAND|Kiwi|Maori|Hobbit|Oceania
+COSTA RICA|Pura vida|San Jose|Volcanoes|Rainforest
+EL SALVADOR|Pupusas|Central America|San Salvador|Volcanoes
+PUERTO RICO|Island|San Juan|Boricua|Caribbean
+GENERAL|Army|Stars|Command|Military
+COASTGUARD|Beach|Rescue|Boats|Shore patrol
+MATRON|Hospital|Head nurse|Ward|Care
+PSYCHIATRIST|Mind|Couch|Doctor|Therapy
+MIDWIFE|Birth|Baby|Delivery|Labor
+BUTLER|Mansion|Servant|Tray|Alfred
+PIPEFITTER|Pipes|Tap|Leaks|Wrench
+GOLDSMITH|Gold|Silver|Jewels|Workshop
+WATCHMAKER|Watches|Gears|Loupe|Repair
+SEAMSTRESS|Needle|Thread|Machine|Dresses
+BARBERSHOP|Beard|Razor|Shave|Quartet
+MAKEUP ARTIST|Brushes|Face|Film|Foundation
+REPORTER|News|Microphone|Story|Street
+PRESENTER|Television|Show|Studio|Guests
+VOCALIST|Voice|Microphone|Songs|Band
+COMPOSER|Music|Score|Mozart|Create
+AERIALIST|Circus|Swing|Height|Net
+SOUS CHEF|Kitchen|Second|Restaurant|Assistant
+INTERPRETER|Languages|Translate|Simultaneous|Booth
+CAJETA|Mexico|Caramel|Goat milk|Spread
+GALETTE|France|Thin|Buckwheat|Brittany
+BEIGNET|Fried|Sugar|New Orleans|Dough
+RAMEN|Noodles|Japan|Broth|Chopsticks
+TEMPURA|Battered|Japan|Prawns|Fried
+KIMCHI|Korea|Cabbage|Fermented|Spicy
+FALAFEL|Chickpeas|Balls|Pita|Middle East
+GNOCCHI|Potato|Italy|Pasta|Dumplings
+MACARONI|Pasta|Tubes|Cheese|Elbow
+CANNELLONI|Pasta|Stuffed|Bechamel|Tubes
+CALZONE|Pizza|Folded|Stuffed|Italy
+FONDUE|Cheese|Switzerland|Dip|Pot
+CHEESEBURGER|Bun|Patty|Cheddar|Fast food
+HOT DOG|Sausage|Bun|Mustard|Ballpark
+CLUB SANDWICH|Sliced bread|Ham|Layers|Toothpick
+BAGUETTE|Bread|Long|French|Stick
+CASSEROLE|Pot|Meat|Oven|Slow cooked
+POTTAGE|Chickpeas|Lent|Spinach|Thick soup
+STOCKPOT|Pot|Boiled|Broth|Grandma
+MIXED GRILL|Meat|Embers|Barbecue|Chorizo
+KEBAB SKEWER|Stick|Skewered|Meat|Vegetables
+PINTXO|Snack|Toothpick|Bar|Basque
+TAPAS|Bar|Appetizer|Spain|Small plates
+SALAD|Lettuce|Tomato|Dressing|Green
+VINAIGRETTE|Oil|Vinegar|Dressing|Salad
+AIOLI|Garlic|Oil|Sauce|White
+PESTO|Basil|Genoa|Pine nuts|Green
+BECHAMEL|Sauce|Milk|Flour|White
+STOOL|Seat|No backrest|Bar|High
+CRIB|Baby|Bars|Sleep|Rock
+QUILT|Cover|Patchwork|Bed|Cold
+DRAWER UNIT|Drawers|Furniture|Office|Wheels
+BOOKCASE|Books|Shelves|Wall|Furniture
+DISPLAY CASE|Glass|Exhibit|China|Museum
+SIDEBOARD|Dining room|Furniture|Dishes|Long
+DESK LAMP|Lamp|Desk|Adjustable|Study
+LIGHT BULB|Light|Edison|Burn out|Idea
+THERMOSTAT|Temperature|Heating|Degrees|Regulate
+BRAZIER|Embers|Heat|Coal|Winter
+SPACE HEATER|Heat|Electric|Winter|Appliance
+INTERCOM|Door|Call|Buzz|Entry phone
+VERANDA|Entrance|Roofed|House|Rocking chair
+ALLOTMENT|Vegetables|Tomatoes|Grow|Plot
+HOTHOUSE|Glass|Plants|Warm|Growing
+SHOWER GEL|Shower|Soap|Foam|Bath
+COLOGNE|Perfume|Scent|Bottle|Spray
+CURLING IRON|Hair|Curls|Heat|Tongs
+RAZOR|Shave|Blades|Beard|Disposable
+BLADE|Sharp|Edge|Cut|Steel
+NAIL POLISH|Nails|Paint|Color|Lacquer
+BEGIN|Start|Commence|Launch|Beginning
+FINISH|End|Conclude|Complete|Line
+ARRIVE|Reach|Destination|Come|Get there
+DEPART|Leave|Trip|Go away|Farewell
+CALL|Phone|Ring|Name|Shout
+LOOK|Eyes|See|Glance|Gaze
+OBSERVE|Watch|Telescope|Detail|Notice
+SAVOR|Relish|Sample|Try|Flavor
+FEEL|Emotion|Touch|Sense|Feeling
+DECIDE|Choose|Decision|Option|Resolve
+CHOOSE|Pick|Option|Vote|Prefer
+CHANGE|Modify|Alter|Coins|Clothes
+BLEND|Stir|Whisk|Combine|Cocktail
+SEPARATE|Divide|Apart|Distance|Divorce
+JOIN|Unite|Glue|Link|Connect
+KNOT|Rope|Laces|Fasten|Sailor
+WRAP|Paper|Gift|Cover|Ribbon
+BUTTON UP|Buttons|Shirt|Holes|Fasten
+GET DRESSED|Clothes|Put on|Morning|Wardrobe
+SHAVE|Beard|Razor|Foam|Mirror
+WAKE UP|Alarm|Open eyes|Morning|Get up
+GO TO BED|Bed|Night|Sleep|Lie down
+REST|Relax|Pause|Sofa|Break
+PLAY|Game|Children|Have fun|Match
+CELEBRATE|Party|Festivity|Toast|Birthday
+RAISE A GLASS|Glasses|Cheers|Champagne|Toast
+INVITE|Invitation|Party|Treat|Guest
+DROP BY|Go see|Pop in|Grandparents|Call on
+ACCOMPANY|Go with|Company|Escort|Together
+PROTECT|Guard|Shield|Defend|Shelter
+DEFEND|Protect|Lawyer|Defense|Resist
+ATTACK|Offensive|Assault|Charge|Strike
+FLEE|Escape|Run|Getaway|Bolt
+CHASE|Follow|Run after|Police|Hunt
+RESCUE|Save|Firefighters|Free|Lifeboat
+HEAL|Cure|Doctor|Wound|Medicine
+GROW OLD|Wrinkles|Gray hair|Years|Old age
+DIE|Pass away|Death|End|Expire
+BURY|Earth|Cemetery|Grave|Shovel
+RAINFALL|Clouds|Drops|Umbrella|Wet
+SNOWFLAKE|Flakes|Winter|White|Cold
+HAILSTORM|Ice|Pellets|Storm|Balls
+THUNDERCLAP|Storm|Noise|Sky|Rumble
+FREEZE|Ice|Frost|Below zero|Cold
+MELT|Thaw|Ice|Heat|Liquid
+EVAPORATE|Steam|Water|Heat|Vanish
+FLOAT|Water|Buoy|Surface|Cork
+SINK|Ship|Bottom|Wreck|Titanic
+LAND|Plane|Runway|Ground|Airport
+TAKE OFF|Plane|Runway|Fly|Rocket
+DRIVE|Car|Steering wheel|License|Road
+PARKING|Car|Space|Garage|Spot
+OVERTAKE|Pass|Road|Car|Lane
+STEER|Wheel|Curve|Direct|Guide
+GO BACK|Reverse|Return|Backward|Retreat
+SLY|Fox|Crafty|Sneaky|Shrewd
+WISE|Wisdom|Elder|Knowledge|Solomon
+BRAINY|Smart|Bright|Quick|Sharp
+NAIVE|Innocent|Gullible|Credulous|Child
+AMIABLE|Kind|Courteous|Soft|Friendly
+CRUEL|Wicked|Merciless|Heartless|Tyrant
+EVIL|Villain|Bad|Wicked|Witch
+KINDHEARTED|Good|Kind|Generous|Heart
+POLITE|Courteous|Manners|Please|Thank you
+IMPOLITE|Rude|No manners|Coarse|Insulting
+NICE|Pleasant|Friendly|Likeable|Sweet
+UNPLEASANT|Disagreeable|Grumpy|Surly|Unlikeable
+FUNNY|Jokes|Laughter|Comic|Amusing
+SERIOUS|Formal|No smile|Grave|Responsible
+SINCERE|Honest|Frank|Truth|Direct
+FAKE|Lie|Imitation|Hypocrite|Phony
+FAITHFUL|Loyal|Dog|Partner|Devoted
+UNFAITHFUL|Betrayal|Partner|Cheating|Affair
+CREATIVE|Imagination|Ideas|Artist|Original
+TALENTED|Talent|Gifted|Genius|Skill
+SKILLFUL|Dexterous|Handy|Hands|Expert
+AGILE|Quick|Light|Cat|Nimble
+FLEXIBLE|Bend|Elastic|Yoga|Gymnast
+RIGID|Stiff|Hard|Inflexible|Firm
+ELASTIC|Rubber|Stretch|Flexible|Band
+FRAGILE|Break|Glass|Delicate|Careful
+RESISTANT|Strong|Durable|Endure|Robust
+ARMORED|Car|Steel|Bulletproof|Tank
+RUSTY|Rust|Iron|Corroded|Old
+STICKY|Honey|Glue|Gum|Tacky
+SLICK|Ice|Wet floor|Soap|Fall
+SPONGY|Cake|Soft|Cotton|Fluffy
+CRUNCHY|Chips|Cookie|Crisp|Sound
+JUICY|Juice|Fruit|Meat|Succulent
+RIPE|Fruit|Ready|Mature|Banana
+ROTTEN|Bad smell|Fruit|Mold|Spoiled
+FRESH|New|Cool|Fish|Breeze
+RANCID|Old|Butter|Smell|Off
+TENDER|Soft|Meat|Affectionate|Sweet
+RAW|Uncooked|Sushi|Meat|Natural
+BURNT|Fire|Black|Toast|Charred
+TEMPERATE|Mild|Climate|Moderate|Lukewarm
+HUMID|Damp|Moist|Steam|Jungle
+CLOUDY|Clouds|Gray|Sky|Overcast
+SUNNY|Sun|Clear|Fine weather|Bright
+RAINY|Rain|Autumn|Umbrella|Wet
+WINDY|Wind|Gusts|Kites|Breezy
+STORMY|Storm|Thunder|Lightning|Dark
+MISTY|Fog|Haze|Coast|Gray
+HOOPOE|Bird|Crest|Plumage|Long beak
+MACAW|Parrot|Colors|Amazon|Blue
+EMU|Australia|Bird|Flightless|Big
+BONITO|Fish|Tuna-like|Can|Skipjack
+GILTHEAD|Fish|Bream|Mediterranean|Silver
+SEA BASS|Fish|Sea|Oven|Wolf fish
+MONKFISH|Fish|Ugly|Big head|Angler
+CARP|Fish|Pond|Koi|Golden
+CATFISH|Fish|Whiskers|River|Bottom
+SCALLOP|Shell|Pilgrim|Seafood|Fan shaped
+LANGOUSTINE|Seafood|Grilled|Scampi|Garlic
+GUINEA PIG|Cavy|Pet|Experiments|Rodent
+BABOON|Monkey|Red rump|Africa|Fangs
+EARBUDS|Ears|Music|Wireless|Tiny
+MALWARE|Computer|Infection|Hacker|Antivirus
+DETECTOR|Motion|Light|Alarm|Smoke
+CHIP|Silicon|Card|Electronics|Tiny
+DISC|Music|Hard|Round|Vinyl
+JOYSTICK|Lever|Video games|Controller|Arcade
+MESSAGE|Text|Phone|Send|Bottle
+SPAM|Junk|Email|Ads|Unwanted
+BLOG|Web log|Internet|Posts|Write
+FOLLOWER|Fan|Social media|Follow|Influencer
+SEARCH BAR|Google|Internet|Type|Results
+HYPERLINK|Link|Click|Web|URL
+SET SQUARE|Triangle|Drawing|Ruler|Technical
+NOTEPAD|Notes|Small|Jot|Spiral
+DEGREE|University|Diploma|Angle|Graduate
+CLASSROOM|Class|Desks|Board|Pupils
+LABORATORY|Coats|Experiments|Test tubes|Science
+RECTOR|University|Highest|Authority|Campus
+DEAN|Faculty|University|Senior|College
+CLASSMATE|Class|Friend|School|Peer
+TUTOR|Teacher|Guide|Class|Private lessons
+FIELD TRIP|Bus|Outing|Museum|Class
+GRADUATION|Cap|Gown|Diploma|Ceremony
+SEMINAR|Course|Workshop|Discussion|Meeting
+LECTURE|Talk|Speaker|Auditorium|Audience
+SUBJECT|Math|Class|Pass|Topic
+TIMETABLE|Hours|Classes|Train|Schedule
+VACATION|Rest|Summer|Beach|Trip
+SPACE SHUTTLE|Spacecraft|NASA|Orbiter|Launch
+MILKY WAY|Galaxy|Ours|Stars|Chocolate
+STAR SIGN|Signs|Horoscope|Twelve|Astrology
+ARIES|Ram|March|Sign|Fire
+TAURUS|Bull|April|Sign|Earth
+GEMINI|Twins|May|Sign|Air
+CANCER|Crab|June|Sign|Water
+LEO|Lion|August|Sign|Fire
+VIRGO|Virgin|September|Sign|Earth
+LIBRA|Scales|October|Sign|Balance
+SCORPIO|Scorpion|November|Sign|Water
+SAGITTARIUS|Archer|December|Sign|Centaur
+CAPRICORN|Goat|January|Sign|Tropic
+PISCES|Fish|February|Sign|Water
+SODIUM|Salt|Na|Element|Metal
+PEWTER|Solder|Metal|Alloy|Tankard
+ZINC|Metal|Zn|Galvanized|Ointment
+CHLORINE|Pool|Bleach|Cl|Disinfect
+IODINE|Wounds|Sea|I|Disinfectant
+QUARK|Particle|Up|Down|Physics
+NUCLEUS|Center|Atom|Cell|Core
+ISOTOPE|Atom|Carbon 14|Variant|Radioactive
+QUAVER|Note|Music|Eighth note|Flag
+CLEF|Treble|Staff|Bass|Music sign
+STANZA|Poem|Lines|Song|Chorus
+KARAOKE|Sing|Microphone|Lyrics|Screen
+VINYL|Record|Turntable|Grooves|Retro
+TURNTABLE|Vinyl|Needle|Spin|DJ
+GRAMOPHONE|Horn|Antique|Record|Crank
+WALTZ|Dance|Vienna|Three four|Strauss
+POLKA|Dance|Bohemia|Dots|Cheerful
+LIGHT OPERA|Opera|Comic|Gilbert|Theater
+SERENADE|Balcony|Guitar|Night|Lover
+LULLABY|Cradle song|Baby|Sleep|Grandma
+CURTAIN CALL|Theater|Bow|End|Applause
+ARMCHAIR SEAT|Seat|Cinema|Theater|Stalls
+BOX OFFICE|Tickets|Sales|Takings|Cinema
+ADMISSION|Pass|Entry|Fee|Door
+REHEARSAL|Practice|Test run|Theater|Dress
+PROTAGONIST|Main|Hero|Role|Story
+BAD GUY|Villain|Enemy|Movie|Hero
+HEROINE|Brave|Save|Woman|Legend
+EXTRA|Background|Movie|Additional|More
+STUNTMAN|Double|Stunts|Danger|Falls
+DRESSING ROOM|Wardrobe|Actor|Mirror|Bulbs
+OVATION|Applause|Standing|Audience|Bravo
+COMEDY|Laughter|Humor|Theater|Funny
+TRAGEDY|Drama|Death|Greek|Misfortune
+DRAMA|Theater|Tears|Conflict|Serious
+MUSICAL|Songs|Dance|Broadway|Theater
+MONOLOGUE|One person|Comedian|Stage|Speech
+CINEMA|Movies|Screen|Popcorn|Hall
+DOCUMENTARY|Real|Nature|Narrator|Facts
+ANIMATION|Cartoons|Disney|Pixar|Frames
+TEASER|Preview|Movie|Short|Clip
+SEQUEL|Part two|Movie|Continuation|Follow up
+OSCAR|Statuette|Hollywood|Award|Golden
+FLOWER SHOP|Flowers|Bouquets|Shop|Roses
+CAFE|Coffee|Breakfast|Counter|Toast
+PUB|Bar|Pint|Beer|Landlord
+GUESTHOUSE|Lodging|Cheap|Rooms|Bed and breakfast
+CAMPGROUND|Tent|Caravan|Camping|Nature
+DRY CLEANER|Dry wash|Suits|Stains|Shop
+OPTOMETRIST|Glasses|Contact lenses|Eye test|Lenses
+TOBACCONIST|Tobacco|Stamps|Shop|Cigars
+HARD SHOULDER|Road|Edge|Breakdown|Side
+DITCH|Trench|Road|Edge|Water
+CURB|Sidewalk|Street|Step|Stone
+POTHOLE|Hole|Asphalt|Road|Bump
+TRAFFIC JAM|Traffic|Cars|Gridlock|Rush hour
+FINE|Penalty|Pay|Police|Ticket
+PARKING METER|Parking|Coins|Ticket|Street
+CYCLIST|Bicycle|Pedal|Helmet|Jersey
+WHEEL|Round|Car|Puncture|Bicycle
+GEARBOX|Change|Car|Stick|Speeds
+GORGON|Medusa|Snakes|Stone|Gaze
+HERA|Goddess|Zeus|Wife|Olympus
+APOLLO|God|Sun|Lyre|Mission
+ARTEMIS|Goddess|Hunt|Moon|Bow
+APHRODITE|Goddess|Love|Beauty|Venus
+ARES|God|War|Mars|Greek
+HERMES|Messenger|Wings|God|Sandals
+HEPHAESTUS|Blacksmith|Fire|God|Volcano
+DIONYSUS|Wine|God|Bacchus|Party
+TROY|Horse|Helen|War|Homer
+SPARTA|Warriors|300|Leonidas|Greece
+VALHALLA|Vikings|Odin|Warriors|Hall
+LOKI|Trickster|God|Norse|Thor
+LYCANTHROPE|Full moon|Howl|Transform|Silver
+NECROMANCER|Magic|Spells|Dead|Dark arts
+STRIKER|Goals|Attack|Forward|Soccer
+DEFENDER|Protect|Back line|Soccer|Behind
+SUPPORTERS|Fans|Crowd|Passion|Stands
+FANBASE|Fans|Team|Scarf|Stadium
+STANDS|Stadium|Crowd|Seats|Terrace
+FOUL|Infraction|Referee|Free kick|Dirty
+THRASHING|Many goals|Rout|Victory|Hammering
+EXTRA TIME|Overtime|Draw|Minutes|Added
+RUNNER UP|Second|Silver|Finalist|Almost
+FINALIST|Final|Reach|Last match|Tournament
+LEAGUE|Championship|Teams|Season|Premier
+WORLD CUP|Trophy|National teams|Four years|FIFA
+RECORD|Mark|Beat|Best|Guinness
+DOPING|Cheating|Substances|Test|Athlete
+TRANSFER|Signing|Contract|Player|Market
+BASEBALL BAT|Baseball|Wood|Hit|Swing
+ARROW|Bow|Tip|Target|Cupid
+DARTBOARD|Target|Darts|Center|Pub
+MURDERER|Crime|Kill|Guilty|Detective
+EYEWITNESS|Testify|Trial|Saw|Present
+PRIME SUSPECT|Police|Interrogation|Main|Guilty
+COVER STORY|Defense|Excuse|Lie|Suspect
+BAIL|Freedom|Pay|Deposit|Release
+JUROR|Trial|Verdict|Twelve|Panel
+COURT|Judge|Room|Trial|Supreme
+CONVICTION|Judge|Guilty|Ruling|Belief
+FELONY|Offense|Police|Serious|Prison
+SMUGGLING|Illegal|Border|Goods|Contraband
+BLACKMAIL|Extortion|Money|Secret|Threat
+OUTLAW|Bandit|Wild West|Wanted|Reward
+SHERIFF|Star|Wild West|Town|Marshal
+GUILLOTINE|Revolution|France|Head|Blade
+GALLOWS|Rope|Execution|Scaffold|Hanging
+OUBLIETTE|Cell|Castle|Prisoner|Dark
+HELM|Helmet|Knight|Armor|Visor
+TURRET|Tower|Castle|Defense|Tall
+BATTLEMENT|Wall|Castle|Crenels|Defense
+MOAT|Castle|Water|Drawbridge|Crocodiles
+DUKE|Duchy|Noble|Duchess|Title
+EARL|Noble|Count|Countess|Title
+MARQUIS|Marquess|Noble|Title|Marchioness
+BARON|Noble|Red|Title|Baroness
+SERF|Feudal|Lord|Serve|Land
+SQUIRE|Royal servant|Knight|Young|Shield
+MAIDEN|Damsel|Princess|Tower|Young
+ROYAL COURT|King|Palace|Courtiers|Throne
+JOUST|Knights|Lances|Tournament|Medieval
+YELLOW|Color|Sun|Lemon|Banana
+BROWN|Color|Chocolate|Earth|Coffee
+BEIGE|Color|Sand|Light|Neutral
+FUCHSIA|Color|Pink|Intense|Flower
+MAUVE|Color|Lavender|Light purple|Pale
+OCHRE|Color|Earth|Yellowish|Pigment
+GARNET|Dark red|Wine|Stone|Gem
+GOLDEN|Gold|Shine|Color|Medal
+SILVERY|Silver|Shine|Color|Metallic
+SKY BLUE|Light blue|Sky|Color|Argentina
+CRIMSON|Red|Intense|Blood|Color
+SCARLET|Red|Bright|Color|Letter
+INDIGO|Blue|Dye|Color|Rainbow
+OFF WHITE|Color|Pastel|Ivory|Eggshell
+CORDUROY|Fabric|Ridges|Trousers|Autumn
+NYLON|Stockings|Synthetic|Fiber|Fabric
+POLYESTER|Synthetic|Fabric|Fiber|Plastic
+LYCRA|Stretchy|Cyclist|Tight|Fabric
+SATIN|Shiny|Fabric|Silky|Smooth
+TULLE|Tutu|Veil|Fabric|Sheer
+FELT|Fabric|Hat|Crafts|Pressed
+FLANNEL|Fabric|Shirt|Soft|Plaid
+TARPAULIN|Fabric|Tent|Strong|Cover
+HOOP EARRING|Ear|Jewel|Hoop|Ring
+DIADEM|Crown|Princess|Diamonds|Head
+CHOKER|Neck|Necklace|Tight|Jewel
+MEDALLION|Pendant|Large|Jewel|Neck
+CAMEO|Relief|Profile|Brooch|Antique
+LOCKET|Photo|Pendant|Keepsake|Open
+ANKLET|Ankle|Jewel|Bracelet|Foot
+ALTARPIECE|Church|Painting|Panels|Triptych
+PULPIT|Sermon|Church|Preach|Raised
+BELL TOWER|Bells|Tower|Church|Storks
+ROSARY|Beads|Pray|Necklace|Hail Mary
+PSALM|Hymn|Bible|David|Praise
+PRAYER|Pray|Plea|Kneel|God
+MASS|Church|Sunday|Priest|Midnight
+PROCESSION|Holy Week|Floats|Parade|Street
+PILGRIMAGE|Way|Santiago|Mecca|Journey
+PARADISE|Eden|Heaven|Adam|Perfect
+MIRACLE|Wonder|Inexplicable|Saint|Surprise
+PROPHET|Prediction|Messenger|Bible|Future
+APOSTLE|Disciple|Twelve|Peter|Jesus
+ARCHBISHOP|Miter|Diocese|Canterbury|Church
+MENDICANT|Convent|Habit|Begging|Order
+RABBI|Synagogue|Jewish|Teacher|Torah
+KARMA|Actions|Consequences|Buddhism|Fate
+NIRVANA|Buddhism|Peace|Enlightenment|Band
+MEDITATION|Calm|Mind|Breathe|Silence
+YOGA|Poses|Mat|India|Flexibility
+CLOUDBURST|Rain|Heavy|Brief|Soaked
+DELUGE|Rain|Noah|Ark|Flood
+FOGBANK|Visibility|Gray|Sea|Thick
+CYCLONE|Wind|Whirl|Storm|Eye
+MONSOON|Rains|India|Season|Wind
+GUST|Wind|Blast|Sudden|Puff
+THAW|Spring|Snow|Melt|Rivers
+DICE CUP|Dice|Cup|Shake|Board game
+PLAYING CARDS|Deck|Pack|Play|Suits
+WILD CARD|Joker|Card|Any value|Surprise
+ACE|Card|One|Best|Sleeve
+JACK|Card|Knave|Deck|Face card
+SPADES|Suit|Black|Card|Poker
+TEXAS HOLDEM|Cards|Bet|Bluff|Chips
+SOLITAIRE|Cards|Alone|Computer|Patience
+CARD TRICK|Magic|Deceit|Cards|Prank
+TOKEN|Game|Casino|Counter|Piece
+JUMP ROPE|Jump|Rope|Recess|Skip
+STILTS|Tall|Circus|Legs|Balance
+WAX CRAYON|Colors|Draw|Kids|Wax
+HOBBYHORSE|Stick|Toy|Rocking|Ride
+SUNSHADE|Beach|Shade|Sun|Sand
+WALKER|Baby|Wheels|Walk|Elderly
+SHOPPING CART|Supermarket|Shopping|Wheels|Push
+PACIFIER|Baby|Suck|Teat|Crying
+BABY BOTTLE|Milk|Baby|Teat|Formula
+BIB|Baby|Eat|Neck|Stains
+HIGH CHAIR|Baby|Tall seat|Eat|Tray
+MATCHSTICK|Matchbox|Box|Light|Fire
+PAPER LANTERN|Light|Chinese|Lamp|Festival
+EMBER|Coal|Wood|Glowing|Fire
+STROLLER|Baby|Walk|Pram|Wheels
+NAPLES|Italy|Pizza|Vesuvius|Maradona
+AMSTERDAM|Canals|Bicycles|Holland|Anne Frank
+BRUSSELS|Belgium|Atomium|European Union|Sprouts
+STOCKHOLM|Sweden|Nobel|Capital|Islands
+WARSAW|Poland|Capital|Chopin|Vistula
+BUDAPEST|Hungary|Danube|Capital|Baths
+CHICAGO|Windy City|Skyscrapers|Lake|Jazz
+HOLLYWOOD|Cinema|Stars|Sign|Los Angeles
+MIAMI|Florida|Beach|Cubans|Heat
+SHANGHAI|China|Skyscrapers|Port|Metropolis
+DUBAI|Emirates|Skyscrapers|Desert|Luxury
+MARRAKECH|Morocco|Square|Souk|Snake charmers
+ANDALUSIA|Seville|Flamenco|South|Alhambra
+GALICIA|Octopus|Rain|Santiago|Bagpipes
+CANARIES|Islands|Tenerife|Volcanoes|Atlantic
+MAJORCA|Island|Balearic|Palma|Ensaimada
+IBIZA|Island|Party|Clubs|Balearic
+GALAPAGOS|Tortoises|Darwin|Ecuador|Islands
+HAWAII|Islands|Surf|Leis|Volcanoes
+ALASKA|Cold|Bears|USA|Oil
+TEXAS|Cowboys|Oil|Big|State
+CALIFORNIA|State|Hollywood|Beaches|Gold rush
+SIBERIA|Russia|Cold|Tundra|Exile
+TIBET|Lama|Monasteries|Himalaya|Lhasa
+GREENLAND|Island|Ice|Denmark|Inuit
+SICILY|Island|Mafia|Etna|Italy
+CRETE|Island|Greece|Minotaur|Labyrinth
+SARDINIA|Island|Italy|Mediterranean|Cagliari
+CORSICA|Island|France|Napoleon|Ajaccio

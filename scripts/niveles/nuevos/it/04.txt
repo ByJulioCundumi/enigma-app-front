@@ -1,0 +1,500 @@
+MUNICIPIO|Sindaco|Consiglio comunale|Piazza|Anagrafe
+BASILICA|San Pietro|Papa|Cupola|Pellegrini
+MINARETO|Torre|Moschea|Muezzin|Islam
+RABBINO|Ebraismo|Sinagoga|Maestro|Torah
+CHIOSTRO|Monaci|Cortile|Portico|Silenzio
+CONVENTO|Suore|Clausura|Frati|Saio
+EREMO|Solitudine|Ritiro|Monte|Eremita
+CAPPELLA|Altare|Sistina|Piccola chiesa|Preghiera
+PALAZZO|Nobili|Lusso|Saloni|Ducale
+FORTEZZA|Mura|Difesa|Torri|Bastione
+OSSERVATORIO|Cupola|Telescopio|Stelle|Montagna
+CUPOLA|Duomo|Brunelleschi|Volta|Tetto
+DELFINARIO|Delfini|Spettacolo|Vasca|Acrobazie
+ZOO|Gabbie|Animali|Guardiano|Visita
+IPPODROMO|Cavalli|Scommesse|Corse|Fantini
+AUTODROMO|Monza|Formula 1|Pista|Imola
+AUDITORIUM|Poltrone|Conferenza|Palco|Acustica
+ARENA|Verona|Opera|Lotta|Folla
+ANFITEATRO|Gradinate|Semicerchio|Romano|Spettacolo
+PINACOTECA|Quadri|Brera|Arte|Museo
+PALESTRA|Pesi|Macchine|Allenamento|Abbonamento
+SUPERMERCATO|Carrello|Corsie|Spesa|Cassa
+ORTOFRUTTA|Mele|Verdura|Negozio|Fresca
+PESCHERIA|Ghiaccio|Pesce fresco|Mercato|Banco
+PASTICCERIA|Torte|Dolci|Vetrina|Cannoli
+GIOIELLERIA|Anelli|Oro|Vetrina|Collane
+BOUTIQUE|Negozio|Moda|Elegante|Vetrina
+CARTOLERIA|Quaderni|Penne|Matite|Scuola
+EDICOLA|Giornali|Riviste|Angolo|Figurine
+RESORT|Lusso|Vacanza|Piscina|Villaggio
+LOCANDA|Viaggiatori|Antica|Alloggio|Osteria
+MOTEL|Strada|Camera|Auto|Notte
+BIVACCO|Montagna|Tenda|Notte|Riparo
+AGRITURISMO|Campagna|Fattoria|Cucina|Vacanza
+CASERMA|Soldati|Militare|Carabinieri|Guardia
+QUESTURA|Polizia|Passaporto|Denuncia|Agenti
+PRETURA|Giudice|Antica|Causa|Pretore
+VIALE|Largo|Alberi|Traffico|Strada
+VICOLO|Stretto|Cieco|Buio|Viuzza
+CORSO|Via principale|Passeggio|Lezioni|Shopping
+GAZEBO|Giardino|Padiglione|Ombra|Festa
+MARCIAPIEDE|Pedoni|Strada|Bordo|Camminare
+FOGNA|Scarico|Tombino|Ratti|Sotterranea
+LAMPIONE|Strada|Notte|Luce|Palo
+FERMATA|Autobus|Aspettare|Pensilina|Scendere
+CAPOLINEA|Ultima fermata|Autobus|Fine|Tram
+GRATTACIELO|Altissimo|Città|Piani|New York
+PERIFERIA|Fuori città|Quartiere|Margini|Pendolari
+MERCATINO|Bancarelle|Usato|Domenica|Affari
+FIERA|Giostre|Bancarelle|Esposizione|Festa
+SALOTTO|Divano|Televisione|Ospiti|Soggiorno
+TINELLO|Pranzo|Tavola|Stanza|Casa
+CAMERETTA|Bambini|Letto|Giocattoli|Stanza
+BOX|Auto|Garage|Doccia|Cavallo
+SOFFITTA|Tetto|Ultimo piano|Polvere|Vecchie cose
+TEGOLA|Tetto|Coppo|Pioggia|Guaio
+GRONDAIA|Pioggia|Tetto|Acqua|Scarico
+GRADINO|Scalino|Salire|Scala|Piede
+CORRIMANO|Scala|Tenersi|Ringhiera|Mano
+ATRIO|Ingresso|Portineria|Palazzo|Cuore
+CREDENZA|Mobile|Piatti|Cucina|Fede
+RIPOSTIGLIO|Sgabuzzino|Scope|Ripiani|Stanzino
+TUFFO|Trampolino|Acqua|Piscina|Salto
+JACUZZI|Bolle|Acqua calda|Relax|Vasca
+ZAMPILLO|Fontana|Getto|Acqua|Spruzzo
+MONETINA|Desiderio|Fontana di Trevi|Lanciare|Centesimo
+CANCELLO|Ingresso|Recinto|Ferro|Villa
+LUCERNARIO|Tetto|Luce|Finestra|Vetro
+TRAVE|Legno|Soffitto|Sostegno|Ginnastica
+PILASTRO|Colonna|Sostegno|Ponte|Cemento
+TRAMEZZO|Parete sottile|Separa|Mattoni|Panino
+PIASTRELLA|Pavimento|Ceramica|Quadrata|Bagno
+MAIOLICA|Ceramica|Smaltata|Faenza|Decorata
+PARQUET|Legno|Pavimento|Listelli|Vernice
+LAVAGNA|Gesso|Classe|Cancellino|Professore
+BANCO|Alunno|Scuola|Sedersi|Compagno
+ASTUCCIO|Matite|Cerniera|Scuola|Penne
+TEMPERINO|Matita|Trucioli|Lama|Scuola
+CARTONCINO|Carta spessa|Colori|Lavoretti|Tagliare
+PLASTILINA|Modellare|Colori|Morbida|Bambini
+PASTELLO|Colorare|Cera|Bambini|Disegno
+PENNARELLO|Inchiostro|Colori|Tappo|Punta
+EVIDENZIARE|Fluo|Testo|Giallo|Studiare
+GRAFFETTA|Fogli|Metallo|Ufficio|Fermare
+PUNTINA|Sughero|Bacheca|Avviso|Appendere
+PERFORATORE|Buchi|Fogli|Ufficio|Archiviare
+RACCOGLITORE|Anelli|Cartelle|Ufficio|Documenti
+DIPLOMA|Maturità|Titolo|Firmato|Cornice
+REGISTRO|Voti|Professore|Appello|Classe
+RICREAZIONE|Cortile|Pausa|Merenda|Campanella
+ISCRIZIONE|Modulo|Corso|Pagamento|Scuola
+PRESIDE|Capo|Scuola|Ufficio|Liceo
+BORSISTA|Studente|Merito|Aiuto|Università
+TESI|Laurea|Ricerca|Relatore|Università
+DETTATO|Scrivere|Ortografia|Maestra|Ascoltare
+ORTOGRAFIA|Accenti|Errori|Scrivere bene|Regole
+GRAMMATICA|Verbi|Regole|Lingua|Analisi
+VOCABOLARIO|Parole|Lingua|Imparare|Lessico
+ABBECEDARIO|Lettere|Bambini|Leggere|Alfabeto
+GLOSSARIO|Termini|Definizioni|Fine libro|Elenco
+ENCICLOPEDIA|Volumi|Sapere|Voci|Treccani
+MAPPAMONDO|Globo|Continenti|Girare|Sfera
+PLANISFERO|Carta del mondo|Parete|Piatta|Continenti
+COMPUTER|Schermo|Tastiera|Programmi|Fisso
+PORTATILE|Laptop|Batteria|Pieghevole|Leggero
+TABLET|Tattile|Schermo|iPad|Piatto
+CELLULARE|Chiamare|Tasca|App|Telefonino
+CHIAVETTA|USB|Memoria|File|Piccola
+WEBCAM|Videochiamata|Telecamera|Computer|Sopra
+MODEM|Internet|Lucine|Connessione|Router
+ANTENNA|Segnale|Tetto|Televisione|Insetto
+JOYSTICK|Leva|Comandi|Pulsanti|Giocare
+VIDEOGIOCO|Giocare|Livelli|Super Mario|Console
+MICROCHIP|Silicio|Minuscolo|Circuito|Elettronica
+PROCESSORE|CPU|Cervello|Computer|Velocità
+EMAIL|Chiocciola|Messaggio|Casella|Inviare
+UTENTE|Account|Nome|Profilo|Accesso
+AVATAR|Profilo|Personaggio|Foto|Blu
+BROWSER|Chrome|Internet|Schede|Web
+DOWNLOAD|Scaricare|File|Progresso|Internet
+PROIETTORE|Schermo|Presentazione|Luce|Cinema
+NAVIGATORE|Satellite|Percorso|Auto|Voce
+WIFI|Senza fili|Password|Internet|Segnale
+OLOGRAMMA|Tre dimensioni|Luce|Futuristico|Immagine
+LASER|Raggio|Luce|Puntatore|Rosso
+MICROSCOPIO|Lenti|Cellule|Laboratorio|Ingrandire
+ALAMBICCO|Distillare|Rame|Grappa|Alchimia
+BEUTA|Vetro|Chimica|Collo|Laboratorio
+PIPETTA|Gocce|Laboratorio|Tubo|Aspirare
+PRISMA|Arcobaleno|Vetro|Luce|Triangolo
+BINOCOLO|Vedere lontano|Due lenti|Uccelli|Teatro
+BAROMETRO|Pressione|Clima|Atmosfera|Lancetta
+SISMOGRAFO|Terremoto|Misurare|Onde|Scossa
+AMMONITE|Fossile|Spirale|Estinta|Conchiglia
+MINERALE|Roccia|Cristallo|Terra|Acqua
+QUARZO|Cristallo|Orologio|Roccia|Trasparente
+GRANITO|Pietra dura|Piano cucina|Roccia|Grigio
+MARMO|Statue|Bianco|Carrara|Lusso
+OSSIDIANA|Vetro vulcanico|Nera|Tagliente|Pietra
+PIRITE|Oro degli sciocchi|Dorata|Minerale|Cubi
+ESOPIANETA|Altra stella|Pianeta|Telescopio|Lontano
+PIOMBO|Pesante|Metallo|Grigio|Tossico
+CROMO|Lucido|Cromato|Metallo|Paraurti
+RUGGINE|Ferro|Arancione|Corrosione|Auto vecchia
+GHISA|Ferro|Pentola|Fusione|Tombino
+LEGA|Metallo misto|Serie A|Unione|Calcio
+TITANIO|Metallo|Leggero|Protesi|Resistente
+PLATINO|Metallo prezioso|Caro|Disco|Grigio
+NICHEL|Metallo|Allergia|Monete|Grigio
+URANIO|Radioattivo|Nucleare|Elemento|Energia
+ELIO|Palloncini|Voce buffa|Gas|Leggero
+NEON|Insegne|Luce|Gas|Brillante
+POTASSIO|Banane|Minerale|Elemento|Crampi
+ACIDO|Corrosivo|Limone|Chimica|Bruciare
+ENZIMA|Proteina|Digestione|Reazione|Biologia
+NEURONE|Cervello|Cellula|Impulso|Nervo
+EREDITA|Geni|Genitori|Testamento|Patrimonio
+CROMOSOMA|Geni|Cellula|Coppia|DNA
+MICROBO|Minuscolo|Batterio|Microscopio|Germe
+PARASSITA|Vive di altri|Ospite|Verme|Pidocchio
+ADATTAMENTO|Darwin|Specie|Cambiamento|Ambiente
+ATTRITO|Frizione|Calore|Frenare|Superficie
+INERZIA|Movimento|Fisica|Newton|Resistenza
+FULCRO|Leva|Punto|Appoggio|Centro
+CARRUCOLA|Corda|Ruota|Sollevare|Pozzo
+INGRANAGGIO|Denti|Ruote|Meccanismo|Orologio
+SPIRALE|Elica|Vortice|Riccio|Avvolta
+NEBULOSA|Nube|Gas|Stelle|Spazio
+SUPERNOVA|Esplosione|Stella|Bagliore|Universo
+BOLIDE|Meteora|Velocissimo|Fuoco|Auto da corsa
+PULSAR|Stella|Ruota|Impulsi|Neutroni
+ORSA MAGGIORE|Grande Carro|Stelle|Nord|Costellazione
+GIOVE|Pianeta|Gigante|Gassoso|Macchia rossa
+SATURNO|Anelli|Pianeta|Gassoso|Sesto
+VENERE|Pianeta|Stella del mattino|Dea|Amore
+URANO|Pianeta|Azzurro|Coricato|Settimo
+NETTUNO|Pianeta|Blu|Tridente|Ottavo
+CAPSULA|Navicella|Spazio|Medicina|Caffè
+SCAFANDRO|Astronauta|Casco|Tuta|Palombaro
+PLENILUNIO|Luna piena|Notte|Lupo mannaro|Marea
+COSMO|Universo|Ordine|Spazio|Galassie
+MARZIANO|Marte|Verde|Extraterrestre|Disco volante
+NEMBO|Nuvolone|Pioggia|Scuro|Temporale
+ACQUAZZONE|Pioggia|Improvviso|Breve|Nuvole
+DILUVIO|Pioggia torrenziale|Noè|Arca|Universale
+TORMENTA|Neve|Vento|Freddo|Montagna
+NEVICATA|Neve|Bianco|Fiocchi|Inverno
+GELATA|Brina|Freddo|Raccolto|Notte
+FOSCHIA|Nebbiolina|Caldo|Umidità|Velo
+SAETTA|Fulmine|Veloce|Cielo|Freccia
+PERDITA|Tetto|Goccia|Secchio|Tubo
+CANICOLA|Caldo|Estate|Agosto|Afa
+PREVISIONI|Meteo|Domani|Bollettino|Tempo
+TENEREZZA|Affetto|Dolcezza|Neonato|Coccole
+ANSIA|Esame|Agitazione|Tremare|Farfalle
+EUFORIA|Gioia|Intensa|Gridare|Festeggiare
+MALINCONIA|Tristezza|Pioggia|Ricordi|Sospiro
+NOIA|Sbadiglio|Niente da fare|Tedio|Lunedì
+STANCHEZZA|Sonno|Esausto|Fatica|Riposare
+ENTUSIASMO|Voglia|Energia|Passione|Slancio
+GRATITUDINE|Grazie|Riconoscente|Favore|Ringraziare
+COMPASSIONE|Empatia|Pietà|Aiutare|Sofferenza
+FIDUCIA|Fede|Sicurezza|Amico|Credere
+DELUSIONE|Aspettative|Fallire|Tristezza|Amarezza
+SPERANZA|Futuro|Verde|Attesa|Ultima a morire
+AFFETTO|Bene|Coccole|Abbraccio|Volere
+ASTIO|Risentimento|Offesa|Ostilità|Livore
+VENDETTA|Rivincita|Occhio per occhio|Piatto freddo|Punire
+CORAGGIO|Eroe|Paura|Osare|Leone
+TIMIDEZZA|Vergogna|Arrossire|Silenzio|Introverso
+ODIO|Detestare|Rancore|Contrario di amore|Ira
+AMORE|Cuore|Coppia|San Valentino|Volersi bene
+PASSIONE|Fuoco|Intensa|Romantica|Ardore
+DESIDERIO|Voglia|Stella cadente|Lampada|Genio
+DOLORE|Ferita|Soffrire|Aspirina|Ahi
+PAURA|Spavento|Buio|Tremare|Fobia
+DISGUSTO|Ribrezzo|Scarafaggio|Nausea|Bleah
+CENTAURO|Metà cavallo|Metà uomo|Arciere|Mitologia
+MINOTAURO|Labirinto|Toro|Creta|Teseo
+PEGASO|Cavallo alato|Mitologia|Bianco|Volare
+CICLOPE|Un occhio|Gigante|Polifemo|Mitologia
+IDRA|Molte teste|Serpente|Ercole|Lerna
+CHIMERA|Mostro|Leone e capra|Illusione|Arezzo
+FENICE|Rinasce|Ceneri|Fuoco|Uccello
+KRAKEN|Calamaro gigante|Mare|Mostro|Navi
+YETI|Abominevole|Himalaya|Neve|Impronte
+ORCO|Gigante|Fiabe|Mangia bambini|Cattivo
+ELFO|Orecchie a punta|Babbo Natale|Bosco|Arco
+STREGONE|Incantesimi|Magia nera|Pozioni|Mago
+DOCCIONE|Cattedrale|Pietra|Mostro|Grondaia
+NINFA|Bosco|Fiumi|Mitologia|Fanciulla
+TITANO|Gigante|Crono|Mitologia|Colosso
+OLIMPO|Dei|Monte|Grecia|Vetta
+ZEUS|Fulmine|Dio|Olimpo|Padre
+POSEIDONE|Tridente|Mare|Dio|Cavalli
+ADE|Oltretomba|Dio|Cerbero|Morti
+ATENA|Saggezza|Civetta|Dea|Atene
+ERCOLE|Dodici fatiche|Forza|Eroe|Semidio
+ACHILLE|Tallone|Troia|Eroe|Guerriero
+ULISSE|Odissea|Itaca|Cavallo di Troia|Viaggio
+THOR|Martello|Tuono|Norreno|Avengers
+ODINO|Norreno|Un occhio|Corvi|Padre degli dei
+VALCHIRIA|Norrena|Guerriera|Valhalla|Alata
+BASILISCO|Serpente|Sguardo mortale|Harry Potter|Re
+FEUDO|Signore|Terre|Medioevo|Vassallo
+VASSALLO|Feudatario|Fedeltà|Tributo|Servo
+CROCIATA|Gerusalemme|Croce|Cavalieri|Medioevo
+CATAPULTA|Lanciare pietre|Assedio|Medioevo|Mura
+TESTUGGINE|Scudi|Romani|Formazione|Tartaruga
+DARDO|Freccia|Corto|Lanciare|Pungiglione
+ALABARDA|Lancia|Ascia|Guardia svizzera|Arma
+STENDARDO|Bandiera|Esercito|Insegna|Palio
+ARALDO|Messaggero|Tromba|Notizie|Stemma
+TROVATORE|Poeta|Canzoni|Medioevo|Verdi
+MENESTRELLO|Musico|Girovago|Medioevo|Cantare
+MONACO|Monastero|Cappuccio|Pregare|Saio
+ABBAZIA|Abate|Monaci|Chiesa|Montecassino
+MINIATURA|Codice|Pergamena|Piccola|Dipinto
+IMPERO|Imperatore|Territori|Romano|Potere
+REGNO|Re|Corona|Territorio|Sudditi
+DINASTIA|Famiglia|Sovrani|Eredi|Ming
+CORONA|Re|Oro|Testa|Gioielli
+SCETTRO|Bastone|Re|Potere|Oro
+RETIARIO|Rete|Tridente|Gladiatore|Arena
+LEGIONE|Romana|Soldati|Esercito|Aquila
+CENTURIONE|Romano|Cento soldati|Elmo|Ufficiale
+GEROGLIFICO|Egitto|Simboli|Scrittura|Pietra
+OBELISCO|Egitto|Piazza|Pietra|Punta
+SAMURAI|Giappone|Katana|Onore|Guerriero
+NINJA|Giappone|Furtivo|Nero|Stelle
+CONQUISTADOR|Cortés|America|Spada|Navi
+AZTECO|Messico|Tenochtitlan|Piramidi|Montezuma
+INCA|Perù|Machu Picchu|Impero|Cusco
+MAYA|Calendario|Yucatan|Piramidi|Civiltà
+ANEMONE|Tentacoli|Mare|Pesce pagliaccio|Scoglio
+MUREX|Porpora|Conchiglia|Spine|Fenici
+NAUTILO|Conchiglia a spirale|Mare|Fossile vivente|Nemo
+BARRACUDA|Denti|Pesce|Veloce|Predatore
+MURENA|Anguilla|Scoglio|Morso|Mare
+SOGLIOLA|Pesce piatto|Fondale|Mugnaia|Filetto
+ORATA|Pesce|Occhi grandi|Al forno|Argentata
+ARINGA|Pesce|Affumicata|Argentata|Mare del Nord
+CAVALLUCCIO|Marino|Coda|Piccolo|Padre incinto
+KRILL|Balene|Minuscolo|Crostaceo|Sciame
+PLANCTON|Minuscolo|Galleggia|Mare|Balene
+BALANO|Scoglio|Chiglia|Crostaceo|Attaccato
+CANNOCCHIA|Crostaceo|Brodetto|Adriatico|Pannocchia
+GRANSEOLA|Granchio|Grande|Zampe lunghe|Venezia
+CORMORANO|Uccello marino|Nero|Pesca|Si tuffa
+FREGATA|Uccello|Gozzo rosso|Nave|Tropici
+DUGONGO|Mucca di mare|Alghe|Lento|Mare
+BELUGA|Balena bianca|Artico|Canarino del mare|Storione
+COCCINELLA|Rossa|Puntini neri|Fortuna|Insetto
+CIMICE|Letto|Puntura|Puzza|Insetto
+TAFANO|Mosca|Puntura|Cavalli|Grosso
+ACARO|Polvere|Allergia|Minuscolo|Materasso
+LARVA|Bruco|Metamorfosi|Giovane|Insetto
+CRISALIDE|Bozzolo|Farfalla|Metamorfosi|Seta
+TARLO|Legno|Buchi|Mobili|Rodere
+PUNTERUOLO|Palme|Rosso|Coleottero|Attrezzo
+MOSCERINO|Piccolo|Frutta|Sciame|Fastidioso
+MOSCONE|Mosca grande|Ronzio|Blu|Fastidioso
+SPARVIERO|Rapace|Prede|Uccello|Cacciatore
+GHEPPIO|Falchetto|Rapace|Uccello|Spirito santo
+CARDELLINO|Canta|Uccellino|Colori|Gabbia
+MERLO|Nero|Becco giallo|Canta|Giorni della
+STORNO|Stormi|Nero|Uccello|Imitatore
+ALLODOLA|Canta|Mattino|Uccello|Campi
+OCA|Gioco|Starnazza|Paperina|Giuliva
+CACATUA|Ciuffo|Bianco|Pappagallo|Australia
+FENICOTTERO|Rosa|Una zampa|Uccello|Laguna
+CAMELIDE|Ande|Gruppo|Cammello|Famiglia
+ALPACA|Lana morbida|Ande|Perù|Peloso
+VIGOGNA|Ande|Lana fine|Selvatica|Pregiata
+GUANACO|Patagonia|Selvatico|Ande|Sputa
+BUE MUSCHIATO|Artico|Pelliccia|Corna|Groenlandia
+ZEBU|Gobba|Bovino|India|Bestiame
+BUE|Aratro|Carro|Giogo|Lento
+CAPRETTO|Capra giovane|Arrosto|Saltella|Pasqua
+PONY|Cavallino|Bambini|Cavalcare|Criniera
+DONNOLA|Galline|Furtiva|Piccola|Snella
+ERMELLINO|Bianco|Inverno|Pelliccia|Leonardo
+VISONE|Cappotto|Pelliccia|Lusso|Acqua
+GHIRO|Dorme|Letargo|Roditore|Albero
+MANGUSTA|Serpenti|India|Rikki Tikki|Agile
+OKAPI|Strisce|Giraffa|Congo|Foresta
+GNU|Migrazione|Savana|Mandria|Corna
+IMPALA|Salta|Savana|Antilope|Corna
+OCELOT|Felino|Macchie|Giungla|Piccolo
+CARACAL|Orecchie nere|Felino|Deserto|Salta
+FORMICHIERE|Lingua lunga|Formiche|Muso|Artigli
+VOMBATO|Australia|Marsupiale|Tana|Paffuto
+DINGO|Cane selvatico|Australia|Ululato|Fulvo
+PUPUSA|El Salvador|Massa|Formaggio|Curtido
+MOLE|Messico|Cioccolato|Salsa|Pollo
+POZOLE|Messico|Mais|Brodo|Festa
+ENCHILADA|Tortilla|Salsa|Messico|Piccante
+QUESADILLA|Tortilla|Formaggio|Piegata|Piastra
+CHILAQUILES|Tortilla chips|Salsa|Colazione|Messico
+FAJITA|Strisce di carne|Peperoni|Tortilla|Sfrigola
+BRUSCHETTA|Pane|Pomodoro|Aglio|Olio
+CAPONATA|Melanzane|Sicilia|Agrodolce|Sedano
+CASSOEULA|Verza|Maiale|Milano|Inverno
+BOLLITO|Carne lessa|Salsa verde|Piemonte|Brodo
+TOSTONES|Platano|Fritto|Schiacciato|Croccante
+MOFONGO|Porto Rico|Platano|Mortaio|Aglio
+LOCRO|Argentina|Stufato|Zucca|Mais
+ALFAJOR|Dulce de leche|Biscotti|Argentina|Cocco
+DULCEDELECHE|Caramello|Latte|Spalmabile|Argentina
+BROWNIE|Cioccolato|Quadrato|Noci|Americano
+CANNOLO|Sicilia|Ricotta|Cialda|Canditi
+PANDORO|Verona|Natale|Zucchero a velo|Stella
+CANTUCCI|Mandorle|Prato|Vin santo|Biscotti
+ZEPPOLA|San Giuseppe|Fritta|Crema|Napoli
+ZABAIONE|Tuorli|Marsala|Crema|Zucchero
+ORZATA|Mandorla|Sciroppo|Bianca|Estate
+CHICHA|Mais|Fermentata|Ande|Bevanda
+MATE|Cannuccia|Yerba|Argentina|Zucca
+ESPRESSO|Caffè|Ristretto|Bar|Tazzina
+TE|Foglie|Infuso|Teiera|Inglese
+FRAPPE|Gelato|Cannuccia|Latte|Frullato
+FRULLATO|Frullatore|Frutta|Denso|Sano
+ARANCIATA|Bibita|Arance|Frizzante|Lattina
+SIDRO|Mele|Frizzante|Normandia|Bevanda
+SANGRIA|Vino|Frutta|Spagna|Caraffa
+MOJITO|Menta|Rum|Cuba|Lime
+PISCO|Uva|Perù|Cile|Sour
+WHISKY|Scozia|Ghiaccio|Malto|Botte
+VODKA|Russia|Trasparente|Patate|Distillato
+GIN|Ginepro|Tonica|Distillato|Martini
+MARITOZZO|Panna|Roma|Dolce|Colazione
+BOMBOLONE|Fritto|Crema|Zucchero|Spiaggia
+CIAMBELLA|Buco|Fritta|Zucchero|Salvagente
+SFOGLIATELLA|Napoli|Ricotta|Riccia|Frolla
+BABA|Rum|Napoli|Fungo|Dolce
+TROTTOLA|Girare|Spago|Punta|Giocattolo
+YOYO|Su e giù|Filo|Giocattolo|Trucchi
+KENDAMA|Pallina|Coppetta|Filo|Giappone
+BIGLIA|Vetro|Rotolare|Pista|Spiaggia
+PELUCHE|Orsacchiotto|Morbido|Abbracciare|Giocattolo
+ROMPICAPO|Enigma|Difficile|Problema|Pensare
+ELASTICO|Saltare|Gioco|Gomma|Fionda
+NASCONDINO|Contare|Cercare|Nascondersi|Tana
+PARCO GIOCHI|Bambini|Sabbiera|Scivolo|Altalena
+TOBOGA|Discesa|Acquatico|Scivolare|Parco
+SALISCENDI|Su e giù|Bambini|Bilico|Altalena
+CAROSELLO|Cavallini|Giri|Fiera|Musica
+AUTOSCONTRO|Luna park|Macchinine|Urti|Pista
+BOLLA|Sapone|Soffiare|Rotonda|Scoppiare
+DIABOLO|Fili|Bastoncini|Girare|Giocoleria
+DOMINO|Tessere|Punti|Effetto|Gioco
+BINGO|Cartella|Numeri|Linea|Premio
+BURATTINO|Pupazzo|Mano|Teatro|Pinocchio
+MARIONETTA|Fili|Pupazzo|Pupi|Teatro
+AQUILONE|Vento|Filo|Cielo|Volare
+SONAGLIO|Neonato|Suono|Agitare|Giocattolo
+ACQUERELLO|Pittura|Acqua|Pennello|Trasparente
+TEMPERA|Pittura|Uovo|Opaca|Scuola
+CANOVACCIO|Tela|Ricamo|Trama|Strofinaccio
+RITRATTISTA|Pittore|Volti|Ritratti|Pennello
+TESSERA|Mosaico|Carta|Socio|Pezzo
+GRAFFITO|Muro|Spray|Strada|Arte urbana
+MURALE|Parete|Pittura|Grande|Rivera
+BOZZETTO|Schizzo|Disegno|Abbozzo|Matita
+INCISIONE|Lastra|Inchiostro|Stampa|Bulino
+TERRACOTTA|Argilla|Forno|Vaso|Rossiccia
+FORNACE|Mattoni|Cottura|Calda|Vetro
+VETRATA|Cattedrale|Colori|Vetro|Finestra
+SCULTURA|Statua|Marmo|Arte|Scalpello
+PLASTICO|Modellino|Scala|Ferrovia|Materiale
+ORIGAMI|Carta|Piegare|Giappone|Gru
+COLLAGE|Ritagli|Incollare|Arte|Riviste
+ARAZZO|Parete|Tessuto|Decorazione|Telaio
+RICAMO|Filo|Ago|Tessuto|Punto croce
+UNCINETTO|Gancio|Lana|Centrino|Lavorare
+MERLETTO|Tessuto|Traforato|Delicato|Burano
+BALLATA|Romantica|Lenta|Canzone|Poesia
+BOLERO|Ravel|Ballo|Giacchino|Spagna
+TANGO|Argentina|Ballo|Bandoneón|Gardel
+MERENGUE|Ballo|Dominicana|Veloce|Caraibi
+CUMBIA|Ballo|Colombia|Tamburi|Gaita
+VALLENATO|Fisarmonica|Colombia|Caja|Guacharaca
+BACHATA|Ballo|Dominicana|Romantica|Chitarra
+REGGAETON|Dembow|Porto Rico|Urbano|Perreo
+TARANTELLA|Ballo|Napoli|Tamburello|Ragno
+PIZZICA|Salento|Ballo|Tamburello|Puglia
+MARIACHI|Trombe|Sombrero|Messico|Serenata
+ARIA|Opera|Solo|Soprano|Canto
+OPERETTA|Opera leggera|Comica|Teatro|Cantata
+OUVERTURE|Apertura|Orchestra|Opera|Preludio
+SONATA|Pianoforte|Composizione|Mozart|Movimenti
+CONCERTO|Musica|Palco|Pubblico|Biglietti
+SOLISTA|Da solo|Cantante|Spicca|Orchestra
+DUETTO|Due|Cantare|Coppia|Voci
+TRIO|Tre|Musicisti|Gruppo|Terzetto
+QUARTETTO|Quattro|Archi|Musicisti|Gruppo
+RITORNELLO|Ripete|Canzone|Orecchiabile|Strofa
+MOTIVETTO|Melodia|Fischiettare|Orecchiabile|Canticchiare
+UNISONO|Stessa nota|Insieme|Voci|Coro
+ARPEGGIO|Accordo|Note|Sgranate|Chitarra
+PLETTRO|Chitarra|Plastica|Pizzicare|Triangolare
+LEGGIO|Spartito|Supporto|Musicista|Leggere
+DIESIS|Nota|Alzare|Cancelletto|Bemolle
+SOUL|Motown|Aretha|Anima|Genere
+JAZZ|Improvvisare|Sax|New Orleans|Swing
+ROCK|Chitarra elettrica|Elvis|Batteria|Genere
+REGGAE|Giamaica|Bob Marley|Rasta|Genere
+GRANATO|Rosso|Gemma|Melograno|Pietra
+ACQUAMARINA|Azzurra|Gemma|Mare|Pietra
+LAPISLAZZULI|Blu|Pietra|Oro|Egitto
+TOPAZIO|Giallo|Pietra|Gioiello|Gemma
+AMETISTA|Viola|Quarzo|Gioiello|Pietra
+GIADA|Verde|Cina|Pietra|Amuleto
+OPALE|Iridescente|Pietra|Gioiello|Australia
+TURCHESE|Azzurro verde|Pietra|Gioiello|Colore
+AVORIO|Zanna|Elefante|Bianco|Tasti
+MADREPERLA|Conchiglia|Riflessi|Bottoni|Iridescente
+AMBRA|Resina fossile|Arancione|Zanzara|Gioiello
+OTTONE|Rame e zinco|Dorato|Metallo|Tromba
+VELLUTO|Morbido|Tessuto|Elegante|Sipario
+SETA|Baco|Tessuto|Liscia|Cina
+LANA|Pecora|Lavorare a maglia|Maglione|Gomitolo
+COTONE|Pianta|Bianco|Tessuto|Maglietta
+LINO|Tessuto|Fresco|Estate|Stropicciato
+CUOIO|Pelle|Scarpe|Cintura|Conceria
+VIMINI|Cesto|Sedia|Intrecciato|Fibra
+SUGHERO|Tappo|Quercia|Galleggia|Bacheca
+PORCELLANA|Servizio|Bianca|Fine|Cina
+CRETA|Argilla|Modellare|Isola|Terra
+ADOBE|Fango|Paglia|Mattone|Casa
+COFANO|Motore|Aprire|Davanti|Auto
+PORTABAGAGLI|Valigie|Auto|Tetto|Treno
+LUNOTTO|Vetro posteriore|Auto|Dietro|Sbrinare
+PARAURTI|Urti|Auto|Davanti|Dietro
+SPECCHIETTO|Retrovisore|Auto|Laterale|Riflesso
+SEGGIOLINO|Bambino|Auto|Sicurezza|Bici
+FENDINEBBIA|Fari|Nebbia|Auto|Gialli
+LAMPEGGIANTE|Luce blu|Sirena|Ambulanza|Intermittente
+ACCELERATORE|Pedale|Velocità|Auto|Premere
+PEDALE|Piede|Bicicletta|Spingere|Freno
+CANDELA|Scintilla|Motore|Accensione|Cera
+CARBURATORE|Motore|Benzina|Aria|Miscela
+CRICCO|Sollevare|Ruota|Gomma bucata|Auto
+PATTUGLIA|Polizia|Sirena|Ronda|Volante
+PICKUP|Cassone|Carico|Furgoncino|Americano
+CAMPER|Casa viaggiante|Viaggiare|Campeggio|Veicolo
+SIDECAR|Moto|Passeggero|Laterale|Ruota
+FUORISTRADA|Quattro per quattro|Fango|Campagna|Robusto
+CABRIOLET|Senza tetto|Auto|Vento|Estate
+IDROVOLANTE|Aereo|Acqua|Galleggianti|Ammarare
+ALIANTE|Senza motore|Volare|Ali|Vento
+MERCANTILE|Nave|Container|Merci|Porto
+PETROLIERA|Nave|Greggio|Enorme|Marea nera
+PILOTINA|Porto|Barca|Guida navi|Piccola
+BATTELLO|Fiume|Barca|Lago|Passeggeri
+CHIATTA|Fiume|Carico|Piatta|Rimorchio
+GOZZO|Barca|Pescatori|Legno|Ligure
+CANOTTO|Gonfiabile|Mare|Remi|Gomma
+CATAMARANO|Due scafi|Barca|Vela|Veloce
+FUNICOLARE|Pendio|Vagone|Cavo|Monte

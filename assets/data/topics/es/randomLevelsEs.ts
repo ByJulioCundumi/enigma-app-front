@@ -1096,6 +1096,6 @@ export const randomLevelsEs = [
 { id: 996, word: "PISTOLA", words: ["Arma", "Disparar", "Bala", "Peligro"] },
 { id: 997, word: "DEUDA", words: ["Dinero", "Pagar", "Deber", "Cuenta"] },
 { id: 998, word: "CORRUPCION", words: ["Ilegal", "Gobierno", "Soborno", "Dinero"] },
-{ id: 739, word: "HUMANO", words: ["Primate", "Entendimiento", "Pensante", "Inteligente"] },
+{ id: 999, word: "HUMANO", words: ["Primate", "Entendimiento", "Pensante", "Inteligente"] },
 { id: 1000, word: "FINAL", words: ["Terminar", "Último", "Fin", "Cerrar"] }
 ];

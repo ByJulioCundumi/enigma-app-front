@@ -7,30 +7,56 @@ export interface LevelData {
   words: readonly string[];
 }
 
-/** Niveles de cada idioma (la primera versión tenía 1000). */
-export const TOTAL_LEVELS = 1500;
+/** Niveles de cada idioma (la primera versión tenía 1000). Lo fija scripts/niveles/construir.mjs: solo bloques de 500 completos en los 10 idiomas. */
+export const TOTAL_LEVELS = 3500;
 
 /**
  * Cada idioma se carga solo cuando se usa: así abrir la app no evalúa los 15 000 niveles.
- * Español e inglés conservan sus 1000 niveles originales y suman 500 nuevos al final.
+ * Español e inglés conservan sus 1000 niveles originales y suman 500 al final; desde el 1501 vienen de moreLevels*.
  */
 const LOADERS: Record<LanguageCode, () => readonly LevelData[]> = {
   es: () => [
     ...require("../assets/data/topics/es/randomLevelsEs").randomLevelsEs,
     ...require("../assets/data/topics/es/extraLevelsEs").extraLevelsEs,
+    ...require("../assets/data/topics/es/moreLevelsEs").moreLevelsEs,
   ],
   en: () => [
     ...require("../assets/data/topics/en/randomLevelsEn").randomLevelsEn,
     ...require("../assets/data/topics/en/extraLevelsEn").extraLevelsEn,
+    ...require("../assets/data/topics/en/moreLevelsEn").moreLevelsEn,
   ],
-  pt: () => require("../assets/data/topics/pt/randomLevelsPt").randomLevelsPt,
-  fr: () => require("../assets/data/topics/fr/randomLevelsFr").randomLevelsFr,
-  it: () => require("../assets/data/topics/it/randomLevelsIt").randomLevelsIt,
-  de: () => require("../assets/data/topics/de/randomLevelsDe").randomLevelsDe,
-  ru: () => require("../assets/data/topics/ru/randomLevelsRu").randomLevelsRu,
-  ja: () => require("../assets/data/topics/ja/randomLevelsJa").randomLevelsJa,
-  zh: () => require("../assets/data/topics/zh/randomLevelsZh").randomLevelsZh,
-  ko: () => require("../assets/data/topics/ko/randomLevelsKo").randomLevelsKo,
+  pt: () => [
+    ...require("../assets/data/topics/pt/randomLevelsPt").randomLevelsPt,
+    ...require("../assets/data/topics/pt/moreLevelsPt").moreLevelsPt,
+  ],
+  fr: () => [
+    ...require("../assets/data/topics/fr/randomLevelsFr").randomLevelsFr,
+    ...require("../assets/data/topics/fr/moreLevelsFr").moreLevelsFr,
+  ],
+  it: () => [
+    ...require("../assets/data/topics/it/randomLevelsIt").randomLevelsIt,
+    ...require("../assets/data/topics/it/moreLevelsIt").moreLevelsIt,
+  ],
+  de: () => [
+    ...require("../assets/data/topics/de/randomLevelsDe").randomLevelsDe,
+    ...require("../assets/data/topics/de/moreLevelsDe").moreLevelsDe,
+  ],
+  ru: () => [
+    ...require("../assets/data/topics/ru/randomLevelsRu").randomLevelsRu,
+    ...require("../assets/data/topics/ru/moreLevelsRu").moreLevelsRu,
+  ],
+  ja: () => [
+    ...require("../assets/data/topics/ja/randomLevelsJa").randomLevelsJa,
+    ...require("../assets/data/topics/ja/moreLevelsJa").moreLevelsJa,
+  ],
+  zh: () => [
+    ...require("../assets/data/topics/zh/randomLevelsZh").randomLevelsZh,
+    ...require("../assets/data/topics/zh/moreLevelsZh").moreLevelsZh,
+  ],
+  ko: () => [
+    ...require("../assets/data/topics/ko/randomLevelsKo").randomLevelsKo,
+    ...require("../assets/data/topics/ko/moreLevelsKo").moreLevelsKo,
+  ],
 };
 
 const LATIN = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";

@@ -1,0 +1,500 @@
+MOOSE|Wide antlers|Canada|Northern forest|Huge deer
+ANTELOPE|Savanna|Long horns|Runs fast|Herd
+BISON|Prairie|Hump|American buffalo|Woolly
+BUFFALO|Curved horns|Waterhole|Herd|Wild bovine
+SPERM WHALE|Toothed whale|Moby Dick|Huge head|Deep ocean
+CHAMELEON|Changes color|Long tongue|Reptile|Camouflage
+CAPYBARA|Giant rodent|River|South America|Calm
+JACKAL|Scavenger|Desert|Howls|Dog-like
+CHIMPANZEE|Primate|Uses tools|African jungle|Smart
+CENTIPEDE|Many legs|Long bug|Under rocks|Bites
+COBRA|Hood|Venom|Snake charmer|India
+COYOTE|Howls|Desert|Road Runner|Prairie
+RAVEN|Black|Croaks|Bird|Poe
+DROMEDARY|One hump|Desert|Caravan|Sand
+PHEASANT|Bird|Long tail|Hunting|Showy feathers
+GAZELLE|Agile|Savanna|Leaps|Lion's prey
+HERON|Long legs|Marsh|White bird|Fishing
+SWALLOW|Migrates|Spring|Mud nest|Forked tail
+FINCH|Small bird|Seeds|Sings|Darwin
+GERBIL|Small rodent|Pet|Desert|Cage
+HYENA|Laugh|Scavenger|Savanna|Spots
+FERRET|Pet|Long body|Playful|Burrow
+WILD BOAR|Tusks|Forest|Wild pig|Snout
+JAGUAR|Feline|Spots|Amazon|Roar
+FIREFLY|Glows|Night|Insect|Green light
+MANATEE|Sea cow|Slow|Herbivore|Warm river
+MANTIS|Prays|Green insect|Front legs|Hunter
+MARMOT|Hibernates|Whistles|Mountain|Burrow
+SKUNK|Bad smell|White stripes|Spray|Nocturnal
+MULE|Load|Stubborn|Donkey and mare|Hybrid
+ORCA|Killer whale|Black and white|Big dolphin|Fin
+ORANGUTAN|Orange hair|Jungle|Ape|Borneo
+PLATYPUS|Duck bill|Lays eggs|Australia|Odd mammal
+SLOTH|Slow|Hangs|Tree|Sleeps a lot
+PARTRIDGE|Bird|Field|Hunting|Pear tree
+ROBIN|Red breast|Bird|Sings|Winter
+PORCUPINE|Quills|Rodent|Defends itself|Spines
+REINDEER|Sleigh|Christmas|Lapland|Antlers
+RHINO|Horn|Thick skin|Savanna|Heavy
+SALAMANDER|Amphibian|Damp|Spots|Mythical fire
+LEECH|Sucks blood|Fresh water|Worm|Sticks
+CUTTLEFISH|Ink|Mollusk|Squid|Bone
+TAPIR|Short trunk|Jungle|Herbivore|Swims
+BADGER|Stripes|Burrow|Nocturnal|Digs
+TERMITE|Eats wood|Colony|Pest|Mound
+MAGPIE|Black and white|Thief|Shiny things|Bird
+VIPER|Venomous|Reptile|Fangs|Zigzag
+ARMADILLO|Shell|Rolls into ball|Digs|America
+VULTURE|Carrion|Glides|Bald neck|Bird
+COCKROACH|Pest|Kitchen|Antennae|Tough
+STORK|Long legs|Babies|Nest|White bird
+PRAWN|Seafood|Paella|Pink|Peel
+LEMUR|Madagascar|Ringed tail|Primate|Big eyes
+MASTODON|Extinct|Tusks|Ice Age|Elephant kin
+LOUSE|Head|Itch|Nits|Fine comb
+QUETZAL|Guatemala|Green feathers|Bird|Sacred
+NIGHTINGALE|Sings|Night|Bird|Melody
+MEERKAT|Keeps watch|Desert|Stands up|Burrow
+BUMBLEBEE|Buzzes|Fuzzy|Flower|Big
+MANTA RAY|Giant ray|Wide fins|Sea|Glides
+TYRANNOSAUR|Huge reptile|Short arms|Jurassic|Predator
+TURTLEDOVE|Pigeon|Coos|Couple|Bird
+STURGEON|Caviar|Fish|River|Ancient
+HAKE|Fish|White|Battered|Sea
+ANCHOVY|Small fish|Salty|Pizza|Tin
+CHINCHILLA|Soft fur|Rodent|Andes|Pet
+OPOSSUM|Marsupial|Plays dead|Tail|Nocturnal
+RHEA|Running bird|Pampas|Can't fly|American ostrich
+CAPER|Tiny bud|Salty|Pickled|Tapenade
+ARTICHOKE|Leaves|Vegetable|Heart|Green
+LEEK|Onion family|Green|Soup|Wales
+CRANBERRY|Red|Sauce|Thanksgiving|Tart
+EGGPLANT|Purple|Vegetable|Moussaka|Shiny
+SQUASH|Orange|Gourd|Autumn|Soup
+APRICOT|Orange|Pit|Dried|Small fruit
+PLUM|Purple|Prune|Fruit|Pit
+CAULIFLOWER|White|Vegetable|Florets|Gratin
+ASPARAGUS|Green|Stalk|White|Tip
+RASPBERRY|Red|Jam|Red berry|Wild
+CHICKPEA|Legume|Round|Beige|Falafel
+FIG|Sweet|Tree|Dried|Purple
+LIME|Sour|Green|Mojito|Citrus
+TANGERINE|Citrus|Segments|Small orange|Peel
+MANGO|Tropical|Yellow|Sweet|Big pit
+CORNCOB|Kernels|Husk|Grilled|Yellow
+BLACKBERRY|Black|Bramble|Jam|Berry
+TURNIP|Root|White|Vegetable|Soup
+PECAN|Nut|Pie|Brown|Southern
+MACADAMIA|Nut|Hawaii|Round|Pricey
+HAZELNUT|Chocolate|Nut|Spread|Small
+CASHEW|Nut|Curved|Salty|Butter
+PISTACHIO|Green|Nut|Ice cream|Shell
+CHESTNUT|Autumn|Roasted|Spiky husk|Brown
+PAPAYA|Tropical|Orange|Black seeds|Fruit
+PASSION FRUIT|Sour|Seeds|Tropical|Juice
+BELL PEPPER|Red|Green|Sweet|Roasted
+ZUCCHINI|Green|Courgette|Vegetable|Long
+PARSNIP|Root|White|Like a carrot|Roasted
+BEET|Purple|Root|Sugar|Salad
+KALE|Leafy green|Superfood|Chips|Curly
+PORTOBELLO|Big fungus|Grilled|Brown|Cap
+TRUFFLE|Pricey fungus|Pigs find it|Chocolate|Aroma
+SWEET POTATO|Yam|Sweet|Orange|Tuber
+QUINOA|Grain|Andes|Protein|Tiny
+SOY|Sauce|Tofu|Bean|Asia
+TOFU|Soy|White|Vegan|Cube
+SUSHI|Japan|Rice|Raw fish|Chopsticks
+TACO|Mexico|Tortilla|Folded|Spicy
+BURRITO|Wrapped|Tortilla|Mexican|Beans
+PAELLA|Rice|Valencia|Seafood|Pan
+LASAGNA|Layers|Pasta|Oven|Garfield
+SPAGHETTI|Long pasta|Fork|Sauce|Italy
+RAVIOLI|Stuffed pasta|Square|Italy|Sauce
+RISOTTO|Creamy rice|Italy|Parmesan|Broth
+GAZPACHO|Cold soup|Tomato|Andalusia|Summer
+CEVICHE|Fish|Lime|Peru|Raw
+GUACAMOLE|Avocado|Mexico|Green|Dip
+HUMMUS|Chickpea|Spread|Arabic|Tahini
+CROQUETTE|Fried|Bechamel|Breaded|Tapa
+CREPE|Thin|France|Folded|Nutella
+FRENCH TOAST|Egg|Bread|Breakfast|Cinnamon
+CROISSANT|French|Butter|Crescent|Flaky
+CUPCAKE|Small cake|Frosting|Paper cup|Sprinkles
+SPONGE CAKE|Fluffy|Cake|Oven|Eggs
+FLAN|Caramel|Dessert|Wobbly|Egg
+JAM|Fruit|Spread|Toast|Jar
+MOLASSES|Dark|Syrup|Sugar|Sticky
+MARGARINE|Spread|Yellow|Toast|Plant oil
+YOLK|Egg|Yellow|Center|White
+CREAM|Whipped|Dairy|Topping|Cake
+COTTAGE|Soft cheese|Curds|White|Lumpy
+POPCORN|Movies|Corn|Pops|Butter
+NACHOS|Tortilla chips|Cheese|Mexican|Crunchy
+CHURRO|Fried|Sugar|Chocolate|Long
+NOUGAT|Christmas|Almond|Sweet|Bar
+MARZIPAN|Almond|Toledo|Christmas|Little figures
+LICORICE|Black|Sweet|Root|Strip
+GUMMY|Candy|Gelatin|Bear|Colors
+ROSEMARY|Herb|Aromatic|Chicken|Shrub
+THYME|Herb|Aromatic|Small|Kitchen
+BAY LEAF|Leaf|Wreath|Stew|Victory
+SAFFRON|Paella|Yellow|Pricey|Spice
+CUMIN|Spice|Seed|Chili|Curry
+CURRY|India|Yellow|Spices|Hot
+WASABI|Green|Hot|Sushi|Japanese
+SALAMI|Cold cut|Slices|Italy|Pizza
+KEBAB|Turkey|Meat|Pita bread|Spit
+BROTH|Soup|Hen|Hot|Bone
+STEW|Slow|Meat|Pot|Hearty
+MASH|Potato|Smooth|Mashed|Baby food
+CHOP|Pork|Bone|Grill|Meat
+SIRLOIN|Tender meat|Beef|Steak|Pricey
+BREAST|Chicken|White meat|Grilled|Boneless
+THIGH|Chicken|Leg|Meat|Fried
+PANTRY|Kitchen|Cupboard|Food|Shelves
+VACUUM|Dust|Carpet|Noise|Clean
+ALARM CLOCK|Alarm|Morning|Clock|Rings
+DUVET|Bed|Feathers|Warm|Covers
+DISH RACK|Plates|Dry|Kitchen|Sink
+DOORMAT|Entrance|Feet|Welcome|Door
+HANGER|Clothes|Hang|Closet|Hook
+SAMOVAR|Russia|Tea|Urn|Hot water
+JUG|Water|Handle|Pour|Glass
+BUNK BED|Double bed|Top|Siblings|Ladder
+ROCKING CHAIR|Chair|Grandma|Rocks|Porch
+CAULDRON|Witch|Big pot|Brew|Fire
+FRYING PAN|Fry|Handle|Egg|Nonstick
+SAUCEPAN|Small|Handle|Milk|Kitchen
+SPATULA|Flip|Kitchen|Flat|Egg
+LADLE|Soup|Serve|Big|Long handle
+STRAINER|Holes|Pasta|Drain|Tea
+FUNNEL|Pour|Cone|Bottle|Liquid
+GRATER|Cheese|Grate|Holes|Carrot
+CAN OPENER|Can|Kitchen|Turn|Tool
+CORKSCREW|Wine|Cork|Spiral|Bottle
+MORTAR|Crush|Garlic|Stone|Pestle
+TRAY|Carry|Flat|Food|Waiter
+THERMOS|Coffee|Hot|Trip|Keeps warm
+LUNCHBOX|Lunch|Carry|Lid|School
+TEACUP|Tea|Saucer|Porcelain|Handle
+SUGAR BOWL|Sweet|Teaspoon|Table|Coffee
+SALTSHAKER|Salt|Table|Holes|Seasoning
+URN|Ancient|Ashes|Greek|Ceramic
+BLINDS|Window|Slats|Light|Raise
+AWNING|Shade|Terrace|Canvas|Sun
+RADIATOR|Heat|Heating|Metal|Wall
+HEATING|Winter|Warmth|Radiator|House
+DISHWASHER|Plates|Kitchen|Machine|Clean
+WASHER|Clothes|Drum|Spin|Detergent
+LAUNDRY|Clothes|Wash|Basket|Dirty
+IRON|Wrinkles|Clothes|Hot|Steam
+CLOTHESLINE|Clothes|Dry|Pegs|Sun
+DETERGENT|Wash|Clothes|Soap|Suds
+BLEACH|Whiten|Chlorine|Cleaning|Strong smell
+RAG|Clean|Cloth|Dust|Kitchen
+DUSTER|Dust|Feathers|Clean|Handle
+DUSTPAN|Broom|Trash|Scoop|Sweep
+TRASH CAN|Garbage|Throw away|Bag|Lid
+WASTEBASKET|Papers|Office|Throw away|Bin
+CANDELABRA|Candles|Arms|Antique|Light
+LIGHTER|Fire|Cigarette|Flame|Spark
+PEEPHOLE|Door|See|Hole|Visitor
+HINGE|Door|Swing|Metal|Open
+BOLT|Door|Lock|Slide|Security
+KEYCHAIN|Keys|Ring|Pendant|Pocket
+DRESSER|Drawers|Bedroom|Furniture|Clothes
+VANITY|Mirror|Makeup|Furniture|Bedroom
+ROOM DIVIDER|Divide|Folding|Change clothes|Panels
+COAT RACK|Coats|Entrance|Hang|Standing
+PARASOL|Sun|Shade|Beach|Open
+FIRST AID|Kit|Bandages|Red cross|Box
+REMOTE|Control|TV|Buttons|Couch
+TELEVISION|Screen|Channels|Living room|Watch
+SPEAKER|Sound|Music|Volume|Loud
+LAWN MOWER|Garden|Grass|Engine|Cut
+WATERING CAN|Plants|Water|Garden|Spout
+HOSE|Water|Garden|Long|Spray
+WHEELBARROW|Wheel|Carry|Garden|Building site
+RAKE|Leaves|Garden|Teeth|Handle
+SHOVEL|Dig|Soil|Sand|Handle
+HOE|Till|Soil|Handle|Farmer
+WRENCH|Tool|Grip|Nut|Metal
+CHISEL|Sculptor|Strike|Stone|Carve
+AXE|Firewood|Chop|Lumberjack|Blade
+HACKSAW|Cut|Teeth|Metal|Blade
+TROWEL|Bricklayer|Cement|Spread|Flat
+LATHE|Spin|Workshop|Shape|Part
+FORGE|Blacksmith|Fire|Iron|Hammer
+BELLOWS|Air|Fire|Blow|Accordion
+BLOWTORCH|Flame|Weld|Gas|Blue fire
+BRICKLAYER|Bricks|Building site|Cement|Build
+ASTRONOMER|Stars|Telescope|Science|Night
+BALLERINA|Tutu|Ballet|Pointe|Stage
+BOTANIST|Plants|Science|Herbarium|Flowers
+TRUCKER|Highway|Truck|Cargo|Travel
+LOCKSMITH|Keys|Locks|Open|Trade
+SURGEON|Operate|Scalpel|Operating room|Doctor
+JANITOR|Building|Lobby|Keys|Cleaning
+ACCOUNTANT|Numbers|Taxes|Accounts|Company
+DESIGNER|Fashion|Sketches|Creative|Style
+CABINETMAKER|Wood|Furniture|Carve|Trade
+ELECTRICIAN|Wires|Light|Installation|Sockets
+COACH|Team|Sport|Whistle|Tactics
+SCULPTOR|Statue|Marble|Chisel|Art
+PHARMACIST|Medicines|Prescription|White coat|Counter
+FLORIST|Flowers|Bouquets|Shop|Arrangements
+PHOTOGRAPHER|Camera|Photos|Flash|Portrait
+GUARD|Watch|Uniform|Security|Shift
+GUIDE|Tourists|Explain|Tour|Map
+BLACKSMITH|Anvil|Iron|Hammer|Forge
+JEWELER|Rings|Gold|Jewels|Workshop
+LUMBERJACK|Axe|Trees|Forest|Plaid shirt
+ANNOUNCER|Radio|Voice|Microphone|News
+DECKHAND|Ship|Sea|Knots|Crew
+MINER|Mine|Helmet|Coal|Pickaxe
+MODEL|Runway|Fashion|Photos|Pose
+MUSICIAN|Instrument|Concert|Notes|Band
+NANNY|Babysit|Home|Parents|Mary Poppins
+LABORER|Factory|Work|Hard hat|Site
+GEOLOGIST|Rocks|Layers|Earth|Hammer
+SHEPHERD|Sheep|Flock|Crook|Dog
+POLITICIAN|Government|Elections|Speech|Party
+PROGRAMMER|Code|Computer|Software|Bugs
+CHEMIST|Laboratory|Test tube|Elements|Formulas
+COURIER|Packages|Motorbike|Delivery|Order
+LIFEGUARD|Beach|Rescue|Pool|Whistle
+SECRETARY|Agenda|Office|Phone|Boss
+CABBIE|Taxi|Drive|Meter|City
+TRANSLATOR|Languages|Words|Text|Interpret
+VET|Animals|Pets|Clinic|Vaccines
+DIVER|Scuba|Tank|Sea|Depth
+ACROBAT|Circus|Flips|Trapeze|Balance
+JUGGLER|Balls|Circus|Toss|Skill
+TAMER|Lions|Circus|Whip|Cage
+EXPLORER|Ruins|Expedition|Ancient|Indiana Jones
+HISTORIAN|Past|Documents|Dates|Books
+MAYOR|City|City hall|Elected|Governs
+SKIPPER|Ship|Command|Team|Boat
+SERGEANT|Military|Yelling|Rank|Troops
+ADMIRAL|Navy|Fleet|Rank|Ship
+EMPRESS|Crown|Monarchy|Throne|Empire
+PRINCESS|Castle|Fairy tale|Crown|Prince
+CAESAR|Rome|Empire|Throne|Salad
+JESTER|King|Funny|Bells|Court
+EXECUTIONER|Punishment|Hood|Axe|Execution
+ATHLETICS|Running|Track|Jumps|Olympic
+BASKETBALL|Basket|Hoop|Rebound|NBA
+SOFTBALL|Bat|Pitch|Glove|Diamond
+TENPIN|Pins|Ball|Lane|Strike
+VELODROME|Bike track|Oval|Race|Banked
+EPEE|Sword|Duel|Mask|Olympic
+SKIING|Snow|Mountain|Poles|Slope
+FOOTBALL|Ball|Goal|Eleven|Net
+GYMNASTICS|Bars|Flips|Flexible|Mat
+CADDIE|Golf|Clubs|Carry|Course
+PUCK|Ice|Stick|Disc|Rubber
+JUDO|Gi|Belt|Grappling|Japan
+KARATE|Strikes|Black belt|Kata|Japanese
+SUMO|Japan|Wrestlers|Ring|Heavy
+JOGGING|Run|Easy pace|Park|Sneakers
+ICE RINK|Ice|Skates|Spins|Blades
+ROWING|Boat|Water|Oar|Team
+SCRUM|Rugby|Pack|Push|Ball
+SURFBOARD|Waves|Board|Beach|Balance
+TRIATHLON|Swim|Bike|Run|Three
+VOLLEYBALL|Net|Spike|Sand|Serve
+WATER POLO|Pool|Cap|Ball|Goal
+CLIMBER|Mountain|Summit|Rope|Ascend
+SCUBA|Underwater|Tank|Fins|Snorkel
+EQUESTRIAN|Horse|Ride|Saddle|Gallop
+PARAGLIDING|Fly|Wind|Mountain|Wing
+BULLSEYE|Darts|Center|Target|Red dot
+SNOOKER|Cue|Balls|Table|Pocket
+PING PONG|Paddle|Table|White ball|Net
+PODIUM|Winners|Medals|First|Steps
+HOOP|Basketball|Rim|Net|Points
+PENALTY|Soccer|Spot kick|Goalkeeper|Foul
+STADIUM|Stands|Match|Fans|Huge
+SCOREBOARD|Points|Match|Board|Result
+WINNER|Trophy|Title|First|Gold
+RACKET|Tennis|Strings|Hit|Ball
+CROSSBAR|Goal|Posts|Bar|Hit
+HARP|Strings|Angel|Big|Pluck
+LUTE|Strings|Medieval|Pluck|Pear-shaped
+PICCOLO|Small flute|High|Wind|Orchestra
+DOUBLE BASS|Low|Strings|Jazz|Huge
+BUGLE|Military|Wind|Reveille|Brass
+BASSOON|Wind|Low|Wood|Orchestra
+KILT|Scotland|Skirt|Tartan|Pipes
+GONG|Strike|Metal|Round|Asia
+MANDOLIN|Strings|Italy|Small|Pick
+OBOE|Wind|Wood|Double reed|Orchestra
+COWBELL|Percussion|Shake|More|Metal
+SAX|Jazz|Reed|Brass|Curved
+DRUM|Beat|Sticks|Rhythm|Skin
+SOUSAPHONE|Brass|Marching band|Huge|Low
+FLUGELHORN|Brass|Valves|Jazz|Wide bell
+TUBA|Big|Low|Brass|Wind
+LYRE|Strings|Ancient|Greek|Pluck
+VIOLA|Strings|Bow|Alto|Middle voice
+MARIMBA|Wooden bars|Mallets|Africa|Percussion
+CASTANETS|Flamenco|Wood|Hands|Click
+ORGAN|Church|Pipes|Keyboard|Pedals
+BONGO|Percussion|Two drums|Hands|Cuban
+CHARANGO|Andes|Strings|Small|Bolivia
+QUENA|Andean flute|Cane|Wind|Peru
+SITAR|India|Strings|Ravi Shankar|Long neck
+METRONOME|Rhythm|Tick tock|Tempo|Musician
+SHEET MUSIC|Notes|Staff|Music|Read
+BATON|Conductor|Orchestra|Little stick|Lead
+ARMPIT|Arm|Sweat|Deodorant|Tickles
+CHIN|Jaw|Face|Below|Dimple
+HIP|Dance|Pelvis|Bone|Waist
+COLLARBONE|Bone|Shoulder|Neck|Fracture
+BACKBONE|Back|Vertebrae|Posture|Courage
+MOLAR|Tooth|Back|Chew|Wisdom
+RIBCAGE|Ribs|Chest|Bones|Protects
+FOREHEAD|Face|Top|Wrinkles|Eyebrows
+LARYNX|Voice box|Throat|Adam's apple|Vocal cords
+BONE|Skeleton|Dog|Calcium|Hard
+LIP|Mouth|Kiss|Lipstick|Red
+JAW|Chew|Bone|Mouth|Teeth
+CHEEK|Face|Blush|Kiss|Chubby
+NAPE|Neck|Behind|Head|Hair
+PALATE|Mouth|Taste|Roof|Flavor
+CALF|Leg|Muscle|Behind|Shin
+CHEST|Torso|Heart|Breathe|Lung
+DIAPHRAGM|Breathe|Muscle|Chest|Hiccup
+KNEECAP|Leg|Bend|Bone|Kneel
+SHIN|Leg|Front|Bone|Kick
+KNUCKLE|Fingers|Fist|Knock|Joint
+TRACHEA|Air|Throat|Tube|Lungs
+INTESTINE|Digestion|Long|Belly|Tube
+APPENDIX|Organ|Right side|Useless|Surgery
+LIGAMENT|Joint|Knee|Torn|Fiber
+EARLOBE|Ear|Soft|Bottom|Earring
+MOLE|Skin|Spot|Brown|Birthmark
+FRECKLE|Skin|Sun|Redhead|Tiny dot
+SCAR|Wound|Mark|Skin|Cut
+WART|Skin|Witch|Bump|Virus
+PIMPLE|Zit|Acne|Teen|Skin
+ARCHIPELAGO|Islands|Sea|Group|Galapagos
+KNOLL|Small hill|Grassy|Rise|Mound
+RANGE|Mountains|Andes|Chain|Peaks
+MESA|Flat top|Desert|Cliffs|Arizona
+HOT SPRING|Hot water|Bath|Steam|Iceland
+PLAIN|Flat|Countryside|Vast|Horizon
+PLATEAU|Flat|High|Castile|Terrain
+WELL|Water|Bucket|Deep|Wish
+FIELD|Grass|Green|Flowers|Open land
+PERMAFROST|Frozen|Arctic|Soil|Siberia
+GORGE|Deep|River|Cliffs|Narrow
+CREEK|Brook|Water|Small|Current
+HEADLAND|Point|Sea|Cliffs|Land
+ISTHMUS|Panama|Narrow|Land|Joins
+MERIDIAN|Line|Greenwich|Longitude|Globe
+TROPIC|Cancer|Capricorn|Heat|Line
+SKYLINE|Line|Far away|City|Sunset
+ZEPHYR|Soft wind|West|Gentle|Greek
+GALE|Strong wind|Storm|Gust|Rough weather
+DRIZZLE|Fine rain|Drops|Gray|Light
+TIDAL WAVE|Giant wave|Earthquake|Coast|Flood
+MOSS|Green|Damp|Stone|Soft
+FERN|Plant|Fronds|Shade|Damp
+SAGUARO|Spines|Desert|Arizona|Arms
+BAMBOO|Panda|Cane|Tall|Asia
+OAK|Tree|Acorn|Strong|Wood
+PINE|Tree|Cones|Christmas|Needles
+PALM TREE|Beach|Coconuts|Tropical|Tall
+WILLOW|Weeping|Tree|River|Hanging branches
+FIR|Christmas|Conifer|Mountain|Green
+CEDAR|Tree|Lebanon|Wood|Aroma
+SEQUOIA|Giant|Tree|California|Ancient
+BAOBAB|Tree|Africa|Fat trunk|Little Prince
+PEONY|Flower|Pink|Big petals|Spring
+DANDELION|Flower|Yellow|Make a wish|Seeds blow
+HIBISCUS|Flower|Tropical|Hawaii|Red tea
+CARNATION|Flower|Red|Portugal|Buttonhole
+POPPY|Red|Field|Flower|Opium
+LILY|Flower|White|Purity|Water
+JASMINE|White flower|Scent|Night|Tea
+LILAC|Purple|Scent|Shrub|Spring
+GERANIUM|Balcony|Flower|Pot|Red
+HYDRANGEA|Flower|Blue|Shrub|Big
+DAFFODIL|Flower|Yellow|Spring|Bulb
+MAGNOLIA|Flower|Tree|White|Big
+CLOVER|Four leaves|Luck|Green|Ireland
+NETTLE|Stings|Plant|Leaves|Itchy
+IVY|Climber|Wall|Green|Poison
+POLLEN|Bees|Flower|Allergy|Yellow
+NECTAR|Flower|Sweet|Bee|Hummingbird
+SAP|Tree|Liquid|Plant|Flows
+RESIN|Pine|Sticky|Amber|Tree
+BIRCH|Tree|White bark|Thin|Forest
+ACORN|Oak|Squirrel|Nut|Iberian pig
+FUNGUS|Mushroom|Forest|Cap|Damp
+TIE|Neck|Knot|Suit|Office
+SKIRT|Waist|Long or short|Pleated|Garment
+BLOUSE|Garment|Buttons|Woman|Silk
+HOODIE|Hood|Sports|Cotton|Comfy
+COAT|Winter|Long|Buttons|Cold
+TRENCH COAT|Rain|Detective|Long|Belt
+SWEATER|Wool|Winter|Knit|Turtleneck
+T SHIRT|Short sleeve|Cotton|Print|Summer
+SWIMSUIT|Pool|Beach|Swim|Lycra
+BIKINI|Two pieces|Beach|Summer|Bathe
+JEANS|Denim|Blue fabric|Pants|Pockets
+LOAFER|Shoe|No laces|Leather|Elegant
+SNEAKER|Sports|Laces|Run|Sole
+HIGH HEEL|Tall shoe|Party|Height|Elegant
+FLIP FLOP|Beach|Toe|Summer|Rubber
+SLIPPER|Home|Soft|Feet|Comfy
+BERET|France|Wool|Cap|Flat
+HELMET|Head|Motorbike|Protect|Hard
+VISOR|Sun|Cap|Eyes|Forehead
+TURBAN|Head|Cloth|Wrapped|India
+HOOD|Head|Sweatshirt|Rain|Cover
+SUSPENDERS|Pants|Shoulders|Hold up|Elastic
+HANDBAG|Woman|Carry|Handles|Purse
+BRIEFCASE|Office|Documents|Handle|Executive
+FANNY PACK|Waist|Pocket|Zipper|Tourist
+HANDKERCHIEF|Nose|Cloth|Pocket|Neck
+SPECTACLES|Eyes|See|Lenses|Frame
+WALKING STICK|Walk|Grandpa|Support|Wood
+HAND FAN|Heat|Air|Folding|Spanish
+BROOCH|Pin on|Jewel|Lapel|Clasp
+HEADBAND|Head|Hair|Band|Princess
+HAIRPIN|Hair|Hold|Metal|Bun
+BUN|Hair|Updo|Ballerina|Nape
+BANGS|Hair|Forehead|Cut|Fringe
+WIG|Fake hair|Costume|Head|Bald
+PARAMEDIC|Siren|Hospital|Emergency|Stretcher
+DUGOUT|Paddle|River|Log|Native
+CARAVEL|Columbus|Sails|Old ship|1492
+OCEAN LINER|Big ship|Vacation|Sea|Cabins
+VAN|Delivery|Cargo|Minibus|Sliding doors
+GONDOLIER|Venice|Oar|Canal|Boat
+KAYAK|Paddle|River|Double blade|Narrow
+LIMO|Long|Luxury|Chauffeur|Celebrities
+TANK|Military|Cannon|Tracks|Armored
+CABLE CAR|Cabin|Cable|Mountain|Ascend
+TRAM|Rails|City|Electric|Wires
+SLEIGH|Snow|Reindeer|Santa|Bells
+SAILBOAT|Wind|Mast|Sea|Sail
+ZEPPELIN|Airship|Air|Giant|Float
+LIFEBOAT|Rescue|Ship|Inflatable|Float
+CARRIAGE|Horses|Cinderella|Wheels|Old
+STAGECOACH|Wild West|Horses|Travelers|Bandits
+GURNEY|Hospital|Patient|Wheels|Carry
+EXCAVATOR|Building site|Bucket|Earth|Machine
+ROAD ROLLER|Asphalt|Roller|Roadwork|Flatten
+CEMENT MIXER|Concrete|Spins|Building site|Truck
+PIN|Sewing|Prick|Round head|Thin metal
+THIMBLE|Sewing|Finger|Needle|Protect
+YARN|Wool|Cat|Knit|Ball
+LOOM|Weave|Threads|Machine|Craft
+SEWING KIT|Threads|Needles|Box|Sew
+MANNEQUIN|Shop window|Clothes|Dummy|Store
+FITTING ROOM|Store|Clothes|Curtain|Mirror
+SHOWCASE|Store|Glass|Display|Street

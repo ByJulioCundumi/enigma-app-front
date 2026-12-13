@@ -1,0 +1,500 @@
+ELAN|Bois larges|Canada|Forêt du nord|Cerf énorme
+ANTILOPE|Savane|Longues cornes|Court vite|Troupeau
+BISON|Prairie|Bosse|Buffle américain|Laineux
+BUFFLE|Cornes courbes|Mare|Troupeau|Bovin sauvage
+CACHALOT|Baleine à dents|Moby Dick|Tête énorme|Océan profond
+CAMELEON|Change de couleur|Langue longue|Reptile|Camouflage
+CAPYBARA|Rongeur géant|Rivière|Amérique du Sud|Calme
+CHACAL|Charognard|Désert|Hurle|Ressemble au chien
+CHIMPANZE|Primate|Outils|Jungle africaine|Intelligent
+MILLEPATTES|Beaucoup de pattes|Bestiole longue|Sous les pierres|Pique
+COBRA|Capuchon|Venin|Charmeur|Inde
+COYOTE|Hurle|Désert|Bip Bip|Prairie
+CORNEILLE|Noire|Croasse|Oiseau|Champs
+DROMADAIRE|Une bosse|Désert|Caravane|Sable
+FAISAN|Oiseau|Longue queue|Chasse|Plumage vif
+GAZELLE|Agile|Savane|Bondit|Proie du lion
+HERON|Longues pattes|Marais|Oiseau gris|Pêche
+MARTINET|Vole vite|Été|Oiseau noir|Cris aigus
+PINSON|Petit oiseau|Graines|Chante|Gai comme un
+HAMSTER|Roue|Compagnie|Bajoues|Rongeur
+HYENE|Rire|Charognarde|Savane|Taches
+FURET|Compagnie|Allongé|Joueur|Terrier
+SANGLIER|Défenses|Forêt|Cochon sauvage|Groin
+JAGUAR|Félin|Taches|Amazonie|Rugit
+LUCIOLE|Brille|Nuit|Insecte|Lumière verte
+LAMANTIN|Vache marine|Lent|Herbivore|Fleuve chaud
+MANTE|Religieuse|Insecte vert|Pattes avant|Chasseuse
+MARMOTTE|Hiberne|Siffle|Montagne|Terrier
+MOUFETTE|Mauvaise odeur|Rayures blanches|Jet|Nocturne
+MULE|Charge|Têtue|Âne et jument|Hybride
+ORQUE|Baleine tueuse|Noir et blanc|Grand dauphin|Aileron
+ORANGOUTAN|Poils orange|Jungle|Singe|Bornéo
+WOMBAT|Australie|Marsupial|Terrier|Trapu
+PARESSEUX|Lent|Suspendu|Arbre|Dort beaucoup
+PERDRIX|Oiseau|Champ|Chasse|Gibier
+ROUGEGORGE|Poitrine rouge|Oiseau|Chante|Hiver
+PORCEPIC|Piquants|Rongeur|Se défend|Épines
+RENNE|Traîneau|Noël|Laponie|Bois
+RHINOCEROS|Corne|Peau épaisse|Savane|Lourd
+SALAMANDRE|Amphibien|Humide|Taches|Feu mythique
+SANGSUE|Suce le sang|Eau douce|Ver|Colle
+SEICHE|Encre|Mollusque|Calmar|Os
+TAPIR|Petite trompe|Jungle|Herbivore|Nage
+BLAIREAU|Rayures|Terrier|Nocturne|Creuse
+TERMITE|Mange le bois|Colonie|Ravageur|Termitière
+PIE|Noir et blanc|Voleuse|Objets brillants|Bavarde
+VIPERE|Venimeuse|Reptile|Crochets|Zigzag
+TATOU|Carapace|Se roule en boule|Creuse|Amérique
+VAUTOUR|Charogne|Plane|Cou chauve|Oiseau
+CAFARD|Nuisible|Cuisine|Antennes|Résistant
+IBIS|Bec courbé|Égypte|Oiseau|Marais
+LANGOUSTINE|Fruit de mer|Paella|Rose|Décortiquer
+LEMURIEN|Madagascar|Queue annelée|Primate|Grands yeux
+MAMMOUTH|Disparu|Laine|Défenses|Ère glaciaire
+POU|Tête|Démangeaison|Lentes|Peigne fin
+QUETZAL|Guatemala|Plumes vertes|Oiseau|Sacré
+ROSSIGNOL|Chante|Nuit|Oiseau|Mélodie
+SURICATE|Guette|Désert|Debout|Terrier
+BOURDON|Bourdonne|Poilu|Fleur|Gros
+RAIE|Manta|Larges nageoires|Mer|Plane
+DINOSAURE|Disparu|Fossile|Jurassique|Reptile
+TOURTERELLE|Pigeon|Roucoule|Couple|Oiseau
+ESTURGEON|Caviar|Poisson|Fleuve|Ancien
+MERLU|Poisson|Blanc|Pané|Mer
+ANCHOIS|Petit poisson|Salé|Pizza|Boîte
+CHINCHILLA|Fourrure douce|Rongeur|Andes|Compagnie
+OPOSSUM|Marsupial|Fait le mort|Queue|Nocturne
+NANDOU|Oiseau coureur|Pampa|Ne vole pas|Autruche d'Amérique
+OLIVE|Olivier|Verte|Apéritif|Noyau
+ENDIVE|Amère|Blanche|Chicon|Salade
+CELERI|Branche|Croquant|Salade|Vert
+AIRELLE|Rouge|Baie|Sauce|Montagne
+RATATOUILLE|Légumes|Provence|Mijoté|Film
+CITROUILLE|Halloween|Orange|Cendrillon|Grosse
+GRIOTTE|Cerise acide|Rouge|Kirsch|Noyau
+MIRABELLE|Prune jaune|Lorraine|Noyau|Petite
+CHOUFLEUR|Blanc|Légume|Bouquets|Gratin
+PANAIS|Racine|Blanche|Ancien légume|Soupe
+GROSEILLE|Rouge|Grappe|Acide|Gelée
+FEVE|Gousse|Verte|Galette des rois|Légumineuse
+KAKI|Orange|Fruit|Automne|Mou
+CITRONVERT|Acide|Vert|Mojito|Agrume
+CLEMENTINE|Agrume|Quartiers|Petite orange|Noël
+LITCHI|Asiatique|Blanc|Sucré|Noyau
+EPI|Grains|Maïs|Grillé|Jaune
+MURE|Noire|Ronce|Confiture|Baie
+RUTABAGA|Racine|Guerre|Légume oublié|Jaune
+NOIX|Coquille dure|Cerveau|Fruit sec|Noyer
+PRALINE|Amande|Sucre|Caramel|Rose
+MACADAMIA|Fruit sec|Hawaï|Ronde|Chère
+CAJOU|Noix|Courbée|Salée|Apéritif
+PIGNON|Pin|Petite graine|Pesto|Blanc
+MARRON|Glacé|Automne|Brun|Grillé
+PAPAYE|Tropicale|Orange|Graines noires|Fruit
+MARACUJA|Acide|Graines|Tropical|Jus
+POIVRON|Rouge|Vert|Farci|Grillé
+CORNICHON|Petit|Vinaigre|Vert|Croquant
+RAIFORT|Racine|Piquant|Sauce|Blanc
+BETTERAVE|Violette|Racine|Sucre|Salade
+CHOUCROUTE|Alsace|Saucisse|Chou|Fermenté
+CEPE|Bordeaux|Forêt|Champignon|Automne
+TRUFFE|Champignon cher|Cochon|Chocolat|Arôme
+PATATEDOUCE|Sucrée|Orange|Tubercule|Rôtie
+QUINOA|Graine|Andes|Protéine|Petite
+SOJA|Sauce|Tofu|Graine|Asie
+TOFU|Soja|Blanc|Végan|Cube
+SUSHI|Japon|Riz|Poisson cru|Baguettes
+TACO|Mexique|Tortilla|Plié|Épicé
+BURRITO|Roulé|Tortilla|Mexicain|Haricots
+PAELLA|Riz|Valence|Fruits de mer|Poêle
+LASAGNE|Couches|Pâtes|Four|Garfield
+TAGLIATELLE|Pâtes plates|Italie|Rubans|Carbonara
+RAVIOLI|Pâtes farcies|Carré|Italie|Sauce
+RISOTTO|Riz crémeux|Italie|Parmesan|Bouillon
+GASPACHO|Soupe froide|Tomate|Andalousie|Été
+CEVICHE|Poisson|Citron|Pérou|Cru
+GUACAMOLE|Avocat|Mexique|Vert|Sauce
+HOUMOUS|Pois chiche|Tartiner|Libanais|Tahini
+CROQUETTE|Frite|Béchamel|Panée|Tapas
+PANCAKE|Poêle|Sirop|Petit-déjeuner|Épais
+CHOUQUETTE|Sucre perlé|Pâte à choux|Boulangerie|Petite
+CHOCOLATINE|Viennoiserie|Sud-Ouest|Beurre|Chocolat
+MADELEINE|Proust|Coquille|Gâteau|Commercy
+GENOISE|Moelleux|Gâteau|Four|Œufs
+CREMECARAMEL|Dessert|Tremblant|Caramel|Œufs
+MARMELADE|Orange|Tartiner|Anglaise|Pot
+SIROP|Érable|Sucré|Crêpes|Liquide
+MARGARINE|Tartiner|Jaune|Tartine|Végétale
+JAUNE|Œuf|Centre|Blanc d'œuf|Coque
+CHANTILLY|Crème|Fouettée|Sucrée|Gâteau
+RICOTTA|Fromage frais|Blanc|Italien|Grumeleux
+BARBEAPAPA|Fête foraine|Sucre|Rose|Bâton
+NACHOS|Tortillas|Fromage|Mexicain|Croustillant
+CHURROS|Frit|Sucre|Chocolat|Allongé
+NOUGAT|Montélimar|Amande|Miel|Blanc
+MASSEPAIN|Amande|Pâte|Noël|Figurines
+REGLISSE|Noire|Bonbon|Racine|Rouleau
+GUIMAUVE|Moelleux|Rose et blanc|Feu de camp|Bonbon
+ROMARIN|Herbe|Aromatique|Poulet|Arbuste
+THYM|Herbe|Provence|Petit|Cuisine
+LAURIER|Feuille|Couronne|Bouquet garni|Victoire
+SAFRAN|Paella|Jaune|Cher|Épice
+CUMIN|Épice|Graine|Chili|Curry
+CURRY|Inde|Jaune|Épices|Piquant
+WASABI|Vert|Piquant|Sushi|Japonais
+SALAMI|Charcuterie|Tranches|Italie|Pizza
+KEBAB|Turquie|Viande|Pain pita|Broche
+BOUILLON|Soupe|Poule|Chaud|Cube
+RAGOUT|Mijoté|Lent|Viande|Cocotte
+PUREE|Pomme de terre|Lisse|Écrasée|Bébé
+COTELETTE|Porc|Os|Gril|Viande
+ALOYAU|Bœuf|Tendre|Steak|Cher
+ESCALOPE|Fine|Veau|Panée|Viande
+CUISSE|Poulet|Jambe|Viande|Grenouille
+GARDEMANGER|Cuisine|Placard|Nourriture|Étagères
+ASPIRATEUR|Poussière|Tapis|Bruit|Nettoyer
+REVEIL|Alarme|Matin|Sonne|Table de nuit
+EDREDON|Lit|Plumes|Chaud|Couvre
+EGOUTTOIR|Vaisselle|Sécher|Cuisine|Évier
+PAILLASSON|Entrée|Pieds|Bienvenue|Porte
+CINTRE|Vêtement|Suspendre|Armoire|Crochet
+SAMOVAR|Russie|Thé|Eau chaude|Métal
+CARAFE|Eau|Verser|Table|Verre
+MEZZANINE|Lit en hauteur|Échelle|Chambre|Gain de place
+BERCEUSE|Fauteuil|Mamie|Balance|Bois
+COCOTTE|Fonte|Mijoter|Couvercle|Minute
+WOK|Frire|Chine|Profond|Sauter
+POELON|Petit|Manche|Fondue|Feu
+SPATULE|Retourner|Cuisine|Plate|Œuf
+LOUCHE|Soupe|Servir|Grande|Long manche
+CHINOIS|Passoire fine|Cône|Sauce|Cuisine
+ENTONNOIR|Verser|Cône|Bouteille|Liquide
+ECONOME|Éplucher|Lame|Pomme de terre|Cuisine
+OUVREBOITE|Boîte|Conserve|Tourner|Outil
+TIREBOUCHON|Vin|Bouchon|Spirale|Bouteille
+MORTIER|Écraser|Ail|Pierre|Pilon
+SOUCOUPE|Tasse|Petite assiette|Café|Volante
+GOURDE|Eau|Randonnée|Bouchon|Sac à dos
+GAMELLE|Déjeuner|Emporter|Couvercle|Bureau
+THEIERE|Thé|Bec|Porcelaine|Chaud
+SUCRIER|Sucre|Petite cuillère|Table|Café
+SALIERE|Sel|Table|Trous|Assaisonner
+VASE|Fleurs|Céramique|Décoration|Table
+STORE|Fenêtre|Lamelles|Lumière|Baisser
+AUVENT|Ombre|Terrasse|Toile|Soleil
+RADIATEUR|Chaleur|Chauffage|Métal|Mur
+CHAUFFAGE|Hiver|Chaleur|Radiateur|Maison
+VAISSELLE|Assiettes|Laver|Évier|Corvée
+LAVELINGE|Vêtements|Tambour|Essorer|Lessive
+SECHELINGE|Linge|Chaleur|Tourne|Peluches
+FER|Repasser|Vêtements|Chaud|Vapeur
+ETENDOIR|Linge|Sécher|Pinces|Soleil
+LESSIVE|Laver|Linge|Poudre|Mousse
+JAVEL|Blanchir|Chlore|Nettoyage|Odeur forte
+CHIFFON|Nettoyer|Tissu|Poussière|Cuisine
+PLUMEAU|Poussière|Plumes|Nettoyer|Manche
+BALAYETTE|Petit balai|Poussière|Ramasser|Pelle
+POUBELLE|Ordures|Jeter|Sac|Couvercle
+CORBEILLE|Papiers|Bureau|Jeter|Osier
+CHANDELIER|Bougie|Bougeoir|Lumière|Ancien
+MECHE|Bougie|Brûle|Fil|Allumer
+JUDAS|Porte|Voir|Trou|Visiteur
+CHARNIERE|Porte|Pivoter|Métal|Ouvrir
+VERROU|Porte|Fermer|Glisser|Sécurité
+PORTECLES|Clés|Anneau|Pendentif|Poche
+COMMODE|Tiroirs|Chambre|Meuble|Linge
+COIFFEUSE|Miroir|Maquillage|Meuble|Chambre
+PARAVENT|Séparer|Pliant|Se changer|Panneaux
+PORTEMANTEAU|Manteaux|Entrée|Suspendre|Debout
+PARASOL|Soleil|Ombre|Plage|Ouvrir
+TROUSSE|Premiers secours|Pansements|Croix rouge|Boîte
+TELECOMMANDE|Télé|Boutons|Canapé|Zapper
+TELEVISEUR|Écran|Chaînes|Salon|Regarder
+ENCEINTE|Son|Musique|Volume|Bluetooth
+TONDEUSE|Jardin|Gazon|Moteur|Couper
+ARROSOIR|Plantes|Eau|Jardin|Bec
+TUYAU|Eau|Jardin|Long|Arroser
+BROUETTE|Roue|Transporter|Jardin|Chantier
+RATEAU|Feuilles|Jardin|Dents|Manche
+PELLE|Creuser|Terre|Sable|Manche
+BINETTE|Cultiver|Terre|Manche|Potager
+TENAILLE|Outil|Serrer|Clou|Métal
+BURIN|Sculpteur|Frapper|Pierre|Tailler
+HACHE|Bois|Couper|Bûcheron|Lame
+TRONCONNEUSE|Arbre|Moteur|Chaîne|Bruit
+ECHAFAUDAGE|Chantier|Hauteur|Structure|Maçon
+MEULE|Aiguiser|Pierre|Tourne|Étincelles
+ENCLUME|Forgeron|Frapper|Fer|Lourde
+SOUFFLET|Air|Feu|Souffler|Accordéon
+CHALUMEAU|Flamme|Souder|Gaz|Feu bleu
+COUVREUR|Toit|Tuiles|Échelle|Ardoise
+ASTRONOME|Étoiles|Télescope|Science|Nuit
+BALLERINE|Tutu|Ballet|Pointes|Scène
+BOTANISTE|Plantes|Science|Herbier|Fleurs
+ROUTIER|Autoroute|Camion|Chargement|Voyage
+SERRURIER|Clés|Serrures|Ouvrir|Métier
+CHIRURGIEN|Opérer|Bistouri|Bloc|Médecin
+CONCIERGE|Immeuble|Loge|Clés|Gardienne
+COMPTABLE|Chiffres|Impôts|Comptes|Entreprise
+STYLISTE|Mode|Croquis|Créatif|Style
+EBENISTE|Bois|Meubles|Sculpter|Métier
+ELECTRICIEN|Câbles|Lumière|Installation|Prises
+ENTRAINEUR|Équipe|Sport|Sifflet|Tactique
+POTIER|Argile|Tour|Vase|Four
+OPTICIEN|Lunettes|Verres|Vue|Boutique
+FLEURISTE|Fleurs|Bouquets|Boutique|Compositions
+PHOTOGRAPHE|Appareil|Photos|Flash|Portrait
+VIGILE|Surveiller|Uniforme|Sécurité|Magasin
+GUIDE|Touristes|Expliquer|Visite|Carte
+FORGERON|Enclume|Fer|Marteau|Forge
+BIJOUTIER|Bagues|Or|Bijoux|Atelier
+BUCHERON|Hache|Arbres|Forêt|Chemise à carreaux
+ANIMATEUR|Radio|Voix|Micro|Émission
+MARIN|Bateau|Mer|Nœuds|Ancre
+MINEUR|Mine|Casque|Charbon|Pioche
+TOPMODEL|Défilé|Mode|Photos|Poser
+VIRTUOSE|Instrument|Talent|Concert|Maître
+NOUNOU|Garder les enfants|Maison|Parents|Mary Poppins
+OUVRIER|Usine|Travail|Casque|Chantier
+FOUILLE|Fossiles|Dinosaures|Creuser|Os
+CHEVRIER|Chèvres|Troupeau|Fromage|Montagne
+POLITICIEN|Gouvernement|Élections|Discours|Parti
+PROGRAMMEUR|Code|Ordinateur|Logiciel|Bugs
+CHIMISTE|Laboratoire|Éprouvette|Éléments|Formules
+LIVREUR|Colis|Scooter|Livraison|Commande
+MAITRENAGEUR|Plage|Sauvetage|Piscine|Sifflet
+SECRETAIRE|Agenda|Bureau|Téléphone|Patron
+COCHER|Calèche|Chevaux|Fouet|Conduire
+TRADUCTEUR|Langues|Mots|Texte|Interpréter
+VETERINAIRE|Animaux|Compagnie|Clinique|Vaccins
+PLONGEUR|Plonger|Bouteille|Mer|Profondeur
+ACROBATE|Cirque|Pirouettes|Trapèze|Équilibre
+JONGLEUR|Balles|Cirque|Lancer|Adresse
+DOMPTEUR|Lions|Cirque|Fouet|Cage
+ARCHEOLOGUE|Ruines|Fouiller|Antique|Indiana Jones
+HISTORIEN|Passé|Documents|Dates|Livres
+DEPUTE|Assemblée|Élu|Lois|Circonscription
+COMMANDANT|Navire|Ordres|Chef|Grade
+SERGENT|Militaire|Crie|Grade|Troupe
+AMIRAL|Marine|Flotte|Grade|Navire
+REINE|Couronne|Monarchie|Échecs|Épouse du roi
+PRINCESSE|Château|Conte|Couronne|Prince
+TSAR|Russie|Empire|Trône|Couronne
+BOUFFON|Roi|Drôle|Grelots|Cour
+BOURREAU|Châtiment|Cagoule|Hache|Exécution
+ATHLETISME|Course|Piste|Sauts|Olympique
+DUNK|Basket|Smash|Panier|Saut
+BASEBALL|Batte|Home run|Gant|Lanceur
+QUILLES|Boule|Piste|Strike|Dix
+VELODROME|Piste|Vélo|Ovale|Course
+FLEURET|Épée fine|Escrime|Duel|Masque
+SNOWBOARD|Neige|Planche|Montagne|Glisse
+FOOTBALL|Ballon|But|Onze|Filet
+GYMNASTIQUE|Barres|Pirouettes|Souple|Tapis
+CADDIE|Golf|Clubs|Porter|Parcours
+HOCKEY|Palet|Glace|Crosse|Patins
+SUMO|Japon|Lutteurs|Lourds|Cercle
+TAEKWONDO|Corée|Coups de pied|Ceinture|Art martial
+LUTTE|Combat|Ring|Prise|Rival
+JOGGING|Courir|Parc|Rythme lent|Baskets
+PATINOIRE|Glace|Patins|Piste|Hiver
+AVIRON|Bateau|Eau|Rame|Équipe
+MELEE|Rugby|Pack|Pousser|Ballon ovale
+BODYBOARD|Vagues|Planche|Plage|Allongé
+TRIATHLON|Nager|Vélo|Courir|Trois
+SMASH|Volley|Frapper fort|Filet|Saut
+WATERPOLO|Piscine|Bonnet|Ballon|But
+ALPINISME|Montagne|Sommet|Corde|Escalader
+PLONGEE|Sous l'eau|Bouteille|Palmes|Tuba
+EQUITATION|Cheval|Monter|Selle|Galop
+PARAPENTE|Voler|Vent|Montagne|Aile
+FLECHETTES|Cible|Lancer|Bar|Points
+SNOOKER|Queue|Boules|Table|Poche
+PINGPONG|Raquette|Table|Balle blanche|Filet
+PODIUM|Gagnants|Médailles|Premier|Marches
+PANIER|Basket|Cerceau|Osier|Points
+PENALTY|Football|Onze mètres|Gardien|Faute
+STADE|Tribunes|Match|Supporters|Grand
+SCORE|Points|Match|Résultat|Marqueur
+CHAMPION|Gagnant|Trophée|Titre|Premier
+RAQUETTE|Tennis|Cordes|Frapper|Balle
+LUCARNE|But|Coin|Tir|Gardien
+LYRE|Cordes|Antique|Grecque|Pincer
+BANJO|Cordes|Country|Rond|Pincer
+PICCOLO|Petite flûte|Aigu|Vent|Orchestre
+CONTREBASSE|Grave|Cordes|Jazz|Énorme
+CLAIRON|Militaire|Vent|Réveil|Cuivre
+BASSON|Vent|Grave|Bois|Orchestre
+CORNEMUSE|Écosse|Bretagne|Sac|Vent
+GONG|Frapper|Métal|Rond|Asie
+MANDOLINE|Cordes|Italie|Petite|Médiator
+COR|Cuivre|Chasse|Enroulé|Orchestre
+TAMBOURIN|Grelots|Frapper|Provence|Rond
+SAX|Jazz|Anche|Cuivre|Courbé
+TIMBALE|Percussion|Orchestre|Grosse|Peau
+SOUSAPHONE|Cuivre|Fanfare|Énorme|Grave
+CORNET|Cuivre|Pistons|Petite trompette|Fanfare
+TUBA|Gros|Grave|Cuivre|Vent
+UKULELE|Hawaï|Petit|Quatre cordes|Plage
+VIOLONCELLE|Cordes|Archet|Grand|Assis
+XYLOPHONE|Lames|Baguettes|Couleurs|Percussion
+CASTAGNETTES|Flamenco|Bois|Mains|Claquer
+HARMONIUM|Clavier|Soufflet|Église|Pédales
+BONGO|Percussion|Deux tambours|Mains|Cubain
+CHARANGO|Andes|Cordes|Petit|Bolivie
+QUENA|Flûte andine|Roseau|Vent|Pérou
+SITAR|Inde|Cordes|Ravi Shankar|Long manche
+METRONOME|Rythme|Tic-tac|Tempo|Musicien
+PARTITION|Notes|Portée|Musique|Lire
+DIAPASON|La|Accorder|Fourche|Vibrer
+AISSELLE|Bras|Sueur|Déodorant|Chatouilles
+FOSSETTE|Joue|Sourire|Creux|Menton
+BASSIN|Os|Hanches|Danser|Pelvis
+CLAVICULE|Os|Épaule|Cou|Fracture
+COLONNE|Dos|Vertèbres|Posture|Temple grec
+GENCIVE|Dents|Bouche|Rose|Saigne
+SQUELETTE|Os|Halloween|Corps|Crâne
+TEMPE|Tête|Côté|Pouls|Migraine
+LARYNX|Voix|Pomme d'Adam|Gorge|Cordes vocales
+OS|Squelette|Chien|Calcium|Dur
+SALIVE|Bouche|Crachat|Liquide|Glande
+MACHOIRE|Mâcher|Os|Bouche|Dents
+POMMETTE|Joue|Visage|Haute|Rose
+OMOPLATE|Dos|Os plat|Épaule|Aile
+PALAIS|Bouche|Goût|Voûte|Saveur
+MOLLET|Jambe|Muscle|Derrière|Cyclistes
+POITRINE|Torse|Cœur|Respirer|Poumon
+BRONCHE|Poumon|Air|Tube|Bronchite
+ROTULE|Genou|Os|Rond|Plier
+ORTEIL|Pied|Doigt|Gros|Chaussure
+PHALANGE|Doigts|Poing|Os|Articulation
+TRACHEE|Air|Gorge|Tube|Poumons
+INTESTIN|Digestion|Long|Ventre|Tube
+VESSIE|Urine|Organe|Pleine|Toilettes
+TENDON|Muscle|Os|Achille|Fibre
+CARTILAGE|Oreille|Nez|Souple|Articulation
+TATOUAGE|Peau|Encre|Dessin|Aiguille
+ROUSSEUR|Peau|Soleil|Roux|Petits points
+CICATRICE|Blessure|Marque|Peau|Coupure
+VERRUE|Peau|Sorcière|Bosse|Virus
+ACNE|Boutons|Ado|Visage|Peau
+ATOLL|Corail|Anneau|Lagon|Pacifique
+BUTTE|Petite colline|Montmartre|Monter|Terre
+CORDILLERE|Montagnes|Andes|Chaîne|Sommets
+ERG|Mer de sable|Sahara|Dunes|Désert
+GEYSER|Eau chaude|Jet|Islande|Vapeur
+PLAINE|Plate|Campagne|Vaste|Horizon
+MESA|Plateau|Désert|Falaises|Arizona
+PUITS|Eau|Seau|Profond|Souhait
+PATURAGE|Herbe|Vaches|Vert|Champ
+TOUNDRA|Froide|Arctique|Mousse|Gelée
+VALLON|Petite vallée|Ruisseau|Vert|Creux
+SOURCE|Eau|Naissance|Montagne|Fraîche
+CAP|Pointe|Mer|Horn|Terre
+ISTHME|Panama|Étroit|Terre|Relie
+MERIDIEN|Greenwich|Longitude|Ligne|Globe
+LATITUDE|Ligne|Parallèle|Degrés|Globe
+LOINTAIN|Loin|Distance|Brume|Paysage
+BRISE|Vent doux|Mer|Fraîche|Été
+TEMPETE|Vent fort|Orage|Rafale|Mer
+BRUINE|Pluie fine|Gouttes|Gris|Légère
+TSUNAMI|Vague géante|Séisme|Côte|Japonais
+LICHEN|Pierre|Champignon et algue|Vert|Tronc
+ROSEAU|Plante|Eau|Flexible|Fable
+AGAVE|Plante grasse|Tequila|Mexique|Piquante
+JONC|Plante|Marais|Flexible|Panier
+ERABLE|Arbre|Sirop|Canada|Feuille rouge
+PIN|Arbre|Cônes|Noël|Aiguilles
+COCOTIER|Plage|Noix de coco|Tropical|Haut
+PEUPLIER|Arbre|Haut|Rivière|Coton
+EPICEA|Conifère|Noël|Montagne|Vert
+CEDRE|Arbre|Liban|Bois|Parfum
+SEQUOIA|Géant|Arbre|Californie|Ancien
+BAOBAB|Arbre|Afrique|Gros tronc|Petit Prince
+PIVOINE|Fleur|Rose|Gros pétales|Printemps
+PAQUERETTE|Petite fleur|Blanche|Pelouse|Pâques
+HIBISCUS|Fleur|Tropical|Hawaï|Tisane rouge
+OEILLET|Fleur|Rouge|Portugal|Boutonnière
+BLEUET|Fleur|Bleue|Champ|Blé
+LYS|Fleur|Blanche|Pureté|Royauté
+GARDENIA|Fleur blanche|Parfum|Billie Holiday|Feuilles
+GLYCINE|Mauve|Grappes|Grimpante|Parfum
+GERANIUM|Balcon|Fleur|Pot|Rouge
+HORTENSIA|Fleur|Bleue|Arbuste|Grosse
+NARCISSE|Fleur|Jaune|Mythe|Vaniteux
+MAGNOLIA|Fleur|Arbre|Blanche|Grande
+TREFLE|Quatre feuilles|Chance|Vert|Irlande
+CHARDON|Piquant|Violet|Écosse|Âne
+VIGNE|Raisin|Grimpante|Vin|Feuilles
+PISTIL|Fleur|Centre|Femelle|Pollen
+NECTAR|Fleur|Sucré|Abeille|Colibri
+LATEX|Arbre|Caoutchouc|Blanc|Gants
+RESINE|Pin|Collante|Ambre|Arbre
+ECORCE|Arbre|Tronc|Dure|Extérieur
+GLAND|Chêne|Écureuil|Fruit|Cochon
+MOISISSURE|Pain|Vert|Humidité|Champignon
+NOEUD|Papillon|Cravate|Attacher|Corde
+KILT|Écosse|Jupe|Tartan|Cornemuse
+CHEMISIER|Vêtement|Boutons|Femme|Soie
+SWEAT|Capuche|Sport|Coton|Confortable
+PARKA|Hiver|Capuche|Fourrure|Froid
+IMPERMEABLE|Pluie|Détective|Long|Ceinture
+PULL|Laine|Hiver|Tricot|Col roulé
+TEESHIRT|Manches courtes|Coton|Imprimé|Été
+COMBINAISON|Plongée|Néoprène|Surf|Corps
+BIKINI|Deux pièces|Plage|Été|Bronzer
+JEAN|Denim|Toile bleue|Pantalon|Poches
+MOCASSIN|Chaussure|Sans lacets|Cuir|Élégant
+ESPADRILLE|Toile|Corde|Été|Plage
+ESCARPIN|Chaussure|Talon|Soirée|Élégant
+TONG|Plage|Orteil|Été|Caoutchouc
+CHAUSSON|Maison|Doux|Pieds|Confortable
+BOB|Chapeau|Pêcheur|Été|Toile
+HEAUME|Chevalier|Armure|Tête|Médiéval
+VISIERE|Soleil|Casquette|Yeux|Front
+TURBAN|Tête|Tissu|Enroulé|Inde
+CAPUCHE|Tête|Sweat|Pluie|Couvrir
+BRETELLES|Pantalon|Épaules|Tenir|Élastiques
+SACAMAIN|Femme|Porter|Anses|Portefeuille
+MALLETTE|Bureau|Documents|Poignée|Cadre
+SACOCHE|Bandoulière|Porter|Cuir|Facteur
+MOUCHOIR|Nez|Tissu|Poche|Éternuer
+MONOCLE|Œil|Verre|Aristocrate|Rond
+CANNE|Marcher|Papi|Appui|Bois
+OMBRELLE|Soleil|Dame|Dentelle|Ouvrir
+BROCHE|Épingler|Bijou|Revers|Fermoir
+SERRETETE|Tête|Cheveux|Arceau|Princesse
+BARRETTE|Cheveux|Tenir|Métal|Pince
+CHIGNON|Cheveux|Relevés|Danseuse|Nuque
+FRANGE|Cheveux|Front|Coupe|Rideau
+PERRUQUE|Faux cheveux|Déguisement|Tête|Chauve
+AMBULANCE|Sirène|Hôpital|Urgence|Brancard
+PIROGUE|Pagaie|Rivière|Étroite|Tronc
+GALION|Voiles|Trésor|Pirates|Espagnol
+PAQUEBOT|Grand navire|Vacances|Mer|Cabines
+FOURGONNETTE|Livraison|Chargement|Utilitaire|Portes coulissantes
+GONDOLE|Venise|Rame|Canal|Gondolier
+KAYAK|Pagaie|Rivière|Double pale|Étroit
+LIMOUSINE|Longue|Luxe|Chauffeur|Célébrités
+CHAR|Militaire|Canon|Chenilles|Blindé
+TELEPHERIQUE|Cabine|Câble|Montagne|Monter
+TRAMWAY|Rails|Ville|Électrique|Câbles
+BOBSLEIGH|Glace|Piste|Équipe|Vitesse
+VOILIER|Vent|Mât|Mer|Naviguer
+ZEPPELIN|Dirigeable|Air|Géant|Flotter
+RADEAU|Rondins|Naufragé|Rivière|Flotter
+CALECHE|Chevaux|Cendrillon|Roues|Ancienne
+DILIGENCE|Far West|Chevaux|Voyageurs|Bandits
+BRANCARD|Hôpital|Patient|Porter|Blessé
+PELLETEUSE|Chantier|Godet|Terre|Machine
+BULLDOZER|Chantier|Lame|Pousser|Chenilles
+BETONNIERE|Ciment|Tourne|Chantier|Camion
+EPINGLE|Couture|Piquer|Tête ronde|Métal fin
+DEACOUDRE|Couture|Doigt|Aiguille|Protéger
+PELOTE|Laine|Chat|Tricoter|Boule
+TISSERAND|Tisser|Fils|Métier|Artisan
+COUTURIERE|Fils|Aiguilles|Machine|Coudre
+MANNEQUIN|Vitrine|Vêtements|Poupée|Magasin
+CABINE|Magasin|Essayer|Rideau|Miroir
+ETALAGE|Magasin|Exposer|Rue|Marchandise

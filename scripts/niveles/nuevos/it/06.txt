@@ -1,0 +1,500 @@
+ISTANBUL|Turchia|Bosforo|Santa Sofia|Bazar
+IL CAIRO|Egitto|Capitale|Nilo|Piramidi
+SYDNEY|Opera House|Australia|Porto|Baia
+ACAPULCO|Tuffatori|Messico|Spiaggia|Guerrero
+CANCUN|Caraibi|Messico|Resort|Yucatán
+SANTIAGO|Cile|Capitale|Ande|Cileno
+QUITO|Ecuador|Capitale|Ande|Metà del mondo
+CARACAS|Venezuela|Capitale|Ávila|Caraibi
+MONTEVIDEO|Uruguay|Capitale|Rambla|Río de la Plata
+PISA|Torre pendente|Toscana|Galileo|Piazza dei Miracoli
+BARCELLONA|Gaudí|Sagrada Família|Ramblas|Catalogna
+SIVIGLIA|Giralda|Feria|Guadalquivir|Barbiere di
+TOLEDO|Spade|Marzapane|Tago|El Greco
+DUBLINO|Irlanda|Capitale|Pinta|Liffey
+VIENNA|Austria|Valzer|Capitale|Sachertorte
+PRAGA|Cechia|Capitale|Ponte Carlo|Orologio
+ARTICO|Polo Nord|Orsi polari|Ghiaccio|Oceano
+MEDITERRANEO|Mare|Tra le terre|Europa|Mare Nostrum
+PACIFICO|Oceano|Il più grande|Calmo|Hawaii
+ATLANTICO|Oceano|Colombo|Attraversare|Titanic
+DANUBIO|Fiume|Blu|Vienna|Budapest
+UCRAINA|Kiev|Grano|Borscht|Europa dell'Est
+BALATON|Lago|Ungheria|Estate|Mare ungherese
+FILIPPINE|Manila|Isole|Asia|Magellano
+INDONESIA|Giacarta|Bali|Isole|Giava
+ETIOPIA|Addis Abeba|Caffè|Africa|Maratona
+NEPAL|Kathmandu|Everest|Himalaya|Sherpa
+ULAN BATOR|Capitale|Steppa|Gengis Khan|Mongolia
+SPALATO|Croazia|Diocleziano|Dalmazia|Porto
+TRANSILVANIA|Dracula|Romania|Carpazi|Castelli
+CARTAGINE|Annibale|Rovine|Tunisia|Punica
+ALGERIA|Algeri|Sahara|Maghreb|Africa
+DAKAR|Senegal|Capitale|Rally|Gorée
+ANTANANARIVO|Capitale|Madagascar|Altopiano|Malgascia
+AUCKLAND|Kiwi|Maori|Vele|Oceania
+COSTA RICA|Pura vida|San José|Vulcani|Foresta
+EL SALVADOR|Pupusas|America Centrale|San Salvador|Vulcani
+PORTO RICO|Isola|San Juan|Boricua|Caraibi
+GENERALE|Esercito|Stelle|Comando|Militare
+SALVAGENTE|Spiaggia|Piscina|Ciambella|Galleggiare
+INFERMERIA|Ospedale|Scuola|Cure|Lettino
+PSICHIATRA|Mente|Divano|Medico|Terapia
+OSTETRICA|Parto|Neonato|Nascita|Levatrice
+MAGGIORDOMO|Villa|Servitore|Vassoio|Alfred
+STAGNINO|Tubi|Rubinetto|Perdite|Saldatore
+ORAFO|Oro|Argento|Gioielli|Bottega
+OROLOGIAIO|Orologi|Ingranaggi|Lente|Riparare
+MODISTA|Cappelli|Moda|Atelier|Cucito
+BARBIERE|Barba|Rasoio|Siviglia|Rasatura
+TRUCCATORE|Pennelli|Viso|Cinema|Fondotinta
+INVIATO|Notizie|Microfono|Servizio|Strada
+PRESENTATORE|Televisione|Programma|Studio|Ospiti
+CANTANTE|Voce|Microfono|Canzoni|Palco
+COMPOSITORE|Musica|Spartito|Mozart|Creare
+TRAPEZISTA|Circo|Trapezio|Altezza|Rete
+CHEF|Cucina|Cappello|Ristorante|Stella
+INTERPRETE|Lingue|Tradurre|Simultanea|Cabina
+CAJETA|Messico|Caramello|Latte di capra|Spalmare
+CREPE|Francia|Sottile|Nutella|Padella
+KRAPFEN|Fritto|Crema|Zucchero|Alto Adige
+RAMEN|Spaghetti|Giappone|Brodo|Bacchette
+TEMPURA|Pastella|Giappone|Gamberi|Fritto
+KIMCHI|Corea|Cavolo|Fermentato|Piccante
+FALAFEL|Ceci|Polpettine|Pita|Oriente
+GNOCCHETTI|Sardi|Pasta|Piccoli|Sugo
+MACCHERONI|Pasta|Tubi|Pomodoro|Formaggio
+CRESPELLE|Ripiene|Besciamella|Forno|Sottili
+PANZEROTTO|Pizza|Fritto|Ripieno|Puglia
+FONDUTA|Formaggio|Svizzera|Intingere|Pentola
+CHEESEBURGER|Panino|Carne|Cheddar|Fast food
+HOT DOG|Salsiccia|Panino|Senape|Caldo
+TRAMEZZINO|Pancarré|Prosciutto|Formaggio|Bar
+SFILATINO|Pane|Lungo|Merenda|Bar
+SPEZZATINO|Pentola|Carne|Patate|Lento
+ZUPPA DI CECI|Ceci|Quaresima|Cucchiaio|Calda
+LESSO|Pentola|Carne|Brodo|Nonna
+GRIGLIATA|Carne|Brace|Barbecue|Salsicce
+SPIEDINO|Bastoncino|Pezzi|Carne|Verdure
+PINTXO|Stuzzichino|Stecchino|Bancone|Paesi Baschi
+TAPAS|Bar|Aperitivo|Spagna|Porzioni
+INSALATONA|Lattuga|Tonno|Mais|Piatto unico
+VINAIGRETTE|Olio|Aceto|Condimento|Francese
+AIOLI|Aglio|Olio|Salsa|Bianca
+PESTO ROSSO|Pomodori secchi|Sicilia|Mandorle|Salsa
+BESCIAMELLA|Salsa|Latte|Farina|Bianca
+SGABELLO|Sedile|Senza schienale|Bar|Alto
+CULLA|Neonato|Sbarre|Dormire|Dondolare
+PLAID|Coprire|Divano|Lana|Freddo
+CASSETTIERA|Cassetti|Mobile|Ufficio|Rotelle
+SCAFFALE|Libri|Ripiani|Parete|Mobile
+BACHECA|Vetro|Esporre|Avvisi|Museo
+MADIA|Cucina|Mobile|Pane|Antica
+ABATJOUR|Lampada|Comodino|Paralume|Notte
+LED|Luce|Risparmio|Diodo|Piccola luce
+TERMOSTATO|Temperatura|Riscaldamento|Gradi|Regolare
+BRACIERE|Brace|Calore|Carbone|Inverno
+STUFETTA|Calore|Elettrica|Inverno|Apparecchio
+CITOFONO|Portone|Chiamare|Suonare|Condominio
+PORTICO|Ingresso|Coperto|Casa|Colonne
+ORTO|Ortaggi|Pomodori|Coltivare|Giardino
+SERRA|Vetro|Piante|Caldo|Coltivazione
+BAGNOSCHIUMA|Doccia|Sapone|Schiuma|Vasca
+COLONIA|Profumo|Fragranza|Flacone|Spruzzare
+BIGODINO|Capelli|Ricci|Parrucchiere|Rullo
+RASOIO|Radersi|Lamette|Barba|Usa e getta
+LAMETTA|Affilata|Rasoio|Tagliare|Acciaio
+SMALTO|Unghie|Dipingere|Colore|Manicure
+COMINCIARE|Iniziare|Inizio|Avviare|Principio
+FINIRE|Terminare|Fine|Concludere|Traguardo
+ARRIVARE|Giungere|Destinazione|Meta|Venire
+PARTIRE|Andare via|Viaggio|Valigia|Addio
+CHIAMARE|Telefono|Squillo|Nome|Gridare
+GUARDARE|Occhi|Vedere|Fissare|Vista
+OSSERVARE|Contemplare|Telescopio|Dettaglio|Notare
+DEGUSTARE|Gustare|Vino|Provare|Sapore
+SENTIRE|Emozione|Tatto|Percepire|Sentimento
+DECIDERE|Scegliere|Decisione|Opzione|Risolvere
+SCEGLIERE|Optare|Opzione|Votare|Preferire
+CAMBIARE|Modificare|Alterare|Moneta|Vestiti
+AMALGAMARE|Impastare|Unire|Composto|Cucina
+SEPARARE|Dividere|Allontanare|Distanza|Divorzio
+UNIRE|Congiungere|Incollare|Collegare|Legare
+LEGARE|Nodo|Corda|Lacci|Annodare
+INCARTARE|Carta|Regalo|Coprire|Fiocco
+ABBOTTONARE|Bottoni|Camicia|Asole|Chiudere
+VESTIRSI|Vestiti|Mettersi|Mattina|Armadio
+RADERSI|Barba|Lametta|Schiuma|Specchio
+SVEGLIARSI|Sveglia|Aprire gli occhi|Mattina|Alzarsi
+CORICARSI|Letto|Notte|Dormire|Sdraiarsi
+RIPOSARE|Rilassarsi|Pausa|Divano|Relax
+GIOCARE|Gioco|Bambini|Divertirsi|Partita
+FESTEGGIARE|Festa|Celebrare|Brindisi|Compleanno
+BRINDARE|Bicchieri|Salute|Spumante|Cin cin
+INVITARE|Invito|Festa|Offrire|Ospite
+VISITARE|Andare a trovare|Museo|Nonni|Visita
+ACCOMPAGNARE|Andare con|Compagnia|Scortare|Insieme
+PROTEGGERE|Custodire|Scudo|Difendere|Riparare
+DIFENDERE|Proteggere|Avvocato|Difesa|Resistere
+ATTACCARE|Offensiva|Aggredire|Assalto|Caricare
+FUGGIRE|Scappare|Correre|Fuga|Evadere
+INSEGUIRE|Seguire|Correre dietro|Polizia|Caccia
+SOCCORRERE|Salvare|Pompieri|Soccorso|Liberare
+CICATRIZZARE|Ferita|Pelle|Chiudersi|Cicatrice
+INVECCHIARE|Rughe|Capelli bianchi|Anni|Vecchiaia
+MORIRE|Decedere|Morte|Fine|Spirare
+SEPPELLIRE|Terra|Cimitero|Tomba|Pala
+PIOVERE|Pioggia|Nuvole|Gocce|Ombrello
+NEVICARE|Neve|Fiocchi|Inverno|Bianco
+GRANDINARE|Grandine|Ghiaccio|Chicchi|Temporale
+TUONARE|Tuono|Temporale|Rumore|Cielo
+GELARE|Ghiaccio|Brina|Sotto zero|Congelare
+SCIOGLIERE|Fondere|Ghiaccio|Calore|Liquido
+EVAPORARE|Vapore|Acqua|Calore|Sparire
+GALLEGGIARE|Acqua|Boa|Superficie|Sughero
+AFFONDARE|Nave|Fondo|Naufragare|Titanic
+ATTERRARE|Aereo|Pista|Terra|Aeroporto
+DECOLLARE|Aereo|Pista|Volare|Razzo
+CONDURRE|Auto|Volante|Dirigere|Treno
+PARCHEGGIARE|Auto|Posto|Garage|Strisce blu
+SORPASSARE|Superare|Strada|Auto|Corsia
+SVOLTARE|Curva|Destra|Sinistra|Incrocio
+ARRETRARE|Retromarcia|Tornare|Indietro|Ritirarsi
+ASTUTO|Volpe|Furbo|Scaltro|Sagace
+SAGGIO|Saggezza|Anziano|Conoscenza|Salomone
+SVEGLIO|Intelligente|Pronto|Rapido|Acuto
+INGENUO|Innocente|Candido|Credulone|Bambino
+AMABILE|Cortese|Educato|Fine|Garbato
+CRUDELE|Malvagio|Senza pietà|Spietato|Tiranno
+MALVAGIO|Cattivo|Perfido|Strega|Crudele
+BUONO|Gentile|Generoso|Cuore|Bontà
+EDUCATO|Cortese|Buone maniere|Per favore|Grazie
+SCORTESE|Grossolano|Senza maniere|Sgarbato|Rozzo
+SIMPATICO|Piacevole|Amabile|Divertente|Cordiale
+ANTIPATICO|Sgradevole|Scorbutico|Scontroso|Odioso
+DIVERTENTE|Barzellette|Risata|Comico|Spassoso
+SERIO|Formale|Senza sorriso|Grave|Responsabile
+SINCERO|Onesto|Franco|Verità|Diretto
+FALSO|Bugia|Imitazione|Ipocrita|Finto
+FEDELE|Leale|Cane|Coppia|Fedeltà
+INFEDELE|Tradimento|Coppia|Inganno|Corna
+CREATIVO|Immaginazione|Idee|Artista|Originale
+TALENTUOSO|Talento|Dotato|Genio|Abilità
+ABILE|Destro|Capace|Mani|Esperto
+AGILE|Rapido|Leggero|Gatto|Svelto
+FLESSIBILE|Piegarsi|Elastico|Yoga|Ginnasta
+RIGIDO|Duro|Inflessibile|Fermo|Tieso
+GOMMOSO|Gomma|Caramelle|Masticare|Molle
+FRAGILE|Rompersi|Vetro|Delicato|Attenzione
+RESISTENTE|Forte|Durevole|Sopportare|Robusto
+BLINDATO|Auto|Acciaio|Antiproiettile|Porta
+ARRUGGINITO|Ruggine|Ferro|Corroso|Vecchio
+APPICCICOSO|Miele|Colla|Gomma|Attaccaticcio
+VISCIDO|Lumaca|Bagnato|Sapone|Pesce
+SPUGNOSO|Torta|Morbido|Cotone|Soffice
+FRIABILE|Biscotto|Briciole|Pasta frolla|Sbriciolarsi
+SUCCOSO|Succo|Frutta|Carne|Sugoso
+MATURO|Frutta|Adulto|Pronto|Banana
+MARCIO|Cattivo odore|Frutta|Muffa|Andato
+FRESCO|Recente|Freddo|Pesce|Brezza
+RANCIDO|Vecchio|Burro|Odore|Andato a male
+DELICATO|Morbido|Fragile|Leggero|Gusto
+CRUDO|Non cotto|Sushi|Carne|Naturale
+BRUCIATO|Fuoco|Nero|Toast|Carbonizzato
+TEMPERATO|Tiepido|Clima|Mite|Moderato
+UMIDO|Bagnato|Acqua|Vapore|Giungla
+NUVOLOSO|Nuvole|Grigio|Cielo|Coperto
+SOLEGGIATO|Sole|Sereno|Bel tempo|Luminoso
+PIOVOSO|Pioggia|Autunno|Ombrello|Grigio
+VENTOSO|Vento|Raffiche|Aquiloni|Autunno
+TEMPESTOSO|Tempesta|Tuoni|Fulmini|Scuro
+NEBBIOSO|Nebbia|Foschia|Pianura|Grigio
+UPUPA|Uccello|Cresta|Ciuffo|Becco lungo
+ARA|Pappagallo|Colori|Amazzonia|Blu
+EMU|Australia|Uccello|Non vola|Grande
+PALAMITA|Pesce|Tonno|Scatola|Strisce
+DENTICE|Pesce|Denti|Mare|Rosato
+SPIGOLA|Pesce|Branzino|Mare|Forno
+CODA DI ROSPO|Pesce|Brutto|Testa grande|Rana pescatrice
+CARPA|Pesce|Stagno|Koi|Dorata
+PESCE GATTO|Pesce|Baffi|Fiume|Fondo
+CAPASANTA|Conchiglia|Pellegrino|Frutti di mare|Ventaglio
+MAZZANCOLLA|Frutti di mare|Piastra|Grande|Aglio
+CAVIA|Roditore|Animale|Esperimenti|Laboratorio
+BABBUINO|Scimmia|Sedere rosso|Africa|Zanne
+AURICOLARI|Orecchie|Musica|Filo|Senza fili
+MALWARE|Computer|Infezione|Hacker|Antivirus
+SENSORE|Rilevatore|Movimento|Luce|Allarme
+CHIP|Silicio|Scheda|Elettronica|Minuscolo
+DISCO|Musica|Rigido|Rotondo|Vinile
+GAMEPAD|Videogiochi|Pulsanti|Console|Controller
+MESSAGGIO|Testo|Cellulare|Inviare|Bottiglia
+SPAM|Spazzatura|Posta|Pubblicità|Indesiderato
+BLOG|Diario|Internet|Post|Scrivere
+FOLLOWER|Fan|Social|Seguire|Influencer
+RICERCA|Google|Internet|Cercare|Risultati
+COLLEGAMENTO|Link|Clic|Web|Ipertesto
+GONIOMETRO|Angoli|Gradi|Semicerchio|Righello
+TACCUINO|Appunti|Piccolo|Note|Spirale
+LAUREA|Università|Dottore|Tesi|Corona d'alloro
+AULA|Classe|Banchi|Lavagna|Alunni
+LABORATORIO|Camici|Esperimenti|Provette|Scienza
+RETTORE|Università|Massima|Autorità|Ateneo
+DECANO|Facoltà|Più anziano|Veterano|Preside
+CONDISCEPOLO|Classe|Amico|Banco|Scuola
+TUTOR|Insegnante|Guida|Classe|Lezioni private
+ESCURSIONE|Pullman|Uscita|Montagna|Classe
+MATURITA|Esame|Liceo|Diploma|Notte prima
+SEMINARIO|Corso|Laboratorio|Preti|Riunione
+CONFERENZA|Lezione|Relatore|Auditorium|Pubblico
+MATERIA|Matematica|Lezione|Promosso|Argomento
+ORARIO|Ore|Lezioni|Treno|Tabella
+VACANZE|Riposo|Estate|Spiaggia|Viaggio
+NAVETTA|Spaziale|NASA|Orbita|Aeroporto
+VIA LATTEA|Galassia|Nostra|Stelle|Latte
+ASCENDENTE|Segno|Orizzonte|Nascita|Oroscopo
+ASTROLOGO|Oroscopo|Stelle|Prevedere|Segni
+TEMA NATALE|Nascita|Pianeti|Oroscopo|Carta
+ORIONE|Costellazione|Cacciatore|Cintura|Stelle
+CASSIOPEA|Costellazione|W|Regina|Stelle
+ORSA MINORE|Costellazione|Carro|Stella polare|Piccola
+STELLA POLARE|Nord|Orientarsi|Marinai|Cielo
+PLEIADI|Ammasso|Sette sorelle|Toro|Stelle
+SIRIO|Stella|Cane|Brillante|Cielo
+ANDROMEDA|Galassia|Vicina|Stelle|Spirale
+NADIR|Sotto|Opposto|Punto|Zenit
+ZENIT|Sopra|Punto|Cielo|Massimo
+SODIO|Sale|Na|Elemento|Metallo
+SALDATURA|Saldatore|Metallo|Giunto|Fondere
+ZINCO|Metallo|Zn|Zincato|Pomata
+CLORO|Piscina|Candeggina|Cl|Disinfettare
+IODIO|Ferite|Mare|I|Disinfettante
+QUARK|Particella|Fisica|Protone|Gluone
+NUCLEO|Centro|Atomo|Cellula|Interno
+NEUTRONE|Neutro|Nucleo|Atomo|Particella
+CROMA|Nota|Musica|Mezzo tempo|Bandierina
+CHIAVE DI SOL|Pentagramma|Musica|Simbolo|Violino
+STROFA|Poesia|Versi|Canzone|Ritornello
+KARAOKE|Cantare|Microfono|Testo|Schermo
+VINILE|Disco|Giradischi|Solchi|Retrò
+GIRADISCHI|Vinile|Puntina|Girare|DJ
+GRAMMOFONO|Tromba|Antico|Disco|Manovella
+VALZER|Ballo|Vienna|Tre quarti|Strauss
+POLKA|Ballo|Boemia|Pois|Allegra
+ZARZUELA|Opera|Spagna|Comica|Teatro
+SERENATA|Balcone|Chitarra|Notte|Innamorato
+NINNA NANNA|Culla|Bambino|Dormire|Nonna
+PALCOSCENICO|Teatro|Attori|Tavole|Recitare
+POLTRONA|Sedile|Cinema|Teatro|Platea
+BOTTEGHINO|Biglietti|Vendita|Incassi|Cinema
+INGRESSO|Ticket|Porta|Accesso|Entrata
+PROVA|Pratica|Teatro|Generale|Esame
+PROTAGONISTA|Principale|Eroe|Ruolo|Storia
+CATTIVO|Nemico|Film|Eroe|Malvagio
+EROE|Coraggioso|Salvare|Mantello|Leggenda
+COMPARSA|Extra|Film|Sfondo|Folla
+CONTROFIGURA|Acrobazie|Pericolo|Sostituto|Cadute
+QUINTE|Dietro|Teatro|Palco|Segreti
+OVAZIONE|Applausi|In piedi|Pubblico|Bravo
+COMMEDIA|Risata|Umorismo|Teatro|Divertente
+TRAGEDIA|Dramma|Morte|Greca|Disgrazia
+DRAMMA|Teatro|Lacrime|Conflitto|Serio
+MUSICAL|Canzoni|Ballo|Broadway|Teatro
+MONOLOGO|Uno solo|Comico|Palco|Parlare
+CINEMA|Film|Schermo|Popcorn|Sala
+DOCUMENTARIO|Reale|Natura|Narratore|Fatti
+ANIMAZIONE|Cartoni|Disney|Pixar|Fotogrammi
+TRAILER|Anteprima|Film|Assaggio|Rimorchio
+SEQUEL|Seconda parte|Film|Continuazione|Seguito
+OSCAR|Statuetta|Hollywood|Premio|Dorato
+VIVAIO|Piante|Fiori|Semi|Serra
+CAFFETTERIA|Caffè|Colazione|Bancone|Cornetto
+BAR|Bancone|Aperitivo|Barista|Caffè
+PENSIONE|Alloggio|Camera|Famiglia|Pasti
+TENDOPOLI|Tende|Campo|Emergenza|Accampamento
+TINTORIA|Lavaggio a secco|Abiti|Macchie|Negozio
+OPTOMETRISTA|Occhiali|Lenti|Vista|Esame
+TABACCHERIA|Tabacco|Francobolli|Negozio|Lotto
+BANCHINA|Strada|Bordo|Guasto|Porto
+FOSSO|Canale|Strada|Bordo|Acqua
+CORDOLO|Marciapiede|Strada|Gradino|Pietra
+BUCA|Asfalto|Strada|Pneumatico|Avvallamento
+INGORGO|Traffico|Auto|Coda|Ora di punta
+MULTA|Sanzione|Pagare|Vigile|Infrazione
+PARCHIMETRO|Parcheggio|Monete|Ticket|Strisce blu
+CICLISTA|Bicicletta|Pedalare|Casco|Maglia
+CERCHIONE|Ruota|Auto|Lega|Pneumatico
+MARCE|Cambio|Auto|Leva|Velocità
+GORGONE|Medusa|Serpenti|Pietra|Sguardo
+ERA|Dea|Zeus|Moglie|Olimpo
+APOLLO|Dio|Sole|Lira|Missione
+ARTEMIDE|Dea|Caccia|Luna|Arco
+AFRODITE|Dea|Amore|Bellezza|Venere
+ARES|Dio|Guerra|Marte|Greco
+ERMES|Messaggero|Ali|Dio|Sandali
+EFESTO|Fabbro|Fuoco|Dio|Vulcano
+DIONISO|Vino|Dio|Bacco|Festa
+TROIA|Cavallo|Elena|Guerra|Omero
+SPARTA|Guerrieri|300|Leonida|Grecia
+VALHALLA|Vichinghi|Odino|Guerrieri|Paradiso
+LOKI|Imbroglione|Dio|Nordico|Thor
+LUPO MANNARO|Luna piena|Ululato|Trasformazione|Argento
+NEGROMANTE|Magia|Incantesimi|Morti|Mago
+ATTACCANTE|Gol|Attacco|Punta|Calcio
+DIFENSORE|Proteggere|Difesa|Calcio|Dietro
+TIFOSERIA|Tifosi|Passione|Curva|Cori
+ULTRAS|Tifosi|Curva|Cori|Striscioni
+GRADINATA|Stadio|Pubblico|Gradini|Spalti
+FALLO|Infrazione|Arbitro|Punizione|Scorretto
+GOLEADA|Tanti gol|Batosta|Vittoria|Calcio
+RIGORI|Dischetto|Portiere|Pareggio|Lotteria
+SECONDO POSTO|Argento|Finalista|Quasi|Podio
+FINALISTA|Finale|Arrivare|Ultima partita|Torneo
+SERIE A|Squadre|Giornate|Scudetto|Calcio
+MONDIALI|Coppa|Nazionali|Quattro anni|FIFA
+RECORD|Primato|Battere|Migliore|Guinness
+DOPING|Imbroglio|Sostanze|Controllo|Atleta
+INGAGGIO|Acquisto|Contratto|Giocatore|Firma
+MAZZA|Baseball|Legno|Colpire|Cricket
+FARETRA|Frecce|Arciere|Schiena|Custodia
+TIRO A SEGNO|Freccette|Centro|Mira|Luna park
+ASSASSINO|Delitto|Uccidere|Colpevole|Detective
+DEPOSIZIONE|Testimone|Processo|Racconto|Polizia
+SOSPETTATO|Polizia|Interrogatorio|Colpevole|Strano
+PRETESTO|Scusa|Motivo|Falso|Giustificazione
+CAUZIONE|Libertà|Pagare|Deposito|Affitto
+GIURATO|Processo|Verdetto|Popolare|Corte
+CORTE D ASSISE|Giudice|Giurati|Omicidi|Processo
+SENTENZA|Giudice|Condanna|Verdetto|Frase
+CRIMINE|Reato|Polizia|Omicidio|Indagine
+CONTRABBANDO|Illegale|Confine|Merce|Passare
+RICATTO|Estorsione|Soldi|Segreto|Minaccia
+FUORILEGGE|Bandito|Far West|Ricercato|Taglia
+SCERIFFO|Stella|Far West|Città|Marshal
+GHIGLIOTTINA|Rivoluzione|Francia|Testa|Lama
+PATIBOLO|Corda|Esecuzione|Forca|Impiccato
+SEGRETA|Cella|Castello|Prigioniero|Buia
+CELATA|Casco|Cavaliere|Armatura|Visiera
+TORRIONE|Torre|Castello|Difesa|Alto
+MERLATURA|Mura|Castello|Merli|Difesa
+FOSSATO|Castello|Acqua|Ponte levatoio|Coccodrilli
+DUCA|Ducato|Nobile|Duchessa|Titolo
+CONTE|Contea|Nobile|Dracula|Montecristo
+MARCHESE|Marchesato|Nobile|Titolo|Marchesa
+BARONE|Nobile|Rosso|Titolo|Baronessa
+SERVO|Feudale|Signore|Terra|Servire
+PAGGIO|Re Magi|Lettere|Servitore|Giovane
+DONZELLA|Principessa|Torre|Giovane|Fanciulla
+CORTE|Re|Palazzo|Cortigiani|Cortile
+PALIO|Siena|Cavalli|Contrade|Piazza
+GIALLO|Colore|Sole|Limone|Banana
+MARRONE|Colore|Cioccolato|Terra|Castagna
+BEIGE|Colore|Sabbia|Chiaro|Neutro
+FUCSIA|Colore|Rosa|Intenso|Fiore
+LILLA|Colore|Lavanda|Viola chiaro|Fiore
+OCRA|Colore|Terra|Giallastro|Pigmento
+GRANATA|Colore|Rosso scuro|Vino|Pietra
+DORATO|Oro|Brillante|Colore|Medaglia
+ARGENTATO|Argento|Brillante|Colore|Metallico
+CELESTE|Azzurro|Cielo|Colore|Pastello
+CREMISI|Rosso|Intenso|Sangue|Colore
+SCARLATTO|Rosso|Vivo|Colore|Lettera
+INDACO|Blu|Tintura|Colore|Arcobaleno
+CREMA|Colore|Pastello|Idratante|Panna
+FUSTAGNO|Tessuto|Coste|Pantaloni|Autunno
+NYLON|Calze|Sintetico|Fibra|Tessuto
+POLIESTERE|Sintetico|Tessuto|Fibra|Plastica
+LYCRA|Elastica|Ciclista|Aderente|Tessuto
+RASO|Lucido|Tessuto|Seta|Morbido
+TULLE|Tutù|Velo|Tessuto|Trasparente
+FELTRO|Tessuto|Cappello|Bricolage|Pressato
+FLANELLA|Tessuto|Camicia|Morbida|Quadri
+TELONE|Tessuto|Camion|Impermeabile|Coprire
+PENDENTE|Orecchio|Gioiello|Ciondolo|Appeso
+TIARA|Corona|Principessa|Diamanti|Testa
+GIROCOLLO|Collo|Collana|Aderente|Gioiello
+MEDAGLIONE|Pendente|Grande|Gioiello|Collo
+CAMMEO|Rilievo|Profilo|Spilla|Antico
+RELIQUIARIO|Foto|Ciondolo|Ricordo|Aprire
+CAVIGLIERA|Caviglia|Gioiello|Braccialetto|Piede
+ALTARE|Chiesa|Tavola|Candele|Sacrificio
+PULPITO|Predica|Chiesa|Predicare|Elevato
+CAMPANARO|Campane|Torre|Chiesa|Suonare
+ROSARIO|Grani|Pregare|Collana|Ave Maria
+SALMO|Canto|Bibbia|Davide|Lode
+PREGHIERA|Orazione|Supplica|Ginocchio|Dio
+MESSA|Chiesa|Domenica|Prete|Mezzanotte
+PROCESSIONE|Settimana Santa|Fedeli|Corteo|Strada
+VIANDANTE|Cammino|Viaggio|Bastone|Strada
+PARADISO|Eden|Cielo|Adamo|Perfetto
+MIRACOLO|Prodigio|Inspiegabile|Santo|Sorpresa
+PROFETA|Profezia|Messaggero|Bibbia|Futuro
+APOSTOLO|Discepolo|Dodici|Pietro|Gesù
+VESCOVO|Mitra|Diocesi|Pastorale|Scacchi
+FRATE|Convento|Saio|Fra|Tonsura
+TALMUD|Ebraismo|Libro|Legge|Studio
+KARMA|Azioni|Conseguenze|Buddismo|Destino
+NIRVANA|Buddismo|Pace|Illuminazione|Band
+MEDITAZIONE|Calma|Mente|Respirare|Silenzio
+YOGA|Posizioni|Tappetino|India|Flessibilità
+ROVESCIO|Pioggia|Forte|Breve|Bagnarsi
+NUBIFRAGIO|Pioggia|Allagamento|Violento|Danni
+CALIGINE|Foschia|Grigio|Fumo|Oscurità
+CICLONE|Vento|Vortice|Tempesta|Occhio
+MONSONE|Piogge|India|Stagione|Vento
+RAFFICA|Vento|Colpo|Improvvisa|Mitra
+DISGELO|Primavera|Neve|Sciogliere|Fiumi
+BUSSOLOTTO|Dadi|Bicchiere|Agitare|Gioco
+CARTE DA GIOCO|Mazzo|Giocare|Semi|Scopa
+JOLLY|Carta|Matta|Pagliaccio|Batman
+ASSO|Carta|Uno|Migliore|Manica
+FANTE|Carta|Figura|Mazzo|Soldato
+PICCHE|Seme|Nero|Carta|Poker
+BLACKJACK|Carte|Ventuno|Casinò|Croupier
+SOLITARIO|Carte|Da solo|Computer|Pazienza
+TRUCCO|Magia|Inganno|Carte|Scherzo
+GETTONE|Gioco|Casinò|Pedina|Telefono
+CORDICELLA|Saltare|Ricreazione|Bambine|Gioco
+TRAMPOLI|Alti|Circo|Gambe|Equilibrio
+PASTELLI|Colori|Disegnare|Bambini|Cera
+CAVALLINO|Legno|Giocattolo|Dondolare|Bambino
+OMBRELLONE|Spiaggia|Ombra|Sole|Sabbia
+GIRELLO|Bebè|Ruote|Camminare|Anziani
+CARRELLO|Supermercato|Spesa|Ruote|Spingere
+CIUCCIO|Bebè|Succhiare|Tettarella|Pianto
+BIBERON|Latte|Bebè|Tettarella|Bottiglia
+BAVAGLINO|Bebè|Mangiare|Collo|Macchie
+SEGGIOLONE|Bebè|Sedia alta|Mangiare|Vassoio
+FIAMMIFERO|Scatola|Accendere|Fuoco|Strofinare
+LUMINO|Luce|Cimitero|Candela|Piccolo
+TIZZONE|Brace|Legno|Bruciato|Fuoco
+PASSEGGINO|Bebè|Passeggiare|Carrozzina|Ruote
+POMPEI|Vesuvio|Rovine|Scavi|Eruzione
+AMSTERDAM|Canali|Biciclette|Olanda|Anna Frank
+BRUXELLES|Belgio|Atomium|Unione Europea|Cavoletti
+STOCCOLMA|Svezia|Nobel|Capitale|Isole
+VARSAVIA|Polonia|Capitale|Chopin|Vistola
+BUDAPEST|Ungheria|Danubio|Capitale|Terme
+CHICAGO|Vento|Grattacieli|Lago|Jazz
+HOLLYWOOD|Cinema|Stelle|Scritta|Los Angeles
+MIAMI|Florida|Spiaggia|Cubani|Caldo
+SHANGHAI|Cina|Grattacieli|Porto|Metropoli
+DUBAI|Emirati|Grattacieli|Deserto|Lusso
+MARRAKECH|Marocco|Piazza|Suk|Incantatori
+CORDOVA|Moschea|Andalusia|Califfato|Spagna
+GALIZIA|Polpo|Pioggia|Santiago|Cornamuse
+CANARIE|Isole|Tenerife|Vulcani|Atlantico
+MAIORCA|Isola|Baleari|Palma|Ensaimada
+IBIZA|Isola|Festa|Discoteche|Baleari
+GALAPAGOS|Tartarughe|Darwin|Ecuador|Isole
+HAWAII|Isole|Surf|Collane di fiori|Vulcani
+ALASKA|Freddo|Orsi|Stati Uniti|Petrolio
+TEXAS|Cowboy|Petrolio|Grande|Stato
+CALIFORNIA|Stato|Hollywood|Spiagge|Corsa all'oro
+SIBERIA|Russia|Freddo|Tundra|Esilio
+TIBET|Lama|Monasteri|Himalaya|Lhasa
+GROENLANDIA|Isola|Ghiaccio|Danimarca|Inuit
+SICILIA|Isola|Mafia|Etna|Arancini
+CNOSSO|Palazzo|Minosse|Labirinto|Grecia
+SARDEGNA|Isola|Nuraghi|Mediterraneo|Cagliari
+CORSICA|Isola|Francia|Napoleone|Ajaccio

@@ -1,0 +1,500 @@
+LOCOMOTIVE|Train|Steam|Engine|Pulls
+ASPIRIN|Pill|Headache|Fever|Pharmacy
+OINTMENT|Cream|Rub on|Skin|Pharmacy
+BANDAID|Wound|Sticks|Small|Plaster
+GAUZE|Wound|Cotton|Bandage|White
+STETHOSCOPE|Doctor|Heart|Listen|Neck
+XRAY|Bones|Radiology|Plate|Hospital
+ULTRASOUND|Pregnancy|Baby|Scan|Gel
+FACEMASK|Mouth|Nose|Cover|Pandemic
+CHICKENPOX|Spots|Itch|Children|Virus
+MEASLES|Red spots|Vaccine|Virus|Fever
+FLU|Fever|Virus|Winter|Bed
+COUGH|Throat|Syrup|Cold|Hack
+MIGRAINE|Headache|Light|Severe|Nausea
+SUNSTROKE|Sun|Heat|Dizzy|Beach
+DIZZINESS|Boat|Spinning|Nausea|Vertigo
+FAINT|Collapse|Pass out|Pale|Dizzy
+CRAMP|Muscle|Pain|Leg|Swimming
+SPRAIN|Ankle|Twist|Swelling|Bandage
+FRACTURE|Bone|Break|Cast|X-ray
+OPERATION|Surgeon|Theatre|Anesthesia|Scalpel
+INPATIENT|Hospital|Ward|Admitted|Bed
+EMERGENCY|Hospital|Ambulance|Serious|Urgent
+PEDIATRICIAN|Children|Doctor|Vaccines|Clinic
+OPTICIAN|Eyes|Glasses|Sight|Letters
+CARDIOLOGIST|Heart|Doctor|ECG|Beats
+CONGRESS|Deputies|Laws|Chamber|Vote
+DEPUTY|Congress|Elected|Seat|Party
+SENATOR|Senate|Politician|Elected|Upper house
+MINISTER|Government|Portfolio|Cabinet|Ministry
+GOVERNOR|State|Province|Government|Elected
+CONSTITUTION|Charter|Laws|Rights|Nation
+REFERENDUM|Vote|Ballot|Yes or no|People
+VOTE|Ballot box|Elections|Paper|Choose
+BALLOTBOX|Votes|Box|Elections|Slot
+CAMPAIGN|Electoral|Advertising|Candidate|Rallies
+FACTION|Political|Members|Group|Split
+DEBATE|Discussion|Candidates|Arguments|Television
+STRIKE|Walkout|Workers|Protest|Union
+UNION|Workers|Strike|Rights|Trade
+INFLATION|Prices|Rise|Economy|Money
+SAVINGS|Keep|Money|Piggy bank|Future
+INVESTMENT|Money|Profit|Stocks|Risk
+MORTGAGE|House|Bank|Loan|Payments
+INTEREST|Bank|Percentage|Loan|Curiosity
+BANKER|Bank|Money|Suit|Loans
+PURSE|Coins|Bag|Zipper|Small
+PIGGYBANK|Pig|Coins|Save|Slot
+RECEIPT|Proof|Payment|Paper|Shop
+DISCOUNT|Markdown|Percentage|Price|Offer
+SPECIALOFFER|Deal|Price|Shop|Promotion
+AUCTION|Hammer|Bid|Highest bidder|Sold
+BARTER|Exchange|No money|Swap|Ancient
+GRATUITY|Waiter|Thanks|Coins|Service
+ALMS|Beggar|Charity|Coins|Ask
+SHINGUARD|Football|Leg|Protection|Socks
+KNEEPAD|Knee|Protection|Skating|Volleyball
+WRISTBAND|Wrist|Sweat|Tennis|Band
+BARBELL|Gym|Lift|Muscles|Plates
+DUMBBELL|Weight|Arm|Gym|Hand
+GYMMAT|Gymnastics|Floor|Soft|Exercise
+TRAMPOLINE|Jump|Bounce|Springs|Gymnast
+SHOTPUT|Throw|Athletics|Heavy ball|Distance
+POLEVAULT|Jump|Pole|Athletics|Height
+STOPWATCH|Time|Race|Seconds|Measure
+REDCARD|Referee|Sent off|Foul|Football
+CORNERKICK|Corner|Football|Flag|Set piece
+BICYCLEKICK|Overhead|Acrobatic|Football|Scissors
+YULETIDE|December|Tree|Presents|Santa
+EASTEREGG|Chocolate|Bunny|Hunt|Spring
+TRICKORTREAT|Costumes|Pumpkins|Candy|October
+PARTYHAT|Cone|Elastic|Birthday|Paper
+ANNIVERSARY|Special date|Years|Celebration|Couple
+MARRIAGE|Bride|Rings|Vows|Husband
+BAPTISM|Baby|Water|Godparents|Church
+WAKE|Deceased|Vigil|Coffin|Mourning
+PINATA|Stick|Candy|Smash|Party
+STREAMER|Paper|Carnival|Throw|Colours
+GLITTER|Sparkle|Party|Colours|Shiny bits
+GATEAU|Cake|Candles|Birthday|Cream
+PRESENT|Wrapped|Bow|Surprise|Birthday
+CAROL|Christmas|Song|Choir|Nativity
+BONUS|Christmas|Extra pay|Gift|December
+NEWYEARSEVE|Grapes|Midnight|Year end|Party
+FIRECRACKER|Explodes|Noise|Festivals|Fuse
+SPARKLER|Sparks|Light|Fireworks|Hand
+MOTHERINLAW|Spouse's mother|Family|Jokes|In-law
+BROTHERINLAW|Spouse's brother|Family|In-law|Dinner
+SONINLAW|Daughter's husband|Family|In-laws|Wedding
+SISTERINLAW|Spouse's sister|Family|In-law|Dinner
+GODFATHER|Baptism|Wedding|Protector|Mafia
+GODMOTHER|Baptism|Fairy|Cinderella|Wedding
+GRANDCHILD|Grandparents|Child's child|Family|Little
+SON|Parents|Family|Descendant|Boy
+WIDOW|Husband died|Black|Mourning|Alone
+ORPHAN|No parents|Orphanage|Oliver Twist|Child
+BOYFRIEND|Partner|Date|Love|Fiance
+WIFE|Woman|Marriage|Ring|Married
+TWINBROTHER|Sibling|Same birth|Double|Identical
+MONDAY|Week|First day|Work|Lazy
+WEDNESDAY|Midweek|Day|Third day|Ash
+THURSDAY|Day|Fourth|Week|Before Friday
+FRIDAY|Weekend|Day|Fifth|Party
+JUNE|Summer|Month|Sixth|Solstice
+JULY|Summer|Month|Caesar|Holidays
+AUGUST|Summer|Month|Heat|Eighth
+SEPTEMBER|Month|Autumn|School|Ninth
+OCTOBER|Month|Autumn|Halloween|Tenth
+NOVEMBER|Month|Autumn|Rains|Eleventh
+DECEMBER|Month|Christmas|Last|Cold
+DAWN|Very early|Night|Dark|Wake up
+NOON|Twelve|Lunch|High sun|Middle
+WITCHINGHOUR|Twelve|Ghosts|Dark|Chimes
+DAYBREAK|Sun|Morning|Rooster|First light
+DUSK|Twilight|Night|Darken|Sunset
+AFTERNOON|Nap|After lunch|Tea|Snack
+FORTNIGHT|Fifteen days|Pay|Half month|Period
+QUARTER|Three months|Term|Period|Grades
+SEMESTER|Six months|University|Period|Course
+RHOMBUS|Diamond|Four sides|Shape|Geometry
+TRAPEZE|Four sides|Circus|Geometry|Acrobat
+PENTAGON|Five sides|Washington|Shape|Polygon
+HEXAGON|Six sides|Honeycomb|Shape|Bee
+OCTAGON|Eight sides|Stop|Shape|Polygon
+ORB|Round|Ball|Globe|Glowing
+CUBE|Six faces|Dice|Rubik|Ice
+TUBE|Pipe|Hollow|Round|Toothpaste
+CONE|Ice cream|Traffic|Point|Orange
+POLYGON|Sides|Shape|Angles|Geometry
+HYPOTENUSE|Triangle|Pythagoras|Long side|Right
+VERTEX|Corner|Point|Angle|Sides
+PARALLELLINE|Never cross|Lines|Tracks|Equidistant
+MULTIPLY|Times|Tables|Product|Maths
+DIVISION|Share|Quotient|Remainder|Maths
+POWER|Exponent|Strength|Maths|Engine
+INFINITY|Endless|Lazy eight|Eternal|Unlimited
+ZERO|Nothing|Number|Null|Round
+MILLION|Six zeros|Lots of money|Number|Lottery
+DOZEN|Twelve|Eggs|Baker's|Roses
+PATELLA|Knee|Bone|Round|Leg
+PINKY|Finger|Little|Promise|Hand
+INDEXFINGER|Finger|Point|Pointer|Hand
+RINGFINGER|Finger|Ring|Fourth|Hand
+STERNUM|Bone|Chest|Ribs|Centre
+PELVIS|Hip|Bone|Dance|Elvis
+VERTEBRA|Spine|Bone|Back|Disc
+FOREARM|Arm|Elbow|Wrist|Between
+INSTEP|Foot|Top|Shoe|Kick
+LENS|Eye|Focus|Cataract|Glasses
+IRIS|Eye|Colour|Rainbow|Goddess
+CORNEA|Eye|Front|Transparent|Transplant
+COCHLEA|Ear|Spiral|Snail|Hearing
+LOBE|Ear|Earring|Soft|Brain
+ADENOIDS|Throat|Operation|Swollen|Nose
+OESOPHAGUS|Tube|Swallow|Stomach|Throat
+GALLBLADDER|Bile|Organ|Stones|Liver
+COLON|Intestine|Large|Punctuation|Bowel
+SPLEEN|Organ|Blood|Left|Abdomen
+BRONCHUS|Lung|Airway|Branch|Breathe
+ARTERY|Blood|Heart|Pulse|Vessel
+MENISCUS|Knee|Cartilage|Footballer|Tear
+MARROW|Bone|Spinal|Inside|Transplant
+HORMONE|Gland|Adolescence|Insulin|Chemical
+SWEAT|Heat|Drops|Exercise|Armpit
+SALIVA|Mouth|Spit|Drool|Gland
+SNOT|Nose|Tissue|Cold|Green
+STEWARDESS|Plane|Uniform|Passengers|Safety
+BARTENDER|Bar|Cocktails|Counter|Serve
+FISHSTALL|Fish|Market|Ice|Counter
+BEEKEEPER|Bees|Honey|Hive|Suit
+GAUCHO|Pampas|Horse|Mate|Poncho
+JOCKEY|Horse|Ride|Race|Saddle
+BULLFIGHTER|Bull|Cape|Arena|Suit of lights
+PUPPETEER|Dummy|Strings|Voice|Show
+NOVELIST|Novels|Write|Author|Books
+PLAYWRIGHT|Plays|Theatre|Write|Shakespeare
+FILMMAKER|Films|Director|Camera|Cinema
+SCREENWRITER|Script|Dialogue|Movie|Write
+EDITOR|Books|Correct|Publisher|Review
+ILLUSTRATOR|Drawings|Books|Stories|Pencils
+INVENTOR|Inventions|Edison|Patent|Workshop
+STATISTICIAN|Numbers|Data|Averages|Graphs
+PHYSICIST|Einstein|Laws|Particles|Science
+BIOLOGIST|Life|Living things|Laboratory|Science
+SEISMOLOGIST|Earthquakes|Richter|Waves|Science
+FORECASTER|Weather|Forecast|Map|Television
+ECONOMIST|Economy|Markets|Data|Inflation
+AMBASSADOR|Embassy|Country|Diplomat|Represent
+PRISONER|Jail|Cell|Sentence|Bars
+JAILER|Prison|Keys|Cells|Guard
+ARGENTINA|Tango|Buenos Aires|Barbecue|Messi
+BOLIVIA|La Paz|Uyuni|Titicaca|Altiplano
+PARAGUAY|Asuncion|Guarani|Landlocked|South America
+URUGUAY|Montevideo|Mate|River Plate|Charrua
+VENEZUELA|Caracas|Arepa|Angel Falls|Oil
+COLOMBIA|Bogota|Coffee|Cartagena|Cumbia
+HONDURAS|Tegucigalpa|Copan|Lempira|Central America
+GUATEMALA|Tikal|Maya|Quetzal|Antigua
+NICARAGUA|Managua|Volcanoes|Lakes|Nica
+PANAMA|Canal|Locks|Isthmus|Hat
+CUBA|Havana|Island|Cigar|Salsa
+HAITI|Port-au-Prince|Creole|Island|Voodoo
+JAMAICA|Reggae|Kingston|Bolt|Island
+CANADA|Maple|Ottawa|Moose|Hockey
+GERMANY|Berlin|Beer|Sausage|Wall
+FRANCE|Paris|Baguette|Eiffel Tower|Wine
+ITALY|Rome|Pasta|Boot|Pizza
+GREECE|Athens|Parthenon|Olympus|Islands
+TURKIYE|Istanbul|Kebab|Bosphorus|Ankara
+EGYPT|Pyramids|Pharaoh|Nile|Cairo
+MOROCCO|Rabat|Couscous|Marrakech|Souk
+NIGERIA|Lagos|Abuja|Nollywood|Africa
+KENYA|Nairobi|Safari|Runners|Savanna
+INDIA|Taj Mahal|Curry|Ganges|Bollywood
+JAPAN|Tokyo|Samurai|Sushi|Rising sun
+KOREA|Seoul|Kimchi|K-pop|Peninsula
+AUSTRALIA|Kangaroo|Sydney|Koala|Oceania
+NORWAY|Fjords|Oslo|Vikings|Northern lights
+SWEDEN|Stockholm|Nobel|Ikea|Scandinavia
+FINLAND|Helsinki|Sauna|Lakes|Lapland
+RUSSIA|Moscow|Kremlin|Matryoshka|Siberia
+POLAND|Warsaw|Chopin|Krakow|Pierogi
+IRELAND|Dublin|Shamrock|St Patrick|Green
+SCOTLAND|Kilt|Bagpipes|Whisky|Edinburgh
+NETHERLANDS|Tulips|Windmills|Amsterdam|Clogs
+SWITZERLAND|Chocolate|Watches|Alps|Neutral
+PORTUGAL|Lisbon|Fado|Cod|Porto
+BRAZIL|Samba|Rio|Carnival|Amazon
+MEXICO|Tacos|Mariachi|Aztecs|Tequila
+PERU|Machu Picchu|Ceviche|Lima|Incas
+CHILE|Santiago|Long and thin|Andes|Atacama
+MADRID|Capital|Prado|Spain|Puerta del Sol
+PARIS|Seine|Louvre|City of Light|Montmartre
+LONDON|Big Ben|Thames|Fog|Capital
+ROME|Colosseum|Vatican|Tiber|Eternal city
+LISBON|Tram|Fado|Tagus|Capital
+BERLIN|Wall|Gate|Brandenburg|Capital
+TOKYO|Shibuya|Capital|Metropolis|Japan
+BEIJING|Forbidden City|Capital|Peking duck|China
+MOSCOW|Red Square|Kremlin|Capital|Russia
+ATHENS|Acropolis|Parthenon|Capital|Greece
+STEPPE|Plain|Grass|Dry|Asia
+ESTUARY|River mouth|River|Sea|Tide
+SLOPE|Incline|Hill|Gradient|Side
+SUMMIT|Top|Peak|Mountain|Meeting
+ISLET|Small island|Rock|Sea|Tiny
+ATOLL|Coral|Island|Ring|Lagoon
+MERE|Water|Small lake|Ducks|Shore
+POPLAR|Tree|Tall|Riverbank|Leaves
+ELM|Tree|Dutch disease|Leaves|Wood
+CYPRESS|Tree|Cemetery|Column|Conifer
+EUCALYPTUS|Koala|Australia|Aroma|Tree
+CEIBA|Sacred tree|Maya|Kapok|Tropical
+JACARANDA|Lilac flowers|Tree|Purple|Spring
+LICHEN|Fungus|Alga|Rock|Symbiosis
+DAHLIA|Flower|Mexico|Petals|Garden
+VIOLET|Flower|Purple|Colour|Shy
+CALLALILY|White flower|Trumpet|Arum|Wedding
+BEGONIA|Flower|Pot|Leaves|Shade
+MARIGOLD|Flower|Orange|Day of the Dead|Calendula
+WISTERIA|Climber|Purple|Wall|Flowers
+LOTUS|Flower|Water|Buddha|India
+WATERLILY|Pond|Pad|Float|Frog
+CURRANT|Red berry|Small|Jam|Sour
+NARANJILLA|Lulo|Fruit|Colombia|Juice
+SOURSOP|Fruit|Spiky|White pulp|Juice
+CHERIMOYA|Fruit|Black seeds|Pulp|Sweet
+LYCHEE|Fruit|China|Red shell|White pulp
+DATEPALM|Palm|Sweet|Desert|Oasis
+GRAPEFRUIT|Citrus|Pink|Bitter|Breakfast
+QUINCE|Paste|Fruit|Cheese|Jelly
+LOQUAT|Fruit|Orange|Stone|Spring
+PERSIMMON|Kaki|Fruit|Orange|Autumn
+STARFRUIT|Star|Fruit|Yellow|Slices
+PITAYA|Dragon fruit|Pink|Cactus|Seeds
+TAMARIND|Pod|Sweet and sour|Drink|Pulp
+PAPRIKA|Red|Powder|Chorizo|Hungary
+TURMERIC|Yellow|Root|Curry|Spice
+ANISE|Liqueur|Star|Seed|Sweet
+CARDAMOM|Spice|Pod|Green|India
+SHALLOT|Vegetable|Small onion|French|Purple
+CHARD|Leaf|Vegetable|Stalk|Swiss
+YAM|Tuber|Root|Soup|Caribbean
+SWEETCORN|Maize|Ear|Kernels|Butter
+KIDNEYBEAN|Legume|Red|Chilli|Pod
+BROADBEAN|Legume|Pod|Green|Fava
+AMARANTH|Grain|Andes|Cereal|Healthy
+BARLEY|Cereal|Beer|Grain|Malt
+RYE|Cereal|Bread|Grain|Whisky
+MILLET|Cereal|Birds|Grain|Small
+GROUNDNUT|Monkey nut|Butter|Shell|Legume
+BRAZILNUT|Nut|Big shell|Amazon|Snack
+PINENUT|Pine|Seed|Pesto|Cone
+SESAME|Seed|Bun|Oil|Open
+FLAXSEED|Linseed|Seed|Fibre|Oil
+CHIA|Seed|Pudding|Water|Omega
+CHIHUAHUA|Dog|Tiny|Mexico|Yappy
+DALMATIAN|Dog|Spots|101|Firefighters
+POODLE|Dog|Curly|French|Grooming
+BULLDOG|Dog|Wrinkles|Flat face|British
+DOBERMAN|Dog|Guard|Black|Ears
+BEAGLE|Dog|Snoopy|Sniffer|Ears
+GREYHOUND|Dog|Fast|Racing|Slim
+BOXER|Dog|Snout|German|Playful
+DACHSHUND|Sausage dog|Long|Short legs|German
+HUSKY|Dog|Sled|Blue eyes|Snow
+LABRADOR|Dog|Guide|Golden|Swimmer
+MASTIFF|Dog|Huge|Guard|Livestock
+COLLIE|Dog|Lassie|Herding|Long hair
+TERRIER|Dog|Hunter|Small|Scottish
+SLUG|No shell|Slime|Lettuce|Slow
+TADPOLE|Frog|Tail|Pond|Larva
+AXOLOTL|Mexico|Pink|Regenerates|Salamander
+GECKO|Lizard|Walls|Sticky feet|Small
+BOA|Snake|Constrictor|Squeezes|Feather
+PYTHON|Snake|Huge|Suffocates|Coding
+CHOPSTICKS|Chinese food|Sushi|Pair|Wood
+MUG|Cup|Coffee|Handle|Breakfast
+GRINDER|Coffee|Pepper|Grind|Crank
+TONGS|Pincers|Blacksmith|Grab|Barbecue
+RASP|File|Wood|Scrape|Carpenter
+SICKLE|Reap|Curved|Wheat|Hammer
+BILLHOOK|Hooked blade|Hedge|Cut|Farm tool
+MACHETE|Jungle|Cut|Cane|Blade
+GASKET|Seal|Ring|Rubber|Leak
+PUTTY|Cracks|Wall|Fill|Paste
+GLOVES|Hands|Cold|Fingers|Pair
+BEANIE|Wool|Head|Cold|Bobble
+BOWTIE|Tie|Knot|Tuxedo|Dapper
+PONCHO|Andes|Wool|Head|Blanket
+CARDIGAN|Buttons|Wool|Warm|Knit
+BATHROBE|Towelling|Bath|Home|Belt
+STOCKINGS|Legs|Nylon|Tights|Sheer
+HEM|Bottom|Sew|Trousers|Edge
+LAPEL|Jacket|Pin|Collar|Fold
+FIST|Hand|Closed|Punch|Clenched
+NECK|Head|Giraffe|Body|Shirt
+SLEEVE|Arm|Shirt|Short|Roll up
+SLEEP|Bed|Dream|Pillow|Night
+DOODLE|Pencil|Paper|Scribble|Line
+PAINT|Brush|Wall|Colour|Canvas
+WASH|Water|Soap|Clothes|Clean
+IRONING|Clothes|Creases|Steam|Board
+SEW|Needle|Thread|Button|Stitch
+KNIT|Wool|Needles|Scarf|Purl
+EMBROIDER|Thread|Needle|Fabric|Decoration
+DIG|Shovel|Hole|Earth|Excavate
+SOW|Seeds|Soil|Field|Plant
+WATERING|Plants|Hose|Garden|Can
+REAP|Gather|Field|Crops|Sow
+FISHING|Rod|Hook|River|Catch
+HUNT|Prey|Rifle|Animals|Trap
+SLALOM|Snow|Gates|Slopes|Zigzag
+ROLLERBLADE|Wheels|Inline|Rink|Glide
+BOULDERING|Wall|Chalk|Rock|Ascend
+DIVE|Sea|Snorkel|Underwater|Tank
+SURF|Waves|Board|Beach|Sea
+SCRAMBLE|Tree|Monkey|Clamber|Up
+CRAWL|Baby|Knees|All fours|Floor
+MURMUR|Ear|Quietly|Secret|Voice
+GRIN|Lips|Happiness|Photo|Cheshire
+YAWN|Sleepy|Mouth|Boredom|Tired
+SNEEZE|Nose|Atishoo|Pepper|Flu
+SNORE|Sleep|Noise|Nose|Night
+HUM|Lips closed|Tune|Bee|Melody
+CUDDLE|Arms|Affection|Squeeze|Teddy
+SMOOCH|Lips|Love|Cheek|Peck
+GREET|Hello|Hand|Courtesy|Wave
+LIE|Deceive|Pinocchio|False|Nose
+PROMISE|Word|Swear|Keep|Commitment
+REPLY|Question|Respond|Response|Letter
+NEGOTIATE|Deal|Agreement|Haggle|Price
+LEND|Return|Book|Money|Loan
+STEAL|Thief|Theft|Loot|Crime
+HIDE|Conceal|Cover|Secret|Seek
+FIND|Discover|Search|Locate|Treasure
+WIN|Victory|Prize|Trophy|Winner
+LOSE|Defeat|Misplace|Loser|Match
+DRAWGAME|Tie|Level|Score|Stalemate
+COUNT|Numbers|One two|Add up|Dracula
+MEASURE|Ruler|Metre|Height|Length
+ADHERE|Stick|Adhesive|Join|Paste
+BREAK|Shatter|Pieces|Snap|Glass
+FIX|Repair|Tools|Mend|Broken
+BUILD|Construct|Bricks|Site|Raise
+DEMOLISH|Knock down|Wrecking ball|Wall|Fall
+DRAG|Pull|Floor|Haul|Load
+LIFT|Raise|Up|Weights|Elevate
+HIT|Strike|Fist|Hammer|Blow
+BITE|Teeth|Dog|Nibble|Jaw
+GULP|Throat|Swig|Pill|Down
+LICK|Tongue|Ice cream|Cat|Taste
+SIGH|Air|Love|Breath|Nostalgia
+TREMBLE|Cold|Fear|Earthquake|Shiver
+EARLYBIRD|Early|Alarm clock|Dawn|Worm
+NIGHTOWL|Late|Night|Party|Bags
+TRAVEL|Suitcase|Tourism|Plane|Destination
+EMIGRATE|Country|Emigrant|Leave|Border
+MOVEHOUSE|Boxes|New home|Removal|Van
+LEASE|Flat|Tenant|Contract|Landlord
+SPEND|Money|Buy|Splurge|Expense
+DONATE|Give|Blood|Charity|Organs
+INHERIT|Will|Inheritance|Grandpa|Legacy
+BIGHEARTED|Give|Openhanded|Share|Kindness
+STINGY|Miser|Tight|Cheap|Mean
+MODEST|Simple|Lowly|Not proud|Shy
+OBSTINATE|Headstrong|Mule|Pigheaded|Inflexible
+ABSENTMINDED|Distracted|Forgetful|Attention|Head in clouds
+PUNCTUAL|Time|Clock|On time|British
+FURIOUS|Rage|Angry|Wrath|Livid
+SERENE|Tranquil|Relaxed|Quiet|Peace
+ANXIOUS|Restless|Nails|Exam|Worried
+FRIGHTENED|Fear|Fright|Trembling|Panic
+TIRED|Exhausted|Fatigue|Sleepy|Worn out
+LISTLESS|Tedium|Yawn|Uninterested|Dull
+HUNGRY|Eat|Stomach|Appetite|Rumble
+THIRSTY|Water|Drink|Desert|Parched
+RICH|Money|Millionaire|Wealthy|Fortune
+POOR|No money|Humble|Poverty|Needy
+YOUNG|Youth|Boy|Teenager|Age
+ELDERLY|Old|Grandpa|Grey hair|Age
+ROUGH|Coarse|Wrinkles|Bark|Texture
+SMOOTH|Flat|Soft|Silky|Even
+SALTY|Salt|Sea|Crisps|Taste
+SPOTLESS|Tidy|Soap|Shiny|Immaculate
+DIRTY|Grime|Stains|Mud|Filthy
+NEW|Recent|Fresh|Novelty|Unused
+OLD|Ancient|Worn|Used|Age
+FULL|Complete|Packed|Tank|Stuffed
+EMPTY|Hollow|Nothing|Vacant|Bare
+SHINY|Light|Diamond|Gleaming|Shining
+TRANSPARENT|Glass|Water|See-through|Clear
+INVISIBLE|Ghost|Cloak|Unseen|Man
+ROUND|Circle|Ball|Sphere|Wheel
+POINTED|Sharp|Tip|Needle|Pencil
+HUGE|Giant|Immense|Colossal|Big
+TINY|Minuscule|Small|Ant|Mini
+FAMOUS|Celebrity|Fame|Star|Known
+ANCIENT|Old|Historic|Ruins|Classic
+MODERN|Current|New|Technology|Avant-garde
+WILD|Jungle|Untamed|Fierce|Beast
+DOMESTIC|Homely|Pet|Home|Tame
+POISONOUS|Venom|Snake|Mushroom|Toxic
+SACRED|Holy|Temple|Divine|Religion
+FORBIDDEN|Banned|Prohibition|No entry|Illegal
+FREE|No charge|Gratis|Gift|Liberty
+EXPENSIVE|Price|Luxury|Costly|Money
+CHEAP|Economical|Offer|Sale|Price
+PERFECT|Flawless|Faultless|Ideal|Ten
+BETRAYAL|Judas|Backstab|Traitor|Disloyalty
+GUILT|Guilty|Fault|Remorse|Blame
+FAITH|Believe|Religion|Trust|Church
+RAGE|Ire|Anger|Fury|Temper
+HURRY|Fast|Urgency|Run|Rush
+RISK|Danger|Gamble|Insurance|Chance
+DANGER|Risk|Alert|Skull|Careful
+SUCCESS|Triumph|Achievement|Fame|Goal
+FLOP|Defeat|Fiasco|Error|Bomb
+FAME|Famous|Glory|Celebrity|Prestige
+AUTHORITY|Force|Command|King|Power
+JUSTICE|Scales|Judge|Law|Court
+FREEDOM|Statue|Free|Chains|Right
+WAR|Soldiers|Battle|Conflict|Peace
+TARGET|Objective|Finish|Bullseye|Aim
+TRACE|Footprint|Clue|Sign|Track
+HANDBALL|Goal|Ball|Hand|Seven players
+POLO|Horse|Mallet|Shirt|North
+PETANQUE|Balls|Metal|France|Gravel
+CROQUET|Mallet|Hoops|Lawn|Balls
+FRISBEE|Disc|Throw|Beach|Dog
+TEETERTOTTER|Park|Up and down|Children|Plank
+BASSDRUM|Drum|Big|Kick|Band
+CYMBALS|Drum kit|Metal|Crash|Clash
+PANPIPES|Flute|Andes|Reeds|Wind
+TIMPANI|Drum|Orchestra|Copper|Kettle
+SCOOTER|Wheels|Handlebar|Electric|Kick
+LONGBOARD|Skate|Board|Wheels|Cruise
+SYNTHESIZER|Keyboard|Electronic|Sounds|Music
+SPAIN|Madrid|Paella|Flamenco|Bulls
+ENGLAND|London|Tea|Queen|Football
+BELGIUM|Brussels|Chocolate|Waffles|Beer
+AUSTRIA|Vienna|Mozart|Waltz|Alps
+DENMARK|Copenhagen|Lego|Little Mermaid|Vikings
+ICELAND|Reykjavik|Volcanoes|Geysers|Ice
+VIETNAM|Hanoi|Rice|Pho|Asia
+THAILAND|Bangkok|Temples|Elephants|Pad thai
+SOUTHAFRICA|Mandela|Cape Town|Safari|Rugby
+BOGOTA|Capital|Colombia|Monserrate|Andes
+VENICE|Gondolas|Canals|Carnival|Italy
+HAVANA|Cuba|Malecon|Capital|Cigars
+CUSCO|Incas|Peru|Andes|Machu Picchu
+PATAGONIA|South|Glaciers|Wind|Penguins
+ANDES|Mountain range|Condor|Aconcagua|Llamas
+ALPS|Mountain range|Switzerland|Mont Blanc|Skiing
+SAHARA|Desert|Sand|Dunes|Camels
+HIMALAYAS|Everest|Mountain range|Tibet|Sherpas
+ANTARCTICA|South Pole|Penguins|Ice|Continent
+CARIBBEAN|Sea|Islands|Pirates|Beaches
+NILE|River|Egypt|Pharaohs|Crocodiles
+AMAZON|River|Rainforest|Piranhas|Brazil
