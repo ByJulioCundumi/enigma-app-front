@@ -1,25 +1,53 @@
-import { MAX_ENERGY } from "../data/energy.ts";
+import { LEGACY_VIP_GIFT, MAX_ENERGY } from "../data/energy.ts";
 import { isLanguage } from "../data/languages.ts";
 
-export const SAVE_VERSION = 1;
+/** 1: formato de la versión 1.1. 2: orden propio de niveles, VIP sin energía ilimitada y compras de energía. */
+export const SAVE_VERSION = 2;
 
 const whole = (value: unknown, fallback: number) =>
   typeof value === "number" && Number.isFinite(value) ? Math.max(0, Math.floor(value)) : fallback;
 
 /**
- * Pasa la partida guardada por la versión 1.0 al formato nuevo sin perder nivel,
+ * Pasa la partida guardada por la versión 1.0 al formato 1 sin perder nivel,
  * energía, idioma ni compra VIP, y descarta lo que ya no se usa.
  */
-export const migrateSavedGame = (saved: any) => {
-  if (!saved || saved._persist?.version === SAVE_VERSION) return saved;
+const fromFirstVersion = (saved: any) => ({
+  energy: { energy: whole(saved.energy?.energy, MAX_ENERGY), cooldownEndsAt: null },
+  ...(isLanguage(saved.language?.language) && { language: { language: saved.language.language } }),
+  music: { enabled: saved.music?.enabled !== false },
+  progress: { level: whole(saved.topics?.progress?.random?.currentLevel, 0) },
+  // Quien ya jugaba no necesita el tutorial.
+  tutorial: { seen: whole(saved.topics?.progress?.random?.currentLevel, 0) > 0 },
+  vip: { isVip: saved.vip?.isVip === true },
+  _persist: saved._persist,
+});
+
+/**
+ * Formato 1 → 2.
+ * - Los niveles ya jugados en orden fijo cuentan como base: de ahí en adelante el orden es propio del jugador,
+ *   así nunca le sale uno que ya resolvió.
+ * - El VIP ya no da energía ilimitada: recarga en 10 segundos y, como compensación, recibe un regalo único.
+ */
+const toSecondVersion = (saved: any, seed: number) => {
+  const level = whole(saved.progress?.level, 0);
+  const isVip = saved.vip?.isVip === true;
+  const energy = whole(saved.energy?.energy, MAX_ENERGY);
   return {
-    energy: { energy: whole(saved.energy?.energy, MAX_ENERGY), cooldownEndsAt: null },
-    ...(isLanguage(saved.language?.language) && { language: { language: saved.language.language } }),
-    music: { enabled: saved.music?.enabled !== false },
-    progress: { level: whole(saved.topics?.progress?.random?.currentLevel, 0) },
-    // Quien ya jugaba no necesita el tutorial.
-    tutorial: { seen: whole(saved.topics?.progress?.random?.currentLevel, 0) > 0 },
-    vip: { isVip: saved.vip?.isVip === true },
-    _persist: saved._persist,
+    ...saved,
+    progress: { level, seed, base: level },
+    energy: {
+      energy: energy + (isVip ? LEGACY_VIP_GIFT : 0),
+      cooldownEndsAt: isVip ? null : (saved.energy?.cooldownEndsAt ?? null),
+      fastRefill: isVip,
+      credited: [],
+    },
   };
+};
+
+export const migrateSavedGame = (saved: any, seed = Math.floor(Math.random() * 2 ** 31)) => {
+  if (!saved) return saved;
+  const version = saved._persist?.version;
+  if (version === SAVE_VERSION) return saved;
+  const first = typeof version === "number" && version >= 1 ? saved : fromFirstVersion(saved);
+  return toSecondVersion(first, seed);
 };

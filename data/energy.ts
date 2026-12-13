@@ -3,17 +3,43 @@ export const MAX_ENERGY = 10;
 export const ENERGY_COST = 2;
 /** Lo que cuesta la primera pista o el primer tiempo extra de cada nivel. */
 export const HELP_COST = 5;
-/** Precio de una ayuda según cuántas veces se usó ya en el nivel: se duplica con cada uso (5, 10, 20…). */
-export const helpPrice = (uses: number) => HELP_COST * 2 ** uses;
+/** Tope del precio de una ayuda: por mucho que se use, nunca cuesta más que esto. */
+export const MAX_HELP_COST = 150;
+/** Precio de una ayuda según cuántas veces se usó ya en el nivel: se duplica con cada uso hasta el tope (5, 10, 20, 40, 80, 150…). */
+export const helpPrice = (uses: number) => Math.min(MAX_HELP_COST, HELP_COST * 2 ** Math.min(uses, 30));
 /** Espera al quedarse sin energía. */
 export const COOLDOWN_MS = 10 * 60 * 1000;
+/** Espera con VIP (Sin anuncios): 10 segundos, casi nada, pero sin volver la energía infinita (así los paquetes siguen teniendo sentido). */
+export const VIP_COOLDOWN_MS = 10 * 1000;
+/** Energía por cada nivel acertado; con VIP (Sin anuncios), cinco veces más. */
+export const LEVEL_REWARD = 1;
+export const VIP_LEVEL_MULTIPLIER = 5;
+export const levelReward = (isVip: boolean) => LEVEL_REWARD * (isVip ? VIP_LEVEL_MULTIPLIER : 1);
 /** Energía por ver un anuncio (opcional). */
 export const AD_REWARD = 10;
+/** Regalo único para quien compró el VIP cuando incluía energía ilimitada. */
+export const LEGACY_VIP_GIFT = 500;
+/** Cuántas compras acreditadas se recuerdan para no sumar dos veces la misma. */
+const CREDITED_LIMIT = 100;
+
+/** Paquetes de energía: compras consumibles de Google Play, que se pueden repetir. */
+export const ENERGY_PACKS = [
+  { id: "enigma_energy_150", energy: 150, price: "US$0.99" },
+  { id: "enigma_energy_500", energy: 500, price: "US$2.99", tag: "popular" },
+  { id: "enigma_energy_1200", energy: 1200, price: "US$5.99" },
+  { id: "enigma_energy_3000", energy: 3000, price: "US$11.99", tag: "bestValue" },
+] as const;
+export type EnergyPack = (typeof ENERGY_PACKS)[number];
+export const findPack = (id: string) => ENERGY_PACKS.find((p) => p.id === id);
 
 export interface EnergyState {
   energy: number;
   /** Momento (ms) en que vuelve la energía, o null si no hay espera. */
   cooldownEndsAt: number | null;
+  /** Con VIP la espera dura 10 segundos. */
+  fastRefill?: boolean;
+  /** Compras de energía ya sumadas (id de la compra de Google Play). */
+  credited?: string[];
 }
 
 /**
@@ -22,11 +48,22 @@ export interface EnergyState {
  */
 export const settleEnergy = (state: EnergyState, now: number): EnergyState => {
   const energy = Number.isFinite(state.energy) ? Math.max(0, state.energy) : MAX_ENERGY;
-  if (energy >= ENERGY_COST) return { energy, cooldownEndsAt: null };
+  const wait = state.fastRefill ? VIP_COOLDOWN_MS : COOLDOWN_MS;
+  if (energy >= ENERGY_COST) return { ...state, energy, cooldownEndsAt: null };
 
   const endsAt = state.cooldownEndsAt;
-  if (endsAt == null) return { energy, cooldownEndsAt: now + COOLDOWN_MS };
-  if (now >= endsAt) return { energy: MAX_ENERGY, cooldownEndsAt: null };
-  // Si atrasan el reloj del teléfono, la espera nunca pasa de 10 minutos.
-  return { energy, cooldownEndsAt: Math.min(endsAt, now + COOLDOWN_MS) };
+  if (endsAt == null) return { ...state, energy, cooldownEndsAt: now + wait };
+  if (now >= endsAt) return { ...state, energy: MAX_ENERGY, cooldownEndsAt: null };
+  // Si atrasan el reloj del teléfono (o se activa el VIP), la espera nunca pasa del plazo.
+  return { ...state, energy, cooldownEndsAt: Math.min(endsAt, now + wait) };
+};
+
+/** Suma una compra de energía una sola vez, aunque Google Play la entregue de nuevo. */
+export const creditPurchase = (state: EnergyState, purchaseId: string, amount: number, now: number): EnergyState => {
+  const credited = state.credited ?? [];
+  if (credited.includes(purchaseId)) return state;
+  return settleEnergy(
+    { ...state, energy: state.energy + amount, credited: [...credited, purchaseId].slice(-CREDITED_LIMIT) },
+    now
+  );
 };

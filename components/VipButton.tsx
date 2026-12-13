@@ -4,7 +4,7 @@ import { Pressable, StyleSheet } from "react-native";
 import { useText } from "@/i18n/useText";
 import { playEffect } from "@/services/sound";
 import { openModal } from "@/store/slices";
-import { useAppDispatch, useAppSelector } from "@/store/store";
+import { useAppDispatch } from "@/store/store";
 import Icon from "./Icon";
 import Txt from "./Txt";
 import { colors } from "./theme";
@@ -13,7 +13,6 @@ import { colors } from "./theme";
 export default function VipButton() {
   const t = useText();
   const dispatch = useAppDispatch();
-  const isVip = useAppSelector((s) => s.vip.isVip);
 
   return (
     <Pressable
@@ -28,7 +27,7 @@ export default function VipButton() {
     >
       <LinearGradient colors={["#7fb0ff", "#3f86ff"]} style={styles.face}>
         <Icon name="crown" size={18} color="#fff" />
-        <Txt style={styles.text}>{isVip ? "VIP" : "Plus"}</Txt>
+        <Txt style={styles.text}>Plus</Txt>
       </LinearGradient>
     </Pressable>
   );

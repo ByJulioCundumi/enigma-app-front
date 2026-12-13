@@ -8,18 +8,23 @@ import { useText } from "@/i18n/useText";
 import Button, { TextButton } from "./Button";
 import Confetti from "./Confetti";
 import EnergyStat from "./EnergyStat";
+import Icon from "./Icon";
 import { Backdrop } from "./Page";
 import Star from "./Star";
 import StatBar from "./StatBar";
 import Tile, { type TileLook } from "./Tile";
 import Txt from "./Txt";
 import VipButton from "./VipButton";
-import { colors, formatTime, gradients, shadow } from "./theme";
+import { colors, formatLevel, formatTime, gradients, shadow } from "./theme";
 
 type WinProps = {
   number: number;
   word: string;
   stars: number;
+  /** Energía ganada con el nivel. */
+  reward: number;
+  /** VIP: el premio va multiplicado por cinco. */
+  boosted: boolean;
   seconds: number;
   hints: number;
   /** Es el último nivel del juego. */
@@ -30,7 +35,7 @@ type WinProps = {
 };
 
 /** Nivel superado: estrellas, la palabra descubierta, el tiempo y las pistas usadas. */
-export function WinScreen({ number, word, stars, seconds, hints, last, busy, onNext, onHome }: WinProps) {
+export function WinScreen({ number, word, stars, seconds, hints, reward, boosted, last, busy, onNext, onHome }: WinProps) {
   const t = useText();
   const { width } = useWindowDimensions();
   return (
@@ -45,8 +50,23 @@ export function WinScreen({ number, word, stars, seconds, hints, last, busy, onN
       </View>
       <View style={styles.heading}>
         <Txt style={styles.title}>{t(last ? "congrats" : "levelDone")}</Txt>
-        <Txt style={styles.subtitle}>{t("level", { n: number })}</Txt>
+        <Txt style={styles.subtitle}>{t("level", { n: formatLevel(number) })}</Txt>
       </View>
+      <Animated.View
+        entering={ZoomIn.delay(420).springify()}
+        style={styles.reward}
+        accessible
+        accessibilityLabel={`${t("energy")} +${reward}`}
+      >
+        <Icon name="bolt" size={18} color={colors.gold} />
+        <Txt style={styles.rewardText}>{`+${reward}`}</Txt>
+        {boosted && (
+          <View style={styles.boost}>
+            <Icon name="crown" size={12} color={colors.navy} />
+            <Txt style={styles.boostText}>x5</Txt>
+          </View>
+        )}
+      </Animated.View>
       <Animated.View entering={ZoomIn.delay(200).duration(280)}>
         <WordTiles word={word} look="green" />
       </Animated.View>
@@ -95,7 +115,7 @@ export function LoseScreen({ number, length, cost, onRetry, onHome }: LoseProps)
       </Animated.View>
       <View style={styles.heading}>
         <Txt style={styles.title}>{t("timeUp")}</Txt>
-        <Txt style={styles.subtitle}>{t("level", { n: number })}</Txt>
+        <Txt style={styles.subtitle}>{t("level", { n: formatLevel(number) })}</Txt>
       </View>
       <Animated.View entering={FadeInDown.delay(150)} style={styles.reveal}>
         <WordTiles word={"?".repeat(length)} look="blank" hidden />
@@ -156,6 +176,16 @@ const styles = StyleSheet.create({
   heading: { alignItems: "center", gap: 2 },
   title: { color: colors.text, fontSize: 29, fontWeight: "900", textAlign: "center" },
   subtitle: { color: colors.muted, fontSize: 17, fontWeight: "800" },
+  reward: {
+    alignSelf: "center", flexDirection: "row", alignItems: "center", gap: 6, paddingHorizontal: 14, paddingVertical: 6,
+    borderRadius: 999, backgroundColor: colors.well, borderWidth: 1.5, borderColor: "#ffc92873",
+  },
+  rewardText: { color: colors.gold, fontSize: 20, fontWeight: "900" },
+  boost: {
+    flexDirection: "row", alignItems: "center", gap: 3, paddingHorizontal: 7, paddingVertical: 2, borderRadius: 9,
+    backgroundColor: colors.gold,
+  },
+  boostText: { color: colors.navy, fontSize: 12, fontWeight: "900" },
   mark: { color: "#fff", fontSize: 58, lineHeight: 66, fontWeight: "900" },
   word: { flexDirection: "row", flexWrap: "wrap", justifyContent: "center", gap: 6 },
   reveal: { alignItems: "center", gap: 12, padding: 16, borderRadius: 24, backgroundColor: colors.well, ...shadow },

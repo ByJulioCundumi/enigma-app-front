@@ -82,11 +82,63 @@ export interface Level {
   clues: readonly string[];
 }
 
-/** Nivel por posición; fuera de rango devuelve el primero o el último. */
-export const getLevel = (language: LanguageCode, index: number): Level => {
+/* ---------- Orden de los niveles ---------- */
+
+/**
+ * Orden propio de cada jugador: el contador avanza 1, 2, 3… pero la palabra de cada posición sale de una
+ * mezcla según su semilla. Se mezcla por bloques de 500 niveles, en orden: al añadir niveles al final
+ * (en grupos de 500) nadie ve cambiar el orden de los que ya tiene por delante.
+ */
+export interface LevelOrder {
+  /** Semilla del jugador; se guarda con su progreso y viaja con él a la nube. */
+  seed: number;
+  /** Posiciones por debajo de esta se jugaron en orden fijo (antes de que existiera la mezcla). */
+  base: number;
+}
+export const ORDER_BLOCK = 500;
+
+export const randomSeed = () => Math.floor(Math.random() * 2 ** 31);
+
+/** Generador pseudoaleatorio con semilla (mulberry32): da siempre la misma secuencia. */
+const seeded = (seed: number) => {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+};
+
+const blockCache = new Map<string, number[]>();
+const blockOrder = (seed: number, start: number, size: number) => {
+  const key = `${seed}:${start}:${size}`;
+  let order = blockCache.get(key);
+  if (!order) {
+    order = shuffle(Array.from({ length: size }, (_, i) => i), seeded(seed ^ Math.imul(start + 1, 0x9e3779b1)));
+    blockCache.set(key, order);
+  }
+  return order;
+};
+
+/** Qué nivel (por su posición en el archivo) toca en la posición `position` del jugador. */
+export const levelIdAt = (position: number, total: number, order?: LevelOrder) => {
+  if (!order || position < order.base || position >= total) return position;
+  const offset = position - order.base;
+  const start = order.base + Math.floor(offset / ORDER_BLOCK) * ORDER_BLOCK;
+  const size = Math.min(ORDER_BLOCK, total - start);
+  return start + blockOrder(order.seed, start, size)[offset % ORDER_BLOCK];
+};
+
+/**
+ * Nivel por posición del jugador; fuera de rango devuelve el primero o el último.
+ * El número es la posición (siempre seguido); la palabra sale de su orden propio.
+ */
+export const getLevel = (language: LanguageCode, index: number, order?: LevelOrder): Level => {
   const levels = getLevels(language);
   const safe = Number.isFinite(index) ? Math.min(levels.length - 1, Math.max(0, Math.floor(index))) : 0;
-  const data = levels[safe];
+  const data = levels[levelIdAt(safe, levels.length, order)];
   const word = data.word.replace(/\s/g, "").toLocaleUpperCase();
   return { index: safe, number: safe + 1, word, letters: Array.from(word), clues: data.words };
 };

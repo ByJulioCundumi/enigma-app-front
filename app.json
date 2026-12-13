@@ -35,6 +35,12 @@
       "./plugins/withGameCategory",
       "./plugins/withEdgeToEdgeFix",
       "./plugins/withR8Rules",
+      [
+        "./plugins/withPlayGames",
+        {
+          "projectId": ""
+        }
+      ],
       "expo-router",
       "expo-iap",
       "expo-asset",
@@ -62,7 +68,8 @@
         {
           "androidAppId": "ca-app-pub-4432010611800941~4288560604"
         }
-      ]
+      ],
+      "expo-sharing"
     ],
     "experiments": {
       "typedRoutes": true,

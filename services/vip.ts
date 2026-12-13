@@ -1,14 +1,18 @@
 import type { Purchase } from "expo-iap";
 
+import { ENERGY_PACKS, findPack } from "@/data/energy";
+import type { TextKey } from "@/i18n/texts";
+import { creditPack, setPackPrices, setStoreBusy, setStoreMessage, setVipPrice, unlockVip } from "@/store/slices";
+import type { AppThunk } from "@/store/store";
+import { saveToCloud } from "./cloud";
 import { loadIapSdk } from "./iapNative";
 import { isTestMode } from "./runtime";
-import { setStoreBusy, setStoreMessage, setVipPrice, unlockVip } from "@/store/slices";
-import type { AppThunk } from "@/store/store";
-import type { TextKey } from "@/i18n/texts";
 
+/** VIP: sin anuncios y recarga en 10 segundos, para siempre. Compra única. */
 const PRODUCT_ID = "enigma_vip_unlock";
 /** Precio de referencia. El que se cobra es el de Play Console y sustituye a este. */
 export const DEFAULT_PRICE = "US$4.99";
+const SKUS = [PRODUCT_ID, ...ENERGY_PACKS.map((p) => p.id)];
 
 type IapSdk = NonNullable<ReturnType<typeof loadIapSdk>>;
 let sdk: IapSdk | null = null;
@@ -16,20 +20,36 @@ let connecting: Promise<boolean> | null = null;
 
 const message = (key: TextKey, ok = false) => setStoreMessage({ key, ok });
 
-/** Entrega el VIP y confirma la compra; sin confirmar, Google la devuelve a los 3 días. */
+/**
+ * Entrega lo comprado y confirma la compra (sin confirmar, Google la devuelve a los 3 días).
+ * La energía se suma antes de consumir la compra y cada compra se suma una sola vez: si la app se cierra
+ * entre medias, al volver a abrirla Google la entrega otra vez y solo se termina de consumir.
+ */
 const deliver =
   (purchase: Purchase): AppThunk<Promise<boolean>> =>
   async (dispatch) => {
-    if (purchase.productId !== PRODUCT_ID || purchase.purchaseState !== "purchased") return false;
-    dispatch(unlockVip());
-    await sdk?.finishTransaction({ purchase, isConsumable: false }).catch((e) => console.warn("finishTransaction", e));
+    if (purchase.purchaseState !== "purchased") return false;
+    if (purchase.productId === PRODUCT_ID) {
+      dispatch(unlockVip());
+      await sdk?.finishTransaction({ purchase, isConsumable: false }).catch((e) => console.warn("finishTransaction", e));
+      dispatch(saveToCloud());
+      return true;
+    }
+    const pack = findPack(purchase.productId);
+    if (!pack) return false;
+    dispatch(creditPack(purchase.id, pack.energy * Math.max(1, purchase.quantity || 1)));
+    // Se guarda en la nube enseguida: la energía comprada no se pierde aunque desinstale la app.
+    dispatch(saveToCloud());
+    await sdk?.finishTransaction({ purchase, isConsumable: true }).catch((e) => console.warn("finishTransaction", e));
     return true;
   };
 
+/** Entrega todo lo pendiente: el VIP comprado y los paquetes que no llegaron a consumirse. */
 const findOwned = (): AppThunk<Promise<boolean>> => async (dispatch) => {
   const purchases = (await sdk?.getAvailablePurchases()) ?? [];
-  for (const purchase of purchases) if (await dispatch(deliver(purchase))) return true;
-  return false;
+  let vip = false;
+  for (const purchase of purchases) if ((await dispatch(deliver(purchase))) && purchase.productId === PRODUCT_ID) vip = true;
+  return vip;
 };
 
 const connect = (): AppThunk<Promise<boolean>> => (dispatch) => {
@@ -50,9 +70,11 @@ const connect = (): AppThunk<Promise<boolean>> => (dispatch) => {
         });
       }
       await sdk.initConnection();
-      const products = await sdk.fetchProducts({ skus: [PRODUCT_ID], type: "in-app" });
-      const price = products?.find((p) => p.id === PRODUCT_ID)?.displayPrice;
-      if (price) dispatch(setVipPrice(price));
+      const products = (await sdk.fetchProducts({ skus: SKUS, type: "in-app" })) ?? [];
+      const prices: Record<string, string> = {};
+      for (const product of products) if (product.displayPrice) prices[product.id] = product.displayPrice;
+      if (prices[PRODUCT_ID]) dispatch(setVipPrice(prices[PRODUCT_ID]));
+      dispatch(setPackPrices(prices));
       return true;
     } catch (error) {
       console.warn("Google Play Billing no disponible:", error);
@@ -63,29 +85,32 @@ const connect = (): AppThunk<Promise<boolean>> => (dispatch) => {
   return connecting;
 };
 
-/** Al abrir la app: conecta con la tienda y recupera una compra anterior sin avisos. */
+/** Al abrir la app: conecta con la tienda y entrega en silencio lo pendiente (VIP y energía). */
 export const startStore = (): AppThunk<Promise<void>> => async (dispatch) => {
   if (await dispatch(connect())) await dispatch(findOwned()).catch(() => false);
 };
 
-export const buyVip = (): AppThunk<Promise<void>> => async (dispatch) => {
-  dispatch(setStoreMessage(null));
-  dispatch(setStoreBusy(true));
-  if (!(await dispatch(connect())) || !sdk) {
-    dispatch(message(isTestMode ? "testModeStore" : "storeUnavailable"));
-    return;
-  }
-  try {
-    await sdk.requestPurchase({
-      type: "in-app",
-      request: { apple: { sku: PRODUCT_ID }, google: { skus: [PRODUCT_ID] } },
-    });
-  } catch (error: any) {
-    dispatch(sdk.isUserCancelledError(error) ? setStoreMessage(null) : message("purchaseError"));
-  } finally {
-    dispatch(setStoreBusy(false));
-  }
-};
+const buy =
+  (sku: string): AppThunk<Promise<void>> =>
+  async (dispatch) => {
+    dispatch(setStoreMessage(null));
+    dispatch(setStoreBusy(true));
+    if (!(await dispatch(connect())) || !sdk) {
+      dispatch(message(isTestMode ? "testModeStore" : "storeUnavailable"));
+      return;
+    }
+    try {
+      await sdk.requestPurchase({ type: "in-app", request: { apple: { sku }, google: { skus: [sku] } } });
+    } catch (error: any) {
+      dispatch(sdk.isUserCancelledError(error) ? setStoreMessage(null) : message("purchaseError"));
+    } finally {
+      dispatch(setStoreBusy(false));
+    }
+  };
+
+export const buyVip = () => buy(PRODUCT_ID);
+/** Compra un paquete de energía; se suma al confirmarse el pago. */
+export const buyPack = (id: string) => buy(id);
 
 export const restoreVip = (): AppThunk<Promise<void>> => async (dispatch) => {
   dispatch(setStoreMessage(null));

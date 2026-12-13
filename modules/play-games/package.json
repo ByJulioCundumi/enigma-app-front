@@ -1,0 +1,7 @@
+{
+  "name": "play-games",
+  "version": "1.0.0",
+  "description": "Partidas guardadas de Google Play Juegos para Enigma",
+  "main": "index.ts",
+  "private": true
+}

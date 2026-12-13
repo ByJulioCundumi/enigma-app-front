@@ -48,5 +48,18 @@ export const CLUE_LOOKS = [CLUE, CLUE, CLUE, CLUE] as const;
 export const formatTime = (seconds: number) =>
   `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
 
+/** Número de nivel con coma de miles: 1,499 · 10,000. */
+export const formatLevel = (n: number) => String(Math.floor(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+
+/** Costo en energía abreviado para que quepa en el botón: 640, 1.3K, 10K, 164K… */
+export const formatCost = (n: number) =>
+  n < 1000
+    ? String(n)
+    : n < 10_000
+      ? `${Math.round(n / 100) / 10}K`
+      : n < 1_000_000
+        ? `${Math.round(n / 1000)}K`
+        : `${Math.round(n / 100_000) / 10}M`;
+
 export const formatNumber = (n: number) =>
   n < 10_000 ? String(n) : n < 1_000_000 ? `${Math.floor(n / 100) / 10}K` : `${Math.floor(n / 100_000) / 10}M`;

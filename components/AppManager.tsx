@@ -2,6 +2,7 @@ import { useEffect } from "react";
 
 import { useAppActive } from "@/hooks/useAppActive";
 import { startAds } from "@/services/ads";
+import { markCloudDirty, saveToCloud, startCloud } from "@/services/cloud";
 import { setMusicEnabled, startSound } from "@/services/sound";
 import { startStore } from "@/services/vip";
 import { refreshEnergy, setPrivacyOptions } from "@/store/slices";
@@ -14,6 +15,11 @@ export default function AppManager() {
   const isVip = useAppSelector((s) => s.vip.isVip);
   const musicEnabled = useAppSelector((s) => s.music.enabled);
   const cooldownEndsAt = useAppSelector((s) => s.energy.cooldownEndsAt);
+  // Lo que se guarda en la nube: si cambia, se sube unos segundos después.
+  const level = useAppSelector((s) => s.progress.level);
+  const energy = useAppSelector((s) => s.energy.energy);
+  const credited = useAppSelector((s) => s.energy.credited);
+  const seen = useAppSelector((s) => s.tutorial.seen);
 
   useEffect(() => startSound(), []);
   useEffect(() => setMusicEnabled(musicEnabled), [musicEnabled]);
@@ -21,6 +27,18 @@ export default function AppManager() {
   useEffect(() => {
     dispatch(startStore());
   }, [dispatch]);
+
+  // Google Play Juegos: al abrir la app y al volver a ella, sesión y sincronización; al salir, se guarda.
+  useEffect(() => {
+    if (active) dispatch(startCloud());
+    else dispatch(saveToCloud());
+  }, [active, dispatch]);
+
+  useEffect(() => {
+    dispatch(markCloudDirty());
+    const timeout = setTimeout(() => dispatch(saveToCloud()), 5000);
+    return () => clearTimeout(timeout);
+  }, [level, energy, credited, isVip, seen, dispatch]);
 
   useEffect(() => {
     if (!isVip) startAds((required) => dispatch(setPrivacyOptions(required)));

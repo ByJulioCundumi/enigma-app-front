@@ -10,18 +10,20 @@ import Ribbon from "@/components/Ribbon";
 import { LoseScreen, WinScreen } from "@/components/ResultScreen";
 import TimeBar from "@/components/TimeBar";
 import TopBar from "@/components/TopBar";
-import { colors } from "@/components/theme";
+import { colors, formatLevel } from "@/components/theme";
 import WordInputBox, { type ValidationState } from "@/components/WordInputBox";
-import { ENERGY_COST, helpPrice } from "@/data/energy";
+import { ENERGY_COST, helpPrice, levelReward } from "@/data/energy";
 import { buildKeyboard, getFillers, getLevel, isGameCompleted, KEYBOARD_ROWS, levelTime } from "@/data/levels";
 import { useAppActive } from "@/hooks/useAppActive";
 import { useArea } from "@/hooks/useArea";
+import { useShareImage } from "@/hooks/useShareImage";
 import { useLevelTimer } from "@/hooks/useLevelTimer";
 import { useText } from "@/i18n/useText";
 import { GAME_AD_EVERY_MS } from "@/services/ads";
 import { playEffect, setMusicTrack } from "@/services/sound";
+import { shareWithLink } from "@/services/share";
 import { playInterstitial, spendEnergy } from "@/store/actions";
-import { levelCompleted, openModal } from "@/store/slices";
+import { addEnergy, levelCompleted, openModal } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 
 const EXTRA_SECONDS = 60;
@@ -53,11 +55,15 @@ export default function GameRoom() {
   const modalOpen = useAppSelector((s) => s.ui.modal !== null);
   const adShowing = useAppSelector((s) => s.ui.adShowing || s.ui.houseAd !== null);
   const savedLevel = useAppSelector((s) => s.progress.level);
+  // Orden propio del jugador: el número de nivel sigue seguido, la palabra no.
+  const seed = useAppSelector((s) => s.progress.seed);
+  const base = useAppSelector((s) => s.progress.base);
+  const order = useMemo(() => ({ seed, base }), [seed, base]);
   const tutorialSeen = useAppSelector((s) => s.tutorial.seen);
 
   // El avance se guarda al acertar; el nivel en pantalla cambia tras la celebración.
-  const [index, setIndex] = useState(() => getLevel(language, savedLevel).index);
-  const level = getLevel(language, index);
+  const [index, setIndex] = useState(() => getLevel(language, savedLevel, order).index);
+  const level = getLevel(language, index, order);
   const fillers = getFillers(language);
 
   const [status, setStatus] = useState<Status>("playing");
@@ -124,7 +130,7 @@ export default function GameRoom() {
 
   /** Deja el nivel `i` listo para jugar desde cero. */
   const setup = (i: number) => {
-    const next = getLevel(language, i);
+    const next = getLevel(language, i, order);
     setBoxes(next.letters.map(() => ""));
     setSources(next.letters.map(() => null));
     setLocked(next.letters.map(() => false));
@@ -174,6 +180,8 @@ export default function GameRoom() {
     setMusicTrack(null);
     playEffect("win");
     dispatch(levelCompleted(index));
+    // Premio por acertar: 1 de energía, 5 con VIP.
+    dispatch(addEnergy(levelReward(isVip)));
   };
 
   /** Escribe `letter` (de la tecla `key`, o de una pista si key es null) en la casilla `box`. */
@@ -306,6 +314,29 @@ export default function GameRoom() {
   // 3 estrellas sin ayudas; una menos por usar pistas y otra por pedir tiempo.
   const stars = 3 - (hintsUsed > 0 ? 1 : 0) - (extraTimes > 0 ? 1 : 0);
 
+  /* ---------- Compartir el nivel ---------- */
+
+  const { share, stage: shareStage } = useShareImage();
+
+  /** Si no se puede compartir la imagen (web, sin app que la reciba…), se comparte el texto con las pistas. */
+  const shareAsText = () => {
+    const clues = level.clues.slice(0, 4).map((c) => `• ${c}`).join("\n");
+    shareWithLink(t("shareLevelMessage", { n: formatLevel(level.number), c: clues }), t("shareLevel"));
+  };
+
+  /** La imagen del desafío: pistas, casillas vacías (nunca la respuesta) y el QR de Google Play. */
+  const shareLevel = () =>
+    share(
+      {
+        clues: level.clues,
+        letters: level.letters.length,
+        question: t("whatWord"),
+        footer: t("playFree"),
+      },
+      t("shareLevel"),
+      shareAsText
+    );
+
   const retry = () => {
     if (!dispatch(spendEnergy())) return;
     setup(index);
@@ -331,6 +362,8 @@ export default function GameRoom() {
               stars={stars}
               seconds={solvedIn}
               hints={hintsUsed}
+              reward={levelReward(isVip)}
+              boosted={isVip}
               last={isGameCompleted(language, index + 1)}
               busy={changing}
               onNext={next}
@@ -343,6 +376,7 @@ export default function GameRoom() {
         </>
       }
     >
+      {shareStage}
       <TopBar onBack={goHome} hideVip center={<Ribbon small label={t("levelLabel")} number={level.number} />} />
       <View style={[styles.body, { gap: short ? 8 : 12, paddingTop: short ? 8 : 12 }]}>
         <TimeBar timeLeft={timer.left} totalTime={Math.max(totalTime, timer.left)} />
@@ -373,6 +407,7 @@ export default function GameRoom() {
           onClear={clear}
           onHint={hint}
           onAddTime={addTime}
+          onShare={shareLevel}
         />
         <View style={styles.keys}>
           <GameKeyboard

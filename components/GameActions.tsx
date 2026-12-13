@@ -14,10 +14,12 @@ type Props = {
   onClear: () => void;
   onHint: () => void;
   onAddTime: () => void;
+  /** Compartir el nivel como imagen para pedir ayuda a los amigos. */
+  onShare: () => void;
 };
 
-/** Borrar, pista y más tiempo: botones con canto, como en Focus. */
-export default function GameActions({ narrow, hintCost, timeCost, disabled, hintDisabled, onClear, onHint, onAddTime }: Props) {
+/** Borrar, pista, más tiempo y compartir: botones con canto, como en Focus. */
+export default function GameActions({ narrow, hintCost, timeCost, disabled, hintDisabled, onClear, onHint, onAddTime, onShare }: Props) {
   const t = useText();
   return (
     <View style={styles.container}>
@@ -31,13 +33,16 @@ export default function GameActions({ narrow, hintCost, timeCost, disabled, hint
         <Button
           tight
           iconOnly
-          look="soft"
+          look="green"
           icon="addTime"
           label={t("moreTime")}
           cost={timeCost}
           disabled={disabled}
           onPress={onAddTime}
         />
+      </View>
+      <View style={styles.clear}>
+        <Button iconOnly tight look="soft" icon="share" label={t("shareLevel")} disabled={disabled} onPress={onShare} />
       </View>
     </View>
   );

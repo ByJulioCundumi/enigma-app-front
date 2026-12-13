@@ -1,23 +1,28 @@
 import { LinearGradient } from "expo-linear-gradient";
 import { useRouter } from "expo-router";
 import { useEffect, useState } from "react";
-import { Image, Pressable, Share, StyleSheet, Switch, View } from "react-native";
+import { ActivityIndicator, Image, Pressable, StyleSheet, Switch, View } from "react-native";
 import Animated, {
   cancelAnimation, Easing, interpolate, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
 } from "react-native-reanimated";
 
-import { AD_REWARD, MAX_ENERGY } from "@/data/energy";
+import { AD_REWARD, ENERGY_PACKS, MAX_ENERGY, type EnergyPack } from "@/data/energy";
 import { LANGUAGES, type LanguageCode } from "@/data/languages";
+import { getLevel } from "@/data/levels";
 import { useCountdown } from "@/hooks/useCountdown";
+import { useShareImage } from "@/hooks/useShareImage";
 import type { TextKey } from "@/i18n/texts";
 import { useText } from "@/i18n/useText";
 import { preloadRewarded, showPrivacyOptions } from "@/services/ads";
 import { playEffect } from "@/services/sound";
-import { buyVip, DEFAULT_PRICE, restoreVip } from "@/services/vip";
+import { connectCloud, restoreCloudNow, saveCloudNow } from "@/services/cloud";
+import { shareWithLink } from "@/services/share";
+import { buyPack, buyVip, DEFAULT_PRICE, restoreVip } from "@/services/vip";
 import { playRewarded } from "@/store/actions";
 import { addEnergy, closeModal, finishTutorial, openModal, setLanguage, toggleMusic } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 import Button, { TextButton } from "./Button";
+import CloudStatus from "./CloudStatus";
 import Icon, { type IconName } from "./Icon";
 import Popup from "./Popup";
 import Tile from "./Tile";
@@ -61,6 +66,8 @@ function EnergyModal({ onClose }: ModalProps) {
   const t = useText();
   const dispatch = useAppDispatch();
   const { energy, cooldownEndsAt } = useAppSelector((s) => s.energy);
+  const isVip = useAppSelector((s) => s.vip.isVip);
+  const { packPrices, storeMessage, storeBusy } = useAppSelector((s) => s.ui);
   const seconds = useCountdown(cooldownEndsAt);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<TextKey | null>(null);
@@ -82,7 +89,7 @@ function EnergyModal({ onClose }: ModalProps) {
   };
 
   return (
-    <Popup icon="bolt" title={t("getEnergy")} subtitle={t("adPitch")} closable={!busy} onClose={onClose}>
+    <Popup icon="bolt" title={t("getEnergy")} subtitle={t("adPitch")} closable={!busy && !storeBusy} onClose={onClose}>
       <View style={styles.reward}>
         <Tile size={74} look="gold">
           <Icon name="bolt" size={36} color={colors.navy} />
@@ -105,20 +112,71 @@ function EnergyModal({ onClose }: ModalProps) {
           <Txt style={styles.countdown}>{formatTime(seconds)}</Txt>
         </View>
       )}
-      <Button big label={t("watchAd")} icon="play" busy={busy} onPress={watch} />
+      <Button big label={t("watchAd")} icon="play" busy={busy} disabled={storeBusy} onPress={watch} />
       {error && <Message text={t(error)} ok={false} />}
       <View style={styles.or}>
         <View style={styles.orLine} />
-        <Txt style={styles.orText}>{t("or")}</Txt>
+        <Txt style={styles.orText}>{t("energyPacks")}</Txt>
         <View style={styles.orLine} />
       </View>
-      <UnlimitedOffer disabled={busy} onPress={() => dispatch(openModal("vip"))} />
+      <View style={styles.packs}>
+        {ENERGY_PACKS.map((pack) => (
+          <PackCard
+            key={pack.id}
+            pack={pack}
+            price={packPrices[pack.id] ?? pack.price}
+            disabled={busy || storeBusy}
+            onPress={() => dispatch(buyPack(pack.id))}
+          />
+        ))}
+      </View>
+      {storeBusy && <ActivityIndicator color={colors.gold} />}
+      {storeMessage && <Message text={t(storeMessage.key)} ok={storeMessage.ok} />}
+      {!isVip && <PlusOffer disabled={busy || storeBusy} onPress={() => dispatch(openModal("vip"))} />}
     </Popup>
   );
 }
 
-/** La compra de energía ilimitada, con el aspecto del botón «Plus» y un brillo que la recorre. */
-export function UnlimitedOffer({ disabled, onPress }: { disabled?: boolean; onPress: () => void }) {
+/** Un paquete de energía: ficha dorada, cantidad y precio. Los destacados llevan su etiqueta. */
+function PackCard({ pack, price, disabled, onPress }: { pack: EnergyPack; price: string; disabled?: boolean; onPress: () => void }) {
+  const t = useText();
+  const tag = "tag" in pack ? pack.tag : null;
+  const best = tag === "bestValue";
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={`+${pack.energy} ${t("energy")}. ${price}`}
+      disabled={disabled}
+      onPress={() => {
+        playEffect("wind");
+        onPress();
+      }}
+      style={[styles.packEdge, best && styles.packEdgeBest, disabled && styles.dim]}
+    >
+      {({ pressed }) => (
+        <View style={[styles.packFace, best && styles.packFaceBest, pressed && styles.offerPressed]}>
+          {tag && (
+            <View style={[styles.packTag, best && styles.packTagBest]}>
+              <Txt style={[styles.packTagText, best && styles.packTagTextBest]} numberOfLines={1} adjustsFontSizeToFit>
+                {t(tag)}
+              </Txt>
+            </View>
+          )}
+          <Tile size={44} look="gold">
+            <Icon name="bolt" size={24} color={colors.navy} />
+          </Tile>
+          <Txt style={styles.packAmount} numberOfLines={1} adjustsFontSizeToFit>{`+${formatNumber(pack.energy)}`}</Txt>
+          <View style={styles.pricePill}>
+            <Txt style={styles.priceText} numberOfLines={1} adjustsFontSizeToFit>{price}</Txt>
+          </View>
+        </View>
+      )}
+    </Pressable>
+  );
+}
+
+/** La compra de Plus (sin anuncios y recarga en 10 segundos), con el aspecto del botón «Plus» y un brillo que la recorre. */
+export function PlusOffer({ disabled, onPress }: { disabled?: boolean; onPress: () => void }) {
   const t = useText();
   const price = useAppSelector((s) => s.ui.vipPrice) ?? DEFAULT_PRICE;
   const [width, setWidth] = useState(0);
@@ -137,7 +195,7 @@ export function UnlimitedOffer({ disabled, onPress }: { disabled?: boolean; onPr
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={`${t("unlimited")}. ${t("noAds")}. ${price}`}
+      accessibilityLabel={`${t("noAds")}. ${t("fastRefill")}. ${price}`}
       disabled={disabled}
       onPress={() => {
         playEffect("wind");
@@ -159,11 +217,11 @@ export function UnlimitedOffer({ disabled, onPress }: { disabled?: boolean; onPr
           </Tile>
           <View style={styles.offerTexts}>
             <Txt style={styles.offerTitle} numberOfLines={2}>
-              {t("unlimited")}
+              {t("noAds")}
             </Txt>
             <View style={styles.offerPerk}>
-              <Icon name="ban" size={14} color="#e6e8ff" />
-              <Txt style={styles.offerText}>{t("noAds")}</Txt>
+              <Icon name="timer" size={14} color="#e6e8ff" />
+              <Txt style={styles.offerText}>{t("fastRefill")}</Txt>
             </View>
           </View>
           <View style={styles.pricePill}>
@@ -175,10 +233,11 @@ export function UnlimitedOffer({ disabled, onPress }: { disabled?: boolean; onPr
   );
 }
 
-/** Lo que da el VIP: energía ilimitada (jugar, pistas y tiempo extra no gastan), ningún anuncio, y para siempre. */
+/** Lo que da el VIP: ningún anuncio, la energía de vuelta en 10 segundos y x5 por nivel, para siempre. */
 const BENEFITS: { icon: IconName; text: TextKey }[] = [
-  { icon: "infinite", text: "unlimited" },
   { icon: "ban", text: "noAds" },
+  { icon: "timer", text: "fastRefill" },
+  { icon: "bolt", text: "levelBoost" },
   { icon: "crown", text: "forever" },
 ];
 
@@ -221,6 +280,22 @@ function VipModal({ onClose }: ModalProps) {
 
 function SettingsModal({ onClose }: ModalProps) {
   const t = useText();
+  const language = useAppSelector((s) => s.language.language);
+  const { share, stage } = useShareImage();
+  // La imagen del juego muestra el primer nivel (el del tutorial): nunca uno que el jugador tenga por delante.
+  const shareGame = () => {
+    const level = getLevel(language, 0);
+    share(
+      {
+        clues: level.clues,
+        letters: level.letters.length,
+        question: t("whatWord"),
+        footer: t("playFree"),
+      },
+      t("share"),
+      () => shareWithLink(t("shareMessage"), t("share"))
+    );
+  };
   const router = useRouter();
   const dispatch = useAppDispatch();
   const musicEnabled = useAppSelector((s) => s.music.enabled);
@@ -241,8 +316,9 @@ function SettingsModal({ onClose }: ModalProps) {
           thumbColor="#fff"
         />
       </View>
+      <CloudSection />
       <Option icon="help" text={t("howToPlay")} onPress={() => dispatch(openModal("tutorial"))} />
-      <Option icon="share" text={t("share")} onPress={() => shareGame(t("shareMessage"), t("share"))} />
+      <Option icon="share" text={t("share")} onPress={shareGame} />
       <Option
         icon="shield"
         text={t("privacyPolicy")}
@@ -252,7 +328,50 @@ function SettingsModal({ onClose }: ModalProps) {
         }}
       />
       {privacyOptions && <Option icon="options" text={t("privacyOptions")} onPress={showPrivacyOptions} />}
+      {stage}
     </Popup>
+  );
+}
+
+/** Progreso en la nube con Google Play Juegos: conectar, guardar ahora y recuperar. */
+function CloudSection() {
+  const t = useText();
+  const dispatch = useAppDispatch();
+  const { cloud, cloudBusy, cloudMessage } = useAppSelector((s) => s.ui);
+  return (
+    <View style={styles.group}>
+      <View style={styles.line}>
+        <IconTile icon="cloud" />
+        <View style={styles.cloudTexts}>
+          <Txt style={styles.lineText}>{t("cloudTitle")}</Txt>
+          <Txt style={styles.cloudHint}>{t(cloud === "unavailable" ? "cloudUnavailable" : "cloudHint")}</Txt>
+        </View>
+        {cloudBusy && <ActivityIndicator color={colors.gold} />}
+      </View>
+      <View style={[styles.cloudStatus, styles.divider]}>
+        <CloudStatus inline />
+      </View>
+      {cloud === "signedOut" && (
+        <View style={[styles.cloudActions, styles.divider]}>
+          <Button tight look="gold" icon="cloud" label={t("cloudConnect")} disabled={cloudBusy} onPress={() => dispatch(connectCloud())} />
+        </View>
+      )}
+      {cloud === "ready" && (
+        <View style={[styles.cloudActions, styles.cloudRow, styles.divider]}>
+          <View style={styles.cloudButton}>
+            <Button tight look="gold" icon="cloud" label={t("cloudSave")} disabled={cloudBusy} onPress={() => dispatch(saveCloudNow())} />
+          </View>
+          <View style={styles.cloudButton}>
+            <Button tight look="soft" icon="retry" label={t("cloudRestore")} disabled={cloudBusy} onPress={() => dispatch(restoreCloudNow())} />
+          </View>
+        </View>
+      )}
+      {cloudMessage && (
+        <View style={styles.cloudMessage}>
+          <Message text={t(cloudMessage.key)} ok={cloudMessage.ok} />
+        </View>
+      )}
+    </View>
   );
 }
 
@@ -308,14 +427,6 @@ function IconTile({ icon }: { icon: IconName }) {
   );
 }
 
-/** Enlace a la ficha de Enigma en Google Play. */
-const STORE_URL = "https://play.google.com/store/apps/details?id=com.enigma.guesstheword";
-
-/** Abre el menú de compartir del teléfono con un mensaje en el idioma del jugador y el enlace de Play. */
-const shareGame = (message: string, title: string) => {
-  // Si el jugador lo cierra o el navegador no sabe compartir, no pasa nada.
-  Share.share({ message: `${message}\n${STORE_URL}`, url: STORE_URL, title: "Enigma" }, { dialogTitle: title }).catch(() => {});
-};
 
 function Option({ icon, text, onPress }: { icon: IconName; text: string; onPress: () => void }) {
   return (
@@ -382,12 +493,35 @@ const styles = StyleSheet.create({
   offerTexts: { flex: 1, gap: 3 },
   offerTitle: { color: "#fff", fontSize: 16, lineHeight: 20, fontWeight: "900" },
   offerPerk: { flexDirection: "row", alignItems: "center", gap: 5 },
-  offerText: { color: "#dde3ff", fontSize: 13, fontWeight: "700" },
+  offerText: { flexShrink: 1, color: "#dde3ff", fontSize: 13, fontWeight: "700" },
   pricePill: {
     paddingHorizontal: 10, paddingVertical: 6, borderRadius: 12, backgroundColor: colors.gold, borderBottomWidth: 3,
     borderBottomColor: colors.goldEdge,
   },
   priceText: { color: colors.navy, fontSize: 14, fontWeight: "900" },
+  packs: { flexDirection: "row", flexWrap: "wrap", gap: 10 },
+  packEdge: { flexGrow: 1, flexBasis: "45%", borderRadius: 20, backgroundColor: colors.softEdge, paddingBottom: 4, marginTop: 8 },
+  packEdgeBest: { backgroundColor: colors.goldEdge },
+  packFace: {
+    alignItems: "center", gap: 6, paddingTop: 16, paddingBottom: 10, paddingHorizontal: 8, borderRadius: 20,
+    backgroundColor: colors.soft, borderWidth: 1.5, borderColor: "#ffffff40",
+  },
+  packFaceBest: { borderColor: colors.gold, borderWidth: 2 },
+  packTag: {
+    position: "absolute", top: -10, maxWidth: "92%", paddingHorizontal: 8, paddingVertical: 2, borderRadius: 9,
+    backgroundColor: colors.navy, borderWidth: 1.5, borderColor: "#ffffff59",
+  },
+  packTagBest: { backgroundColor: colors.gold, borderColor: colors.goldEdge },
+  packTagText: { color: "#fff", fontSize: 11, fontWeight: "900", textTransform: "uppercase", letterSpacing: 0.5 },
+  packTagTextBest: { color: colors.navy },
+  packAmount: { color: colors.gold, fontSize: 24, lineHeight: 28, fontWeight: "900", fontVariant: ["tabular-nums"] },
+  cloudTexts: { flex: 1, gap: 2 },
+  cloudHint: { color: colors.muted, fontSize: 12, lineHeight: 16, fontWeight: "700" },
+  cloudActions: { paddingVertical: 10 },
+  cloudRow: { flexDirection: "row", gap: 8 },
+  cloudButton: { flex: 1 },
+  cloudMessage: { paddingBottom: 10 },
+  cloudStatus: { paddingVertical: 10 },
   oneTime: { color: colors.muted, fontSize: 13, fontWeight: "700", textAlign: "center", marginTop: 8 },
   pressed: { opacity: 0.7 },
   option: {

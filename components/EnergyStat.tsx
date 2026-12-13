@@ -9,36 +9,29 @@ import Icon from "./Icon";
 import Txt from "./Txt";
 import { colors, formatNumber, formatTime, shadow } from "./theme";
 
-/** Contador de energía. Durante la espera muestra el tiempo que falta; con VIP, infinito. */
+/** Contador de energía. Durante la espera muestra el tiempo que falta (con VIP, como mucho 10 segundos). */
 export default function EnergyStat() {
   const t = useText();
   const dispatch = useAppDispatch();
-  const isVip = useAppSelector((s) => s.vip.isVip);
   const { energy, cooldownEndsAt } = useAppSelector((s) => s.energy);
-  const seconds = useCountdown(isVip ? null : cooldownEndsAt);
+  const seconds = useCountdown(cooldownEndsAt);
 
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={`${t("energy")}: ${isVip ? "∞" : energy}`}
+      accessibilityLabel={`${t("energy")}: ${energy}`}
       hitSlop={6}
       onPress={() => {
         playEffect("wind");
-        dispatch(openModal(isVip ? "vip" : "energy"));
+        dispatch(openModal("energy"));
       }}
       style={({ pressed }) => [styles.badge, pressed && styles.pressed]}
     >
       <Icon name="bolt" size={16} color={colors.gold} />
-      {isVip ? (
-        <Icon name="infinite" size={22} color={colors.text} />
-      ) : (
-        <>
-          <Txt style={styles.value}>{cooldownEndsAt === null ? formatNumber(energy) : formatTime(seconds)}</Txt>
-          <View style={styles.plus}>
-            <Icon name="add" size={15} color="#fff" />
-          </View>
-        </>
-      )}
+      <Txt style={styles.value}>{cooldownEndsAt === null ? formatNumber(energy) : formatTime(seconds)}</Txt>
+      <View style={styles.plus}>
+        <Icon name="add" size={15} color="#fff" />
+      </View>
     </Pressable>
   );
 }

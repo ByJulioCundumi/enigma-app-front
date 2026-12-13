@@ -28,8 +28,8 @@ export default function TopBar({ onBack, center, hideVip }: Props) {
 
   return (
     <View style={styles.bar}>
-      {center && <View style={styles.center}>{center}</View>}
-      <View style={styles.side}>
+      {/* Con algo en el centro, los dos lados miden lo mismo: así el centro queda centrado de verdad. */}
+      <View style={[styles.side, center ? styles.even : null]}>
         {onBack ? (
           <RoundButton icon="back" label={t("back")} onPress={onBack} />
         ) : (
@@ -39,7 +39,9 @@ export default function TopBar({ onBack, center, hideVip }: Props) {
           </>
         )}
       </View>
-      <View style={styles.side}>
+      {/* Entre los dos lados, no encima: así un nivel largo (10000) nunca tapa la energía. */}
+      {center && <View style={styles.center}>{center}</View>}
+      <View style={[styles.side, center ? [styles.even, styles.end] : null]}>
         {!hideVip && <VipButton />}
         <EnergyStat />
       </View>
@@ -71,7 +73,9 @@ const styles = StyleSheet.create({
     alignItems: "center", zIndex: 2,
   },
   side: { flexDirection: "row", alignItems: "center", gap: 8 },
-  center: { ...StyleSheet.absoluteFill, alignItems: "center", justifyContent: "center", pointerEvents: "box-none" },
+  center: { flexShrink: 1, minWidth: 0, alignItems: "center", justifyContent: "center", paddingHorizontal: 6 },
+  even: { flexGrow: 1, flexBasis: 0 },
+  end: { justifyContent: "flex-end" },
   round: {
     height: 40, width: 40, borderRadius: 20, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 5,
     backgroundColor: colors.well, borderWidth: 1, borderColor: colors.line, ...shadow,

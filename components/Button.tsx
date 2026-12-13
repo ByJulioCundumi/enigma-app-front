@@ -3,7 +3,7 @@ import { ActivityIndicator, Pressable, StyleSheet, View } from "react-native";
 import { playEffect } from "@/services/sound";
 import Icon, { type IconName } from "./Icon";
 import Txt from "./Txt";
-import { colors } from "./theme";
+import { colors, formatCost } from "./theme";
 
 const LOOKS = {
   primary: { face: colors.blue, edge: colors.blueEdge, text: "#fff" },
@@ -71,7 +71,13 @@ export function Cost({ cost, tight }: { cost: number | "free"; tight?: boolean }
   return (
     <View style={[styles.cost, tight && styles.tightCost]}>
       <Icon name="bolt" size={13} color={colors.gold} />
-      {cost === "free" ? <Icon name="infinite" size={18} color="#fff" /> : <Txt style={styles.costText}>{`-${cost}`}</Txt>}
+      {cost === "free" ? (
+        <Icon name="infinite" size={18} color="#fff" />
+      ) : (
+        <Txt style={[styles.costText, formatCost(cost).length > 3 && styles.longCost]} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.7}>
+          {`-${formatCost(cost)}`}
+        </Txt>
+      )}
     </View>
   );
 }
@@ -111,10 +117,11 @@ const styles = StyleSheet.create({
   label: { fontSize: 16, fontWeight: "900", textAlign: "center", flexShrink: 1 },
   bigLabel: { fontSize: 21, letterSpacing: 0.3 },
   cost: {
-    flexDirection: "row", alignItems: "center", gap: 4, paddingHorizontal: 9, paddingVertical: 4, borderRadius: 12,
+    flexShrink: 1, flexDirection: "row", alignItems: "center", gap: 4, paddingHorizontal: 9, paddingVertical: 4, borderRadius: 12,
     backgroundColor: colors.navy,
   },
-  costText: { color: "#fff", fontSize: 14, fontWeight: "900" },
+  longCost: { fontSize: 12 },
+  costText: { flexShrink: 1, color: "#fff", fontSize: 14, fontWeight: "900", fontVariant: ["tabular-nums"] },
   plain: { minHeight: 46, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 8, paddingHorizontal: 12 },
   plainLabel: { color: colors.muted, fontSize: 15, fontWeight: "800", textAlign: "center", flexShrink: 1 },
   dim: { opacity: 0.6 },

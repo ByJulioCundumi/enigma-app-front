@@ -33,6 +33,15 @@ export const cardSize = (maxWidth: number, maxHeight: number) => {
 };
 
 /** Tablero de las cuatro pistas: fichas de colores con su canto y el medallón de la lupa en el centro. */
+/**
+ * Tamaño de letra de una pista: la palabra más larga debe caber entera en una línea, para que nunca
+ * se parta por la mitad («Calendari-o»). 0.62 es el ancho medio de una letra gruesa respecto a su tamaño.
+ */
+export const wordSize = (clue: string, size: number, width: number) => {
+  const longest = Math.max(1, ...clue.split(/\s+/).map((w) => Array.from(w).length));
+  return Math.max(10, Math.min(size, width / (longest * 0.62)));
+};
+
 export default memo(function LevelCard({ number, clues, completed, tilt, inset = 0, width, height }: Props) {
   const t = useText();
   const pad = Math.max(10, width * 0.045);
@@ -103,7 +112,7 @@ export default memo(function LevelCard({ number, clues, completed, tilt, inset =
                 </View>
                 <View style={styles.wordBox}>
                   <Txt
-                    style={[styles.word, { color: look.ink, fontSize: 18 * scale }]}
+                    style={[styles.word, { color: look.ink, fontSize: wordSize(clue, 18 * scale, boxWidth - 20) }]}
                     numberOfLines={2}
                     adjustsFontSizeToFit
                     minimumFontScale={0.7}
@@ -126,7 +135,7 @@ export default memo(function LevelCard({ number, clues, completed, tilt, inset =
 });
 
 /** Lupa pequeña y quieta en la esquina de cada pista: dice «esto es una pista» sin distraer. */
-function Lens({ size, color }: { size: number; color: string }) {
+export function Lens({ size, color }: { size: number; color: string }) {
   return (
     <Svg width={size} height={size} viewBox="0 0 100 100">
       <Circle cx={42} cy={42} r={28} fill="none" stroke={color} strokeWidth={12} />

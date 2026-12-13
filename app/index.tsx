@@ -8,11 +8,12 @@ import Animated, {
 import Button from "@/components/Button";
 import LevelCard, { cardSize } from "@/components/LevelCard";
 import Page from "@/components/Page";
+import CloudStatus from "@/components/CloudStatus";
 import Icon from "@/components/Icon";
 import Ribbon from "@/components/Ribbon";
 import TopBar from "@/components/TopBar";
+import { colors } from "@/components/theme";
 import Txt from "@/components/Txt";
-import { colors, formatNumber } from "@/components/theme";
 import { ENERGY_COST } from "@/data/energy";
 import { getLevel, isGameCompleted } from "@/data/levels";
 import { useArea } from "@/hooks/useArea";
@@ -35,7 +36,9 @@ export default function Home() {
   const isVip = useAppSelector((s) => s.vip.isVip);
   const progress = useAppSelector((s) => s.progress.level);
   const completed = isGameCompleted(language, progress);
-  const level = getLevel(language, progress);
+  const seed = useAppSelector((s) => s.progress.seed);
+  const base = useAppSelector((s) => s.progress.base);
+  const level = getLevel(language, progress, { seed, base });
   const leaving = useRef(false);
   const { ref: areaRef, area, onLayout } = useArea();
 
@@ -85,13 +88,21 @@ export default function Home() {
           )}
         </View>
         <View style={[styles.bottom, { gap: short ? 10 : 14 }]}>
-          {!completed && <Ribbon small={short} label={t("levelLabel")} number={formatNumber(level.number)} />}
+          {!completed && (
+            <View style={styles.levelRow}>
+              <Ribbon small={short} label={t("levelLabel")} number={level.number} />
+              {/* Aviso de progreso sin guardar en la nube, junto al nivel (sin descentrarlo). */}
+              <View style={styles.cloud}>
+                <CloudStatus />
+              </View>
+            </View>
+          )}
           <View style={styles.play}>
             <Button big label={t("play")} cost={ENERGY_COST} disabled={completed} onPress={play} />
           </View>
           <View style={styles.cta}>
-            <Icon name="help" size={20} color={colors.sky} />
-            <Txt style={styles.ctaText}>{t("whatWord")}</Txt>
+            <Icon name="hint" size={20} color={colors.sky} />
+            <Txt style={styles.ctaText}>{t("homeHint")}</Txt>
           </View>
         </View>
       </View>
@@ -120,21 +131,23 @@ function Logo({ width, top }: { width: number; top: number }) {
         resizeMode="contain"
         fadeDuration={0}
       />
-      <Txt style={styles.tagline}>{t("tagline")}</Txt>
+      <Txt style={styles.tagline}>{t("whatWord")}</Txt>
     </Animated.View>
   );
 }
 
 const styles = StyleSheet.create({
+  cta: { flexDirection: "row", alignItems: "center", gap: 8 },
+  levelRow: { justifyContent: "center" },
+  cloud: { position: "absolute", left: "100%", top: 0, bottom: 0, marginLeft: 6, justifyContent: "center" },
+  ctaText: { color: colors.sky, fontSize: 16, fontWeight: "900" },
   body: { flex: 1, width: "100%", maxWidth: 560, alignSelf: "center", alignItems: "center" },
   logo: { alignItems: "center" },
   tagline: {
-    color: "#fff", fontSize: 16, fontWeight: "900", letterSpacing: 3, textAlign: "center", marginTop: 2,
+    color: "#fff", fontSize: 16, fontWeight: "900", letterSpacing: 3, textAlign: "center", marginTop: 2, textTransform: "uppercase",
     textShadowColor: "#0a2a7a", textShadowOffset: { width: 0, height: 2 }, textShadowRadius: 4,
   },
   cardArea: { flex: 1, alignSelf: "stretch", alignItems: "center", justifyContent: "center", minHeight: 190 },
   bottom: { alignSelf: "stretch", alignItems: "center", paddingTop: 8, paddingBottom: 4 },
-  cta: { flexDirection: "row", alignItems: "center", gap: 8 },
-  ctaText: { color: colors.sky, fontSize: 16, fontWeight: "900" },
   play: { width: "100%", maxWidth: 320 },
 });

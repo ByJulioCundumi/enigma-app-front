@@ -13,7 +13,7 @@ import { closeHouseAd } from "@/store/actions";
 import { openModal } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 import Icon, { type IconName } from "./Icon";
-import { UnlimitedOffer } from "./Modals";
+import { PlusOffer } from "./Modals";
 import { TileWall } from "./Page";
 import Tile from "./Tile";
 import Txt from "./Txt";
@@ -24,8 +24,9 @@ const SECONDS = { interstitial: 15, rewarded: 20 } as const;
 const LOGO_RATIO = 300 / 1000;
 
 const PERKS: { icon: IconName; text: TextKey }[] = [
-  { icon: "infinite", text: "unlimited" },
   { icon: "ban", text: "noAds" },
+  { icon: "timer", text: "fastRefill" },
+  { icon: "bolt", text: "levelBoost" },
   { icon: "crown", text: "forever" },
 ];
 
@@ -114,7 +115,7 @@ function HouseAdScreen({ kind }: { kind: keyof typeof SECONDS }) {
             ))}
           </View>
           <View style={styles.offer}>
-            <UnlimitedOffer onPress={buy} />
+            <PlusOffer onPress={buy} />
           </View>
 
           <View style={styles.progressBox}>

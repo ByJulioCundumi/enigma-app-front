@@ -5,7 +5,6 @@ import type { AppThunk } from "./store";
 
 /** Cobra energía (por defecto, lo que cuesta jugar). Si no alcanza, abre la ventana de energía y devuelve false. */
 export const spendEnergy = (amount: number = ENERGY_COST): AppThunk<boolean> => (dispatch, getState) => {
-  if (getState().vip.isVip) return true;
   dispatch(refreshEnergy());
   if (getState().energy.energy < amount) {
     dispatch(openModal("energy"));
