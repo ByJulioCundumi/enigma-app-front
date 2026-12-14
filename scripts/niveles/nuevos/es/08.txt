@@ -1,0 +1,505 @@
+# 4001
+CRISOL|Fundir|Metal|Alquimia|Mezcla de culturas
+LACRE|Sello|Carta|Cera roja|Antiguo
+MONOCULO|Ojo|Lente|Aristócrata|Cristal
+CORRECTOR|Blanco|Error|Tinta|Tapar
+ATIZADOR|Chimenea|Brasas|Hierro|Remover
+DESAGUE|Fregadero|Atasco|Agua sucia|Rejilla
+CABECERO|Cama|Respaldo|Almohada|Madera
+ENAGUA|Falda|Debajo|Encaje|Abuela
+FRAC|Cola|Elegante|Pajarita|Gala
+MALLAS|Ajustadas|Piernas|Gimnasio|Elástico
+BOMBIN|Sombrero|Chaplin|Redondo|Inglés
+MEZCLILLA|Vaqueros|Tela|Azul|Algodón
+CARRETE|Hilo|Pesca|Fotos|Enrollar
+CINTA METRICA|Medir|Costura|Centímetros|Enrollable
+VELCRO|Cierre|Abrojo|Zapatillas|Ruido
+OJAL|Botón|Agujero|Camisa|Coser
+RUECA|Hilar|Lana|Bella Durmiente|Pinchazo
+LLAVE INGLESA|Tuerca|Ajustable|Fontanero|Herramienta
+ALDABA|Puerta|Llamar|Golpear|Bronce
+CACEROLA|Olla|Cocina|Guiso|Protesta
+FOGON|Cocina|Fuego|Hornillo|Gas
+FREGONA|Suelo|Cubo|Mojado|Limpiar
+SUAVIZANTE|Ropa|Lavadora|Suave|Olor
+ABACO|Contar|Bolitas|Antiguo|Calcular
+ADOQUIN|Calle|Piedra|Empedrado|Casco antiguo
+ALAMBIQUE|Destilar|Licor|Cobre|Alquimista
+ALCOBA|Dormitorio|Cama|Habitación|Íntimo
+ALFORJA|Bolsa|Caballo|Burro|Doble
+ALMIDON|Planchar|Camisa|Rígido|Maíz
+AMULETO|Suerte|Protección|Colgante|Talismán
+ANZUELO|Pesca|Gancho|Cebo|Caña
+ARNES|Escalada|Seguridad|Correas|Caballo
+ARPON|Ballena|Lanzar|Pesca|Moby Dick
+BARANDILLA|Escalera|Apoyo|Balcón|Agarrar
+BANDOLERA|Bolso|Cruzado|Hombro|Correa
+BARRIL|Cerveza|Madera|Vino|Tonel
+BEBEDERO|Agua|Animales|Fuente|Beber
+BIDON|Gasolina|Plástico|Agua|Garrafa
+BITACORA|Barco|Diario|Capitán|Registro
+BOMBONA|Butano|Gas|Cocina|Naranja
+BORLA|Adorno|Flecos|Birrete|Colgante
+BOTIJO|Agua fresca|Barro|España|Pitorro
+BRIDA|Caballo|Riendas|Freno|Cabeza
+CALDERO|Bruja|Pócima|Hierro|Fuego
+CALZADOR|Zapato|Talón|Meter|Ayuda
+CANDIL|Aceite|Luz|Antiguo|Llama
+CANTIMPLORA|Agua|Excursión|Soldado|Beber
+CARTUCHO|Tinta|Impresora|Bala|Escopeta
+CATALEJO|Pirata|Lejos|Mirar|Barco
+CAZUELA|Barro|Guiso|Cocina|Plato hondo
+CIRIO|Vela|Iglesia|Procesión|Cera
+CISTERNA|Agua|Depósito|Camión|Váter
+CUENCO|Bol|Sopa|Arroz|Hondo
+CUÑA|Calzar|Puerta|Madera|Triángulo
+CUPULA|Techo|Iglesia|Redonda|Vaticano
+DIQUE|Agua|Muro|Puerto|Contener
+DOSEL|Cama|Tela|Princesa|Columnas
+ESCOTILLA|Barco|Abertura|Cubierta|Submarino
+ESTERILLA|Playa|Yoga|Enrollar|Paja
+ESTRIBO|Caballo|Pie|Montar|Silla
+FUNDA|Almohada|Móvil|Proteger|Cubrir
+GRILLETE|Preso|Cadena|Tobillo|Hierro
+HERRADURA|Caballo|Hierro|Suerte|Casco
+HUCHA|Cerdito|Ahorro|Monedas|Ranura
+INCENSARIO|Iglesia|Humo|Botafumeiro|Incienso
+JAULA|Pájaro|Barrotes|León|Encerrado
+LATIGO|Domador|Cuero|Indiana Jones|Chasquido
+MARMITA|Olla|Obélix|Poción|Tapa
+MOSQUITERO|Red|Cama|Picaduras|Malaria
+MOSTRADOR|Tienda|Dependiente|Barra|Atender
+NAVAJA|Bolsillo|Suiza|Hoja|Plegable
+PALANGANA|Agua|Lavar|Barreño|Pies
+PARASOL|Sol|Playa|Sombra|Coche
+PASADOR|Pelo|Horquilla|Sujetar|Cerrojo
+PEINETA|Pelo|Flamenca|Mantilla|Peine
+PERNO|Tornillo|Tuerca|Metal|Unir
+PRENSA|Aplastar|Uvas|Periodistas|Hidráulica
+TAPON|Botella|Corcho|Bañera|Cerrar
+TARRO|Mermelada|Vidrio|Tapa|Conserva
+TINAJA|Barro|Aceite|Vino|Grande
+VASIJA|Barro|Ánfora|Recipiente|Arqueología
+ZAPAPICO|Pico|Cavar|Minero|Pala
+ZUECO|Madera|Holanda|Zapato|Enfermera
+ESCAYOLA|Brazo roto|Yeso|Hueso|Inmovilizar
+GRAPA|Grapadora|Papel|Metal|Unir
+PEGAMENTO|Pegar|Tubo|Cola|Barra
+SUBRAYADOR|Fluorescente|Texto|Amarillo|Destacar
+LAPICERO|Escribir|Madera|Borrar|Punta
+PORTAMINAS|Mina|Lápiz|Clic|Dibujo técnico
+AFINADOR|Piano|Instrumento|Nota|Ajustar
+DIAPASON|Horquilla|La|Vibración|Afinar
+AMPLIFICADOR|Guitarra|Volumen|Altavoz|Eléctrico
+JUKEBOX|Monedas|Canciones|Bar|Discos
+ALTAVOCES|Sonido|Música|Bafles|Volumen
+DISCO DURO|Ordenador|Datos|Gigas|Almacenar
+ADAPTADOR|Enchufe|Viaje|Conectar|Corriente
+EMOTICONO|Carita|Mensaje|Sonrisa|Chat
+HARDWARE|Ordenador|Componentes|Físico|Software
+HOJALATA|Lata|Metal|Conserva|Juguete
+CAUCHO|Goma|Árbol|Neumático|Elástico
+# 4101
+TUBO DE ESCAPE|Coche|Humo|Moto|Silenciador
+PASO DE CEBRA|Peatón|Rayas|Cruzar|Calle
+GUARDARRAIL|Carretera|Metal|Curva|Protección
+PASARELA|Puente|Peatones|Modelos|Desfile
+APARCAMIENTO|Coche|Plaza|Garaje|Estacionar
+CARAVANA|Remolque|Camping|Atasco|Fila
+BULDOCER|Pala|Excavar|Obra|Orugas
+COSECHADORA|Trigo|Campo|Máquina|Cereal
+TELESILLA|Esquí|Montaña|Subir|Cable
+AEROSTATO|Globo|Aire caliente|Volar|Cesta
+DIRIGIBLE|Zepelín|Gas|Volar|Hindenburg
+ALA DELTA|Volar|Planeador|Montaña|Arnés
+PORTAVIONES|Barco|Aviones|Armada|Pista
+ACORAZADO|Buque|Guerra|Cañones|Potemkin
+DECATLON|Diez pruebas|Atletismo|Olimpiadas|Combinada
+BARRA FIJA|Gimnasia|Giros|Hierro|Aparato
+ANILLAS|Gimnasia|Colgar|Fuerza|Aros
+HALTEROFILIA|Pesas|Levantar|Kilos|Fuerza
+TIRO CON ARCO|Flecha|Diana|Puntería|Olimpiadas
+PIRAGÜISMO|Pala|Río|Kayak|Remar
+WINDSURF|Tabla|Vela|Viento|Mar
+KITESURF|Cometa|Tabla|Viento|Saltos
+SOFTBOL|Bate|Pelota|Béisbol|Lanzar
+MOTOCROSS|Moto|Barro|Saltos|Circuito
+RALLY|Coche|Copiloto|Tierra|Dakar
+KARTING|Kart|Circuito|Pequeño|Carrera
+ESCALADA|Roca|Cuerda|Pared|Presas
+ESPELEOLOGIA|Cuevas|Linterna|Casco|Explorar
+PARACAIDISMO|Avión|Saltar|Caída libre|Abrir
+PUENTING|Cuerda|Saltar|Puente|Elástica
+LINIER|Banderín|Fútbol|Línea|Árbitro
+SUPLENTE|Banquillo|Cambio|Reserva|Equipo
+AFICIONADO|Fan|Seguidor|Hincha|Amateur
+FUERA DE JUEGO|Fútbol|Delantero|Bandera|Regla
+TARJETA ROJA|Expulsión|Árbitro|Fútbol|Falta
+PEONZA|Girar|Cuerda|Juguete|Trompo
+PILLAPILLA|Correr|Tocar|Niños|Atrapar
+ADIVINANZA|Acertijo|Pista|Pensar|Respuesta
+TRABALENGUAS|Tres tristes tigres|Lengua|Rápido|Difícil
+CHISTE|Gracia|Reír|Contar|Humor
+GUIÑO|Ojo|Cerrar|Cómplice|Señal
+CARCAJADA|Risa|Fuerte|Reír|Ja ja ja
+SUSPIRO|Aire|Ay|Alivio|Amor
+ESCALOFRIO|Frío|Temblor|Miedo|Piel de gallina
+PARPADEO|Ojos|Rápido|Abrir|Cerrar
+SOLLOZO|Llanto|Lágrimas|Hipar|Triste
+SONAMBULO|Dormir|Caminar|Noche|Brazos estirados
+ATARDECER|Sol|Tarde|Ocaso|Naranja
+CARICIA|Mano|Suave|Cariño|Mimo
+PIROPO|Halago|Calle|Bonita|Cumplido
+FLECHAZO|Amor|Primera vista|Cupido|Enamorarse
+NOVIAZGO|Pareja|Novios|Relación|Compromiso
+ROMANCE|Amor|Historia|Pareja|Romántico
+DESAMOR|Corazón roto|Tristeza|Amor|Olvidar
+RUPTURA|Separación|Pareja|Dejar|Romper
+OMOPLATO|Espalda|Hueso|Hombro|Escápula
+TIBIA|Pierna|Hueso|Espinilla|Peroné
+PERONE|Pierna|Hueso|Fino|Tobillo
+NALGA|Trasero|Sentarse|Glúteo|Culete
+LARINGE|Garganta|Voz|Cuerdas vocales|Nuez
+VESICULA|Bilis|Piedras|Hígado|Órgano
+CORNEA|Ojo|Transparente|Lentilla|Trasplante
+CAMPANILLA|Garganta|Úvula|Colgando|Paladar
+LIGAMENTO|Rodilla|Rotura|Cruzado|Articulación
+MARCAPASOS|Corazón|Latido|Eléctrico|Implante
+INHALADOR|Asma|Respirar|Spray|Pulmones
+ANTIBIOTICO|Infección|Bacteria|Penicilina|Receta
+COLIRIO|Gotas|Ojos|Irritación|Farmacia
+CUARENTENA|Aislamiento|Contagio|Cuarenta días|Encierro
+EPIDEMIA|Contagio|Enfermedad|Brote|Población
+JAQUECA|Dolor|Cabeza|Migraña|Molestia
+LUXACION|Dislocación|Hueso|Hombro|Articulación
+HERNIA|Disco|Bulto|Espalda|Operación
+CARIES|Diente|Azúcar|Dentista|Agujero
+ORZUELO|Párpado|Ojo|Granito|Hinchazón
+ACNE|Granos|Adolescente|Cara|Piel
+COSTRA|Herida|Rascar|Sangre|Cicatrizar
+CALVICIE|Pelo|Calvo|Cabeza|Entradas
+ANALISIS|Sangre|Laboratorio|Resultados|Estudio
+OCTOGONO|Ocho|Lados|Stop|Figura
+ELIPSE|Óvalo|Órbita|Curva|Planeta
+ESPIRAL|Caracol|Girar|Remolino|Muelle
+PARABOLA|Curva|Lanzamiento|Jesús|Antena
+HIPERBOLA|Exageración|Curva|Figura retórica|Matemáticas
+DIAGONAL|Línea|Inclinada|Esquina|Cuadrado
+ARISTA|Borde|Cubo|Línea|Montaña
+ANGULO RECTO|Noventa grados|Escuadra|Esquina|Perpendicular
+FLUOR|Dientes|Pasta|Gas|Elemento
+ARGON|Gas noble|Elemento|Bombilla|Inerte
+POTASIO|Plátano|Elemento|K|Mineral
+SILICIO|Chip|Valle|Arena|Elemento
+HORMIGON|Cemento|Construcción|Armado|Gris
+ASFALTO|Carretera|Negro|Alquitrán|Calle
+VIDRIO|Ventana|Transparente|Romper|Botella
+AZABACHE|Negro|Piedra|Brillante|Santiago
+RASO|Tela|Brillante|Satinado|Liso
+COBALTO|Azul|Metal|Elemento|Batería
+MAGNESIO|Mineral|Elemento|Calambres|Metal
+MALAQUITA|Verde|Mineral|Piedra|Cobre
+TALCO|Polvo|Bebé|Suave|Mineral
+# 4201
+ALTIPLANO|Meseta|Andes|Bolivia|Altura
+GRUTA|Cueva|Roca|Oscura|Virgen
+MARISMA|Pantano|Aves|Doñana|Agua salada
+PROMONTORIO|Cabo|Elevación|Costa|Mar
+SIMA|Abismo|Cueva|Vertical|Profunda
+ACUIFERO|Agua|Subterráneo|Pozo|Reserva
+ESTALACTITA|Cueva|Techo|Cal|Gotas
+ESTALAGMITA|Cueva|Suelo|Cal|Columna
+ALUD|Nieve|Montaña|Avalancha|Esquiador
+CENIT|Punto más alto|Cielo|Vertical|Apogeo
+NADIR|Punto opuesto|Bajo|Pies|Cenit
+ISOTOPO|Átomo|Neutrones|Radiactivo|Carbono 14
+CATALIZADOR|Reacción|Química|Acelerar|Coche
+MUTACION|Gen|Cambio|ADN|Evolución
+FOTOSINTESIS|Plantas|Luz|Clorofila|Oxígeno
+ESPECTRO|Fantasma|Luz|Colores|Arcoíris
+FRECUENCIA|Radio|Hercios|Onda|Repetición
+DECIBELIO|Sonido|Ruido|Unidad|Volumen
+OHMIO|Resistencia|Unidad|Electricidad|Omega
+AMPERIO|Corriente|Unidad|Electricidad|Ampère
+NEWTON|Manzana|Gravedad|Fuerza|Físico
+KELVIN|Temperatura|Cero absoluto|Escala|Unidad
+ROVER|Marte|Robot|Ruedas|Explorar
+HALO|Luz|Santo|Aureola|Luna
+MEANDRO|Río|Curva|Serpentear|Valle
+ANTICICLON|Altas presiones|Buen tiempo|Sol|Azores
+HECTAREA|Terreno|Superficie|Campo|Diez mil metros
+LOGARITMO|Matemáticas|Exponente|Base|Escala
+QUILATE|Oro|Diamante|Pureza|Peso
+CIAN|Azul|Verde|Impresora|Color
+TARSERO|Ojos grandes|Primate|Filipinas|Nocturno
+AYEAYE|Lémur|Madagascar|Dedo largo|Nocturno
+JERBO|Roedor|Desierto|Saltar|Cola larga
+CIVETA|Café|Felino|Asia|Manchas
+GINETA|Manchas|Cola anillada|Nocturna|Ágil
+TURON|Hurón|Olor|Mustélido|Bosque
+RORCUAL|Ballena|Azul|Gigante|Barbas
+NUMBAT|Australia|Termitas|Rayas|Marsupial
+FENNEC|Zorro|Desierto|Orejas grandes|Sahara
+MANUL|Gato|Mongolia|Peludo|Salvaje
+IRBIS|Leopardo|Nieves|Himalaya|Gris
+PANDA ROJO|Bambú|Himalaya|Cola|Rojizo
+ADDAX|Antílope|Desierto|Cuernos|Sahara
+ORIX|Antílope|Cuernos largos|Desierto|Arabia
+CALAO|Pico|Casco|Ave|Tropical
+MARABU|Cigüeña|Calvo|África|Carroñero
+KOOKABURRA|Australia|Risa|Ave|Martín
+LORO GRIS|Hablar|Gris|Cola roja|Africano
+ARRENDAJO|Pájaro|Bellotas|Azul|Imitar
+OROPENDOLA|Pájaro|Amarillo|Canto|Nido colgante
+COATI|Hocico|Cola anillada|América|Mapache
+MARTA|Mustélido|Piel|Bosque|Árbol
+KUDU|Antílope|Cuernos en espiral|África|Rayas
+SERVAL|Felino|Orejas|África|Salto
+LUCANO|Escarabajo|Ciervo volante|Mandíbulas|Bosque
+EQUIDNA|Púas|Huevos|Australia|Hocico
+MUSARAÑA|Pequeña|Insectívora|Hocico|Ratón
+GLOTON|Mustélido|Feroz|Ártico|Comilón
+PEZ ESPADA|Pico|Mar|Veloz|Pesca
+RAYA|Pez|Plano|Aguijón|Línea
+PEZ GLOBO|Hincharse|Veneno|Fugu|Púas
+VENCEJO|Pájaro|Volar|Golondrina|Verano
+PERIQUITO|Pájaro|Jaula|Verde|Mascota
+PICAMADEROS|Pájaro|Pico|Tronco|Carpintero
+COBAYA|Conejillo de Indias|Roedor|Mascota|Experimento
+ENDIVIA|Hoja|Amarga|Ensalada|Belga
+ESTRAGON|Hierba|Bearnesa|Francés|Aromática
+ABSENTA|Licor|Verde|Hada verde|Anís
+PANCETA|Cerdo|Tocino|Bacon|Grasa
+KEFIR|Leche|Fermentado|Yogur|Bebida
+MUESLI|Cereales|Avena|Desayuno|Frutos secos
+BONIATO|Batata|Dulce|Naranja|Asado
+CEBOLLETA|Verde|Cebolla|Tierna|Ensalada
+CHIRIVIA|Raíz|Blanca|Zanahoria|Invierno
+JUDIA|Verde|Vaina|Legumbre|Alubia
+HOJALDRE|Masa|Capas|Mantequilla|Croissant
+MOUSSE|Chocolate|Espuma|Postre|Esponjoso
+POLENTA|Maíz|Italia|Harina|Amarilla
+PUDIN|Postre|Molde|Inglés|Pan
+SASHIMI|Pescado|Crudo|Japón|Soja
+SUFLE|Huevo|Horno|Sube|Francés
+GULASH|Hungría|Guiso|Pimentón|Ternera
+ESCABECHE|Vinagre|Conserva|Pescado|Laurel
+CARPACCIO|Crudo|Fino|Ternera|Italiano
+CLAVO DE OLOR|Especia|Naranja|Dentista|Aromático
+NUEZ MOSCADA|Especia|Rallar|Bechamel|Aromática
+HIERBABUENA|Menta|Mojito|Hoja|Infusión
+TILA|Infusión|Nervios|Tilo|Calmar
+ENSAIMADA|Mallorca|Espiral|Azúcar glas|Bollo
+PIONONO|Granada|Bizcocho|Enrollado|Dulce
+ZAMBIA|Lusaka|Cataratas Victoria|Cobre|África
+NAMIBIA|Windhoek|Desierto|Dunas|África
+MALI|Bamako|Tombuctú|Níger|Sahel
+FIYI|Islas|Pacífico|Suva|Rugby
+BELICE|Centroamérica|Arrecife|Caribe|Mayas
+CARAMBANO|Hielo|Tejado|Colgando|Punta
+SIROCO|Viento|Sáhara|Cálido|Mediterráneo
+MISTRAL|Viento|Provenza|Frío|Norte
+ALCORNOQUE|Árbol|Corcho|Corteza|Dehesa
+ENCINA|Árbol|Bellotas|Dehesa|Perenne
+# 4301
+MILAN|Italia|Moda|Duomo|Lombardía
+OPORTO|Portugal|Vino|Duero|Puentes
+MARSELLA|Francia|Puerto|Mediterráneo|Himno
+LYON|Francia|Gastronomía|Ródano|Luces
+NIZA|Francia|Riviera|Costa Azul|Paseo
+MUNICH|Alemania|Cerveza|Oktoberfest|Baviera
+HAMBURGO|Alemania|Puerto|Elba|Hamburguesa
+FRANKFURT|Alemania|Bancos|Salchicha|Rascacielos
+SALZBURGO|Austria|Mozart|Sonrisas y lágrimas|Alpes
+CRACOVIA|Polonia|Castillo|Wawel|Medieval
+DUBROVNIK|Croacia|Murallas|Adriático|Juego de Tronos
+ZURICH|Suiza|Bancos|Lago|Relojes
+COPENHAGUE|Dinamarca|Sirenita|Tivoli|Bicicletas
+OSLO|Noruega|Fiordo|Nobel de la Paz|Vikingos
+HELSINKI|Finlandia|Báltico|Sauna|Nórdica
+REIKIAVIK|Islandia|Géiser|Auroras|Norte
+EDIMBURGO|Escocia|Castillo|Festival|Gaitas
+LIVERPOOL|Inglaterra|Beatles|Puerto|Mersey
+MANCHESTER|Inglaterra|Fútbol|Industria|Lluvia
+KIEV|Ucrania|Dniéper|Capital|Cúpulas
+KIOTO|Japón|Templos|Geishas|Antigua capital
+OSAKA|Japón|Comida callejera|Castillo|Puerto
+SEUL|Corea|Capital|K-pop|Río Han
+HONG KONG|China|Rascacielos|Bahía|Puerto
+BANGKOK|Tailandia|Templos|Mercados flotantes|Tuk tuk
+HANOI|Vietnam|Lagos|Motos|Capital
+MANILA|Filipinas|Bahía|Capital|Islas
+YAKARTA|Indonesia|Java|Capital|Tráfico
+BALI|Indonesia|Isla|Templos|Surf
+DELHI|India|Capital|Fuerte Rojo|Templo del Loto
+BOMBAY|India|Bollywood|Puerto|Mumbai
+KATMANDU|Nepal|Himalaya|Templos|Capital
+ABU DABI|Emiratos|Capital|Mezquita|Petróleo
+JERUSALEN|Muro|Santa|Tres religiones|Ciudad vieja
+CASABLANCA|Marruecos|Película|Bogart|Puerto
+NAIROBI|Kenia|Safari|Capital|Parque Nacional
+CUZCO|Perú|Incas|Andes|Ombligo del mundo
+ZANZIBAR|Isla|Especias|Tanzania|Freddie Mercury
+MELBOURNE|Australia|Tenis|Tranvías|Café
+AUCKLAND|Nueva Zelanda|Velas|Volcanes|Torre
+NUEVA YORK|Gran Manzana|Rascacielos|Broadway|Central Park
+BOSTON|Té|Harvard|Maratón|Massachusetts
+LAS VEGAS|Casinos|Nevada|Desierto|Apuestas
+TORONTO|Canadá|Torre CN|Ontario|Lago
+MONTREAL|Canadá|Francés|Quebec|Olímpico
+VANCOUVER|Canadá|Pacífico|Montañas|Columbia Británica
+LA HABANA|Cuba|Malecón|Puros|Coches antiguos
+CARTAGENA|Colombia|Murallas|Caribe|Indias
+MACHU PICCHU|Incas|Perú|Ruinas|Montaña
+USHUAIA|Fin del mundo|Argentina|Patagonia|Puerto
+BUENOS AIRES|Argentina|Tango|Obelisco|Río de la Plata
+SAO PAULO|Brasil|Metrópoli|Rascacielos|Avenida Paulista
+BRASILIA|Brasil|Capital|Niemeyer|Planificada
+PARTENON|Atenas|Templo|Atenea|Columnas
+ACROPOLIS|Atenas|Colina|Templos|Grecia
+ALHAMBRA|Granada|Nazarí|Palacio|Leones
+TORRE EIFFEL|París|Hierro|Gustave|Monumento
+LOUVRE|París|Museo|Pirámide|Gioconda
+VERSALLES|Palacio|Luis XIV|Espejos|Jardines
+BIG BEN|Londres|Reloj|Campana|Parlamento
+STONEHENGE|Piedras|Círculo|Inglaterra|Druidas
+KREMLIN|Moscú|Fortaleza|Plaza Roja|Gobierno
+PETRA|Jordania|Rosa|Ciudad tallada|Indiana Jones
+TAJ MAHAL|India|Mármol|Amor|Agra
+GRAN MURALLA|China|Muro|Kilómetros|Defensa
+ANGKOR|Camboya|Templos|Jungla|Jemer
+CHICHEN ITZA|Maya|Pirámide|Yucatán|Kukulcán
+TEOTIHUACAN|Pirámides|Sol|Luna|México
+GOLDEN GATE|San Francisco|Puente|Rojo|Bahía
+CENICIENTA|Zapato de cristal|Madrastra|Calabaza|Medianoche
+BLANCANIEVES|Siete enanitos|Manzana|Espejo|Bruja
+CAPERUCITA|Lobo|Abuela|Roja|Cesta
+PINOCHO|Nariz|Madera|Mentira|Geppetto
+PETER PAN|Nunca Jamás|Garfio|Volar|Wendy
+ALADINO|Lámpara|Genio|Alfombra|Jasmine
+SIMBAD|Marinero|Mil y una noches|Viajes|Aventuras
+RAPUNZEL|Trenza|Torre|Pelo largo|Princesa
+HANSEL|Gretel|Casa de chocolate|Bosque|Migas
+PULGARCITO|Pequeño|Botas|Ogro|Piedrecitas
+GULLIVER|Liliput|Viajes|Gigante|Swift
+SANCHO|Panza|Escudero|Quijote|Rucio
+DRACULA|Vampiro|Transilvania|Conde|Colmillos
+FRANKENSTEIN|Monstruo|Doctor|Mary Shelley|Tornillos
+SHERLOCK|Detective|Watson|Baker Street|Lupa
+ROBIN HOOD|Arco|Sherwood|Ladrón|Pobres
+TARZAN|Selva|Lianas|Monos|Jane
+HELENA|Troya|Belleza|París|Esparta
+TROL|Puente|Noruega|Monstruo|Internet
+NESSIE|Lago Ness|Monstruo|Escocia|Leyenda
+DIONISIO|Vino|Dios|Grecia|Fiesta
+EROS|Amor|Flechas|Cupido|Dios
+NIKE|Victoria|Diosa|Alas|Samotracia
+ISIS|Diosa|Egipto|Osiris|Magia
+QUETZALCOATL|Serpiente emplumada|Azteca|Dios|Viento
+DEMETER|Cosecha|Diosa|Perséfone|Trigo
+FREYA|Nórdica|Diosa|Amor|Gatos
+ARPIA|Mujer pájaro|Monstruo|Garras|Griega
+FAUNO|Bosque|Cabra|Flauta|Romano
+SANTORINI|Grecia|Isla|Casas blancas|Volcán
+TENERIFE|Canarias|Teide|Isla|Carnaval
+# 4401
+CANTATA|Bach|Coro|Voces|Obra
+ORATORIO|Haendel|Mesías|Coro|Religioso
+REQUIEM|Mozart|Misa|Difuntos|Funeral
+NOCTURNO|Chopin|Noche|Piano|Romántico
+JINGLE|Anuncio|Melodía|Pegadiza|Radio
+CLAVE DE SOL|Pentagrama|Símbolo|Música|Notas
+SEMICORCHEA|Nota|Rápida|Corchea|Música
+ARPEGIO|Acorde|Notas|Guitarra|Sucesivas
+OCTAVA|Ocho|Notas|Escala|Do
+TENOR|Voz|Pavarotti|Ópera|Masculina
+BARITONO|Voz|Grave|Ópera|Hombre
+SOPRANO|Voz|Aguda|Mujer|Ópera
+CONTRALTO|Voz|Grave|Femenina|Coro
+FALSETE|Voz|Aguda|Bee Gees|Forzada
+MINUETO|Danza|Mozart|Elegante|Corte
+CEJILLA|Guitarra|Traste|Tono|Pinza
+CARBONCILLO|Dibujo|Negro|Boceto|Carbón
+AUTORRETRATO|Pintor|Uno mismo|Frida|Espejo
+PAISAJE|Montañas|Vista|Campo|Pintura
+BODEGON|Fruta|Pintura|Naturaleza muerta|Jarra
+VIÑETA|Cómic|Recuadro|Dibujo|Tira
+COMIC|Viñetas|Superhéroes|Bocadillo|Historieta
+BUSTO|Escultura|Cabeza|Hombros|Mármol
+RELIEVE|Escultura|Pared|Altura|Mapa
+LITOGRAFIA|Piedra|Grabado|Impresión|Arte
+SERIGRAFIA|Camisetas|Pantalla|Warhol|Estampar
+BARROCO|Estilo|Recargado|Bach|Siglo XVII
+GOTICO|Catedral|Arcos ojivales|Vidrieras|Oscuro
+ROMANICO|Arco de medio punto|Iglesia|Medieval|Muros gruesos
+RENACIMIENTO|Leonardo|Florencia|Humanismo|Siglo XV
+CUBISMO|Picasso|Formas|Geometría|Braque
+SURREALISMO|Dalí|Sueños|Relojes blandos|Magritte
+DADAISMO|Absurdo|Vanguardia|Duchamp|Antiarte
+REALISMO|Realidad|Estilo|Courbet|Fiel
+ROMANTICISMO|Sentimiento|Siglo XIX|Bécquer|Pasión
+MINIMALISMO|Menos es más|Simple|Diseño|Austero
+POP ART|Warhol|Latas|Colores|Cómic
+FARSA|Comedia|Engaño|Mentira|Teatro
+DIALOGO|Conversación|Dos|Hablar|Teatro
+BAMBALINAS|Teatro|Detrás|Cortinas|Escenario
+PALCO|Teatro|Balcón|Ópera|Asientos
+PLATEA|Teatro|Butacas|Abajo|Público
+APUNTADOR|Teatro|Susurrar|Texto|Concha
+ATREZO|Teatro|Objetos|Escena|Utilería
+VESTUARIO|Trajes|Teatro|Disfraz|Ropa
+GUION|Película|Diálogos|Escribir|Escenas
+REPARTO|Actores|Elenco|Película|Papeles
+CASTING|Prueba|Actores|Selección|Audición
+CAMEO|Aparición|Breve|Famoso|Hitchcock
+PRECUELA|Antes|Saga|Película|Historia previa
+REMAKE|Nueva versión|Película|Copia|Volver a hacer
+CORTOMETRAJE|Película|Breve|Corto|Festival
+WESTERN|Vaqueros|Oeste|Duelo|Salón
+THRILLER|Suspense|Película|Miedo|Intriga
+EPOPEYA|Poema|Héroes|Homero|Gesta
+COBARDIA|Miedo|Gallina|Huir|Valor
+PRUDENCIA|Cuidado|Sensatez|Virtud|Precaución
+TEMPLANZA|Moderación|Virtud|Calma|Equilibrio
+SINCERIDAD|Verdad|Honesto|Franco|Mentira
+PUNTUALIDAD|Hora|Reloj|Llegar|Tarde
+DISCIPLINA|Orden|Normas|Constancia|Ejército
+TERQUEDAD|Cabezota|Mula|Obstinado|Insistir
+ASTUCIA|Zorro|Listo|Engaño|Pícaro
+INGENIO|Creatividad|Idea|Agudeza|Invento
+LOCURA|Loco|Manicomio|Demencia|Disparate
+CORDURA|Sensatez|Mente|Juicio|Razón
+INOCENCIA|Niño|Culpable|Pureza|Ingenuo
+MALICIA|Mala intención|Pícaro|Maldad|Picardía
+ACENTO|Tilde|Pronunciar|Extranjero|Sílaba
+DECRETO|Ley|Gobierno|Orden|Firmar
+DESPIDO|Trabajo|Echar|Indemnización|Paro
+CONSIGNA|Equipaje|Estación|Orden|Lema
+CLAUSTRO|Monasterio|Patio|Profesores|Columnas
+CADALSO|Ejecución|Tarima|Verdugo|Horca
+PICOTA|Castigo|Plaza|Vergüenza|Cereza
+RETABLO|Altar|Iglesia|Pinturas|Dorado
+RUBRICA|Firma|Garabato|Evaluación|Trazo
+ESCARAPELA|Insignia|Colores|Patria|Cinta
+ESCALINATA|Escalera|Exterior|Grande|Piedra
+ARCADA|Arco|Soportal|Náusea|Columnas
+ARCON|Baúl|Madera|Guardar|Tapa
+GALERA|Barco|Remeros|Esclavos|Romano
+GARITA|Centinela|Caseta|Vigilancia|Cuartel
+GUANTELETE|Armadura|Mano|Caballero|Acero
+LEVITA|Chaqueta|Larga|Siglo XIX|Elegante
+MATRACA|Ruido|Girar|Semana Santa|Madera
+ALTILLO|Desván|Armario|Arriba|Guardar
+ALHAJA|Joya|Valiosa|Tesoro|Joyero
+ALQUIMIA|Oro|Piedra filosofal|Transmutar|Magia
+ASCUA|Brasa|Fuego|Roja|Carbón
+ASERRADERO|Madera|Troncos|Sierra|Tablas
+BASTIDOR|Bordado|Marco|Tela|Lienzo
+BOQUILLA|Instrumento|Pipa|Cigarrillo|Labios
+CANALON|Tejado|Agua|Lluvia|Desagüe
+CARBONERA|Carbón|Sótano|Almacén|Negro
+COMEDERO|Animales|Pienso|Pájaros|Comida
+TURBERA|Musgo|Humedal|Combustible|Irlanda
+TROMBA|Agua|Tornado|Mar|Remolino
+GALERNA|Temporal|Cantábrico|Viento|Repentino
+OLIVO|Aceitunas|Árbol|Paz|Mediterráneo

@@ -1,7 +1,9 @@
 // Verifica los niveles de todos los idiomas: ids seguidos, 4 pistas, respuestas sin repetir (ni con o sin
 // tilde), letras válidas, largo que cabe en las casillas y que ninguna pista contenga la respuesta.
-// Uso: node scripts/niveles/verificar.mjs
-import { readdirSync, readFileSync } from "node:fs";
+// También comprueba que las listas de scripts/niveles/nuevos estén alineadas: mismos archivos y mismo
+// número de niveles entre cada marca «# id» en todos los idiomas, para que cada nivel sea la misma palabra.
+// Uso: node scripts/niveles/verificar.mjs [--desde <id>]   (--desde muestra solo los problemas desde ese nivel)
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 
 const ROOT = new URL("../../assets/data/topics/", import.meta.url);
 export const LANGS = ["es", "en", "pt", "fr", "it", "de", "ru", "ja", "zh", "ko"];
@@ -87,13 +89,41 @@ export function check(lang, levels) {
   return problems;
 }
 
+/** Tamaño de cada tramo de las listas nuevas, cortado por los archivos y las marcas «# id». */
+export function sections(lang) {
+  const dir = new URL(`../niveles/nuevos/${lang}/`, import.meta.url);
+  if (!existsSync(dir)) return [];
+  const out = [];
+  for (const file of readdirSync(dir).filter((f) => f.endsWith(".txt")).sort()) {
+    let name = file;
+    let size = 0;
+    for (const line of readFileSync(new URL(file, dir), "utf8").split(/\r?\n/)) {
+      const text = line.trim();
+      if (text.startsWith("#")) {
+        if (size) out.push(`${name}:${size}`);
+        name = `${file} ${text}`;
+        size = 0;
+      } else if (text) size++;
+    }
+    if (size) out.push(`${name}:${size}`);
+  }
+  return out;
+}
+
 if (process.argv[1]?.endsWith("verificar.mjs")) {
+  const flag = process.argv.indexOf("--desde");
+  const from = flag > 0 ? Number(process.argv[flag + 1]) : 0;
   let total = 0;
   const counts = {};
+  const reference = sections("es");
   for (const lang of LANGS) {
     const levels = loadLanguage(lang);
     counts[lang] = levels.length;
-    const problems = check(lang, levels);
+    const problems = check(lang, levels).filter((p) => Number(p.match(/#(\d+)/)[1]) >= from);
+    const mine = sections(lang);
+    const common = Math.min(mine.length, reference.length);
+    for (let i = 0; i < common; i++)
+      if (mine[i] !== reference[i]) problems.push(`${lang}: tramo ${mine[i]} no coincide con es ${reference[i]}`);
     total += problems.length;
     for (const p of problems.slice(0, 40)) console.log(p);
     if (problems.length > 40) console.log(`… y ${problems.length - 40} más en ${lang}`);
