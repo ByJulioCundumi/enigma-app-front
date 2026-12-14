@@ -1,0 +1,505 @@
+# 6001
+RHONE|River|Lyon|Geneva|Camargue
+GARONNE|River|Bordeaux|Toulouse|France
+PO|River|Italy|Turin|Padan Plain
+ARNO|River|Florence|Pisa|Tuscany
+YENISEI|River|Siberia|Arctic|Krasnoyarsk
+LIMPOPO|River|South Africa|Kipling|Mozambique
+MISSOURI|River|United States|Tributary|Mississippi
+NERVION|River|Bilbao|Estuary|Guggenheim
+BIDASOA|River|Border|Irun|Hendaye
+TURIA|River|Valencia|Garden|Old riverbed
+GENIL|River|Granada|Sierra Nevada|Tributary
+PISUERGA|River|Valladolid|Proverb|Castile
+MANZANARES|River|Madrid|Toledo Bridge|Madrid Rio
+JARAMA|River|Madrid|Racetrack|Battle
+HENARES|River|Alcala|Guadalajara|Corridor
+TORMES|River|Salamanca|Lazarillo|Roman bridge
+ESLA|River|Leon|Zamora|Tributary
+NALON|River|Asturias|Mining basin|Langreo
+ARGA|River|Pamplona|Navarre|Puente la Reina
+CINCA|River|Huesca|Monzon|Tributary
+SEGRE|River|Lleida|Puigcerda|Tributary
+LLOBREGAT|River|Barcelona|Delta|Montserrat
+TER|River|Girona|Ripoll|Catalonia
+MOSELLE|River|Wine|Trier|Luxembourg
+MEUSE|River|Liege|Verdun|Belgium
+SCHELDT|River|Antwerp|Ghent|Belgium
+NECKAR|River|Heidelberg|Stuttgart|Germany
+DRAVA|River|Austria|Croatia|Slovenia
+SAVA|River|Belgrade|Zagreb|Ljubljana
+TISZA|River|Hungary|Tributary|Danube
+DNIESTER|River|Moldova|Ukraine|Black Sea
+NEVA|River|Saint Petersburg|Ladoga|Hermitage
+DAUGAVA|River|Riga|Latvia|Baltic
+PECHORA|River|Russia|Urals|Arctic
+KAMA|River|Russia|Perm|Tributary
+IRTYSH|River|Siberia|Omsk|Kazakhstan
+HELMAND|River|Afghanistan|Desert|Kandahar
+BRAHMAPUTRA|River|Tibet|Bangladesh|Assam
+SALWEEN|River|Myanmar|Thailand|Tibet
+IRRAWADDY|River|Myanmar|Mandalay|Yangon
+OKAVANGO|River|Delta|Botswana|Kalahari
+UBANGI|River|Bangui|Tributary|Congo
+KASAI|River|Angola|Tributary|Congo
+HUDSON|River|New York|Manhattan|Plane landing
+OHIO|River|Pittsburgh|Cincinnati|Tributary
+TENNESSEE|River|Knoxville|Chattanooga|Dam
+FRASER|River|Vancouver|Salmon|Canada
+MACKENZIE|River|Canada|Arctic|Great Slave Lake
+LERMA|River|Mexico|Chapala|Toluca
+USUMACINTA|River|Guatemala|Tabasco|Maya
+GRIJALVA|River|Tabasco|Chiapas|Villahermosa
+CAUCA|River|Colombia|Tributary|Magdalena
+ATRATO|River|Choco|Colombia|Rainy
+MARANON|River|Peru|Amazon|Andes
+UCAYALI|River|Peru|Pucallpa|Amazon
+XINGU|River|Brazil|Belo Monte|Amazon
+TOCANTINS|River|Brazil|Palmas|Belem
+PILCOMAYO|River|Chaco|Paraguay|Bolivia
+BIOBIO|River|Chile|Concepcion|Mapuche
+MAULE|River|Chile|Talca|Wine
+DARLING|River|Australia|Tributary|Murray
+MURRAY|River|Australia|Adelaide|Darling
+WAIKATO|River|New Zealand|Hamilton|Maori
+JUNGFRAU|Mountain|Switzerland|Bern|Maiden
+ALMANZOR|Peak|Gredos|Avila|Warlord
+MONCAYO|Mountain|Zaragoza|Soria|Becquer
+TOUBKAL|Mountain|Morocco|Atlas|Marrakesh
+STROMBOLI|Volcano|Aeolian|Sicily|Rossellini
+KRAKATOA|Volcano|Indonesia|1883|Eruption
+IZTACCIHUATL|Volcano|Mexico|Sleeping woman|Popocatepetl
+RAINIER|Volcano|Seattle|Washington|Glacier
+LHOTSE|Mountain|Himalaya|Everest|Eight-thousander
+MAKALU|Mountain|Himalaya|Nepal|Eight-thousander
+DHAULAGIRI|Mountain|Himalaya|Nepal|White
+MANASLU|Mountain|Nepal|Eight-thousander|Himalaya
+CHO OYU|Mountain|Tibet|Eight-thousander|Turquoise goddess
+NANGA PARBAT|Mountain|Pakistan|Killer|Eight-thousander
+KOSCIUSZKO|Mount|Australia|Highest|Polish
+SAJAMA|Volcano|Bolivia|Snowy|Oruro
+FITZ ROY|Peak|Patagonia|Chalten|Climbing
+TRONADOR|Peak|Bariloche|Andes|Glacier
+OSORNO|Volcano|Chile|Llanquihue|Cone
+VILLARRICA|Volcano|Chile|Pucon|Active
+LANIN|Volcano|Neuquen|Argentina|Chile
+MAUNA KEA|Volcano|Hawaii|Telescopes|Dormant
+MAUNA LOA|Volcano|Hawaii|Huge|Active
+KILAUEA|Volcano|Hawaii|Lava|Pele
+HEKLA|Volcano|Iceland|Gateway to hell|Active
+KATLA|Volcano|Iceland|Glacier|Subglacial
+MONTE PERDIDO|Peak|Ordesa|Huesca|Three Sisters
+POSETS|Peak|Huesca|Pyrenees|Benasque
+MALADETA|Massif|Pyrenees|Aneto|Benasque
+GREDOS|Range|Avila|Ibex|Almanzor
+GUADARRAMA|Range|Madrid|Segovia|Navacerrada
+PENALARA|Peak|Madrid|Guadarrama|Lagoon
+URBION|Peaks|Soria|Douro|Black Lagoon
+TABOR|Mount|Galilee|Transfiguration|Israel
+HERMON|Mount|Golan|Snow|Lebanon
+ATHOS|Mount|Greece|Monasteries|Monks
+PARNASSUS|Mount|Delphi|Muses|Poets
+# 6101
+HELIKON|Mount|Boeotia|Muses|Hippocrene
+PELION|Mount|Thessaly|Centaurs|Ossa
+TAYGETUS|Mount|Sparta|Peloponnese|Range
+PINDUS|Range|Greece|Epirus|Thessaly
+KAZBEK|Mount|Georgia|Prometheus|Caucasus
+SNOWDON|Mount|Wales|Highest|Railway
+BEN NEVIS|Mount|Scotland|Highest|Fort William
+MARMOLADA|Mountain|Dolomites|Glacier|Queen
+ORTLER|Mountain|South Tyrol|Alps|Italy
+ZUGSPITZE|Mountain|Germany|Highest|Bavaria
+TATRAS|Mountains|Slovakia|Poland|Zakopane
+CARPATHIANS|Range|Romania|Transylvania|Dracula
+APENNINES|Range|Italy|Backbone|Spine
+PYRENEES|Range|France|Spain|Andorra
+CAUCASUS|Range|Georgia|Elbrus|Europe and Asia
+ROCKIES|Mountains|Colorado|Canada|Range
+APPALACHIANS|Mountains|United States|East|Trail
+KARAKORAM|Range|Pakistan|K2|Glaciers
+HINDU KUSH|Range|Afghanistan|Pakistan|Asia
+PAMIRS|Range|Tajikistan|Roof of the world|Plateau
+TIAN SHAN|Range|Kyrgyzstan|Celestial Mountains|China
+ALTAI|Range|Mongolia|Siberia|Kazakhstan
+ZAGROS|Range|Iran|Iraq|Kurdistan
+CELEBES|Island|Indonesia|Sulawesi|Odd shape
+CORFU|Island|Greece|Ionian|Sissi
+CABRERA|Island|Balearics|National park|Majorca
+TABARCA|Island|Alicante|Santa Pola|Marine reserve
+AROUSA|Island|Galicia|Estuary|Pontevedra
+HAINAN|Island|China|Tropical|Sanya
+HOKKAIDO|Island|Japan|Sapporo|North
+HONSHU|Island|Japan|Tokyo|Main
+KYUSHU|Island|Japan|Nagasaki|South
+SAKHALIN|Island|Russia|Pacific|Chekhov
+LUZON|Island|Philippines|Manila|Large
+MINDANAO|Island|Philippines|Davao|South
+LOMBOK|Island|Indonesia|Bali|Rinjani
+KOMODO|Island|Indonesia|Dragon|Monitor lizard
+NEW GUINEA|Island|Papua|Pacific|Large
+BORA BORA|Island|Polynesia|Lagoon|Tahiti
+CHILOE|Island|Chile|Stilt houses|Churches
+FALKLANDS|Islands|South Atlantic|Malvinas|Stanley
+HISPANIOLA|Island|Haiti|Dominican|Columbus
+MARTINIQUE|Island|Caribbean|France|Josephine
+GUADELOUPE|Island|Caribbean|France|Butterfly
+ARUBA|Island|Caribbean|Netherlands|Venezuela
+CURACAO|Island|Caribbean|Blue liqueur|Willemstad
+BONAIRE|Island|Caribbean|Diving|Flamingos
+NEWFOUNDLAND|Island|Canada|Banks|Dog
+BAFFIN|Island|Canada|Arctic|Inuit
+SVALBARD|Islands|Norway|Arctic|Seed vault
+FAROE|Islands|Denmark|Atlantic|Sheep
+SHETLAND|Islands|Scotland|Pony|Wool
+ORKNEY|Islands|Scotland|Neolithic|Scapa Flow
+HEBRIDES|Islands|Scotland|Lewis|Atlantic
+SKYE|Island|Scotland|Hebrides|Bridge
+IONA|Island|Scotland|Monastery|Saint Columba
+GUERNSEY|Island|Channel|Victor Hugo|Cow
+WIGHT|Island|England|Festival|Osborne
+ISCHIA|Island|Naples|Spas|Capri
+LAMPEDUSA|Island|Italy|The Leopard|Pelagie
+PANTELLERIA|Island|Sicily|Capers|Tunisia
+MIKONOS|Island|Cyclades|Windmills|Party
+NAXOS|Island|Cyclades|Ariadne|Largest
+LESBOS|Island|Greece|Sappho|Mytilene
+CHIOS|Island|Greece|Mastic|Homer
+SAMOS|Island|Greece|Pythagoras|Wine
+ITHACA|Island|Greece|Ulysses|Penelope
+KEFALONIA|Island|Ionian|Captain Corelli|Greece
+ZANTE|Island|Ionian|Shipwreck|Zakynthos
+EUBOEA|Island|Greece|Aegean|Chalcis
+DJERBA|Island|Tunisia|Synagogue|Lotus-eaters
+SOCOTRA|Island|Yemen|Dragon tree|Indian Ocean
+ALTAIR|Star|Aquila|Summer Triangle|Bright
+DENEB|Star|Cygnus|Tail|Summer Triangle
+CAPELLA|Star|Auriga|Goat|Yellow
+POLLUX|Star|Gemini|Castor|Twin
+SPICA|Star|Virgo|Blue|Wheat
+REGULUS|Star|Leo|Heart|King
+ACHERNAR|Star|Eridanus|Flattened|Southern
+FOMALHAUT|Star|Piscis Austrinus|Mouth|Autumn
+ALGOL|Star|Perseus|Medusa|Variable
+MIZAR|Star|Big Dipper|Double|Alcor
+BELLATRIX|Star|Orion|Shoulder|Warrior
+IO|Moon|Jupiter|Volcanoes|Galileo
+GANYMEDE|Moon|Jupiter|Largest|Galileo
+CALLISTO|Moon|Jupiter|Craters|Galileo
+ENCELADUS|Moon|Saturn|Geysers|Ice
+PHOBOS|Moon|Mars|Fear|Larger
+DEIMOS|Moon|Mars|Terror|Smaller
+MIMAS|Moon|Saturn|Crater|Death Star
+TETHYS|Moon|Saturn|Canyon|Ice
+DIONE|Moon|Saturn|Ice|Cassini
+IAPETUS|Moon|Saturn|Two colors|Ridge
+HYPERION|Moon|Saturn|Sponge|Irregular
+MIRANDA|Moon|Uranus|Cliff|Shakespeare
+ARIEL|Moon|Uranus|Shakespeare|Bright
+UMBRIEL|Moon|Uranus|Dark|Pope
+TITANIA|Moon|Uranus|Largest|Fairy queen
+OBERON|Moon|Uranus|Fairy king|Outer
+CERES|Dwarf planet|Asteroids|Piazzi|Roman goddess
+# 6201
+VESTA|Asteroid|Hearth goddess|Dawn|Bright
+HYGIEA|Asteroid|Belt|Health|Round
+ERIS|Dwarf planet|Discord|Pluto|Dysnomia
+HAUMEA|Dwarf planet|Elongated|Hawaii|Ring
+MAKEMAKE|Dwarf planet|Easter Island|Kuiper Belt|God
+SEDNA|Dwarf planet|Inuit|Distant|Red
+HYADES|Cluster|Taurus|Aldebaran|Nymphs
+CEPHEUS|Constellation|King|Cassiopeia|Andromeda
+BOOTES|Constellation|Arcturus|Herdsman|Great Bear
+CRUX|Constellation|Austral|Flag|Southern Cross
+LITTLE DIPPER|Constellation|Polaris|Small bear|North
+CANIS MAJOR|Constellation|Sirius|Dog|Orion
+AURIGA|Constellation|Charioteer|Capella|Goat
+OPHIUCHUS|Constellation|Serpent bearer|Asclepius|Zodiac
+ERIDANUS|Constellation|River|Achernar|Phaethon
+RED GIANT|Star|Old|Swollen|Betelgeuse
+NOVA|Star|Explosion|New|Sudden glow
+STAR CLUSTER|Stars|Group|Globular|Open
+APOGEE|Orbit|Farthest|Moon|Peak
+PERIGEE|Orbit|Closest|Moon|Supermoon
+ECLIPTIC|Sun's path|Zodiac|Plane|Eclipses
+AZIMUTH|Angle|Horizon|Compass|North
+OCCULTATION|Astronomy|Covering|Moon|Star
+TRANSIT|Astronomy|Venus|Solar disk|Passage
+OPPOSITION|Astronomy|Mars|Opposite|Sun
+PARALLAX|Distance|Angle|Star|Shift
+PHOTOSPHERE|Sun|Surface|Light|Layer
+CHROMOSPHERE|Sun|Layer|Red|Eclipse
+SOLAR FLARE|Sun|Outburst|Explosion|X-rays
+FIREBALL|Meteor|Bright|Bolide|Sky
+PERSEIDS|Shower|August|Tears|Saint Lawrence
+LEONIDS|Shower|November|Tempel|Leo
+GEMINIDS|Shower|December|Phaethon|Gemini
+TETRAHEDRON|Polyhedron|Four faces|Triangles|Pyramid
+OCTAHEDRON|Polyhedron|Eight faces|Triangles|Platonic
+DODECAHEDRON|Polyhedron|Twelve faces|Pentagons|Platonic
+ICOSAHEDRON|Polyhedron|Twenty faces|Triangles|Die
+HEXAHEDRON|Polyhedron|Six faces|Cube|Regular
+RHOMBOID|Parallelogram|Oblique|Sides|Shape
+TRAPEZIUM|Quadrilateral|Irregular|No parallels|Shape
+HEPTAGON|Polygon|Seven sides|Shape|Coin
+NONAGON|Polygon|Nine sides|Shape|Enneagram
+DECAGON|Polygon|Ten sides|Shape|Regular
+DODECAGON|Polygon|Twelve sides|Shape|Pound coin
+HELIX|Spiral|Screw|DNA|Coil
+BISECTOR|Line|Angle|Half|Incenter
+MEDIATRIX|Line|Segment|Perpendicular|Circumcenter
+APOTHEM|Polygon|Center|Side|Distance
+SECANT|Line|Cuts|Circle|Two points
+TANGENT|Line|Touches|One point|Curve
+SEMICIRCLE|Half|Circle|Arc|Diameter
+ACUTE|Angle|Under ninety|Closed|Small
+OBTUSE|Angle|Over ninety|Open|Dull
+SCALENE|Triangle|Unequal sides|Different|Shape
+ISOSCELES|Triangle|Two equal sides|Shape|Base
+EQUILATERAL|Triangle|Equal sides|Regular|Shape
+CENTROID|Triangle|Medians|Gravity|Center
+ORTHOCENTER|Triangle|Altitudes|Point|Center
+INCENTER|Triangle|Angle bisectors|Inscribed|Center
+CIRCUMCENTER|Triangle|Perpendiculars|Circumscribed|Center
+SINE|Trigonometry|Opposite side|Hypotenuse|Function
+COSINE|Trigonometry|Adjacent side|Hypotenuse|Function
+EXPONENT|Power|Number|Small|Up high
+MATRIX|Table|Rows|Columns|Algebra
+VECTOR|Arrow|Direction|Magnitude|Sense
+MULTINOMIAL|Algebra|Terms|Degree|Expression
+BINOMIAL|Algebra|Two terms|Newton|Square
+MONOMIAL|Algebra|One term|Coefficient|Expression
+MINUEND|Subtraction|First|Number|Larger
+SUBTRAHEND|Subtraction|Second|Number|Taken away
+ADDEND|Addition|Term|Number|Sum
+ODD NUMBER|Integer|Not divisible|One|Three
+VARIANCE|Statistics|Spread|Square|Mean
+DEVIATION|Statistics|Standard|Spread|Sigma
+TOPOLOGY|Mathematics|Donut|Mug|Spaces
+DETERMINANT|Matrix|Number|Square|Algebra
+ARTICLE|Grammar|The|A|Determiner
+NOMINATIVE|Grammar|Subject case|Verb|Predicate
+PREDICATIVE|Grammar|To be|Copula|Complement
+VOCATIVE|Grammar|Calling|Comma|Case
+APPOSITION|Grammar|Noun|Beside|Explanation
+TRIPHTHONG|Grammar|Three vowels|Syllable|Fire
+INITIALISM|Letters|UN|Initials|Shorten
+ABBREVIATION|Shorten|Period|Etc|Word
+PARONYM|Word|Similar|Affect|Effect
+NEOLOGISM|Word|New|Coinage|Dictionary
+ARCHAISM|Word|Old|Disused|Thou
+ANGLICISM|Word|English|Loanword|Foreign
+GALLICISM|Word|French|Loanword|Foreign
+GERUND|Verb|Ing|Noun form|Form
+PARTICIPLE|Verb|Ed|Past|Form
+INFINITIVE|Verb|To|Base|Form
+SUBJUNCTIVE|Mood|Verb|Wish|Doubt
+IMPERATIVE|Mood|Verb|Command|Order
+INDICATIVE|Mood|Verb|Reality|Facts
+PRETERITE|Tense|Verb|Past|Simple
+CONDITIONAL|Tense|Verb|Would|Hypothesis
+EXAGGERATION|Figure|Overstatement|Rhetoric|Million times
+METONYMY|Figure|Rhetoric|Contiguity|Name
+SYNECDOCHE|Figure|Part for whole|Rhetoric|Trope
+# 6301
+EPITHET|Adjective|Snow-white|Rhetoric|Descriptive
+HYPERBATON|Figure|Altered order|Rhetoric|Gongora
+POLYSYNDETON|Figure|Many ands|Conjunctions|Rhetoric
+ASYNDETON|Figure|No links|Commas|Rhetoric
+CHIASMUS|Figure|Crossing|Symmetry|Rhetoric
+PLEONASM|Redundancy|Go up upward|Figure|Surplus
+EUPHEMISM|Soft word|Disguise|Taboo|Delicate
+TERCET|Stanza|Three lines|Sonnet|Dante
+PENTAMETER|Verse|Five feet|Sonnet|Iambic
+ALEXANDRINE|Verse|Twelve syllables|Hemistich|Racine
+OCTOSYLLABLE|Verse|Eight syllables|Ballad|Short meter
+CAESURA|Pause|Verse|Hemistich|Break
+ECLOGUE|Poem|Shepherds|Virgil|Bucolic
+APOLOGUE|Tale|Moral|Fable|Short
+EPISTOLARY|Novel|Letters|Correspondence|Genre
+COLOPHON|Book|Ending|Printing|Imprint
+BRIGADE|Unit|Army|Regiments|General
+SUBALTERN|Rank|Junior officer|Army|Grade
+ENSIGN|Rank|Officer|Flag|Grade
+MAJOR|Rank|Officer|Battalion|Grade
+MARSHAL|Rank|Highest|Napoleon|Field
+CABIN BOY|Sailor|Apprentice|Ship|Young
+PLATOON|Unit|Soldiers|Firing squad|Squad
+BATTALION|Unit|Companies|Army|Major
+REGIMENT|Unit|Colonel|Battalions|Army
+ARMY|Land|Soldiers|Armed forces|Troops
+COHORT|Rome|Legion|Unit|Ten
+CENTURIA|Rome|Hundred|Centurion|Unit
+PHALANX|Macedonia|Spears|Formation|Finger bone
+TERCIO|Flanders|Infantry|Pikes|Unit
+FLEET|Ships|Group|Naval|Fishing
+ARMADA|Navy|Invincible|Ships|War
+SQUADRON|Aircraft|Group|Formation|Small
+VANGUARD|Front|Advance|Art|Troops
+REARGUARD|Behind|Troops|End|Tail
+FLANK|Side|Edge|Attack|Army
+BARRICADE|Obstacle|Street|Revolution|Defense
+AMBUSH|Trap|Attack|Surprise|Hidden
+ARMISTICE|Ceasefire|Pact|War|End
+CAPITULATION|Surrender|Agreement|Defeat|Handover
+MUTINY|Rebellion|Bounty|Ship|Revolt
+DESERTER|Soldier|Leaves|Escape|Traitor
+SAPPER|Soldier|Engineer|Trenches|Mines
+GRENADIER|Soldier|Grenade|Tall|Guards
+HUSSAR|Soldier|Cavalry|Hungary|Light
+CROSSBOWMAN|Soldier|Crossbow|Bolt|Medieval
+SLINGER|Soldier|Sling|Balearics|Stones
+PRAETORIUM|Guard|Emperor|Rome|Escort
+HOPLITE|Soldier|Greek|Shield|Spear
+HOSPITALLER|Order|Malta|Knight|Saint John
+MERCENARY|Soldier|Pay|Fortune|Hired
+GUERRILLA|Fighter|Irregular|Hills|Band
+BLAZON|Shield|Arms|Lineage|Heraldry
+GULES|Heraldry|Red|Tincture|Color
+AZURE|Heraldry|Blue|Tincture|Color
+VERT|Heraldry|Green|Tincture|Color
+PURPURE|Heraldry|Violet|Tincture|Color
+VAIR|Heraldry|Fur|Bells|Blue and silver
+QUARTERLY|Shield|Four parts|Heraldry|Divided
+BORDURE|Heraldry|Border|Charge|Orle
+SALTIRE|Heraldry|X shape|Cross|Saint Andrew
+CHEVRON|Heraldry|Compass|Charge|Roof
+MANTLING|Heraldry|Ornament|Helm|Leaves
+CREST|Heraldry|Helm|Top|Plume
+DEVICE|Heraldry|Motto|Badge|Emblem
+MOTTO|Phrase|Shield|Slogan|Device
+TENANT|Heraldry|Holds|Human figure|Angel
+FLEUR DE LIS|Heraldry|France|Bourbon|Lily
+RAMPANT|Heraldry|Lion|Rearing|Claws
+MANTICORE|Creature|Lion|Scorpion|Persia
+LEVIATHAN|Monster|Sea|Bible|Hobbes
+BANSHEE|Spirit|Ireland|Wail|Death
+LOUP GAROU|Werewolf|Full moon|Silver|Shapeshift
+CHUPACABRA|Creature|Puerto Rico|Goats|Legend
+BASAJAUN|Mythology|Basque|Forest|Giant
+TRASGO|Goblin|Mischief|House|Legend
+MEIGA|Witch|Galicia|Spell|Galician
+SANTA COMPANA|Procession|Souls|Galicia|Night
+CUELEBRE|Serpent|Winged|Asturias|Xana
+XANA|Nymph|Asturias|Spring|Gold
+LLORONA|Legend|Mexican|Children|Weeping
+CADEJO|Dog|Legend|Central America|Black
+NAHUAL|Sorcerer|Animal|Mexico|Shapeshift
+CHOTIS|Dance|Madrid|Chulapo|Brick
+QUICKSTEP|Dance|Ballroom|Fast|Foxtrot
+ZOUK|Dance|Antilles|Brazil|Couple
+KIZOMBA|Dance|Angola|Couple|Slow
+FORRO|Dance|Brazil|Northeast|Accordion
+FREVO|Dance|Recife|Umbrella|Carnival
+HUAPANGO|Dance|Mexico|Huasteca|Tapping
+MARINERA|Dance|Peru|Handkerchief|Trujillo
+CUECA|Dance|Chile|Handkerchief|National
+CHACARERA|Dance|Argentina|Santiago|Folk
+MALAMBO|Dance|Argentina|Gaucho|Stomping
+JOROPO|Dance|Venezuela|Harp|Plains
+BAMBUCO|Dance|Colombia|Andean|Tiple
+MILONGA|Dance|Buenos Aires|Tango|Ballroom
+CANDOMBE|Dance|Uruguay|Drums|Montevideo
+DANZON|Dance|Cuba|Veracruz|Ballroom
+SIRTAKI|Dance|Greece|Zorba|Slow then fast
+# 6401
+KAZACHOK|Dance|Cossack|Squatting|Ukraine
+GAVOTTE|Dance|French|Baroque|Suite
+SARABANDE|Dance|Slow|Baroque|Suite
+PAVANE|Dance|Renaissance|Peacock|Ravel
+GIGUE|Dance|Fast|Suite|Jig
+ALLEMANDE|Dance|Baroque|Suite|Moderate
+CHACONNE|Dance|Variations|Bach|Baroque
+PASSACAGLIA|Dance|Variations|Ground bass|Baroque
+AURRESKU|Dance|Basque|Honor|Txistu
+ESPATADANTZA|Dance|Basque|Swords|Durango
+PALOTEO|Dance|Sticks|Aragon|Castile
+VERDIALES|Song|Malaga|Pandas|Festival
+SOLEA|Song|Flamenco|Solitude|Triana
+BULERIA|Song|Flamenco|Jerez|Clapping
+TANGUILLO|Song|Cadiz|Carnival|Flamenco
+SIGUIRIYA|Song|Flamenco|Deep song|Tragic
+PETENERA|Song|Flamenco|Bad luck|Paterna
+FARRUCA|Dance|Flamenco|Galician|Male
+ZAMBRA|Dance|Gypsy|Sacromonte|Granada
+PIPERADE|Dish|Basque|Peppers|Egg
+MARMITAKO|Stew|Tuna|Potato|Basque
+PORRUSALDA|Soup|Leeks|Potato|Basque
+EMPANADILLA|Pastry|Fried|Tuna|Small
+SOBRASADA|Sausage|Majorca|Paprika|Spread
+BOTILLO|Sausage|Bierzo|Leon|Ribs
+LACON|Pork|Shoulder|Turnip tops|Galicia
+CECINA|Meat|Cured|Leon|Beef
+CHISTORRA|Sausage|Navarre|Thin|Fried
+FUET|Sausage|Catalonia|Thin|Cured
+LONGANIZA|Sausage|Long|Pork|Aragon
+BUTIFARRA|Sausage|Catalonia|Beans|Grilled
+OXTAIL STEW|Stew|Cordoba|Wine|Tail
+SUQUET|Stew|Fish|Catalonia|Potato
+CALDERETA|Stew|Lobster|Minorca|Lamb
+FIDEUA|Dish|Gandia|Noodles|Seafood
+ALLIOLI|Sauce|Garlic|Oil|Mortar
+MOJO PICON|Sauce|Canaries|Spicy|Red
+GOFIO|Flour|Toasted|Canaries|Guanche
+PESTINOS|Sweet|Fried|Honey|Andalusia
+FILLOAS|Sweet|Galicia|Crepe|Carnival
+CASADIELLES|Sweet|Asturias|Walnuts|Fried
+PANELLETS|Sweet|All Saints|Pine nuts|Catalonia
+MANTECADO|Sweet|Christmas|Estepa|Lard
+SOBAO|Sponge cake|Cantabria|Pasiego|Butter
+QUICHE|Tart|Savory|Lorraine|Egg
+PORKOLT|Stew|Hungary|Paprika|Beef
+STROGANOFF|Stew|Russian|Cream|Beef
+BORSCHT|Soup|Beetroot|Ukraine|Red
+PIEROGI|Dumplings|Poland|Boiled|Potato
+MOUSSAKA|Dish|Greece|Eggplant|Bechamel
+TABBOULEH|Salad|Bulgur|Parsley|Lebanon
+TAGINE|Stew|Morocco|Pot|Conical
+SHAWARMA|Meat|Spit|Bread|Middle East
+SAMOSA|Pastry|India|Triangular|Fried
+GYOZA|Dumpling|Japan|Pan-fried|Pork
+UDON|Noodles|Japan|Thick|Wheat
+MOQUECA|Stew|Brazil|Fish|Coconut
+OSSOBUCO|Stew|Milan|Veal|Marrow
+FOCACCIA|Bread|Italy|Rosemary|Oil
+RONCAL|Cheese|Navarre|Sheep|Valley
+ZAMORANO|Cheese|Sheep|Cured|Castile
+GAMONEDO|Cheese|Asturias|Smoked|Blue
+AFUEGA PITU|Cheese|Asturias|Paprika|Cone
+STILTON|Cheese|English|Blue|Port
+MUNSTER|Cheese|Alsace|Orange rind|Strong
+TALEGGIO|Cheese|Lombardy|Square|Soft
+FONTINA|Cheese|Aosta|Fondue|Italy
+ASIAGO|Cheese|Veneto|Cow|Italy
+APPENZELLER|Cheese|Switzerland|Herbs|Hard
+PRIORAT|Wine|Tarragona|Slate|Red
+ALBARINO|Wine|White|Rias Baixas|Galicia
+VERDEJO|Grape|Rueda|White|Valladolid
+TEMPRANILLO|Grape|Red|Rioja|Ribera
+GRENACHE|Grape|Red|Aragon|Priorat
+MERLOT|Grape|Bordeaux|Red|Soft
+MALBEC|Grape|Mendoza|Argentina|Red
+SYRAH|Grape|Red|Rhone|Shiraz
+CHARDONNAY|Grape|White|Burgundy|Chablis
+SAUVIGNON|Grape|White|Loire|Sancerre
+RIESLING|Grape|White|Germany|Moselle
+CABERNET|Grape|Red|Bordeaux|Napa
+MUSCAT|Grape|Sweet|Malaga|Raisins
+PEDRO XIMENEZ|Wine|Sweet|Montilla|Raisins
+AMONTILLADO|Wine|Sherry|Poe|Cask
+OLOROSO|Wine|Sherry|Oxidative|Amber
+TXAKOLI|Wine|Basque|White|Poured high
+LAMBRUSCO|Wine|Sparkling|Red|Emilia
+CHIANTI|Wine|Tuscany|Black rooster|Red
+TOKAJI|Wine|Hungary|Sweet|King of wines
+CACHACA|Spirit|Brazil|Sugarcane|Caipirinha
+GRAPPA|Spirit|Italy|Pomace|Grape
+CALVADOS|Spirit|Apple|Normandy|Cider
+ARMAGNAC|Spirit|Gascony|Grape|Brandy
+BOURBON|Whiskey|Kentucky|Corn|Barrel
+SOJU|Liquor|Korea|Rice|Green bottle
+KVASS|Drink|Russia|Bread|Fermented
+MEAD|Drink|Honey|Vikings|Fermented
+QUEIMADA|Drink|Galicia|Spell|Pomace brandy
+DAIQUIRI|Cocktail|Rum|Lime|Hemingway
+CAIPIRINHA|Cocktail|Brazil|Lime|Cachaca

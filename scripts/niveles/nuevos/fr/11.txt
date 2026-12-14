@@ -1,0 +1,505 @@
+# 5501
+TITICACA|Lac|Pérou|Bolivie|Andes
+TANGANYIKA|Lac|Afrique|Tanzanie|Profond
+BAIKAL|Lac|Sibérie|Profond|Russie
+LADOGA|Lac|Russie|Saint-Pétersbourg|Europe
+ONEGA|Lac|Russie|Carélie|Nord
+BALATON|Lac|Hongrie|Mer hongroise|Été
+CONSTANCE|Lac|Allemagne|Suisse|Rhin
+LEMAN|Lac|Genève|Suisse|Évian
+GARDE|Lac|Italie|Vérone|Grand
+MAJEUR|Lac|Italie|Suisse|Locarno
+LOMOND|Lac|Écosse|Loch|Glasgow
+ERIE|Lac|Grands Lacs|Ohio|Canada
+ONTARIO|Lac|Toronto|Grands Lacs|Canada
+MICHIGAN|Lac|Chicago|Grands Lacs|États-Unis
+ARAL|Mer|Kazakhstan|Asséchée|Disparaît
+TURKANA|Lac|Kenya|Jade|Afrique
+MARACAIBO|Lac|Venezuela|Pétrole|Zulia
+ATITLAN|Lac|Guatemala|Volcans|Maya
+TAHOE|Lac|Californie|Nevada|Ski
+BALKHACH|Lac|Kazakhstan|Mi-salé|Asie
+OURMIA|Lac|Iran|Salé|Asie
+TIBERIADE|Lac|Galilée|Israël|Jésus
+ENRIQUILLO|Lac|Dominicaine|Salé|Crocodiles
+POOPO|Lac|Bolivie|Oruro|Asséché
+LLANQUIHUE|Lac|Chili|Osorno|Sud
+SANABRIA|Lac|Zamora|Glaciaire|Espagne
+BANYOLES|Lac|Gérone|Aviron|Catalogne
+GOBI|Désert|Mongolie|Chine|Froid
+KGALAGADI|Désert|Botswana|Kalahari|Bushmen
+ATACAMA|Désert|Chili|Sec|Observatoire
+NAMIB|Désert|Namibie|Dunes|Côte
+MOJAVE|Désert|Californie|Las Vegas|Nevada
+TAKLAMAKAN|Désert|Chine|Xinjiang|Route de la soie
+THAR|Désert|Inde|Pakistan|Rajasthan
+OGADEN|Désert|Éthiopie|Somali|Aride
+DANAKIL|Désert|Éthiopie|Afar|Chaud
+MONEGROS|Désert|Aragon|Huesca|Aride
+BARDENAS|Désert|Navarre|Reales|Aride
+KARAKOUM|Désert|Turkménistan|Sable noir|Asie
+KYZYLKOUM|Désert|Ouzbékistan|Sable rouge|Asie
+SIMPSON|Désert|Australie|Dunes rouges|Outback
+TANAMI|Désert|Australie|Nord|Aride
+SECHURA|Désert|Pérou|Piura|Côte
+IGUAZU|Chutes|Argentine|Brésil|Gorge du Diable
+NIAGARA|Chutes|Canada|New York|Tonneau
+KAIETEUR|Chutes|Guyana|Jungle|Saut
+GULLFOSS|Cascade|Islande|Cercle d'or|Glace
+DETTIFOSS|Cascade|Islande|Puissante|Nord
+TUGELA|Cascade|Afrique du Sud|Drakensberg|Haute
+SUTHERLAND|Cascade|Nouvelle-Zélande|Milford|Haute
+KRIMML|Cascade|Autriche|Salzbourg|Alpes
+PLITVICE|Lacs|Croatie|Cascades|Parc
+BASASEACHI|Cascade|Mexique|Chihuahua|Canyon
+GOCTA|Cascade|Pérou|Amazonas|Haute
+GIBRALTAR|Détroit|Rocher|Tarifa|Colonnes
+BOSPHORE|Détroit|Istanbul|Turquie|Pont
+DARDANELLES|Détroit|Turquie|Gallipoli|Hellespont
+MAGELLAN|Détroit|Chili|Patagonie|Navigateur
+BERING|Détroit|Alaska|Russie|Sibérie
+ORMUZ|Détroit|Iran|Golfe Persique|Pétrole
+MALACCA|Détroit|Malaisie|Sumatra|Singapour
+MESSINE|Détroit|Sicile|Calabre|Italie
+BONIFACIO|Bouches|Corse|Sardaigne|Détroit
+KERTCH|Détroit|Crimée|Pont|Mer Noire
+DRAKE|Passage|Cap Horn|Antarctique|Vagues
+SKAGERRAK|Détroit|Norvège|Danemark|Baltique
+KATTEGAT|Détroit|Danemark|Suède|Baltique
+ORESUND|Détroit|Copenhague|Malmö|Pont
+OTRANTE|Canal|Italie|Albanie|Adriatique
+ADRIATIQUE|Mer|Italie|Croatie|Venise
+IONIENNE|Mer|Grèce|Corfou|Italie
+EGEE|Mer|Grèce|Îles|Turquie
+TYRRHENIENNE|Mer|Italie|Sardaigne|Naples
+LIGURIENNE|Mer|Gênes|Monaco|Riviera
+CANTABRIQUE|Mer|Nord de l'Espagne|Rude|Golfe
+ALBORAN|Mer|Malaga|Île|Méditerranée
+MARMARA|Mer|Turquie|Istanbul|Intérieure
+AZOV|Mer|Crimée|Russie|Peu profonde
+CASPIENNE|Mer|Fermée|Caviar|Bakou
+ANDAMAN|Mer|Thaïlande|Îles|Océan Indien
+SARGASSES|Mer|Algues|Atlantique|Bermudes
+BEAUFORT|Mer|Arctique|Alaska|Échelle vent
+BARENTS|Mer|Arctique|Mourmansk|Norvège
+OKHOTSK|Mer|Russie|Kamtchatka|Glace
+WEDDELL|Mer|Antarctique|Phoques|Glace
+TOMBOUCTOU|Ville|Mali|Niger|Manuscrits
+SAMARCANDE|Ville|Ouzbékistan|Route de la soie|Mosquées
+BOUKHARA|Ville|Ouzbékistan|Route de la soie|Ancienne
+PALMYRE|Ruines|Syrie|Oasis|Zénobie
+BABYLONE|Antique|Mésopotamie|Jardins|Tour
+NINIVE|Antique|Assyrie|Mossoul|Jonas
+QART HADASHT|Antique|Tunisie|Hannibal|Carthage
+MYCENES|Ruines|Grèce|Agamemnon|Porte des Lions
+POMPEI|Ruines|Vésuve|Cendres|Naples
+HERCULANUM|Ruines|Vésuve|Romaine|Naples
+EPHESE|Ruines|Turquie|Bibliothèque|Artémis
+PERSEPOLIS|Ruines|Iran|Darius|Perse
+BAGAN|Temples|Birmanie|Pagodes|Plaine
+TIKAL|Ruines|Guatemala|Maya|Pyramides
+PALENQUE|Ruines|Chiapas|Maya|Pakal
+# 5601
+COPAN|Ruines|Honduras|Maya|Escalier
+NAZCA|Lignes|Pérou|Désert|Colibri
+TIWANAKU|Ruines|Bolivie|Porte du Soleil|Titicaca
+CNOSSOS|Palais|Crète|Minotaure|Labyrinthe
+DELPHES|Oracle|Grèce|Apollon|Pythie
+OLYMPIE|Sanctuaire|Grèce|Jeux|Zeus
+THEBES|Antique|Égypte|Grèce|Œdipe
+MEMPHIS|Antique|Égypte|Capitale|Pharaons
+LOUXOR|Temple|Égypte|Nil|Thèbes
+KARNAK|Temple|Égypte|Amon|Colonnes
+GIZEH|Pyramides|Égypte|Sphinx|Khéops
+ITALICA|Ruines|Séville|Romaine|Trajan
+NUMANCE|Ruines|Soria|Celtibère|Siège
+SAGONTE|Ville|Valence|Hannibal|Théâtre romain
+AMPURIAS|Ruines|Gérone|Grecque|Romaine
+ATAPUERCA|Site|Burgos|Fossiles|Hominidés
+ALTAMIRA|Grotte|Cantabrie|Bisons|Peintures
+CARNAC|Mégalithes|Bretagne|Menhirs|Alignements
+NEWGRANGE|Tumulus|Irlande|Solstice|Néolithique
+OUROUK|Antique|Sumer|Gilgamesh|Mésopotamie
+PERSEPHONE|Déesse|Déméter|Hadès|Printemps
+HESTIA|Déesse|Foyer|Feu|Olympe
+NEMESIS|Déesse|Vengeance|Justice|Ennemi
+HECATE|Déesse|Magie|Carrefours|Nuit
+GAEA|Déesse|Terre|Mère|Ouranos
+RHEA|Titanide|Cronos|Mère|Zeus
+PROMETHEE|Titan|Feu|Aigle|Foie
+PENELOPE|Ithaque|Tisser|Épouse|Attente
+HECTOR|Troie|Prince|Achille|Priam
+AGAMEMNON|Roi|Mycènes|Troie|Iphigénie
+MENELAS|Roi|Sparte|Hélène|Troie
+PRIAM|Roi|Troie|Hector|Pâris
+CASSANDRE|Prophétesse|Troie|Apollon|Jamais crue
+ENEE|Troyen|Virgile|Rome|Énéide
+JASON|Héros|Argonautes|Toison d'or|Médée
+MEDEE|Magicienne|Colchide|Jason|Tragédie
+ARIANE|Crète|Fil|Thésée|Labyrinthe
+BELLEROPHON|Héros|Pégase|Chimère|Corinthe
+OEDIPE|Roi|Thèbes|Sphinx|Complexe
+ANTIGONE|Tragédie|Sophocle|Frère|Thèbes
+EURYDICE|Nymphe|Orphée|Enfers|Regard en arrière
+MIDAS|Roi|Or|Toucher|Oreilles d'âne
+SISYPHE|Châtiment|Rocher|Montagne|Éternel
+TANTALE|Châtiment|Soif|Faim|Supplice
+CHARON|Passeur|Styx|Obole|Enfers
+POLYPHEME|Cyclope|Ulysse|Œil|Grotte
+SCYLLA|Monstre|Détroit|Six têtes|Odyssée
+CHARYBDE|Monstre|Tourbillon|Détroit|Odyssée
+CIRCE|Magicienne|Cochons|Ulysse|Île
+CALYPSO|Nymphe|Ulysse|Île|Sept ans
+DRYADE|Nymphe|Arbre|Forêt|Chêne
+NAIADE|Nymphe|Source|Rivière|Eau douce
+NEREIDE|Nymphe|Mer|Nérée|Vagues
+CALLIOPE|Muse|Poésie épique|Homère|Éloquence
+TERPSICHORE|Muse|Danse|Lyre|Ballet
+CLIO|Muse|Histoire|Rouleau|Renommée
+THALIE|Muse|Comédie|Masque|Théâtre
+MELPOMENE|Muse|Tragédie|Masque|Théâtre
+BALDR|Dieu|Nordique|Lumière|Gui
+HEIMDALL|Dieu|Nordique|Gardien|Bifrost
+YGGDRASIL|Arbre|Nordique|Mondes|Frêne
+FENRIR|Loup|Nordique|Loki|Géant
+RAGNAROK|Fin|Nordique|Bataille|Dieux
+THOT|Dieu|Égypte|Ibis|Écriture
+BASTET|Déesse|Égypte|Chatte|Foyer
+AMON|Dieu|Égypte|Bélier|Thèbes
+ATON|Dieu|Égypte|Disque solaire|Akhenaton
+PTAH|Dieu|Égypte|Memphis|Artisans
+HATHOR|Déesse|Égypte|Vache|Amour
+SEKHMET|Déesse|Égypte|Lionne|Guerre
+TLALOC|Dieu|Aztèque|Pluie|Eau
+VIRACOCHA|Dieu|Inca|Créateur|Titicaca
+INTI|Dieu|Inca|Soleil|Cuzco
+KUKULCAN|Dieu|Maya|Serpent|Chichén Itzá
+BRAHMA|Dieu|Hindou|Créateur|Quatre visages
+VISHNOU|Dieu|Hindou|Bleu|Préservateur
+SHIVA|Dieu|Hindou|Destructeur|Danse
+KALI|Déesse|Hindoue|Noire|Langue
+KRISHNA|Dieu|Hindou|Flûte|Bleu
+LAKSHMI|Déesse|Hindoue|Richesse|Lotus
+HANUMAN|Dieu|Hindou|Singe|Rama
+INDRA|Dieu|Hindou|Foudre|Pluie
+DULCINEE|Toboso|Aimée|Quichotte|Dame
+ROSSINANTE|Cheval|Quichotte|Maigre|Manche
+CELESTINE|Entremetteuse|Rojas|Calisto|Mélibée
+LAZARILLE|Tormes|Aveugle|Picaro|Roman
+HAMLET|Shakespeare|Danemark|Être ou ne pas|Prince
+OTHELLO|Shakespeare|Maure|Jalousie|Desdémone
+MACBETH|Shakespeare|Écosse|Sorcières|Roi
+JULIETTE|Shakespeare|Roméo|Vérone|Balcon
+FAUST|Goethe|Pacte|Diable|Âme
+MORIARTY|Professeur|Méchant|Holmes|Napoléon du crime
+GEPPETTO|Menuisier|Pinocchio|Père|Baleine
+CORRIDO|Musique|Mexique|Ballade|Récit
+GUAJIRA|Musique|Cuba|Paysanne|Guantanamera
+DEMBOW|Musique|Porto Rico|Rythme|Urbaine
+MADRIGAL|Musique|Voix|Renaissance|Polyphonie
+MOTET|Musique|Chorale|Sacrée|Polyphonie
+PARTITA|Musique|Danses|Bach|Violon
+PRELUDE|Musique|Introduction|Chopin|Avant
+# 5701
+POLONAISE|Musique|Danse|Chopin|Pologne
+RHAPSODIE|Musique|Liszt|Hongroise|Libre
+AIR|Musique|Opéra|Soliste|Soprano
+OUVERTURE|Musique|Opéra|Début|Orchestre
+CODA|Musique|Fin|Queue|Conclusion
+TRIPLE CROCHE|Note|Figure|Brève|Croche
+DIESIS|Musique|Altération|Monter|Croisillon
+BEMOL|Musique|Altération|Baisser|Symbole
+BECARRE|Musique|Altération|Annuler|Naturel
+TREMOLO|Musique|Répéter|Rapide|Tremblement
+VIBRATO|Musique|Voix|Osciller|Cordes
+STACCATO|Musique|Piqué|Détaché|Notes courtes
+LEGATO|Musique|Lié|Uni|Doux
+CRESCENDO|Musique|Augmenter|Volume|Peu à peu
+ADAGIO|Musique|Tempo|Lent|Albinoni
+ANDANTE|Musique|Tempo|Allant|Modéré
+ALLEGRO|Musique|Tempo|Rapide|Joyeux
+PRESTO|Musique|Tempo|Très rapide|Vitesse
+SOUL|Musique|Noire|Aretha|Âme
+FUNK|Musique|Groove|James Brown|Basse
+GRUNGE|Musique|Seattle|Années 90|Flanelle
+SKA|Musique|Jamaïque|Trompettes|Rapide
+COUNTRY|Musique|Nashville|Cow-boy|Banjo
+FOLK|Musique|Populaire|Guitare|Acoustique
+DUBSTEP|Musique|Électronique|Basses|Londres
+LOB|Football|Par-dessus|Gardien|Piqué
+TALONNADE|Football|Talon|Passe|Touche
+TRANSVERSALE|Football|But|Poteau|Horizontale
+AMORTIE|Tennis|Courte|Filet|Toucher doux
+VOLEE|Tennis|Sans rebond|Filet|Coup
+COUP DE REVERS|Tennis|Coup|Une main|Contraire
+COUP ECRASE|Tennis|Smash|En haut|Puissant
+REBOND|Basket|Cercle|Récupérer|Panneau
+PIVOT|Basket|Grand|Raquette|Poste bas
+ROQUE|Échecs|Roi|Tour|Petit
+ECHEC AU ROI|Échecs|Menace|Mat|Pièce
+PAT|Échecs|Nulle|Sans coup|Égalité
+GAMBIT|Échecs|Pion|Sacrifice|Ouverture
+ALFIL|Échecs|Diagonale|Pièce|Évêque
+COMPILATEUR|Programme|Code|Traduit|Machine
+CACHE|Mémoire|Rapide|Temporaire|Navigateur
+MEGAOCTET|Mémoire|Mille kilooctets|Mo|Données
+GIGAOCTET|Mémoire|Mille mégas|Go|Données
+CARTE SYSTEME|Ordinateur|Circuit|Composants|Principale
+FICHIER JOINT|Courriel|Document|Trombone|Envoyer
+HYPERLIEN|Lien|Web|Clic|Page
+TROYEN|Virus|Cheval|Ruse|Malveillant
+MALICIEL|Logiciel|Malveillant|Virus|Antivirus
+FORUM|Internet|Débat|Messages|Fil
+KETCH|Voilier|Deux mâts|Artimon|Bateau
+FELOUQUE|Bateau|Nil|Voile latine|Égypte
+FALUE|Embarcation|Rames|Port|Petite
+DRAKKAR|Navire|Viking|Dragon|Rames
+TRIREME|Navire|Grec|Rameurs|Guerre
+CHALOUPE|Bateau|Petit|Canot|Port
+BOUCHOT|Plateforme|Moules|Estuaire|Galice
+GABARE|Bateau|Charge|Fleuve|Plat
+PORTE AERONEF|Navire|Avions|Pont|Marine
+DESTROYER|Navire|Guerre|Rapide|Marine
+CHALUT|Pêche|Filet|Fond|Traîner
+PATERA|Barque|Migrants|Détroit|Petite
+VEDETTE|Canot|Moteur|Rapide|Eau
+ARTIMON|Mât|Poupe|Voile|Navire
+MISAINE|Mât|Proue|Voile|Navire
+BEAUPRE|Mât|Proue|Incliné|Navire
+VERGUE|Navire|Mât|Voile|Horizontale
+LOCH|Navire|Vitesse|Nœuds|Corde
+LONGUEUR|Navire|Proue à poupe|Mesure|Long
+TIRANT D EAU|Navire|Profondeur|Quille|Mesure
+SENTINE|Navire|Fond|Eau sale|Pompe
+HAUBAN|Cordage|Mât|Tenir|Latéral
+GREEMENT|Cordages|Agrès|Navire|Voilier
+DRISSE|Cordage|Hisser|Voile|Pavillon
+ECOUTE|Cordage|Voile|Orienter|Border
+FOC|Voile|Triangulaire|Proue|Voilier
+BRIGANTINE|Voile|Trapèze|Poupe|Corne
+TRANSEPT|Église|Nef|Croix|Croisée
+PORTIQUE|Entrée|Colonnes|Gloire|Galerie
+ATRIUM|Cour|Entrée|Église|Romain
+VOUSSURE|Arc|Portail|Roman|Moulures
+PINACLE|Gothique|Couronnement|Tour|Sommet
+CONTREFORT|Mur|Renfort|Gothique|Pilier
+ARC BOUTANT|Gothique|Arc|Soutenir|Voûte
+FUT|Colonne|Corps|Base|Chapiteau
+SOCLE|Colonne|Base|Carré|Statue
+ARCHITRAVE|Colonnes|Poutre|Frise|Classique
+CORBELET|Saillie|Console|Support|Mur
+AJIMEZ|Fenêtre|Deux arcs|Colonne|Mudéjar
+ALFIZ|Arc|Moulure|Rectangle|Mauresque
+MUQARNAS|Ornement|Islamique|Voûte|Alhambra
+LACUNAR|Plafond|Creux|Panneau|Renfoncement
+CIMBORIUM|Tour|Croisée|Coupole|Cathédrale
+CAMPENARD|Cloches|Mur|Église|Baies
+MINAR|Tour|Mosquée|Muezzin|Appel
+MIHRAB|Niche|Mosquée|La Mecque|Prière
+MASTABA|Tombeau|Égypte|Rectangulaire|Ancien
+MENHIR|Pierre|Mégalithe|Dressée|Obélix
+DOLMEN|Mégalithe|Tombe|Dalle|Pierres
+CROMLECH|Mégalithe|Cercle|Pierres|Préhistoire
+TALAYOT|Tour|Minorque|Majorque|Préhistorique
+# 5801
+CASTRO|Village|Celte|Galice|Rond
+BAINS ROMAINS|Thermes|Chauds|Antiquité|Spa
+ARCHERE|Château|Fente|Flèches|Mur
+MACHICOULIS|Château|Encorbellement|Huile|Défense
+DEMI LUNE|Forteresse|Défense|Fossé|Triangle
+ALCAZABA|Forteresse|Maure|Malaga|Almería
+TYPOGRAPHE|Métier|Lettres|Imprimerie|Police
+CARRELEUR|Métier|Sol|Carreaux|Chantier
+PLATRIER|Métier|Plafond|Plâtre|Moulures
+MATELASSIER|Métier|Matelas|Laine|Lit
+CHARCUTIER|Métier|Saucisses|Boutique|Jambon
+KIOSQUIER|Métier|Journaux|Magazines|Bonbons
+BURALISTE|Métier|Tabac|Timbres|Boutique
+VENDEUR LOTO|Métier|Loterie|Billets|Chance
+GARDE DE NUIT|Métier|Clés|Surveiller|Sereno
+SCRIBE|Métier|Ancien|Plume|Documents
+AVOUE|Métier|Tribunal|Avocat|Représente
+EXECUTEUR|Testament|Héritage|Exécuter|Succession
+ESTIMATEUR|Métier|Valeur|Appartement|Prix
+ENCANTEUR|Métier|Marteau|Enchères|Adjugé
+SOMMELIER|Métier|Vins|Restaurant|Dégustation
+COMMIS|Cuisine|Aide|Apprenti|Éplucher
+MARMITON|Cuisine|Aide|Marmites|Vaisselle
+PATISSIER|Métier|Gâteaux|Douceurs|Four
+BARISTA|Métier|Café|Mousse|Cafétéria
+MIXOLOGUE|Métier|Cocktails|Bar|Mélanger
+CROUPIER|Métier|Casino|Roulette|Cartes
+FUNAMBULE|Cirque|Corde|Équilibre|Hauteur
+ESCAMOTEUR|Magicien|Tours|Scène|Illusion
+MONTREUR|Marionnettes|Fils|Théâtre|Pantins
+FAKIR|Clous|Lit|Inde|Jeûne
+AVALEUR|Cirque|Sabre|Gorge|Foire
+CUBITUS|Os|Bras|Coude|Radius
+HUMERUS|Os|Bras|Épaule|Coude
+COCCYX|Os|Colonne|Fin|Queue
+SACRUM|Os|Bassin|Colonne|Sacré
+MAXILLAIRE|Os|Mâchoire|Dents|Visage
+ZYGOMA|Visage|Joue|Os|Fard
+AINE|Corps|Cuisse|Abdomen|Pli
+PHARYNX|Gorge|Tube|Pharyngite|Avaler
+DUODENUM|Intestin|Estomac|Ulcère|Grêle
+PLEVRE|Poumon|Membrane|Pleurésie|Thorax
+ALVEOLE|Poumon|Air|Sac|Dent
+VOIE AERIENNE|Poumon|Tube|Trachée|Bronchite
+AORTE|Artère|Cœur|Grande|Sang
+VENTRICULE|Cœur|Cavité|Gauche|Cerveau
+OREILLETTE|Cœur|Cavité|En haut|Oreille
+MYOCARDE|Cœur|Muscle|Infarctus|Paroi
+BICEPS|Muscle|Bras|Fléchir|Force
+TRICEPS|Muscle|Bras|Arrière|Étendre
+DELTOIDE|Muscle|Épaule|Triangle|Salle de sport
+PECTORAL|Muscle|Poitrine|Développé|Salle de sport
+FESSIER|Muscle|Derrière|Squat|Fesse
+QUADRICEPS|Muscle|Cuisse|Genou|Jambe
+HYPOTHALAMUS|Cerveau|Hormones|Faim|Température
+CERVELET|Cerveau|Équilibre|Nuque|Coordination
+HYPOPHYSE|Glande|Cerveau|Hormones|Pituitaire
+THYROIDE|Glande|Cou|Hormones|Iode
+THYMUS|Glande|Poitrine|Immunité|Thym
+UVULE|Gorge|Clochette|Palais|Pendante
+EPIGLOTTE|Gorge|Couvercle|Avaler|Larynx
+INCISIVE|Dent|Devant|Couper|Souris
+PREMOLAIRE|Dent|Molaire|Canine|Mâcher
+DENTINE|Dent|Émail|Dessous|Ivoire
+CULBUTO|Jouet|Poupée|Équilibre|Se relève
+CHINCHON|Cartes|Jeu|Paquet|Suite
+BACCARA|Cartes|Casino|Banque|Punto
+SOUQUE|Jeu|Corde|Tirer|Équipes
+CAPSULES|Jeu|Bouchons|Doigts|Course
+OSSELETS|Jeu|Os|Lancer|Ancien
+DUFFLE COAT|Manteau|Brandebourgs|Capuche|Bois
+SAHARIENNE|Veste|Poches|Safari|Kaki
+CARDI|Veste|Tricot|Boutons|Laine
+TWIN SET|Veste|Tricot|Boutons|Laine fine
+KNICKERS|Pantalon|Ample|Genou|Golf
+COTTE|Pantalon|Bretelles|Bavette|Jean
+BERMUDA|Pantalon|Court|Genou|Été
+FUSEAU|Collant|Moulant|Sport|Élastique
+MINIJUPE|Jupe|Courte|Années 60|Cuisse
+PHILIBEG|Jupe|Écosse|Tartan|Cornemuse
+SARAPE|Couverture|Mexique|Couleurs|Épaules
+HUIPIL|Blouse|Maya|Brodée|Guatemala
+GUAYABERA|Chemise|Caraïbes|Plis|Poches
+SOUTANE|Prêtre|Noire|Longue|Boutons
+CHASUBLE|Prêtre|Messe|Vêtement|Autel
+SCAPULAIRE|Religieux|Tissu|Cou|Vierge
+CAPELINE|Chapeau|Large bord|Mariage|Dame
+FEDORA|Chapeau|Bord|Feutre|Gangster
+BALACLAVA|Bonnet|Visage|Froid|Yeux
+FICHU|Écharpe|Cou|Soie|Léger
+MITON|Gants|Sans doigts|Laine|Mains
+BOTTILLON|Botte|Caoutchouc|Pluie|Flaques
+BABIES|Chaussures|Plates|Nœud|Torero
+BALLERINES|Chaussures|Plates|Ballet|Femme
+FOUET A OEUFS|Cuisine|Battre|Fil|Crème
+MOULINETTE|Cuisine|Manivelle|Purée|Passer
+MOULE A FLAN|Cuisine|Moule|Flan|Caramel
+CUIT VAPEUR|Cuisine|Vapeur|Panier|Légumes
+HACHOIR|Cuisine|Hacher|Viande|Électrique
+DECAPSULEUR|Cuisine|Capsules|Bière|Ouvrir
+# 5901
+VINAIGRIER|Table|Vinaigre|Assaisonner|Salade
+HUILIER|Table|Huile|Assaisonner|Récipient
+POT A HUILE|Récipient|Conique|Cuisine|Burette
+PORRON|Vin|Boire|Jet|Catalogne
+BAC A GLACONS|Glace|Cubes|Congélateur|Plateau
+LAVETTE|Ménage|Chiffon|Absorbant|Cuisine
+ISOBARE|Carte|Ligne|Pression|Météo
+CIERZO|Vent|Aragon|Nord|Froid
+TRAMONTANE|Vent|Roussillon|Nord|Folie
+SIMOUN|Vent|Désert|Sable|Chaud
+HARMATTAN|Vent|Sahara|Poussière|Sec
+ALIZE|Vent|Tropiques|Constant|Navigateurs
+TERRAL|Vent|Malaga|Terre|Chaud
+SOLANO|Vent|Est|Chaud|Soleil
+CRUE|Rivière|Montée|Inondation|Eau
+ALLUVION|Inondation|Boue|Sédiment|Dépôt
+SISME|Tremblement|Secousse|Échelle|Terre
+REPLIQUE|Séisme|Après|Copie|Réponse
+EPICENTRE|Séisme|Surface|Centre|Foyer
+CALCITE|Minéral|Calcaire|Carbonate|Cristal
+CINABRE|Minéral|Mercure|Rouge|Almadén
+AZURITE|Minéral|Bleu|Cuivre|Pigment
+JASPE|Pierre|Opaque|Rouge|Ornementale
+PERIDOT|Gemme|Verte|Olivine|Août
+CORNALINE|Pierre|Rougeâtre|Calcédoine|Bague
+BERYL|Minéral|Émeraude|Aigue-marine|Cristal
+CORINDON|Minéral|Rubis|Saphir|Dur
+BAUXITE|Minéral|Aluminium|Rougeâtre|Mine
+MAGNETITE|Minéral|Aimant|Fer|Noire
+HEMATITE|Minéral|Fer|Rouge|Sang
+CASSITERITE|Minéral|Étain|Sombre|Mine
+FLUORITE|Minéral|Fluorescent|Violet|Cubes
+HALITE|Minéral|Sel|Sel gemme|Cubes
+AMIANTE|Minéral|Asbeste|Fibre|Toxique
+CALCAIRE|Roche|Chaux|Grotte|Ciment
+MARNE|Roche|Argile|Chaux|Sol
+GNEISS|Roche|Métamorphique|Bandes|Granite
+SCHISTE|Roche|Feuillets|Métamorphique|Ardoise
+DOLOMITE|Roche|Magnésium|Alpes|Dolomites
+GEODE|Roche|Creuse|Cristaux|Améthyste
+AMMONOIDE|Fossile|Coquille|Spirale|Jurassique
+TRILOBITE|Fossile|Arthropode|Marin|Paléozoïque
+PUCERON|Insecte|Ravageur|Rosiers|Fourmis
+GROSSE GUEPE|Insecte|Frelon|Piqûre|Nid
+CULICOIDE|Insecte|Petit|Pique|Moustique
+IULE|Animal|Pattes|S'enrouler|Mille-pattes
+FAUCHEUX|Arachnide|Longues pattes|Faucheur|Champ
+ELYTRE|Aile|Dure|Scarabée|Carapace
+FLORIN|Monnaie|Hollande|Ancienne|Florence
+DRACHME|Monnaie|Grèce|Ancienne|Euro
+PESETA|Monnaie|Espagne|Ancienne|Duro
+BOLIVAR|Monnaie|Venezuela|Libertador|Billet
+COLON|Monnaie|Costa Rica|Navigateur|Billet
+LEMPIRA|Monnaie|Honduras|Cacique|Billet
+GUARANI|Monnaie|Paraguay|Langue|Peuple
+DINAR|Monnaie|Algérie|Koweït|Serbie
+DIRHAM|Monnaie|Maroc|Émirats|Arabe
+RIAL|Monnaie|Iran|Oman|Yémen
+SHEKEL|Monnaie|Israël|Ancienne|Jérusalem
+ZLOTY|Monnaie|Pologne|Varsovie|Grosz
+FORINT|Monnaie|Hongrie|Budapest|Billet
+HRYVNIA|Monnaie|Ukraine|Kiev|Billet
+RAND|Monnaie|Afrique du Sud|Krugerrand|Billet
+BAHT|Monnaie|Thaïlande|Bangkok|Billet
+KILOWATT|Unité|Puissance|Mille watts|Facture
+HERTZ|Unité|Fréquence|Ondes|Radio
+PASCAL|Unité|Pression|Blaise|Langage
+LUMEN|Unité|Lumière|Flux|Ampoule
+TROIS PIEDS|Mesure|Anglaise|Yard|Football américain
+LIEUE MARINE|Mesure|Ancienne|Distance|Vingt mille
+QUINTAL|Mesure|Poids|Cent|Blé
+FANEGA|Mesure|Grain|Terre|Ancienne
+ONCE|Mesure|Poids|Or|Chocolat
+PARSEC|Mesure|Astronomie|Distance|Étoiles
+MICRON|Mesure|Micromètre|Minuscule|Millième
+GALLON|Mesure|Liquide|Essence|États-Unis
+PINTE|Mesure|Bière|Pub|Chope
+BERYLLIUM|Élément|Métal|Léger|Be
+BORE|Élément|Borax|Métalloïde|B
+CHROME|Élément|Brillant|Métal|Cr
+MANGANESE|Élément|Métal|Acier|Mn
+GALLIUM|Élément|Fond dans la main|Métal|Ga
+ARSENIC|Élément|Poison|Métalloïde|As
+SELENIUM|Élément|Lune|Photocopieuse|Se
+BROME|Élément|Liquide|Rougeâtre|Br
+GAZ KRYPTON|Élément|Gaz noble|Superman|Kr
+STRONTIUM|Élément|Feux d'artifice|Rouge|Sr
+XENON|Élément|Gaz noble|Phares|Xe
+BARYUM|Élément|Contraste|Radiographie|Ba
+TUNGSTENE|Élément|Wolfram|Filament|W
+BISMUTH|Élément|Cristaux|Arc-en-ciel|Bi
+RADON|Élément|Gaz|Radioactif|Rn
+POLONIUM|Élément|Curie|Radioactif|Po
+CESIUM|Élément|Horloge atomique|Métal|Cs
+PALLADIUM|Élément|Métal|Catalyseur|Pd
+IRIDIUM|Élément|Météorite|Dense|Ir
+CAROUBIER|Arbre|Gousses|Méditerranée|Cacao
+MELEZE|Arbre|Conifère|Patagonie|Millénaire
+ARAUCARIA|Arbre|Chili|Pignons|Désespoir des singes
+SANTAL|Arbre|Parfum|Inde|Encens

@@ -1,0 +1,505 @@
+# 6001
+RHODANUS|Fleuve|Lyon|Rhône romain|Camargue
+GARONNE|Fleuve|Bordeaux|Toulouse|France
+PO|Fleuve|Italie|Turin|Plaine du Pô
+ARNO|Fleuve|Florence|Pise|Toscane
+IENISSEI|Fleuve|Sibérie|Arctique|Krasnoïarsk
+LIMPOPO|Fleuve|Afrique du Sud|Kipling|Mozambique
+MISSOURI|Rivière|États-Unis|Affluent|Mississippi
+NERVION|Rivière|Bilbao|Estuaire|Guggenheim
+BIDASSOA|Fleuve|Frontière|Irun|Hendaye
+TURIA|Fleuve|Valence|Jardin|Ancien lit
+GENIL|Rivière|Grenade|Sierra Nevada|Affluent
+PISUERGA|Rivière|Valladolid|Proverbe|Castille
+MANZANARES|Rivière|Madrid|Pont de Tolède|Madrid Río
+JARAMA|Rivière|Madrid|Circuit|Bataille
+HENARES|Rivière|Alcalá|Guadalajara|Couloir
+TORMES|Rivière|Salamanque|Lazarillo|Pont romain
+ESLA|Rivière|León|Zamora|Affluent
+NALON|Fleuve|Asturies|Bassin minier|Langreo
+ARGA|Rivière|Pampelune|Navarre|Puente la Reina
+CINCA|Rivière|Huesca|Monzón|Affluent
+SEGRE|Rivière|Lérida|Puigcerdà|Affluent
+LLOBREGAT|Fleuve|Barcelone|Delta|Montserrat
+TER|Fleuve|Gérone|Ripoll|Catalogne
+MOSELLE|Rivière|Vin|Trèves|Luxembourg
+MEUSE|Fleuve|Liège|Verdun|Belgique
+ESCAUT|Fleuve|Anvers|Gand|Belgique
+NECKAR|Rivière|Heidelberg|Stuttgart|Allemagne
+DRAVE|Rivière|Autriche|Croatie|Slovénie
+SAVE|Rivière|Belgrade|Zagreb|Ljubljana
+TISZA|Rivière|Hongrie|Affluent|Danube
+DNIESTR|Fleuve|Moldavie|Ukraine|Mer Noire
+NEVA|Fleuve|Saint-Pétersbourg|Ladoga|Ermitage
+DAUGAVA|Fleuve|Riga|Lettonie|Baltique
+PETCHORA|Fleuve|Russie|Oural|Arctique
+KAMA|Rivière|Russie|Perm|Affluent
+IRTYCH|Rivière|Sibérie|Omsk|Kazakhstan
+HELMAND|Fleuve|Afghanistan|Désert|Kandahar
+BRAHMAPOUTRE|Fleuve|Tibet|Bangladesh|Assam
+SALOUEN|Fleuve|Birmanie|Thaïlande|Tibet
+IRRAOUADDY|Fleuve|Birmanie|Mandalay|Rangoun
+OKAVANGO|Fleuve|Delta|Botswana|Kalahari
+OUBANGUI|Rivière|Bangui|Affluent|Congo
+KASAI|Rivière|Angola|Affluent|Congo
+HUDSON|Fleuve|New York|Manhattan|Amerrissage
+OHIO|Rivière|Pittsburgh|Cincinnati|Affluent
+TENNESSEE|Rivière|Knoxville|Chattanooga|Barrage
+FRASER|Fleuve|Vancouver|Saumon|Canada
+MACKENZIE|Fleuve|Canada|Arctique|Grand lac des Esclaves
+LERMA|Fleuve|Mexique|Chapala|Toluca
+USUMACINTA|Fleuve|Guatemala|Tabasco|Mayas
+GRIJALVA|Fleuve|Tabasco|Chiapas|Villahermosa
+CAUCA|Rivière|Colombie|Affluent|Magdalena
+ATRATO|Fleuve|Chocó|Colombie|Pluvieux
+MARANON|Fleuve|Pérou|Amazone|Andes
+UCAYALI|Rivière|Pérou|Pucallpa|Amazone
+XINGU|Rivière|Brésil|Belo Monte|Amazone
+TOCANTINS|Fleuve|Brésil|Palmas|Belém
+PILCOMAYO|Rivière|Chaco|Paraguay|Bolivie
+BIOBIO|Fleuve|Chili|Concepción|Mapuche
+MAULE|Fleuve|Chili|Talca|Vin
+DARLING|Rivière|Australie|Affluent|Murray
+MURRAY|Fleuve|Australie|Adélaïde|Darling
+WAIKATO|Fleuve|Nouvelle-Zélande|Hamilton|Maori
+JUNGFRAU|Montagne|Suisse|Berne|Jeune fille
+ALMANZOR|Pic|Gredos|Ávila|Caudillo
+MONCAYO|Mont|Saragosse|Soria|Bécquer
+TOUBKAL|Montagne|Maroc|Atlas|Marrakech
+STROMBOLI|Volcan|Éoliennes|Sicile|Rossellini
+KRAKATOA|Volcan|Indonésie|1883|Éruption
+IZTACCIHUATL|Volcan|Mexique|Femme endormie|Popocatépetl
+RAINIER|Volcan|Seattle|Washington|Glacier
+LHOTSE|Montagne|Himalaya|Everest|Huit mille
+MAKALU|Montagne|Himalaya|Népal|Huit mille
+DHAULAGIRI|Montagne|Himalaya|Népal|Blanche
+MANASLU|Montagne|Népal|Huit mille|Himalaya
+CHO OYU|Montagne|Tibet|Huit mille|Déesse turquoise
+NANGA PARBAT|Montagne|Pakistan|Tueuse|Huit mille
+KOSCIUSZKO|Mont|Australie|Point culminant|Polonais
+SAJAMA|Volcan|Bolivie|Enneigé|Oruro
+FITZ ROY|Mont|Patagonie|Chaltén|Escalade
+TRONADOR|Mont|Bariloche|Andes|Glacier
+OSORNO|Volcan|Chili|Llanquihue|Cône
+VILLARRICA|Volcan|Chili|Pucón|Actif
+LANIN|Volcan|Neuquén|Argentine|Chili
+MAUNA KEA|Volcan|Hawaï|Télescopes|Endormi
+MAUNA LOA|Volcan|Hawaï|Énorme|Actif
+KILAUEA|Volcan|Hawaï|Lave|Pele
+HEKLA|Volcan|Islande|Porte de l'enfer|Actif
+KATLA|Volcan|Islande|Glacier|Sous-glaciaire
+MONT PERDU|Pic|Ordesa|Gavarnie|Trois Sœurs
+POSETS|Pic|Huesca|Pyrénées|Benasque
+MALADETA|Massif|Pyrénées|Aneto|Benasque
+GREDOS|Sierra|Ávila|Bouquetin|Almanzor
+GUADARRAMA|Sierra|Madrid|Ségovie|Navacerrada
+PENALARA|Pic|Madrid|Guadarrama|Lagune
+URBION|Pics|Soria|Douro|Lagune Noire
+THABOR|Mont|Galilée|Transfiguration|Israël
+HERMON|Mont|Golan|Neige|Liban
+ATHOS|Mont|Grèce|Monastères|Moines
+PARNASSE|Mont|Delphes|Muses|Poètes
+# 6101
+HELIKON|Mont|Béotie|Muses|Hippocrène
+PELION|Mont|Thessalie|Centaures|Ossa
+TAYGETE|Mont|Sparte|Péloponnèse|Chaîne
+PINDE|Chaîne|Grèce|Épire|Thessalie
+KAZBEK|Mont|Géorgie|Prométhée|Caucase
+SNOWDON|Mont|Pays de Galles|Point culminant|Train
+BEN NEVIS|Mont|Écosse|Point culminant|Fort William
+MARMOLADA|Montagne|Dolomites|Glacier|Reine
+ORTLER|Montagne|Haut-Adige|Alpes|Italie
+ZUGSPITZE|Montagne|Allemagne|Plus haute|Bavière
+TATRAS|Monts|Slovaquie|Pologne|Zakopane
+CARPATES|Chaîne|Roumanie|Transylvanie|Dracula
+APENNINS|Chaîne|Italie|Colonne|Épine
+PYRENAEI|Chaîne|France|Espagne|Andorre
+CAUCASE|Chaîne|Géorgie|Elbrouz|Europe et Asie
+ROCHEUSES|Montagnes|Colorado|Canada|Chaîne
+APPALACHES|Montagnes|États-Unis|Est|Sentier
+KARAKORAM|Chaîne|Pakistan|K2|Glaciers
+HINDOU KOUCH|Chaîne|Afghanistan|Pakistan|Asie
+PAMIR|Chaîne|Tadjikistan|Toit du monde|Plateau
+TIAN SHAN|Chaîne|Kirghizistan|Monts Célestes|Chine
+ALTAI|Chaîne|Mongolie|Sibérie|Kazakhstan
+ZAGROS|Chaîne|Iran|Irak|Kurdistan
+CELEBES|Île|Indonésie|Sulawesi|Forme étrange
+CORFOU|Île|Grèce|Ionienne|Sissi
+CABRERA|Île|Baléares|Parc national|Majorque
+TABARCA|Île|Alicante|Santa Pola|Réserve marine
+AROUSA|Île|Galice|Ria|Pontevedra
+HAINAN|Île|Chine|Tropicale|Sanya
+HOKKAIDO|Île|Japon|Sapporo|Nord
+HONSHU|Île|Japon|Tokyo|Principale
+KYUSHU|Île|Japon|Nagasaki|Sud
+SAKHALINE|Île|Russie|Pacifique|Tchekhov
+LUZON|Île|Philippines|Manille|Grande
+MINDANAO|Île|Philippines|Davao|Sud
+LOMBOK|Île|Indonésie|Bali|Rinjani
+KOMODO|Île|Indonésie|Dragon|Varan
+NIUGINI|Île|Nouvelle-Guinée|Pacifique|Grande
+BORA BORA|Île|Polynésie|Lagon|Tahiti
+CHILOE|Île|Chili|Palafittes|Églises
+MALOUINES|Îles|Atlantique Sud|Falkland|Argentine
+HISPANIOLA|Île|Haïti|Dominicaine|Colomb
+MARTINIQUE|Île|Caraïbes|France|Joséphine
+GUADELOUPE|Île|Caraïbes|France|Papillon
+ARUBA|Île|Caraïbes|Pays-Bas|Venezuela
+CURACAO|Île|Caraïbes|Liqueur bleue|Willemstad
+BONAIRE|Île|Caraïbes|Plongée|Flamants
+TERRE NEUVE|Île|Canada|Bancs|Chien
+BAFFIN|Île|Canada|Arctique|Inuits
+SVALBARD|Îles|Norvège|Arctique|Graines
+FEROE|Îles|Danemark|Atlantique|Moutons
+SHETLAND|Îles|Écosse|Poney|Laine
+ORCADES|Îles|Écosse|Néolithique|Scapa Flow
+HEBRIDES|Îles|Écosse|Lewis|Atlantique
+SKYE|Île|Écosse|Hébrides|Pont
+IONA|Île|Écosse|Monastère|Saint Colomba
+GUERNESEY|Île|Manche|Victor Hugo|Vache
+WIGHT|Île|Angleterre|Festival|Osborne
+ISCHIA|Île|Naples|Thermes|Capri
+LAMPEDUSA|Île|Italie|Le Guépard|Pélagie
+PANTELLERIA|Île|Sicile|Câpres|Tunisie
+MIKONOS|Île|Cyclades|Moulins|Fête
+NAXOS|Île|Cyclades|Ariane|Plus grande
+LESBOS|Île|Grèce|Sappho|Mytilène
+CHIOS|Île|Grèce|Mastic|Homère
+SAMOS|Île|Grèce|Pythagore|Vin
+ITHAQUE|Île|Grèce|Ulysse|Pénélope
+CEPHALONIE|Île|Ionienne|Capitaine Corelli|Grèce
+ZANTE|Île|Ionienne|Épave|Zakynthos
+EUBEE|Île|Grèce|Égée|Chalcis
+DJERBA|Île|Tunisie|Synagogue|Lotophages
+SOCOTRA|Île|Yémen|Dragonnier|Océan Indien
+ALTAIR|Étoile|Aigle|Triangle d'été|Brillante
+DENEB|Étoile|Cygne|Queue|Triangle d'été
+CAPELLA|Étoile|Cocher|Chèvre|Jaune
+POLLUX|Étoile|Gémeaux|Castor|Jumeau
+SPICA|Étoile|Vierge|Bleue|Épi
+REGULUS|Étoile|Lion|Cœur|Roi
+ACHERNAR|Étoile|Éridan|Aplatie|Australe
+FOMALHAUT|Étoile|Poisson austral|Bouche|Automne
+ALGOL|Étoile|Persée|Méduse|Variable
+MIZAR|Étoile|Grande Ourse|Double|Alcor
+BELLATRIX|Étoile|Orion|Épaule|Guerrière
+IO|Lune|Jupiter|Volcans|Galilée
+GANYMEDE|Lune|Jupiter|Plus grande|Galilée
+CALLISTO|Lune|Jupiter|Cratères|Galilée
+ENCELADE|Lune|Saturne|Geysers|Glace
+PHOBOS|Lune|Mars|Peur|Plus grande
+DEIMOS|Lune|Mars|Terreur|Petite
+MIMAS|Lune|Saturne|Cratère|Étoile de la Mort
+TETHYS|Lune|Saturne|Canyon|Glace
+DIONE|Lune|Saturne|Glace|Cassini
+JAPET|Lune|Saturne|Deux couleurs|Crête
+HYPERION|Lune|Saturne|Éponge|Irrégulière
+MIRANDA|Lune|Uranus|Falaise|Shakespeare
+ARIEL|Lune|Uranus|Shakespeare|Brillante
+UMBRIEL|Lune|Uranus|Sombre|Pope
+TITANIA|Lune|Uranus|Plus grande|Reine des fées
+OBERON|Lune|Uranus|Roi des fées|Extérieure
+CERES|Planète naine|Astéroïdes|Piazzi|Déesse romaine
+# 6201
+VESTA|Astéroïde|Déesse du foyer|Dawn|Brillant
+HYGIE|Astéroïde|Ceinture|Santé|Rond
+ERIS|Planète naine|Discorde|Pluton|Dysnomie
+HAUMEA|Planète naine|Allongée|Hawaï|Anneau
+MAKEMAKE|Planète naine|Île de Pâques|Ceinture de Kuiper|Dieu
+SEDNA|Planète naine|Inuit|Lointaine|Rouge
+HYADES|Amas|Taureau|Aldébaran|Nymphes
+CEPHEE|Constellation|Roi|Cassiopée|Andromède
+BOUVIER|Constellation|Arcturus|Berger|Grande Ourse
+CROIX DU SUD|Constellation|Australe|Drapeau|Boussole
+URSA MINOR|Constellation|Polaire|Petit chariot|Nord
+GRAND CHIEN|Constellation|Sirius|Chien|Orion
+AURIGA|Constellation|Cocher|Capella|Chèvre
+OPHIUCHUS|Constellation|Serpentaire|Esculape|Zodiaque
+ERIDAN|Constellation|Fleuve|Achernar|Phaéton
+GEANTE ROUGE|Étoile|Vieille|Gonflée|Bételgeuse
+NOVA|Étoile|Explosion|Nouvelle|Éclat soudain
+AMAS|Étoiles|Groupe|Globulaire|Ouvert
+APOGEE|Orbite|Lointain|Lune|Sommet
+PERIGEE|Orbite|Proche|Lune|Super lune
+ECLIPTIQUE|Chemin du Soleil|Zodiaque|Plan|Éclipses
+AZIMUT|Angle|Horizon|Boussole|Nord
+OCCULTATION|Astronomie|Cacher|Lune|Étoile
+TRANSIT|Astronomie|Vénus|Disque solaire|Passage
+OPPOSITION|Astronomie|Mars|En face|Soleil
+PARALLAXE|Distance|Angle|Étoile|Décalage
+PHOTOSPHERE|Soleil|Surface|Lumière|Couche
+CHROMOSPHERE|Soleil|Couche|Rouge|Éclipse
+FLARE|Soleil|Éruption solaire|Explosion|Rayons X
+BOLIDE|Météore|Brillant|Boule de feu|Ciel
+PERSEIDES|Pluie|Août|Larmes|Saint Laurent
+LEONIDES|Pluie|Novembre|Tempel|Lion
+GEMINIDES|Pluie|Décembre|Phaéton|Gémeaux
+TETRAEDRE|Polyèdre|Quatre faces|Triangles|Pyramide
+OCTAEDRE|Polyèdre|Huit faces|Triangles|Platonicien
+DODECAEDRE|Polyèdre|Douze faces|Pentagones|Platonicien
+ICOSAEDRE|Polyèdre|Vingt faces|Triangles|Dé
+HEXAEDRE|Polyèdre|Six faces|Cube|Régulier
+RHOMBOIDE|Parallélogramme|Oblique|Côtés|Figure
+TRAPEZOIDE|Quadrilatère|Irrégulier|Sans parallèles|Figure
+HEPTAGONE|Polygone|Sept côtés|Figure|Pièce
+ENNEAGONE|Polygone|Neuf côtés|Figure|Ennéagramme
+DECAGONE|Polygone|Dix côtés|Figure|Régulier
+DODECAGONE|Polygone|Douze côtés|Figure|Livre sterling
+HELIX|Spirale|Vis|ADN|Hélice
+BISSECTRICE|Droite|Angle|Moitié|Centre inscrit
+MEDIATRICE|Droite|Segment|Perpendiculaire|Centre circonscrit
+APOTHEME|Polygone|Centre|Côté|Distance
+SECANTE|Droite|Coupe|Cercle|Deux points
+TANGENTE|Droite|Touche|Un point|Courbe
+DEMI CERCLE|Moitié|Cercle|Arc|Diamètre
+AIGU|Angle|Moins de 90 degrés|Fermé|Petit
+OBTUS|Angle|Plus de 90 degrés|Ouvert|Lent
+SCALENE|Triangle|Côtés inégaux|Différents|Figure
+ISOCELE|Triangle|Deux côtés égaux|Figure|Base
+EQUILATERAL|Triangle|Côtés égaux|Régulier|Figure
+BARYCENTRE|Triangle|Médianes|Gravité|Centre
+ORTHOCENTRE|Triangle|Hauteurs|Point|Centre
+INCENTRE|Triangle|Bissectrices|Inscrit|Point
+CIRCONCENTRE|Triangle|Médiatrices|Circonscrit|Centre
+SINUS|Trigonométrie|Côté opposé|Hypoténuse|Fonction
+COSINUS|Trigonométrie|Côté adjacent|Hypoténuse|Fonction
+EXPOSANT|Puissance|Nombre|Petit|En haut
+MATRICE|Tableau|Lignes|Colonnes|Algèbre
+VECTEUR|Flèche|Direction|Norme|Sens
+POLYNOME|Algèbre|Termes|Degré|Expression
+BINOME|Algèbre|Deux termes|Newton|Carré
+MONOME|Algèbre|Un terme|Coefficient|Expression
+DIMINUENDE|Soustraction|Premier|Nombre|Plus grand
+DIMINUTEUR|Soustraction|Second|Nombre|Enlever
+TERME|Somme|Addition|Nombre|Opérande
+IMPAIR|Nombre|Non divisible|Un|Trois
+VARIANCE|Statistique|Dispersion|Carré|Moyenne
+ECART TYPE|Statistique|Dispersion|Sigma|Moyenne
+TOPOLOGIE|Mathématiques|Beignet|Tasse|Espaces
+DETERMINANT|Matrice|Nombre|Carrée|Algèbre
+DETERMINATIF|Grammaire|Le|La|Déterminant
+SUJET|Grammaire|Phrase|Verbe|Prédicat
+ATTRIBUT|Grammaire|Être|Copule|Complément
+VOCATIF|Grammaire|Appeler|Virgule|Cas
+APPOSITION|Grammaire|Nom|À côté|Explication
+TRIPHTONGUE|Grammaire|Trois voyelles|Syllabe|Son
+SIGLE|Lettres|ONU|Initiales|Abréger
+ABREVIATION|Raccourcir|Point|Etc|Mot
+PARONYME|Mot|Semblable|Éminent|Imminent
+NEOLOGISME|Mot|Nouveau|Création|Dictionnaire
+ARCHAISME|Mot|Ancien|Désuet|Vieilli
+ANGLICISME|Mot|Anglais|Emprunt|Étranger
+GALLICISME|Mot|Français|Emprunt|Étranger
+GERONDIF|Verbe|En|Ant|Forme
+PARTICIPE|Verbe|É|I|Forme
+INFINITIF|Verbe|Er|Ir|Forme
+SUBJONCTIF|Mode|Verbe|Souhait|Doute
+IMPERATIF|Mode|Verbe|Ordre|Commandement
+INDICATIF|Mode|Verbe|Réalité|Faits
+PRETERIT|Temps|Verbe|Passé|Simple
+CONDITIONNEL|Temps|Verbe|Rais|Hypothèse
+EXAGERATION|Figure|Hyperbole|Rhétorique|Mille fois
+METONYMIE|Figure|Rhétorique|Contiguïté|Nom
+SYNECDOQUE|Figure|Partie pour tout|Rhétorique|Trope
+# 6301
+EPITHETE|Adjectif|Blanche neige|Rhétorique|Qualificatif
+HYPERBATE|Figure|Ordre inversé|Rhétorique|Góngora
+POLYSYNDETE|Figure|Beaucoup de et|Conjonctions|Rhétorique
+ASYNDETE|Figure|Sans liens|Virgules|Rhétorique
+CHIASME|Figure|Croisement|Symétrie|Rhétorique
+PLEONASME|Redondance|Monter en haut|Figure|Superflu
+EUPHEMISME|Mot doux|Atténuer|Tabou|Délicat
+TERCET|Strophe|Trois vers|Sonnet|Dante
+DECASYLLABE|Vers|Dix syllabes|Sonnet|Chanson de geste
+ALEXANDRIN|Vers|Douze syllabes|Hémistiche|Racine
+OCTOSYLLABE|Vers|Huit syllabes|Romance|Court
+CESURE|Pause|Vers|Hémistiche|Coupe
+EGLOGUE|Poème|Bergers|Virgile|Bucolique
+APOLOGUE|Récit|Morale|Fable|Bref
+EPISTOLAIRE|Roman|Lettres|Correspondance|Genre
+COLOPHON|Livre|Fin|Imprimerie|Achevé d'imprimer
+BRIGADE|Unité|Armée|Régiments|Général
+ADJUDANT|Grade|Sous-officier|Armée|Rang
+ENSEIGNE|Grade|Officier|Drapeau|Rang
+MAJOR|Grade|Chef|Bataillon|Rang
+FELDMARECHAL|Grade|Suprême|Napoléon|Bâton
+MOUSSAILLON|Marin|Apprenti|Navire|Jeune
+PELOTON|Unité|Soldats|Exécution|Cyclisme
+BATAILLON|Unité|Compagnies|Armée|Commandant
+REGIMENT|Unité|Colonel|Bataillons|Armée
+ARMEE DE TERRE|Terre|Soldats|Forces armées|Troupes
+COHORTE|Rome|Légion|Unité|Dix
+CENTURIE|Rome|Cent|Centurion|Unité
+PHALANX|Macédoine|Lances|Formation|Doigt
+TERCIO|Flandres|Infanterie|Piques|Unité
+FLOTTE|Navires|Ensemble|Navale|Pêche
+ARMADA|Marine|Invincible|Navires|Guerre
+ESCADRILLE|Avions|Groupe|Formation|Petite
+AVANT GARDE|Devant|Avancée|Art|Troupes
+ARRIERE GARDE|Derrière|Troupes|Fin|Queue
+FLANC|Côté|Bord|Attaque|Armée
+BARRICADE|Obstacle|Rue|Révolution|Défense
+EMBUSCADE|Piège|Attaque|Surprise|Cachés
+ARMISTICE|Cessez-le-feu|Pacte|Guerre|Fin
+CAPITULATION|Reddition|Accord|Défaite|Remise
+MUTINERIE|Rébellion|Bounty|Navire|Révolte
+DESERTEUR|Soldat|Abandonne|Fuite|Traître
+SAPEUR|Soldat|Génie|Tranchées|Mines
+GRENADIER|Soldat|Grenade|Grand|Garde
+HUSSARD|Soldat|Cavalerie|Hongrie|Légère
+ARBALETRIER|Soldat|Arbalète|Carreau|Médiéval
+FRONDEUR|Soldat|Fronde|Baléares|Pierres
+PRETORIEN|Garde|Empereur|Rome|Escorte
+HOPLITE|Soldat|Grec|Bouclier|Lance
+HOSPITALIER|Ordre|Malte|Chevalier|Saint-Jean
+MERCENAIRE|Soldat|Solde|Fortune|Engagé
+GUERILLERO|Combattant|Irrégulier|Maquis|Bande
+BLASON|Écu|Armoiries|Lignée|Héraldique
+GUEULES|Héraldique|Rouge|Émail|Couleur
+AZUR|Héraldique|Bleu|Émail|Couleur
+SINOPLE|Héraldique|Vert|Émail|Couleur
+PURPURE|Héraldique|Violet|Émail|Couleur
+VAIR|Héraldique|Fourrure|Cloches|Bleu et argent
+ECARTELE|Écu|Quatre parties|Héraldique|Divisé
+ORLE|Héraldique|Bord|Pièce|Bordure
+SAUTOIR|Héraldique|En X|Croix|Saint André
+CHEVRON|Héraldique|Compas|Pièce|Toit
+LAMBREQUIN|Héraldique|Ornement|Heaume|Feuilles
+CIMIER|Héraldique|Heaume|Sommet|Panache
+DEVISE|Héraldique|Maxime|Monnaie|Insigne
+CRI DE GUERRE|Phrase|Écu|Slogan|Devise
+TENANT|Héraldique|Tient|Figure humaine|Ange
+FLEUR DE LYS|Héraldique|France|Bourbon|Lis
+RAMPANT|Héraldique|Lion|Dressé|Griffes
+MANTICORE|Créature|Lion|Scorpion|Perse
+LEVIATHAN|Monstre|Marin|Bible|Hobbes
+BANSHEE|Esprit|Irlande|Cri|Mort
+LYCANTHROPE|Homme-loup|Pleine lune|Argent|Métamorphose
+CHUPACABRA|Créature|Porto Rico|Chèvres|Légende
+BASAJAUN|Mythologie|Basque|Forêt|Géant
+TRASGO|Lutin|Farceur|Maison|Légende
+MEIGA|Sorcière|Galice|Sort|Galicienne
+SANTA COMPANA|Procession|Âmes|Galice|Nuit
+CUELEBRE|Serpent|Ailé|Asturies|Xana
+XANA|Nymphe|Asturies|Source|Or
+LLORONA|Légende|Mexicaine|Enfants|Pleurs
+CADEJO|Chien|Légende|Amérique centrale|Noir
+NAHUAL|Sorcier|Animal|Mexique|Métamorphose
+CHOTIS|Danse|Madrid|Chulapo|Brique
+QUICKSTEP|Danse|Salon|Rapide|Fox-trot
+ZOUK|Danse|Antilles|Brésil|Couple
+KIZOMBA|Danse|Angola|Couple|Lente
+FORRO|Danse|Brésil|Nordeste|Accordéon
+FREVO|Danse|Recife|Ombrelle|Carnaval
+HUAPANGO|Danse|Mexique|Huasteca|Zapateado
+MARINERA|Danse|Pérou|Mouchoir|Trujillo
+CUECA|Danse|Chili|Mouchoir|Nationale
+CHACARERA|Danse|Argentine|Santiago|Folklore
+MALAMBO|Danse|Argentine|Gaucho|Claquettes
+JOROPO|Danse|Venezuela|Harpe|Plaines
+BAMBUCO|Danse|Colombie|Andine|Tiple
+MILONGA|Danse|Buenos Aires|Tango|Salon
+CANDOMBE|Danse|Uruguay|Tambours|Montevideo
+DANZON|Danse|Cuba|Veracruz|Salon
+SIRTAKI|Danse|Grèce|Zorba|Lent puis rapide
+# 6401
+KAZATCHOK|Danse|Cosaque|Accroupi|Ukraine
+GAVOTTE|Danse|Française|Baroque|Suite
+SARABANDE|Danse|Lente|Baroque|Suite
+PAVANE|Danse|Renaissance|Paon|Ravel
+GIGUE|Danse|Rapide|Suite|Irlande
+ALLEMANDE|Danse|Baroque|Suite|Modérée
+CHACONNE|Danse|Variations|Bach|Baroque
+PASSACAILLE|Danse|Variations|Basse obstinée|Baroque
+AURRESKU|Danse|Basque|Honneur|Txistu
+ESPATADANTZA|Danse|Basque|Épées|Durango
+PALOTEO|Danse|Bâtons|Aragon|Castille
+VERDIALES|Chant|Málaga|Pandas|Fête
+SOLEA|Chant|Flamenco|Solitude|Triana
+BULERIA|Chant|Flamenco|Jerez|Palmas
+TANGUILLO|Chant|Cadix|Carnaval|Flamenco
+SIGUIRIYA|Chant|Flamenco|Jondo|Tragique
+PETENERA|Chant|Flamenco|Malchance|Paterna
+FARRUCA|Danse|Flamenco|Galicien|Homme
+ZAMBRA|Danse|Gitane|Sacromonte|Grenade
+PIPERRADA|Plat|Basque|Poivrons|Œuf
+MARMITAKO|Ragoût|Thon|Pomme de terre|Basque
+PORRUSALDA|Soupe|Poireaux|Pomme de terre|Basque
+EMPANADILLA|Chausson|Frit|Thon|Petit
+SOBRASADA|Charcuterie|Majorque|Paprika|À tartiner
+BOTILLO|Charcuterie|Bierzo|León|Côtes
+LACON|Épaule|Porc|Navets|Galice
+CECINA|Viande|Séchée|León|Bœuf
+CHISTORRA|Saucisse|Navarre|Fine|Frite
+FUET|Saucisson|Catalogne|Fin|Sec
+LONGANIZA|Saucisse|Longue|Porc|Aragon
+BUTIFARRA|Saucisse|Catalogne|Haricots|Braise
+RABO DE TORO|Ragoût|Cordoue|Vin|Queue de taureau
+SUQUET|Ragoût|Poisson|Catalogne|Pomme de terre
+CALDERETA|Ragoût|Langouste|Minorque|Agneau
+FIDEUA|Plat|Gandia|Vermicelles|Fruits de mer
+AILLOLI|Sauce|Ail|Huile|Mortier
+MOJO PICON|Sauce|Canaries|Piquante|Rouge
+GOFIO|Farine|Grillée|Canaries|Guanche
+PESTINOS|Douceur|Frit|Miel|Andalousie
+FILLOAS|Douceur|Galice|Crêpe|Carnaval
+CASADIELLES|Douceur|Asturies|Noix|Frit
+PANELLETS|Douceur|Toussaint|Pignons|Catalogne
+MANTECADO|Douceur|Noël|Estepa|Saindoux
+SOBAO|Gâteau|Cantabrie|Pasiego|Beurre
+QUICHE|Tarte|Salée|Lorraine|Œuf
+GOULASCH|Ragoût|Hongrie|Paprika|Bœuf
+STROGANOFF|Ragoût|Russe|Crème|Bœuf
+BORTSCH|Soupe|Betterave|Ukraine|Rouge
+PIEROGI|Raviolis|Pologne|Bouillis|Pomme de terre
+MOUSSAKA|Plat|Grèce|Aubergine|Béchamel
+TABOULE|Salade|Boulgour|Persil|Liban
+TAJINE|Ragoût|Maroc|Plat en terre|Conique
+CHAWARMA|Viande|Broche|Pain|Moyen-Orient
+SAMOUSSA|Chausson|Inde|Triangulaire|Frit
+GYOZA|Ravioli|Japon|Poêlé|Porc
+UDON|Nouilles|Japon|Épaisses|Blé
+MOQUECA|Ragoût|Brésil|Poisson|Coco
+OSSO BUCO|Ragoût|Milan|Veau|Moelle
+FOCACCIA|Pain|Italie|Romarin|Huile
+RONCAL|Fromage|Navarre|Brebis|Vallée
+ZAMORANO|Fromage|Brebis|Affiné|Castille
+GAMONEDO|Fromage|Asturies|Fumé|Bleu
+AFUEGA PITU|Fromage|Asturies|Paprika|Cône
+STILTON|Fromage|Anglais|Bleu|Porto
+MUNSTER|Fromage|Alsace|Croûte orange|Fort
+TALEGGIO|Fromage|Lombardie|Carré|Mou
+FONTINA|Fromage|Aoste|Fondue|Italie
+ASIAGO|Fromage|Vénétie|Vache|Italie
+APPENZELLER|Fromage|Suisse|Herbes|Dur
+PRIORAT|Vin|Tarragone|Ardoise|Rouge
+ALBARINO|Vin|Blanc|Rías Baixas|Galice
+VERDEJO|Cépage|Rueda|Blanc|Valladolid
+TEMPRANILLO|Cépage|Rouge|Rioja|Ribera
+GRENACHE|Cépage|Rouge|Aragon|Priorat
+MERLOT|Cépage|Bordeaux|Rouge|Souple
+MALBEC|Cépage|Mendoza|Argentine|Cahors
+SYRAH|Cépage|Rouge|Rhône|Shiraz
+CHARDONNAY|Cépage|Blanc|Bourgogne|Chablis
+SAUVIGNON|Cépage|Blanc|Loire|Sancerre
+RIESLING|Cépage|Blanc|Alsace|Moselle
+CABERNET|Cépage|Rouge|Bordeaux|Napa
+MUSCAT|Cépage|Doux|Frontignan|Raisins secs
+PEDRO XIMENEZ|Vin|Doux|Montilla|Raisins secs
+AMONTILLADO|Vin|Xérès|Poe|Tonneau
+OLOROSO|Vin|Xérès|Oxydatif|Ambré
+TXAKOLI|Vin|Basque|Blanc|Versé de haut
+LAMBRUSCO|Vin|Pétillant|Rouge|Émilie
+CHIANTI|Vin|Toscane|Coq noir|Rouge
+TOKAJ|Vin|Hongrie|Doux|Roi des vins
+CACHACA|Eau-de-vie|Brésil|Canne|Caipirinha
+GRAPPA|Eau-de-vie|Italie|Marc|Raisin
+CALVADOS|Eau-de-vie|Pomme|Normandie|Cidre
+ARMAGNAC|Eau-de-vie|Gascogne|Raisin|Brandy
+BOURBON|Whisky|Kentucky|Maïs|Fût
+SOJU|Alcool|Corée|Riz|Vert
+KVAS|Boisson|Russie|Pain|Fermentée
+HYDROMEL|Boisson|Miel|Vikings|Fermentée
+QUEIMADA|Boisson|Galice|Incantation|Marc
+DAIQUIRI|Cocktail|Rhum|Citron vert|Hemingway
+CAIPIRINHA|Cocktail|Brésil|Citron vert|Cachaça

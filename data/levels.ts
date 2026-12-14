@@ -8,7 +8,7 @@ export interface LevelData {
 }
 
 /** Niveles de cada idioma (la primera versión tenía 1000). Lo fija scripts/niveles/construir.mjs: solo bloques de 500 completos en los 10 idiomas. */
-export const TOTAL_LEVELS = 5500;
+export const TOTAL_LEVELS = 6500;
 
 /**
  * Cada idioma se carga solo cuando se usa: así abrir la app no evalúa los 15 000 niveles.

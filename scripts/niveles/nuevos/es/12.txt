@@ -1,0 +1,505 @@
+# 6001
+RÓDANO|Río|Lyon|Ginebra|Camarga
+GARONA|Río|Burdeos|Toulouse|Francia
+PO|Río|Italia|Turín|Llanura padana
+ARNO|Río|Florencia|Pisa|Toscana
+YENISÉI|Río|Siberia|Ártico|Krasnoyarsk
+LIMPOPO|Río|Sudáfrica|Kipling|Mozambique
+MISURI|Río|Estados Unidos|Afluente|Misisipi
+NERVIÓN|Río|Bilbao|Ría|Guggenheim
+BIDASOA|Río|Frontera|Irún|Hendaya
+TURIA|Río|Valencia|Jardín|Antiguo cauce
+GENIL|Río|Granada|Sierra Nevada|Afluente
+PISUERGA|Río|Valladolid|Refrán|Castilla
+MANZANARES|Río|Madrid|Puente de Toledo|Madrid Río
+JARAMA|Río|Madrid|Circuito|Batalla
+HENARES|Río|Alcalá|Guadalajara|Corredor
+TORMES|Río|Salamanca|Lazarillo|Puente romano
+ESLA|Río|León|Zamora|Afluente
+NALÓN|Río|Asturias|Cuenca minera|Langreo
+ARGA|Río|Pamplona|Navarra|Puente la Reina
+CINCA|Río|Huesca|Monzón|Afluente
+SEGRE|Río|Lérida|Puigcerdá|Afluente
+LLOBREGAT|Río|Barcelona|Delta|Montserrat
+TER|Río|Gerona|Ripoll|Cataluña
+MOSELA|Río|Vino|Tréveris|Luxemburgo
+MOSA|Río|Lieja|Verdún|Bélgica
+ESCALDA|Río|Amberes|Gante|Bélgica
+NECKAR|Río|Heidelberg|Stuttgart|Alemania
+DRAVA|Río|Austria|Croacia|Eslovenia
+SAVA|Río|Belgrado|Zagreb|Liubliana
+TISZA|Río|Hungría|Afluente|Danubio
+DNIÉSTER|Río|Moldavia|Ucrania|Mar Negro
+NEVA|Río|San Petersburgo|Ladoga|Hermitage
+DVINA|Río|Riga|Letonia|Báltico
+PECHORA|Río|Rusia|Urales|Ártico
+KAMA|Río|Rusia|Perm|Afluente
+IRTISH|Río|Siberia|Omsk|Kazajistán
+HELMAND|Río|Afganistán|Desierto|Kandahar
+BRAHMAPUTRA|Río|Tíbet|Bangladés|Assam
+SALUEN|Río|Birmania|Tailandia|Tíbet
+IRAWADI|Río|Birmania|Mandalay|Rangún
+OKAVANGO|Río|Delta|Botsuana|Kalahari
+UBANGI|Río|Bangui|Afluente|Congo
+KASAI|Río|Angola|Afluente|Congo
+HUDSON|Río|Nueva York|Manhattan|Amerizaje
+OHIO|Río|Pittsburgh|Cincinnati|Afluente
+TENNESSEE|Río|Knoxville|Chattanooga|Presa
+FRASER|Río|Vancouver|Salmón|Canadá
+MACKENZIE|Río|Canadá|Ártico|Gran Lago del Esclavo
+LERMA|Río|México|Chapala|Toluca
+USUMACINTA|Río|Guatemala|Tabasco|Mayas
+GRIJALVA|Río|Tabasco|Chiapas|Villahermosa
+CAUCA|Río|Colombia|Afluente|Magdalena
+ATRATO|Río|Chocó|Colombia|Lluvioso
+MARAÑÓN|Río|Perú|Amazonas|Andes
+UCAYALI|Río|Perú|Pucallpa|Amazonas
+XINGU|Río|Brasil|Belo Monte|Amazonas
+TOCANTINS|Río|Brasil|Palmas|Belém
+PILCOMAYO|Río|Chaco|Paraguay|Bolivia
+BIOBÍO|Río|Chile|Concepción|Mapuche
+MAULE|Río|Chile|Talca|Vino
+DARLING|Río|Australia|Afluente|Murray
+MURRAY|Río|Australia|Adelaida|Darling
+WAIKATO|Río|Nueva Zelanda|Hamilton|Maorí
+JUNGFRAU|Montaña|Suiza|Berna|Doncella
+ALMANZOR|Pico|Gredos|Ávila|Caudillo
+MONCAYO|Monte|Zaragoza|Soria|Bécquer
+TOUBKAL|Montaña|Marruecos|Atlas|Marrakech
+STROMBOLI|Volcán|Eolias|Sicilia|Rossellini
+KRAKATOA|Volcán|Indonesia|1883|Erupción
+IZTACCÍHUATL|Volcán|México|Mujer dormida|Popocatépetl
+RAINIER|Volcán|Seattle|Washington|Glaciar
+LHOTSE|Montaña|Himalaya|Everest|Ocho mil
+MAKALU|Montaña|Himalaya|Nepal|Ocho mil
+DHAULAGIRI|Montaña|Himalaya|Nepal|Blanca
+MANASLU|Montaña|Nepal|Ocho mil|Himalaya
+CHO OYU|Montaña|Tíbet|Ocho mil|Diosa turquesa
+NANGA PARBAT|Montaña|Pakistán|Asesina|Ocho mil
+KOSCIUSZKO|Monte|Australia|Más alto|Polaco
+SAJAMA|Volcán|Bolivia|Nevado|Oruro
+FITZ ROY|Cerro|Patagonia|Chaltén|Escalada
+TRONADOR|Cerro|Bariloche|Andes|Glaciar
+OSORNO|Volcán|Chile|Llanquihue|Cono
+VILLARRICA|Volcán|Chile|Pucón|Activo
+LANÍN|Volcán|Neuquén|Argentina|Chile
+MAUNA KEA|Volcán|Hawái|Telescopios|Dormido
+MAUNA LOA|Volcán|Hawái|Enorme|Activo
+KILAUEA|Volcán|Hawái|Lava|Pele
+HEKLA|Volcán|Islandia|Puerta del infierno|Activo
+KATLA|Volcán|Islandia|Glaciar|Subglaciar
+MONTE PERDIDO|Pico|Ordesa|Huesca|Tres Sorores
+POSETS|Pico|Huesca|Pirineo|Benasque
+MALADETA|Macizo|Pirineo|Aneto|Benasque
+GREDOS|Sierra|Ávila|Cabra montés|Almanzor
+GUADARRAMA|Sierra|Madrid|Segovia|Navacerrada
+PEÑALARA|Pico|Madrid|Guadarrama|Laguna
+URBIÓN|Picos|Soria|Duero|Laguna Negra
+TABOR|Monte|Galilea|Transfiguración|Israel
+HERMÓN|Monte|Golán|Nieve|Líbano
+ATHOS|Monte|Grecia|Monasterios|Monjes
+PARNASO|Monte|Delfos|Musas|Poetas
+# 6101
+HELICÓN|Monte|Beocia|Musas|Hipocrene
+PELIÓN|Monte|Tesalia|Centauros|Osa
+TAIGETO|Monte|Esparta|Peloponeso|Cordillera
+PINDO|Cordillera|Grecia|Epiro|Tesalia
+KAZBEK|Monte|Georgia|Prometeo|Cáucaso
+SNOWDON|Monte|Gales|Más alto|Tren
+BEN NEVIS|Monte|Escocia|Más alto|Fort William
+MARMOLADA|Montaña|Dolomitas|Glaciar|Reina
+ORTLER|Montaña|Tirol del Sur|Alpes|Italia
+ZUGSPITZE|Montaña|Alemania|Más alta|Baviera
+TATRAS|Montes|Eslovaquia|Polonia|Zakopane
+CÁRPATOS|Cordillera|Rumanía|Transilvania|Drácula
+APENINOS|Cordillera|Italia|Columna|Espina
+PIRINEOS|Cordillera|Francia|España|Andorra
+CÁUCASO|Cordillera|Georgia|Elbrus|Europa y Asia
+ROCOSAS|Montañas|Colorado|Canadá|Cordillera
+APALACHES|Montañas|Estados Unidos|Este|Sendero
+KARAKÓRUM|Cordillera|Pakistán|K2|Glaciares
+HINDÚ KUSH|Cordillera|Afganistán|Pakistán|Asia
+PAMIR|Cordillera|Tayikistán|Techo del mundo|Meseta
+TIAN SHAN|Cordillera|Kirguistán|Montes Celestes|China
+ALTÁI|Cordillera|Mongolia|Siberia|Kazajistán
+ZAGROS|Cordillera|Irán|Irak|Kurdistán
+CÉLEBES|Isla|Indonesia|Sulawesi|Forma rara
+CORFÚ|Isla|Grecia|Jónico|Sissi
+CABRERA|Isla|Baleares|Parque nacional|Mallorca
+TABARCA|Isla|Alicante|Santa Pola|Reserva marina
+AROUSA|Isla|Galicia|Ría|Pontevedra
+HAINÁN|Isla|China|Tropical|Sanya
+HOKKAIDO|Isla|Japón|Sapporo|Norte
+HONSHU|Isla|Japón|Tokio|Principal
+KIUSHU|Isla|Japón|Nagasaki|Sur
+SAJALÍN|Isla|Rusia|Pacífico|Chéjov
+LUZÓN|Isla|Filipinas|Manila|Grande
+MINDANAO|Isla|Filipinas|Davao|Sur
+LOMBOK|Isla|Indonesia|Bali|Rinjani
+KOMODO|Isla|Indonesia|Dragón|Varano
+NUEVA GUINEA|Isla|Papúa|Pacífico|Grande
+BORA BORA|Isla|Polinesia|Laguna|Tahití
+CHILOÉ|Isla|Chile|Palafitos|Iglesias
+MALVINAS|Islas|Atlántico Sur|Falkland|Argentina
+LA ESPAÑOLA|Isla|Haití|Dominicana|Colón
+MARTINICA|Isla|Caribe|Francia|Josefina
+GUADALUPE|Isla|Caribe|Francia|Mariposa
+ARUBA|Isla|Caribe|Países Bajos|Venezuela
+CURAZAO|Isla|Caribe|Licor azul|Willemstad
+BONAIRE|Isla|Caribe|Buceo|Flamencos
+TERRANOVA|Isla|Canadá|Bancos|Perro
+BAFFIN|Isla|Canadá|Ártico|Inuit
+SVALBARD|Islas|Noruega|Ártico|Semillas
+FEROE|Islas|Dinamarca|Atlántico|Ovejas
+SHETLAND|Islas|Escocia|Poni|Lana
+ORCADAS|Islas|Escocia|Neolítico|Scapa Flow
+HÉBRIDAS|Islas|Escocia|Lewis|Atlántico
+SKYE|Isla|Escocia|Hébridas|Puente
+IONA|Isla|Escocia|Monasterio|San Columba
+GUERNSEY|Isla|Canal|Victor Hugo|Vaca
+WIGHT|Isla|Inglaterra|Festival|Osborne
+ISQUIA|Isla|Nápoles|Termas|Capri
+LAMPEDUSA|Isla|Italia|Gatopardo|Pelagias
+PANTELARIA|Isla|Sicilia|Alcaparras|Túnez
+MIKONOS|Isla|Cícladas|Molinos|Fiesta
+NAXOS|Isla|Cícladas|Ariadna|Mayor
+LESBOS|Isla|Grecia|Safo|Mitilene
+QUÍOS|Isla|Grecia|Almáciga|Homero
+SAMOS|Isla|Grecia|Pitágoras|Vino
+ÍTACA|Isla|Grecia|Ulises|Penélope
+CEFALONIA|Isla|Jónico|Capitán Corelli|Grecia
+ZANTE|Isla|Jónico|Naufragio|Zakynthos
+EUBEA|Isla|Grecia|Egeo|Calcis
+DJERBA|Isla|Túnez|Sinagoga|Lotófagos
+SOCOTORA|Isla|Yemen|Drago|Índico
+ALTAIR|Estrella|Águila|Triángulo de verano|Brillante
+DENEB|Estrella|Cisne|Cola|Triángulo de verano
+CAPELLA|Estrella|Auriga|Cabra|Amarilla
+PÓLUX|Estrella|Géminis|Cástor|Gemelo
+ESPIGA|Estrella|Virgo|Azul|Trigo
+RÉGULO|Estrella|Leo|Corazón|Rey
+ACHERNAR|Estrella|Erídano|Achatada|Austral
+FOMALHAUT|Estrella|Piscis Austral|Boca|Otoño
+ALGOL|Estrella|Perseo|Medusa|Variable
+MIZAR|Estrella|Osa Mayor|Doble|Alcor
+BELLATRIX|Estrella|Orión|Hombro|Guerrera
+ÍO|Luna|Júpiter|Volcanes|Galileo
+GANÍMEDES|Luna|Júpiter|Mayor|Galileo
+CALISTO|Luna|Júpiter|Cráteres|Galileo
+ENCÉLADO|Luna|Saturno|Géiseres|Hielo
+FOBOS|Luna|Marte|Miedo|Mayor
+DEIMOS|Luna|Marte|Terror|Pequeña
+MIMAS|Luna|Saturno|Cráter|Estrella de la Muerte
+TETIS|Luna|Saturno|Cañón|Hielo
+DIONE|Luna|Saturno|Hielo|Cassini
+JÁPETO|Luna|Saturno|Dos colores|Cresta
+HIPERIÓN|Luna|Saturno|Esponja|Irregular
+MIRANDA|Luna|Urano|Acantilado|Shakespeare
+ARIEL|Luna|Urano|Shakespeare|Brillante
+UMBRIEL|Luna|Urano|Oscura|Pope
+TITANIA|Luna|Urano|Mayor|Reina de las hadas
+OBERÓN|Luna|Urano|Rey de las hadas|Exterior
+CERES|Planeta enano|Asteroides|Piazzi|Diosa romana
+# 6201
+VESTA|Asteroide|Diosa del hogar|Dawn|Brillante
+HIGIEA|Asteroide|Cinturón|Salud|Redondo
+ERIS|Planeta enano|Discordia|Plutón|Disnomia
+HAUMEA|Planeta enano|Alargado|Hawái|Anillo
+MAKEMAKE|Planeta enano|Pascua|Cinturón de Kuiper|Dios
+SEDNA|Planeta enano|Inuit|Lejano|Rojo
+HÍADES|Cúmulo|Tauro|Aldebarán|Ninfas
+CEFEO|Constelación|Rey|Casiopea|Andrómeda
+BOYERO|Constelación|Arturo|Pastor|Osa Mayor
+CRUZ DEL SUR|Constelación|Austral|Bandera|Brújula
+OSA MENOR|Constelación|Polar|Carro pequeño|Norte
+CAN MAYOR|Constelación|Sirio|Perro|Orión
+AURIGA|Constelación|Cochero|Capella|Cabra
+OFIUCO|Constelación|Serpentario|Esculapio|Zodiaco
+ERÍDANO|Constelación|Río|Achernar|Faetón
+GIGANTE ROJA|Estrella|Vieja|Hinchada|Betelgeuse
+NOVA|Estrella|Explosión|Nueva|Brillo súbito
+CÚMULO|Estrellas|Grupo|Globular|Abierto
+APOGEO|Órbita|Lejano|Luna|Máximo
+PERIGEO|Órbita|Cercano|Luna|Superluna
+ECLÍPTICA|Camino del Sol|Zodiaco|Plano|Eclipses
+AZIMUT|Ángulo|Horizonte|Brújula|Norte
+OCULTACIÓN|Astronomía|Tapar|Luna|Estrella
+TRÁNSITO|Astronomía|Venus|Disco solar|Paso
+OPOSICIÓN|Astronomía|Marte|Enfrente|Sol
+PARALAJE|Distancia|Ángulo|Estrella|Desplazamiento
+FOTOSFERA|Sol|Superficie|Luz|Capa
+CROMOSFERA|Sol|Capa|Roja|Eclipse
+FULGURACIÓN|Sol|Llamarada|Explosión|Rayos X
+BÓLIDO|Meteoro|Brillante|Bola de fuego|Cielo
+PERSEIDAS|Lluvia|Agosto|Lágrimas|San Lorenzo
+LEÓNIDAS|Lluvia|Noviembre|Tempel|Leo
+GEMÍNIDAS|Lluvia|Diciembre|Faetón|Géminis
+TETRAEDRO|Poliedro|Cuatro caras|Triángulos|Pirámide
+OCTAEDRO|Poliedro|Ocho caras|Triángulos|Platónico
+DODECAEDRO|Poliedro|Doce caras|Pentágonos|Platónico
+ICOSAEDRO|Poliedro|Veinte caras|Triángulos|Dado
+HEXAEDRO|Poliedro|Seis caras|Cubo|Regular
+ROMBOIDE|Paralelogramo|Oblicuo|Lados|Figura
+TRAPEZOIDE|Cuadrilátero|Irregular|Sin paralelos|Figura
+HEPTÁGONO|Polígono|Siete lados|Figura|Moneda
+ENEÁGONO|Polígono|Nueve lados|Figura|Eneagrama
+DECÁGONO|Polígono|Diez lados|Figura|Regular
+DODECÁGONO|Polígono|Doce lados|Figura|Libra
+HÉLICE|Espiral|Barco|ADN|Avión
+BISECTRIZ|Recta|Ángulo|Mitad|Incentro
+MEDIATRIZ|Recta|Segmento|Perpendicular|Circuncentro
+APOTEMA|Polígono|Centro|Lado|Distancia
+SECANTE|Recta|Corta|Circunferencia|Dos puntos
+TANGENTE|Recta|Toca|Un punto|Curva
+SEMICÍRCULO|Mitad|Círculo|Arco|Diámetro
+AGUDO|Ángulo|Menor de noventa|Cerrado|Pequeño
+OBTUSO|Ángulo|Mayor de noventa|Abierto|Torpe
+ESCALENO|Triángulo|Lados desiguales|Diferentes|Figura
+ISÓSCELES|Triángulo|Dos lados iguales|Figura|Base
+EQUILÁTERO|Triángulo|Lados iguales|Regular|Figura
+BARICENTRO|Triángulo|Medianas|Gravedad|Centro
+ORTOCENTRO|Triángulo|Alturas|Punto|Centro
+INCENTRO|Triángulo|Bisectrices|Inscrita|Centro
+CIRCUNCENTRO|Triángulo|Mediatrices|Circunscrita|Centro
+SENO|Trigonometría|Cateto opuesto|Hipotenusa|Función
+COSENO|Trigonometría|Cateto contiguo|Hipotenusa|Función
+EXPONENTE|Potencia|Número|Pequeño|Arriba
+MATRIZ|Tabla|Filas|Columnas|Álgebra
+VECTOR|Flecha|Dirección|Módulo|Sentido
+POLINOMIO|Álgebra|Términos|Grado|Expresión
+BINOMIO|Álgebra|Dos términos|Newton|Cuadrado
+MONOMIO|Álgebra|Un término|Coeficiente|Expresión
+MINUENDO|Resta|Primero|Número|Mayor
+SUSTRAENDO|Resta|Segundo|Número|Quitar
+SUMANDO|Suma|Término|Número|Adición
+IMPAR|Número|No divisible|Uno|Tres
+VARIANZA|Estadística|Dispersión|Cuadrado|Media
+DESVIACIÓN|Estadística|Típica|Dispersión|Sigma
+TOPOLOGÍA|Matemáticas|Rosquilla|Taza|Espacios
+DETERMINANTE|Matriz|Número|Cuadrada|Álgebra
+ARTÍCULO|Gramática|El|La|Determinante
+SUJETO|Gramática|Oración|Verbo|Predicado
+ATRIBUTO|Gramática|Ser|Estar|Copulativo
+VOCATIVO|Gramática|Llamar|Coma|Caso
+APOSICIÓN|Gramática|Sustantivo|Junto|Explicación
+TRIPTONGO|Gramática|Tres vocales|Sílaba|Buey
+SIGLA|Letras|ONU|Iniciales|Abreviar
+ABREVIATURA|Acortar|Punto|Etc|Palabra
+PARÓNIMO|Palabra|Parecida|Actitud|Aptitud
+NEOLOGISMO|Palabra|Nueva|Creación|Diccionario
+ARCAÍSMO|Palabra|Antigua|Desuso|Vetusta
+ANGLICISMO|Palabra|Inglés|Préstamo|Extranjera
+GALICISMO|Palabra|Francés|Préstamo|Extranjera
+GERUNDIO|Verbo|Ando|Iendo|Forma
+PARTICIPIO|Verbo|Ado|Ido|Forma
+INFINITIVO|Verbo|Ar|Er|Ir
+SUBJUNTIVO|Modo|Verbo|Deseo|Duda
+IMPERATIVO|Modo|Verbo|Orden|Mandato
+INDICATIVO|Modo|Verbo|Realidad|Hechos
+PRETÉRITO|Tiempo|Verbo|Pasado|Perfecto
+CONDICIONAL|Tiempo|Verbo|Ría|Hipótesis
+HIPÉRBOLE|Figura|Exagerar|Retórica|Mil veces
+METONIMIA|Figura|Retórica|Contigüidad|Nombre
+SINÉCDOQUE|Figura|Parte por todo|Retórica|Tropo
+# 6301
+EPÍTETO|Adjetivo|Blanca nieve|Retórica|Calificativo
+HIPÉRBATON|Figura|Orden alterado|Retórica|Góngora
+POLISÍNDETON|Figura|Muchas y|Conjunciones|Retórica
+ASÍNDETON|Figura|Sin nexos|Comas|Retórica
+QUIASMO|Figura|Cruce|Simetría|Retórica
+PLEONASMO|Redundancia|Subir arriba|Figura|Sobra
+EUFEMISMO|Palabra suave|Disimular|Tabú|Delicado
+TERCETO|Estrofa|Tres versos|Soneto|Dante
+ENDECASÍLABO|Verso|Once sílabas|Soneto|Garcilaso
+ALEJANDRINO|Verso|Catorce sílabas|Hemistiquio|Rubén Darío
+OCTOSÍLABO|Verso|Ocho sílabas|Romance|Arte menor
+CESURA|Pausa|Verso|Hemistiquio|Corte
+ÉGLOGA|Poema|Pastores|Garcilaso|Bucólico
+APÓLOGO|Relato|Moraleja|Conde Lucanor|Breve
+EPISTOLAR|Novela|Cartas|Correspondencia|Género
+COLOFÓN|Libro|Final|Imprenta|Remate
+BRIGADA|Unidad|Ejército|Regimientos|General
+SUBTENIENTE|Grado|Suboficial|Ejército|Rango
+ALFÉREZ|Grado|Oficial|Bandera|Rango
+COMANDANTE|Grado|Jefe|Batallón|Rango
+MARISCAL|Grado|Máximo|Napoleón|Campo
+GRUMETE|Marinero|Aprendiz|Barco|Joven
+PELOTÓN|Unidad|Soldados|Fusilamiento|Ciclismo
+BATALLÓN|Unidad|Compañías|Ejército|Comandante
+REGIMIENTO|Unidad|Coronel|Batallones|Ejército
+EJÉRCITO|Tierra|Soldados|Fuerzas armadas|Tropas
+COHORTE|Roma|Legión|Unidad|Diez
+CENTURIA|Roma|Cien|Centurión|Unidad
+FALANGE|Macedonia|Lanzas|Formación|Dedo
+TERCIO|Flandes|Infantería|Picas|Unidad
+FLOTA|Barcos|Conjunto|Naval|Pesquera
+ARMADA|Marina|Invencible|Barcos|Guerra
+ESCUADRILLA|Aviones|Grupo|Formación|Pequeña
+VANGUARDIA|Delante|Avanzada|Arte|Tropas
+RETAGUARDIA|Detrás|Tropas|Final|Cola
+FLANCO|Costado|Lado|Ataque|Ejército
+BARRICADA|Obstáculo|Calle|Revolución|Defensa
+EMBOSCADA|Trampa|Ataque|Sorpresa|Escondidos
+ARMISTICIO|Alto el fuego|Pacto|Guerra|Fin
+CAPITULACIÓN|Rendición|Acuerdo|Derrota|Entrega
+MOTÍN|Rebelión|Bounty|Barco|Revuelta
+DESERTOR|Soldado|Abandona|Fuga|Traidor
+ZAPADOR|Soldado|Ingeniero|Trincheras|Minas
+GRANADERO|Soldado|Granada|Alto|Caballería
+HÚSAR|Soldado|Caballería|Hungría|Ligera
+BALLESTERO|Soldado|Ballesta|Virote|Medieval
+HONDERO|Soldado|Honda|Baleares|Piedras
+PRETORIANO|Guardia|Emperador|Roma|Escolta
+HOPLITA|Soldado|Griego|Escudo|Lanza
+HOSPITALARIO|Orden|Malta|Caballero|San Juan
+MERCENARIO|Soldado|Paga|Fortuna|Contratado
+GUERRILLERO|Combatiente|Irregular|Monte|Partida
+BLASÓN|Escudo|Armas|Linaje|Heráldica
+GULES|Heráldica|Rojo|Esmalte|Color
+AZUR|Heráldica|Azul|Esmalte|Color
+SINOPLE|Heráldica|Verde|Esmalte|Color
+PÚRPURA|Heráldica|Violeta|Esmalte|Color
+VEROS|Heráldica|Forro|Campanas|Azul y plata
+CUARTELADO|Escudo|Cuatro partes|Heráldica|Dividido
+BORDURA|Heráldica|Borde|Pieza|Orla
+SOTUER|Heráldica|Aspa|Cruz|San Andrés
+CABRIO|Heráldica|Compás|Pieza|Tejado
+LAMBREQUÍN|Heráldica|Adorno|Yelmo|Hojas
+CIMERA|Heráldica|Yelmo|Remate|Penacho
+DIVISA|Heráldica|Lema|Moneda|Insignia
+LEMA|Frase|Escudo|Eslogan|Divisa
+TENANTE|Heráldica|Sostiene|Figura|Ángel
+FLOR DE LIS|Heráldica|Francia|Borbón|Lirio
+RAMPANTE|Heráldica|León|Erguido|Garras
+MANTÍCORA|Criatura|León|Escorpión|Persia
+LEVIATÁN|Monstruo|Marino|Biblia|Hobbes
+BANSHEE|Espíritu|Irlanda|Grito|Muerte
+LICÁNTROPO|Hombre lobo|Luna llena|Plata|Transformación
+CHUPACABRAS|Criatura|Puerto Rico|Cabras|Leyenda
+BASAJAUN|Mitología|Vasca|Bosque|Gigante
+TRASGO|Duende|Travieso|Casa|Leyenda
+MEIGA|Bruja|Galicia|Haberlas|Hechizo
+SANTA COMPAÑA|Procesión|Almas|Galicia|Noche
+CUÉLEBRE|Serpiente|Alada|Asturias|Xana
+XANA|Ninfa|Asturias|Fuente|Oro
+LLORONA|Leyenda|Mexicana|Hijos|Llanto
+CADEJO|Perro|Leyenda|Centroamérica|Negro
+NAHUAL|Brujo|Animal|México|Transformación
+CHOTIS|Baile|Madrid|Chulapo|Ladrillo
+QUICKSTEP|Baile|Salón|Rápido|Foxtrot
+ZOUK|Baile|Antillas|Brasil|Pareja
+KIZOMBA|Baile|Angola|Pareja|Lento
+FORRÓ|Baile|Brasil|Nordeste|Acordeón
+FREVO|Baile|Recife|Sombrilla|Carnaval
+HUAPANGO|Baile|México|Huasteca|Zapateado
+MARINERA|Baile|Perú|Pañuelo|Trujillo
+CUECA|Baile|Chile|Pañuelo|Nacional
+CHACARERA|Baile|Argentina|Santiago del Estero|Folclore
+MALAMBO|Baile|Argentina|Gaucho|Zapateo
+JOROPO|Baile|Venezuela|Arpa|Llanos
+BAMBUCO|Baile|Colombia|Andino|Tiple
+MILONGA|Baile|Buenos Aires|Tango|Salón
+CANDOMBE|Baile|Uruguay|Tambores|Montevideo
+DANZÓN|Baile|Cuba|Veracruz|Salón
+SIRTAKI|Baile|Grecia|Zorba|Lento rápido
+# 6401
+KAZACHOK|Baile|Cosaco|Cuclillas|Ucrania
+GAVOTA|Danza|Francesa|Barroca|Suite
+ZARABANDA|Danza|Lenta|Barroca|Suite
+PAVANA|Danza|Renacimiento|Pavo real|Ravel
+GIGA|Danza|Rápida|Suite|Irlanda
+ALEMANDA|Danza|Barroca|Suite|Moderada
+CHACONA|Danza|Variaciones|Bach|Barroca
+PASACALLE|Danza|Variaciones|Bajo|Barroco
+AURRESKU|Danza|Vasca|Honor|Txistu
+ESPATADANTZA|Danza|Vasca|Espadas|Durango
+PALOTEO|Danza|Palos|Aragón|Castilla
+VERDIALES|Cante|Málaga|Pandas|Fiesta
+SOLEÁ|Cante|Flamenco|Soledad|Triana
+BULERÍA|Cante|Flamenco|Jerez|Palmas
+TANGUILLO|Cante|Cádiz|Carnaval|Flamenco
+SEGUIRIYA|Cante|Flamenco|Jondo|Trágico
+PETENERA|Cante|Flamenco|Mala suerte|Paterna
+FARRUCA|Baile|Flamenco|Gallego|Hombre
+ZAMBRA|Baile|Gitano|Sacromonte|Granada
+PIPERADA|Plato|Vasco|Pimientos|Huevo
+MARMITAKO|Guiso|Bonito|Patata|Vasco
+PORRUSALDA|Sopa|Puerros|Patata|Vasco
+EMPANADILLA|Masa|Frita|Atún|Pequeña
+SOBRASADA|Embutido|Mallorca|Pimentón|Untar
+BOTILLO|Embutido|Bierzo|León|Costilla
+LACÓN|Paleta|Cerdo|Grelos|Galicia
+CECINA|Carne|Curada|León|Vaca
+CHISTORRA|Embutido|Navarra|Fino|Frito
+FUET|Embutido|Cataluña|Fino|Curado
+LONGANIZA|Embutido|Largo|Cerdo|Aragón
+BUTIFARRA|Embutido|Cataluña|Judías|Brasa
+RABO DE TORO|Guiso|Córdoba|Vino|Cola
+SUQUET|Guiso|Pescado|Cataluña|Patata
+CALDERETA|Guiso|Langosta|Menorca|Cordero
+FIDEUÁ|Plato|Gandía|Fideos|Marisco
+ALLIOLI|Salsa|Ajo|Aceite|Mortero
+MOJO PICÓN|Salsa|Canarias|Picante|Rojo
+GOFIO|Harina|Tostada|Canarias|Guanche
+PESTIÑOS|Dulce|Frito|Miel|Andalucía
+FILLOAS|Dulce|Galicia|Crepe|Carnaval
+CASADIELLES|Dulce|Asturias|Nueces|Frito
+PANELLETS|Dulce|Todos los Santos|Piñones|Cataluña
+MANTECADO|Dulce|Navidad|Estepa|Manteca
+SOBAO|Bizcocho|Cantabria|Pasiego|Mantequilla
+QUICHE|Tarta|Salada|Lorena|Huevo
+GOULASH|Guiso|Hungría|Pimentón|Ternera
+STROGONOFF|Guiso|Ruso|Nata|Ternera
+BORSCH|Sopa|Remolacha|Ucrania|Roja
+PIEROGI|Empanadillas|Polonia|Hervidas|Patata
+MOUSSAKA|Plato|Grecia|Berenjena|Bechamel
+TABULÉ|Ensalada|Bulgur|Perejil|Líbano
+TAJÍN|Guiso|Marruecos|Cazuela|Cónica
+SHAWARMA|Carne|Asador|Pan|Oriente Medio
+SAMOSA|Empanadilla|India|Triangular|Frita
+GYOZA|Empanadilla|Japón|Plancha|Cerdo
+UDON|Fideos|Japón|Gruesos|Trigo
+MOQUECA|Guiso|Brasil|Pescado|Coco
+OSOBUCO|Guiso|Milán|Ternera|Tuétano
+FOCACCIA|Pan|Italia|Romero|Aceite
+RONCAL|Queso|Navarra|Oveja|Valle
+ZAMORANO|Queso|Oveja|Curado|Castilla
+GAMONEDO|Queso|Asturias|Ahumado|Azul
+AFUEGA PITU|Queso|Asturias|Pimentón|Cono
+STILTON|Queso|Inglés|Azul|Oporto
+MUNSTER|Queso|Alsacia|Corteza naranja|Fuerte
+TALEGGIO|Queso|Lombardía|Cuadrado|Blando
+FONTINA|Queso|Aosta|Fondue|Italia
+ASIAGO|Queso|Véneto|Vaca|Italia
+APPENZELLER|Queso|Suiza|Hierbas|Duro
+PRIORAT|Vino|Tarragona|Pizarra|Tinto
+ALBARIÑO|Vino|Blanco|Rías Baixas|Galicia
+VERDEJO|Uva|Rueda|Blanco|Valladolid
+TEMPRANILLO|Uva|Tinta|Rioja|Ribera
+GARNACHA|Uva|Tinta|Aragón|Priorat
+MERLOT|Uva|Burdeos|Tinta|Suave
+MALBEC|Uva|Mendoza|Argentina|Tinta
+SYRAH|Uva|Tinta|Ródano|Shiraz
+CHARDONNAY|Uva|Blanca|Borgoña|Chablis
+SAUVIGNON|Uva|Blanca|Loira|Sancerre
+RIESLING|Uva|Blanca|Alemania|Mosela
+CABERNET|Uva|Tinta|Burdeos|Sauvignon
+MOSCATEL|Uva|Dulce|Málaga|Pasas
+PEDRO XIMÉNEZ|Vino|Dulce|Montilla|Pasas
+AMONTILLADO|Vino|Jerez|Poe|Barrica
+OLOROSO|Vino|Jerez|Oxidativo|Ámbar
+TXAKOLI|Vino|Vasco|Blanco|Escanciar
+LAMBRUSCO|Vino|Espumoso|Tinto|Emilia
+CHIANTI|Vino|Toscana|Gallo negro|Tinto
+TOKAJ|Vino|Hungría|Dulce|Rey de los vinos
+CACHAZA|Aguardiente|Brasil|Caña|Caipiriña
+GRAPPA|Aguardiente|Italia|Orujo|Uva
+CALVADOS|Aguardiente|Manzana|Normandía|Sidra
+ARMAÑAC|Aguardiente|Gascuña|Uva|Brandy
+BOURBON|Whisky|Kentucky|Maíz|Barrica
+SOJU|Licor|Corea|Arroz|Verde
+KVAS|Bebida|Rusia|Pan|Fermentada
+HIDROMIEL|Bebida|Miel|Vikingos|Fermentada
+QUEIMADA|Bebida|Galicia|Conjuro|Orujo
+DAIQUIRI|Cóctel|Ron|Lima|Hemingway
+CAIPIRIÑA|Cóctel|Brasil|Lima|Cachaza

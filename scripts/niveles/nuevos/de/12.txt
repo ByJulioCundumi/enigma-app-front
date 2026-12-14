@@ -1,0 +1,505 @@
+# 6001
+RHONE|Fluss|Lyon|Genf|Camargue
+GARONNE|Fluss|Bordeaux|Toulouse|Frankreich
+PO|Fluss|Italien|Turin|Poebene
+ARNO|Fluss|Florenz|Pisa|Toskana
+JENISSEI|Fluss|Sibirien|Arktis|Krasnojarsk
+LIMPOPO|Fluss|Südafrika|Kipling|Mosambik
+MISSOURI|Fluss|Vereinigte Staaten|Nebenfluss|Mississippi
+NERVION|Fluss|Bilbao|Mündung|Guggenheim
+BIDASOA|Fluss|Grenze|Irun|Hendaye
+TURIA|Fluss|Valencia|Garten|Altes Flussbett
+GENIL|Fluss|Granada|Sierra Nevada|Nebenfluss
+PISUERGA|Fluss|Valladolid|Sprichwort|Kastilien
+MANZANARES|Fluss|Madrid|Toledo-Brücke|Madrid Río
+JARAMA|Fluss|Madrid|Rennstrecke|Schlacht
+HENARES|Fluss|Alcalá|Guadalajara|Korridor
+TORMES|Fluss|Salamanca|Lazarillo|Römerbrücke
+ESLA|Fluss|León|Zamora|Nebenfluss
+NALON|Fluss|Asturien|Bergbau|Langreo
+ARGA|Fluss|Pamplona|Navarra|Puente la Reina
+CINCA|Fluss|Huesca|Monzón|Nebenfluss
+SEGRE|Fluss|Lleida|Puigcerdà|Nebenfluss
+LLOBREGAT|Fluss|Barcelona|Delta|Montserrat
+TER|Fluss|Girona|Ripoll|Katalonien
+MOSEL|Fluss|Wein|Trier|Luxemburg
+MAAS|Fluss|Lüttich|Verdun|Belgien
+SCHELDE|Fluss|Antwerpen|Gent|Belgien
+NECKAR|Fluss|Heidelberg|Stuttgart|Tübingen
+DRAU|Fluss|Österreich|Kroatien|Slowenien
+SAVE|Fluss|Belgrad|Zagreb|Ljubljana
+THEISS|Fluss|Ungarn|Nebenfluss|Donau
+DNJESTR|Fluss|Moldau|Ukraine|Schwarzes Meer
+NEWA|Fluss|Sankt Petersburg|Ladoga|Eremitage
+DÜNA|Fluss|Riga|Lettland|Ostsee
+PETSCHORA|Fluss|Russland|Ural|Arktis
+KAMA|Fluss|Russland|Perm|Nebenfluss
+IRTYSCH|Fluss|Sibirien|Omsk|Kasachstan
+HILMEND|Fluss|Afghanistan|Wüste|Kandahar
+BRAHMAPUTRA|Fluss|Tibet|Bangladesch|Assam
+SALWEEN|Fluss|Myanmar|Thailand|Tibet
+IRRAWADDY|Fluss|Myanmar|Mandalay|Rangun
+OKAVANGO|Fluss|Delta|Botswana|Kalahari
+UBANGI|Fluss|Bangui|Nebenfluss|Kongo
+KASAI|Fluss|Angola|Nebenfluss|Kongo
+HUDSON|Fluss|New York|Manhattan|Notwasserung
+OHIO|Fluss|Pittsburgh|Cincinnati|Nebenfluss
+TENNESSEE|Fluss|Knoxville|Chattanooga|Staudamm
+FRASER|Fluss|Vancouver|Lachs|Kanada
+MACKENZIE|Fluss|Kanada|Arktis|Großer Sklavensee
+LERMA|Fluss|Mexiko|Chapala|Toluca
+USUMACINTA|Fluss|Guatemala|Tabasco|Maya
+GRIJALVA|Fluss|Tabasco|Chiapas|Villahermosa
+CAUCA|Fluss|Kolumbien|Nebenfluss|Magdalena
+ATRATO|Fluss|Chocó|Kolumbien|Regenreich
+MARANON|Fluss|Peru|Amazonas|Anden
+UCAYALI|Fluss|Peru|Pucallpa|Amazonas
+XINGU|Fluss|Brasilien|Belo Monte|Amazonas
+TOCANTINS|Fluss|Brasilien|Palmas|Belém
+PILCOMAYO|Fluss|Chaco|Paraguay|Bolivien
+BIOBIO|Fluss|Chile|Concepción|Mapuche
+MAULE|Fluss|Chile|Talca|Wein
+DARLING|Fluss|Australien|Nebenfluss|Murray
+MURRAY|Fluss|Australien|Adelaide|Darling
+WAIKATO|Fluss|Neuseeland|Hamilton|Maori
+JUNGFRAUJOCH|Berg|Schweiz|Eiger|Mönch
+ALMANZOR|Gipfel|Gredos|Ávila|Feldherr
+MONCAYO|Berg|Saragossa|Soria|Bécquer
+TOUBKAL|Berg|Marokko|Atlas|Marrakesch
+STROMBOLI|Vulkan|Liparische Inseln|Sizilien|Rossellini
+KRAKATAU|Vulkan|Indonesien|1883|Ausbruch
+IZTACCIHUATL|Vulkan|Mexiko|Schlafende Frau|Popocatépetl
+RAINIER|Vulkan|Seattle|Washington|Gletscher
+LHOTSE|Berg|Himalaya|Everest|Achttausender
+MAKALU|Berg|Himalaya|Nepal|Achttausender
+DHAULAGIRI|Berg|Himalaya|Nepal|Weiß
+MANASLU|Berg|Nepal|Achttausender|Himalaya
+CHO OYU|Berg|Tibet|Achttausender|Türkisgöttin
+NANGA PARBAT|Berg|Pakistan|Schicksalsberg|Achttausender
+KOSCIUSZKO|Berg|Australien|Höchster|Polnisch
+SAJAMA|Vulkan|Bolivien|Schneebedeckt|Oruro
+FITZ ROY|Berg|Patagonien|Chaltén|Klettern
+TRONADOR|Berg|Bariloche|Anden|Gletscher
+OSORNO|Vulkan|Chile|Llanquihue|Kegel
+VILLARRICA|Vulkan|Chile|Pucón|Aktiv
+LANIN|Vulkan|Neuquén|Argentinien|Chile
+MAUNA KEA|Vulkan|Hawaii|Teleskope|Ruhend
+MAUNA LOA|Vulkan|Hawaii|Riesig|Aktiv
+KILAUEA|Vulkan|Hawaii|Lava|Pele
+HEKLA|Vulkan|Island|Tor zur Hölle|Aktiv
+KATLA|Vulkan|Island|Gletscher|Subglazial
+MONTE PERDIDO|Gipfel|Ordesa|Huesca|Drei Schwestern
+POSETS|Gipfel|Huesca|Pyrenäen|Benasque
+MALADETA|Massiv|Pyrenäen|Aneto|Benasque
+GREDOS|Sierra|Ávila|Steinbock|Almanzor
+GUADARRAMA|Sierra|Madrid|Segovia|Navacerrada
+PENALARA|Gipfel|Madrid|Guadarrama|Lagune
+URBION|Gipfel|Soria|Duero|Schwarze Lagune
+TABOR|Berg|Galiläa|Verklärung|Israel
+HERMON|Berg|Golan|Schnee|Libanon
+ATHOS|Berg|Griechenland|Klöster|Mönche
+PARNASS|Berg|Delphi|Musen|Dichter
+# 6101
+HELIKON|Berg|Böotien|Musen|Hippokrene
+PELION|Berg|Thessalien|Kentauren|Ossa
+TAYGETOS|Berg|Sparta|Peloponnes|Gebirge
+PINDOS|Gebirge|Griechenland|Epirus|Thessalien
+KASBEK|Berg|Georgien|Prometheus|Kaukasus
+SNOWDON|Berg|Wales|Höchster|Zahnradbahn
+BEN NEVIS|Berg|Schottland|Höchster|Fort William
+MARMOLATA|Berg|Dolomiten|Gletscher|Königin
+ORTLER|Berg|Südtirol|Alpen|Italien
+ZUGSPITZE|Berg|Deutschland|Höchster|Bayern
+TATRA|Gebirge|Slowakei|Polen|Zakopane
+KARPATEN|Gebirge|Rumänien|Siebenbürgen|Dracula
+APENNIN|Gebirge|Italien|Rückgrat|Stiefel
+PYRENÄEN|Gebirge|Frankreich|Spanien|Andorra
+KAUKASUS|Gebirge|Georgien|Elbrus|Europa und Asien
+ROCKIES|Gebirge|Colorado|Kanada|Felsengebirge
+APPALACHEN|Gebirge|Vereinigte Staaten|Osten|Wanderweg
+KARAKORUM|Gebirge|Pakistan|K2|Gletscher
+HINDUKUSCH|Gebirge|Afghanistan|Pakistan|Asien
+PAMIR|Gebirge|Tadschikistan|Dach der Welt|Hochland
+TIAN SHAN|Gebirge|Kirgisistan|Himmelsgebirge|China
+ALTAI|Gebirge|Mongolei|Sibirien|Kasachstan
+ZAGROS|Gebirge|Iran|Irak|Kurdistan
+CELEBES|Insel|Indonesien|Sulawesi|Seltsame Form
+KORFU|Insel|Griechenland|Ionisch|Sisi
+CABRERA|Insel|Balearen|Nationalpark|Mallorca
+TABARCA|Insel|Alicante|Santa Pola|Meeresschutzgebiet
+AROUSA|Insel|Galicien|Ría|Pontevedra
+HAINAN|Insel|China|Tropisch|Sanya
+HOKKAIDO|Insel|Japan|Sapporo|Norden
+HONSHU|Insel|Japan|Tokio|Hauptinsel
+KYUSHU|Insel|Japan|Nagasaki|Süden
+SACHALIN|Insel|Russland|Pazifik|Tschechow
+LUZON|Insel|Philippinen|Manila|Groß
+MINDANAO|Insel|Philippinen|Davao|Süden
+LOMBOK|Insel|Indonesien|Bali|Rinjani
+KOMODO|Insel|Indonesien|Drache|Waran
+NEUGUINEA|Insel|Papua|Pazifik|Groß
+BORA BORA|Insel|Polynesien|Lagune|Tahiti
+CHILOE|Insel|Chile|Pfahlbauten|Kirchen
+FALKLANDS|Inseln|Südatlantik|Malvinas|Stanley
+HISPANIOLA|Insel|Haiti|Dominikanisch|Kolumbus
+MARTINIQUE|Insel|Karibik|Frankreich|Joséphine
+GUADELOUPE|Insel|Karibik|Frankreich|Schmetterling
+ARUBA|Insel|Karibik|Niederlande|Venezuela
+CURACAO|Insel|Karibik|Blauer Likör|Willemstad
+BONAIRE|Insel|Karibik|Tauchen|Flamingos
+NEUFUNDLAND|Insel|Kanada|Fischbänke|Hund
+BAFFIN|Insel|Kanada|Arktis|Inuit
+SPITZBERGEN|Inseln|Norwegen|Arktis|Saatgut
+FÄRÖER|Inseln|Dänemark|Atlantik|Schafe
+SHETLAND|Inseln|Schottland|Pony|Wolle
+ORKNEY|Inseln|Schottland|Jungsteinzeit|Scapa Flow
+HEBRIDEN|Inseln|Schottland|Lewis|Atlantik
+SKYE|Insel|Schottland|Hebriden|Brücke
+IONA|Insel|Schottland|Kloster|Columban
+GUERNSEY|Insel|Ärmelkanal|Victor Hugo|Kuh
+WIGHT|Insel|England|Festival|Osborne
+ISCHIA|Insel|Neapel|Thermen|Capri
+LAMPEDUSA|Insel|Italien|Der Leopard|Pelagische
+PANTELLERIA|Insel|Sizilien|Kapern|Tunesien
+MIKONOS|Insel|Kykladen|Windmühlen|Party
+NAXOS|Insel|Kykladen|Ariadne|Größte
+LESBOS|Insel|Griechenland|Sappho|Mytilini
+CHIOS|Insel|Griechenland|Mastix|Homer
+SAMOS|Insel|Griechenland|Pythagoras|Wein
+ITHAKA|Insel|Griechenland|Odysseus|Penelope
+KEFALONIA|Insel|Ionisch|Corellis Mandoline|Griechenland
+ZAKYNTHOS|Insel|Ionisch|Schiffswrack|Zante
+EUBÖA|Insel|Griechenland|Ägäis|Chalkida
+DJERBA|Insel|Tunesien|Synagoge|Lotophagen
+SOKOTRA|Insel|Jemen|Drachenbaum|Indischer Ozean
+ALTAIR|Stern|Adler|Sommerdreieck|Hell
+DENEB|Stern|Schwan|Schwanz|Sommerdreieck
+KAPELLA|Stern|Fuhrmann|Ziege|Gelb
+POLLUX|Stern|Zwillinge|Kastor|Zwilling
+SPIKA|Stern|Jungfrau|Blau|Ähre
+REGULUS|Stern|Löwe|Herz|König
+ACHERNAR|Stern|Eridanus|Abgeplattet|Südlich
+FOMALHAUT|Stern|Südlicher Fisch|Maul|Herbst
+ALGOL|Stern|Perseus|Medusa|Veränderlich
+MIZAR|Stern|Großer Wagen|Doppelstern|Alkor
+BELLATRIX|Stern|Orion|Schulter|Kriegerin
+IO|Mond|Jupiter|Vulkane|Galilei
+GANYMED|Mond|Jupiter|Größter|Galilei
+KALLISTO|Mond|Jupiter|Krater|Galilei
+ENCELADUS|Mond|Saturn|Geysire|Eis
+PHOBOS|Mond|Mars|Furcht|Größer
+DEIMOS|Mond|Mars|Schrecken|Kleiner
+MIMAS|Mond|Saturn|Krater|Todesstern
+TETHYS|Mond|Saturn|Canyon|Eis
+DIONE|Mond|Saturn|Eis|Cassini
+IAPETUS|Mond|Saturn|Zwei Farben|Grat
+HYPERION|Mond|Saturn|Schwamm|Unregelmäßig
+MIRANDA|Mond|Uranus|Klippe|Shakespeare
+ARIEL|Mond|Uranus|Shakespeare|Hell
+UMBRIEL|Mond|Uranus|Dunkel|Pope
+TITANIA|Mond|Uranus|Größter|Feenkönigin
+OBERON|Mond|Uranus|Feenkönig|Äußerer
+CERES|Zwergplanet|Asteroiden|Piazzi|Römische Göttin
+# 6201
+VESTA|Asteroid|Herdgöttin|Dawn|Hell
+HYGIEA|Asteroid|Gürtel|Gesundheit|Rund
+ERIS|Zwergplanet|Zwietracht|Pluto|Dysnomia
+HAUMEA|Zwergplanet|Länglich|Hawaii|Ring
+MAKEMAKE|Zwergplanet|Osterinsel|Kuipergürtel|Gott
+SEDNA|Zwergplanet|Inuit|Fern|Rot
+HYADEN|Sternhaufen|Stier|Aldebaran|Nymphen
+KEPHEUS|Sternbild|König|Kassiopeia|Andromeda
+BÄRENHÜTER|Sternbild|Arktur|Hirte|Großer Bär
+CRUX|Sternbild|Südlich|Flagge|Kreuz des Südens
+KLEINER BÄR|Sternbild|Polarstern|Kleiner Wagen|Norden
+GROSSER HUND|Sternbild|Sirius|Hund|Orion
+AURIGA|Sternbild|Fuhrmann|Kapella|Ziege
+OPHIUCHUS|Sternbild|Schlangenträger|Äskulap|Tierkreis
+ERIDANUS|Sternbild|Fluss|Achernar|Phaethon
+ROTER RIESE|Stern|Alt|Aufgebläht|Beteigeuze
+NOVA|Stern|Explosion|Neu|Plötzlich hell
+STERNHAUFEN|Sterne|Gruppe|Kugelförmig|Offen
+APOGÄUM|Umlaufbahn|Erdfern|Mond|Höchster Punkt
+PERIGÄUM|Umlaufbahn|Erdnah|Mond|Supermond
+EKLIPTIK|Sonnenbahn|Tierkreis|Ebene|Finsternisse
+AZIMUT|Winkel|Horizont|Kompass|Norden
+BEDECKUNG|Astronomie|Verdecken|Mond|Stern
+TRANSIT|Astronomie|Venus|Sonnenscheibe|Durchgang
+OPPOSITION|Astronomie|Mars|Gegenüber|Sonne
+PARALLAXE|Entfernung|Winkel|Stern|Verschiebung
+PHOTOSPHÄRE|Sonne|Oberfläche|Licht|Schicht
+CHROMOSPHÄRE|Sonne|Schicht|Rot|Finsternis
+SONNENFLARE|Sonne|Ausbruch|Explosion|Röntgenstrahlen
+BOLID|Meteor|Hell|Feuerkugel|Himmel
+PERSEIDEN|Sternschnuppen|August|Tränen|Laurentius
+LEONIDEN|Sternschnuppen|November|Tempel|Löwe
+GEMINIDEN|Sternschnuppen|Dezember|Phaethon|Zwillinge
+TETRAEDER|Polyeder|Vier Flächen|Dreiecke|Pyramide
+OKTAEDER|Polyeder|Acht Flächen|Dreiecke|Platonisch
+DODEKAEDER|Polyeder|Zwölf Flächen|Fünfecke|Platonisch
+IKOSAEDER|Polyeder|Zwanzig Flächen|Dreiecke|Würfel
+HEXAEDER|Polyeder|Sechs Flächen|Würfel|Regelmäßig
+RHOMBOID|Parallelogramm|Schief|Seiten|Figur
+TRAPEZOID|Viereck|Unregelmäßig|Ohne Parallelen|Figur
+SIEBENECK|Vieleck|Sieben Seiten|Figur|Münze
+NEUNECK|Vieleck|Neun Seiten|Figur|Enneagramm
+ZEHNECK|Vieleck|Zehn Seiten|Figur|Regelmäßig
+ZWÖLFECK|Vieleck|Zwölf Seiten|Figur|Pfundmünze
+HELIX|Spirale|Schraube|DNA|Wendel
+HALBIERENDE|Gerade|Winkel|Hälfte|Inkreis
+MITTELLOT|Gerade|Strecke|Senkrecht|Umkreis
+APOTHEMA|Vieleck|Mitte|Seite|Abstand
+SEKANTE|Gerade|Schneidet|Kreis|Zwei Punkte
+TANGENTE|Gerade|Berührt|Ein Punkt|Kurve
+HALBKREIS|Hälfte|Kreis|Bogen|Durchmesser
+SPITZWINKLIG|Winkel|Unter neunzig|Geschlossen|Klein
+STUMPF|Winkel|Über neunzig|Offen|Dumpf
+SKALENE|Dreieck|Ungleiche Seiten|Verschieden|Figur
+BASISWINKEL|Dreieck|Zwei gleiche Seiten|Gleichschenklig|Basis
+GLEICHSEITIG|Dreieck|Gleiche Seiten|Regelmäßig|Figur
+SCHWERPUNKT|Dreieck|Seitenhalbierende|Schwerkraft|Zentrum
+ORTHOZENTRUM|Dreieck|Höhen|Punkt|Zentrum
+INKREISMITTE|Dreieck|Winkelhalbierende|Eingeschrieben|Zentrum
+UMKREISMITTE|Dreieck|Mittelsenkrechte|Umschrieben|Zentrum
+SINUS|Trigonometrie|Gegenkathete|Hypotenuse|Funktion
+KOSINUS|Trigonometrie|Ankathete|Hypotenuse|Funktion
+EXPONENT|Potenz|Zahl|Klein|Oben
+MATRIX|Tabelle|Zeilen|Spalten|Algebra
+VEKTOR|Pfeil|Richtung|Betrag|Orientierung
+POLYNOM|Algebra|Terme|Grad|Ausdruck
+BINOM|Algebra|Zwei Terme|Newton|Quadrat
+MONOM|Algebra|Ein Term|Koeffizient|Ausdruck
+MINUEND|Subtraktion|Erste Zahl|Zahl|Größer
+SUBTRAHEND|Subtraktion|Zweite Zahl|Zahl|Abziehen
+SUMMAND|Summe|Term|Zahl|Addition
+UNGERADE|Zahl|Nicht teilbar|Eins|Drei
+VARIANZ|Statistik|Streuung|Quadrat|Mittelwert
+ABWEICHUNG|Statistik|Standard|Streuung|Sigma
+TOPOLOGIE|Mathematik|Donut|Tasse|Räume
+DETERMINANTE|Matrix|Zahl|Quadratisch|Algebra
+ARTIKEL|Grammatik|Der|Die|Begleiter
+SUBJEKT|Grammatik|Satz|Verb|Prädikat
+PRÄDIKATIV|Grammatik|Sein|Kopula|Ergänzung
+VOKATIV|Grammatik|Anrufen|Komma|Fall
+APPOSITION|Grammatik|Nomen|Beisatz|Erklärung
+TRIPHTHONG|Grammatik|Drei Vokale|Silbe|Klang
+KURZWORT|Buchstaben|UNO|Initialen|Abkürzen
+ABKÜRZUNG|Kürzen|Punkt|Usw|Wort
+PARONYM|Wort|Ähnlich|Effektiv|Effizient
+NEOLOGISMUS|Wort|Neu|Wortschöpfung|Wörterbuch
+ARCHAISMUS|Wort|Alt|Veraltet|Altertümlich
+ANGLIZISMUS|Wort|Englisch|Lehnwort|Fremd
+GALLIZISMUS|Wort|Französisch|Lehnwort|Fremd
+GERUNDIUM|Verb|Ing-Form|Nomen|Form
+PARTIZIP|Verb|Ge|Mittelwort|Form
+INFINITIV|Verb|Grundform|En|Form
+KONJUNKTIV|Modus|Verb|Wunsch|Zweifel
+IMPERATIV|Modus|Verb|Befehl|Aufforderung
+INDIKATIV|Modus|Verb|Wirklichkeit|Tatsachen
+PRÄTERITUM|Zeitform|Verb|Vergangenheit|Imperfekt
+KONDITIONAL|Modus|Verb|Würde|Hypothese
+ÜBERTREIBUNG|Figur|Hyperbel|Rhetorik|Tausendmal
+METONYMIE|Figur|Rhetorik|Nachbarschaft|Name
+SYNEKDOCHE|Figur|Teil fürs Ganze|Rhetorik|Tropus
+# 6301
+EPITHETON|Adjektiv|Schneeweiß|Rhetorik|Beiwort
+HYPERBATON|Figur|Umstellung|Rhetorik|Góngora
+POLYSYNDETON|Figur|Viele und|Konjunktionen|Rhetorik
+ASYNDETON|Figur|Ohne Bindewort|Kommas|Rhetorik
+CHIASMUS|Figur|Kreuzstellung|Symmetrie|Rhetorik
+PLEONASMUS|Redundanz|Weißer Schimmel|Figur|Überfluss
+EUPHEMISMUS|Beschönigung|Verhüllen|Tabu|Zart
+TERZETT|Strophe|Drei Verse|Sonett|Dante
+ELFSILBER|Vers|Elf Silben|Sonett|Italienisch
+ALEXANDRINER|Vers|Zwölf Silben|Zäsur|Barock
+ACHTSILBER|Vers|Acht Silben|Romanze|Kurz
+ZÄSUR|Pause|Vers|Einschnitt|Schnitt
+EKLOGE|Gedicht|Hirten|Vergil|Bukolisch
+APOLOG|Erzählung|Moral|Fabel|Kurz
+BRIEFROMAN|Roman|Briefe|Werther|Gattung
+KOLOPHON|Buch|Schluss|Druck|Impressum
+BRIGADE|Einheit|Heer|Regimenter|General
+OBERLEUTNANT|Rang|Offizier|Heer|Dienstgrad
+FÄHNRICH|Rang|Offizier|Fahne|Dienstgrad
+MAJOR|Rang|Chef|Bataillon|Dienstgrad
+MARSCHALL|Rang|Höchster|Napoleon|Feld
+SCHIFFSJUNGE|Matrose|Lehrling|Schiff|Jung
+SCHÜTZENZUG|Einheit|Soldaten|Erschießung|Gruppen
+BATAILLON|Einheit|Kompanien|Heer|Major
+REGIMENT|Einheit|Oberst|Bataillone|Heer
+HEER|Land|Soldaten|Streitkräfte|Truppen
+KOHORTE|Rom|Legion|Einheit|Zehn
+ZENTURIE|Rom|Hundert|Zenturio|Einheit
+PHALANX|Makedonien|Lanzen|Formation|Fingerglied
+TERCIO|Flandern|Infanterie|Piken|Einheit
+KRIEGSFLOTTE|Schiffe|Verband|Marine|Seemacht
+ARMADA|Marine|Unbesiegbar|Schiffe|Krieg
+GESCHWADER|Flugzeuge|Gruppe|Formation|Luftwaffe
+VORHUT|Vorne|Avantgarde|Kunst|Truppen
+NACHHUT|Hinten|Truppen|Ende|Schwanz
+FLANKE|Seite|Rand|Angriff|Heer
+BARRIKADE|Hindernis|Straße|Revolution|Verteidigung
+HINTERHALT|Falle|Angriff|Überraschung|Versteckt
+FEUERPAUSE|Waffenruhe|Pakt|Krieg|Ende
+KAPITULATION|Ergebung|Abkommen|Niederlage|Übergabe
+MEUTEREI|Rebellion|Bounty|Schiff|Aufstand
+DESERTEUR|Soldat|Verlässt|Flucht|Verräter
+PIONIER|Soldat|Ingenieur|Gräben|Minen
+GRENADIER|Soldat|Granate|Groß|Garde
+HUSAR|Soldat|Kavallerie|Ungarn|Leicht
+ARMBRUSTER|Soldat|Armbrust|Bolzen|Mittelalter
+SCHLEUDERER|Soldat|Schleuder|Balearen|Steine
+PRÄTORIANER|Garde|Kaiser|Rom|Leibwache
+HOPLIT|Soldat|Griechisch|Schild|Speer
+JOHANNITER|Orden|Malta|Ritter|Hospitaliter
+SÖLDNER|Soldat|Sold|Glück|Angeheuert
+GUERILLERO|Kämpfer|Irregulär|Berge|Bande
+BLASON|Schild|Wappen|Geschlecht|Heraldik
+GULES|Heraldik|Rot|Tinktur|Farbe
+AZUR|Heraldik|Blau|Tinktur|Farbe
+SINOPEL|Heraldik|Grün|Tinktur|Farbe
+PURPUR|Heraldik|Violett|Tinktur|Farbe
+FEH|Heraldik|Pelzwerk|Glocken|Blau und Silber
+GEVIERT|Schild|Vier Teile|Heraldik|Geteilt
+BORD|Heraldik|Rand|Heroldsbild|Saum
+SCHRÄGKREUZ|Heraldik|X-Form|Kreuz|Andreas
+SPARREN|Heraldik|Zirkel|Heroldsbild|Dach
+HELMDECKE|Heraldik|Zierde|Helm|Blätter
+HELMZIER|Heraldik|Helm|Krone|Federbusch
+DEVISE|Heraldik|Wahlspruch|Münze|Abzeichen
+WAHLSPRUCH|Satz|Schild|Slogan|Devise
+SCHILDHALTER|Heraldik|Hält|Figur|Engel
+LILIENWAPPEN|Heraldik|Frankreich|Bourbon|Blume
+STEIGEND|Heraldik|Löwe|Aufgerichtet|Krallen
+MANTIKOR|Wesen|Löwe|Skorpion|Persien
+LEVIATHAN|Ungeheuer|Meer|Bibel|Hobbes
+BANSHEE|Geist|Irland|Schrei|Tod
+LYKANTHROP|Werwolf|Vollmond|Silber|Verwandlung
+CHUPACABRA|Wesen|Puerto Rico|Ziegen|Legende
+BASAJAUN|Mythologie|Baskisch|Wald|Riese
+TRASGO|Kobold|Schelm|Haus|Legende
+MEIGA|Hexe|Galicien|Zauber|Galicisch
+SANTA COMPANA|Prozession|Seelen|Galicien|Nacht
+CUELEBRE|Schlange|Geflügelt|Asturien|Xana
+XANA|Nymphe|Asturien|Quelle|Gold
+LLORONA|Legende|Mexikanisch|Kinder|Weinen
+CADEJO|Hund|Legende|Mittelamerika|Schwarz
+NAGUAL|Zauberer|Tier|Mexiko|Verwandlung
+CHOTIS|Tanz|Madrid|Chulapo|Ziegelstein
+QUICKSTEP|Tanz|Gesellschaft|Schnell|Foxtrott
+ZOUK|Tanz|Antillen|Brasilien|Paar
+KIZOMBA|Tanz|Angola|Paar|Langsam
+FORRO|Tanz|Brasilien|Nordosten|Akkordeon
+FREVO|Tanz|Recife|Schirm|Karneval
+HUAPANGO|Tanz|Mexiko|Huasteca|Stampfen
+MARINERA|Tanz|Peru|Taschentuch|Trujillo
+CUECA|Tanz|Chile|Taschentuch|National
+CHACARERA|Tanz|Argentinien|Santiago|Folklore
+MALAMBO|Tanz|Argentinien|Gaucho|Stampfen
+JOROPO|Tanz|Venezuela|Harfe|Ebenen
+BAMBUCO|Tanz|Kolumbien|Andin|Tiple
+MILONGA|Tanz|Buenos Aires|Tango|Saal
+CANDOMBE|Tanz|Uruguay|Trommeln|Montevideo
+DANZON|Tanz|Kuba|Veracruz|Saal
+SIRTAKI|Tanz|Griechenland|Sorbas|Langsam dann schnell
+# 6401
+KASATSCHOK|Tanz|Kosaken|Hocke|Ukraine
+GAVOTTE|Tanz|Französisch|Barock|Suite
+SARABANDE|Tanz|Langsam|Barock|Suite
+PAVANE|Tanz|Renaissance|Pfau|Ravel
+GIGUE|Tanz|Schnell|Suite|Irland
+ALLEMANDE|Tanz|Barock|Suite|Mäßig
+CHACONNE|Tanz|Variationen|Bach|Barock
+PASSACAGLIA|Tanz|Variationen|Ostinato|Barock
+AURRESKU|Tanz|Baskisch|Ehre|Txistu
+ESPATADANTZA|Tanz|Baskisch|Schwerter|Durango
+PALOTEO|Tanz|Stöcke|Aragonien|Kastilien
+VERDIALES|Gesang|Málaga|Pandas|Fest
+SOLEA|Gesang|Flamenco|Einsamkeit|Triana
+BULERIA|Gesang|Flamenco|Jerez|Klatschen
+TANGUILLO|Gesang|Cádiz|Karneval|Flamenco
+SIGUIRIYA|Gesang|Flamenco|Jondo|Tragisch
+PETENERA|Gesang|Flamenco|Unglück|Paterna
+FARRUCA|Tanz|Flamenco|Galicisch|Mann
+ZAMBRA|Tanz|Gitano|Sacromonte|Granada
+PIPERADE|Gericht|Baskisch|Paprika|Ei
+MARMITAKO|Eintopf|Thunfisch|Kartoffel|Baskisch
+PORRUSALDA|Suppe|Lauch|Kartoffel|Baskisch
+EMPANADILLA|Teigtasche|Frittiert|Thunfisch|Klein
+SOBRASADA|Wurst|Mallorca|Paprika|Streichwurst
+BOTILLO|Wurst|Bierzo|León|Rippchen
+LACON|Schulter|Schwein|Rübenblätter|Galicien
+CECINA|Fleisch|Getrocknet|León|Rind
+CHISTORRA|Wurst|Navarra|Dünn|Gebraten
+FUET|Wurst|Katalonien|Dünn|Luftgetrocknet
+LONGANIZA|Wurst|Lang|Schwein|Aragonien
+BUTIFARRA|Wurst|Katalonien|Bohnen|Grill
+RABO DE TORO|Eintopf|Córdoba|Wein|Ochsenschwanz
+SUQUET|Eintopf|Fisch|Katalonien|Kartoffel
+CALDERETA|Eintopf|Languste|Menorca|Lamm
+FIDEUA|Gericht|Gandia|Nudeln|Meeresfrüchte
+ALLIOLI|Soße|Knoblauch|Öl|Mörser
+MOJO PICON|Soße|Kanaren|Scharf|Rot
+GOFIO|Mehl|Geröstet|Kanaren|Guanchen
+PESTINOS|Süßspeise|Frittiert|Honig|Andalusien
+FILLOAS|Süßspeise|Galicien|Crêpe|Karneval
+CASADIELLES|Süßspeise|Asturien|Walnüsse|Frittiert
+PANELLETS|Süßspeise|Allerheiligen|Pinienkerne|Katalonien
+MANTECADO|Gebäck|Weihnachten|Estepa|Schmalz
+SOBAO|Biskuit|Kantabrien|Pasiego|Butter
+QUICHE|Kuchen|Herzhaft|Lothringen|Ei
+GULYAS|Eintopf|Ungarn|Paprika|Rind
+STROGANOFF|Gericht|Russisch|Sahne|Rind
+BORSCHTSCH|Suppe|Rote Bete|Ukraine|Rot
+PIEROGI|Teigtaschen|Polen|Gekocht|Kartoffel
+MOUSSAKA|Gericht|Griechenland|Aubergine|Bechamel
+TABOULEH|Salat|Bulgur|Petersilie|Libanon
+TAJINE|Eintopf|Marokko|Tontopf|Kegelförmig
+SCHAWARMA|Fleisch|Spieß|Brot|Nahost
+SAMOSA|Teigtasche|Indien|Dreieckig|Frittiert
+GYOZA|Teigtasche|Japan|Angebraten|Schwein
+UDON|Nudeln|Japan|Dick|Weizen
+MOQUECA|Eintopf|Brasilien|Fisch|Kokos
+OSSOBUCO|Eintopf|Mailand|Kalb|Mark
+FOCACCIA|Brot|Italien|Rosmarin|Öl
+RONCAL|Käse|Navarra|Schaf|Tal
+ZAMORANO|Käse|Schaf|Gereift|Kastilien
+GAMONEDO|Käse|Asturien|Geräuchert|Blau
+AFUEGA PITU|Käse|Asturien|Paprika|Kegel
+STILTON|Käse|Englisch|Blau|Portwein
+MUNSTER|Käse|Elsass|Orange Rinde|Kräftig
+TALEGGIO|Käse|Lombardei|Quadratisch|Weich
+FONTINA|Käse|Aosta|Fondue|Italien
+ASIAGO|Käse|Venetien|Kuh|Italien
+APPENZELLER|Käse|Schweiz|Kräuter|Hart
+PRIORAT|Wein|Tarragona|Schiefer|Rot
+ALBARINO|Wein|Weiß|Rías Baixas|Galicien
+VERDEJO|Rebsorte|Rueda|Weiß|Valladolid
+TEMPRANILLO|Rebsorte|Rot|Rioja|Ribera
+GRENACHE|Rebsorte|Rot|Aragonien|Priorat
+MERLOT|Rebsorte|Bordeaux|Rot|Weich
+MALBEC|Rebsorte|Mendoza|Argentinien|Rot
+SYRAH|Rebsorte|Rot|Rhone|Shiraz
+CHARDONNAY|Rebsorte|Weiß|Burgund|Chablis
+SAUVIGNON|Rebsorte|Weiß|Loire|Sancerre
+RIESLING|Rebsorte|Weiß|Mosel|Rheingau
+CABERNET|Rebsorte|Rot|Bordeaux|Napa
+MUSKATELLER|Rebsorte|Süß|Málaga|Rosinen
+PEDRO XIMENEZ|Wein|Süß|Montilla|Rosinen
+AMONTILLADO|Wein|Sherry|Poe|Fass
+OLOROSO|Wein|Sherry|Oxidativ|Bernstein
+TXAKOLI|Wein|Baskisch|Weiß|Hoch eingeschenkt
+LAMBRUSCO|Wein|Perlend|Rot|Emilia
+CHIANTI|Wein|Toskana|Schwarzer Hahn|Rot
+TOKAJER|Wein|Ungarn|Süß|König der Weine
+CACHACA|Branntwein|Brasilien|Zuckerrohr|Caipirinha
+GRAPPA|Branntwein|Italien|Trester|Traube
+CALVADOS|Branntwein|Apfel|Normandie|Cidre
+ARMAGNAC|Branntwein|Gascogne|Traube|Brandy
+BOURBON|Whiskey|Kentucky|Mais|Fass
+SOJU|Schnaps|Korea|Reis|Grüne Flasche
+KWASS|Getränk|Russland|Brot|Vergoren
+MET|Getränk|Honig|Wikinger|Vergoren
+QUEIMADA|Getränk|Galicien|Beschwörung|Tresterschnaps
+DAIQUIRI|Cocktail|Rum|Limette|Hemingway
+CAIPIRINHA|Cocktail|Brasilien|Limette|Cachaca
