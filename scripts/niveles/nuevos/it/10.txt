@@ -1,0 +1,505 @@
+# 5001
+EBRO|Fiume|Saragozza|Delta|Spagna
+DUERO|Fiume|Porto|Vino|Valle
+TAGO|Fiume|Toledo|Lisbona|Lungo
+GUADALQUIVIR|Fiume|Siviglia|Donana|Navigabile
+GUADIANA|Fiume|Occhi|Badajoz|Confine
+MINHO|Fiume|Galizia|Lugo|Confine
+JUCAR|Fiume|Cuenca|Valencia|Albufera
+SEGURA|Fiume|Murcia|Orti|Irrigazione
+RENO|Fiume|Germania|Lorelei|Colonia
+SENNA|Fiume|Parigi|Ponti|Bateaux
+LOIRA|Fiume|Francia|Castelli|Valle
+VOLGA|Fiume|Russia|Caspio|Lungo
+YANGTZE|Fiume|Cina|Tre Gole|Azzurro
+MEKONG|Fiume|Vietnam|Delta|Laos
+ORINOCO|Fiume|Venezuela|Delta|Llanos
+PARANA|Fiume|Argentina|Brasile|Iguazu
+MISSISSIPPI|Fiume|Stati Uniti|Huck Finn|New Orleans
+ZAMBESI|Fiume|Victoria|Cascate|Africa
+TAMIGI|Fiume|Londra|Big Ben|Ponte
+TEVERE|Fiume|Roma|Romolo|Vaticano
+ELBA|Fiume|Amburgo|Dresda|Germania
+ODER|Fiume|Polonia|Confine|Germania
+VISTOLA|Fiume|Varsavia|Cracovia|Polonia
+DNEPR|Fiume|Kiev|Ucraina|Mar Nero
+GANGE|Fiume|India|Sacro|Benares
+INDO|Fiume|Pakistan|Civilta|Himalaya
+EUFRATE|Fiume|Mesopotamia|Siria|Iraq
+TIGRI|Fiume|Baghdad|Mesopotamia|Turchia
+GIORDANO|Fiume|Battesimo|Mar Morto|Israele
+URAL|Fiume|Monti|Europa|Asia
+OB|Fiume|Siberia|Artico|Lungo
+LENA|Fiume|Siberia|Jacuzia|Gelato
+AMUR|Fiume|Cina|Russia|Confine
+YUKON|Fiume|Alaska|Canada|Oro
+COLORADO|Fiume|Grand Canyon|Arizona|Rosso
+MINORCA|Isola|Baleari|Mahon|Talaiot
+LANZAROTE|Isola|Canarie|Vulcani|Manrique
+GOMERA|Isola|Canarie|Fischio|Garajonay
+RODI|Isola|Grecia|Colosso|Dodecaneso
+MADERA|Isola|Portogallo|Funchal|Vino
+AZZORRE|Isole|Portogallo|Atlantico|Anticiclone
+GIAVA|Isola|Indonesia|Giacarta|Caffe
+SUMATRA|Isola|Indonesia|Orango|Tigre
+BORNEO|Isola|Malesia|Giungla|Oranghi
+TAHITI|Isola|Polinesia|Gauguin|Papeete
+TASMANIA|Isola|Australia|Diavolo|Hobart
+CAPRI|Isola|Napoli|Grotta Azzurra|Faraglioni
+MYKONOS|Isola|Grecia|Mulini|Cicladi
+FORMENTERA|Isola|Baleari|Spiagge|Pitiuse
+ACONCAGUA|Monte|Ande|Mendoza|Tetto d America
+KILIMANGIARO|Monte|Tanzania|Nevi|Africa
+EVEREST|Monte|Himalaya|Ottomila|Hillary
+MONTE BIANCO|Monte|Alpi|Courmayeur|Francia
+CERVINO|Monte|Svizzera|Zermatt|Piramide
+TEIDE|Vulcano|Tenerife|Spagna|Parco nazionale
+MULHACEN|Picco|Sierra Nevada|Granada|Penisola
+PICCO ANETO|Pirenei|Huesca|Ghiacciaio|Spagna
+FUJI|Monte|Giappone|Vulcano|Innevato
+ETNA|Vulcano|Sicilia|Attivo|Catania
+VESEVO|Vulcano|Napoli|Pompei|Leopardi
+CHIMBORAZO|Vulcano|Ecuador|Ande|Vetta
+COTOPAXI|Vulcano|Ecuador|Attivo|Cono
+DENALI|Monte|Alaska|McKinley|Nord America
+ELBRUS|Monte|Caucaso|Russia|Europa
+ARARAT|Monte|Turchia|Arca di Noe|Armenia
+SINAI|Monte|Mose|Tavole|Egitto
+ANNAPURNA|Monte|Nepal|Ottomila|Himalaya
+EIGER|Monte|Svizzera|Parete nord|Alpi
+POPOCATEPETL|Vulcano|Messico|Popo|Fuma
+ORIZABA|Vulcano|Messico|Citlaltepetl|Veracruz
+HUASCARAN|Monte|Peru|Ande|Cordillera Blanca
+ILLIMANI|Monte|Bolivia|La Paz|Ande
+TUPUNGATO|Vulcano|Argentina|Cile|Ande
+CASSIOPE|Costellazione|W|Regina|Nord
+GALLINELLE|Ammasso|Sette sorelle|Toro|Stelle
+MESSIER|Galassia|Vicina|Spirale|Andromeda
+STELLA CANINA|Sirio|Luminosa|Cane Maggiore|Cane
+BETELGEUSE|Stella|Orione|Gigante rossa|Spalla
+VEGA|Stella|Lira|Luminosa|Estate
+POLARE|Stella|Nord|Orsa Minore|Guida
+ALDEBARAN|Stella|Toro|Rossa|Occhio del toro
+ANTARES|Stella|Scorpione|Rossa|Cuore
+RIGEL|Stella|Orione|Blu|Piede
+CANOPO|Stella|Carena|Sud|Luminosa
+ARTURO|Stella|Boote|Arancione|Luminosa
+PROCYON|Stella|Cane Minore|Luminosa|Inverno
+DRAGONE|Costellazione|Draco|Nord|Polare
+LIRA|Costellazione|Vega|Orfeo|Strumento
+QUASI STELLA|Galassia|Luminoso|Lontano|Quasar
+NANA BIANCA|Stella|Morta|Densa|Piccola
+PERIELIO|Orbita|Vicino al Sole|Punto|Gennaio
+AFELIO|Orbita|Lontano dal Sole|Punto|Luglio
+PODENCO|Cane|Caccia|Orecchie|Ibiza
+ALSAZIANO|Cane|Polizia|Lupo|Rex
+SAN BERNARDO|Cane|Barilotto|Soccorso|Grande
+ROTTWEILER|Cane|Guardia|Nero|Forte
+PECHINESE|Cane|Cina|Pelo lungo|Muso piatto
+SHIH TZU|Cane|Tibet|Pelo lungo|Piccolo
+YORKSHIRE|Cane|Terrier|Piccolo|Fiocco
+COCKER|Cane|Spaniel|Orecchie|Dorato
+# 5101
+RAMBUTAN|Frutto|Peloso|Asia|Rosso
+MANGOSTANO|Frutto|Viola|Regina|Tropicale
+KUMQUAT|Frutto|Piccola arancia|Buccia dolce|Cina
+FEIJOA|Frutto|Verde|Guava|Brasile
+DURIAN|Frutto|Odore forte|Spine|Asia
+GIACA|Frutto|Enorme|Jackfruit|India
+PRUGNOLA|Frutto|Pacharan|Prugnolo|Blu
+ACEROLA|Frutto|Ciliegia|Vitamina C|Caraibi
+SAPOTE|Frutto|Messico|Dolce|Nero
+MAMEY|Frutto|Arancione|Cuba|Frullato
+PHYSALIS|Frutto|Uchuva|Lanterna|Giallo
+NARANJILLA|Frutto|Lulo|Ecuador|Succo
+CUPUACU|Frutto|Amazzonia|Cacao|Brasile
+ACAI|Bacca|Viola|Brasile|Ciotola
+CAVOLO RAPA|Ortaggio|Cavolo|Rapa|Bulbo
+VERZA|Ortaggio|Foglie|Bollito|Cavolo
+BORRAGINE|Ortaggio|Aragona|Peli|Fiore blu
+CICORIA BELGA|Ortaggio|Amara|Bianca|Foglie
+SONCINO|Insalata|Foglie|Piccole|Verde
+SCAROLA|Insalata|Riccia|Amara|Foglie
+CAVOLO ROSSO|Cavolo|Viola|Natale|Rosso
+KALE|Foglie|Verde|Supercibo|Riccio
+FINOCCHIETTO|Ortaggio|Anice|Selvatico|Aromatico
+MALANGA|Tubero|Caraibi|Taro|Radice
+JICAMA|Tubero|Messico|Croccante|Bianca
+OKRA|Ortaggio|Gombo|Baccelli|Viscosa
+CHAYOTE|Ortaggio|Verde|Pera|Messico
+EDAMAME|Soia|Baccelli|Giappone|Verde
+ORIGANO DOLCE|Erba|Aromatica|Maggiorana|Cucina
+CIPOLLETTA|Erba|Sottile|Cipolla|Verde
+MELISSA|Erba|Limone|Infuso|Cedrina
+CAIENNA|Pepe|Piccante|Rosso|Polvere
+GALANGA|Radice|Thailandia|Zenzero|Curry
+SOMMACCO|Spezia|Rossa|Acida|Oriente
+CARVI|Seme|Cumino|Pane|Germania
+FIENO GRECO|Seme|Methi|Curry|India
+SANTOREGGIA|Erba|Aromatica|Legumi|Monte
+LEVISTICO|Erba|Sedano|Aromatica|Maggi
+MANCHEGO|Formaggio|Pecora|La Mancha|Stagionato
+ROQUEFORT|Formaggio|Erborinato|Francia|Pecora
+GORGONZOLA|Formaggio|Erborinato|Italia|Cremoso
+CAMEMBERT|Formaggio|Normandia|Crosta|Morbido
+BRIE|Formaggio|Francia|Morbido|Crosta
+EMMENTAL|Formaggio|Svizzera|Buchi|Toast
+GROVIERA|Formaggio|Svizzera|Fonduta|Duro
+CHEDDAR|Formaggio|Inglese|Arancione|Hamburger
+FETA|Formaggio|Grecia|Insalata|Salato
+IDIAZABAL|Formaggio|Affumicato|Basco|Pecora
+CABRALES|Formaggio|Erborinato|Asturie|Grotta
+TETILLA|Formaggio|Galizia|Forma|Dolce
+MAHON|Formaggio|Minorca|Arancione|Stagionato
+RICOTTINA|Formaggio|Siero|Cannoli|Lasagne
+MASCARPA|Formaggio|Tiramisu|Crema|Lombardia
+BURRATINA|Formaggio|Puglia|Cremosa|Stracciatella
+CANESTRATO|Formaggio|Pecora|Sardo|Romano
+GOUDA|Formaggio|Olanda|Forma|Giallo
+EDAM|Formaggio|Olanda|Palla|Rosso
+HALLOUMI|Formaggio|Cipro|Griglia|Scricchiola
+PROVOLONE|Formaggio|Campania|Affumicato|Filato
+REBLOCHON|Formaggio|Savoia|Tartiflette|Francia
+COMTE|Formaggio|Giura|Francia|Duro
+RACLETTE|Formaggio|Svizzero|Fuso|Patate
+SARDANA|Ballo|Catalogna|Cerchio|Cobla
+MUINEIRA|Ballo|Galizia|Cornamusa|Folclore
+POLCA|Ballo|Boemia|Veloce|Coppie
+MAZURCA|Ballo|Polonia|Chopin|Tre quarti
+CHARLESTON|Ballo|Anni venti|Gambe|Jazz
+TIP TAP|Ballo|Scarpe|Colpi|Fred Astaire
+BREAKDANCE|Ballo|Strada|Giri|Hip hop
+CHA CHA CHA|Ballo|Cuba|Passi|Ritmo
+LAMBADA|Ballo|Brasile|Sensuale|Estate
+FOXTROT|Ballo|Sala|Lento veloce|Elegante
+TWIST|Ballo|Anni sessanta|Fianchi|Chubby Checker
+SWING|Ballo|Jazz|Big band|Lindy hop
+SIVIGLIANE|Ballo|Feria|Balze|Palmas
+FANDANGO|Ballo|Huelva|Andaluso|Copla
+PASODOBLE|Ballo|Corrida|Marcia|Spagna
+CANCAN|Ballo|Parigi|Moulin Rouge|Calci
+TARANTA|Ballo|Napoli|Ragno|Puglia
+CSARDAS|Ballo|Ungheria|Violino|Veloce
+HULA|Ballo|Hawaii|Fianchi|Gonna
+HAKA|Danza|Maori|Rugby|All Blacks
+ZUMBA|Ginnastica|Ballo|Palestra|Latino
+CARLINO|Cane|Muso piatto|Rughe|Pug
+SCHNAUZER|Cane|Barba|Tedesco|Baffi
+SAMOIEDO|Cane|Bianco|Siberia|Sorriso
+AKITA|Cane|Giappone|Hachiko|Fedele
+SHIBA|Cane|Giappone|Inu|Meme
+BORZOI|Cane|Russo|Levriero|Elegante
+WOLFHOUND|Cane|Lepri|Veloce|Irlandese
+BASSET|Cane|Hound|Orecchie|Zampe corte
+MALTESE|Cane|Bianco|Piccolo|Malta
+SETTER|Cane|Irlandese|Rosso|Caccia
+POINTER|Cane|Ferma|Caccia|Inglese
+CHIFFONIER|Mobile|Cassetti|Alto|Stretto
+DIVANO TURCO|Mobile|Sofa|Senza schienale|Psicanalisi
+OTTOMANA|Mobile|Pouf|Sedersi|Turco
+POGGIAPIEDI|Sgabello|Piedi|Basso|Appoggio
+SERVOMUTO|Mobile|Abito|Camera|Gruccia
+SECRETAIRE|Mobile|Scrittoio|Ribalta|Cassettini
+# 5201
+BARGUENO|Mobile|Cassettini|Spagnolo|Antico
+BUFFET|Mobile|Sala da pranzo|Credenza|Liquori
+DIVANO LETTO|Mobile|Dormire|Pieghevole|Ospiti
+NAVICELLA|Culla|Neonato|Vimini|Manici
+OMBRELLIERA|Ingresso|Ombrelli|Contenitore|Pioggia
+PORTARIVISTE|Mobile|Riviste|Giornali|Salotto
+ORGANZA|Tessuto|Trasparente|Seta|Abito
+MUSSOLA|Tessuto|Fine|Cotone|Leggero
+TWEED|Tessuto|Lana|Scozia|Giacca
+MOHAIR|Lana|Capra|Angora|Morbido
+BROCCATO|Tessuto|Rilievo|Filo d oro|Lussuoso
+CINIGLIA|Tessuto|Felpa|Bruco|Morbido
+CREPONNE|Tessuto|Increspato|Seta|Lutto
+TAFFETA|Tessuto|Seta|Fruscia|Lucido
+PERCALLE|Tessuto|Cotone|Lenzuola|Stampato
+POPELINE|Tessuto|Camicie|Cotone|Lucentezza
+SAIA|Tessuto|Diagonale|Trama|Jeans
+OXFORD|Tessuto|Camicia|Cotone|Scarpa
+CHIFFON|Tessuto|Vaporoso|Trasparente|Leggero
+ANGORA|Lana|Coniglio|Morbida|Capra
+VERMIGLIO|Colore|Rosso vivo|Cinabro|Pigmento
+MALVA|Colore|Viola pallido|Fiore|Rosato
+TERRA SIENA|Colore|Terra|Bruciata|Toscana
+RAMATO|Colore|Rame|Capelli|Rossiccio
+ANTRACITE|Colore|Grigio scuro|Carbone|Minerale
+ALTERNATORE|Auto|Batteria|Cinghia|Elettricita
+ALBERO MOTORE|Motore|Asse|Pistoni|Rotazione
+STANTUFFO|Motore|Cilindro|Biella|Pistone
+COPPA OLIO|Motore|Olio|Sotto|Carter
+PLANCIA|Auto|Cruscotto|Strumenti|Davanti
+SILENZIATORE|Scarico|Rumore|Tubo|Auto
+MOLLEGGIO|Auto|Sospensione|Buche|Molla
+COPRICERCHIO|Ruota|Copertura|Auto|Ornamento
+BORCHIA|Ruota|Tappo|Auto|Copricerchio
+AUTOTELAIO|Auto|Struttura|Scocca|Base
+RIPARTITORE|Auto|Ruote|Ingranaggio|Curve
+TURBO|Motore|Compressore|Potenza|Diesel
+INIETTORE|Motore|Carburante|Nebulizza|Diesel
+MISURATORE|Pressione|Bracciale|Medico|Misurare
+RESPIRATORE|Terapia intensiva|Aria|Macchina|Polmoni
+FLEBO|Siero|Vena|Ospedale|Goccia a goccia
+FISIOLOGICA|Flebo|Sale|Ospedale|Idratare
+SUTURA|Punti|Ferita|Ago|Cucire
+NASTRO MEDICO|Nastro|Adesivo|Benda|Kit
+FORCIPE|Parto|Pinze|Ostetricia|Neonato
+CATETERE|Tubo|Vena|Sonda|Ospedale
+OTOSCOPIO|Orecchio|Medico|Luce|Guardare
+TROMBONCINO|Arma|Brigante|Bocca larga|Antica
+SCIMITARRA|Sciabola|Curva|Araba|Lama
+MISERICORDIA|Coltello|Arma|Corto|Daga
+STILETTO|Pugnale|Sottile|Punta|Arma
+FROMBOLA|Pietra|Davide|Golia|Lanciare
+TIRASASSI|Elastico|Forcella|Sassi|Bambino
+MAZZA FERRATA|Arma|Colpo|Clava|Pesante
+FLAGELLO|Arma|Catena|Palla chiodata|Medievale
+TOMAHAWK|Ascia|Nativi americani|Lanciare|Guerra
+USBERGO|Armatura|Anelli|Cavaliere|Ferro
+CIUFFO|Acconciatura|Elvis|Frangia alta|Rockabilly
+RASTA|Acconciatura|Bob Marley|Rastafari|Ciocche
+CRESTA|Acconciatura|Punk|Gallo|Moicano
+CRINIERA|Capelli|Lunghi|Leone|Sciolti
+PIZZETTO|Barba|Mento|Capra|Piccola
+TONSURA|Monaco|Cocuzzolo|Rasare|Cerchio
+POSTICCIO|Capelli finti|Aggiunta|Extension|Artificiale
+RICCIOLO|Capelli|Boccolo|Ondulato|Anello
+TINTA|Capelli|Colore|Tingere|Parrucchiere
+MECHES|Capelli|Riflessi|Bionde|Parrucchiere
+PERMANENTE|Capelli|Ricci|Parrucchiere|Chimica
+MOSTO|Uva|Succo|Analcolico|Vendemmia
+ORUJO|Acquavite|Galizia|Queimada|Erbe
+PACHARAN|Liquore|Navarra|Prugnole|Anice
+MEZCAL|Distillato|Messico|Agave|Verme
+KOMBUCHA|Te|Fermentato|Bollicine|Fungo
+GRANITA|Ghiaccio|Limone|Estate|Sicilia
+DECOTTO|Infuso|Erbe|Camomilla|Calda
+MACCHIATO|Caffe|Latte|Tazzina|Espresso
+MOKA|Caffe|Caffettiera|Bialetti|Italiana
+CORRETTO|Caffe|Grappa|Liquore|Bar
+CALIMOCHO|Vino|Cola|Festa|Bevanda
+RADLER|Birra|Gassosa|Limone|Bevanda
+DERMATOLOGO|Medico|Pelle|Nei|Acne
+OFTALMOLOGO|Medico|Occhi|Vista|Occhiali
+OTORINO|Medico|Orecchio|Gola|Naso
+NEUROLOGO|Medico|Cervello|Nervi|Emicrania
+GINECOLOGO|Medico|Donna|Gravidanza|Visita
+UROLOGO|Medico|Rene|Vescica|Prostata
+ORTOPEDICO|Medico|Ossa|Fratture|Lesioni
+RIANIMATORE|Medico|Addormentare|Sala operatoria|Anestesia
+RADIOLOGO|Medico|Radiografie|Scanner|Immagini
+ONCOLOGO|Medico|Cancro|Chemioterapia|Tumori
+ENDOCRINO|Medico|Ormoni|Tiroide|Diabete
+PNEUMOLOGO|Medico|Polmoni|Asma|Respiro
+PODOLOGO|Piedi|Unghie|Calli|Plantari
+LOGOPEDISTA|Parola|Voce|Balbuzie|Terapia
+OCCHIALAIO|Occhiali|Gradazione|Lenti|Ottico
+ORTODONTISTA|Denti|Apparecchio|Sorriso|Brackets
+LEVATRICE|Parto|Ostetrica|Incinta|Neonato
+BARELLIERE|Ospedale|Barelle|Pazienti|Trasportare
+PARAMEDICO|Ambulanza|Salute|Tecnico|Primo soccorso
+FIREWALL|Rete|Sicurezza|Informatica|Tagliafuoco
+# 5301
+INSTRADATORE|Rete|Wifi|Pacchetti|Router
+POSTA SPAM|Casella|Indesiderata|Pubblicita|Spazzatura
+PENNETTA USB|Chiavetta|File|Porta|Portachiavi
+MARINATA|Macerare|Riposo|Carne|Liquido
+SOFFRITTO|Cipolla|Pomodoro|Base|Padella
+PASTELLA|Uovo|Farina|Friggere|Impanatura
+SALAMOIA|Sale|Acqua|Conservare|Olive
+FLAMBE|Fuoco|Cognac|Fiamma|Dolce
+GLASSA|Zucchero|Lucido|Ciambella|Copertura
+CARAMELLATO|Zucchero|Dorato|Cipolla|Tostato
+GRATINATO|Forno|Formaggio|Dorato|Crosta
+AFFUMICATO|Fumo|Salmone|Legno|Sapore
+ADOBO|Paprika|Aceto|Carne|Conservare
+TRITATO|Carne|Macinata|Ripieno|Pezzetti
+ROMESCO|Salsa|Tarragona|Mandorle|Calcots
+MOJO|Salsa|Canarie|Piccante|Patate
+CHIMICHURRI|Salsa|Argentina|Prezzemolo|Asado
+TZATZIKI|Salsa|Yogurt|Cetriolo|Grecia
+SALSA BRAVA|Patate|Piccante|Tapa|Bar
+SEPPIOLINA|Seppia|Fritta|Cadice|Nero
+CUORE DI MARE|Mollusco|Scatola|Conchiglia|Ria
+GRANCIPORRO|Granchio|Galizia|Frutti di mare|Zampe
+SCAMPETTO|Crostaceo|Chele|Rosa|Gambero
+GAMBERETTO|Piccolo|Frutti di mare|Huelva|Rosa
+RICCIO MARINO|Spine|Scoglio|Coralli|Uova
+OLOTURIA|Cetriolo|Fondale|Allungato|Asia
+GECHIDE|Lucertola|Muro|Appiccicoso|Notte
+VARANO|Lucertola|Grande|Komodo|Lingua
+ALLIGATOR|Rettile|Florida|Muso|Palude
+GAVIALE|Coccodrillo|India|Muso sottile|Gange
+AJOLOTE|Anfibio|Messico|Branchie|Sorride
+LATTARIO|Fungo|Arancione|Pino|Autunno
+GALLINACCIO|Fungo|Giallo|Trombetta|Bosco
+SHIITAKE|Fungo|Giappone|Marrone|Wok
+OVOLACCIO|Fungo|Rosso|Puntini bianchi|Velenoso
+AMANITA|Fungo|Velenoso|Falloide|Anello
+SPUGNOLA|Fungo|Alveoli|Primavera|Rugoso
+PORTOBELLO|Fungo|Grande|Griglia|Marrone
+POTATRICE|Rami|Tagliare|Giardino|Siepe
+IRRIGATORE|Annaffiare|Prato|Gira|Acqua
+SEMENZAIO|Germogli|Vassoio|Piantare|Germinare
+ROCOCO|Stile|Sfarzoso|Luigi XV|Ornamenti
+FUTURISMO|Avanguardia|Marinetti|Velocita|Macchine
+FAUVISMO|Matisse|Colori|Belve|Avanguardia
+PUNTINISMO|Seurat|Punti|Pittura|Colore
+MUDEJAR|Stile|Mattoni|Teruel|Arte
+PLATERESCO|Stile|Salamanca|Facciata|Orafo
+MODERNISMO|Gaudi|Curve|Stile|Barcellona
+ART DECO|Stile|Anni venti|Geometria|Chrysler
+NEOCLASSICO|Stile|Colonne|Canova|Greco
+ANTROPOLOGIA|Scienza|Umani|Culture|Tribu
+ARCHEOLOGIA|Scienza|Rovine|Scavare|Reperti
+BOTANICA|Scienza|Piante|Giardino|Linneo
+ZOOLOGIA|Scienza|Animali|Specie|Fauna
+GEOLOGIA|Scienza|Rocce|Terra|Strati
+SISMOLOGIA|Scienza|Terremoti|Richter|Onde
+VULCANOLOGIA|Scienza|Vulcani|Lava|Magma
+METEOROLOGIA|Scienza|Tempo|Pioggia|Previsioni
+OCEANOGRAFIA|Scienza|Mari|Correnti|Cousteau
+ORNITOLOGIA|Scienza|Uccelli|Piume|Binocolo
+ENTOMOLOGIA|Scienza|Insetti|Bestiole|Spilli
+GENETICA|Scienza|DNA|Mendel|Ereditarieta
+ECOLOGIA|Scienza|Ambiente|Verde|Ecosistema
+CARTOGRAFIA|Mappe|Disegnare|Scala|Scienza
+CRITTOGRAFIA|Codici|Cifrare|Enigma|Segreto
+ARALDICA|Scudi|Blasoni|Casati|Stemmi
+NUMISMATICA|Monete|Collezionare|Banconote|Antiche
+GENEALOGIA|Albero|Famiglia|Antenati|Stirpe
+ETIMOLOGIA|Parole|Origine|Radice|Latino
+FONETICA|Suoni|Parlato|Lingua|Pronunciare
+SINTASSI|Grammatica|Frasi|Ordine|Analisi
+SEMANTICA|Significato|Parole|Linguistica|Senso
+ESTETICA|Bellezza|Filosofia|Arte|Apparenza
+METAFISICA|Filosofia|Essere|Aristotele|Oltre
+SOSTANTIVO|Nome|Grammatica|Cosa|Comune
+AGGETTIVO|Grammatica|Qualita|Qualifica|Bello
+AVVERBIO|Grammatica|Modo|Mente|Velocemente
+PRONOME|Grammatica|Lui|Lei|Noi
+PREPOSIZIONE|Grammatica|Di|Verso|Legame
+CONGIUNZIONE|Grammatica|E|Ma|Legame
+INTERIEZIONE|Grammatica|Ahi|Oh|Esclamazione
+PREDICATO|Soggetto|Verbo|Frase|Analisi
+TILDE|Accento|Ondina|N|Scritto
+DIERESI|Puntini|U|Pinguino|Due
+PUNTO VIRGOLA|Segno|Pausa|Virgola|Interpunzione
+QUADRA|Parentesi|Segno|Quadrato|Graffa
+APOSTROFO|Segno|Elisione|Virgoletta|Omissione
+CANCELLETTO|Segno|Hashtag|Tastiera|Numero
+SINERESI|Vocali|Due|Sillaba|Unione
+IATO|Vocali|Separate|Sillabe|Pausa
+OMONIMO|Uguale|Suono|Diverso|Parola
+DIMINUTIVO|Ino|Piccolo|Suffisso|Affetto
+ACCRESCITIVO|One|Grande|Suffisso|Testone
+DERIVATA|Calcolo|Pendenza|Funzione|Newton
+INTEGRALE|Calcolo|Area|Funzione|Leibniz
+RADICALE|Quadrata|Simbolo|Matematica|Inversa
+FATTORIALE|Esclamativo|Prodotto|Cinque|Matematica
+NUMERO PRIMO|Divisibile|Sette|Undici|Matematica
+DENOMINATORE|Frazione|Sotto|Parti|Dividere
+NUMERATORE|Frazione|Sopra|Parti|Contare
+# 5401
+QUOZIENTE|Divisione|Risultato|Dividere|Matematica
+DIVIDENDO|Divisione|Ripartire|Azioni|Numero
+MULTIPLO|Tabellina|Volte|Dieci|Matematica
+DIVISORE|Divisione|Esatto|Numero|Spartire
+MEDIANA|Statistica|Centro|Valore|Media
+OLIGARCHIA|Governo|Pochi|Elite|Potere
+FEDERAZIONE|Stati|Unione|Federale|Lega
+PARLAMENTO|Deputati|Leggi|Camera|Montecitorio
+MINISTERO|Governo|Ministro|Dicastero|Dipartimento
+CANCELLIERE|Germania|Esteri|Ministro|Merkel
+VICERE|Colonia|Re|Nuova Spagna|Vicereame
+CONSIGLIERE|Comune|Consiglio|Paese|Municipale
+VOTO POPOLARE|Votare|Si o no|Consultazione|Brexit
+SEGGIO|Poltrona|Deputato|Parlamento|Elezioni
+CIONDOLO|Collo|Catenina|Gioiello|Medaglia
+ARMILLA|Braccio|Gioiello|Cerchio|Bracciale
+ANELLO GEMMA|Dito|Gioiello|Pietra|Solitario
+MACCHINERIA|Teatro|Macchine|Scena|Scenografia
+CLAPPER|Cinema|Ripresa|Azione|Ciak
+CARRELLATA|Cinema|Camera|Binari|Movimento
+PRIMO PIANO|Cinema|Volto|Vicino|Inquadratura
+RIPRESA BASSA|Cinema|Dal basso|Camera|Angolo
+DOPPIAGGIO|Voci|Film|Tradurre|Attore
+SOTTOTITOLI|Testo|Film|Sotto|Versione originale
+INSERVIENTE|Cinema|Torcia|Poltrona|Posto
+PROSCENIO|Teatro|Palco|Davanti|Sipario
+INTERVALLO|Teatro|Pausa|Riposo|Intermezzo
+FILOBUS|Autobus|Cavi|Elettrico|Asta
+ALISCAFO|Barca|Veloce|Ali|Traghetto
+AUTOGIRO|Velivolo|Rotore|La Cierva|Volare
+ULTRALEGGERO|Aereo|Leggero|Motore|Volare
+QUAD|Moto|Quattro ruote|Campagna|Fuoristrada
+MONOCICLO|Una ruota|Circo|Equilibrio|Pedali
+TANDEM|Bicicletta|Due|Pedali|Coppia
+CALESSE|Carrozza|Cavallo|Siviglia|Passeggio
+TUK TUK|Motorisciò|Thailandia|Taxi|Tre ruote
+MASSERIA|Fattoria|Andalusia|Campagna|Casa
+HORREO|Granaio|Galizia|Pilastri|Mais
+PALAFITTA|Casa|Pali|Acqua|Lago
+CAPANNUCCIA|Baracca|Paglia|Fango|Umile
+BUNGALOW|Casa|Un piano|Campeggio|Spiaggia
+VILLETTA|Casa|Giardino|Piscina|Periferia
+SCHIERA|Casa|Muro|Fila|Quartiere
+ATTICO|Appartamento|Ultimo|Terrazza|In alto
+DUPLEX|Appartamento|Due piani|Scala|Abitazione
+LOFT|Capannone|Open space|Industriale|Abitazione
+PALAZZINA|Villa|Piccola|Signorile|Casa
+TORRENTISMO|Sport|Canyon|Acqua|Salti
+CORDA DOPPIA|Corda|Scendere|Parete|Imbrago
+ALTA VIA|Camminare|Montagna|Percorso|Zaino
+VELA LEGGERA|Sport|Barca|Optimist|Vento
+APNEA|Respiro|Immergersi|Trattenere|Sonno
+IPPICA|Cavalli|Salti|Cavaliere|Sport
+GRUCCIONE|Uccello|Colorato|Mangia api|Becco
+CINCIARELLA|Uccello|Piccolo|Blu|Mangiatoia
+FRINGILLIDE|Uccello|Darwin|Canto|Becco
+BALLERINA|Uccello|Coda|Muove|Bianca
+CODIROSSO|Uccello|Coda rossa|Tetti|Piccolo
+CAPINERA|Uccello|Piccolo|Canto|Macchia
+CAPPELLACCIA|Uccello|Ciuffo|Campo|Allodola
+NITTICORA|Uccello|Airone|Notturno|Pennacchio
+GUARDABUOI|Uccello|Airone|Mucche|Bianco
+MIGNATTAIO|Uccello|Ibis|Becco curvo|Scuro
+TRAMPOLIERE|Uccello|Zampe lunghe|Rosse|Stagno
+PIVIERE|Uccello|Spiaggia|Limicolo|Piccolo
+PETTEGOLA|Uccello|Zampe rosse|Limicolo|Palude
+PIOVANELLO|Uccello|Riva|Corre|Stormo
+CHIURLO|Uccello|Becco curvo|Lungo|Costa
+BECCACCINO|Uccello|Becco lungo|Zigzag|Palude
+BECCACCIA|Uccello|Bosco|Becco lungo|Caccia
+OSTRICARIO|Uccello|Becco arancio|Bianco e nero|Cozze
+STERNA|Uccello|Rondine di mare|Pesca|Picchiata
+STERCORARIO|Uccello|Pirata|Ruba|Gabbiani
+GAZZA MARINA|Uccello|Pinguino|Nord|Becco grosso
+URIA|Uccello|Scogliera|Tuffatore|Bianco e nero
+FAINA|Martora|Pollaio|Notte|Mustelide
+PECARI|Cinghiale|America|Branco|Grugno
+JAGUARONDI|Felino|America|Piccolo|Grigio
+SAIGA|Antilope|Naso|Steppa|Grande
+MUFLONE|Montone|Corna|Montagna|Selvatico
+ISARD|Capra|Pirenei|Saltare|Vette
+STAMBECCO|Gredos|Corna|Rocce|Maschio
+CARIBU|Renna|Canada|Migrazione|Palchi
+WAPITI|Cervo|America|Grande|Bramito
+CLAVICORDO|Tastiera|Antico|Corde|Bach
+SPINETTA|Tastiera|Clavicembalo|Piccola|Barocco
+CELESTA|Tastiera|Campanelli|Fata|Schiaccianoci
+PUTIPU|Natale|Napoli|Canna|Strofinare
+TROCCOLA|Rumore|Girare|Settimana Santa|Legno
+DULZAINA|Fiato|Castiglia|Feste|Tamburello
+GUIRO|Percussione|Raschiare|Zucca|Salsa
+GLOCKENSPIEL|Lamelle|Metallo|Bacchette|Campane
+EUFONIO|Fiato|Ottone|Banda|Flicorno
+SOUSAFONO|Tuba|Marcia|Avvolge|Banda
+FAGOTTONE|Fiato|Grave|Legno|Orchestra
+OTTAVINO|Flauto|Piccolo|Acuto|Ottava
+MENAROLA|Trapano|Manuale|Manovella|Falegname
+UGNETTO|Legno|Martello|Falegname|Taglio
+SGORBIA|Scalpello|Curvo|Intagliare|Legno
+LESINA|Punteruolo|Cuoio|Calzolaio|Forare

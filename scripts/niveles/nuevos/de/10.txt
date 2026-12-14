@@ -1,0 +1,505 @@
+# 5001
+EBRO|Fluss|Saragossa|Delta|Spanien
+DUERO|Fluss|Porto|Wein|Tal
+TAJO|Fluss|Toledo|Lissabon|Lang
+GUADALQUIVIR|Fluss|Sevilla|Donana|Schiffbar
+GUADIANA|Fluss|Augen|Badajoz|Grenze
+MINHO|Fluss|Galicien|Lugo|Grenze
+JUCAR|Fluss|Cuenca|Valencia|Albufera
+SEGURA|Fluss|Murcia|Gärten|Bewässerung
+VATER RHEIN|Fluss|Deutschland|Loreley|Köln
+SEINE|Fluss|Paris|Brücken|Bateaux
+LOIRE|Fluss|Frankreich|Schlösser|Tal
+WOLGA|Fluss|Russland|Kaspisches Meer|Lang
+JANGTSE|Fluss|China|Drei Schluchten|Blau
+MEKONG|Fluss|Vietnam|Delta|Laos
+ORINOKO|Fluss|Venezuela|Delta|Llanos
+PARANA|Fluss|Argentinien|Brasilien|Iguazu
+MISSISSIPPI|Fluss|USA|Huck Finn|New Orleans
+SAMBESI|Fluss|Victoria|Fälle|Afrika
+THEMSE|Fluss|London|Big Ben|Brücke
+TIBER|Fluss|Rom|Romulus|Vatikan
+ELBSTROM|Fluss|Hamburg|Dresden|Deutschland
+ODER|Fluss|Polen|Grenze|Frankfurt
+WEICHSEL|Fluss|Warschau|Krakau|Polen
+DNJEPR|Fluss|Kiew|Ukraine|Schwarzes Meer
+GANGES|Fluss|Indien|Heilig|Varanasi
+INDUS|Fluss|Pakistan|Hochkultur|Himalaya
+EUPHRAT|Fluss|Mesopotamien|Syrien|Irak
+TIGRIS|Fluss|Bagdad|Mesopotamien|Türkei
+JORDAN|Fluss|Taufe|Totes Meer|Israel
+URAL|Fluss|Gebirge|Europa|Asien
+OB|Fluss|Sibirien|Arktis|Lang
+LENA|Fluss|Sibirien|Jakutien|Gefroren
+AMUR|Fluss|China|Russland|Grenze
+YUKON|Fluss|Alaska|Kanada|Gold
+COLORADO|Fluss|Grand Canyon|Arizona|Rot
+MENORCA|Insel|Balearen|Mahon|Talayots
+LANZAROTE|Insel|Kanaren|Vulkane|Manrique
+LA GOMERA|Insel|Kanaren|Pfeifsprache|Garajonay
+RHODOS|Insel|Griechenland|Koloss|Dodekanes
+MADEIRA|Insel|Portugal|Funchal|Wein
+AZOREN|Inseln|Portugal|Atlantik|Hoch
+JAVA|Insel|Indonesien|Jakarta|Kaffee
+SUMATRA|Insel|Indonesien|Orang Utan|Tiger
+BORNEO|Insel|Malaysia|Dschungel|Orang Utans
+TAHITI|Insel|Polynesien|Gauguin|Papeete
+TASMANIEN|Insel|Australien|Teufel|Hobart
+CAPRI|Insel|Neapel|Blaue Grotte|Faraglioni
+MYKONOS|Insel|Griechenland|Windmühlen|Kykladen
+FORMENTERA|Insel|Balearen|Strände|Pityusen
+ACONCAGUA|Berg|Anden|Mendoza|Höchster Amerikas
+KIBO|Berg|Tansania|Kilimandscharo|Afrika
+EVEREST|Berg|Himalaya|Achttausender|Hillary
+MONT BLANC|Berg|Alpen|Chamonix|Frankreich
+CERVINO|Berg|Italienisch|Zermatt|Pyramide
+TEIDE|Vulkan|Teneriffa|Spanien|Nationalpark
+MULHACEN|Gipfel|Sierra Nevada|Granada|Halbinsel
+ANETO|Gipfel|Pyrenäen|Huesca|Gletscher
+FUJI|Berg|Japan|Vulkan|Verschneit
+ÄTNA|Vulkan|Sizilien|Aktiv|Catania
+VESUV|Vulkan|Neapel|Pompeji|Ausbruch
+CHIMBORAZO|Vulkan|Ecuador|Anden|Gipfel
+COTOPAXI|Vulkan|Ecuador|Aktiv|Kegel
+DENALI|Berg|Alaska|McKinley|Nordamerika
+ELBRUS|Berg|Kaukasus|Russland|Europa
+ARARAT|Berg|Türkei|Arche Noah|Armenien
+SINAI|Berg|Mose|Tafeln|Ägypten
+ANNAPURNA|Berg|Nepal|Achttausender|Himalaya
+EIGER|Berg|Schweiz|Nordwand|Alpen
+POPOCATEPETL|Vulkan|Mexiko|Popo|Raucht
+ORIZABA|Vulkan|Mexiko|Citlaltepetl|Veracruz
+HUASCARAN|Berg|Peru|Anden|Cordillera Blanca
+ILLIMANI|Berg|Bolivien|La Paz|Anden
+TUPUNGATO|Vulkan|Argentinien|Chile|Anden
+KASSIOPEIA|Sternbild|W|Königin|Norden
+PLEJADEN|Sternhaufen|Sieben Schwestern|Stier|Sterne
+ANDROMEDA|Galaxie|Nachbarin|Spirale|Prinzessin
+SIRIUS|Stern|Hell|Großer Hund|Hund
+BETEIGEUZE|Stern|Orion|Roter Riese|Schulter
+WEGA|Stern|Leier|Hell|Sommer
+POLARSTERN|Stern|Norden|Kleiner Bär|Leitstern
+ALDEBARAN|Stern|Stier|Rot|Stierauge
+ANTARES|Stern|Skorpion|Rot|Herz
+RIGEL|Stern|Orion|Blau|Fuß
+CANOPUS|Stern|Kiel des Schiffs|Süden|Hell
+ARKTUR|Stern|Bärenhüter|Orange|Hell
+PROKYON|Stern|Kleiner Hund|Hell|Winter
+DRACO|Sternbild|Drache|Norden|Polar
+LYRA|Sternbild|Wega|Orpheus|Instrument
+RADIOQUELLE|Galaxie|Hell|Fern|Quasar
+ZWERGSTERN|Weiß|Tot|Dicht|Klein
+PERIHEL|Umlaufbahn|Sonnennah|Punkt|Januar
+APHEL|Umlaufbahn|Sonnenfern|Punkt|Juli
+PODENCO|Hund|Jagd|Ohren|Ibiza
+SCHÄFERHUND|Hund|Polizei|Wolf|Rex
+BERNHARDINER|Hund|Fässchen|Rettung|Groß
+ROTTWEILER|Hund|Wachhund|Schwarz|Stark
+PEKINESE|Hund|China|Langhaar|Platte Nase
+SHIH TZU|Hund|Tibet|Langhaar|Klein
+YORKSHIRE|Hund|Terrier|Klein|Schleife
+COCKER|Hund|Spaniel|Ohren|Golden
+# 5101
+RAMBUTAN|Frucht|Haarig|Asien|Rot
+MANGOSTANE|Frucht|Lila|Königin|Tropisch
+KUMQUAT|Frucht|Mini Orange|Süße Schale|China
+FEIJOA|Frucht|Grün|Guave|Brasilien
+DURIAN|Frucht|Stinkt|Stacheln|Asien
+JACKFRUCHT|Frucht|Riesig|Jaca|Indien
+SCHLEHE|Frucht|Pacharan|Schwarzdorn|Blau
+ACEROLA|Frucht|Kirsche|Vitamin C|Karibik
+SAPOTE|Frucht|Mexiko|Süß|Schwarz
+MAMEY|Frucht|Orange|Kuba|Shake
+KAPSTACHEL|Frucht|Physalis|Laterne|Gelb
+NARANJILLA|Frucht|Lulo|Ecuador|Saft
+CUPUACU|Frucht|Amazonas|Kakao|Brasilien
+ACAI|Beere|Lila|Brasilien|Bowl
+KOHLRABI|Gemüse|Kohl|Rübe|Knolle
+WIRSING|Gemüse|Blätter|Eintopf|Kohl
+BORRETSCH|Gemüse|Aragonien|Haarig|Blaue Blüte
+ENDIVIE|Gemüse|Bitter|Weiß|Blätter
+FELDSALAT|Salat|Blätter|Klein|Grün
+ESKARIOL|Salat|Kraus|Bitter|Blätter
+ROTKOHL|Kohl|Lila|Weihnachten|Rot
+GRÜNKOHL|Blätter|Grün|Superfood|Kraus
+FINOCCHIO|Gemüse|Anis|Knolle|Fenchel
+MALANGA|Knolle|Karibik|Taro|Wurzel
+YAMBOHNE|Knolle|Mexiko|Knackig|Weiß
+OKRA|Gemüse|Gumbo|Schoten|Schleimig
+CHAYOTE|Gemüse|Grün|Birne|Mexiko
+EDAMAME|Soja|Schoten|Japan|Grün
+MAJORAN|Kraut|Aromatisch|Oregano|Küche
+GRASLAUCH|Kraut|Dünn|Zwiebel|Schnittlauch
+MELISSE|Kraut|Zitrone|Tee|Beruhigend
+ROTER PFEFFER|Cayenne|Scharf|Rot|Pulver
+GALGANT|Wurzel|Thailand|Ingwer|Curry
+SUMACH|Gewürz|Rot|Sauer|Orient
+WIESENKÜMMEL|Samen|Kreuzkümmel|Brot|Deutschland
+BOCKSHORN|Samen|Methi|Curry|Indien
+BOHNENKRAUT|Kraut|Aromatisch|Bohnen|Berg
+LIEBSTÖCKEL|Kraut|Sellerie|Aromatisch|Maggikraut
+MANCHEGO|Käse|Schaf|La Mancha|Gereift
+ROQUEFORT|Käse|Blau|Frankreich|Schaf
+GORGONZOLA|Käse|Blau|Italien|Cremig
+CAMEMBERT|Käse|Normandie|Rinde|Weich
+BRIE|Käse|Frankreich|Weich|Rinde
+EMMENTALER|Käse|Schweiz|Löcher|Toast
+GRUYERE|Käse|Schweiz|Fondue|Hart
+CHEDDAR|Käse|Englisch|Orange|Burger
+FETA|Käse|Griechenland|Salat|Salzig
+IDIAZABAL|Käse|Geräuchert|Baskisch|Schaf
+CABRALES|Käse|Blau|Asturien|Höhle
+TETILLA|Käse|Galicien|Form|Mild
+MAHON|Käse|Menorca|Orange|Gereift
+RICOTTA|Käse|Italien|Quark|Lasagne
+MASCARPONE|Käse|Tiramisu|Creme|Italien
+BURRATA|Käse|Italien|Cremig|Apulien
+PECORINO|Käse|Schaf|Italien|Romano
+GOUDA|Käse|Holland|Laib|Gelb
+EDAMER|Käse|Holland|Kugel|Rot
+HALLOUMI|Käse|Zypern|Grill|Quietscht
+PROVOLONE|Käse|Italien|Geräuchert|Geschmolzen
+REBLOCHON|Käse|Savoyen|Tartiflette|Frankreich
+COMTE|Käse|Jura|Frankreich|Hart
+RACLETTE|Käse|Schweiz|Geschmolzen|Kartoffeln
+SARDANA|Tanz|Katalonien|Kreis|Cobla
+MUINEIRA|Tanz|Galicien|Dudelsack|Folklore
+POLKATANZ|Tanz|Böhmen|Schnell|Paare
+MAZUREK|Tanz|Polen|Chopin|Dreiviertel
+CHARLESTON|Tanz|Zwanziger|Beine|Jazz
+STEPPTANZ|Tanz|Schuhe|Klopfen|Fred Astaire
+BREAKDANCE|Tanz|Straße|Drehungen|Hip Hop
+CHA CHA CHA|Tanz|Kuba|Schritte|Rhythmus
+LAMBADA|Tanz|Brasilien|Sinnlich|Sommer
+FOXTROTT|Tanz|Gesellschaft|Langsam schnell|Elegant
+TWIST|Tanz|Sechziger|Hüften|Chubby Checker
+SWING|Tanz|Jazz|Big Band|Lindy Hop
+SEVILLANAS|Tanz|Feria|Rüschen|Klatschen
+FANDANGO|Tanz|Huelva|Andalusisch|Copla
+PASODOBLE|Tanz|Stierkampf|Marsch|Spanien
+CANCAN|Tanz|Paris|Moulin Rouge|Kicks
+TARANTELLA|Tanz|Italien|Neapel|Spinne
+CSARDAS|Tanz|Ungarn|Geige|Schnell
+HULA|Tanz|Hawaii|Hüften|Rock
+HAKA|Tanz|Maori|Rugby|All Blacks
+ZUMBA|Fitness|Tanz|Studio|Latino
+MOPS|Hund|Platte Nase|Falten|Pug
+SCHNAUZER|Hund|Bart|Deutsch|Schnurrbart
+SAMOJEDE|Hund|Weiß|Sibirien|Lächeln
+AKITA|Hund|Japan|Hachiko|Treu
+SHIBA|Hund|Japan|Inu|Meme
+BARSOI|Hund|Russisch|Windhund|Elegant
+WOLFSHUND|Hund|Hasen|Schnell|Irisch
+BASSET|Hund|Hound|Ohren|Kurze Beine
+MALTESER|Hund|Weiß|Klein|Malta
+SETTER|Hund|Irisch|Rot|Jagd
+POINTER|Hund|Vorstehhund|Jagd|Englisch
+CHIFFONIERE|Möbel|Schubladen|Hoch|Schmal
+DIWAN|Möbel|Sofa|Ohne Lehne|Psychoanalyse
+OTTOMANE|Möbel|Puff|Sitzen|Türkisch
+FUSSBANK|Hocker|Füße|Niedrig|Ablegen
+HERRENDIENER|Möbel|Anzug|Schlafzimmer|Bügel
+SEKRETÄR|Möbel|Schreibtisch|Klappe|Fächer
+# 5201
+BARGUENO|Möbel|Schubfächer|Spanisch|Antik
+SIDEBOARD|Möbel|Esszimmer|Büfett|Likör
+SCHLAFSOFA|Möbel|Schlafen|Ausklappbar|Gäste
+STUBENWAGEN|Wiege|Baby|Korb|Griffe
+SCHIRMHALTER|Eingang|Regenschirme|Ständer|Regen
+ZEITUNGSKORB|Möbel|Zeitschriften|Zeitungen|Wohnzimmer
+ORGANZA|Stoff|Durchsichtig|Seide|Kleid
+MUSSELIN|Stoff|Fein|Baumwolle|Leicht
+TWEED|Stoff|Wolle|Schottland|Sakko
+MOHAIR|Wolle|Ziege|Angora|Weich
+BROKAT|Stoff|Relief|Goldfaden|Luxuriös
+CHENILLE|Stoff|Plüsch|Raupe|Weich
+KREPP|Stoff|Gekräuselt|Seide|Trauer
+TAFT|Stoff|Seide|Raschelt|Glänzend
+PERKAL|Stoff|Baumwolle|Bettwäsche|Bedruckt
+POPELINE|Stoff|Hemden|Baumwolle|Glanz
+KÖPER|Stoff|Diagonal|Bindung|Jeans
+OXFORD|Stoff|Hemd|Baumwolle|Schuh
+CHIFFON|Stoff|Fließend|Durchsichtig|Leicht
+ANGORA|Wolle|Kaninchen|Weich|Ziege
+ZINNOBER|Farbe|Leuchtrot|Pigment|Mineral
+MALVE|Farbe|Blasslila|Blume|Rosa
+SIENA|Farbe|Erde|Gebrannt|Toskana
+KUPFERROT|Farbe|Kupfer|Haare|Rötlich
+ANTHRAZIT|Farbe|Dunkelgrau|Kohle|Mineral
+GENERATOR|Auto|Batterie|Riemen|Strom
+KURBELWELLE|Motor|Welle|Kolben|Drehung
+MOTORKOLBEN|Motor|Zylinder|Pleuel|Stoßen
+ÖLWANNE|Motor|Öl|Unten|Deckel
+ARMATUREN|Auto|Anzeigen|Tacho|Vorne
+AUSPUFFTOPF|Auspuff|Lärm|Rohr|Auto
+STOSSDÄMPFER|Auto|Federung|Schlaglöcher|Feder
+ZIERBLENDE|Rad|Abdeckung|Auto|Schmuck
+RADKAPPE|Rad|Deckel|Auto|Blende
+FAHRGESTELL|Auto|Struktur|Rahmen|Basis
+DIFFERENZIAL|Auto|Räder|Getriebe|Kurven
+TURBO|Motor|Lader|Leistung|Diesel
+EINSPRITZER|Motor|Kraftstoff|Zerstäubt|Diesel
+MANSCHETTE|Blutdruck|Arm|Arzt|Messen
+BEATMUNG|Intensivstation|Luft|Maschine|Lunge
+TROPF|Infusion|Vene|Krankenhaus|Tropfen
+KOCHSALZ|Infusion|Salz|Krankenhaus|Lösung
+NAHT|Stiche|Wunde|Nadel|Nähen
+LEUKOPLAST|Band|Klebend|Verband|Verbandskasten
+GEBURTSZANGE|Geburt|Zange|Geburtshilfe|Baby
+KATHETER|Schlauch|Vene|Sonde|Krankenhaus
+OTOSKOP|Ohr|Arzt|Licht|Schauen
+DONNERBÜCHSE|Waffe|Räuber|Weite Mündung|Alt
+KRUMMSÄBEL|Säbel|Gebogen|Arabisch|Klinge
+DOLCHMESSER|Messer|Waffe|Kurz|Stich
+STILETT|Dolch|Dünn|Spitze|Waffe
+WURFSCHLINGE|Stein|David|Goliath|Werfen
+ZWILLE|Gummi|Gabel|Steine|Kind
+STREITKOLBEN|Waffe|Schlag|Keule|Schwer
+MORGENSTERN|Waffe|Kette|Stachelkugel|Mittelalter
+TOMAHAWK|Axt|Indianer|Werfen|Krieg
+KETTENHEMD|Rüstung|Ringe|Ritter|Eisen
+TOLLE|Frisur|Elvis|Hohe Locke|Rockabilly
+DREADLOCKS|Frisur|Bob Marley|Rastafari|Strähnen
+IROKESE|Frisur|Punk|Hahn|Kamm
+MÄHNE|Haar|Lang|Löwe|Offen
+SPITZBART|Bart|Kinn|Ziege|Klein
+TONSUR|Mönch|Scheitel|Rasieren|Kreis
+HAARTEIL|Falsches Haar|Zusatz|Extension|Künstlich
+LOCKE|Haar|Ringel|Gewellt|Kringel
+HAARFARBE|Haar|Farbe|Färben|Friseur
+STRÄHNCHEN|Haar|Reflexe|Blond|Friseur
+DAUERWELLE|Haar|Locken|Friseur|Chemie
+MOST|Traube|Saft|Alkoholfrei|Weinlese
+TRESTER|Schnaps|Galicien|Queimada|Kräuter
+PACHARAN|Likör|Navarra|Schlehen|Anis
+MEZCAL|Schnaps|Mexiko|Agave|Wurm
+KOMBUCHA|Tee|Fermentiert|Sprudelnd|Pilz
+SLUSH|Eis|Zitrone|Sommer|Getränk
+TISANE|Aufguss|Kräuter|Kamille|Heiß
+CORTADO|Kaffee|Milch|Tasse|Espresso
+MOKKA|Kaffee|Schokolade|Kanne|Italienisch
+CARAJILLO|Kaffee|Brandy|Likör|Bar
+KALIMOTXO|Wein|Cola|Party|Getränk
+RADLER|Bier|Limonade|Zitrone|Getränk
+HAUTARZT|Arzt|Haut|Muttermale|Akne
+AUGENDOKTOR|Arzt|Augen|Sehen|Brille
+HNO ARZT|Arzt|Ohr|Hals|Nase
+NEUROLOGE|Arzt|Gehirn|Nerven|Migräne
+FRAUENARZT|Arzt|Frau|Schwangerschaft|Vorsorge
+UROLOGE|Arzt|Niere|Blase|Prostata
+ORTHOPÄDE|Arzt|Knochen|Brüche|Verletzungen
+ANÄSTHESIST|Arzt|Narkose|OP Saal|Betäubung
+RADIOLOGE|Arzt|Röntgen|Scanner|Bilder
+ONKOLOGE|Arzt|Krebs|Chemotherapie|Tumore
+HORMONARZT|Arzt|Hormone|Schilddrüse|Diabetes
+LUNGENARZT|Arzt|Lunge|Asthma|Atmung
+FUSSPFLEGER|Füße|Nägel|Hornhaut|Einlagen
+LOGOPÄDE|Sprechen|Stimme|Stottern|Therapie
+BRILLENLADEN|Brille|Sehstärke|Gläser|Optiker
+ZAHNSPANGE|Zähne|Brackets|Kieferorthopäde|Lächeln
+ENTBINDERIN|Geburt|Entbindung|Schwanger|Baby
+PFLEGEHELFER|Krankenhaus|Tragen|Patienten|Transport
+SANITÄTER|Krankenwagen|Gesundheit|Rettung|Erste Hilfe
+FIREWALL|Netzwerk|Sicherheit|Informatik|Schutz
+# 5301
+ROUTER|Netzwerk|WLAN|Pakete|Modem
+WERBEMÜLL|Spam|Posteingang|Unerwünscht|Werbung
+DATENSTICK|Speicher|Dateien|Anschluss|Schlüsselbund
+MARINADE|Einlegen|Ziehen|Fleisch|Flüssigkeit
+SOFRITO|Zwiebel|Tomate|Grundlage|Pfanne
+PANIERT|Ei|Mehl|Frittieren|Kruste
+SALZLAKE|Salz|Wasser|Einlegen|Oliven
+FLAMBIERT|Feuer|Cognac|Flamme|Dessert
+GLASUR|Zucker|Glanz|Donut|Überzug
+KARAMELLIERT|Zucker|Goldbraun|Zwiebel|Geröstet
+ÜBERBACKEN|Ofen|Käse|Goldbraun|Kruste
+GERÄUCHERT|Rauch|Lachs|Holz|Geschmack
+ADOBO|Paprika|Essig|Fleisch|Haltbar
+HACKFLEISCH|Fleisch|Gehackt|Füllung|Stücke
+ROMESCO|Soße|Tarragona|Mandeln|Calcots
+MOJO|Soße|Kanaren|Scharf|Kartoffeln
+CHIMICHURRI|Soße|Argentinien|Petersilie|Asado
+TSATSIKI|Soße|Joghurt|Gurke|Griechenland
+SALSA BRAVA|Kartoffeln|Scharf|Tapa|Bar
+SEPIOLE|Tintenfisch|Frittiert|Cadiz|Tinte
+HERZMUSCHEL|Muschel|Dose|Schale|Ria
+SAMTKRABBE|Krabbe|Galicien|Meeresfrüchte|Beine
+KAISERGRANAT|Meeresfrüchte|Scheren|Rosa|Garnele
+GRANAT|Garnele|Klein|Meeresfrüchte|Huelva
+SEEIGEL|Stacheln|Felsen|Korallen|Rogen
+SEEGURKE|Holothurie|Meeresboden|Länglich|Asien
+MAUERGECKO|Echse|Wand|Haftend|Nacht
+WARAN|Echse|Groß|Komodo|Zunge
+ALLIGATOR|Reptil|Florida|Schnauze|Sumpf
+GHARIAL|Krokodil|Indien|Dünne Schnauze|Ganges
+AJOLOTE|Amphibie|Mexiko|Kiemen|Lächelt
+REIZKER|Pilz|Orange|Kiefer|Herbst
+PFIFFERLING|Pilz|Gelb|Trompete|Wald
+SHIITAKE|Pilz|Japan|Braun|Wok
+FLIEGENPILZ|Pilz|Rot|Weiße Punkte|Giftig
+WULSTLING|Pilz|Giftig|Knollenblätter|Ring
+MORCHEL|Pilz|Waben|Frühling|Runzelig
+PORTOBELLO|Pilz|Groß|Grill|Braun
+ASTSCHERE|Äste|Schneiden|Garten|Hecke
+SPRENGER|Bewässerung|Rasen|Dreht|Wasser
+SAATSCHALE|Sprossen|Schale|Pflanzen|Keimen
+ROKOKO|Stil|Verspielt|Ludwig XV|Verzierungen
+FUTURISMUS|Avantgarde|Italien|Geschwindigkeit|Maschinen
+FAUVISMUS|Matisse|Farben|Wilde Tiere|Avantgarde
+PUNKTMALEREI|Seurat|Punkte|Malerei|Farbe
+MUDEJAR|Stil|Ziegel|Teruel|Kunst
+PLATERESKE|Stil|Salamanca|Fassade|Silberschmied
+MODERNISME|Gaudi|Kurven|Stil|Barcelona
+ART DECO|Stil|Zwanziger|Geometrie|Chrysler
+KLASSIZISMUS|Stil|Säulen|Prado|Griechisch
+VÖLKERKUNDE|Wissenschaft|Menschen|Kulturen|Stämme
+ARCHÄOLOGIE|Wissenschaft|Ruinen|Graben|Funde
+BOTANIK|Wissenschaft|Pflanzen|Garten|Linné
+ZOOLOGIE|Wissenschaft|Tiere|Arten|Fauna
+GEOLOGIE|Wissenschaft|Gestein|Erde|Schichten
+SEISMOLOGIE|Wissenschaft|Erdbeben|Richter|Wellen
+VULKANOLOGIE|Wissenschaft|Vulkane|Lava|Magma
+METEOROLOGIE|Wissenschaft|Wetter|Regen|Vorhersage
+OZEANOGRAFIE|Wissenschaft|Meere|Strömungen|Cousteau
+ORNITHOLOGIE|Wissenschaft|Vögel|Federn|Fernglas
+ENTOMOLOGIE|Wissenschaft|Insekten|Käfer|Nadeln
+GENETIK|Wissenschaft|DNA|Mendel|Vererbung
+ÖKOLOGIE|Wissenschaft|Umwelt|Grün|Ökosystem
+KARTOGRAFIE|Karten|Zeichnen|Maßstab|Wissenschaft
+KRYPTOGRAFIE|Codes|Verschlüsseln|Enigma|Geheim
+HERALDIK|Schilde|Wappen|Geschlechter|Adel
+NUMISMATIK|Münzen|Sammeln|Scheine|Alt
+GENEALOGIE|Stammbaum|Familie|Vorfahren|Abstammung
+ETYMOLOGIE|Wörter|Herkunft|Wurzel|Latein
+PHONETIK|Laute|Sprechen|Sprache|Aussprache
+SYNTAX|Grammatik|Sätze|Reihenfolge|Analyse
+SEMANTIK|Bedeutung|Wörter|Linguistik|Sinn
+ÄSTHETIK|Schönheit|Philosophie|Kunst|Aussehen
+METAPHYSIK|Philosophie|Sein|Aristoteles|Jenseits
+SUBSTANTIV|Hauptwort|Grammatik|Ding|Nomen
+ADJEKTIV|Grammatik|Eigenschaft|Beschreibt|Schön
+ADVERB|Grammatik|Art und Weise|Umstand|Schnell
+PRONOMEN|Grammatik|Er|Sie|Wir
+PRÄPOSITION|Grammatik|Von|Nach|Verhältniswort
+KONJUNKTION|Grammatik|Und|Aber|Bindewort
+INTERJEKTION|Grammatik|Au|Oh|Ausruf
+PRÄDIKAT|Subjekt|Verb|Satz|Analyse
+TILDE|Akzent|Welle|N|Schrift
+TREMA|Punkte|Ü|Pinguin|Zwei
+STRICHPUNKT|Zeichen|Pause|Komma|Satzzeichen
+ECKKLAMMER|Zeichen|Eckig|Quadrat|Geschweift
+APOSTROPH|Zeichen|Englisch|Hochkomma|Auslassung
+DOPPELKREUZ|Zeichen|Hashtag|Tastatur|Raute
+DIPHTHONG|Vokale|Zwei|Silbe|Zwielaut
+HIAT|Vokale|Getrennt|Silben|Bruch
+HOMONYM|Gleich|Klang|Verschieden|Wort
+DIMINUTIV|Chen|Klein|Suffix|Verkleinerung
+AUGMENTATIV|Suffix|Groß|Vergrößerung|Spanisch
+ABLEITUNG|Analysis|Steigung|Funktion|Newton
+INTEGRAL|Analysis|Fläche|Funktion|Leibniz
+RADIKAL|Quadrat|Symbol|Mathe|Umkehrung
+FAKULTÄT|Ausrufezeichen|Produkt|Fünf|Mathe
+PRIMZAHL|Teilbar|Sieben|Elf|Mathe
+NENNER|Bruch|Unten|Teile|Teilen
+ZÄHLER|Bruch|Oben|Teile|Zählen
+# 5401
+QUOTIENT|Division|Ergebnis|Teilen|Mathe
+DIVIDEND|Division|Aufteilen|Aktien|Zahl
+VIELFACHES|Einmaleins|Mal|Zehn|Mathe
+TEILER|Division|Genau|Zahl|Teilen
+MEDIAN|Statistik|Mitte|Wert|Mittelwert
+OLIGARCHIE|Regierung|Wenige|Elite|Macht
+FÖDERATION|Staaten|Union|Bund|Liga
+UNTERHAUS|Abgeordnete|Gesetze|Kammer|Westminster
+MINISTERIUM|Regierung|Minister|Ressort|Behörde
+KANZLERIN|Deutschland|Regierungschef|Ministerin|Merkel
+VIZEKÖNIG|Kolonie|König|Neuspanien|Vizekönigreich
+GEMEINDERAT|Rathaus|Sitzung|Gemeinde|Kommunal
+PLEBISZIT|Abstimmen|Ja oder Nein|Befragung|Brexit
+MANDAT|Sitz|Abgeordneter|Kongress|Wahlen
+HALSANHÄNGER|Hals|Kette|Schmuck|Medaille
+ARMREIF|Arm|Schmuck|Ring|Armband
+SIEGELRING|Ring|Finger|Schmuck|Stein
+MASCHINERIE|Theater|Maschinen|Bühne|Kulisse
+KLAPPE|Film|Aufnahme|Action|Dreh
+KAMERAFAHRT|Film|Kamera|Schienen|Bewegung
+NAHAUFNAHME|Film|Gesicht|Nah|Einstellung
+UNTERSICHT|Film|Von unten|Kamera|Winkel
+SYNCHRON|Stimmen|Film|Übersetzen|Sprecher
+UNTERTITEL|Text|Film|Unten|Originalfassung
+PLATZWART|Kino|Taschenlampe|Sitz|Platz
+PROSZENIUM|Theater|Bühne|Vorne|Vorhang
+ENTREAKT|Theater|Pause|Zwischenspiel|Musik
+OBUS|Bus|Leitungen|Elektrisch|Stange
+TRAGFLÜGLER|Boot|Schnell|Flügel|Fähre
+AUTOGIRO|Fluggerät|Rotor|La Cierva|Fliegen
+ULTRALEICHT|Flugzeug|Leicht|Motor|Fliegen
+QUAD|Motorrad|Vier Räder|Gelände|ATV
+EINRAD|Ein Rad|Zirkus|Gleichgewicht|Pedale
+TANDEM|Fahrrad|Zwei|Pedale|Paar
+KALESCHE|Kutsche|Pferd|Sevilla|Ausfahrt
+TUKTUK|Motorrikscha|Thailand|Taxi|Dreirad
+LANDGUT|Gehöft|Andalusien|Land|Haus
+HORREO|Speicher|Galicien|Pfeiler|Mais
+PFAHLBAU|Haus|Pfähle|Wasser|See
+STROHHÜTTE|Kate|Stroh|Lehm|Ärmlich
+BUNGALOW|Haus|Ebenerdig|Camping|Strand
+LANDHAUS|Haus|Garten|Pool|Vorort
+REIHENHAUS|Haus|Wand|Reihe|Siedlung
+PENTHOUSE|Wohnung|Oberste|Terrasse|Oben
+MAISONETTE|Wohnung|Zwei Etagen|Treppe|Zuhause
+LOFT|Halle|Offen|Industrie|Wohnen
+STADTPALAIS|Herrenhaus|Klein|Vornehm|Haus
+CANYONING|Sport|Schlucht|Wasser|Sprünge
+ABSEILEN|Seil|Herunter|Wand|Gurt
+WEITWANDERN|Wandern|Berge|Route|Rucksack
+JOLLENSEGELN|Sport|Boot|Optimist|Wind
+APNOE|Atmung|Tauchen|Anhalten|Schlaf
+PFERDESPORT|Pferde|Springen|Reiter|Sport
+BIENENVOGEL|Vogel|Bunt|Frisst Bienen|Schnabel
+BLAUMEISE|Vogel|Klein|Blau|Futterhaus
+BUCHFINK|Vogel|Darwin|Gesang|Schnabel
+BACHSTELZE|Vogel|Schwanz|Wippt|Weiß
+ROTSCHWANZ|Vogel|Rote Schwanzfedern|Dächer|Klein
+GRASMÜCKE|Vogel|Klein|Gesang|Gebüsch
+HAUBENLERCHE|Vogel|Haube|Feld|Lerche
+NACHTREIHER|Vogel|Reiher|Nachtaktiv|Federbusch
+KUHREIHER|Vogel|Reiher|Kühe|Weiß
+SICHLER|Vogel|Ibis|Gebogener Schnabel|Dunkel
+STELZENVOGEL|Vogel|Lange Beine|Rot|Teich
+REGENPFEIFER|Vogel|Strand|Watvogel|Klein
+ROTSCHENKEL|Vogel|Rote Beine|Watvogel|Marsch
+STRANDLÄUFER|Vogel|Ufer|Rennt|Schwarm
+BRACHVOGEL|Vogel|Gebogener Schnabel|Lang|Küste
+BEKASSINE|Vogel|Langer Schnabel|Zickzack|Feuchtgebiet
+WALDSCHNEPFE|Vogel|Wald|Langer Schnabel|Jagd
+AUSTERNVOGEL|Vogel|Orangeschnabel|Schwarzweiß|Muscheln
+SEESCHWALBE|Vogel|Möwenartig|Fischen|Stoßtauchen
+RAUBMÖWE|Vogel|Pirat|Stiehlt|Möwen
+TORDALK|Vogel|Pinguinartig|Norden|Dicker Schnabel
+LUMME|Vogel|Klippe|Taucher|Schwarzweiß
+STEINMARDER|Marder|Hühnerstall|Nacht|Auto
+PEKARI|Wildschwein|Amerika|Rotte|Rüssel
+JAGUARUNDI|Katze|Amerika|Klein|Grau
+SAIGA|Antilope|Nase|Steppe|Groß
+MUFFLON|Widder|Hörner|Berg|Wild
+GÄMSE|Ziege|Pyrenäen|Springen|Gipfel
+IBEX|Gredos|Hörner|Felsen|Männchen
+KARIBU|Rentier|Kanada|Wanderung|Geweih
+WAPITI|Hirsch|Amerika|Groß|Brunft
+CLAVICHORD|Tasteninstrument|Alt|Saiten|Bach
+SPINETT|Tasteninstrument|Cembalo|Klein|Barock
+CELESTE|Tasteninstrument|Glöckchen|Fee|Nussknacker
+RUMMELTOPF|Weihnachten|Lied|Rohr|Reiben
+SCHNARRE|Lärm|Drehen|Karwoche|Holz
+DULZAINA|Blasinstrument|Kastilien|Feste|Trommel
+GUIRO|Schlagwerk|Schaben|Kürbis|Salsa
+STAHLSPIEL|Platten|Metall|Schlägel|Glocken
+EUPHONIUM|Blasinstrument|Blech|Kapelle|Tuba
+SOUSAFON|Tuba|Marsch|Umschlingt|Kapelle
+KONTRAFAGOTT|Blasinstrument|Tief|Holz|Orchester
+PIKKOLOFLÖTE|Flöte|Klein|Hoch|Oktave
+BRUSTLEIER|Bohrer|Handbetrieb|Kurbel|Tischler
+STEMMEISEN|Meißel|Holz|Hammer|Tischler
+HOHLEISEN|Meißel|Gebogen|Schnitzen|Holz
+AHLE|Pfriem|Leder|Schuster|Durchstechen

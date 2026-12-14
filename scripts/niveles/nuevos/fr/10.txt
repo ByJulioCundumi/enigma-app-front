@@ -1,0 +1,505 @@
+# 5001
+EBRE|Fleuve|Saragosse|Delta|Espagne
+DOURO|Fleuve|Porto|Vin|Vallee
+TAGE|Fleuve|Tolede|Lisbonne|Long
+GUADALQUIVIR|Fleuve|Seville|Donana|Navigable
+GUADIANA|Fleuve|Yeux|Badajoz|Frontiere
+MINHO|Fleuve|Galice|Lugo|Frontiere
+JUCAR|Fleuve|Cuenca|Valence|Albufera
+SEGURA|Fleuve|Murcie|Vergers|Irrigation
+RHIN|Fleuve|Allemagne|Lorelei|Cologne
+LA SEINE|Fleuve|Paris|Ponts|Bateaux mouches
+LA LOIRE|Fleuve|France|Chateaux|Vallee
+VOLGA|Fleuve|Russie|Caspienne|Long
+YANGZI|Fleuve|Chine|Trois Gorges|Bleu
+MEKONG|Fleuve|Vietnam|Delta|Laos
+ORENOQUE|Fleuve|Venezuela|Delta|Llanos
+PARANA|Fleuve|Argentine|Bresil|Iguazu
+MISSISSIPPI|Fleuve|Etats Unis|Huck Finn|Nouvelle Orleans
+ZAMBEZE|Fleuve|Victoria|Chutes|Afrique
+TAMISE|Fleuve|Londres|Big Ben|Pont
+TIBRE|Fleuve|Rome|Romulus|Vatican
+ELBE|Fleuve|Hambourg|Dresde|Allemagne
+ODER|Fleuve|Pologne|Frontiere|Allemagne
+VISTULE|Fleuve|Varsovie|Cracovie|Pologne
+DNIEPR|Fleuve|Kiev|Ukraine|Mer Noire
+GANGE|Fleuve|Inde|Sacre|Benares
+INDUS|Fleuve|Pakistan|Civilisation|Himalaya
+EUPHRATE|Fleuve|Mesopotamie|Syrie|Irak
+LE TIGRE|Fleuve|Bagdad|Mesopotamie|Turquie
+JOURDAIN|Fleuve|Bapteme|Mer Morte|Israel
+OURAL|Fleuve|Monts|Europe|Asie
+OB|Fleuve|Siberie|Arctique|Long
+LENA|Fleuve|Siberie|Iakoutie|Gele
+HEILONGJIANG|Fleuve|Chine|Russie|Fleuve Amour
+YUKON|Fleuve|Alaska|Canada|Or
+COLORADO|Fleuve|Grand Canyon|Arizona|Rouge
+MINORQUE|Ile|Baleares|Mahon|Talayots
+LANZAROTE|Ile|Canaries|Volcans|Manrique
+GOMERA|Ile|Canaries|Sifflement|Garajonay
+RHODES|Ile|Grece|Colosse|Dodecanese
+MADERE|Ile|Portugal|Funchal|Vin
+ACORES|Iles|Portugal|Atlantique|Anticyclone
+JAVA|Ile|Indonesie|Jakarta|Cafe
+SUMATRA|Ile|Indonesie|Orang outan|Tigre
+BORNEO|Ile|Malaisie|Jungle|Orangs outans
+TAHITI|Ile|Polynesie|Gauguin|Papeete
+TASMANIE|Ile|Australie|Diable|Hobart
+CAPRI|Ile|Naples|Grotte bleue|Faraglioni
+MYKONOS|Ile|Grece|Moulins|Cyclades
+FORMENTERA|Ile|Baleares|Plages|Pityuses
+ACONCAGUA|Mont|Andes|Mendoza|Toit de l Amerique
+KILIMANDJARO|Mont|Tanzanie|Neiges|Afrique
+CHOMOLUNGMA|Mont|Himalaya|Huit mille|Everest
+MONTE BIANCO|Mont|Alpes|Chamonix|Italie
+CERVIN|Mont|Suisse|Zermatt|Pyramide
+TEIDE|Volcan|Tenerife|Espagne|Parc national
+MULHACEN|Pic|Sierra Nevada|Grenade|Peninsule
+ANETO|Pic|Pyrenees|Huesca|Glacier
+FUJI|Mont|Japon|Volcan|Enneige
+ETNA|Volcan|Sicile|Actif|Catane
+VESUVE|Volcan|Naples|Pompei|Eruption
+CHIMBORAZO|Volcan|Equateur|Andes|Sommet
+COTOPAXI|Volcan|Equateur|Actif|Cone
+DENALI|Mont|Alaska|McKinley|Amerique du Nord
+ELBROUZ|Mont|Caucase|Russie|Europe
+ARARAT|Mont|Turquie|Arche de Noe|Armenie
+SINAI|Mont|Moise|Tables|Egypte
+ANNAPURNA|Mont|Nepal|Huit mille|Himalaya
+EIGER|Mont|Suisse|Face nord|Alpes
+POPOCATEPETL|Volcan|Mexique|Popo|Fume
+ORIZABA|Volcan|Mexique|Citlaltepetl|Veracruz
+HUASCARAN|Mont|Perou|Andes|Cordillere Blanche
+ILLIMANI|Mont|Bolivie|La Paz|Andes
+TUPUNGATO|Volcan|Argentine|Chili|Andes
+CASSIOPEE|Constellation|W|Reine|Nord
+PLEIADES|Amas|Sept soeurs|Taureau|Etoiles
+MESSIER|Galaxie|Voisine|Spirale|Andromede
+SIRIUS|Etoile|Brillante|Grand Chien|Chien
+BETELGEUSE|Etoile|Orion|Geante rouge|Epaule
+VEGA|Etoile|Lyre|Brillante|Ete
+POLARIS|Etoile|Polaire|Nord|Petite Ourse
+ALDEBARAN|Etoile|Taureau|Rouge|Oeil du taureau
+ANTARES|Etoile|Scorpion|Rouge|Coeur
+RIGEL|Etoile|Orion|Bleue|Pied
+CANOPUS|Etoile|Carene|Sud|Brillante
+ARCTURUS|Etoile|Bouvier|Orange|Brillante
+PROCYON|Etoile|Petit Chien|Brillante|Hiver
+DRACO|Constellation|Dragon|Nord|Polaire
+LYRA|Constellation|Vega|Orphee|Instrument
+RADIOSOURCE|Galaxie|Brillant|Lointain|Quasar
+NAINE BLANCHE|Etoile|Morte|Dense|Petite
+PERIHELIE|Orbite|Pres du Soleil|Point|Janvier
+APHELIE|Orbite|Loin du Soleil|Point|Juillet
+PODENCO|Chien|Chasse|Oreilles|Ibiza
+ALSACIEN|Chien|Police|Loup|Rex
+SAINT BERNARD|Chien|Tonneau|Sauvetage|Grand
+ROTTWEILER|Chien|Garde|Noir|Fort
+PEKINOIS|Chien|Chine|Poil long|Nez plat
+SHIH TZU|Chien|Tibet|Poil long|Petit
+YORKSHIRE|Chien|Terrier|Petit|Noeud
+COCKER|Chien|Epagneul|Oreilles|Dore
+# 5101
+RAMBOUTAN|Fruit|Poilu|Asie|Rouge
+MANGOUSTAN|Fruit|Violet|Reine|Tropical
+FORTUNELLA|Fruit|Petite orange|Peau sucree|Kumquat
+FEIJOA|Fruit|Vert|Goyavier|Bresil
+DURIAN|Fruit|Odeur forte|Epines|Asie
+JACQUIER|Fruit|Enorme|Jaque|Inde
+PRUNELLE|Fruit|Pacharan|Prunellier|Bleue
+ACEROLA|Fruit|Cerise|Vitamine C|Caraibes
+SAPOTE|Fruit|Mexique|Sucre|Noir
+MAMEY|Fruit|Orange|Cuba|Milkshake
+PHYSALIS|Fruit|Amour en cage|Lanterne|Jaune
+NARANJILLA|Fruit|Lulo|Equateur|Jus
+CUPUACU|Fruit|Amazonie|Cacao|Bresil
+ACAI|Baie|Violette|Bresil|Bol
+CHOU RAVE|Legume|Chou|Navet|Bulbe
+CHOU VERT|Legume|Feuilles|Pot au feu|Vert
+BOURRACHE|Legume|Aragon|Poils|Fleur bleue
+WITLOOF|Legume|Amere|Blanche|Endive
+MACHE|Salade|Feuilles|Petites|Verte
+SCAROLE|Salade|Frisee|Amere|Feuilles
+CHOU ROUGE|Chou|Violet|Noel|Rouge
+KALE|Feuilles|Vert|Superaliment|Frise
+FENOUIL|Legume|Anis|Bulbe|Aromatique
+MALANGA|Tubercule|Caraibes|Taro|Racine
+JICAMA|Tubercule|Mexique|Croquant|Blanc
+GOMBO|Legume|Gumbo|Gousses|Visqueux
+CHAYOTE|Legume|Vert|Poire|Mexique
+EDAMAME|Soja|Gousses|Japon|Vert
+MARJOLAINE|Herbe|Aromatique|Origan|Cuisine
+CIVE|Herbe|Fine|Oignon|Ciboulette
+MELISSE|Herbe|Citron|Tisane|Citronnelle
+CAYENNE|Piment|Fort|Rouge|Poudre
+GALANGA|Racine|Thailande|Gingembre|Curry
+SUMAC|Epice|Rouge|Acide|Orient
+CARVI|Graine|Cumin|Pain|Allemagne
+FENUGREC|Graine|Methi|Curry|Inde
+SARRIETTE|Herbe|Aromatique|Haricots|Garrigue
+LIVECHE|Herbe|Celeri|Aromatique|Maggi
+MANCHEGO|Fromage|Brebis|La Manche|Affine
+ROQUEFORT|Fromage|Bleu|France|Brebis
+GORGONZOLA|Fromage|Bleu|Italie|Cremeux
+CAMEMBERT|Fromage|Normandie|Croute|Mou
+BRIE|Fromage|France|Mou|Croute
+EMMENTAL|Fromage|Suisse|Trous|Tartines
+GRUYERE|Fromage|Suisse|Fondue|Dur
+CHEDDAR|Fromage|Anglais|Orange|Burger
+FETA|Fromage|Grece|Salade|Sale
+IDIAZABAL|Fromage|Fume|Basque|Brebis
+CABRALES|Fromage|Bleu|Asturies|Grotte
+TETILLA|Fromage|Galice|Forme|Doux
+MAHON|Fromage|Minorque|Orange|Affine
+RECUITE|Fromage|Italie|Ricotta|Lasagnes
+MASCARPONE|Fromage|Tiramisu|Creme|Italie
+BURRATA|Fromage|Italie|Cremeuse|Pouilles
+PECORINO|Fromage|Brebis|Italie|Romano
+GOUDA|Fromage|Hollande|Meule|Jaune
+EDAM|Fromage|Hollande|Boule|Rouge
+HALLOUMI|Fromage|Chypre|Grill|Couine
+PROVOLONE|Fromage|Italie|Fume|Fondu
+REBLOCHON|Fromage|Savoie|Tartiflette|France
+COMTOIS|Fromage|Jura|France|Comte
+RACLETTE|Fromage|Suisse|Fondu|Pommes de terre
+SARDANE|Danse|Catalogne|Ronde|Cobla
+MUINEIRA|Danse|Galice|Cornemuse|Folklore
+POLKA PIQUEE|Danse|Boheme|Rapide|Couples
+MAZURKA|Danse|Pologne|Chopin|Trois temps
+CHARLESTON|Danse|Annees vingt|Jambes|Jazz
+CLAQUETTES|Danse|Chaussures|Coups|Fred Astaire
+BREAKDANCE|Danse|Rue|Tours|Hip hop
+CHA CHA|Danse|Cuba|Pas|Rythme
+LAMBADA|Danse|Bresil|Sensuelle|Ete
+FOX TROT|Danse|Salon|Lent rapide|Elegant
+TWIST|Danse|Annees soixante|Hanches|Chubby Checker
+SWING|Danse|Jazz|Big band|Lindy hop
+SEVILLANES|Danse|Feria|Volants|Palmas
+FANDANGO|Danse|Huelva|Andalou|Copla
+PASO DOBLE|Danse|Corrida|Marche|Espagne
+FRENCH CANCAN|Danse|Paris|Moulin Rouge|Jambes
+TARENTELLE|Danse|Italie|Naples|Araignee
+CZARDAS|Danse|Hongrie|Violon|Rapide
+HULA|Danse|Hawai|Hanches|Jupe
+HAKA|Danse|Maori|Rugby|All Blacks
+ZUMBA|Sport|Danse|Salle|Latino
+CARLIN|Chien|Nez plat|Rides|Pug
+SCHNAUZER|Chien|Barbe|Allemand|Moustache
+SAMOYEDE|Chien|Blanc|Siberie|Sourire
+AKITA|Chien|Japon|Hachiko|Fidele
+SHIBA|Chien|Japon|Inu|Meme
+BARZOI|Chien|Russe|Levrier|Elegant
+WOLFHOUND|Chien|Lievres|Rapide|Irlandais
+BASSET|Chien|Hound|Oreilles|Pattes courtes
+BICHON|Chien|Blanc|Petit|Maltais
+SETTER|Chien|Irlandais|Roux|Chasse
+POINTER|Chien|Arret|Chasse|Anglais
+CHIFFONNIER|Meuble|Tiroirs|Haut|Etroit
+DIVAN|Meuble|Sofa|Sans dossier|Psychanalyse
+OTTOMANE|Meuble|Pouf|S asseoir|Turc
+REPOSE PIED|Tabouret|Pieds|Bas|Appui
+VALET DE NUIT|Meuble|Costume|Chambre|Cintre
+SCRIBAN|Meuble|Bureau|Abattant|Casiers
+# 5201
+BARGUENO|Meuble|Petits tiroirs|Espagnol|Ancien
+CREDENCE|Meuble|Salle a manger|Vaisselle|Liqueurs
+CANAPE LIT|Meuble|Dormir|Depliable|Invites
+COUFFIN|Berceau|Bebe|Osier|Anses
+PARAPLUIERE|Entree|Parapluies|Support|Pluie
+PORTE REVUES|Meuble|Magazines|Journaux|Salon
+ORGANZA|Tissu|Transparent|Soie|Robe
+MOUSSELINE|Tissu|Fin|Coton|Leger
+TWEED|Tissu|Laine|Ecosse|Veste
+MOHAIR|Laine|Chevre|Angora|Doux
+BROCART|Tissu|Relief|Fil d or|Luxueux
+FIL CHENILLE|Tissu|Peluche|Duvet|Doux
+CREPON|Tissu|Froisse|Soie|Deuil
+TAFFETAS|Tissu|Soie|Bruisse|Brillant
+PERCALE|Tissu|Coton|Draps|Imprime
+POPELINE|Tissu|Chemises|Coton|Lustre
+SERGE|Tissu|Diagonale|Tissage|Jean
+OXFORD|Tissu|Chemise|Coton|Chaussure
+GEORGETTE|Tissu|Vaporeux|Transparent|Leger
+ANGORA|Laine|Lapin|Douce|Chevre
+VERMILLON|Couleur|Rouge vif|Cinabre|Pigment
+PARME|Couleur|Violet pale|Fleur|Mauve
+TERRE SIENNE|Couleur|Terre|Brulee|Toscane
+AUBURN|Couleur|Cuivre|Cheveux|Roux
+ANTHRACITE|Couleur|Gris fonce|Charbon|Mineral
+ALTERNATEUR|Voiture|Batterie|Courroie|Electricite
+VILEBREQUIN|Moteur|Arbre|Pistons|Rotation
+PISTON|Moteur|Cylindre|Bielle|Embolo
+CARTER|Moteur|Huile|Dessous|Couvercle
+TABLEAU BORD|Voiture|Cadrans|Compteurs|Avant
+RESONATEUR|Echappement|Bruit|Tube|Voiture
+AMORTISSEUR|Voiture|Suspension|Bosses|Ressort
+ENJOLIVEUR|Roue|Cache|Voiture|Ornement
+CACHE MOYEU|Roue|Couvercle|Voiture|Enjoliveur
+CHASSIS|Voiture|Structure|Cadre|Base
+DIFFERENTIEL|Voiture|Roues|Engrenage|Virages
+TURBO|Moteur|Compresseur|Puissance|Diesel
+INJECTEUR|Moteur|Carburant|Pulverise|Diesel
+TENSIOMETRE|Tension|Brassard|Medecin|Mesurer
+RESPIRATEUR|Reanimation|Air|Machine|Poumons
+PERFUSION|Serum|Veine|Hopital|Goutte a goutte
+SERUM|Perfusion|Sale|Hopital|Hydrater
+SUTURE|Points|Plaie|Aiguille|Coudre
+MICROPORE|Ruban|Adhesif|Pansement|Trousse
+FORCEPS|Accouchement|Pinces|Obstetrique|Bebe
+CATHETER|Tube|Veine|Sonde|Hopital
+OTOSCOPE|Oreille|Medecin|Lumiere|Regarder
+TROMBLON|Arme|Brigand|Bouche evasee|Ancienne
+CIMETERRE|Sabre|Courbe|Arabe|Lame
+POIGNARD|Couteau|Arme|Court|Dague
+STYLET|Poignard|Fin|Pointe|Arme
+FRONDE|Pierre|David|Goliath|Lancer
+TIRE ROCHES|Elastique|Fourche|Cailloux|Enfant
+MASSE D ARMES|Arme|Coup|Gourdin|Lourde
+FLEAU D ARMES|Arme|Chaine|Boule a pointes|Medieval
+TOMAHAWK|Hache|Amerindien|Lancer|Guerre
+HAUBERT|Armure|Anneaux|Chevalier|Fer
+POMPADOUR|Coiffure|Elvis|Frange haute|Rockabilly
+DREADLOCKS|Coiffure|Bob Marley|Rasta|Meches
+IROQUOISE|Coiffure|Punk|Coq|Crete
+CRINIERE|Cheveux|Longs|Lion|Laches
+BARBICHE|Barbe|Menton|Chevre|Petite
+TONSURE|Moine|Sommet|Raser|Cercle
+POSTICHE|Faux cheveux|Ajout|Extension|Artificiel
+FRISETTE|Cheveux|Anneau|Ondule|Anglaise
+TEINTURE|Cheveux|Couleur|Teindre|Salon
+MECHES|Cheveux|Reflets|Blondes|Salon
+PERMANENTE|Cheveux|Boucles|Salon|Chimique
+MOUT|Raisin|Jus|Sans alcool|Vendange
+MARC|Eau de vie|Galice|Queimada|Herbes
+PACHARAN|Liqueur|Navarre|Prunelles|Anis
+MEZCAL|Alcool|Mexique|Agave|Ver
+KOMBUCHA|The|Fermente|Bulles|Champignon
+GRANITE|Glace|Citron|Ete|Rafraichissant
+DECOCTION|Infusion|Herbes|Camomille|Chaude
+CAFE NOISETTE|Cafe|Lait|Tasse|Expresso
+MOKA|Cafe|Chocolat|Cafetiere|Italienne
+CAFE ARROSE|Cafe|Cognac|Liqueur|Bar
+KALIMOTXO|Vin|Cola|Fete|Boisson
+PANACHE|Biere|Limonade|Citron|Boisson
+DERMATOLOGUE|Medecin|Peau|Grains de beaute|Acne
+OCULISTE|Medecin|Yeux|Vue|Lunettes
+OTO RHINO|Medecin|Oreille|Gorge|Nez
+NEUROLOGUE|Medecin|Cerveau|Nerfs|Migraine
+GYNECOLOGUE|Medecin|Femme|Grossesse|Examen
+UROLOGUE|Medecin|Rein|Vessie|Prostate
+ORTHOPEDISTE|Medecin|Os|Fractures|Blessures
+ANESTHESISTE|Medecin|Endormir|Bloc|Anesthesie
+RADIOLOGUE|Medecin|Radios|Scanner|Images
+ONCOLOGUE|Medecin|Cancer|Chimiotherapie|Tumeurs
+ENDOCRINO|Medecin|Hormones|Thyroide|Diabete
+PNEUMOLOGUE|Medecin|Poumons|Asthme|Respiration
+PODOLOGUE|Pieds|Ongles|Durillons|Semelles
+LOGOPEDE|Parole|Voix|Begaiement|Therapie
+LUNETTIER|Lunettes|Ordonnance|Verres|Opticien
+ORTHODONTIE|Dents|Bagues|Appareil|Sourire
+ACCOUCHEUSE|Accouchement|Naissance|Enceinte|Bebe
+BRANCARDIER|Hopital|Brancards|Patients|Transporter
+SECOURISTE|Ambulance|Sante|Technicien|Premiers secours
+PARE FEU|Reseau|Securite|Informatique|Foret
+# 5301
+ROUTEUR|Reseau|Wifi|Paquets|Box
+POURRIEL|Spam|Boite|Indesirable|Publicite
+MEMOIRE USB|Cle|Fichiers|Port|Porte cles
+MARINADE|Macerer|Repos|Viande|Liquide
+SOFRITO|Oignon|Tomate|Base|Poele
+PANURE|Oeuf|Farine|Frire|Pate
+SAUMURE|Sel|Eau|Conserver|Olives
+FLAMBE|Feu|Cognac|Flamme|Dessert
+GLACAGE|Sucre|Brillant|Donut|Nappage
+CARAMELISE|Sucre|Dore|Oignon|Grille
+GRATINE|Four|Fromage|Dore|Croute
+FUME|Fumee|Saumon|Bois|Gout
+ADOBO|Paprika|Vinaigre|Viande|Conserver
+HACHIS|Viande|Hachee|Farce|Morceaux
+ROMESCO|Sauce|Tarragone|Amandes|Calcots
+MOJO|Sauce|Canaries|Piquante|Pommes de terre
+CHIMICHURRI|Sauce|Argentine|Persil|Asado
+TZATZIKI|Sauce|Yaourt|Concombre|Grece
+SAUCE BRAVA|Patates|Piquante|Tapa|Bar
+SUPION|Seiche|Frite|Cadix|Encre
+COQUE|Mollusque|Conserve|Coquille|Ria
+ETRILLE|Crabe|Galice|Fruits de mer|Pattes
+SCAMPI|Fruits de mer|Pinces|Rose|Langoustine
+BOUQUET|Crevette|Petite|Fruits de mer|Huelva
+OURSIN|Piquants|Rocher|Coraux|Corail
+HOLOTHURIE|Concombre|Fond marin|Allonge|Asie
+TARENTE|Lezard|Mur|Collant|Nuit
+VARAN|Lezard|Grand|Komodo|Langue
+ALLIGATOR|Reptile|Floride|Museau|Marais
+GAVIAL|Crocodile|Inde|Museau fin|Gange
+AJOLOTE|Amphibien|Mexique|Branchies|Sourit
+LACTAIRE|Champignon|Orange|Pin|Automne
+GIROLLE|Champignon|Jaune|Trompette|Foret
+SHIITAKE|Champignon|Japon|Brun|Wok
+TUE MOUCHES|Champignon|Rouge|Points blancs|Veneneux
+AMANITE|Champignon|Veneneuse|Phalloide|Anneau
+MORILLE|Champignon|Alveoles|Printemps|Ride
+PORTOBELLO|Champignon|Grand|Grill|Brun
+SECATEUR|Branches|Couper|Jardin|Haie
+ARROSEUR|Arrosage|Pelouse|Tourne|Eau
+SEMIS|Pousses|Plateau|Planter|Germer
+ROCAILLE|Style|Charge|Louis XV|Ornements
+FUTURISME|Avant garde|Italie|Vitesse|Machines
+FAUVISME|Matisse|Couleurs|Fauves|Avant garde
+POINTILLISME|Seurat|Points|Peinture|Couleur
+MUDEJAR|Style|Brique|Teruel|Art
+PLATERESQUE|Style|Salamanque|Facade|Orfevre
+MODERNISME|Gaudi|Courbes|Style|Barcelone
+ART DECO|Style|Annees vingt|Geometrie|Chrysler
+NEOCLASSIQUE|Style|Colonnes|Prado|Grec
+ETHNOLOGIE|Science|Humains|Cultures|Tribus
+ARCHEOLOGIE|Science|Ruines|Fouiller|Vestiges
+BOTANIQUE|Science|Plantes|Jardin|Linne
+ZOOLOGIE|Science|Animaux|Especes|Faune
+GEOLOGIE|Science|Roches|Terre|Couches
+SISMOLOGIE|Science|Seismes|Richter|Ondes
+VOLCANOLOGIE|Science|Volcans|Lave|Magma
+METEOROLOGIE|Science|Temps|Pluie|Prevision
+OCEANOLOGIE|Science|Mers|Courants|Cousteau
+ORNITHOLOGIE|Science|Oiseaux|Plumes|Jumelles
+ENTOMOLOGIE|Science|Insectes|Bestioles|Epingles
+GENETIQUE|Science|ADN|Mendel|Heredite
+ECOLOGIE|Science|Environnement|Vert|Ecosysteme
+CARTOGRAPHIE|Cartes|Dessiner|Echelle|Science
+CRYPTOLOGIE|Codes|Chiffrer|Enigma|Secret
+HERALDIQUE|Ecus|Blasons|Lignees|Armoiries
+NUMISMATIQUE|Monnaies|Collectionner|Billets|Anciennes
+GENEALOGIE|Arbre|Famille|Ancetres|Lignee
+ETYMOLOGIE|Mots|Origine|Racine|Latin
+PHONETIQUE|Sons|Parole|Langue|Prononcer
+SYNTAXIQUE|Grammaire|Phrases|Ordre|Analyse
+SEMANTIQUE|Sens|Mots|Linguistique|Signification
+ESTHETIQUE|Beaute|Philosophie|Art|Apparence
+METAPHYSIQUE|Philosophie|Etre|Aristote|Au dela
+NOM COMMUN|Substantif|Grammaire|Chose|Nom
+QUALIFICATIF|Grammaire|Qualite|Adjectif|Joli
+ADVERBIAL|Grammaire|Maniere|Ment|Rapidement
+PRONOM|Grammaire|Il|Elle|Nous
+PREPOSITION|Grammaire|De|Vers|Lien
+CONJONCTION|Grammaire|Et|Mais|Lien
+INTERJECTION|Grammaire|Aie|Oh|Exclamation
+PREDICAT|Sujet|Verbe|Phrase|Analyse
+TILDE|Accent|Vague|N|Ecrit
+TREMA|Points|U|Pingouin|Deux
+POINT VIRGULE|Signe|Pause|Virgule|Ponctuation
+CROCHET DROIT|Signe|Parenthese|Carre|Accolade
+APOSTROPHE|Signe|Anglais|Guillemet|Elision
+DIESE|Signe|Hashtag|Clavier|Musique
+DIPHTONGUER|Voyelles|Deux|Syllabe|Union
+HIATUS|Voyelles|Separees|Syllabes|Rupture
+HOMONYME|Pareil|Son|Different|Mot
+DIMINUTIF|Ette|Petit|Suffixe|Tendresse
+AUGMENTATIF|Suffixe|Grand|Agrandir|Espagnol
+DERIVEE|Calcul|Pente|Fonction|Newton
+INTEGRALE|Calcul|Aire|Fonction|Leibniz
+RACINE CARREE|Symbole|Maths|Carre|Inverse
+FACTORIELLE|Exclamation|Produit|Cinq|Maths
+PREMIER|Nombre|Sept|Onze|Divisible
+DENOMINATEUR|Fraction|Bas|Parts|Diviser
+NUMERATEUR|Fraction|Haut|Parts|Compter
+# 5401
+RAPPORT|Division|Resultat|Diviser|Quotient
+DIVIDENDE|Division|Repartir|Actions|Nombre
+MULTIPLE|Table|Fois|Dix|Maths
+DIVISEUR|Division|Exact|Nombre|Partager
+MEDIANE|Statistique|Centre|Valeur|Moyenne
+OLIGARCHIE|Gouvernement|Peu|Elite|Pouvoir
+ETAT FEDERAL|Etats|Union|Federation|Ligue
+PARLEMENT|Deputes|Lois|Chambre|Westminster
+MINISTERE|Gouvernement|Ministre|Portefeuille|Departement
+CHANCELIER|Allemagne|Exterieur|Ministre|Merkel
+VICE ROI|Colonie|Roi|Nouvelle Espagne|Vice royaute
+CONSEILLER|Mairie|Conseil|Village|Municipal
+PLEBISCITE|Voter|Oui ou non|Consultation|Brexit
+SIEGE|Fauteuil|Depute|Congres|Elections
+PENDENTIF|Cou|Chaine|Bijou|Medaille
+BRASSARD|Bras|Bijou|Anneau|Bracelet
+CHEVALIERE|Bague|Doigt|Bijou|Pierre
+MACHINERIE|Theatre|Machines|Scene|Decor
+CLAP DE FIN|Cinema|Prise|Action|Tournage
+TRAVELLING|Cinema|Camera|Rails|Mouvement
+GROS PLAN|Cinema|Visage|Pres|Cadrage
+VUE DE DESSOUS|Cinema|Contre plongee|Camera|Angle
+DOUBLAGE|Voix|Film|Traduire|Acteur
+SOUS TITRES|Texte|Film|Bas|Version originale
+OUVREUSE|Cinema|Lampe|Fauteuil|Place
+PROSCENIUM|Theatre|Scene|Devant|Rideau
+ENTRACTE|Theatre|Pause|Repos|Intermede
+TROLLEYBUS|Bus|Cables|Electrique|Perche
+HYDROPTERE|Bateau|Rapide|Ailes|Ferry
+AUTOGIRE|Appareil|Rotor|La Cierva|Voler
+ULTRALEGER|Avion|Leger|Moteur|Voler
+QUAD|Moto|Quatre roues|Campagne|Tout terrain
+MONOCYCLE|Une roue|Cirque|Equilibre|Pedales
+TANDEM|Velo|Deux|Pedales|Couple
+VICTORIA|Voiture|Cheval|Seville|Promenade
+TUK TUK|Moto taxi|Thailande|Taxi|Trois roues
+CORTIJO|Ferme|Andalousie|Campagne|Maison
+HORREO|Grenier|Galice|Piliers|Mais
+PALAFITTE|Maison|Pilotis|Eau|Lac
+HUTTE|Cabane|Paille|Boue|Humble
+BUNGALOW|Maison|Plain pied|Camping|Plage
+PAVILLON|Maison|Jardin|Piscine|Banlieue
+MITOYENNE|Maison|Mur|Rangee|Lotissement
+PENTHOUSE|Appartement|Dernier|Terrasse|Haut
+DUPLEX|Appartement|Deux niveaux|Escalier|Logement
+LOFT|Entrepot|Ouvert|Industriel|Logement
+PETIT PALAIS|Demeure|Hotel particulier|Seigneurial|Maison
+CANYONING|Sport|Canyon|Eau|Sauts
+DESCENDEUR|Corde|Descendre|Paroi|Baudrier
+TREKKING|Marcher|Montagne|Itineraire|Sac a dos
+DERIVEUR|Sport|Bateau|Optimist|Vent
+APNEE|Respiration|Plonger|Retenir|Sommeil
+HIPPISME|Chevaux|Sauts|Cavalier|Sport
+GUEPIER|Oiseau|Colore|Mange abeilles|Bec
+MESANGE|Oiseau|Petite|Bleue|Mangeoire
+FRINGILLIDE|Oiseau|Darwin|Chant|Pinson
+LAVANDIERE|Oiseau|Queue|Hoche|Blanche
+ROUGEQUEUE|Oiseau|Queue rouge|Toits|Petit
+FAUVETTE|Oiseau|Petite|Chant|Broussailles
+COCHEVIS|Oiseau|Huppe|Champ|Alouette
+BIHOREAU|Oiseau|Heron|Nocturne|Panache
+GARDE BOEUFS|Oiseau|Heron|Vaches|Blanc
+FALCINELLE|Oiseau|Ibis|Bec courbe|Sombre
+HIMANTOPE|Oiseau|Longues pattes|Rouges|Mare
+PLUVIER|Oiseau|Plage|Limicole|Petit
+GAMBETTE|Oiseau|Pattes rouges|Limicole|Marais
+BECASSEAU|Oiseau|Rivage|Court|Vol groupe
+COURLIS|Oiseau|Bec courbe|Long|Cote
+BECASSINE|Oiseau|Bec long|Zigzag|Marais
+BECASSE|Oiseau|Foret|Bec long|Chasse
+HUITRIER|Oiseau|Bec orange|Noir et blanc|Moules
+STERNE|Oiseau|Hirondelle de mer|Peche|Pique
+LABBE|Oiseau|Pirate|Vole|Mouettes
+TORDA|Oiseau|Nord|Bec epais|Petit pingouin
+GUILLEMOT|Oiseau|Falaise|Plongeur|Noir et blanc
+FOUINE|Martre|Poulailler|Nuit|Mustelide
+PECARI|Sanglier|Amerique|Harde|Groin
+JAGUARONDI|Felin|Amerique|Petit|Gris
+SAIGA|Antilope|Nez|Steppe|Grand
+MOUFLON|Belier|Cornes|Montagne|Sauvage
+ISARD|Chevre|Pyrenees|Sauter|Pics
+BOUQUETIN|Gredos|Cornes|Rochers|Male
+CARIBOU|Renne|Canada|Migration|Bois
+WAPITI|Cerf|Amerique|Grand|Brame
+CLAVICORDE|Clavier|Ancien|Cordes|Bach
+EPINETTE|Clavier|Clavecin|Petite|Baroque
+CELESTA|Clavier|Clochettes|Fee|Casse Noisette
+ZAMBOMBA|Noel|Chant|Roseau|Frotter
+CRESSELLE|Bruit|Tourner|Semaine sainte|Bois
+DULZAINA|Vent|Castille|Fetes|Tambourin
+GUIRO|Percussion|Racler|Calebasse|Salsa
+GLOCKENSPIEL|Lames|Metal|Mailloches|Cloches
+EUPHONIUM|Vent|Cuivre|Fanfare|Tuba
+HELICON|Tuba|Marche|Enveloppe|Fanfare
+CONTREBASSON|Vent|Grave|Bois|Orchestre
+OTTAVINO|Flute|Petite|Aigue|Octave
+CHIGNOLE|Perceuse|Manuelle|Manivelle|Menuisier
+BEDANE|Ciseau|Bois|Marteau|Menuisier
+GOUGE|Ciseau|Courbe|Sculpter|Bois
+ALENE|Poincon|Cuir|Cordonnier|Percer

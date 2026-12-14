@@ -1,0 +1,505 @@
+# 4501
+ANTIQUARIO|Antichita|Negozio|Vecchio|Collezionista
+ARMAIOLO|Armi|Fucili|Bottega|Doppietta
+MULATTIERE|Muli|Sentiero|Carico|Soma
+BARCAIOLO|Barca|Fiume|Remare|Traghettare
+SPEZIALE|Farmacia|Antico|Rimedi|Vasi
+CALDERAIO|Caldaie|Rame|Metallo|Martello
+SCALPELLINO|Pietra|Cava|Scolpire|Scalpello
+CARBONAIO|Carbone|Nero|Legna|Sacco
+CARRETTIERE|Carretto|Buoi|Ruote|Strada
+CESTAIO|Ceste|Vimini|Intrecciare|Canestro
+ROTTAMAIO|Rottami|Metallo|Sfasciacarrozze|Riciclare
+CONCIATORE|Pelli|Cuoio|Conceria|Trattare
+TOSATORE|Pecore|Lana|Forbici|Tosare
+FARISTA|Faro|Costa|Luce|Vegliare
+FORGIATORE|Forgia|Ferro|Incudine|Fuoco
+FERRACAVALLI|Ferri|Cavallo|Zoccoli|Chiodi
+LATTONIERE|Latta|Lattine|Saldare|Metallo
+TIPOGRAFO|Stampa|Libri|Inchiostro|Gutenberg
+MUGNAIO|Mulino|Farina|Grano|Macine
+PELLICCIAIO|Pellicce|Cappotti|Visone|Negozio
+BANDITORE|Piazza|Annuncio|Voce|Bando
+SAGRESTANO|Chiesa|Sagrestia|Campane|Prete
+CAPPELLAIO|Cappelli|Matto|Alice|Negozio
+SELLAIO|Cuoio|Selle|Finimenti|Cinghie
+BOTTAIO|Botti|Barili|Legno|Vino
+VETRAIO|Vetro|Soffiare|Fornace|Murano
+ARROTINO|Coltelli|Affilare|Fischietto|Ruota
+TINTORE|Tinte|Tingere|Tessuti|Colori
+VENDEMMIANTE|Uva|Vendemmia|Vigna|Raccogliere
+MACCHINISTA|Teatro|Scenografie|Palco|Sipario
+STENOGRAFO|Stenografia|Scrivere|Veloce|Verbali
+USCIERE|Tribunale|Ufficiale|Ordine|Giustizia
+ISTITUTRICE|Bambini|Educare|Casa ricca|Mary Poppins
+BALIA|Allattare|Neonato|Crescere|Curare
+COCCHIERE|Carrozza|Cavalli|Redini|Guidare
+CORSARO|Lettera di corsa|Nave|Re|Saccheggio
+FILIBUSTIERE|Pirata|Caraibi|Saccheggio|Avventuriero
+BUCANIERE|Pirata|Caraibi|Tortuga|Carne affumicata
+SPADACCINO|Spada|Duello|Abile|Scherma
+LANCIERE|Lancia|Cavalleria|Cavaliere|Soldato
+ARCHIBUGIERE|Archibugio|Polvere da sparo|Soldato|Tercios
+ALABARDIERE|Alabarda|Guardia|Palazzo|Soldato
+LEGIONARIO|Roma|Legione|Soldato|Elmo
+CROCIATO|Crociate|Gerusalemme|Cavaliere|Croce
+TEMPLARE|Ordine|Cavaliere|Tempio|Croce rossa
+BALUARDO|Difesa|Mura|Bastione|Fortezza
+BARBACANE|Mura|Difesa|Porta|Castello
+GEBBIA|Acqua|Deposito|Pioggia|Sicilia
+FERITOIA|Frecce|Fessura|Muro|Sparare
+CAMMINAMENTO|Mura|Percorso|Merli|Ronda
+CITTADELLA|Fortezza|Citta|Difesa|Recinto
+FORTINO|Forte|Piccolo|Confine|Soldati
+PALIZZATA|Pali|Legno|Recinto|Difesa
+BUNKER|Rifugio|Cemento|Guerra|Sotterraneo
+POLVERIERA|Polvere da sparo|Esplosivi|Deposito|Pericolo
+ARMERIA|Armi|Deposito|Guerra|Munizioni
+CRIPTA|Chiesa|Sotterranea|Tombe|Buia
+BATTISTERO|Battesimo|Fonte|Chiesa|Acqua
+SAGRESTIA|Chiesa|Paramenti|Sagrestano|Prete
+ABSIDE|Chiesa|Semicircolare|Altare|Testata
+ROSONE|Vetrata|Circolare|Cattedrale|Facciata
+SAN PIETRO|Chiesa|Vaticano|Cupola|Grande
+TORRE MOSCHEA|Islam|Minareto|Muezzin|Richiamo
+ZIGGURAT|Mesopotamia|Piramide|A gradoni|Babilonia
+PANTHEON|Tombe|Famiglia|Roma|Dei
+NECROPOLI|Cimitero|Antica|Tombe|Morti
+CATACOMBA|Roma|Gallerie|Cristiani|Tombe
+PERGOLATO|Giardino|Rampicante|Ombra|Colonne
+BELVEDERE|Vista|Balcone|Panorama|Alto
+BALAUSTRA|Balcone|Colonnine|Parapetto|Pietra
+CORNICIONE|Facciata|Sporgenza|Tetto|Modanatura
+FRONTONE|Triangolo|Facciata|Tempio|Greco
+CAPITELLO|Colonna|Corinzio|Ionico|Sommita
+PARASTA|Colonna|Parete|Addossata|Rettangolare
+CARIATIDE|Colonna|Donna|Statua|Eretteo
+FREGIO|Fascia|Decorazione|Partenone|Rilievo
+VETRO DIPINTO|Vetro|Colori|Chiesa|Finestra
+VOLTA A BOTTE|Soffitto|Arco|Curva|Sistina
+GRONDA|Tetto|Sporgenza|Pioggia|Rondini
+ARCHITRAVE|Porta|Finestra|Trave|Sopra
+STIPITE|Porta|Laterale|Telaio|Montante
+SOGLIA|Porta|Ingresso|Passaggio|Varcare
+BATTISCOPA|Parete|In basso|Piastrelle|Pavimento
+CASSETTONATO|Soffitto|Legno|Mudejar|Lacunari
+MUSHARABIYA|Grata|Finestra|Vedere non visti|Legno
+SOTTOTETTO|Tetto|Finestra|Francese|Soffitta
+AMMEZZATO|Piano|Tra piani|Basso|Soppalco
+VESTIBOLO|Entrata|Casa|Corridoio|Attaccapanni
+LAVANDERIA|Panni|Lavare|Lavatoio|Stendere
+LANTERNINO|Tetto|Luce|Finestra|Vetro
+SCURO|Finestra|Sportello|Imposta|Legno
+ASTROLABIO|Astri|Navigazione|Antico|Misurare
+BOMA|Barca a vela|Albero|Vela|Colpo
+OBLO|Nave|Finestra|Rotondo|Cabina
+ARGANO|Nave|Ancora|Cima|Girare
+BITTA|Porto|Ormeggiare|Nave|Cima
+DARSENA|Porto|Acqua|Riparata|Barche
+SLOOP|Barca a vela|Un albero|Piccolo|Regata
+CORVETTA|Nave|Guerra|Marina|Leggera
+BRIGANTINO|Veliero|Due alberi|Veloce|Pirata
+# 4601
+GIUNCA|Barca|Cina|Vele|Bambu
+SAMPAN|Barca|Asia|Fiume|Tetto
+TRIMARANO|Tre scafi|Barca a vela|Veloce|Regata
+CAYUCO|Canoa|Africa|Migranti|Legno
+TRAINERA|Remo|Regata|Cantabrico|Banco
+PESCHERECCIO|Barca|Pesca|Reti|Porto
+BALENIERA|Balene|Arpione|Nave|Caccia
+BATISFERA|Abissi|Mare|Immersione|Pressione
+ALBANIA|Tirana|Balcani|Aquila|Adriatico
+AZERBAIGIAN|Baku|Caspio|Petrolio|Caucaso
+BAHREIN|Golfo|Isola|Manama|Formula 1
+BIELORUSSIA|Minsk|Europa|Foreste|Lukashenko
+BOSNIA|Sarajevo|Balcani|Mostar|Ponte
+BOTSWANA|Gaborone|Kalahari|Diamanti|Okavango
+BRUNEI|Sultano|Borneo|Petrolio|Piccolo
+BURUNDI|Gitega|Tanganica|Africa|Tamburi
+BHUTAN|Himalaya|Felicita|Regno|Thimphu
+CAPO VERDE|Isole|Atlantico|Morna|Praia
+CIAD|Ndjamena|Lago|Sahel|Africa
+COMORE|Isole|Oceano Indiano|Vaniglia|Moroni
+ERITREA|Asmara|Mar Rosso|Africa|Corno
+SLOVENIA|Lubiana|Bled|Alpi|Europa
+GABON|Libreville|Foresta|Equatore|Gorilla
+GAMBIA|Banjul|Fiume|Piccolo|Africa
+GUINEA|Conakry|Africa|Ovest|Bauxite
+GUYANA|Georgetown|Sudamerica|Inglese|Giungla
+KAZAKISTAN|Astana|Steppa|Baikonur|Asia
+KIRGHIZISTAN|Bishkek|Montagne|Yurte|Asia
+KOSOVO|Pristina|Balcani|Giovane|Europa
+LESOTHO|Maseru|Montagne|Enclave|Africa
+LIBERIA|Monrovia|Africa|Schiavi liberati|Ovest
+LUSSEMBURGO|Granducato|Europa|Banche|Piccolo
+MACEDONIA|Skopje|Ocrida|Balcani|Alessandro
+MALAWI|Lilongwe|Lago|Africa|Cuore caldo
+ISOLE MALDIVE|Atolli|Oceano Indiano|Turchese|Male
+MAURITIUS|Isola|Dodo|Oceano Indiano|Port Louis
+MAURITANIA|Nouakchott|Sahara|Atlantico|Sabbia
+MOLDAVIA|Chisinau|Vino|Romania|Europa
+MONTENEGRO|Podgorica|Cattaro|Adriatico|Balcani
+NAURU|Isola|Pacifico|Fosfato|Minuscolo
+NIGER|Niamey|Sahel|Deserto|Africa
+PALAU|Pacifico|Isole|Meduse|Immersioni
+PAPUA|Nuova Guinea|Isola|Tribu|Oceania
+SAMOA|Apia|Pacifico|Tatuaggi|Isole
+SAN MARINO|Titano|Microstato|Italia|Repubblica
+MAHE|Isole|Oceano Indiano|Spiagge|Victoria
+SIERRA LEONE|Freetown|Diamanti|Africa|Ovest
+SRI LANKA|Colombo|Te|Isola|Ceylon
+SURINAME|Paramaribo|Olandese|Sudamerica|Giungla
+TAGIKISTAN|Dushanbe|Pamir|Montagne|Asia
+TIMOR|Dili|Isola|Asia|Est
+TOGO|Lome|Africa|Ovest|Stretto
+TONGA|Regno|Pacifico|Isole|Nukualofa
+TURKMENISTAN|Ashgabat|Deserto|Gas|Porta dell Inferno
+TUVALU|Pacifico|Atollo|Minuscolo|Funafuti
+UZBEKISTAN|Tashkent|Samarcanda|Via della seta|Asia
+VANUATU|Isole|Pacifico|Vulcani|Port Vila
+GIBUTI|Corno|Africa|Mar Rosso|Porto
+TIRANA|Albania|Capitale|Colori|Balcani
+EREVAN|Armenia|Capitale|Ararat|Brandy
+BAKU|Azerbaigian|Capitale|Caspio|Fiamme
+MINSK|Bielorussia|Capitale|Viali|Europa
+SARAJEVO|Bosnia|Capitale|Assedio|Olimpiadi 84
+SOFIA|Bulgaria|Capitale|Vitosha|Cattedrale
+NICOSIA|Cipro|Capitale|Divisa|Mediterraneo
+TALLINN|Estonia|Capitale|Medievale|Baltico
+ADDIS ABEBA|Etiopia|Capitale|Unione Africana|Caffe
+TBILISI|Georgia|Capitale|Caucaso|Terme
+ACCRA|Ghana|Capitale|Africa|Costa
+KINGSTON|Giamaica|Capitale|Reggae|Bob Marley
+BEIRUT|Libano|Capitale|Mediterraneo|Cedri
+TRIPOLI|Libia|Capitale|Mediterraneo|Africa
+VILNIUS|Lituania|Capitale|Barocco|Baltico
+RIGA|Lettonia|Capitale|Liberty|Baltico
+SKOPJE|Macedonia|Capitale|Statue|Vardar
+TANANARIVE|Madagascar|Capitale|Colline|Tana
+LA VALLETTA|Malta|Capitale|Cavalieri|Porto
+CHISINAU|Moldavia|Capitale|Vino|Parchi
+ULAANBAATAR|Mongolia|Capitale|Freddo|Gengis Khan
+PODGORICA|Montenegro|Capitale|Moraca|Balcani
+MANAGUA|Nicaragua|Capitale|Lago|Vulcano
+ASUNCION|Paraguay|Capitale|Fiume|Guarani
+DOHA|Qatar|Capitale|Grattacieli|Mondiali 2022
+KIGALI|Ruanda|Capitale|Pulita|Colline
+GOREE|Senegal|Isola|Dakar|Atlantico
+BELGRADO|Serbia|Capitale|Danubio|Sava
+DAMASCO|Siria|Capitale|Antica|Suq
+MOGADISCIO|Somalia|Capitale|Oceano Indiano|Corno
+COLOMBO|Sri Lanka|Citta|Porto|Te
+KHARTUM|Sudan|Capitale|Nilo Azzurro|Nilo Bianco
+PARAMARIBO|Suriname|Capitale|Olandese|Legno
+DUSHANBE|Tagikistan|Capitale|Montagne|Asia
+DODOMA|Tanzania|Capitale|Africa|Entroterra
+LOME|Togo|Capitale|Africa|Costa
+ASHGABAT|Turkmenistan|Capitale|Marmo bianco|Deserto
+KAMPALA|Uganda|Capitale|Vittoria|Colline
+TASHKENT|Uzbekistan|Capitale|Metro|Asia
+SANAA|Yemen|Capitale|Torri di fango|Antica
+HARARE|Zimbabwe|Capitale|Africa|Jacaranda
+BRATISLAVA|Slovacchia|Capitale|Danubio|Castello
+# 4701
+LUBIANA|Slovenia|Capitale|Drago|Ponti
+ZAGABRIA|Croazia|Capitale|Cattedrale|Europa
+BUCAREST|Romania|Capitale|Parlamento|Europa
+BERNA|Svizzera|Capitale|Orsi|Orologio
+ANKARA|Turchia|Capitale|Ataturk|Anatolia
+TEHERAN|Iran|Capitale|Elburz|Bazar
+BAGHDAD|Iraq|Capitale|Tigri|Mille e una notte
+AMMAN|Giordania|Capitale|Colline|Cittadella
+RIAD|Arabia Saudita|Capitale|Deserto|Grattacieli
+KABUL|Afghanistan|Capitale|Montagne|Hindu Kush
+ISLAMABAD|Pakistan|Capitale|Moschea|Pianificata
+DACCA|Bangladesh|Capitale|Risciò|Delta
+VIENTIANE|Laos|Capitale|Mekong|Stupa
+PHNOM PENH|Cambogia|Capitale|Mekong|Palazzo reale
+CANBERRA|Australia|Capitale|Pianificata|Lago
+WELLINGTON|Nuova Zelanda|Capitale|Vento|Porto
+OTTAWA|Canada|Capitale|Parlamento|Fiume
+LA PAZ|Bolivia|Governo|Altitudine|Funivia
+SUCRE|Bolivia|Capitale|Bianca|Costituzionale
+TEGUCIGALPA|Honduras|Capitale|Montagne|America centrale
+ONTANO|Albero|Riva|Umidita|Legno
+CASTAGNO|Albero|Ricci|Autunno|Castagne
+BANANIERA|Albero|Banane|Canarie|Casco
+TILIA|Albero|Tisana|Fiori|Calmante
+MANDORLO|Albero|Fiore bianco|Febbraio|Mandorle
+NOCCIOLO|Albero|Frutta secca|Nocciole|Arbusto
+MOGANO|Legno|Rossiccio|Mobili|Tropicale
+EBANO|Legno|Nero|Duro|Tasti
+MAGNOLIO|Albero|Fiore bianco|Grande|Profumo
+NOCE COMUNE|Albero|Gherigli|Legno|Mobili
+SABINA|Albero|Conifera|Bacche|Monte
+GINEPRAIO|Arbusto|Gin|Bacche|Pungente
+ALBATRO|Albero|Frutto rosso|Madrid|Orso
+PENSIERO|Fiore|Viola|Giardino|Petali
+VIOLACCIOCCA|Fiore|Profumo|Giardino|Grappolo
+AMARILLIDE|Fiore|Bulbo|Rosso|Tromba
+STELLA ALPINA|Fiore|Alpi|Bianco|Montagna
+PAEONIA|Fiore|Grande|Rosa|Primavera
+AQUILOTTO|Rapace|Pulcino|Aquila|Piccolo
+SULA|Uccello marino|Tuffo|Isola|Bianca
+AVERLA|Uccello|Spine|Rapace|Piccolo
+OTARDA|Uccello|Pesante|Steppa|Grande
+AVOCETTA|Uccello|Becco ricurvo|Laguna|Bianca e nera
+SCRICCIOLO|Uccello|Minuscolo|Coda alzata|Marrone
+FOLAGA|Uccello|Laguna|Nera|Fronte bianca
+NIBBIO|Rapace|Coda forcuta|Reale|Vola
+VERDONE|Uccello|Verde|Canto|Semi
+TORDO|Uccello|Canto|Macchie|Uva
+STROLAGA|Uccello|Tuffatore|Lago|Artico
+ALICE|Pesce|Piccolo|Aceto|Argento
+MACCARELLO|Pesce|Azzurro|Strisce|Scatola
+GRONGO|Pesce|Allungato|Scoglio|Zuppa
+CERNIA|Pesce|Grande|Scoglio|Labbra
+PESCE ROMBO|Piatto|Losanga|Caro|Mare
+LAMPREDA|Pesce|Ventosa|Anguilla|Fiume
+LUCCIO|Pesce|Fiume|Denti|Predatore
+SUGARELLO|Pesce|Azzurro|Sauro|Economico
+PESCE CLOWN|Anemone|Arancione|Nemo|Barriera
+PESCE SEGA|Rostro|Denti|Razza|Tropicale
+ARACNIDE|Pungiglione|Veleno|Deserto|Chele
+ONISCO|Porcellino|Arrotolarsi|Umidita|Carminio
+SCOLOPENDRA|Millepiedi|Grande|Velenosa|Zampe
+LAZULITE|Pietra|Blu|Egitto|Oltremare
+SARDONICE|Pietra|Bande|Nera|Agata
+ZIRCONE|Gemma|Brillante|Minerale|Antico
+MARCASITE|Oro degli sciocchi|Cubi|Dorata|Ferro
+GALENA|Piombo|Minerale|Grigio|Cubi
+FELDSPATO|Minerale|Granito|Comune|Ceramica
+MICA|Minerale|Lamine|Brillante|Granito
+ARENARIA|Roccia|Sabbia|Petra|Sedimentaria
+BANDURRIA|Corde|Goliardi|Plettro|Spagnola
+DIDGERIDOO|Australia|Tubo|Aborigeno|Soffiare
+LIUTO RUSSO|Russia|Triangolare|Corde|Folclore
+CHURRASCO|Carne|Brace|Argentina|Griglia
+FEIJOADA|Brasile|Fagioli neri|Maiale|Riso
+SALMOREJO|Cordova|Pomodoro|Pane|Freddo
+TRIPPA|Madrid|Interiora|Ceci|Piccante
+ESCALIVADA|Catalogna|Arrosto|Peperone|Melanzana
+BRIGADEIRO|Brasile|Cioccolato|Pallina|Festa
+CREMA COTTA|Italia|Panna|Dolce|Gelatina
+STRUDEL|Austria|Mela|Pasta sfoglia|Arrotolato
+BAKLAVA|Turchia|Miele|Pistacchio|Sfoglia
+GIUNCATA|Latte|Caglio|Miele|Dolce
+RATATOUILLE|Francia|Verdure|Film|Topo
+BAGUETTE|Pane|Francia|Lunga|Croccante
+BRETZEL|Nodo|Sale|Germania|Pane
+BAGEL|Pane|Buco|New York|Ciambella
+CREMA DI CECI|Hummus|Tahina|Spalmare|Libano
+DIM SUM|Cina|Vapore|Bocconi|Cestino
+WONTON|Cina|Raviolo|Zuppa|Ripieno
+TANDOORI|India|Forno|Pollo|Spezie
+BIBIMBAP|Corea|Riso|Uovo|Ciotola
+PAD THAI|Thailandia|Noodles|Arachidi|Saltato
+CHAPATI|India|Pane piatto|Grano|Padella
+NAAN|India|Pane|Forno|Aglio
+MISO|Giappone|Soia|Zuppa|Fermentato
+SCHIUMAROLA|Cucina|Buchi|Friggere|Scolare
+PELAPATATE|Sbucciare|Cucina|Lama|Patata
+SETACCIO|Farina|Colare|Maglia|Setacciare
+SPREMIAGRUMI|Arancia|Succo|Limone|Spremere
+# 4801
+PITTURA A UOVO|Tempera|Opaca|Medievale|Colori
+GUAZZO|Pittura|Acqua|Opaca|Manifesto
+ABBOZZO|Disegno|Bozza|Prima idea|Tratto
+ACQUAFORTE|Incisione|Acido|Goya|Lastra
+XILOGRAFIA|Incisione|Legno|Matrice|Giappone
+FAENZA|Ceramica|Smaltata|Italia|Terracotta
+INTARSIO|Legno|Incastro|Mobili|Tarsia
+INTAGLIO|Scultura|Legno|Immagine|Sgorbia
+FILIGRANA|Fili|Oro|Argento|Gioiello fine
+VOLANTINO|Carta|Foglio|Propaganda|Piccolo
+DECIMA|Strofa|Dieci versi|Espinela|Poesia
+ROMANCERO|Romanze|Raccolta|Poesia|Tradizionale
+SAGA|Famiglia|Nordica|Serie|Storia
+CRONACA|Racconto|Fatti|Giornalismo|Tempo
+RACCONTINO|Breve|Storia|Monterroso|Dinosauro
+AFORISMA|Frase|Breve|Sentenza|Massima
+ADAGIO|Detto|Saggezza|Popolare|Salomone
+EPIGRAMMA|Poesia|Breve|Arguto|Satirico
+ELEGIA|Poesia|Lamento|Morte|Triste
+ODE|Poesia|Lode|Neruda|Lirica
+COPLA|Canzone|Popolare|Strofa|Andalusa
+SEGUIDILLA|Strofa|Ballo|Flamenco|Popolare
+PREFAZIONE|Libro|Introduzione|Prima|Autore
+LESSICO|Termini|Elenco|Definizioni|Fine
+DEDICA|Libro|Per te|Prima pagina|Offrire
+REFUSO|Errore|Stampa|Tipografia|Correzione
+NOTA A PIE|Pagina|In basso|Numero|Chiarimento
+SIMILITUDINE|Paragone|Come|Figura|Retorica
+ALLEGORIA|Simbolo|Metafora|Figura|Rappresentare
+SATIRA|Scherno|Critica|Umorismo|Ridicolizzare
+PARODIA|Imitazione|Scherno|Umorismo|Copia
+ANTITESI|Contraddizione|Contrasto|Figura|Opposti
+ONOMATOPEA|Suono|Bau|Tic tac|Imitare
+ASSONANZA|Ripetizione|Suoni|Figura|Poesia
+ANAFORA|Ripetizione|Inizio|Verso|Figura
+ACRONIMO|Sigla|Parola|UFO|Abbreviazione
+PSEUDONIMO|Nome falso|Autore|Firma|Alias
+FEZ|Berretto|Rosso|Marocco|Nappa
+CANOTTIERA|Cappello|Paglia|Piatto|Estate
+FRIGIO|Berretto|Liberta|Rivoluzione|Puffi
+SOGGOLO|Suora|Testa|Stoffa|Bianco
+CRESTINA|Infermiera|Testa|Cameriera|Berretto
+MITRA|Vescovo|Papa|Appuntita|Copricapo
+CAPIROTE|Penitente|Settimana Santa|Cono|Cappuccio
+MANTIGLIA|Pizzo|Pettine|Spagnola|Velo
+STOLA|Pelliccia|Spalle|Prete|Fascia
+FOULARD|Fazzoletto|Seta|Collo|Elegante
+FARFALLINO|Fiocco|Collo|Piccolo|Smoking
+FUSCIACCA|Vita|Militare|Fascia|Seta
+GIARRETTIERA|Calze|Lingerie|Reggicalze|Coscia
+CRINOLINA|Gonna|Cerchio|Larga|Ottocento
+STRASCICO|Gonna|Gonfiare|Dietro|Vittoriano
+CORPETTO|Petto|Aderente|Indumento|Lacci
+FARSETTO|Indumento|Aderente|Rinascimento|Uomo
+CALZE BRACHE|Calze|Gambe|Medievale|Aderenti
+BRAGHESSE|Calzoni|Larghi|Cinquecento|Rigonfi
+GORGIERA|Colletto|Pizzo|Pieghettato|Rinascimento
+CAPOTE|Torero|Cappa|Rosa|Passata
+CERATA|Pioggia|Cappuccio|Plastica|Marinaio
+IMBOTTITO|Giaccone|Piume|Inverno|Trapuntato
+ANORAK|Giacca|Cappuccio|Freddo|Sci
+PARKA|Cappotto|Cappuccio|Pelo|Inverno
+GIUBBOTTO|Giacca|Corta|Pelle|Motociclista
+GIACCHINO|Torero|Corto|Ricamato|Luci
+BLAZER|Giacca|Bottoni|Elegante|Collegio
+ABITO DA SERA|Gala|Papillon|Revers|Smoking
+TIGHT|Matrimonio|Code|Gala|Mattina
+JELLABA|Marocco|Tunica|Cappuccio|Lunga
+CAFFETANO|Tunica|Lunga|Oriente|Ampia
+SARONG|Stoffa|Vita|Asia|Gonna
+PAREO|Spiaggia|Stoffa|Annodare|Costume
+VESTAGLIA|Bagno|Asciugamano|Casa|Spugna
+CAMICIONE|Dormire|Donna|Lunga|Pigiama
+ESPADRILLAS|Corda|Tela|Sandalo|Estate
+BABBUCCIA|Pantofola|Marocco|Cuoio|Appuntita
+STIVALETTO|Stivale|Caviglia|Corto|Tacco
+BORZACCHINO|Stivale|Lacci|Antico|Mezza gamba
+PIANELLA|Calzatura|Sughero|Alta|Antica
+BACKGAMMON|Tavola|Pedine|Dadi|Triangoli
+MAHJONG|Cina|Tessere|Gioco|Quattro venti
+CRUCIPUZZLE|Cercare|Parole|Griglia|Passatempo
+TANGRAM|Pezzi|Sette|Cina|Figure
+INCASTRO|Pezzi|Puzzle|Immagine|Montare
+CUBO DI RUBIK|Colori|Ruotare|Facce|Rompicapo
+MUS|Carte|Puntata|Ordago|Coppie
+TUTE|Carte|Mazzo spagnolo|Cantare|Bar
+BRISCOLA|Carte|Seme|Mazzo|Gioco
+CINQUILLO|Carte|Cinque di denari|Gioco|Scala
+POKER A STUD|Carte|Bluff|Fiches|Scala reale
+VENTUNO|Blackjack|Carte|Casino|Croupier
+SCHEDINA|Scommessa|Calcio|Totocalcio|Pareggio
+MINIGOLF|Buche|Pallina|Ostacoli|Mazza
+BALILLA|Tavolo|Stecche|Omini|Bar
+FLIPPER|Macchina|Pallina|Alette|Punti
+SLOT MACHINE|Macchina|Monete|Casino|Tre ciliegie
+KICKBOXING|Calci|Guantoni|Combattimento|Ring
+CAPOEIRA|Brasile|Danza|Lotta|Berimbau
+KENDO|Giappone|Spada|Bambu|Armatura
+REGATA|Barche|Gara|Vela|Remo
+BODYBOARD|Tavola|Onde|Sdraiato|Spiaggia
+# 4901
+BOB|Slittino|Ghiaccio|Squadra|Pista
+SLALOM|Sci|Porte|Zigzag|Discesa
+PELOTA BASCA|Frontone|Cesta|Mano|Paesi Baschi
+PENTATHLON|Cinque prove|Scherma|Equitazione|Moderno
+EPTATHLON|Sette prove|Atletica|Femminile|Combinata
+ORIENTAMENTO|Mappa|Bussola|Bosco|Lanterne
+KICKFLIP|Tavola|Ruote|Trick|Rampa
+SEMIFINALE|Eliminazione|Penultima|Torneo|Quattro
+SERVIZIO|Tennis|Inizio|Battuta|Palla
+CONCLUSIONE|Gol|Testa|Finale|Tiro
+TUNNEL|Tra le gambe|Dribbling|Calcio|Umiliare
+DRIBBLING|Scartare|Schivare|Calcio|Abilita
+PANCHINA|Riserve|Allenatore|Bordo campo|Sedile
+PETTORALE|Numero|Maglia|Schiena|Atleta
+CURVA SUD|Tifosi|Radicali|Ultras|Fumogeni
+SPALTI|Stadio|Gradini|Pubblico|Posti
+BILANCIERE|Pesi|Sbarra|Dischi|Sollevare
+QUARK UP|Particella|Protone|Subatomica|Fisica
+FOTONE|Luce|Particella|Senza massa|Energia
+BOSONE|Higgs|Particella|Fisica|Forza
+IONE|Carica|Atomo|Elettrone|Ionico
+ENTROPIA|Disordine|Termodinamica|Energia|Caos
+TORSIONE|Momento|Rotazione|Forza|Motore
+GIROSCOPIO|Rotazione|Equilibrio|Disco|Telefono
+RIFRAZIONE|Luce|Acqua|Deviazione|Matita spezzata
+DIFFRAZIONE|Onda|Fenditura|Luce|Interferenza
+ULTRASUONI|Ecografia|Pipistrello|Frequenza|Suono
+INFRAROSSO|Calore|Telecomando|Invisibile|Luce
+RAGGI UV|Sole|Abbronzatura|Scottatura|Viola
+RAGGI X|Radiografia|Ossa|Rontgen|Medico
+FISSIONE|Atomo|Dividere|Nucleare|Uranio
+SEPARATORE|Girare|Centrifuga|Laboratorio|Veloce
+BURETTA|Tubo|Laboratorio|Graduata|Rubinetto
+BECCO BUNSEN|Fiamma|Gas|Laboratorio|Accendino
+TUBO DA SAGGIO|Vetro|Laboratorio|Chimica|Provetta
+PIASTRA PETRI|Batteri|Coltura|Laboratorio|Vetro
+DINAMOMETRO|Forza|Molla|Misurare|Newton
+IGROMETRO|Umidita|Misurare|Aria|Meteo
+PLUVIOMETRO|Pioggia|Misurare|Litri|Recipiente
+VOLTMETRO|Volt|Misurare|Tensione|Elettricita
+VITAMINA|Arancia|Salute|C|Nutriente
+MITOCONDRIO|Cellula|Energia|Organello|Respirazione
+RIBOSOMA|Cellula|Proteine|Organello|RNA
+MEMBRANA|Cellula|Strato|Sottile|Involucro
+CITOPLASMA|Cellula|Interno|Liquido|Organelli
+SPORA|Felce|Fungo|Riproduzione|Microscopica
+PISTILLO|Fiore|Femminile|Stigma|Ovario
+STAME|Fiore|Maschile|Polline|Antera
+SEPALO|Fiore|Calice|Verde|Foglia
+EPIDERMIDE|Pelle|Strato|Esterno|Cellule
+FOLLICOLO|Pelo|Radice|Pelle|Ovaio
+GHIANDOLA|Ormone|Secrezione|Organo|Sudore
+CERUME|Orecchio|Cera|Cotton fioc|Giallo
+RUTTO|Gas|Bocca|Neonato|Rumore
+FORMICOLIO|Addormentato|Gamba|Solletico|Spilli
+PRURITO|Grattarsi|Zanzara|Pelle|Voglia
+ESANTEMA|Puntini|Pelle|Rossore|Allergia
+ORTICARIA|Pomfi|Allergia|Prurito|Pelle
+ALLUCE VALGO|Piede|Dito grosso|Osso|Scarpa
+SLOGATURA|Caviglia|Storta|Infortunio|Dolore
+CONTUSIONE|Colpo|Livido|Infortunio|Gonfiore
+ROMPINOCI|Noci|Rompere|Ciaikovskij|Balletto
+AUTOCLAVE|Pressione|Vapore|Veloce|Valvola
+PAELLERA|Paella|Padella|Larga|Manici
+GRATINATORE|Forno|Gratinare|Formaggio|Dorare
+FRIGGITRICE|Olio|Patatine|Friggere|Cestello
+YOGURTIERA|Yogurt|Latte|Fermentare|Apparecchio
+PORTAUOVO|Uovo|Alla coque|Supporto|Coppetta
+PEPAIOLA|Pepe|Macinino|Tavola|Saliera
+SALVIETTA|Tovagliolo|Tavola|Carta|Pulirsi
+BURRIERA|Burro|Contenitore|Coperchio|Tavola
+PANIERA|Pane|Cesto|Tavola|Conservare
+ZUPPIERA|Zuppa|Mestolo|Coperchio|Portata
+SALSIERA|Salsa|Beccuccio|Manico|Tavola
+DECANTER|Vino|Cristallo|Ossigenare|Bottiglia
+TASTEVIN|Coppa|Degustazione|Vino|Assaggiare
+AFA|Caldo|Umido|Soffocante|Estate
+MAREGGIATA|Onde|Mare|Agitato|Vento
+MOTO ONDOSO|Onde|Mare|Movimento|Frangenti
+ALTA MAREA|Mare|Luna|Salita|Flusso
+BASSA MAREA|Mare|Sabbia|Discesa|Riflusso
+MAREMOTO|Onde|Giganti|Terremoto|Mare
+FUMAROLA|Vulcano|Gas|Vapore|Fessura
+PARAMO|Altopiano|Alto|Freddo|Ande
+FORRA|Passo|Stretto|Montagna|Gola
+ANSA|Fiume|Calma|Acqua ferma|Pace
+AFFLUENTE|Fiume|Tributario|Sfociare|Alveo
+STRUGGIMENTO|Mancanza|Nostalgia|Lontano|Ricordo
+ESTASI|Rapimento|Piacere|Trance|Santa Teresa
+PERPLESSITA|Dubbio|Confusione|Stupore|Sconcerto
+DIFFIDENZA|Sfiducia|Sospetto|Timore|Dubbio
+INQUIETUDINE|Ansia|Malessere|Turbamento|Prurito
+ANGOSCIA|Ansia|Affanno|Naufragio|Timore
+PUDORE|Vergogna|Riserbo|Intimita|Modestia
+ARDIMENTO|Audacia|Coraggio|Sfacciataggine|Osare
+TEMERARIETA|Imprudenza|Rischio|Coraggio|Follia
+PERFIDIA|Tradimento|Slealta|Malvagita|Inganno
+CUPIDIGIA|Avarizia|Denaro|Ambizione|Desiderio
+TENACIA|Costanza|Fermezza|Insistere|Perseverare
+RESILIENZA|Adattarsi|Superare|Forza|Riprendersi

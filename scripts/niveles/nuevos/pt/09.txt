@@ -1,0 +1,505 @@
+# 4501
+ANTIQUÁRIO|Antiguidades|Loja|Velho|Colecionador
+ARMEIRO|Armas|Espingardas|Oficina|Fuzil
+ARRIEIRO|Mulas|Caminho|Carga|Tropa
+BARQUEIRO|Barco|Rio|Remar|Atravessar
+BOTICÁRIO|Farmácia|Antigo|Remédios|Frascos
+CALDEIREIRO|Caldeiras|Cobre|Metal|Martelo
+CANTEIRO|Pedra|Pedreira|Lavrar|Cinzel
+CARVOEIRO|Carvão|Negro|Lenha|Saco
+CARROCEIRO|Carroça|Bois|Rodas|Caminho
+CESTEIRO|Cestos|Vime|Tecer|Canastra
+SUCATEIRO|Sucata|Metal|Ferro velho|Reciclar
+CURTIDOR|Peles|Couro|Curtume|Tratar
+TOSQUIADOR|Ovelhas|Lã|Tesoura|Tosquiar
+FAROLEIRO|Farol|Costa|Luz|Vigiar
+FORJADOR|Forja|Ferro|Bigorna|Fogo
+FERRADOR|Ferraduras|Cavalo|Cascos|Cravos
+FUNILEIRO|Lata|Latas|Soldar|Metal
+IMPRESSOR|Imprensa|Livros|Tinta|Gutenberg
+MOLEIRO|Moinho|Farinha|Trigo|Mós
+PELEIRO|Peles|Casacos|Vison|Loja
+PREGOEIRO|Praça|Anúncio|Voz|Edital
+SACRISTÃO|Igreja|Sacristia|Sinos|Padre
+CHAPELEIRO|Chapéus|Maluco|Alice|Loja
+SELEIRO|Couro|Selas|Arreios|Correias
+TANOEIRO|Tonéis|Barris|Madeira|Vinho
+VIDREIRO|Vidro|Soprar|Forno|Murano
+AMOLADOR|Facas|Afiar|Apito|Roda
+TINTUREIRO|Tintas|Tingir|Tecidos|Cores
+VINDIMADOR|Uvas|Vindima|Vinha|Colher
+MAQUINISTA|Teatro|Cenários|Palco|Pano
+TAQUÍGRAFO|Taquigrafia|Escrever|Rápido|Atas
+MEIRINHO|Tribunal|Oficial|Ordem|Justiça
+PRECEPTORA|Crianças|Educar|Casa rica|Mary Poppins
+AMA DE LEITE|Amamentar|Bebê|Criar|Cuidar
+COCHEIRO|Carruagem|Cavalos|Rédeas|Conduzir
+CORSÁRIO|Carta de corso|Navio|Rei|Saque
+FLIBUSTEIRO|Pirata|Caribe|Saque|Aventureiro
+BUCANEIRO|Pirata|Caribe|Tortuga|Carne defumada
+ESPADACHIM|Espada|Duelo|Hábil|Esgrima
+LANCEIRO|Lança|Cavalaria|Cavaleiro|Soldado
+ARCABUZEIRO|Arcabuz|Pólvora|Soldado|Terços
+ALABARDEIRO|Alabarda|Guarda|Palácio|Soldado
+LEGIONÁRIO|Roma|Legião|Soldado|Elmo
+CRUZADO|Cruzadas|Jerusalém|Cavaleiro|Cruz
+TEMPLÁRIO|Ordem|Cavaleiro|Templo|Cruz vermelha
+BALUARTE|Defesa|Muralha|Bastião|Fortaleza
+BARBACÃ|Muralha|Defesa|Porta|Castelo
+ALJIBE|Água|Depósito|Chuva|Subterrâneo
+SETEIRA|Flechas|Fenda|Muro|Disparar
+ADARVE|Muralha|Caminho|Ameias|Ronda
+ALCÁÇOVA|Fortaleza|Cidade|Defesa|Recinto
+FORTIM|Forte|Pequeno|Fronteira|Soldados
+PALIÇADA|Estacas|Madeira|Cerca|Defesa
+BUNKER|Abrigo|Concreto|Guerra|Subterrâneo
+PAIOL|Pólvora|Explosivos|Armazém|Perigo
+ARSENAL|Armas|Armazém|Guerra|Munição
+CRIPTA|Igreja|Subterrâneo|Túmulos|Escura
+BATISTÉRIO|Batismo|Pia|Igreja|Água
+SACRISTIA|Igreja|Paramentos|Sacristão|Padre
+ABSIDE|Igreja|Semicircular|Altar|Cabeceira
+ROSÁCEA|Vitral|Circular|Catedral|Fachada
+BASÍLICA|Igreja|São Pedro|Templo|Grande
+MINARETE|Mesquita|Torre|Muezim|Chamada
+ZIGURATE|Mesopotâmia|Pirâmide|Escalonado|Babilônia
+PANTEÃO|Túmulos|Família|Roma|Deuses
+NECRÓPOLE|Cemitério|Antiga|Túmulos|Mortos
+CATACUMBA|Roma|Túneis|Cristãos|Túmulos
+PÉRGOLA|Jardim|Trepadeira|Sombra|Colunas
+MIRADOURO|Vista|Varanda|Paisagem|Alto
+GUARDA CORPO|Varanda|Balaústres|Parapeito|Pedra
+CORNIJA|Fachada|Saliência|Telhado|Moldura
+FRONTÃO|Triângulo|Fachada|Templo|Grego
+CAPITEL|Coluna|Coríntio|Jônico|Remate
+PILASTRA|Coluna|Parede|Adossada|Retangular
+CARIÁTIDE|Coluna|Mulher|Estátua|Erecteion
+FRISO|Faixa|Decoração|Partenon|Relevo
+VIDRO PINTADO|Vidro|Cores|Igreja|Janela
+ABÓBADA|Teto|Arco|Curva|Sistina
+BEIRAL|Telhado|Saliência|Chuva|Andorinhas
+VERGA|Porta|Janela|Viga|Em cima
+OMBREIRA|Porta|Lateral|Batente|Peça
+SOLEIRA|Porta|Entrada|Passagem|Pisar
+RODAPÉ|Parede|Embaixo|Azulejos|Friso
+ARTESOADO|Teto|Madeira|Mudéjar|Caixotões
+GELOSIA|Grade|Janela|Ver sem ser visto|Madeira
+ÁGUA FURTADA|Telhado|Janela|Francês|Sótão
+MEZANINO|Piso|Entre andares|Baixo|Jirau
+VESTÍBULO|Entrada|Casa|Corredor|Cabide
+LAVADOURO|Roupa|Lavar|Tanque|Estender
+LANTERNIM|Teto|Luz|Janela|Vidro
+POSTIGO|Janela|Portinhola|Contravento|Madeira
+ASTROLÁBIO|Astros|Navegação|Antigo|Medir
+RETRANCA|Veleiro|Mastro|Vela|Pancada
+OLHO DE BOI|Navio|Janela|Redonda|Camarote
+CABRESTANTE|Navio|Âncora|Cabo|Girar
+CABEÇO|Porto|Amarrar|Navio|Cabo
+DÁRSENA|Porto|Água|Abrigada|Barcos
+CHALUPA|Veleiro|Um mastro|Pequeno|Regata
+CORVETA|Navio|Guerra|Marinha|Ligeiro
+BERGANTIM|Veleiro|Dois mastros|Rápido|Pirata
+# 4601
+JUNCO CHINÊS|Barco|China|Velas|Bambu
+SAMPANA|Barco|Ásia|Rio|Teto
+TRIMARÃ|Três cascos|Veleiro|Rápido|Regata
+CAIÚCO|Canoa|África|Migrantes|Madeira
+TRAINEIRA|Remo|Regata|Cantábrico|Bancada
+PESQUEIRO|Barco|Pesca|Redes|Porto
+BALEEIRO|Baleias|Arpão|Navio|Caça
+BATISCAFO|Profundezas|Mar|Submersível|Pressão
+ALBÂNIA|Tirana|Bálcãs|Águia|Adriático
+AZERBAIJÃO|Baku|Cáspio|Petróleo|Cáucaso
+BAREINE|Golfo|Ilha|Manama|Fórmula 1
+BIELORRÚSSIA|Minsk|Europa|Florestas|Lukashenko
+BÓSNIA|Sarajevo|Bálcãs|Mostar|Ponte
+BOTSUANA|Gaborone|Kalahari|Diamantes|Okavango
+BRUNEI|Sultão|Bornéu|Petróleo|Pequeno
+BURUNDI|Gitega|Tanganica|África|Tambores
+BUTÃO|Himalaia|Felicidade|Reino|Timphu
+CABO VERDE|Ilhas|Atlântico|Morna|Praia
+CHADE|Ndjamena|Lago|Sahel|África
+COMORES|Ilhas|Índico|Baunilha|Moroni
+ERITREIA|Asmara|Mar Vermelho|África|Chifre
+ESLOVÊNIA|Liubliana|Bled|Alpes|Europa
+GABÃO|Libreville|Selva|Equador|Gorilas
+GÂMBIA|Banjul|Rio|Pequeno|África
+GUINÉ|Conacri|África|Oeste|Bauxita
+GUIANA|Georgetown|América do Sul|Inglês|Selva
+CAZAQUISTÃO|Astana|Estepe|Baikonur|Ásia
+QUIRGUISTÃO|Bishkek|Montanhas|Iurtas|Ásia
+KOSOVO|Pristina|Bálcãs|Jovem|Europa
+LESOTO|Maseru|Montanhas|Enclave|África
+LIBÉRIA|Monróvia|África|Escravos libertos|Oeste
+LUXEMBURGO|Grão ducado|Europa|Bancos|Pequeno
+MACEDÔNIA|Skopje|Ohrid|Bálcãs|Alexandre
+MALAUÍ|Lilongwe|Lago|África|Quente
+MALDIVAS|Atóis|Índico|Turquesa|Malé
+MAURÍCIA|Ilha|Dodô|Índico|Port Louis
+MAURITÂNIA|Nouakchott|Saara|Atlântico|Areia
+MOLDÁVIA|Chisinau|Vinho|Romênia|Europa
+MONTENEGRO|Podgorica|Kotor|Adriático|Bálcãs
+NAURU|Ilha|Pacífico|Fosfato|Minúsculo
+NÍGER|Niamey|Sahel|Deserto|África
+PALAU|Pacífico|Ilhas|Águas vivas|Mergulho
+PAPUA|Nova Guiné|Ilha|Tribos|Oceania
+SAMOA|Apia|Pacífico|Tatuagens|Ilhas
+SAN MARINO|Titano|Microestado|Itália|República
+SEICHELES|Ilhas|Índico|Praias|Victoria
+SERRA LEOA|Freetown|Diamantes|África|Oeste
+SRI LANKA|Colombo|Chá|Ilha|Ceilão
+SURINAME|Paramaribo|Holandês|América do Sul|Selva
+TAJIQUISTÃO|Dushanbe|Pamir|Montanhas|Ásia
+TIMOR|Díli|Ilha|Ásia|Leste
+TOGO|Lomé|África|Oeste|Estreito
+TONGA|Reino|Pacífico|Ilhas|Nukualofa
+TURCOMÊNIA|Asgabate|Deserto|Gás|Porta do Inferno
+TUVALU|Pacífico|Atol|Minúsculo|Funafuti
+USBEQUISTÃO|Tashkent|Samarcanda|Rota da seda|Ásia
+VANUATU|Ilhas|Pacífico|Vulcões|Port Vila
+DJIBUTI|Chifre|África|Mar Vermelho|Porto
+TIRANA|Albânia|Capital|Cores|Bálcãs
+IEREVAN|Armênia|Capital|Ararat|Conhaque
+BAKU|Azerbaijão|Capital|Cáspio|Chamas
+MINSK|Bielorrússia|Capital|Avenidas|Europa
+SARAJEVO|Bósnia|Capital|Cerco|Olimpíadas 84
+SÓFIA|Bulgária|Capital|Vitosha|Catedral
+NICÓSIA|Chipre|Capital|Dividida|Mediterrâneo
+TALLINN|Estônia|Capital|Medieval|Báltico
+ADIS ABEBA|Etiópia|Capital|União Africana|Café
+TBILISI|Geórgia|Capital|Cáucaso|Banhos
+ACRA|Gana|Capital|África|Costa
+KINGSTON|Jamaica|Capital|Reggae|Bob Marley
+BEIRUTE|Líbano|Capital|Mediterrâneo|Cedros
+TRÍPOLI|Líbia|Capital|Mediterrâneo|África
+VILNIUS|Lituânia|Capital|Barroco|Báltico
+RIGA|Letônia|Capital|Art nouveau|Báltico
+ESCÓPIA|Macedônia|Capital|Estátuas|Vardar
+ANTANANARIVO|Madagascar|Capital|Colinas|Tana
+VALLETTA|Malta|Capital|Cavaleiros|Porto
+CHISINAU|Moldávia|Capital|Vinho|Parques
+ULAN BATOR|Mongólia|Capital|Frio|Gengis Khan
+PODGORICA|Montenegro|Capital|Moraca|Bálcãs
+MANÁGUA|Nicarágua|Capital|Lago|Vulcão
+ASSUNÇÃO|Paraguai|Capital|Rio|Guarani
+DOHA|Catar|Capital|Arranha céus|Copa 2022
+KIGALI|Ruanda|Capital|Limpa|Colinas
+DACAR|Senegal|Capital|Rali|Atlântico
+BELGRADO|Sérvia|Capital|Danúbio|Sava
+DIMASHQ|Síria|Capital|Damasco em árabe|Bazar
+MOGADÍSCIO|Somália|Capital|Índico|Chifre
+COLOMBO|Sri Lanka|Cidade|Porto|Chá
+CARTUM|Sudão|Capital|Nilo Azul|Nilo Branco
+PARAMARIBO|Suriname|Capital|Holandês|Madeira
+DUSHANBE|Tajiquistão|Capital|Montanhas|Ásia
+DODOMA|Tanzânia|Capital|África|Interior
+LOMÉ|Togo|Capital|África|Costa
+ASGABATE|Turcomenistão|Capital|Mármore branco|Deserto
+KAMPALA|Uganda|Capital|Vitória|Colinas
+TASHKENT|Usbequistão|Capital|Metrô|Ásia
+SANAA|Iêmen|Capital|Torres de barro|Antiga
+HARARE|Zimbábue|Capital|África|Jacarandás
+BRATISLAVA|Eslováquia|Capital|Danúbio|Castelo
+# 4701
+LIUBLIANA|Eslovênia|Capital|Dragão|Pontes
+ZAGREB|Croácia|Capital|Catedral|Europa
+BUCARESTE|Romênia|Capital|Parlamento|Europa
+BERNA|Suíça|Capital|Ursos|Relógio
+ANCARA|Turquia|Capital|Atatürk|Anatólia
+TEERÃ|Irã|Capital|Elburz|Bazar
+BAGDÁ|Iraque|Capital|Tigre|Mil e uma noites
+AMÃ|Jordânia|Capital|Colinas|Cidadela
+RIAD|Arábia Saudita|Capital|Deserto|Arranha céus
+CABUL|Afeganistão|Capital|Montanhas|Hindu Kush
+ISLAMABAD|Paquistão|Capital|Mesquita|Planejada
+DACA|Bangladesh|Capital|Riquixás|Delta
+VIENTIANE|Laos|Capital|Mekong|Estupa
+PHNOM PENH|Camboja|Capital|Mekong|Palácio Real
+CAMBERRA|Austrália|Capital|Planejada|Lago
+WELLINGTON|Nova Zelândia|Capital|Vento|Porto
+OTTAWA|Canadá|Capital|Parlamento|Rio
+LA PAZ|Bolívia|Governo|Altitude|Teleférico
+SUCRE|Bolívia|Capital|Branca|Constitucional
+TEGUCIGALPA|Honduras|Capital|Montanhas|América Central
+AMIEIRO|Árvore|Margem|Umidade|Madeira
+CASTANHEIRO|Árvore|Ouriços|Outono|Castanhas
+BANANEIRA|Árvore|Bananas|Canárias|Cacho
+TILEIRA|Árvore|Chá|Flores|Calmante
+AMENDOEIRA|Árvore|Flor branca|Fevereiro|Amêndoas
+AVELEIRA|Árvore|Fruto seco|Avelãs|Arbusto
+MOGNO|Madeira|Avermelhada|Móveis|Tropical
+ÉBANO|Madeira|Negra|Dura|Teclas
+MAGNOLIEIRA|Árvore|Flor branca|Grande|Perfume
+NOGUEIRA|Árvore|Nozes|Madeira|Móveis
+SABINA|Árvore|Conífera|Bagas|Monte
+ZIMBRO|Arbusto|Gim|Bagas|Espinhos
+MEDRONHEIRO|Árvore|Fruto vermelho|Madri|Urso
+AMOR PERFEITO|Flor|Roxa|Jardim|Pétalas
+GOIVO|Flor|Perfume|Jardim|Cacho
+AMARÍLIS|Flor|Bulbo|Vermelha|Trombeta
+EDELVAISSE|Flor|Alpes|Branca|Montanha
+PEÔNIA ROSA|Flor|Grande|Jardim|Primavera
+AGUIOTO|Rapina|Filhote|Águia|Pequeno
+ALCATRAZ|Ave marinha|Prisão|Ilha|San Francisco
+PICANÇO|Pássaro|Espinhos|Rapina|Pequeno
+ABETARDA|Ave|Pesada|Estepe|Grande
+ALFAIATE|Ave|Bico curvo|Laguna|Preto e branco
+CARRIÇA|Pássaro|Minúsculo|Cauda erguida|Marrom
+GALEIRÃO|Ave|Laguna|Preta|Testa branca
+MILHAFRE|Rapina|Cauda bifurcada|Real|Voa
+VERDILHÃO|Pássaro|Verde|Canto|Sementes
+TORDO|Pássaro|Canto|Manchas|Uvas
+MOBELHA|Ave|Mergulhadora|Lago|Ártico
+BOQUERÃO|Peixe|Pequeno|Vinagre|Prata
+CAVALINHA|Peixe|Azul|Listras|Conserva
+CONGRO|Peixe|Alongado|Rocha|Cozido
+MERO|Peixe|Grande|Rocha|Lábios
+PREGADO|Peixe|Chato|Losango|Caro
+LAMPREIA|Peixe|Ventosa|Enguia|Rio
+LÚCIO|Peixe|Rio|Dentes|Predador
+CARAPAU|Peixe|Azul|Chicharro|Barato
+PEIXE PALHAÇO|Anêmona|Laranja|Nemo|Recife
+PEIXE SERRA|Focinho|Dentes|Raia|Tropical
+LACRAU|Escorpião|Ferrão|Veneno|Deserto
+TATUZINHO|Bicho bola|Enrolar|Umidade|Carmim
+ESCOLOPENDRA|Centopeia|Grande|Venenosa|Patas
+LÁPIS LAZÚLI|Pedra|Azul|Egito|Ultramar
+SARDÔNIX|Pedra|Faixas|Negra|Ágata
+ZIRCÃO|Gema|Brilhante|Mineral|Antigo
+PIRITA|Ouro de tolo|Cubos|Dourado|Ferro
+GALENA|Chumbo|Mineral|Cinza|Cubos
+FELDSPATO|Mineral|Granito|Comum|Cerâmica
+MICA|Mineral|Lâminas|Brilhante|Granito
+ARENITO|Rocha|Areia|Petra|Sedimentar
+BANDURRA|Cordas|Tuna|Palheta|Espanhola
+DIDGERIDOO|Austrália|Tubo|Aborígene|Soprar
+ALAÚDE RUSSO|Rússia|Triangular|Cordas|Folclore
+ASSADO|Carne|Brasa|Argentina|Grelha
+FEIJÃO PRETO|Brasil|Feijoada|Porco|Arroz
+SALMOREJO|Córdoba|Tomate|Pão|Frio
+DOBRADA|Madri|Tripas|Grão de bico|Picante
+ESCALIVADA|Catalunha|Assado|Pimentão|Berinjela
+NEGRINHO|Brasil|Chocolate|Bolinha|Festa
+PANNA COTTA|Itália|Nata|Sobremesa|Gelatina
+STRUDEL|Áustria|Maçã|Massa folhada|Enrolado
+BAKLAVA|Turquia|Mel|Pistache|Folhado
+COALHADA|Leite|Coalho|Mel|Sobremesa
+RATATOUILLE|França|Legumes|Filme|Rato
+PÃO FRANCÊS|Pão|França|Comprido|Crocante
+PRETZEL|Laço|Sal|Alemanha|Pão
+BAGEL|Pão|Buraco|Nova York|Rosca
+PASTA DE GRÃO|Homus|Tahine|Untar|Líbano
+DIM SUM|China|Vapor|Bocados|Cesto
+WONTON|China|Pastel|Sopa|Recheio
+TANDOORI|Índia|Forno|Frango|Especiarias
+BIBIMBAP|Coreia|Arroz|Ovo|Tigela
+PAD THAI|Tailândia|Talharim|Amendoim|Salteado
+CHAPATI|Índia|Pão chato|Trigo|Frigideira
+NAAN|Índia|Pão|Forno|Alho
+MISSÔ|Japão|Soja|Sopa|Fermentado
+ESCUMADEIRA|Cozinha|Furos|Fritar|Tirar
+PELADOR|Descascar|Cozinha|Lâmina|Batata
+TAMIS|Farinha|Coar|Malha|Peneirar
+ESPREMEDOR|Laranja|Suco|Limão|Espremer
+# 4801
+TÊMPERA|Pintura|Ovo|Opaca|Medieval
+TINTA OPACA|Pintura|Água|Guache|Cartaz
+BOSQUEJO|Desenho|Rascunho|Primeira ideia|Traço
+ÁGUA FORTE|Gravura|Ácido|Goya|Chapa
+XILOGRAVURA|Gravura|Madeira|Taco|Cordel
+MAIÓLICA|Cerâmica|Esmaltada|Itália|Louça
+MARCHETARIA|Madeira|Incrustação|Móveis|Embutido
+ENTALHE|Escultura|Madeira|Imagem|Goiva
+FILIGRANA|Fios|Ouro|Prata|Joia fina
+PANFLETO|Papel|Folheto|Propaganda|Pequeno
+DÉCIMA|Estrofe|Dez versos|Espinela|Poema
+ROMANCEIRO|Romances|Coleção|Poesia|Tradicional
+SAGA|Família|Nórdica|Série|História
+CRONICÃO|Relato|Fatos|Medieval|Tempo
+MICROCONTO|Breve|Conto|Monterroso|Dinossauro
+AFORISMO|Frase|Breve|Sentença|Máxima
+ADÁGIO|Ditado|Sabedoria|Popular|Salomão
+EPIGRAMA|Poema|Breve|Engenhoso|Satírico
+ELEGIA|Poema|Lamento|Morte|Triste
+ODE|Poema|Louvor|Neruda|Lírico
+COPLA|Canção|Popular|Estrofe|Andaluza
+SEGUIDILHA|Estrofe|Dança|Flamenco|Popular
+PREFÁCIO|Livro|Introdução|Antes|Autor
+LÉXICO|Termos|Lista|Definições|Final
+DEDICATÓRIA|Livro|Para você|Primeira página|Oferecer
+ERRATA|Erro|Gráfica|Corrigenda|Correção
+NOTA DE PÉ|Página|Embaixo|Número|Esclarecimento
+SÍMILE|Comparação|Como|Figura|Retórica
+ALEGORIA|Símbolo|Metáfora|Figura|Representar
+SÁTIRA|Zombaria|Crítica|Humor|Ridicularizar
+PARÓDIA|Imitação|Zombaria|Humor|Cópia
+OXÍMORO|Contradição|Silêncio ensurdecedor|Figura|Opostos
+ONOMATOPEIA|Som|Au au|Tique taque|Imitar
+ALITERAÇÃO|Repetição|Sons|Figura|Poesia
+ANÁFORA|Repetição|Início|Verso|Figura
+ACRÔNIMO|Siglas|Palavra|Óvni|Abreviatura
+PSEUDÔNIMO|Nome falso|Autor|Assinatura|Alcunha
+FEZ|Gorro|Vermelho|Marrocos|Borla
+PALHINHA|Chapéu|Palha|Chato|Verão
+GORRO FRÍGIO|Vermelho|Liberdade|Revolução|Smurfs
+TOUCA|Freira|Cabeça|Pano|Branca
+COIFA|Enfermeira|Cabeça|Criada|Gorro
+MITRA|Bispo|Papa|Pontuda|Chapéu
+CAPIROTE|Penitente|Semana Santa|Cone|Capuz
+MANTILHA|Renda|Pente|Espanhola|Véu
+ESTOLA|Pele|Ombros|Padre|Faixa
+FOULARD|Lenço|Seda|Pescoço|Elegante
+LACINHO|Laço|Pescoço|Pequeno|Smoking
+CINTA MILITAR|Cintura|Banda|Seda|Exército
+CINTA LIGA|Meias|Lingerie|Ligas|Coxa
+CRINOLINA|Saia|Aro|Larga|Século XIX
+ANQUINHA|Saia|Avolumar|Traseiro|Vitoriano
+CORPETE|Peito|Justo|Peça|Cordões
+JUBÃO|Peça|Justa|Renascimento|Homem
+MEIAS CALÇA|Pernas|Medieval|Justas|Malha
+BOMBACHAS|Calções|Largos|Século XVI|Bufantes
+GOLA RENDADA|Colarinho|Renda|Plissada|Renascimento
+CAPA TOUREIRA|Tourada|Rosa|Passe|Lance
+CAPA DE CHUVA|Chuva|Impermeável|Capuz|Plástico
+PLUMÍFERO|Casaco|Penas|Inverno|Acolchoado
+ANORAQUE|Jaqueta|Capuz|Frio|Esqui
+PARCA|Casaco|Capuz|Pelo|Inverno
+JAQUETÃO|Casaco|Curto|Couro|Motoqueiro
+JAQUETINHA|Toureiro|Curta|Bordada|Luzes
+BLAZER|Jaqueta|Botões|Elegante|Escola
+TRAJE A RIGOR|Gala|Gravata borboleta|Lapelas|Noite
+CASACA|Casamento|Abas|Gala|Manhã
+JELABA|Marrocos|Túnica|Capuz|Comprida
+CAFTÃ|Túnica|Comprida|Oriente|Folgada
+SARONGUE|Pano|Cintura|Ásia|Saia
+CANGA|Praia|Pano|Amarrar|Maiô
+PENHOAR|Banho|Toalha|Bata|Felpudo
+CAMISOLA|Dormir|Mulher|Comprida|Pijama
+ALPARCATA|Esparto|Lona|Sandália|Verão
+BABUCHA|Chinelo|Marrocos|Couro|Pontuda
+BOTINA|Bota|Tornozelo|Curta|Salto
+BORZEGUIM|Bota|Cordões|Antiga|Meia cana
+CHAPIM|Calçado|Cortiça|Alto|Antigo
+GAMÃO|Tabuleiro|Peças|Dados|Triângulos
+MAHJONG|China|Peças|Jogo|Quatro ventos
+CAÇA PALAVRAS|Procurar|Palavras|Grade|Passatempo
+TANGRAM|Peças|Sete|China|Figuras
+PUZZLE|Peças|Encaixar|Imagem|Montar
+CUBO MÁGICO|Cores|Girar|Faces|Rubik
+MUS|Cartas|Aposta|Órdago|Parceiros
+TUTE|Cartas|Baralho espanhol|Cantar|Bar
+BISCA|Cartas|Trunfo|Baralho|Jogo
+CINQUILHO|Cartas|Cinco de ouros|Jogo|Sequência
+PÓQUER STUD|Cartas|Blefe|Fichas|Royal flush
+VINTE E UM|Blackjack|Cartas|Cassino|Crupiê
+LOTECA|Aposta|Futebol|Cartela|Empate
+MINIGOLFE|Buracos|Bola|Obstáculos|Taco
+PEBOLIM|Mesa|Barras|Bonecos|Bar
+FLIPERAMA|Máquina|Bola|Palhetas|Pontos
+CAÇA NÍQUEL|Máquina|Moedas|Cassino|Três cerejas
+KICKBOXING|Chutes|Luvas|Luta|Ringue
+JOGO DE ANGOLA|Brasil|Dança|Luta|Berimbau
+KENJUTSU|Japão|Espada|Bambu|Armadura
+REGATA|Barcos|Corrida|Vela|Remo
+BODYBOARD|Prancha|Ondas|Deitado|Praia
+# 4901
+BOBSLED|Trenó|Gelo|Equipe|Pista
+SLALOM|Esqui|Portas|Zigue zague|Descida
+PELOTA BASCA|Frontão|Cesta|Mão|País Basco
+PENTATLO|Cinco provas|Esgrima|Hipismo|Moderno
+HEPTATLO|Sete provas|Atletismo|Feminino|Combinada
+ORIENTAÇÃO|Mapa|Bússola|Floresta|Balizas
+SKATEBOARD|Prancha|Rodas|Manobras|Rampa
+SEMIFINAL|Eliminatória|Penúltima|Torneio|Quatro
+SERVIDA|Tênis|Início|Serviço|Bola
+REMATE|Gol|Cabeça|Final|Chute
+CUECA|Entre as pernas|Drible|Futebol|Humilhar
+DRIBLE|Driblar|Esquivar|Futebol|Habilidade
+SUPLENTES|Reservas|Treinador|Lateral|Banco
+NÚMERO|Camisa|Costas|Atleta|Dorsal
+ULTRAS|Torcedores|Radicais|Arquibancada|Sinalizadores
+BANCADA|Estádio|Degraus|Público|Assentos
+SUPINO|Pesos|Barra|Anilhas|Levantar
+QUARK|Partícula|Próton|Subatômica|Física
+FÓTON|Luz|Partícula|Sem massa|Energia
+BÓSON|Higgs|Partícula|Física|Força
+ÍON|Carga|Átomo|Elétron|Iônico
+ENTROPIA|Desordem|Termodinâmica|Energia|Caos
+TORQUE|Binário|Giro|Força|Motor
+GIROSCÓPIO|Rotação|Equilíbrio|Disco|Celular
+REFRAÇÃO|Luz|Água|Desvio|Lápis quebrado
+DIFRAÇÃO|Onda|Fenda|Luz|Interferência
+ULTRASSOM|Ecografia|Morcego|Frequência|Som
+TERMOGRAFIA|Calor|Câmera|Invisível|Infravermelho
+ULTRAVIOLETA|Sol|Raios|Queimadura|Roxo
+RAIOS X|Radiografia|Ossos|Röntgen|Médico
+FISSÃO|Átomo|Dividir|Nuclear|Urânio
+CENTRÍFUGA|Girar|Separar|Laboratório|Rápido
+BURETA|Tubo|Laboratório|Graduada|Torneira
+BICO BUNSEN|Chama|Gás|Laboratório|Isqueiro
+TUBO DE ENSAIO|Vidro|Laboratório|Química|Estante
+PLACA DE PETRI|Bactérias|Cultura|Laboratório|Vidro
+DINAMÔMETRO|Força|Mola|Medir|Newton
+HIGRÔMETRO|Umidade|Medir|Ar|Tempo
+PLUVIÔMETRO|Chuva|Medir|Litros|Recipiente
+VOLTÍMETRO|Volts|Medir|Tensão|Eletricidade
+VITAMINA C|Laranja|Saúde|Gripe|Ácido ascórbico
+MITOCÔNDRIA|Célula|Energia|Organela|Respiração
+RIBOSSOMO|Célula|Proteínas|Organela|RNA
+MEMBRANA|Célula|Camada|Fina|Envoltório
+CITOPLASMA|Célula|Interior|Líquido|Organelas
+ESPORO|Samambaia|Fungo|Reprodução|Microscópico
+GINECEU|Flor|Feminino|Estigma|Ovário
+ESTAME|Flor|Masculino|Pólen|Antera
+SÉPALA|Flor|Cálice|Verde|Folha
+EPIDERME|Pele|Camada|Exterior|Células
+FOLÍCULO|Pelo|Raiz|Pele|Ovário
+GLÂNDULA|Hormônio|Secreção|Órgão|Suor
+CERÚMEN|Ouvido|Cera|Cotonete|Amarelo
+ARROTO|Gases|Boca|Bebê|Barulho
+FORMIGAMENTO|Dormente|Perna|Cócegas|Agulhadas
+COCEIRA|Coçar|Mosquito|Pele|Prurido
+ASSADURA|Bolinhas|Pele|Vermelhidão|Alergia
+URTICÁRIA|Placas|Alergia|Coceira|Pele
+JOANETE|Pé|Dedão|Osso|Sapato
+TORÇÃO|Tornozelo|Dobrar|Lesão|Dor
+CONTUSÃO|Pancada|Hematoma|Lesão|Inchaço
+QUEBRA NOZES|Nozes|Quebrar|Tchaikovsky|Balé
+AUTOCLAVE|Pressão|Vapor|Rápida|Válvula
+PAELLERA|Paella|Frigideira|Larga|Alças
+GRATINADOR|Forno|Gratinar|Queijo|Dourar
+FRITADEIRA|Óleo|Batatas|Fritar|Cesto
+IOGURTEIRA|Iogurte|Leite|Fermentar|Aparelho
+OVEIRO|Ovo|Quente|Suporte|Copinho
+PIMENTEIRO|Pimenta|Moedor|Mesa|Saleiro
+PORTA PAPEL|Guardanapos|Mesa|Suporte|Servir
+MANTEIGUEIRA|Manteiga|Recipiente|Tampa|Mesa
+CESTO DE PÃO|Pão|Cesta|Mesa|Guardar
+SOPEIRA|Sopa|Concha|Tampa|Travessa
+MOLHEIRA|Molho|Bico|Alça|Mesa
+DECANTADOR|Vinho|Cristal|Oxigenar|Garrafa
+TAÇA DE PROVA|Taça|Degustação|Vinho|Provar
+ABAFAMENTO|Calor|Úmido|Sufoco|Verão
+MAREJADA|Ondas|Mar|Agitado|Vento
+ONDULAÇÃO|Ondas|Mar|Movimento|Rebentação
+PREAMAR|Maré alta|Mar|Lua|Subida
+BAIXA MAR|Maré baixa|Mar|Areia|Descida
+MAREMOTO|Ondas|Gigantes|Terremoto|Mar
+FUMAROLA|Vulcão|Gases|Vapor|Fenda
+PÁRAMO|Planalto|Alto|Frio|Andes
+QUEBRADA|Passagem|Estreito|Montanha|Garganta
+REMANSO|Rio|Calma|Água parada|Paz
+AFLUENTE|Rio|Tributário|Desaguar|Leito
+SAUDOSISMO|Sentir falta|Nostalgia|Longe|Lembrança
+ARROUBO|Arrebatamento|Prazer|Transe|Santa Teresa
+PERPLEXIDADE|Dúvida|Confusão|Espanto|Desconcerto
+RECEIO|Desconfiança|Suspeita|Temor|Dúvida
+DESASSOSSEGO|Inquietação|Mal estar|Pessoa|Agitação
+AFLIÇÃO|Angústia|Inquietação|Naufrágio|Temor
+PUDOR|Vergonha|Recato|Intimidade|Modéstia
+OUSADIA|Atrevimento|Coragem|Descaro|Audácia
+TEMERIDADE|Imprudência|Risco|Coragem|Loucura
+PERFÍDIA|Traição|Deslealdade|Maldade|Engano
+COBIÇA|Avareza|Dinheiro|Ambição|Desejo
+TENACIDADE|Constância|Firmeza|Insistir|Perseverar
+RESILIÊNCIA|Adaptar se|Superar|Força|Recuperar se

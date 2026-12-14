@@ -1,0 +1,505 @@
+# 5001
+EBRO|River|Zaragoza|Delta|Spain
+DOURO|River|Porto|Wine|Valley
+TAGUS|River|Toledo|Lisbon|Long
+GUADALQUIVIR|River|Seville|Donana|Navigable
+GUADIANA|River|Eyes|Badajoz|Border
+MINHO|River|Galicia|Lugo|Border
+JUCAR|River|Cuenca|Valencia|Albufera
+SEGURA|River|Murcia|Orchards|Irrigation
+RHINE|River|Germany|Lorelei|Cologne
+SEINE|River|Paris|Bridges|Bateaux
+LOIRE|River|France|Castles|Valley
+VOLGA|River|Russia|Caspian|Long
+YANGTZE|River|China|Three Gorges|Blue
+MEKONG|River|Vietnam|Delta|Laos
+ORINOCO|River|Venezuela|Delta|Llanos
+PARANA|River|Argentina|Brazil|Iguazu
+MISSISSIPPI|River|United States|Huck Finn|New Orleans
+ZAMBEZI|River|Victoria|Falls|Africa
+THAMES|River|London|Big Ben|Bridge
+TIBER|River|Rome|Romulus|Vatican
+ELBE|River|Hamburg|Dresden|Germany
+ODER|River|Poland|Border|Germany
+VISTULA|River|Warsaw|Krakow|Poland
+DNIEPER|River|Kyiv|Ukraine|Black Sea
+GANGES|River|India|Sacred|Varanasi
+INDUS|River|Pakistan|Civilization|Himalaya
+EUPHRATES|River|Mesopotamia|Syria|Iraq
+TIGRIS|River|Baghdad|Mesopotamia|Turkey
+RIVER JORDAN|Baptism|Dead Sea|Israel|Galilee
+URAL|River|Mountains|Europe|Asia
+OB|River|Siberia|Arctic|Long
+LENA|River|Siberia|Yakutia|Frozen
+AMUR|River|China|Russia|Border
+YUKON|River|Alaska|Canada|Gold
+COLORADO|River|Grand Canyon|Arizona|Red
+MENORCA|Island|Balearic|Mahon|Talayots
+LANZAROTE|Island|Canaries|Volcanoes|Manrique
+LA GOMERA|Island|Canaries|Whistling|Garajonay
+RHODES|Island|Greece|Colossus|Dodecanese
+MADEIRA|Island|Portugal|Funchal|Wine
+AZORES|Islands|Portugal|Atlantic|High pressure
+JAVA|Island|Indonesia|Jakarta|Coffee
+SUMATRA|Island|Indonesia|Orangutan|Tiger
+BORNEO|Island|Malaysia|Jungle|Orangutans
+TAHITI|Island|Polynesia|Gauguin|Papeete
+TASMANIA|Island|Australia|Devil|Hobart
+CAPRI|Island|Naples|Blue Grotto|Faraglioni
+MYKONOS|Island|Greece|Windmills|Cyclades
+FORMENTERA|Island|Balearic|Beaches|Pityusic
+ACONCAGUA|Mountain|Andes|Mendoza|Highest in America
+KILIMANJARO|Mountain|Tanzania|Snows|Africa
+EVEREST|Mountain|Himalaya|Eight thousand|Hillary
+MONT BLANC|Mountain|Alps|Chamonix|France
+CERVINO|Mountain|Italian name|Zermatt|Pyramid
+TEIDE|Volcano|Tenerife|Spain|National park
+MULHACEN|Peak|Sierra Nevada|Granada|Iberia
+ANETO|Peak|Pyrenees|Huesca|Glacier
+FUJI|Mountain|Japan|Volcano|Snowy
+ETNA|Volcano|Sicily|Active|Catania
+VESUVIUS|Volcano|Naples|Pompeii|Eruption
+CHIMBORAZO|Volcano|Ecuador|Andes|Summit
+COTOPAXI|Volcano|Ecuador|Active|Cone
+DENALI|Mountain|Alaska|McKinley|North America
+ELBRUS|Mountain|Caucasus|Russia|Europe
+ARARAT|Mountain|Turkey|Noahs Ark|Armenia
+SINAI|Mountain|Moses|Tablets|Egypt
+ANNAPURNA|Mountain|Nepal|Eight thousand|Himalaya
+EIGER|Mountain|Switzerland|North face|Alps
+POPOCATEPETL|Volcano|Mexico|Popo|Smokes
+ORIZABA|Volcano|Mexico|Citlaltepetl|Veracruz
+HUASCARAN|Mountain|Peru|Andes|Cordillera Blanca
+ILLIMANI|Mountain|Bolivia|La Paz|Andes
+TUPUNGATO|Volcano|Argentina|Chile|Andes
+CASSIOPEIA|Constellation|W|Queen|North
+PLEIADES|Cluster|Seven sisters|Taurus|Stars
+ANDROMEDA|Galaxy|Neighbor|Spiral|Princess
+SIRIUS|Star|Bright|Canis Major|Dog
+BETELGEUSE|Star|Orion|Red giant|Shoulder
+VEGA|Star|Lyra|Bright|Summer
+POLARIS|Star|Pole|North|Little Dipper
+ALDEBARAN|Star|Taurus|Red|Bull eye
+ANTARES|Star|Scorpius|Red|Heart
+RIGEL|Star|Orion|Blue|Foot
+CANOPUS|Star|Carina|South|Bright
+ARCTURUS|Star|Bootes|Orange|Bright
+PROCYON|Star|Canis Minor|Bright|Winter
+DRACO|Constellation|Dragon|North|Polar
+LYRA|Constellation|Vega|Orpheus|Instrument
+QUASAR|Galaxy|Bright|Distant|Energy
+WHITE DWARF|Star|Dead|Dense|Small
+PERIHELION|Orbit|Close to Sun|Point|January
+APHELION|Orbit|Far from Sun|Point|July
+PODENCO|Dog|Hunting|Ears|Ibizan
+ALSATIAN|Dog|Police|Wolf|Rex
+ST BERNARD|Dog|Barrel|Rescue|Big
+ROTTWEILER|Dog|Guard|Black|Strong
+PEKINGESE|Dog|China|Long hair|Flat face
+SHIH TZU|Dog|Tibet|Long hair|Small
+YORKIE|Dog|Terrier|Small|Bow
+COCKER|Dog|Spaniel|Ears|Golden
+# 5101
+RAMBUTAN|Fruit|Hairy|Asia|Red
+MANGOSTEEN|Fruit|Purple|Queen|Tropical
+FORTUNELLA|Fruit|Tiny orange|Sweet peel|Kumquat
+FEIJOA|Fruit|Green|Guava|Brazil
+DURIAN|Fruit|Strong smell|Spikes|Asia
+JACKFRUIT|Fruit|Huge|Jaca|India
+SLOE|Fruit|Pacharan|Blackthorn|Blue
+ACEROLA|Fruit|Cherry|Vitamin C|Caribbean
+SAPOTE|Fruit|Mexico|Sweet|Black
+MAMEY|Fruit|Orange|Cuba|Shake
+GOLDENBERRY|Fruit|Physalis|Lantern|Yellow
+LULO|Fruit|Naranjilla|Ecuador|Juice
+CUPUACU|Fruit|Amazon|Cacao|Brazil
+ACAI|Berry|Purple|Brazil|Bowl
+KOHLRABI|Vegetable|Cabbage|Turnip|Bulb
+COLLARDS|Vegetable|Leaves|Stew|Greens
+BORAGE|Vegetable|Aragon|Hairy|Blue flower
+CHICORY|Vegetable|Bitter|White|Endive
+CORN SALAD|Salad|Leaves|Small|Green
+ESCAROLE|Salad|Curly|Bitter|Leaves
+RED CABBAGE|Cabbage|Purple|Christmas|Red
+CURLY KALE|Leaves|Green|Superfood|Cabbage
+FENNEL|Vegetable|Aniseed|Bulb|Aromatic
+MALANGA|Tuber|Caribbean|Taro|Root
+JICAMA|Tuber|Mexico|Crunchy|White
+OKRA|Vegetable|Gumbo|Pods|Slimy
+CHAYOTE|Vegetable|Green|Pear|Mexico
+EDAMAME|Soy|Pods|Japan|Green
+MARJORAM|Herb|Aromatic|Oregano|Cooking
+CHIVES|Herb|Thin|Onion|Green
+LEMON BALM|Herb|Lemon|Infusion|Melissa
+CAYENNE|Pepper|Spicy|Red|Powder
+GALANGAL|Root|Thailand|Ginger|Curry
+SUMAC|Spice|Red|Sour|Middle East
+CARAWAY|Seed|Cumin|Bread|Germany
+FENUGREEK|Seed|Methi|Curry|India
+SAVORY|Herb|Aromatic|Beans|Hills
+LOVAGE|Herb|Celery|Aromatic|Maggi
+MANCHEGO|Cheese|Sheep|La Mancha|Cured
+ROQUEFORT|Cheese|Blue|France|Sheep
+GORGONZOLA|Cheese|Blue|Italy|Creamy
+CAMEMBERT|Cheese|Normandy|Rind|Soft
+BRIE|Cheese|France|Soft|Rind
+EMMENTAL|Cheese|Switzerland|Holes|Toast
+GRUYERE|Cheese|Switzerland|Fondue|Hard
+CHEDDAR|Cheese|English|Orange|Burger
+FETA|Cheese|Greece|Salad|Salty
+IDIAZABAL|Cheese|Smoked|Basque|Sheep
+CABRALES|Cheese|Blue|Asturias|Cave
+TETILLA|Cheese|Galicia|Shape|Mild
+MAHON|Cheese|Menorca|Orange|Cured
+RICOTTA|Cheese|Italy|Curd|Lasagna
+MASCARPONE|Cheese|Tiramisu|Cream|Italy
+BURRATA|Cheese|Italy|Creamy|Puglia
+PECORINO|Cheese|Sheep|Italy|Romano
+GOUDA|Cheese|Holland|Wheel|Yellow
+EDAM|Cheese|Holland|Ball|Red wax
+HALLOUMI|Cheese|Cyprus|Grill|Squeaky
+PROVOLONE|Cheese|Italy|Smoked|Melted
+REBLOCHON|Cheese|Savoy|Tartiflette|France
+COMTE|Cheese|Jura|France|Hard
+RACLETTE|Cheese|Swiss|Melted|Potatoes
+SARDANA|Dance|Catalonia|Circle|Cobla
+MUINEIRA|Dance|Galicia|Bagpipe|Folk
+POLKA DANCE|Bohemia|Fast|Couples|Two step
+MAZURKA|Dance|Poland|Chopin|Three four
+CHARLESTON|Dance|Twenties|Legs|Jazz
+TAP DANCE|Dance|Shoes|Taps|Fred Astaire
+BREAKDANCE|Dance|Street|Spins|Hip hop
+CHA CHA|Dance|Cuba|Steps|Rhythm
+LAMBADA|Dance|Brazil|Sensual|Summer
+FOXTROT|Dance|Ballroom|Slow quick|Elegant
+TWIST|Dance|Sixties|Hips|Chubby Checker
+LINDY HOP|Dance|Jazz|Big band|Swing
+SEVILLANAS|Dance|Fair|Ruffles|Clapping
+FANDANGO|Dance|Huelva|Andalusian|Song
+PASO DOBLE|Dance|Bullfight|March|Spain
+CANCAN|Dance|Paris|Moulin Rouge|Kicks
+TARANTELLA|Dance|Italy|Naples|Spider
+CSARDAS|Dance|Hungary|Violin|Fast
+HULA|Dance|Hawaii|Hips|Skirt
+HAKA|Dance|Maori|Rugby|All Blacks
+ZUMBA|Workout|Dance|Gym|Latin
+PUG|Dog|Flat face|Wrinkles|Carlino
+SCHNAUZER|Dog|Beard|German|Mustache
+SAMOYED|Dog|White|Siberia|Smile
+AKITA|Dog|Japan|Hachiko|Loyal
+SHIBA|Dog|Japan|Inu|Meme
+BORZOI|Dog|Russian|Sighthound|Elegant
+WOLFHOUND|Dog|Hares|Fast|Irish
+BASSET|Dog|Hound|Ears|Short legs
+MALTESE|Dog|White|Small|Malta
+SETTER|Dog|Irish|Red|Hunting
+POINTER|Dog|Points|Hunting|English
+CHIFFONIER|Furniture|Drawers|Tall|Narrow
+DIVAN|Furniture|Sofa|No back|Analysis
+OTTOMAN|Furniture|Pouf|Sit|Turkish
+FOOTSTOOL|Stool|Feet|Low|Rest
+VALET STAND|Furniture|Suit|Bedroom|Hanger
+SECRETAIRE|Furniture|Desk|Lid|Pigeonholes
+# 5201
+VARGUENO|Furniture|Small drawers|Spanish|Antique
+CREDENZA|Furniture|Dining room|Buffet|Liquor
+SOFA BED|Furniture|Sleep|Fold out|Guests
+BASSINET|Cradle|Baby|Wicker|Handles
+BROLLY STAND|Entrance|Umbrellas|Holder|Rain
+NEWS RACK|Furniture|Magazines|Newspapers|Lounge
+ORGANZA|Fabric|Sheer|Silk|Dress
+MUSLIN|Fabric|Fine|Cotton|Light
+TWEED|Fabric|Wool|Scotland|Jacket
+MOHAIR|Wool|Goat|Angora|Soft
+BROCADE|Fabric|Raised|Gold thread|Luxurious
+CHENILLE|Fabric|Plush|Caterpillar|Soft
+CREPON|Fabric|Crinkled|Silk|Mourning
+TAFFETA|Fabric|Silk|Rustles|Shiny
+PERCALE|Fabric|Cotton|Sheets|Printed
+POPLIN|Fabric|Shirts|Cotton|Sheen
+TWILL|Fabric|Diagonal|Weave|Denim
+OXFORD|Fabric|Shirt|Cotton|Shoe
+CHIFFON|Fabric|Floaty|Sheer|Light
+ANGORA|Wool|Rabbit|Soft|Goat
+VERMILION|Color|Bright red|Cinnabar|Pigment
+MALLOW|Color|Pale violet|Flower|Pinkish
+SIENNA|Color|Earth|Burnt|Tuscany
+COPPERY|Color|Copper|Hair|Reddish
+ANTHRACITE|Color|Dark grey|Coal|Mineral
+ALTERNATOR|Car|Battery|Belt|Electricity
+CRANKSHAFT|Engine|Shaft|Pistons|Turns
+PISTON|Engine|Cylinder|Rod|Plunger
+SUMP|Engine|Oil|Underneath|Pan
+DASHBOARD|Car|Panel|Gauges|Front
+MUFFLER|Exhaust|Noise|Pipe|Car
+DAMPER|Car|Suspension|Bumps|Spring
+WHEEL TRIM|Wheel|Cover|Car|Ornament
+HUBCAP|Wheel|Cover|Car|Trim
+CHASSIS|Car|Structure|Frame|Base
+DIFFERENTIAL|Car|Wheels|Gears|Corners
+TURBO|Engine|Compressor|Power|Diesel
+INJECTOR|Engine|Fuel|Sprays|Diesel
+BP CUFF|Blood pressure|Arm|Doctor|Measure
+VENTILATOR|ICU|Air|Machine|Lungs
+IV DRIP|Saline|Vein|Hospital|Drop by drop
+SALINE|Drip|Salt|Hospital|Hydrate
+SUTURE|Stitches|Wound|Needle|Sew
+MEDICAL TAPE|Adhesive|Strip|Bandage|First aid kit
+FORCEPS|Birth|Tongs|Obstetrics|Baby
+CATHETER|Tube|Vein|Probe|Hospital
+OTOSCOPE|Ear|Doctor|Light|Look
+BLUNDERBUSS|Gun|Bandit|Wide mouth|Antique
+SCIMITAR|Sabre|Curved|Arabian|Blade
+PONIARD|Knife|Weapon|Short|Dagger
+STILETTO|Dagger|Thin|Point|Weapon
+SLING|Stone|David|Goliath|Throw
+CATTY|Rubber|Fork|Stones|Kid
+MACE|Weapon|Blow|Club|Heavy
+FLAIL|Weapon|Chain|Spiked ball|Medieval
+TOMAHAWK|Axe|Native American|Throw|War
+CHAIN MAIL|Armor|Rings|Knight|Iron
+QUIFF|Hairstyle|Elvis|High fringe|Rockabilly
+DREADLOCKS|Hairstyle|Bob Marley|Rastafari|Locks
+MOHAWK|Hairstyle|Punk|Rooster|Crest
+MANE|Hair|Long|Lion|Loose
+GOATEE|Beard|Chin|Goat|Small
+TONSURE|Monk|Crown|Shave|Circle
+HAIRPIECE|Fake hair|Added|Extension|Artificial
+CURL|Hair|Loop|Wavy|Ringlet
+HAIR DYE|Hair|Color|Tint|Salon
+HIGHLIGHTS|Hair|Streaks|Blonde|Salon
+PERM|Hair|Curls|Salon|Chemical
+MUST|Grape|Juice|Alcohol free|Harvest
+ORUJO|Spirit|Galicia|Queimada|Herbs
+PACHARAN|Liqueur|Navarre|Sloes|Anise
+MEZCAL|Spirit|Mexico|Agave|Worm
+KOMBUCHA|Tea|Fermented|Fizzy|Scoby
+SLUSHIE|Ice|Lemon|Summer|Drink
+TISANE|Infusion|Herbs|Chamomile|Hot
+CORTADO|Coffee|Milk|Cup|Espresso
+MOCHA|Coffee|Chocolate|Pot|Italian
+CARAJILLO|Coffee|Brandy|Liqueur|Bar
+KALIMOTXO|Wine|Cola|Party|Drink
+SHANDY|Beer|Lemonade|Light|Drink
+SKIN DOCTOR|Doctor|Moles|Acne|Rash
+EYE DOCTOR|Doctor|Eyes|Sight|Glasses
+ENT DOCTOR|Doctor|Ear|Throat|Nose
+NEUROLOGIST|Doctor|Brain|Nerves|Migraine
+GYNECOLOGIST|Doctor|Women|Pregnancy|Checkup
+UROLOGIST|Doctor|Kidney|Bladder|Prostate
+ORTHOPEDIST|Doctor|Bones|Fractures|Injuries
+ANESTHETIST|Doctor|Sleep|Theater|Anesthesia
+RADIOLOGIST|Doctor|X rays|Scanner|Images
+ONCOLOGIST|Doctor|Cancer|Chemotherapy|Tumors
+ENDOCRINE|Doctor|Hormones|Thyroid|Diabetes
+CHEST DOCTOR|Doctor|Lungs|Asthma|Breathing
+PODIATRIST|Feet|Nails|Calluses|Insoles
+SPEECH COACH|Speech|Voice|Stutter|Therapy
+LENS MAKER|Glasses|Prescription|Lenses|Optician
+ORTHODONTIST|Teeth|Braces|Retainer|Smile
+BIRTH NURSE|Birth|Delivery|Pregnant|Baby
+ORDERLY|Hospital|Stretchers|Patients|Transfer
+MEDIC|Ambulance|Health|Technician|First aid
+PACKET FILTER|Network|Security|Computing|Firewall
+# 5301
+ROUTER|Network|Wifi|Packets|Modem
+JUNK MAIL|Spam|Inbox|Unwanted|Advertising
+USB STICK|Pendrive|Files|Port|Keychain
+MARINATING|Soak|Rest|Meat|Liquid
+SOFRITO|Onion|Tomato|Base|Pan
+BATTERED|Egg|Flour|Fry|Coating
+BRINE|Salt|Water|Preserve|Olives
+FLAMBE|Fire|Brandy|Flame|Dessert
+GLAZE|Sugar|Shine|Donut|Coating
+CARAMELIZED|Sugar|Golden|Onion|Toasted
+AU GRATIN|Oven|Cheese|Golden|Crust
+SMOKED|Smoke|Salmon|Wood|Flavor
+ADOBO|Paprika|Vinegar|Meat|Preserve
+MINCEMEAT|Meat|Chopped|Filling|Bits
+ROMESCO|Sauce|Tarragona|Almonds|Calcots
+MOJO|Sauce|Canaries|Spicy|Potatoes
+CHIMICHURRI|Sauce|Argentina|Parsley|Barbecue
+TZATZIKI|Sauce|Yogurt|Cucumber|Greece
+BRAVA SAUCE|Potatoes|Spicy|Tapa|Bar
+CUTTLE|Sepia|Fried|Cadiz|Ink
+COCKLE|Mollusk|Can|Shell|Estuary
+VELVET CRAB|Crab|Galicia|Seafood|Legs
+SCAMPI|Seafood|Claws|Pink|Langoustine
+BROWN SHRIMP|Prawn|Small|Seafood|Huelva
+SEA URCHIN|Spines|Rock|Corals|Roe
+SEA CUCUMBER|Holothurian|Seabed|Elongated|Asia
+HOUSE GECKO|Lizard|Wall|Sticky|Night
+GOANNA|Lizard|Big|Komodo|Tongue
+ALLIGATOR|Reptile|Florida|Snout|Swamp
+GHARIAL|Crocodile|India|Thin snout|Ganges
+WALKING FISH|Amphibian|Mexico|Gills|Axolotl
+MILK CAP|Mushroom|Orange|Pine|Autumn
+CHANTERELLE|Mushroom|Yellow|Trumpet|Forest
+SHIITAKE|Mushroom|Japan|Brown|Wok
+FLY AGARIC|Mushroom|Red|White spots|Poisonous
+AMANITA|Mushroom|Poisonous|Death cap|Ring
+MOREL|Mushroom|Honeycomb|Spring|Wrinkled
+PORTABELLA|Mushroom|Big|Grill|Brown
+PRUNER|Branches|Cut|Garden|Hedge
+SPRINKLER|Watering|Lawn|Spins|Water
+SEED TRAY|Sprouts|Tray|Plant|Germinate
+ROCOCO|Style|Ornate|Louis XV|Frills
+FUTURISM|Avant garde|Italy|Speed|Machines
+FAUVISM|Matisse|Colors|Wild beasts|Avant garde
+POINTILLISM|Seurat|Dots|Painting|Color
+MUDEJAR|Style|Brick|Teruel|Art
+PLATERESQUE|Style|Salamanca|Facade|Silversmith
+MODERNISME|Gaudi|Curves|Style|Barcelona
+ART DECO|Style|Twenties|Geometry|Chrysler
+NEOCLASSICAL|Style|Columns|Prado|Greek
+ANTHROPOLOGY|Science|Humans|Cultures|Tribes
+ARCHAEOLOGY|Science|Ruins|Dig|Remains
+BOTANY|Science|Plants|Garden|Linnaeus
+ZOOLOGY|Science|Animals|Species|Fauna
+EARTH SCIENCE|Science|Rocks|Geology|Layers
+SEISMOLOGY|Science|Earthquakes|Richter|Waves
+VOLCANOLOGY|Science|Volcanoes|Lava|Magma
+METEOROLOGY|Science|Weather|Rain|Forecast
+OCEANOGRAPHY|Science|Seas|Currents|Cousteau
+ORNITHOLOGY|Science|Birds|Feathers|Binoculars
+ENTOMOLOGY|Science|Insects|Bugs|Pins
+GENETICS|Science|DNA|Mendel|Heredity
+ECOLOGY|Science|Environment|Green|Ecosystem
+CARTOGRAPHY|Maps|Draw|Scale|Science
+CRYPTOGRAPHY|Codes|Encrypt|Enigma|Secret
+HERALDRY|Shields|Blazons|Lineages|Arms
+NUMISMATICS|Coins|Collect|Banknotes|Old
+GENEALOGY|Tree|Family|Ancestors|Lineage
+ETYMOLOGY|Words|Origin|Root|Latin
+PHONETICS|Sounds|Speech|Language|Pronounce
+SYNTACTICS|Grammar|Sentences|Order|Analysis
+SEMANTICS|Meaning|Words|Linguistics|Sense
+AESTHETICS|Beauty|Philosophy|Art|Appearance
+METAPHYSICS|Philosophy|Being|Aristotle|Beyond
+NOUN|Name|Grammar|Thing|Common
+ADJECTIVE|Grammar|Quality|Describes|Pretty
+ADVERB|Grammar|Manner|Ly|Quickly
+PRONOUN|Grammar|He|She|We
+PREPOSITION|Grammar|Of|Towards|Link
+CONJUNCTION|Grammar|And|But|Link
+INTERJECTION|Grammar|Ouch|Oh|Exclamation
+PREDICATE|Subject|Verb|Sentence|Analysis
+TILDE|Accent|Squiggle|N|Written
+DIAERESIS|Dots|Umlaut|Penguin|Two
+SEMICOLON|Sign|Pause|Comma|Punctuation
+BRACKET|Sign|Parenthesis|Square|Brace
+APOSTROPHE|Sign|English|Quote|Omission
+HASH SIGN|Sign|Hashtag|Keyboard|Pound
+DIPHTHONG|Vowels|Two|Syllable|Glide
+HIATUS|Vowels|Separate|Syllables|Break
+HOMONYM|Same|Sound|Different|Word
+DIMINUTIVE|Ito|Small|Suffix|Affection
+AUGMENTATIVE|On|Big|Suffix|Bigger
+DERIVATIVE|Calculus|Slope|Function|Newton
+INTEGRAL|Calculus|Area|Function|Leibniz
+SQUARE ROOT|Symbol|Math|Square|Inverse
+FACTORIAL|Exclamation|Product|Five|Math
+PRIME NUMBER|Divisible|Seven|Eleven|Math
+DENOMINATOR|Fraction|Bottom|Parts|Divide
+NUMERATOR|Fraction|Top|Parts|Count
+# 5401
+QUOTIENT|Division|Result|Divide|Math
+DIVIDEND|Division|Share out|Stocks|Number
+MULTIPLE|Times table|Times|Ten|Math
+DIVISOR|Division|Exact|Number|Split
+MEDIAN|Statistics|Middle|Value|Mean
+OLIGARCHY|Government|Few|Elite|Power
+FEDERATION|States|Union|Federal|League
+PARLIAMENT|Deputies|Laws|Chamber|Westminster
+MINISTRY|Government|Minister|Portfolio|Department
+CHANCELLOR|Germany|Exchequer|Minister|Merkel
+VICEROY|Colony|King|New Spain|Viceroyalty
+COUNCILLOR|Town hall|Council|Village|Municipal
+PLEBISCITE|Vote|Yes or no|Poll|Brexit
+SEAT|Chair|Deputy|Congress|Elections
+PENDANT|Neck|Chain|Jewel|Medal
+ARMLET|Arm|Jewel|Hoop|Bracelet
+SIGNET RING|Ring|Finger|Jewel|Stone
+STAGECRAFT|Theater|Machines|Scene|Set
+CLAPPERBOARD|Film|Take|Action|Shoot
+DOLLY SHOT|Film|Camera|Rails|Movement
+CLOSE UP|Film|Face|Near|Framing
+LOW ANGLE|Film|Below|Camera|Angle
+DUBBING|Voices|Film|Translate|Actor
+SUBTITLES|Text|Film|Bottom|Original version
+USHER|Cinema|Flashlight|Seat|Guide
+PROSCENIUM|Theater|Stage|Front|Curtain
+ENTRACTE|Theater|Break|Pause|Interval
+TROLLEYBUS|Bus|Wires|Electric|Pole
+HYDROFOIL|Boat|Fast|Foils|Ferry
+AUTOGYRO|Aircraft|Rotor|La Cierva|Fly
+ULTRALIGHT|Plane|Light|Motor|Fly
+QUAD BIKE|Motorbike|Four wheels|Countryside|ATV
+UNICYCLE|One wheel|Circus|Balance|Pedals
+TANDEM|Bicycle|Two|Pedals|Couple
+CALASH|Carriage|Horse|Seville|Ride
+TUKTUK|Motor rickshaw|Thailand|Taxi|Three wheels
+FARMSTEAD|Estate|Andalusia|Country|House
+HORREO|Granary|Galicia|Pillars|Corn
+STILT HOUSE|House|Piles|Water|Lake
+HUT|Cabin|Straw|Mud|Humble
+BUNGALOW|House|One floor|Camping|Beach
+DETACHED|House|Garden|Pool|Suburbs
+TOWNHOUSE|House|Wall|Row|Estate
+PENTHOUSE|Flat|Top|Terrace|Upstairs
+DUPLEX|Flat|Two floors|Stairs|Apartment
+LOFT FLAT|Warehouse|Open plan|Industrial|Home
+SMALL PALACE|Mansion|Little|Stately|House
+CANYONING|Sport|Canyon|Water|Jumps
+ABSEILING|Rope|Descend|Wall|Harness
+TREKKING|Walk|Mountain|Route|Backpack
+DINGHY|Sport|Boat|Optimist|Wind
+FREEDIVING|Breath|Dive|Hold|Apnea
+HORSE RIDING|Horses|Jumps|Rider|Sport
+BEE EATER|Bird|Colorful|Eats bees|Beak
+BLUE TIT|Bird|Small|Blue|Feeder
+CHAFFINCH|Bird|Darwin|Song|Beak
+WAGTAIL|Bird|Tail|Wags|White
+REDSTART|Bird|Red tail|Rooftops|Small
+WARBLER|Bird|Small|Song|Scrub
+CRESTED LARK|Bird|Crest|Field|Lark
+NIGHT HERON|Bird|Heron|Nocturnal|Plume
+EGRET|Bird|Heron|Cattle|White
+GLOSSY IBIS|Bird|Ibis|Curved bill|Dark
+STILT BIRD|Bird|Long legs|Red|Pond
+PLOVER|Bird|Beach|Wader|Small
+REDSHANK|Bird|Red legs|Wader|Marsh
+SANDPIPER|Bird|Shore|Runs|Flock
+CURLEW|Bird|Curved bill|Long|Coast
+SNIPE|Bird|Long bill|Zigzag|Wetland
+WOODCOCK|Bird|Snipe|Forest|Long bill
+OYSTERBIRD|Bird|Orange bill|Black and white|Mussels
+TERN|Bird|Sea swallow|Fishing|Dive
+SKUA|Bird|Pirate|Steals|Gulls
+RAZORBILL|Bird|Penguin|North|Thick bill
+GUILLEMOT|Bird|Cliff|Diver|Black and white
+STONE MARTEN|Marten|Henhouse|Night|Mustelid
+PECCARY|Boar|America|Herd|Snout
+JAGUARUNDI|Feline|America|Small|Grey
+SAIGA|Antelope|Nose|Steppe|Big
+MOUFLON|Ram|Horns|Mountain|Wild
+CHAMOIS|Goat|Pyrenees|Jump|Peaks
+IBEX|Gredos|Horns|Rocks|Male
+CARIBOU|Reindeer|Canada|Migration|Antlers
+WAPITI|Deer|America|Big|Rut
+CLAVICHORD|Keyboard|Old|Strings|Bach
+SPINET|Keyboard|Harpsichord|Small|Baroque
+CELESTA|Keyboard|Bells|Fairy|Nutcracker
+ZAMBOMBA|Christmas|Carol|Reed|Rub
+RATCHET|Noise|Spin|Holy Week|Wood
+DULZAINA|Wind|Castile|Festivals|Drum
+GUIRO|Percussion|Scrape|Gourd|Salsa
+BELL LYRE|Bars|Metal|Mallets|Bells
+EUPHONIUM|Wind|Brass|Band|Tuba
+HELICON|Tuba|March|Wraps|Band
+GRAND BASSOON|Wind|Deep|Wood|Orchestra
+OTTAVINO|Flute|Small|High|Shrill
+BRACE|Drill|Manual|Crank|Carpenter
+MORTISER|Chisel|Wood|Hammer|Carpenter
+GOUGE|Chisel|Curved|Carve|Wood
+AWL|Punch|Leather|Cobbler|Pierce
