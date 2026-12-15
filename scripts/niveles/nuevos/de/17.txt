@@ -1,0 +1,500 @@
+ZUR SACHE|Direkt|Ohne Umweg|Kurz|Wesentlich
+INS SCHWARZE|Treffer|Ziel|Genau|Mitte
+SAUTEUER|Teuer|Preis|Vermögen|Kosten
+KEIN AUGE ZU|Schlaflos|Nacht|Wach|Wälzen
+SICH SCHÄMEN|Rot|Peinlich|Schüchtern|Verlegen
+UM ERLAUBNIS|Darf ich|Erlauben|Höflich|Bitte
+NOTIZ|Hinweis|Zettel|Abwesend|Ausrichten
+IN RUHE LASSEN|Stören|Frieden|Allein|Genug
+FRANKIEREN|Brief|Post|Umschlag|Kleben
+FLECKWEG|Kleidung|Bleiche|Reiben|Sauber
+TAXI RUFEN|Hand|Straße|Stand|Auto
+WELLE NEHMEN|Surfen|Brett|Meer|Paddeln
+GLÜCK BRINGEN|Klee|Amulett|Glück|Hufeisen
+ZEITVERTREIB|Warten|Beschäftigen|Weile|Vorher
+KACKA MACHEN|Baby|Töpfchen|Windel|Kind
+KNOTEN BINDEN|Krawatte|Seil|Binden|Schnürsenkel
+PINZETTE|Finger|Greifen|Baby|Zeigefinger
+TIEFPUNKT|Schlimmste|Unten|Sinken|Krise
+EIN BIERCHEN|Bier|Kneipe|Freunde|Krug
+PLATZ NEHMEN|Setzen|Stuhl|Einladen|Bitte
+NACHTSCHRANK|Bett|Lampe|Schublade|Schlafzimmer
+OHRSTÖPSEL|Lärm|Schlafen|Schwimmbad|Ohr
+SPANNLAKEN|Matratze|Gummi|Bett|Ecken
+BETTBEZUG|Decke|Bett|Winter|Daunen
+TAGESDECKE|Bett|Abdecken|Stoff|Schlafzimmer
+HARTE MATRATZ|Rücken|Bett|Fest|Schlafen
+RUTSCHAUTO|Baby|Räder|Laufen|Spielzeug
+ZAHNUNGSRING|Zähne|Baby|Zahnfleisch|Gummi
+BABYTRAGE|Tuch|Baby|Brust|Spaziergang
+ZONK|Spiel|Wand|Stehen|Kinder
+RINGELREIHEN|Hände|Kreis|Lied|Kinder
+BUGGY|Baby|Spaziergang|Räder|Klappbar
+TAUCHROHR|Atmen|Wasser|Fische|Brille
+STRANDTUCH|Sand|Liegen|Trocknen|Sonne
+GROSSE WELLE|Meer|Gischt|Surfen|Brandung
+HAFENMOLE|Steine|Strand|Spaziergang|Meer
+KÖPFER|Wasser|Baden|Pool|Schnell
+BLAUE PISTE|Ski|Schnee|Leicht|Abfahrt
+SKIPASS|Ski|Lift|Gebiet|Ticket
+TÜTENSUPPE|Schnell|Pulver|Wasser|Nudeln
+WEICHES EI|Wasser|Dotter|Minuten|Eierbecher
+FRISCHER SAFT|Orange|Pressen|Frühstück|Glas
+EISTÜTE|Eis|Waffel|Kugel|Kegel
+EISBECHER|Eis|Becher|Löffel|Kugeln
+VOLLMILCH|Kuh|Tüte|Fett|Frühstück
+HAARE WASCHEN|Shampoo|Dusche|Kopf|Schaum
+OBST WASCHEN|Hahn|Apfel|Essen|Wasser
+HUND BADEN|Haustier|Shampoo|Wanne|Nass
+HANDWÄSCHE|Seife|Becken|Zart|Teil
+REINIGEN|Anzug|Mantel|Ohne Wasser|Laden
+WÄSCHE LEGEN|Schrank|Stapel|Ordnen|T Shirts
+BETT HÜTEN|Krank|Ruhe|Grippe|Liegen
+PARKLÜCKE|Parken|Auto|Runden|Lücke
+ZEITVERLUST|Nutzlos|Uhr|Vergeuden|Trödeln
+FRUCHTBLASE|Geburt|Schwanger|Baby|Klinik
+WÄNDE MALERN|Pinsel|Wände|Rolle|Farbe
+OBST KAUFEN|Gemüseladen|Kilo|Äpfel|Markt
+WOHNUNGSKAUF|Kredit|Bank|Eigentum|Schlüssel
+LEERES GEREDE|Täuschen|Versprechen|Lügen|Nichts
+SEIN GLÜCK|Versuchen|Lotto|Wagen|Zufall
+ANPROBE|Kabine|Größe|Spiegel|Laden
+KEINEN BISSEN|Essen|Hunger|Nichts|Teller
+EINS UND EINS|Folgern|Hinweise|Verstehen|Detektiv
+MASCHE BINDEN|Geschenk|Band|Haare|Masche
+STROM SPERREN|Rechnung|Stromausfall|Firma|Unbezahlt
+KNOBI SCHÄLEN|Küche|Zehen|Geruch|Haut
+EI BRATEN|Pfanne|Öl|Dotter|Ei
+SARDINEN|Glut|Strand|Spieß|Fisch
+EIER KOCHEN|Topf|Hart|Minuten|Wasser
+NUDELN KOCHEN|Spaghetti|Topf|Wasser|Salz
+SAHNE MACHEN|Schneebesen|Steif|Nachtisch|Mixer
+BRÖSEL REIBEN|Reibe|Alt|Panieren|Krümel
+AUFSTRICH|Toast|Messer|Brot|Dose
+EINSCHENKEN|Glas|Flasche|Kellner|Tisch
+HAND REICHEN|Helfen|Gruß|Anbieten|Arm
+ROMAN LESEN|Seiten|Sofa|Roman|Lesen
+HANDLESEN|Handfläche|Zukunft|Linien|Wahrsagerin
+MENÜ LESEN|Restaurant|Speisen|Gerichte|Wählen
+DOPPELKOPF|Karten|Kneipe|Reizen|Runde
+ZOCKEN|Konsole|Controller|Spiel|Sofa
+UHRZEIT|Zeit|Handgelenk|Eile|Spät
+AUFS HANDY|Bildschirm|Nachrichten|Sucht|Tasche
+SEITENBLICK|Heimlich|Seite|Augen|Spähen
+SPIEL SCHAUEN|Fußball|Fernseher|Kneipe|Tor
+FOTOS ANSEHEN|Album|Erinnerungen|Handy|Reise
+NACH ROSEN|Blumen|Parfum|Garten|Duft
+FRISCHER DUFT|Bleiche|Weichspüler|Haus|Sauber
+STINKEN|Gestank|Nase|Müll|Mief
+STROM ZAHLEN|Rechnung|Elektrizität|Monat|Abschlag
+IN RATEN|Monatlich|Kaufen|Finanzieren|Kredit
+STREICHE|Witze|April|Lachen|Reinlegen
+SOHLEN|Laufen|Schuhe|Gehen|Straße
+WASSER SPAREN|Hahn|Dusche|Zudrehen|Dürre
+BABY BADEN|Wanne|Lauwarm|Seife|Handtuch
+KIND ANZIEHEN|Kleidung|Morgen|Knöpfen|Schule
+GALA KLEIDUNG|Elegant|Anzug|Gala|Etikette
+GRAU WERDEN|Alt|Weiße Haare|Alter|Jahre
+LÜFTEN|Fenster|Öffnen|Frische Luft|Morgen
+DIESEL TANKEN|Tankstelle|Zapfsäule|Tank|Rüssel
+HOLZ AUFLEGEN|Kamin|Feuer|Scheit|Schüren
+BREMSE TRETEN|Anhalten|Stoppen|Auto|Ruhe
+SPÄT HEIM|Nacht|Morgengrauen|Party|Eltern
+ZU SICH KOMMEN|Ohnmacht|Aufwachen|Schwindel|Bewusst
+AUF EIN BIER|Kneipe|Bier|Freunde|Feierabend
+DAVONGEHEN|Gehen|Schritt|Unverletzt|Fuß
+HEIMKOMMEN|Tür|Schlüssel|Zurück|Zuhause
+WEIT KOMMEN|Erfolg|Zukunft|Siegen|Ziel
+DRANKOMMEN|Nummer|Schlange|Geduld|Schalter
+KRÄNKELN|Krank|Bett|Fieber|Arzt
+IM STRESS|Beschäftigt|Arbeit|Hektik|Keine Zeit
+LAUNISCH|Wütend|Laune|Grummelig|Mieser Tag
+STIMMLOS|Stimme|Hals|Rau|Schreien
+VERHEIRATET|Ring|Hochzeit|Mann|Frau
+LEDIG|Frei|Partner|Ohne Ring|Flirten
+STÄDTER|Asphalt|Urban|Gebäude|Lärm
+DÖRFLER|Land|Platz|Feste|Ländlich
+LINKSHÄNDIG|Links|Hand|Schreiben|Rechtshänder
+VERFROREN|Kälte|Decke|Pulli|Heizung
+SCHNELL WARM|Hitze|Schwitzen|Fächer|Sommer
+SÜSSMAUL|Süßes|Zucker|Schokolade|Nachtisch
+VERSCHÄMT|Scham|Still|Rot|Zurückhaltend
+AUFGERÄUMT|Ordnung|Sauber|Schubladen|Organisiert
+KNAUSRIG|Knauserig|Geld|Knickrig|Zahlen
+SPENDABEL|Geben|Teilen|Schenken|Einladen
+VERLÄSSLICH|Vertrauen|Treu|Geheimnis|Wort
+LANGWEILER|Öde|Fade|Flach|Trocken
+LIEB|Freundlich|Angenehm|Herzlich|Sympathisch
+ZELTURLAUB|Zelt|Schlafsack|Berg|Feuer
+WALLFAHRT|Fest|Kapelle|Wagen|Jungfrau
+BUMMELN|Gehen|Park|Nachmittag|Schlendern
+AUFS DORF|Großeltern|Sommer|Land|Kirmes
+VOLL IM STRESS|Hektik|Beschäftigt|Pausenlos|Viel
+ZEITPUFFER|Zeit|Reichlich|Spielraum|Übrig
+KNAPP|Zeit|Eilig|Eng|Gerade so
+VOLLGAS|Maximum|Party|Schnell|Alles
+TRAUERN|Schwarz|Beerdigung|Schmerz|Kleidung
+IN SCHALE|Anzug|Elegant|Gala|Fliege
+VOM ROST|Glut|Fleisch|Rost|Feuer
+AUF DEM RÜCKW|Rückkehr|Ecke|Zurück|Später
+MIT GEWALT|Gezwungen|Unfreiwillig|Zwang|Gegen
+NACH KARTE|Restaurant|Wählen|Menü|Gerichte
+AUSSTEHEND|Warten|Offen|Aufmerksam|Geduld
+IN SICHT|Sehen|Augen|Vorn|Klar
+MODISCH|Trend|Kleidung|Modern|Stil
+AUF DAUER|Zukunft|Zeit|Ende|Später
+AUF ANHIEB|Sofort|Versuch|Schnell|Eins
+DREIMAL|Drei|Versuch|Endlich|Mal
+INS BLAUE|Ohne Plan|Spontan|Reise|Risiko
+AB INS BETT|Schlafen|Kinder|Nacht|Pyjama
+ZU TISCH|Essen|Rufen|Setzen|Teller
+RAUSWURF|Draußen|Kündigung|Rauswerfen|Gehen
+GÄNSEBRETT|Brett|Würfel|Felder|Brücke
+NACH DEM ESSEN|Plaudern|Kaffee|Danach|Mittag
+AKTION|Preis|Billig|Rabatt|Laden
+SALE|Januar|Läden|Rabatt|Shoppen
+GELIEHEN|Leihen|Fremd|Zurückgeben|Zeit
+ZUR MIETE|Wohnung|Auto|Monat|Mieter
+MARKENWARE|Kleidung|Logo|Teuer|Label
+ALLTAGS|Normal|Kleidung|Täglich|Tage
+SONNTAGSROCK|Schick|Kleidung|Kirche|Beste
+WIRKLICH|Ernsthaft|Echt|Wahr|Ehrlich
+ZUM SCHEIN|Falsch|Spielzeug|Witz|Gespielt
+IM URLAUB|Sommer|Erholung|Reise|Strand
+AUF REISEN|Weg|Koffer|Strecke|Tourismus
+ALLERLEI|Verschieden|Viel|Jede Art|Sortiert
+NOTDIENST|Apotheke|Arzt|Nacht|Schicht
+IM STEHEN|Aufrecht|Hoch|Nicht sitzen|Fest
+AUS SEIDE|Stoff|Glatt|Tuch|Glanz
+AUS WOLLE|Schaf|Pulli|Warm|Knäuel
+AUS BAUMWOLLE|T Shirt|Stoff|Weiß|Pflanze
+AUS LEDER|Jacke|Haut|Tasche|Gürtel
+AUS PAPIER|Blatt|Flieger|Boot|Serviette
+AUS PAPPE|Karton|Umzug|Braun|Recyceln
+AUS GLAS|Becher|Zerbrechlich|Fenster|Durchsichtig
+AUS HOLZ|Baum|Tisch|Schreiner|Eiche
+AUS PLASTIK|Flasche|Tüte|Recyceln|Verpackung
+DUSCHWAND|Dusche|Glas|Wanne|Wasser
+ENTFERNER|Nägel|Aceton|Lack|Watte
+WÄSCHKLAMMER|Aufhängen|Leine|Halten|Wäsche
+TÜRRIEGEL|Tür|Schließen|Bad|Sicherung
+PODEST|Treppe|Stock|Nachbarn|Türen
+ROLLO|Fenster|Stoff|Runter|Licht
+SOCKELLEISTE|Wand|Boden|Kante|Holz
+WANDLEUCHTE|Lampe|Wand|Licht|Befestigen
+STEHLAMPE|Wohnzimmer|Hoch|Licht|Ecke
+SOFADECKE|Zudecken|Nickerchen|Kalt|Film
+COUCHTISCH|Wohnzimmer|Sofa|Kaffee|Zeitschriften
+TOASTMAKER|Toasten|Käse|Brot|Gerät
+STOCHERDOSE|Tisch|Zähne|Kneipe|Holz
+OHNE ANGST|Mutig|Wagen|Tapfer|Springen
+OHNE PAUSE|Ständig|Durchgehend|Immer|Die ganze Zeit
+OHNE SALZ|Fade|Diät|Blutdruck|Essen
+STILLWASSER|Wasser|Flasche|Natur|Blasen
+KEIN PROBLEM|Leicht|Gut|Ruhig|Klar
+UNANGEMELDET|Überraschung|Plötzlich|Kommen|Unerwartet
+SPRACHLOS|Stumm|Staunen|Still|Beeindruckt
+OHNE LUST|Faul|Unlust|Apathie|Gezwungen
+ZIELLOS|Verloren|Umherirren|Ohne Ziel|Bummeln
+ABGEBRANNT|Arm|Geld|Ruiniert|Taschen
+OHNE PLAN|Spontan|Frei|Nichts|Samstag
+OHNE TERMIN|Friseur|Kommen|Arzt|Warten
+OHNE AUTO|Laufen|Bus|Zu Fuß|Verkehr
+ÄRMELLOS|Top|Arme|Sommer|Träger
+FLACHE SCHUHE|Schuhe|Flach|Ballerinas|Bequem
+OHNE GRÄTEN|Fisch|Sauber|Filet|Kinder
+ENTSTEINT|Oliven|Kern|Einfach|Entfernt
+OHNE HAUT|Geschält|Huhn|Obst|Nackt
+KERNLOS|Trauben|Melone|Kerne|Obst
+GNADENLOS|Grausam|Hart|Unerbittlich|Wild
+IN RUHE|Langsam|Ruhig|Relax|Ohne Eile
+BEHUTSAM|Zerbrechlich|Achtsam|Achtung|Langsam
+LIEBEVOLL|Liebe|Zart|Sorgfalt|Herz
+ZU SPÄT|Spät|Zug|Flugzeug|Warten
+BEIZEITEN|Früh|Vorher|Vorausplanen|Puffer
+MIT POMMES|Steak|Frittiert|Ei|Teller
+MIT KÄSE|Pizza|Überbacken|Geschmolzen|Burger
+MIT ZITRONE|Wasser|Tee|Pressen|Sauer
+MIT SAHNE|Erdbeeren|Kaffee|Nachtisch|Weiß
+MIT TOMATE|Brot|Nudeln|Soße|Rot
+MIT ZWIEBEL|Omelett|Debatte|Hacken|Weinen
+PIKANT|Chili|Heiß|Brennt|Peperoni
+MIT ALLEM|Komplett|Burger|Extra|Voll
+REDUZIERT|Rabatt|Preis|Gutschein|Angebot
+MIT DER LUPE|Detail|Prüfen|Klein|Schauen
+MIT DEN HÄNDEN|Essen|Finger|Greifen|Anfassen
+IN SANDALEN|Strand|Füße|Sommer|Pool
+IN STIEFELN|Regen|Berg|Füße|Winter
+MIT BART|Lippe|Haare|Herr|Schnurrbart
+MIT PONY|Stirn|Haare|Frisur|Schneiden
+MIT ZÖPFEN|Haare|Mädchen|Frisur|Flechten
+LOCKIG|Haare|Locken|Wellen|Frisur
+GESPRENKELT|Nase|Gesicht|Rothaarig|Punkte
+MIT SPANGE|Zähne|Kieferorthopäde|Lächeln|Draht
+GOTT SEI DANK|Glücklich|Puh|Glück|Gut
+LEIDER|Schade|Bedauern|Schlecht|Traurig
+ÜBRIGENS|Wechsel|Thema|Außerdem|Erinnern
+ZUMINDEST|Minimum|Wenigstens|Etwas|Trost
+INNERLICH|Inneres|Hohl|Herz|Drinnen
+ÄUSSERLICH|Äußeres|Aussehen|Oberfläche|Fassade
+DA OBEN|Hoch|Darüber|Gipfel|Decke
+DA UNTEN|Tief|Darunter|Boden|Grund
+VORNE|Front|Voraus|Erster|Gesicht
+VON HINTEN|Rücken|Hinten|Heck|Verstecken
+HIER HERUM|Nah|Diese Gegend|Zone|Viertel
+AUF DEM WEG|Strecke|Weg|Reise|Währenddessen
+PER POST|Brief|Umschlag|Paket|Senden
+TELEFONISCH|Anrufen|Reden|Handy|Leitung
+STUNDENWEISE|Zahlen|Arbeit|Mieten|Uhr
+TAGEWEISE|Miete|Vertrag|Woche|Kalender
+PRO KOPF|Person|Jeder|Zahlen|Preis
+ÜBERRASCHEND|Unerwartet|Plötzlich|Erwischt|Schock
+AUS IRRTUM|Unabsichtlich|Fehler|Irrtum|Ups
+GEDANKENLOS|Vergessen|Abgelenkt|Unabsichtlich|Fehler
+AUS LAUNE|Lust|Einfach so|Geschmack|Wollen
+AUS SPASS|Vergnügen|Wille|Wollen|Hobby
+AUS LIEBE|Herz|Paar|Gefühl|Lieben
+FÜRS GELD|Kohle|Interesse|Zahlen|Euro
+HIER ESSEN|Bar|Hier|Kaffee|Oder mitnehmen
+FÜR IMMER|Ewig|Endlos|Nie|Immer
+GAR NICHT|Nichts|Nutzlos|Keineswegs|Null
+NICHT SO WILD|Übertreiben|Drama|Schlimm|So schlimm
+ZU ALLEM ÜBEL|Obendrein|Dazu|Das Schlimmste|Gipfel
+FÜR MORGEN|Hausaufgaben|Frist|Morgen|Offen
+ZUM ABENDBROT|Abend|Menü|Gericht|Essen
+FÜR ZWEI|Paar|Tisch|Portion|Dinner
+FÜR KINDER|Kindlich|Kleine|Spielzeug|Alter
+AB ACHTZEHN|Große|Alter|Achtzehn|Ernst
+ALS GESCHENK|Einpacken|Geschenk|Papier|Schleife
+IM SPASS|Witz|Spielen|Nicht ernst|Necken
+ZEITVERSETZT|Aufgezeichnet|TV|Später|Nicht live
+IM JOGGER|Sport|Bequem|Kleidung|Zuhause
+IM HANDTUCH|Dusche|Raus|Nass|Eingewickelt
+MIT DEM RAD|Treten|Räder|Radweg|Helm
+MIT DEM ROLLER|Räder|Stadt|Elektro|Gehweg
+IN EINER REIHE|Hintereinander|Schlange|Reihe|Schule
+IM KREISLAUF|Rund|Ring|Sitzen|Gruppe
+IM TEAM|Gruppe|Zusammen|Kollegen|Vereint
+AUF DEM SOFA|Wohnzimmer|Liegend|TV|Kissen
+IN DER REIHE|Warten|Reihe|Dran|Letzter
+AN DER TÜR|Eingang|Klingel|Schwelle|Warten
+AN DER ECKE|Straße|Kreuzung|Abbiegen|Winkel
+AUF DEM BALKON|Lehnen|Geländer|Pflanzen|Fassade
+TERRASSE|Bar|Sonne|Tisch|Draußen
+IM AUFZUG|Knöpfe|Stockwerke|Hoch|Spiegel
+IM STAU|Verkehr|Autos|Stehen|Hupen
+IM PARK|Schaukeln|Bäume|Bänke|Kinder
+IN DER PAUSE|Schulhof|Brot|Spielen|Schule
+AM STRAND|Sand|Meer|Schirm|Sonne
+IM SCHWIMMBAD|Wasser|Badeanzug|Chlor|Schwimmen
+IM SCHNEE|Kalt|Weiß|Ski|Schlitten
+AUF DEM LAND|Natur|Bäume|Kühe|Frische Luft
+IM BÜRO|Arbeit|Schreibtisch|Computer|Chef
+AUF DEM MARKT|Stände|Obst|Fisch|Kaufen
+IM SUPERMARKT|Wagen|Gänge|Kasse|Einkauf
+AUF DER BANK|Geld|Automat|Konto|Schalter
+SO SCHÖN|Glück|Froh|Gut|Fest
+WIE HÜBSCH|Schön|Attraktiv|Elegant|Kompliment
+WIE HÄSSLICH|Schrecklich|Hässlich|Scheußlich|Komisch
+SO EIN LÄRM|Krach|Chaos|Leute|Radau
+SO EIN QUATSCH|Unsinn|Absurd|Blödsinn|Sinnlos
+KRASS|Unglaublich|Wahnsinn|Brutal|Genial
+DER BESTE|Genie|Held|Bravo|Star
+WIE GROSS|Riesig|Gigant|Größe|Enorm
+SCHRECKLICH|Grauen|Furchtbar|Angst|Hässlich
+DESASTER|Chaos|Ruin|Schlecht|Katastrophe
+SO EIN PECH|Unglück|Pechvogel|Mist|Schicksal
+DREIST|Kess|Unverschämt|Frech|Schamlos
+VOLLER ERFOLG|Triumph|Applaus|Gewinnen|Bravo
+SO EIN NEID|Eifersucht|Wollen|Fremd|Grün
+HERRLICH|Genuss|Köstlich|Lecker|Entspannung
+NULL BOCK|Faul|Unlust|Sofa|Gähnen
+DIESER GERUCH|Nase|Gestank|Duft|Riechen
+SO EIN KRACH|Lärm|Radau|Stören|Ohren
+WIE STILL|Pst|Stumm|Nichts|Ruhig
+SO VIELE LEUTE|Menge|Voll|Menschen|Gedränge
+WAS FÜR WETTER|Klima|Regen|Sonne|Wetter
+WAS FÜR EIN TAG|Lang|Anstrengend|Heute|Erschöpft
+DIESE NACHT|Party|Morgengrauen|Schlaflos|Dunkel
+WARUM NICHT|Ermutigen|Versuchen|Okay|Frage
+UND JETZT|Weiter|Zweifel|Danach|Plan
+MAL SEHEN|Schauen|Prüfen|Sehen|Neugier
+LOS|Auf geht s|Mut|Komm|Schnell
+ACH WAS|Ungläubig|Echt|Niemals|Lüge
+HILFE HILFE|Rettung|Not|Schrei|Gefahr
+HALTET DIEB|Raub|Schreien|Tasche|Polizei
+VERZEIHUNG|Pardon|Leid tun|Fehler|Höflich
+KEINE URSACHE|Danke|Antwort|Bitte|Höflich
+DIR AUCH|Danke|Gleich|Zurück|Antwort
+GLEICHFALLS|Ebenso|Wunsch|Froh|Antwort
+GESUNDHEIT|Niesen|Hatschi|Wohl|Nase
+SETZ DICH|Stuhl|Sitzen|Einladen|Ausruhen
+MACH ES DIR|Entspannen|Sofa|Gast|Zuhause
+WIE ZU HAUSE|Bequem|Gast|Heim|Vertrauen
+KEINE SORGE|Ruhe|Entspannt|Locker|Gelassen
+SCHEISSEGAL|Ignorieren|Vorbei|Taub|Nichts
+NAJA|Gleichgültig|Mittel|Normal|Mäßig
+UNGEFÄHR|Etwa|Mittel|Fast|So lala
+MITTELMÄSSIG|Normal|Nicht gut|Nicht schlecht|So lala
+FURCHTBAR|Sehr schlecht|Schrecklich|Mies|Desaster
+GENIAL|Super|Fantastisch|Perfekt|Gut
+ERSTKLASSIG|Toll|Super|Unglaublich|Sehr gut
+SUPERLECKER|Köstlich|Lecker|Ausgezeichnet|Fein
+MIES|Schrecklich|Furchtbar|Übel|Schlecht
+KALTER KAFFEE|Tasse|Vergessen|Lau|Spät
+ALTES BROT|Gestern|Krümel|Reiben|Hart
+VOLLKORNBROT|Ballaststoffe|Kleie|Dunkel|Weizen
+KRANWASSER|Krug|Hahn|Gratis|Glas
+LAUES WASSER|Lau|Baby|Bad|Nicht kalt
+KALTE SUPPE|Gazpacho|Sommer|Tomate|Schale
+SCHWARZREIS|Tinte|Tintenfisch|Paella|Aioli
+HAFERBREI|Hafer|Mehl|Löffel|Frühstück
+GRIEBEN|Speck|Knusprig|Frittiert|Snack
+MINIBRÖTCHEN|Brot|Bar|Klein|Tapas
+BRAVAS|Kartoffeln|Scharf|Soße|Tapas
+ALTER KÄSE|Gereift|Schaf|Kräftig|Würzig
+SCHASCHLIK|Spieß|Fleisch|Gewürze|Stäbchen
+ESSENSZEIT|Abend|Tisch|Rufen|Hunger
+ZEIT ZU GEHEN|Abschied|Spät|Gehen|Aufstehen
+KAFFEEZEIT|Pause|Büro|Tasse|Kurz
+FEIERABEND|Stempeln|Zug|Arbeit|Ende
+ÜBERSTUNDE|Arbeit|Bezahlen|Mehr|Schicht
+FREISTUNDE|Unterricht|Lücke|Schule|Kein Lehrer
+FESTTAG|Frei|Arbeitsfrei|Kalender|Rot
+REGENTAG|Schirm|Pfützen|Grau|Drinnen
+STRANDTAG|Handtuch|Sand|Sonne|Badehose
+IM GRÜNEN|Picknick|Decke|Vesper|Ausflug
+WÄSCHETAG|Maschine|Aufhängen|Klammern|Wäsche
+MARKTTAG|Stände|Platz|Wöchentlich|Kaufen
+LOHNTAG|Gehalt|Lohn|Monatsende|Bekommen
+VATERTAG|Papa|Himmelfahrt|Geschenk|Bollerwagen
+MUTTERTAG|Mama|Mai|Geschenk|Blumen
+WERKTAG|Arbeit|Montag|Woche|Büro
+SONNENTAG|Licht|Warm|Schön|Spaziergang
+SCHNEETAG|Weiß|Kalt|Schneemann|Schulfrei
+HOCHZEITSTAG|Brautpaar|Kirche|Feier|Kleid
+WELLNESSTAG|Erholung|Spa|Sofa|Ruhig
+GLÜCKSTAG|Glück|Gewinnen|Alles klappt|Lotto
+PERFEKTER TAG|Perfekt|Alles gut|Genial|Komplett
+MISTTAG|Schlecht|Regen|Alles schief|Furchtbar
+DREIKÖNIG|Geschenke|Januar|Könige|Kinder
+KINOABEND|Sofa|Popcorn|Decke|TV
+TIEFE NACHT|Dunkel|Spät|Ohne Licht|Mitternacht
+BRAUTNACHT|Brautpaar|Hotel|Frisch verheiratet|Flitterwochen
+SCHRECK|Angst|Augen|Blass|Überraschung
+POKERFACE|Ernst|Ausdruckslos|Starr|Karten
+EKELGESICHT|Ekel|Grimasse|Essen|Ablehnung
+ENGELCHEN|Brav|Unschuldig|Kind|Süß
+TRAUERMIENE|Traurig|Augen|Mitleid|Schmollen
+DUMMER BLICK|Doof|Gaffen|Offener Mund|Blöd
+VERBLÜFFT|Staunen|Offener Mund|Überraschung|Platt
+EIN KUMMER|Schmerz|Traurigkeit|Schlechte Zeit|Problem
+AUSRUTSCHER|Boden|Nass|Fallen|Rutschen
+EIN STOLPERN|Fuß|Stein|Stolpern|Fast fallen
+EIN KRATZER|Katze|Krallen|Haut|Schramme
+BLACKOUT|Licht|Dunkel|Unterbrechung|Kerzen
+EIN TIEF|Stimmung|Trauer|Müdigkeit|Unten
+EIN HOCH|Euphorie|Energie|Freude|Oben
+HEISSHUNGER|Lust|Schwanger|Gier|Essen
+EINE RUNDE|Spaziergang|Drehen|Viertel|Umrunden
+RUNDE BIER|Bar|Ausgeben|Gläser|Dran
+STANDPAUKE|Schimpfen|Schreie|Streit|Wut
+PFUSCH|Schlecht gemacht|Reparatur|Desaster|Schnell
+EINE MACKE|Besessenheit|Gewohnheit|Seltsam|Tick
+HUNGERLOHN|Wenig|Gehalt|Nichts|Lächerlich
+GUTER DEAL|Billig|Leicht|Deal|Glück
+EINE PANNE|Kaputt|Auto|Werkstatt|Fehler
+EINE BLASE|Schuh|Ferse|Haut|Neu
+EIN SPLITTER|Holz|Finger|Stecken|Stechen
+EIN WEILCHEN|Kurz|Zeit|Moment|Bisschen
+EIN KÄFFCHEN|Tasse|Café|Pause|Kaffee
+WASSERGLAS|Durst|Hahn|Trinken|Glas
+TEETASSE|Aufguss|Beutel|Heiß|Englisch
+STÜCK BROT|Laib|Essen|Stück|Krume
+AUF REISE|Koffer|Urlaub|Flugzeug|Ziel
+TÜV|Auto|Prüfung|Inspektion|Plakette
+EGAL SEIN|Gleichgültig|Lässig|Ignorieren|Nichts
+ZUR KASSE|Zahlen|Laden|Kassierer|Bon
+VORBEIGEHEN|Ignorieren|Weitergehen|Nicht halten|Grüßen
+SICH STOSSEN|Beule|Tisch|Bein|Schmerz
+IN DIE HOSE|Kind|Klo|Einhalten|Windel
+GROSS WERDEN|Wachsen|Alter|Jahre|Reifen
+AUFHOLEN|Aktuell|Nachrichten|Neues|Wiederholen
+RÜCKZIEHER|Bereuen|Zurückziehen|Angst|Nicht tun
+PLEITEGEHEN|Sinken|Schiff|Scheitern|Ruin
+AUSZUG|Unabhängig|Wohnung|Koffer|Eltern
+NEUGEBORENES|Baby|Geburt|Klinik|Winzig
+VOLLER BAUCH|Verdauung|Warten|Baden|Satt
+HALBPENSION|Hotel|Frühstück|Abendessen|Verpflegung
+HALBES KILO|Gramm|Gewicht|Fünfhundert|Waage
+SECHS EIER|Sechs|Eier|Schachtel|Hälfte
+KEHRTWENDE|Drehen|Zurück|Umdrehen|Halb
+VORMITTAG|Imbiss|Elf|Pause|Brot
+VESPERZEIT|Kaffee|Fünf|Kuchen|Später
+BOBFRISUR|Haare|Schultern|Schnitt|Friseur
+HALB WACH|Müde|Aufwachen|Gähnen|Dösig
+HALB VOLL|Glas|Optimist|Hälfte|Wasser
+HALBBRUDER|Vater|Mutter|Familie|Bruder
+DAS HALBE DORF|Viele Leute|Fest|Nachbarn|Alle
+DREIVIERTEL|Stunde|Mantel|Uhr|Bruch
+ZWEI ZU ZWEI|Unentschieden|Stand|Fußball|Gleich
+TROPFENWEISE|Hahn|Tropf|Langsam|Nach und nach
+AUF AUGENHÖHE|Gleich|Vertrauen|Gesicht|Duzen
+LINKS RUM|Umgekehrt|Pulli|Innen außen|Drehen
+BLIND|Augen zu|Ohne Sehen|Tasten|Binde
+HÜPFEND|Springen|Hopsen|Frosch|Hase
+SCHULTERN|Tragen|Sieger|Held|Heben
+SCHREIEND|Stimmen|Brüllen|Laut|Streiten
+LAUT LACHEN|Lachen|Laut|Gelächter|Witz
+IN HAST|Rennen|Schnell|Fliegen|Hast
+MIT BLEISTIFT|Schreiben|Radieren|Grafit|Zeichnung
+ZUR UNZEIT|Spät|Unpassend|Seltsam|Essen
+ZWÖLF UHR|Zwölf|Nacht|Uhr|Glocken
+GROSSCOUSIN|Familie|Onkel|Entfernt|Verwandt
+GROSSONKEL|Familie|Opa|Bruder|Älter
+MITBEWOHNER|Teilen|Miete|Küche|WG
+PUTZFRAU|Putzen|Haus|Stunden|Hilfe
+ORDNUNGSAMT|Beamter|Strafzettel|Rathaus|Verkehr
+KLASSENCHAT|Eltern|Gruppe|Handy|Infos
+SPRECHSTUNDE|Lehrer|Eltern|Treffen|Stunde
+ENDNOTEN|Noten|Juli|Jahr|Versetzt
+GUT|Note|Zwei|Ordentlich|Prima
+ABI|Prüfung|Uni|Reife|Nerven
+KITTEL|Kariert|Kita|Fleck|Uniform
+GROSSE PAUSE|Schulhof|Spielen|Brot|Halbe Stunde
+SCHULBUS|Bus|Kinder|Haltestelle|Schule
+WLAN PASSWORT|Router|Kennwort|Internet|Gast
+AKKU SCHWACH|Handy|Rot|Laden|Warnung
+VERLINKEN|Foto|Netzwerk|Name|Freund
+FREISPRECHEN|Auto|Reden|Telefon|Lautsprecher
+SCHNELLLADEN|Handy|Kabel|Minuten|Akku
+FLATRATE|Festpreis|Monat|Unbegrenzt|Vertrag
+GLASFASER|Internet|Router|Tempo|Anschluss
+IN KOPIE|Mail|Email|Empfänger|CC
+BUSKARTE|Karte|Fahrten|Bus|Stempeln
+WECHSEL|Wechseln|U Bahn|Linie|Bahnsteig
+SCHAFFNER|Fahrkarte|Zug|Kontrolle|Knipsen
+S BAHN|Zug|Vorort|Stadt|Bahnhof
+NACHTZUG|Liege|Schlafen|Reise|Wagen
+SCHLAFWAGEN|Zug|Schlafen|Abteil|Liege
+PARKSCHEIN|Parken|Ticket|Automat|Straße
+ZWEITE REIHE|Parken|Falsch|Auto|Knöllchen
+REISEKRANK|Kurven|Reise|Fenster|Übel
+DACHTRÄGER|Auto|Dach|Koffer|Fahrräder
+RADTRÄGER|Auto|Fahrrad|Tragen|Kupplung
+WANDERWEG|Pfad|Berg|Route|Wandern
+RASTPLATZ|Tische|Land|Essen|Kiefern
+OHRWEH|Ohr|Entzündung|Tropfen|Stechen
+HÜSTELN|Hals|Sirup|Husten|Reiz
+EINGEWACHSEN|Fuß|Nagel|Zeh|Entzündet
+STEIFER HALS|Hals|Drehen|Schmerz|Haltung
+KALTSCHWEISS|Angst|Fieber|Schauer|Nerven
+ATTEST|Arzt|Arbeit|Krank|Zettel
+ARZTPRAXIS|Arzt|Sprechstunde|Viertel|Zentrum
+BETTRUHE|Erholung|Bett|Still|Arzt
+HONIG ZITRONE|Hals|Husten|Heiß|Hausmittel
+INHALIEREN|Dampf|Atmen|Handtuch|Eukalyptus
+KÜHLPACK|Beule|Kalt|Schwellung|Prellung
+SALZWASSER|Gurgeln|Hals|Glas|Hausmittel
+GETIPPT|Schreiben|Tasten|Alt|Buchstaben
+UNGESCHMINKT|Ohne Make up|Natürlich|Haut|Sauber

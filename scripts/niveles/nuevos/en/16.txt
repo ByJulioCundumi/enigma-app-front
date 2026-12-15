@@ -1,0 +1,500 @@
+NO WORRIES|Relax|Forgive|Calm|No problem
+OKAY|Yes|Agreed|Fine|Accept
+AGREED|Yes|Deal|Settled|Accept
+NO IDEA|Dont know|Shrug|Clueless|Unknown
+AS IF|No|Deny|Not at all|Exaggerated
+COMING|Wait|Call|Right away|Moment
+ONE MOMENT|Wait|Second|Phone|Patience
+BE RIGHT BACK|Leave|Return|Soon|Sign
+RIGHT AWAY|Fast|Now|Soon|Waiter
+HELLO|Phone|Answer|Call|Hi
+WHO IS IT|Doorbell|Door|Call|Question
+CANT HEAR YOU|Phone|Noise|Signal|Louder
+BREAKING UP|Call|Signal|Cut off|Mobile
+WHAT TIME|Clock|Question|Time|Late
+HOWS IT GOING|Greeting|How are you|Question|Friend
+HOW MUCH|Price|Shop|Money|Question
+WHERE TO LIVE|Home|Address|Question|Neighbourhood
+YOUR NAME|Name|Meet|Question|Introduce
+HOW OLD|Age|Birthday|Question|Candles
+WHERE FROM|Country|Origin|Question|City
+WHATS UP|Question|Now|Plans|Busy
+NOT A CHANCE|Never|Deny|No way|Ever
+SURE THING|Sure|Accept|Certainly|Yes
+ALL DONE|Finished|Ready|End|Complete
+AGAIN|Repeat|Once more|Encore|Return
+ANOTHER DAY|Later|Postpone|Tomorrow|Excuse
+SEE YOU SOON|Goodbye|Return|Bye|Soon
+FEEL BETTER|Sick|Health|Wish|Flu
+SLEEP TIGHT|Night|Bed|Good night|Wish
+NICE WEEKEND|Friday|Goodbye|Saturday|Rest
+I PROMISE|Word|Promise|Keep|Swear
+I SWEAR|Truth|Promise|Believe me|Hand
+SERIOUSLY|Really|No jokes|Grave|Sincere
+WHERE IS IT|Search|Lose|Question|Place
+IM OFF|Goodbye|Leave|Go out|Bye
+COME HERE|Call|Approach|Dog|Child
+LOOK HERE|Eyes|See|Watch|Point
+LISTEN UP|Ear|Attention|Hear|Hush
+HEY|Call|Attention|Excuse me|Oi
+GET A MOVE ON|Fast|Late|Run|Come on
+SHUT UP|Silence|Mouth|Shh|Noise
+DINNERS READY|Table|Food|Call|Plate
+SHOWER TIME|Water|Soap|Kids|Dirty
+PLAYTIME|Break|Kids|Playground|Fun
+BACK TO WORK|Office|Monday|Task|Start
+HERE I AM|Arrive|Present|Call|Register
+ALMOST THERE|Way|Nearly|Wait|Message
+IM BACK|Return|Home|Arrive|Trip
+IT HURTS|Pain|Wound|Doctor|Ouch
+I LOVE IT|Like|Love|Favourite|Great
+I DONT LIKE IT|Reject|Yuck|Food|Prefer
+I FANCY|Want|Craving|Feel like|Whim
+IT ITCHES|Itch|Scratch|Mosquito|Skin
+SO SCARY|Fright|Terror|Dark|Tremble
+HOW NICE|Great|Joy|Well done|Happy
+TOO BAD|Awful|Upset|Problem|Shame
+HOW ODD|Strange|Suspect|Curious|Unusual
+SO FUNNY|Laugh|Joke|Ha|Hilarious
+SO CLEVER|Smart|Brain|Sharp|Bright
+SO SILLY|Daft|Mistake|Clumsy|Error
+SO CUTE|Pretty|Baby|Kitten|Adorable
+SO PRICEY|Price|Money|Euros|Shop
+SO CHEAP|Price|Bargain|Offer|Euros
+SO TIRESOME|Boring|Insist|Fly|Pest
+THE PAIN|Hurt|Ouch|Wound|Blow
+SO EXCITED|Joy|Dream|Wait|Trip
+SO NERVOUS|Exam|Tremble|Stress|Wait
+SO TIRED|Exhausted|Sleep|Sofa|Yawn
+HOW MOVING|Heart|Surprise|Tears|Joy
+SO LATE|Clock|Hurry|Night|Delay
+SO EARLY|Clock|Dawn|Get up early|Before
+SO FAR AWAY|Distance|Miles|Trip|Walk
+SO CLOSE|Next door|Distance|Step|Near
+PACKED|People|Bar|Full|Crowded
+SO FAST|Speed|Run|Now|Car
+SO SLOW|Tortoise|Wait|Snail|Slowly
+MUGGY|Heat|Humid|August|Sticky
+NIPPY|Breeze|Cardigan|Autumn|Cool
+GLOOMY DAY|Rain|Grey|Clouds|Umbrella
+LOVELY DAY|Sun|Walk|Pleasant|Blue sky
+ITS RAINING|Water|Umbrella|Clouds|Drops
+THUNDERING|Storm|Noise|Lightning|Sky
+HAILING|Ice|Pellets|Storm|Car
+DUSK FALLS|Evening|Dark|Streetlights|Sun
+SUN COMES UP|Morning|Dawn|Light|East
+SUN GOES DOWN|Evening|West|Orange|Late
+GREY SKY|Clouds|Sad|Winter|Rain
+AUTUMN STORM|Rain|Autumn|Flood|Spain
+HIGH WINDS|Gusts|Trees|Umbrella|Blow
+POURING|Rain|Storm|Lots|Buckets
+GET SOAKED|Rain|Wet|Water|Puddle
+DRENCHED|Wet|Bones|Rain|Clothes
+SWEAT BUCKETS|Heat|Effort|Drops|Work
+ROASTING|Heat|Sun|Oven|Summer
+PUT ON A HAT|Cold|Head|Wool|Winter
+A SWEETHEART|Charming|Kind|Dear|Lovely
+A PAIN|Pest|Bore|Insist|Fly
+A SMARTY|Crafty|Take advantage|Sharp|Cheeky
+SOFTIE|Kindness|Noble|Person|Heart
+AN ACE|Expert|Champion|Genius|Card
+BE ON TIME|Hour|Clock|Punctual|British
+MEET UP|Friends|Date|Plan|Time
+MEET FOR LUNCH|Restaurant|Friends|Midday|Plan
+NIGHT IN|Sofa|Plan|Film|Friends
+LEAVE HOME|Door|Keys|Street|Go out
+HIT THE SACK|Sleep|Night|Pyjamas|Tired
+HAVE A SLOT|Doctor|Booking|Hairdresser|Clock
+HAVE A DATE|Love|Meet|Partner|Dinner
+HAVE AN EXAM|Study|Nerves|Class|Mark
+HAVE MEETING|Office|Boss|Room|Agenda
+HAVE GUESTS|Visitors|House|Doorbell|Family
+HAVE A CAVITY|Dentist|Tooth|Sugar|Filling
+BAD DAY|Awful|Nothing works|Grumpy|Monday
+HAVE PLANS|Diary|Busy|Weekend|Meet up
+GOING STEADY|Partner|Love|Boy|Date
+HAVE KIDS|Parents|Family|Children|Babies
+HAVE A DOG|Pet|Walk|Lead|Bark
+HAVE A CAT|Pet|Meow|Litter|Whiskers
+OWN A CAR|Drive|Garage|Keys|Licence
+HAVE A JOB|Work|Salary|Office|Contract
+RUNNY NOSE|Nose|Tissue|Cold|Blow
+A PLEASURE|Delight|Nice|See|Joy
+MAKE JEALOUS|Jealous|Want|Others|Green
+CHEER ON|Support|You can|Hug|Strength
+GIVE LEAVE|Let|Allow|Yes|Authorise
+GIVE NOTICE|Alert|Caution|Message|Warning
+TELL THE TIME|Clock|Bells|Hour|Chime
+THROW A PARTY|Guests|House|Music|Celebrate
+GIVE A TALK|Speak|Audience|Conference|Microphone
+NUDGE|Arm|Push|Signal|Elbow
+BOOT IT|Foot|Blow|Ball|Door
+PAT|Hands|Back|Clap|Encourage
+RING ME|Call|Warn|Mobile|Missed
+GIVE A DRINK|Thirst|Water|Plants|Animal
+SWIPE|Cat|Claws|Scratch|Paw
+DO PILATES|Mat|Exercise|Posture|Gym
+MAKE SOUP|Pot|Broth|Noodles|Winter
+DO A FAVOUR|Help|Friend|Please|Owe
+SIGHTSEEING|Trip|Monuments|Map|Camera
+DO CARTWHEEL|Gymnastics|Hands|Spin|Tumble
+SPOON PLANE|Arms|Spoon|Baby|Child
+LAZE AROUND|Sofa|Lazy|Do nothing|Lie down
+CLAP ALONG|Hands|Rhythm|Flamenco|Applaud
+GESTURE|Signs|Hands|Call|Wave
+MEXICAN WAVE|Stadium|Crowd|Stand up|Arms
+MAKE A TOAST|Glasses|Clink|Cheers|Celebrate
+SNAP A SELFIE|Phone|Photo|Smile|Arm
+CHANGE PLANES|Plane|Airport|Stop|Connection
+GO TO CLASS|School|Teacher|Backpack|Room
+TAKE THE TUBE|Underground|Platform|Tunnel|City
+TAKE THE BUS|Stop|Ticket|Driver|Coach
+RIDE A MOTO|Helmet|Two wheels|Bike|Speed
+GO TO MARKET|Stalls|Fruit|Fish|Basket
+GO TO BANK|Money|Cashpoint|Account|Queue
+POST OFFICE|Letter|Parcel|Stamp|Send
+GO SWIMMING|Pool|Swimsuit|Cap|Water
+GO DANCING|Music|Club|Partner|Night
+DINE OUT|Restaurant|Night|Booking|Table
+GET BREAD|Bakery|Loaf|Morning|Errand
+DO THE DISHES|Sink|Soap|Scourer|Dirty
+PEG OUT|Pegs|Line|Sun|Dry
+CLEAR UP|Plates|Tidy|After eating|Tablecloth
+MOP THE FLOOR|Mop|Bucket|Wet|Clean
+CHANGE BULB|Light|Lamp|Ladder|Blown
+EMPTY FRIDGE|Cold|Clean|Food|Expired
+WASH BASKET|Dirty|Washer|Wicker|Bathroom
+SWITCH ON|Switch|Dark|Lamp|Click
+LIGHTS OFF|Switch|Sleep|Dark|Save
+TAKE OUT BIN|Bag|Container|Night|Stairs
+OPEN THE DOOR|Key|Doorbell|Knob|Enter
+FIND GLASSES|Lose|See|Head|Bedside
+TAKE LID OFF|Pot|Jar|Open|Top
+UNLOAD WASHER|Machine|Wet|Hang|Basket
+FILL GLASS|Water|Jug|Drink|Pour
+EMPTY GLASS|Drink|Sink|Pour out|Last sip
+BREAK A GLASS|Crystal|Floor|Pieces|Broom
+SLICE BREAD|Loaf|Knife|Table|Share
+ENTRANCE HALL|Building|Entrance|Neighbours|Mailboxes
+PUT ON CREAM|Skin|Sun|Hands|Moisturise
+CLIP NAILS|Scissors|Hands|Feet|Clippers
+WASH HANDS|Soap|Sink|Eat|Hygiene
+WASH FACE|Water|Morning|Soap|Towel
+PUT GLASSES ON|See|Read|Nose|Lenses
+TOOTHACHE|Dentist|Tooth|Swollen|Ouch
+VACCINATE|Jab|Arm|Nurse|Flu
+STUFFY NOSE|Cold|Breathe|Snot|Spray
+HAVE A BEARD|Hair|Face|Man|Shave
+PONYTAIL|Hair|Band|Tie|Hairstyle
+RED LIGHT|Stop|Car|Wait|Crossroads
+GIVE WAY|Sign|Triangle|Car|Wait
+BEEP THE HORN|Horn|Car|Beep|Traffic jam
+OUT OF PETROL|Tank|Car|Stopped|Station
+PASS TEST|Driving school|Exam|Drive|Practical
+TO THE RIGHT|Direction|Turn|Side|Hand
+TO THE LEFT|Direction|Turn|Side|Hand
+AT THE BACK|Corridor|End|Behind|Toilet
+GET A TEN|Mark|Exam|Perfect|Top grade
+COPY ANSWERS|Crib sheet|Trick|Teacher|Caught
+RAISE A HAND|Class|Ask|Arm|Turn
+WORK FROM HOME|House|Computer|Office|Pyjamas
+CLOCK IN|Entry|Work|Time|Card
+ASK FOR A RISE|Salary|Boss|More money|Payslip
+SCHOOL RUN|Kids|Morning|Car|Backpack
+SET MENU|Restaurant|Starter|Main|Dessert
+TAKEAWAY|Food|Bag|Home|Order
+HOME DELIVERY|Rider|Home|Order|Scooter
+PAY AT TILL|Cashier|Receipt|Supermarket|Queue
+BY CARD|Pay|Card reader|Bank|PIN
+IN CASH|Notes|Coins|Pay|Wallet
+GET RECEIPT|Shopping|Ticket|Till|Return
+GIVE BACK|Shop|Receipt|Money|Exchange
+OTHER SIZE|Fitting room|Small|Large|Shop
+HALF PORTION|Bar|Half|Plate|Share
+NIBBLES|Appetiser|Bar|Share|Starters
+ELEVENSES|Hungry|Midmorning|Small|Bite
+SWEET BUN|Pastry|Breakfast|Sugar|Bakery
+COLD MILK|Glass|Fridge|Summer|Cereal
+COLD WATER|Fridge|Thirst|Ice|Bottle
+WHITE RICE|Boiled|Plate|Simple|Grain
+RING DONUT|Sweet|Round|Fried|Hole
+A DRIZZLE|Oil|A little|Bottle|Pour
+SIMMER|Pot|Cook|Slowly|Stew
+SET|Egg|Omelette|Milk|Thicken
+SMELLS BURNT|Smoke|Pan|Oven|Nose
+TOSS CONFETTI|Party|Paper bits|Celebrate|Colours
+HIT PINATA|Stick|Blindfold|Sweets|Birthday
+STREET PARTY|Festival|Summer|Neighbourhood|Band
+DONATION|Charity|Ticket|Solidarity|Help
+BOO|Whistle|Audience|Protest|Jeer
+PLAYLIST|Songs|List|Music|App
+WHISTLING|Mouth|Lips|Call|Dog
+CLOAKROOM|Coat|Club|Ticket|Hang
+ASK TO DANCE|Partner|Floor|Invite|Hand
+BLOW A KISS|Hand|Blow|Love|Goodbye
+CHECK A BAG|Suitcase|Airport|Desk|Weight
+MISS FLIGHT|Plane|Late|Airport|Gate
+BUY TICKET|Box office|Train|Trip|Machine
+READ A MAP|Lost|Street|Direction|Plan
+SHUFFLE|Cards|Mix|Deck|Table
+ROLL A DIE|Six|Game|Board|Luck
+MAKE A MOVE|Board|Turn|Game|Square
+CHECKMATE|Chess|King|Win|End
+CALL BINGO|Card|Win|Numbers|Prize
+CALL A LINE|Bingo|Row|Card|Prize
+PLAY CARDS|Deck|Table|Game|Pack
+PLAY TENNIS|Racket|Ball|Net|Court
+HOME GAME|Stadium|Fans|Local|Match
+AWAY GAME|Visitors|Stadium|Travel|Match
+TURN IT ROUND|Match|Losing|Win|Final
+THROW IN|Football|Line|Hands|Ball
+THE BREAK|Football|Rest|Dressing room|Fifteen
+WHISTLE FOUL|Referee|Whistle|Football|Card
+THROW BALL|Throw|Ball|Playground|Play
+PEBBLES|Stones|Window|Kids|Small
+KEEP IN STEP|Parade|Rhythm|March|Dance
+TAKE OUT DOG|Dog|Lead|Street|Pet
+PUT LEAD ON|Dog|Collar|Walk|Tie
+BEG FOR TREAT|Dog|Reward|Sweet|Eyes
+LICK HAND|Dog|Tongue|Love|Saliva
+CLAW AT|Cat|Claws|Sofa|Paw
+DIG A HOLE|Dog|Earth|Paws|Bone
+SNIFF|Dog|Nose|Smell|Trail
+CURL UP|Cold|Blanket|Cat|Ball
+BIG STRETCH|Stretch|Morning|Cat|Yawn
+TAKE FRIGHT|Fear|Fright|Jump|Scream
+CALM DOWN|Quiet|Breathe|Relax|Nerves
+INTRODUCE|Name|Meet|Hand|Hello
+GET TO KNOW|First time|People|Friends|Meeting
+LEAN|Wall|Shoulder|Stick|Support
+GET HURT|Blow|Wound|Fall|Ouch
+GETTING LATE|Clock|Night|Hurry|Leave
+BURST OUT|Guffaw|Laugh|Funny|Joke
+AT NOON|Twelve|Eat|Sun|Hour
+IN THE MORNING|Early|Breakfast|Wake up|Sun
+AFTER LUNCH|Snack|Afternoon|Nap|Sun
+AT NIGHT|Moon|Dark|Dinner|Sleep
+DAY AFTER|Future|Two days|Calendar|After
+DAY BEFORE|Past|Two days|Yesterday|Before
+ON MONDAY|Week|First|Work|Monday
+SOMETIMES|Now and then|Occasional|Once|Little
+ALWAYS|All the time|Every time|Eternal|Forever
+NEVER|Not ever|No time|Deny|Zero
+BY DAY|Light|Sun|Morning|Bright
+ON THE DOT|Hour|Exact|Clock|Punctual
+DOWNTOWN|City|Middle|Square|Streets
+NEXT TO|Beside|Near|Neighbour|Close
+OPPOSITE|In front|Street|Facing|Across
+INSIDE|Interior|Box|House|Put in
+OUTSIDE|Exterior|Street|Go out|Garden
+LOADS|Lots|Pile|Amount|Heaps
+A LITTLE|Few|Pinch|Small|Bit
+PLENTY|Enough|Spare|Lots|More
+NOT ONE|Zero|Nothing|None|Empty
+HALF OF IT|Middle|Split|Two parts|Fifty
+TWICE AS MUCH|Twice|Multiply|More|Pair
+A DOZEN|Twelve|Eggs|Box|Number
+A PAIR|Two|Shoes|Socks|Couple
+A HANDFUL|Hand|Few|Close|Amount
+TOO MUCH|Excess|Lots|Overdo|Spare
+QUITE|Enough|Much|Fine|Fairly
+NOTHING|Zero|Empty|No thing|Null
+EVERYTHING|Complete|Whole|Total|Absolute
+SOMETHING|Thing|A bit|Question|Vague
+NOBODY|No one|Empty|Alone|Not one
+EVERYONE|All|People|Persons|World
+EACH ONE|Per person|Share|One|Individual
+BOTH|Two|Couple|Together|Pair
+FIRST|One|Winner|Before|Start
+FOR STARTERS|Menu|Dish|Soup|Salad
+FOR MAINS|Menu|Meat|Fish|Dish
+FOR DESSERT|Menu|Sweet|Flan|Fruit
+TO DRINK|Waiter|Water|Wine|Order
+NO ICE|Drink|Glass|Neat|Order
+ON THE ROCKS|Ice cubes|Glass|Whisky|Cold
+SUGAR FREE|Coffee|Diet|Sweetener|Bitter
+WITH MILK|Coffee|White|Cup|Breakfast
+GLUTEN FREE|Coeliac|Flour|Bread|Label
+LACTOSE FREE|Milk|Intolerance|Yoghurt|Label
+GOOD JOB|Congratulate|Perfect|Bravo|Correct
+BADLY DONE|Error|Botch|Awful|Redo
+FRESHLY MADE|Hot|Bread|Oven|Fresh
+JARRED|Preserve|Jar|Tomato|Lentils
+IN BATTER|Squid|Coated|Fried|Flour
+PIL PIL|Cod|Garlic|Oil|Bilbao
+GALICIAN|Octopus|Paprika|Galicia|Potatoes
+FRIED|Oil|Pan|Egg|Chips
+EXPIRED|Date|Yoghurt|Fridge|Bin
+ICE COLD|Fridge|Beer|Soda|Ice
+REHEAT|Microwave|Leftovers|Yesterday|Food
+ADD OIL|Pan|Salad|Drizzle|Olive
+TRY THE SOUP|Spoon|Hot|Salt|Flavour
+DIP BREAD|Sauce|Plate|Egg|Wipe
+MOP UP|Bread|Plate|Clean|Sauce
+TASTY|Delicious|Food|Yummy|Nice
+NEEDS SALT|No salt|Food|Tasteless|Flavour
+TOO SALTY|Salt|Food|Water|Thirst
+UNDERCOOKED|Uncooked|Meat|Red|Hard
+GOING COLD|Food|Cold|Table|Hurry
+BURNING|Oven|Smoke|Black|Forgot
+MELTING|Ice cream|Heat|Sun|Ice
+BOILING|Water|Bubbles|Pot|Hundred
+DRIPPING|Tap|Water|Roof|Drop
+SMARTING|Wound|Itch|Alcohol|Burn
+BLEEDING|Wound|Red|Nose|Plaster
+SWELLING|Bump|Ice|Ankle|Lump
+HEALING|Wound|Skin|Cure|Scab
+BANDAGE UP|Gauze|Wound|Ankle|Doctor
+OPERATE|Surgeon|Theatre|Hospital|Anaesthetic
+PRESCRIBE|Doctor|Medicine|Paper|Pharmacy
+LISTEN TO|Doctor|Stethoscope|Chest|Breathe
+TAKE BLOOD|Analysis|Needle|Arm|Fasting
+HIGH PRESSURE|Doctor|Salt|Heart|Measure
+EARLY START|Early|Alarm|Sleepy|Five
+BY A HAIR|Almost|Just|Luck|Millimetre
+BY A MIRACLE|Luck|Incredible|Saved|Almost
+IN TIME|Punctual|Just|Arrive|Hour
+ON THE WAY|Travelling|Go|Arrive|Route
+PASSING BY|Quick|Visit|Way|Brief
+BACK AGAIN|Return|Home|Come back|Trip
+RETURN TRIP|Ticket|Travel|Back|Train
+SINGLE|Ticket|No return|Trip|Train
+RUNNING|Engine|Move|Start|Train
+PAUSED|Stopped|Video|Button|Wait
+ROADWORKS|Street|Crane|Builders|Closed
+FOR SALE|Sign|Flat|Price|Car
+TO LET|Sign|Flat|Rent|Window
+CLOSED|Shop|Sign|Door|Sunday
+WERE OPEN|Shop|Sign|Door|Hours
+NO VACANCIES|Full|Hotel|No room|Sign
+SOLD OUT|Tickets|Sold|Shop|Tired
+PRIVATE|Forbidden|Sign|Staff|Door
+FIRE EXIT|Exit|Ambulance|Urgent|Red
+DO NOT TOUCH|Sign|Museum|Hands|Forbidden
+NO SMOKING|Sign|Tobacco|Forbidden|Cigarette
+WET FLOOR|Sign|Slip|Mop|Yellow
+UNBUTTON|Buttons|Coat|Open|Shirt
+ROLL UP|Sleeves|Arms|Work|Lift
+MATCHING|Combine|Colours|Clothes|Couple
+DRESSED UP|Smart|Hairdo|Clothes|Party
+IN BLACK|Colour|Clothes|Mourning|Dark
+IN WHITE|Bride|Clothes|Colour|Clean
+NO SHOES|Feet|Bare|Beach|Sand
+GO ALONE|Nobody|Solitary|Trip|One
+GO TOGETHER|Company|Group|With friends|United
+HAND IN HAND|Couple|Child|Walk|Fingers
+LEAD THE WAY|First|Guide|Front|Head
+FOLLOW|Behind|Back|Queue|Last
+READ MESSAGE|Mobile|Notification|Text|Screen
+LEFT ON READ|Message|Ignore|Blue ticks|Seen
+TYPING|Chat|Dots|Message|Wait
+NO DATA|Mobile|Internet|Plan|Connection
+NO CREDIT|Mobile|Top up|Card|Money
+DOWNLOAD APP|Mobile|Store|Install|Phone
+PHONE OFF|Button|Battery|Cinema|Black screen
+FORGOT PIN|Password|Remember|Log in|Email
+STAPLE IT|Stapler|Papers|Join|Office
+WRITE UP NEAT|Draft|Copy|Notebook|Handwriting
+MEMORISE|Study|Remember|By heart|Repeat
+REVISION|Study|Exam|Before|Review
+SKIP CLASS|Truant|Absent|School|Note
+NO BREAK|Punishment|Class|Playground|Teacher
+CLASS REP|Class|Vote|Representative|Pupil
+CUT OUT|Scissors|Paper|Shape|Line
+TRACE OVER|Paper|Copy|Drawing|Transparent
+SCRIBBLE|Drawing|Lines|Child|Pen
+FEED BIRDS|Bread|Pigeons|Ducks|Park
+PICK BERRIES|Bramble|Black|Summer|Stains
+PINE CONES|Pine|Forest|Nuts|Ground
+HILLWALK|Walk|Slope|Boots|Top
+REACH SUMMIT|Mountain|Peak|Climber|Photo
+DIP YOUR FEET|Water|River|Cool|Beach
+WATCH SUNSET|Sun|Orange|Beach|Evening
+WATCH SUNRISE|Sun|Early|Horizon|Morning
+IN THE END|Last|End|Finish|Finally
+IN BETWEEN|Centre|Between|Middle|Sandwich
+NO FLASH|Photo|Museum|Camera|Light
+CRY LAUGHING|Guffaw|Tears|Joke|Laugh
+CRY BUCKETS|Tears|Sad|Tissue|Lots
+TANTRUM|Child|Anger|Cry|Floor
+WHIM|Craving|Want|Spoilt|Toy
+PAMPER|Love|Spoil|Granny|Grandchild
+PUNISH|Grounded|Bedroom|No TV|Parents
+GIVE A PRIZE|Prize|Bonus|Medal|Win
+CONGRATULATE|Well done|Birthday|Applaud|Success
+COMFORT|Hug|Cry|Cheer|Sad
+TUCK IN|Blanket|Bed|Child|Night
+SING LULLABY|Baby|Sleep|Cot|Song
+GIVE BOTTLE|Baby|Milk|Teat|Feed
+NEW BATTERIES|Remote|Toy|Power|Clock
+PUMP UP TYRE|Bike|Pump|Air|Wheel
+PUFF UP|Blow|Air|Party|Rubber
+POP BALLOON|Burst|Pin|Bang|Fright
+TRIM THE TREE|Christmas|Baubles|Lights|Star
+CRIB SCENE|Christmas|Figures|Stable|Shepherds
+KINGS PARADE|Kings|Floats|Sweets|January
+CHIMES|Clock|Midnight|Grapes|New year
+ROSE BUNCH|Gift|Roses|Florist|Love
+UNCORK|Bottle|Cork|Wine|Open
+SAVE A SPOT|Seat|Towel|Cinema|Wait
+CHECK MAIL|Letters|Key|Lobby|Post
+GET A LETTER|Postman|Envelope|Stamp|Mailbox
+FRUIT BOWL|Fruit|Bowl|Table|Apples
+SHOPKEEPER|Shop|Local|Counter|Sell
+COLD FEET|Bed|Winter|Socks|Frozen
+SAY CHEESE|Photo|Smile|Camera|Grin
+POSE|Photo|Model|Camera|Still
+OUT OF FOCUS|Photo|Fuzzy|Move|Retake
+EYES CLOSED|Photo|Blink|Sleep|Blind
+PHOTO FRAME|Wall|Memory|Glass|Table
+FULL SUITCASE|Clothes|Close|Sit on|Trip
+EXCESS BAG|Suitcase|Kilos|Pay|Airport
+FORGET STUFF|Absent minded|Go back|Memory|Home
+WAIT FOR BUS|Stop|Bench|Timetable|Patience
+VALIDATE|Machine|Train|Ticket|Inspector
+STANDING ROOM|Metro|Hold on|Full|Bar
+DOZE OFF|Sleepy|Sofa|Nap|Class
+FALL ON BUM|Slip|Floor|Bump|Ice
+SCRATCH ITCH|Itch|Nails|Back|Mosquito
+SPRINKLE|Sugar|Cinnamon|On top|Cake
+PEEL ORANGE|Peel|Fruit|Nails|Segments
+RECKLESSLY|No thinking|Madness|Fast|Mess
+IN STYLE|Party|Luxury|Big time|Celebrate
+LUXURY|Expensive|Elegant|Hotel|Superb
+STRIPED|Tshirt|Lines|Zebra|Sailor
+CHECKED|Shirt|Lumberjack|Fabric|Tartan
+POLKA DOTS|Dress|Flamenco|Spots|Ladybird
+OUTDOORS|Outside|Nature|Terrace|Park
+IN THE SHADE|Tree|Cool|Parasol|Sun
+UNDERWATER|Dive|Sea|Pool|Breathe
+CANDLELIGHT|Dinner|Romantic|Flame|Blackout
+AS A COUPLE|Two|Lovers|Dance|Together
+WITH FAMILY|Parents|Children|Lunch|Sunday
+IN PRIVATE|Nobody|Intimate|Secret|Quiet
+TAKE TURNS|One by one|Order|Wait|Rotate
+ON PURPOSE|Deliberate|Intended|Meant|Not by chance
+ALL AT ONCE|Suddenly|Fast|Together|Bang
+AT ONCE|Together|Same time|Sync|Choir
+UPHILL|Climb|Slope|Bike|Tired
+FROM AFAR|Distance|See|Distant|Binoculars
+ON THE SHORE|Sea|River|Sand|Waves
+SAFE N SOUND|Fine|Rescue|Unhurt|Return
+DEAD BEAT|Tired|Exhausted|Broken|Shattered
+GOOD AS NEW|Fixed|Clean|Shiny|Brand
+FRESH AS DAISY|Fresh|Fine|Wake|Flower
+DOWNHILL|Go down|Slope|Roll|Bike
+UP CLOSE|Near|Look|Magnifier|Beside
+IN A GROUP|Several|Team|Together|Trip
+AMONG FRIENDS|Mates|Trust|Dinner|Gang
+AMAZING|Great|Film|Brilliant|Incredible
+IN THE SUN|Lie down|Heat|Tan|Beach
+INDOORS|Inside|Shelter|Rain|Covered
+COLOURFUL|Rainbow|Cheerful|Markers|Balloons
+FLORAL|Print|Dress|Spring|Vase
+OUT AT SEA|Boat|Far|Waves|High seas
+DRY LAND|Port|Step|Disembark|Ground
+FIT AS FIDDLE|Strong|Healthy|Violin|Grandpa
+CONFUSED|Muddled|Tangled|Not get it|Lost
+THIS EVENING|Today|After lunch|Plan|Later
+AT DUSK|Dark|Moon|Streetlights|Evening
+IN COLOUR|Photo|Television|Black and white|Image

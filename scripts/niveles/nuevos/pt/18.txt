@@ -1,0 +1,500 @@
+DAR AS COSTAS|Girar|Ignorar|Trair|Atrás
+DAR SEDE|Salgado|Calor|Beber|Água
+DAR TRABALHO|Criança|Travesso|Incomodar|Chato
+ENGANAR BEM|Enganar|Parecer|Imitação|Passar
+DAR NAS VISTAS|Chamar atenção|Ridículo|Destacar|Notar
+CONTORNAR|Desvio|Volta|Caminho longo|Evitar
+DAR ALTA|Hospital|Médico|Curado|Sair
+ENROLAR|Adiar|Desculpas|Atrasar|Evitar
+DAR FÉ|Notário|Testemunha|Garantir|Verdade
+DAR SECA|Chato|Falar|Aborrecer|Seca
+DAR CARINHO|Mimos|Abraços|Afeto|Ternura
+FAZER CIÚMES|Casal|Inveja|Provocar|Rival
+DAR FRUTOS|Árvore|Resultado|Colheita|Sucesso
+DAR AZO|Ocasião|Motivo|Permitir|Pretexto
+PUXÃO|Arrancar|Bolsa|Puxar|Forte
+ESTICÃO|Crescer|Criança|Altura|Adolescente
+CAMBALEAR|Oscilar|Bêbado|Ir e vir|Perdido
+MATAR AULA|Faltar|Escola|Fugir|Gazeta
+FAZER PALHAÇO|Bobagem|Palhaço|Tolices|Graça
+DAR AS MÃOS|Casal|Mão|Cinema|Carícias
+FAZER ESPAÇO|Lugar|Afastar|Espaço|Sofá
+PUXAR MEMÓRIA|Recordar|Pensar|Lembrar|Passado
+ACHAR GRAÇA|Gostar|Divertir|Rir|Simpático
+MAGOAR|Doer|Ferir|Golpe|Machucar
+VENTAR|Ar|Rajada|Ventoso|Moinhos
+ZAPEAR|Comando|Canais|TV|Mudar
+PUXAR SACO|Bajular|Chefe|Graxa|Lamber
+DESAFINAR|Voz|Cantar|Puberdade|Falsete
+BATER FOTO|Câmera|Sorrir|Celular|Disparar
+GRAVAR VÍDEO|Gravar|Celular|Redes|Câmera
+DAR NOTA|Professor|Prova|Avaliar|Número
+PÔR À PROVA|Testar|Examinar|Teste|Desafio
+LANÇAR MODA|Tendência|Famoso|Lançar|Impor
+PÔR OVOS|Galinha|Ninho|Galinheiro|Ave
+CAPA SOFÁ|Almofada|Travesseiro|Capa|Cama
+PÔR CAPACETE|Moto|Bicicleta|Cabeça|Obra
+POR CREME|Sol|Pele|Hidratar|Untar
+PÔR GELO|Pancada|Bebida|Frio|Inchaço
+CABEÇA PESADA|Cabeça|Dor|Luz|Latejar
+RINITE|Pólen|Espirros|Coceira|Primavera
+TER MÃO|Habilidade|Hábil|Talento|Saber
+TER RODAGEM|Experiência|Teatro|Desenvoltura|Veterano
+TER LÁBIA|Falar|Convencer|Bico|Tagarela
+TER ESTILO|Elegância|Vestir|Classe|Moda
+TER DOM|Talento|Presente|Inato|Arte
+TER OLHO|Vista|Acertar|Intuição|Reparar
+TER TEMPO|Livre|Folga|Agenda|Disponível
+TER NAMORADA|Casal|Amor|Sair|Moça
+MENSTRUAÇÃO|Mês|Mulher|Dor|Absorvente
+FLATULÊNCIA|Barriga|Inchaço|Ar|Ventre
+BRANCAS|Cabelo|Branco|Idade|Velho
+PINTINHAS|Rosto|Sol|Pontinhos|Ruivo
+ENRUGADO|Pele|Velhice|Rosto|Dobras
+OLHOS FUNDOS|Olhos|Sono|Escuro|Cansaço
+BORBULHAS|Rosto|Acne|Adolescente|Cravos
+MOÍDO|Cansado|Esgotado|Rendido|Exausto
+QUASE A CHEGAR|Chegar|Já|Iminente|Quase
+METIDO NISSO|Saber|Envolvido|Segredo|Dentro
+LIGADO|Atento|Acordado|Atento ao jogo|Olho
+DESCONFIADO|Suspeitar|Cismado|Desconfiar|Ressabiado
+FARTO|Cansado de tudo|Trabalho|Cansado|Estresse
+CAIDINHO|Amor|Paixão forte|Louco|Paixão
+MANHOSO|Mal|Difícil|Feio|Complicado
+MORENO|Sol|Praia|Pele escura|Verão
+PÁLIDO|Branco|Doente|Tontura|Sem cor
+CORADO|Vergonha|Sol|Queimado|Rubor
+LEVAR O CÃO|Sair|Cão|Levar|Passeio
+FALAR NISSO|Falar|Mencionar|Conversa|Tema
+TIRAR LUCRO|Benefício|Aproveitar|Parte|Ganhar
+RENTABILIZAR|Aproveitar|Rendimento|Vantagem|Usar
+APOIAR|Defender|Proteger|Amigo|Dar a cara
+SACAR AS UNHAS|Defender-se|Gato|Atacar|Gênio
+ESTAR CERTO|Acertar|Verdade|Correto|Certo
+LEVAR A JANTAR|Convidar|Restaurante|Encontro|Noite
+DAR EM NADA|Fracassar|Esquecer|Fumaça|Nada
+SER ÚLTIMO|Corrida|Perder|Lanterna|Cauda
+PUBLICAR FOTO|Redes|Publicar|Celular|Instagram
+PÔR QUILOS|Engordar|Quilos|Balança|Comer
+EMBARCAR|Navio|Avião|Bordo|Passageiro
+ANIMAR|Alegrar|Encorajar|Consolar|Moral
+AFINAR|Dieta|Quilos|Balança|Perder
+DESCER AO BAR|Café|Vizinho|Cerveja|Esquina
+PEGAR AVIÃO|Voar|Aeroporto|Viagem|Embarcar
+PEGAR O RITMO|Adaptar|Música|Compasso|Acostumar
+CAPTAR|Entender|Rápido|Apanhar|Sacar
+PORRE|Bebedeira|Beber|Ressaca|Festa
+PEGAR A BIKE|Pedalar|Sair|Rodas|Passeio
+TER SINAL|Celular|Cobertura|Barras|Antena
+AO FRESCO|Fora|Noite|Verão|Esplanada
+AL DENTE|Massa|Cozedura|Firme|Itália
+NA HORA|Já|Imediato|Rápido|Logo
+PAGAR À VISTA|Pagar|Dinheiro|De uma vez|Tudo
+FIADO|Dever|Loja|Pagar depois|Conta
+AO PESO|Quilo|Balança|Granel|Comprar
+A GRANEL|Solto|Peso|Sem embalagem|Feijão
+AO PORMENOR|Minucioso|Precisão|Fino|Exato
+ATACADO|Muitos|Armazém|Grandes quantidades|Comércio
+AO AMANHECER|Alvorada|Madrugada|Sol|Galo
+AO ENTARDECER|Ocaso|Tarde|Pôr do sol|Vermelho
+MEIO DO DIA|Doze|Almoço|Sol alto|Hora
+DO OUTRO LADO|Em frente|Atravessar|Margem|Oposto
+À FRENTE|Adiante|Dirigir|Comando|Cabeça
+AO VOLANTE|Conduzir|Carro|Motorista|Estrada
+ESTOU|Telefone|Falar|Atender|Alô
+SEM RODEIOS|Direto|Rápido|Sem rodeios|Concreto
+AFINAL|Final|Depois|Terminar|Fim
+DAQUI A POUCO|Logo|Em breve|Depois|Mais tarde
+AO CALHAS|Ao acaso|Sem pensar|Improvisar|Sorte
+A TODO PANO|Barco|Vela|Rápido|Vento
+AO QUADRADO|Matemática|Potência|Dois|Número
+BANHO MARIA|Cozinha|Água|Tacho|Pudim
+A TROTE|Cavalo|Pressa|Correr|Depressa
+À ESPREITA|Esperar|Caçar|Escondido|Vigiar
+À MARGEM|À parte|Fora|Alheio|Borda
+NO SAL|Peixe|Forno|Crosta|Dourada
+NA PEDRA|Carne|Quente|Assar|Chapa
+NA CAÇAROLA|Barro|Guisado|Cozinha|Fogo
+À MARINHEIRA|Amêijoas|Molho|Mar|Peixe
+À LUZ|Claridade|Janela|Mostrar|Dia
+ÀS PINTAS|Vestido|Pintas|Flamenca|Pontos
+SOB MEDIDA|Alfaiate|Personalizado|Fato|Encomenda
+PURO|Sozinho|Sem nada|Bebida|Simples
+EM PELO|Sem sela|Cavalo|Sem nada|Nu
+A PÉ|Caminhar|Andar|Peão|Passo
+A CAVALO|Montar|Cavaleiro|Estábulo|Galope
+A NADO|Nadar|Atravessar|Água|Braçadas
+A REMOS|Barco|Lago|Remar|Braços
+VELEJAR|Barco|Vento|Mar|Navegar
+A PILHAS|Brinquedo|Lanterna|Bateria|Comando
+DE CORDA|Relógio|Brinquedo|Girar|Antigo
+À DISTÂNCIA|Longe|Online|Comando|Remoto
+A CRÉDITO|Empréstimo|Pagar|Dívida|Banco
+APALPANDO|Escuro|Tocar|Procurar|Cegas
+DE ARRASTO|Arrastar|Chão|Obrigado|Puxar
+AOS EMPURRÕES|Multidão|Força|Abrir passagem|Cotovelos
+AOS PONTAPÉS|Golpes|Pés|Maltratar|Futebol
+AOS BEIJOS|Carinho|Comer|Mimos|Muitos
+AOS GOLES|Beber|Pouco a pouco|Café|Quente
+ÀS COLHERADAS|Comer|Xarope|Remédio|Sopa
+AOS PUNHADOS|Muito|Mão|Monte|Abundante
+AOS JORROS|Muito|Água|Suar|Abundante
+AOS MONTES|Muito|Pilha|Monte|Quantidade
+AOS PARES|Dois|Meias|Juntos|Duplo
+ÀS RODELAS|Cortar|Tomate|Pepino|Rodela
+AOS CUBOS|Cortar|Cubinhos|Cebola|Picar
+ÀS TIRAS|Cortar|Pimento|Faixas|Juliana
+PELA MANHÃ|Cedo|Madrugar|Sol|Hoje
+DA ÉPOCA|Fruta|Época|Estação|Fresco
+DAQUELES|Enorme|Tremendo|Grande|Muito
+DE COLEÇÃO|Colecionador|Valioso|Edição|Guardar
+DESCARTÁVEL|Copo|Plástico|Uma vez|Lixo
+DE BLAZER|Fato|Formal|Casaco|Elegante
+DE SALTO ALTO|Sapatos|Alto|Festa|Mulher
+DE ALCINHAS|Vestido|Ombros|Verão|Camisola
+MANGA CAVA|Camisa|Verão|Braços|Calor
+GOLA ALTA|Camisola|Inverno|Pescoço|Agasalho
+DE MALHA|Lã|Tricotar|Camisola|Agulhas
+BOMBAZINA|Calças|Tecido|Riscas|Grossa
+DE LINHO|Tecido|Fresco|Verão|Rugas
+TODO DE PRETO|Vestir|Escuro|Luto|Elegante
+TODO BRANCO|Vestir|Noiva|Claro|Ibiza
+EM FESTA|Celebrar|Arrumado|Noite|Farra
+ESPORTIVO|Roupa|Cómodo|Informal|Desportivo
+DE BOLSO|Pequeno|Livro|Levar|Tamanho
+DE MESA|Candeeiro|Vinho|Relógio|Jogo
+DE PAREDE|Relógio|Pendurar|Estante|Candeeiro
+DE COZINHA|Pano|Robô|Utensílio|Livro
+DE JARDIM|Cadeira|Mangueira|Flores|Mesa
+DE MONTANHA|Botas|Refúgio|Rota|Bicicleta
+DE BAIRRO|Loja|Perto|Bar|Vizinhos
+DE SEMPRE|Sempre|Antigo|Amigo|Tradicional
+SUBITAMENTE|Súbito|Sem aviso|Inesperado|Já
+DE SUPETÃO|Repente|Golpe|Inesperado|Surpresa
+DE ENFIADA|Seguido|Sem parar|Direto|Tudo
+NUMA SENTADA|Seguido|Livro|Série|Sem levantar
+DE UM GOLE|Beber|Rápido|Copo|Golpe
+DE UM SALTO|Pular|Rápido|Levantar|Pulo
+DE UMA PENADA|Rápido|Eliminar|Assinatura|Golpe
+DE LADO|Perfil|Dormir|Costado|Torto
+DE PERFIL|Foto|Cara|Lado|Silhueta
+DE OUVIR DIZER|Boato|Ouvir|Saber|Contar
+A MAIS|Sobrar|Excesso|Extra|Demasiado
+A MENOS|Faltar|Carência|Pouco|Menos
+DE CONTO|Lindo|Fadas|Bonito|Fantasia
+DE RIR|Engraçado|Ridículo|Rir|Piada
+DE DAR PENA|Péssimo|Mau|Lástima|Horrível
+DE DOIDOS|Caos|Incrível|Disparate|Loucura
+DE CRIANÇA|Infantil|Jogo|Pequenos|Inocente
+DE AVÓ|Tradicional|Receita|Caseiro|Antigo
+DA CASA|Vinho|Sobremesa|Especialidade|Oferta
+EM JEJUM|Análise|Sem pequeno almoço|Estômago|Manhã
+DE CÓCORAS|Agachado|Pernas|Joelhos|Sentado
+MÃOS NA ANCA|Braços|Cintura|Zanga|Mãos
+EM PANTUFAS|Casa|Pés|Cómodo|Pantufas
+DE MEIAS|Pés|Casa|Chão|Escorregar
+DE ROUPÃO|Casa|Manhã|Robe|Cómodo
+DE CAMISOLA|Dormir|Noite|Pijama|Mulher
+DE BIQUÍNI|Praia|Piscina|Fato de banho|Sol
+EM TURMA|Grupo|Amigos|Juntos|Bairro
+SOZINHO|Só|Navegar|Escalar|Um
+A HORAS|Pontual|Comboio|Relógio|A tempo
+NO PRAZO|Data|A tempo|Limite|Entregar
+EM CURSO|Atual|Agora|Ano|Processo
+VENDE SE|Vender|Cartaz|Apartamento|Disponível
+ALUGA SE|Alugar|Apartamento|Cartaz|Inquilino
+EM CONSERTO|Oficina|Avariado|Arranjar|Obras
+TRAINEE|Bolseiro|Aprender|Empresa|Estudante
+EM TESTE|Experiência|Beta|Teste|Ensaio
+NO VERMELHO|Banco|Saldo|Negativo|Dívida
+VERDOLENGO|Fruta|Semáforo|Imaturo|Passar
+EM PARALELO|Ao mesmo tempo|Linhas|Simultâneo|Junto
+NA DIAGONAL|Atravessar|Esquina|Oblíquo|Inclinado
+EM ZIGUEZAGUE|Curvas|Esses|Serpentear|Quebrado
+EM CADEIA|Seguido|Montagem|Um atrás|Fábrica
+EM BLOCO|Todos juntos|Grupo|Conjunto|Unidos
+EM NOTAS|Notas|Moedas|Pagar|Efetivo
+EM MOEDAS|Trocos|Soltos|Troco|Pagar
+COM CARTÃO|Pagar|Banco|Multibanco|Plástico
+EM INGLÊS|Idioma|Falar|Filme|Legendas
+EM PORTUGUÊS|Claro|Entendível|Falar|Simples
+EM VERSO|Poesia|Rima|Poema|Estrofe
+EM DIRETO|Direto|Concerto|Real|Televisão
+EM RESUMO|Resumindo|Brevemente|Conclusão|Total
+A LIMPO|Passar|Final|Arrumado|Cópia
+RASCUNHO|Primeira versão|Por acabar|Esboço|Prova
+MAIÚSCULAS|Letras|Grandes|Gritar|Capital
+EM NEGRITO|Letra|Destacar|Grossa|Texto
+EM ITÁLICO|Letra|Inclinada|Texto|Cursiva
+NO AUTOMÁTICO|Sozinho|Piloto|Máquina|Sem pensar
+SEM REDE MÓVEL|Celular|Voo|Sem sinal|Desligar
+EM VIBRAÇÃO|Celular|Silêncio|Tremer|Zumbido
+ALTA VOZ|Celular|Falar|Mãos livres|Todos ouvem
+EM LOOP|Repetir|Canção|Outra vez|Círculo
+EM ESPERA|Telefone|Música|Aguardar|Chamada
+EM CHAMAS|Fogo|Arder|Incêndio|Bombeiros
+EM RUÍNAS|Destruído|Castelo|Velho|Arruinado
+NO BOLSO|Calças|Chaves|Moedas|Guardar
+NA BOLSA|Carteira|Levar|Dentro|Mulher
+NA MOCHILA|Livros|Costas|Escola|Dentro
+NO PORTA MALAS|Carro|Malas|Atrás|Bagagem
+NO ARMÁRIO|Roupa|Cabides|Guardar|Quarto
+NA GAVETA|Guardar|Móvel|Dentro|Meias
+NA GELADEIRA|Frio|Comida|Guardar|Leite
+FORNO|Assar|Calor|Bolo|Cozinhar
+NA DESPENSA|Guardar|Latas|Comida|Cozinha
+COM SONO|Bocejar|Cansado|Dormir|Olhos
+COM CALOR|Suar|Verão|Leque|Sol
+COM FEBRE|Doente|Termómetro|Cama|Quente
+RANHOSO|Nariz|Lenço|Constipação|Criança
+COM TOSSE|Garganta|Xarope|Tossir|Constipação
+RESSACADO|Manhã|Beber|Cabeça|Água
+DORIDO|Ginásio|Músculos|Dor|Exercício
+COM VELAS|Bolo|Aniversário|Romântico|Luz
+COM MÚSICA|Canções|Fundo|Festa|Som
+ADOÇANTE|Café|Doce|Diabetes|Sacarina
+COM MEL|Doce|Abelhas|Chá|Torrada
+COM CANELA|Arroz doce|Especiaria|Pó|Doce
+COM CHOCOLATE|Churros|Cacau|Doce|Castanho
+COM MAIONESE|Molho|Batatas|Ovo|Branca
+COM KETCHUP|Molho|Batatas|Tomate|Hambúrguer
+COM MOSTARDA|Molho|Salsicha|Amarela|Picante
+COM PRESUNTO|Sanduíche|Curado|Melão|Pão
+COM CHOURIÇO|Sanduíche|Lentilhas|Vermelho|Enchido
+COM ATUM|Salada|Lata|Empada|Massa
+COM OVO|Estrelado|Batatas|Arroz|Gema
+COM ARROZ|Frango|Prato|Branco|Acompanhar
+APIMENTADO|Preta|Especiaria|Moinho|Picante
+COM AZEITE|Pão|Oliva|Torrada|Temperar
+COM VINAGRE|Salada|Ácido|Tempero|Biqueirões
+DE CHAPÉU|Cabeça|Sol|Aba|Cowboy
+DE BONÉ|Pala|Cabeça|Sol|Desporto
+DE CACHECOL|Pescoço|Frio|Lã|Inverno
+DE LUVAS|Mãos|Frio|Dedos|Inverno
+CHAPÉU CHUVA|Chuva|Molhar|Abrir|Rua
+COM MALA|Viagem|Rodas|Bagagem|Estação
+COM CARRINHO|Supermercado|Bebé|Compras|Rodas
+COM CÃO|Animal|Trela|Passear|Aceita
+COM CRIANÇAS|Família|Filhos|Pequenos|Plano
+COM AMIGOS|Turma|Combinar|Plano|Juntos
+COM CABEÇA|Sensatez|Pensar|Juízo|Prudência
+COM EDUCAÇÃO|Modos|Respeito|Por favor|Cortês
+COM GARRA|Entusiasmo|Vontade|Intenso|Amor
+COM RAIVA|Zanga|Fúria|Força|Coragem
+DESCARADO|Sem vergonha|Atrevido|Cara|Insolente
+COM ARTE|Graça|Estilo|Talento|Jeito
+COM GINGADO|Graça|Arte|Simpatia|Andar
+COM GARBO|Elegância|Graça|Andar|Brio
+SEM CAFEÍNA|Descafeinado|Café|Dormir|Nervos
+SEM REDE|Celular|Cobertura|Barras|Isolado
+SEM LUZ|Apagão|Escuro|Corte|Velas
+SEM ÁGUA|Corte|Torneira|Sede|Seca
+SEM ELEVADOR|Escadas|Andar|Subir|Antigo
+SEM VISTA|Pátio|Janela|Interior|Parede
+SEM MÓVEIS|Vazio|Apartamento|Aluguel|Nu
+SEM PAPEL|Casa de banho|Rolo|Impressora|Faltar
+SEM TROCO|Nota|Moedas|Solto|Pagar
+SEM FIM|Eterno|Interminável|Infinito|Sempre
+SEM MAIS NADA|De repente|Simplesmente|Nada|Assim
+SEM TRÉGUAS|Seguido|Sufoco|Intenso|Contínuo
+SEM FALTA|Certo|Prometer|Sem desculpa|Fixo
+SEM TRAVÃO|Desgovernado|Controlo|Velocidade|Descontrolado
+DESGOVERNADO|Caos|Louco|Desordem|Sem rumo
+SEM CARTA|Conduzir|Multa|Licença|Ilegal
+À BORLA|Comboio|Revisor|Multa|Penetra
+SEM ENTRADA|Concerto|Bilheteira|Lotado|Porta
+INACABADO|Incompleto|A meio|Pendente|Obra
+SEM PENSAR|Impulsivo|Rápido|Instinto|Sem hesitar
+SEM OLHAR|Distraído|Descuido|Atravessar|Às cegas
+MUDINHO|Silêncio|Mudo|Quieto|Amuado
+SEM COMER|Jejum|Fome|Prato|Dieta
+SEM PAGAR|Grátis|Dever|Penetra|Caloteiro
+SEM PIAR|Obedecer|Calar|Protestar|Aceitar
+SEM PISCAR|Atento|Olhar|Fixo|Impassível
+LEITE LONGA|Embalagem|Cartão|Frigorífico|Litro
+SACO DO PÃO|Padaria|Papel|Pão|Pano
+PRATO RASO|Mesa|Segundo|Loiça|Plano
+MANTEIGUEIRA|Manteiga|Frigorífico|Recipiente|Pequeno almoço
+QUEIJEIRA|Queijo|Tampa|Campânula|Mesa
+CAFÉ GELADO|Verão|Copo|Frio|Bar
+ÁGUA TÓNICA|Gin|Bolhas|Amarga|Refrigerante
+SEM ÁLCOOL|Cerveja|Conduzir|Imperial|Zero
+NA FAIXA|Grátis|Lata|Sem pagar|Cara
+POR POUCO|Quase|Raspar|Faltou nada|Pelos
+PELOS VISTOS|Parece|Ao que parece|Segundo|Dizem
+PORTANTO|Assim|Então|Conclusão|Logo
+POR AÍ|Perto|À volta|Mais ou menos|Zona
+ACIMA|Em cima|Superar|Sobre|Superficial
+ABAIXO|Embaixo|Sob|Inferior|Esconder
+POR CARTA|Envelope|Selo|Correio|Escrever
+PELA INTERNET|Online|Web|Comprar|Rede
+POR WHATSAPP|Mensagem|Celular|Áudio|Chat
+POR ESCRITO|Papel|Assinar|Documento|Prova
+DURANTE MESES|Longo|Tempo|Calendário|Prazo
+POR PARTES|Aos poucos|Ordem|Dividir|Passo a passo
+POR ORDEM|Fila|Vez|Lista|Um a um
+POR IDADE|Anos|Mais velho|Ordenar|Grupo
+POR TAMANHO|Grande|Pequeno|Ordenar|Medida
+POR CORES|Ordenar|Classificar|Tons|Arco íris
+POR HÁBITO|Costume|Sempre|Rotina|Tradição
+POR CULPA|Causa|Responsável|Falha|Erro
+PARA TUDO|Útil|Multiusos|Servir|Coringa
+DE CHORAR|Molho|Saboroso|Prato|Lamber
+PARA O CAMINHO|Levar|Viagem|Última|Sanduíche
+PRO JANTAR|Noite|Menu|Cozinhar|Hoje
+À SOBREMESA|Doce|Final|Bolo|Fruta
+PARA O CAFÉ|Leite|Açúcar|Chávena|Bolachas
+INFANTIL|Miúdos|Pequenos|Brinquedos|Menu
+PARA QUATRO|Mesa|Pessoas|Doses|Família
+TASCA|Bar|Porções|Imperial|Petiscar
+PARA MIM|Eu|Pedir|Meu|Opinião
+PARA TI|Presente|Teu|Oferecer|Dar
+PARA VARIAR|Mudar|Diferente|Rotina|Novidade
+PARA COMEÇAR|Entrada|Primeiro|Início|Abrir
+PARA HOJE|Urgente|Prazo|Dia|Já
+PARA ONTEM|Urgente|Pressa|Tarde|Chefe
+PARA DEPOIS|Depois|Guardar|Mais tarde|Reservar
+PARA JÁ|Basta|Pare|Stop|Chega
+QUE GIRO|Bonito|Fixe|Lindo|Precioso
+QUE SABOR|Saboroso|Sabor|Comer|Requintado
+QUE MARAVILHA|Fantástico|Belo|Assombro|Ideal
+QUE MALA|Chato|Insistente|Aborrecer|Seca
+QUE SUFOCO|Estresse|Calor|Gente|Ansiedade
+QUE LATA|Cara de pau|Descaramento|Aproveitador|Cara
+QUE CRUZ|Carga|Sofrer|Paciência|Penitência
+QUE PACIÊNCIA|Aguentar|Calma|Santo|Esperar
+QUE GENTILEZA|Presente|Atento|Bonito|Gesto
+QUE AMÁVEL|Obrigado|Atento|Educado|Gentil
+QUE SIMPÁTICO|Agradável|Porreiro|Sorridente|Cair bem
+QUE ELEGANTE|Vestido|Classe|Bonito|Distinto
+QUE LINDA|Bela|Elogio|Mulher|Formosa
+QUE ALTO|Estatura|Gigante|Crescer|Torre
+QUE BAIXINHO|Estatura|Pequeno|Curto|Baixo
+QUE DIZES|Surpresa|Incrível|Repetir|A sério
+O QUE SE PASSA|Saudação|Problema|Acontecer|Tudo bem
+QUE IMPORTA|Igual|Indiferente|Dá igual|O mesmo
+DESCANSA BEM|Dormir|Noite|Despedida|Cama
+MUITOS ANOS|Aniversário|Anos|Muitos mais|Parabéns
+BOM FIM SEMANA|Sexta|Despedida|Sábado|Descanso
+FELIZ ANIVER|Bolo|Velas|Anos|Felicitar
+COM FORÇA|Ânimo|Apoio|Coragem|Vamos
+MUITA SORTE|Desejar|Exame|Dedos cruzados|Êxito
+ATÉ NUNCA|Adeus|Zanga|Nunca mais|Porta
+TCHAU|Adeus|Italiano|Despedida|Até logo
+ADEUS|Despedida|Mão|Ir embora|Até logo
+OLÁ|Saudação|Chegar|Mão|Bom dia
+BOAS|Saudação|Entrar|Olá|Loja
+CUMPRIMENTOS|Email|Despedida|Cordial|Atenciosamente
+UM ABRAÇO|Braços|Carinho|Apertar|Despedida
+UM BEIJO|Lábios|Bochecha|Carinho|Despedida
+OBRIGADÃO|Agradecer|Muito|Muito amável|Gratidão
+PERDOA|Desculpa|Lamentar|Erro|Perdão
+VÁ LÁ|Está bem|Ânimo|Ok|Aceita
+VAMOS EMBORA|Ir|Sair|Já|Partir
+ESPERA|Aguardar|Parar|Momento|Quieto
+UM SEGUNDO|Momento|Instante|Espera|Rápido
+JÁ CHEGA|Basta|Suficiente|Parar|Farto
+BASTA|Parar|Suficiente|Stop|Acabou
+CALA TE|Silêncio|Boca|Calar|Chiu
+OIÇA|Chamar|Atenção|Senhor|Desculpe
+DESCULPE|Senhor|Perdão|Educado|Atenção
+ESTOU SIM|Telefone|Atender|Escutar|Senhor
+QUEM É O ÚLTIMO|Mercado|Último|Vez|Fila
+PEDIR VEZ|Médico|Consulta|Cabeleireiro|Agenda
+PEDIR FAVOR|Ajuda|Amigo|Dever|Favor
+APANHAR TÁXI|Ligar|Carro|Praça|Aeroporto
+PEDIR COMIDA|Entrega|App|Pizza|Estafeta
+PEDIR GRANA|Emprestar|Dever|Banco|Empréstimo
+MAIS UMA|Rodada|Bar|Repetir|Mais
+PEDIR O MENU|Restaurante|Empregado|Ementa|Pratos
+PEDIR SOCORRO|Socorro|Gritar|Ajuda|Perigo
+PEDIR DICA|Opinião|Ajuda|Sábio|Dúvida
+PEDIR OPINIÃO|Parecer|Consultar|Votar|Juízo
+PEDIR CONTAS|Explicações|Responsável|Exigir|Justificar
+PEDIR ESMOLA|Rua|Mendigar|Moeda|Pobre
+PEDIR ÁGUA|Sede|Água|Empregado|Copo
+PASSAR A VEZ|Saltar|Jogo|Seguinte|Passar
+PASSAR A BOLA|Responsabilidade|Outro|Endossar|Problema
+PASSO A VEZ|Concurso|Roda|Seguinte|Letra
+ESFREGONA|Esfregar|Chão|Molhar|Limpar
+PASSAR ANO|Aprovar|Escola|Setembro|Seguinte
+FAZER FESTAS|Afagar|Lombo|Gato|Suave
+MANDAR CV|Emprego|Currículo|Empresa|Procurar
+DIZER MAL|Criticar|Falar mal|Queixar|Insultar
+DEITAR FORA|Arruinar|Apodrecer|Estragar|Perder
+PANÇA|Engordar|Barriga grande|Cerveja|Gordura
+APANHAR AR|Sair|Respirar|Fresco|Varanda
+TOMAR ALGO|Bar|Bebida|Combinar|Petiscar
+APANHAR BUS|Paragem|Bilhete|Subir|Transporte
+FAZER PARTE|Participar|Envolver|Juntar|Colaborar
+EMBALO|Saltar|Correr|Lançamento|Força
+GANHAR FORÇAS|Descansar|Recuperar|Energia|Comer
+LEVAR A SÉRIO|Acreditar|Importância|Respeitar|Formal
+LEVAR NA BOA|Rir|Piada|Não ligar|Riso
+PORTA CHAVES|Chaves|Parede|Gancho|Pendurar
+INSETICIDA|Spray|Mosquitos|Bichos|Veneno
+MATA MOSCAS|Moscas|Golpe|Pá|Verão
+RATOEIRA|Rato|Queijo|Armadilha|Mola
+BIC|Escrever|Tinta|Esferográfica|Azul
+ECOCENTRO|Reciclar|Móveis|Resíduos|Levar
+VASINHO|Planta|Barro|Varanda|Terra
+MORDISCAR|Morder|Provar|Comer|Dente
+DORMITAR|Sono|Adormecer|Cabeça|Sofá
+NO ALVO|Acertar|Centro|Dardo|Alvo
+TANTO DÁ|Igual|Indiferente|Dá igual|Nada
+DAR UM GIRO|Passear|Sair|Passeio|Bairro
+CANCELAR|Anular|Seguro|Ginásio|Assinatura
+ABRIR APETITE|Apetite|Cheiro|Comer|Estômago
+FAZER SOL|Céu|Limpo|Calor|Bom tempo
+FAZER FRIO|Inverno|Casaco|Gelado|Temperatura
+PÔR EM DIA|Informar|Atualizar|Contar|Novidades
+LANÇAR BASES|Fundamento|Começar|Pilar|Alicerce
+ESTENDAL|Vestir|Máquina|Pendurar|Molas
+PENSOS|Ferida|Corte|Joelho|Primeiros socorros
+DESCARA|Descaro|Lata|Atrevido|Fresco
+TER BOM ASPETO|Parecer|Aspeto|Promissor|Aparência
+A TOPE|Cheio|Máximo|Ocupado|Energia
+DE VISITA|Breve|Viagem|Temporário|Visita
+FRAQUINHO|Débil|Cansado|Sem forças|Desanimado
+AFIADO|Acertado|Lúcido|Bem|Agudo
+GORDINHO|Peso|Quilos|Dieta|Barriga
+MAGRINHO|Fino|Peso|Esbelto|Elegante
+LEVAR A CASA|Acompanhar|Carro|Voltar|Lar
+IR AO PÃO|Padaria|Pão|Manhã|Recado
+DO DIREITO|Correto|Do avesso|Bem posto|Roupa
+NO INÍCIO|Início|Começo|Primeiro|Começar
+AO ANOITECER|Noite|Escurecer|Tarde|Crepúsculo
+POR ANO|Anual|Fazer anos|Cada ano|Ano
+POR MÊS|Mensal|Ordenado|Cada mês|Mensalidade
+A PASSO|Lento|Caminhar|Cavalo|Sem pressa
+A GALOPE|Cavalo|Rápido|Correr|Corrida
+A NU|Despido|Sem roupa|Sincero|Verdade
+À CERVEJA|Frango|Guisado|Cozinhar|Loira
+DE BRAÇO NO AR|Votar|Desenho|Levantar|Braço
+A MOTOR|Barco|Máquina|Gasolina|Motorizado
+A PEDAL|Bicicleta|Gaivota|Pés|Pedalar
+POR CONTA|Adiantamento|Pagamento|Sinal|Antecipado
+A DEDO|Escolher|Cunha|Nomeação|Apontar
+ÀS DENTADAS|Morder|Dentes|Comer|Bocado
+AOS TRAGOS|Beber|Goles|Garganta|Copo
+BELISCANDO|Beliscar|Dedos|Pouco|Comer
+AOS PEDAÇOS|Pedaços|Cortar|Partir|Peças
+PELA TARDE|Sesta|Hora|Café|Lanche
+SEGUNDA FEIRA|Semana|Início|Preguiça|Começo
+DE PRETO LUTO|Preto|Morte|Dor|Pena
+À PAISANA|Roupa|Sair|Civil|Diária
+DE TETO|Candeeiro|Ventoinha|Pendurar|Em cima
+DE BANHO|Toalha|Gel|Fato|Sais
+DE PRAIA|Toalha|Guarda sol|Saco|Cadeira
+DE CAMPO|Casa|Rural|Dia|Passeio
+DA CIDADE|Urbano|Carro|Asfalto|Gente
+DA ALDEIA|Rural|Festas|Simples|Avós
+ÀS COMPRAS|Lojas|Centro comercial|Sacos|Gastar
+DE VEZ|Já|Definitivo|Por fim|Acabar
+DE FRENTE|Cara|Diante|Direto|Reto
+DE SOSLAIO|Olhar|Disfarce|Lado|Olho
+DE FILME|Incrível|Filme|Espetacular|Fantástico
+UM NOJO|Péssimo|Horrível|Repugnante|Mau
+DE MORRER|Incrível|Fantástico|Ótimo|Tremendo
+DE CÃO|Mau|Tempo|Dia|Horrível
+ADULTOS|Crescidos|Coisas|Falar|Grandes

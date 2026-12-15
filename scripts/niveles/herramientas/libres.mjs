@@ -11,7 +11,7 @@ const seen = new Set(); const free=[], taken=[];
 for (let w of fs.readFileSync(file,"utf8").split(/\r?\n/)) {
   w = w.trim().toUpperCase(); if (!w) continue;
   const k = strip(w.replace(/ /g,"")); if (seen.has(k)) continue; seen.add(k);
-  if (k.length > max) { taken.push(w+"(len)"); continue; }
+  if (Array.from(w.replace(/ /g,"")).length > max) { taken.push(w+"(len)"); continue; }
   const hit = vars(k).find(v => usedS.has(v));
   hit ? taken.push(w) : free.push(w);
 }

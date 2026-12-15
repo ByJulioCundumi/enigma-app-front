@@ -3,11 +3,9 @@
 Estado al dejarlo (diciembre 2026):
 
 - **Publicados:** niveles 1–1500. No se quitan ni se reordenan; solo se corrigen en su sitio.
-- **En el juego:** 6.000 niveles (`TOTAL_LEVELS = 6000` en `data/levels.ts`), bloques `nuevos/<idioma>/03.txt` a `14.txt`.
-- **A medias:** el bloque 15 (niveles 6001–6500) está en `pendiente/15/`.
-  - Terminado y revisado (0 avisos): `es`, `en`, `pt`, `fr`, `it`, `de`, `ru`.
-  - Falta: `ja`, `zh`, `ko`.
-- **Objetivo:** 10.000 niveles (bloques 15 a 22).
+- **En el juego:** 8.000 niveles (`TOTAL_LEVELS = 8000` en `data/levels.ts`), bloques `nuevos/<idioma>/03.txt` a `18.txt`.
+- **Siguiente:** bloque 19 (niveles 8001–8500).
+- **Objetivo:** 10.000 niveles (bloques 19 a 22).
 
 ## Criterio de los niveles
 
@@ -45,18 +43,20 @@ Todas se ejecutan desde la raíz del repo.
 - `node scripts/niveles/herramientas/revisar-bloque.mjs <idioma> <archivo>`: añade el archivo al final de los niveles de ese idioma y pasa la revisión real. Los avisos salen como `L<número de línea>`.
 - `node scripts/niveles/herramientas/reemplazar.mjs <archivo> <cambios>`: cada línea de `<cambios>` es `RESPUESTA ACTUAL => NUEVA|p1|p2|p3|p4` y sustituye esa línea entera.
 
-## Pasos para terminar el bloque 15
+## Pasos para cada bloque
 
-1. Escribir `pendiente/15/ja.txt`, `zh.txt` y `ko.txt`: 500 líneas, alineadas con `pendiente/15/es.txt`.
-2. Revisar cada uno con `revisar-bloque.mjs` y corregir hasta 0 avisos. Cuando una respuesta ya existe o es muy larga, cambiarla por otra libre con el mismo sentido (comprobar con `libres.mjs`) y ajustar sus pistas.
-3. Mover los 10 archivos: `pendiente/15/<idioma>.txt` → `nuevos/<idioma>/15.txt`, y borrar `pendiente/15/`.
-4. `node scripts/niveles/construir.mjs`. Debe dar 5.112 niveles nuevos por idioma y `TOTAL_LEVELS = 6500`.
+Mientras se escribe, el bloque `N` va en `pendiente/N/<idioma>.txt`.
+
+1. Escribir `es.txt` (500 líneas) y traducirlo línea a línea a los otros 9 idiomas.
+2. Revisar cada idioma con `revisar-bloque.mjs` y corregir hasta 0 avisos. Cuando una respuesta ya existe o es muy larga, cambiarla por otra libre con el mismo sentido (comprobar con `libres.mjs`) y ajustar sus pistas.
+3. Mover los 10 archivos: `pendiente/N/<idioma>.txt` → `nuevos/<idioma>/N.txt`, y borrar `pendiente/N/`. Ojo: `git mv -k` se salta sin avisar los archivos que git aún no sigue.
+4. `node scripts/niveles/construir.mjs`. `TOTAL_LEVELS` debe subir 500.
 5. `node scripts/niveles/verificar.mjs`. Deben salir solo los 72 avisos antiguos, todos en ids ≤ 1500.
 6. `npx tsc --noEmit -p .` y `npm test`.
 7. Comprobar a mano que algunas líneas coinciden entre idiomas.
 
-## Bloques siguientes (16 en adelante)
+## Temas
 
-Igual que el 15: primero el español (`es`), con temas nuevos de uso diario, comprobando con `libres.mjs es` que las respuestas estén libres; después traducir línea a línea a los otros 9 idiomas.
+Igual que en el 15, el 16, el 17 y el 18: primero el español (`es`), con temas nuevos de uso diario, comprobando con `libres.mjs es` que las respuestas estén libres; después traducir línea a línea a los otros 9 idiomas.
 
 Las palabras sueltas comunes están casi agotadas en todos los idiomas; lo que mejor funciona son expresiones y frases verbales cortas (QUÉ + adjetivo, HACE + tiempo, DAR/TENER/ECHAR/IR + algo, formas de cocinar, sonidos de animales, juegos infantiles, situaciones cotidianas).
