@@ -1,0 +1,500 @@
+ESTAR EN OBRAS|Albañiles|Polvo|Ruido|Reforma
+ESTAR AL TANTO|Enterado|Informado|Noticias|Atento
+ESTAR FRITO|Dormido|Harto|Cansado|Sofá
+ESTAR PIRADO|Chiflado|Chalado|Locura|Raro
+HACER BALANCE|Repasar|Cuentas|Fin de año|Resumen
+HACER CALCETA|Agujas|Lana|Abuela|Jersey
+HACER FRENTE|Enfrentarse|Valor|Plantar cara|Problema
+HACER EL PRIMO|Engañado|Ingenuo|Pringar|Timo
+HACER SCROLL|Móvil|Dedo|Redes|Deslizar
+HACER SOMBRA|Eclipsar|Competir|Destacar|Opacar
+HACER PIE|Piscina|Suelo|Profundidad|Tocar fondo
+HACER PAELLA|Arroz|Domingo|Valencia|Paellera
+PONER EXCUSAS|Pretexto|Mentira|Escaquearse|Justificar
+PONER PEROS|Objeciones|Quejas|Pegas|Inconvenientes
+PONER UNA VELA|Iglesia|Santo|Rezar|Promesa
+PONER FIN|Terminar|Acabar|Cortar|Punto final
+PONER ORDEN|Ordenar|Organizar|Caos|Autoridad
+PONER EN DUDA|Cuestionar|Desconfiar|Sospechar|Dudar
+PONER A PARIR|Criticar|Despellejar|Hablar mal|Rajar
+TENER GRIPE|Fiebre|Virus|Invierno|Cama
+TENER GANCHO|Atractivo|Encanto|Ligar|Carisma
+TENER TIRON|Éxito|Taquilla|Popular|Arrastre
+TENER MIGA|Complicado|Fondo|Interesante|Más de lo que parece
+TENER CUENTO|Exagerar|Teatro|Fingir|Cuentista
+TENER BARRIGA|Tripa|Cerveza|Gordo|Panza
+TENER BIGOTE|Pelo|Labio|Hombre|Mostacho
+TENER PAREJA|Novio|Novia|Comprometido|Relación
+TENER GUARDIA|Médico|Noche|Turno|Hospital
+TENER DEUDAS|Deber|Préstamo|Banco|Números rojos
+TENER PIOJOS|Cabeza|Picor|Lendrera|Colegio
+BOTE DE GEL|Ducha|Jabón|Espuma|Baño
+BOTE DE CHAMPU|Pelo|Lavar|Espuma|Ducha
+TUBO DE PASTA|Dientes|Cepillo|Apretar|Dentífrico
+PINZAS DE ROPA|Tender|Cuerda|Colgar|Colada
+CABLE USB|Cargar|Ordenador|Enchufar|Conectar
+PILAS|Mando|Juguete|Batería|Recargables
+INCIENSO|Humo|Aroma|Varita|Templo
+CALENTADOR|Agua caliente|Butano|Ducha|Termo
+FACTURA DE LUZ|Electricidad|Pagar|Mes|Kilovatios
+DESCANSILLO|Escalera|Rellano|Vecinos|Portal
+ROSAL|Rosas|Espinas|Jardín|Flores
+ENREDADERA|Trepar|Pared|Hiedra|Planta
+CAMA DE PERRO|Mascota|Cojín|Dormir|Rincón
+BRICK DE LECHE|Envase|Litro|Nevera|Desayuno
+AZUCAR MORENO|Caña|Oscuro|Endulzar|Café
+SAL GORDA|Granos|Carne|Asar|Cocina
+CANELA EN RAMA|Arroz con leche|Especia|Palo|Aroma
+TOMATE FRITO|Salsa|Macarrones|Bote|Rojo
+DIA DE PAGA|Sueldo|Nómina|Cobrar|Fin de mes
+DIA DE REYES|Enero|Regalos|Roscón|Magos
+DIA DE ESTRENO|Película|Cine|Primera vez|Teatro
+DIA DE EXAMEN|Nervios|Estudiar|Notas|Aula
+DIA DE PISCINA|Verano|Bañador|Toalla|Chapuzón
+DIA DE VIENTO|Ráfagas|Paraguas|Despeinado|Cometa
+DIA DE MUDANZA|Cajas|Camión|Piso nuevo|Cargar
+DIA DE COMPRAS|Tiendas|Bolsas|Centro|Gastar
+DIA DE SPA|Masaje|Relax|Jacuzzi|Albornoz
+DIA DE PEREZA|Sofá|Pijama|Nada|Vago
+NOCHE DE PIZZA|Viernes|Cena|Familia|Repartidor
+NOCHE DE COPAS|Bares|Amigos|Salir|Alcohol
+NOCHE DE GALA|Etiqueta|Elegante|Premios|Alfombra roja
+MANO DE OBRA|Trabajadores|Coste|Obra|Personal
+MANO DE SANTO|Remedio|Funciona|Milagro|Eficaz
+MANO DE HIERRO|Dureza|Mando|Estricto|Autoridad
+PUNTO DE VENTA|Tienda|Comprar|Lugar|Distribución
+PUNTO DE LIBRO|Marcapáginas|Página|Leer|Separador
+PUNTO DE SAL|Sazonar|Pizca|Sabor|Cocina
+PUNTO DE NIEVE|Claras|Batir|Merengue|Huevos
+PUNTO DE MIRA|Objetivo|Apuntar|Diana|Fijarse
+PUNTO DE VISTA|Opinión|Perspectiva|Ver|Ángulo
+PUNTO DE FUGA|Dibujo|Perspectiva|Horizonte|Líneas
+PUNTO DE CRUZ|Bordado|Aguja|Hilo|Tela
+GOLPE DE MAR|Ola|Barco|Temporal|Agua
+GOLPE DE TIMON|Cambio|Giro|Rumbo|Decisión
+GOLPE DE PECHO|Arrepentirse|Culpa|Hipócrita|Presumir
+GOLPE DE PEDAL|Bicicleta|Ciclista|Pedalear|Impulso
+GOLPE DE VISTA|Mirada|Rápido|Intuición|Ojo
+CAMBIO DE LOOK|Peluquería|Imagen|Nuevo estilo|Pelo
+CAMBIO DE CHIP|Mentalidad|Actitud|Pensar distinto|Cambiar
+FALTA DE SUEÑO|Ojeras|Cansancio|Dormir poco|Bostezos
+FALTA DE AIRE|Ahogo|Respirar|Asfixia|Agobio
+FALTA DE GANAS|Desgana|Pereza|Apatía|Desmotivado
+VUELTA AL COLE|Septiembre|Mochila|Libros|Uniforme
+VUELTA A CASA|Regreso|Hogar|Viaje|Volver
+MESA DE COCINA|Desayuno|Fogones|Familia|Hule
+MESA DE DIBUJO|Inclinada|Arquitecto|Planos|Lápiz
+MESA DE DULCES|Boda|Chuches|Tartas|Fiesta
+MESA DE NOVIOS|Boda|Banquete|Novia|Presidencial
+SILLA DE BEBE|Trona|Comer|Papilla|Bebé
+SILLA DE COCHE|Niño|Asiento|Seguridad|Cinturón
+PUERTA DE CASA|Llave|Entrada|Timbre|Felpudo
+COCHE DE LINEA|Autobús|Pueblo|Interurbano|Viajar
+COCHE DE BEBE|Carrito|Pasear|Ruedas|Capota
+BOTA DE AGUA|Charco|Lluvia|Goma|Barro
+BOTA DE VINO|Piel|Chorro|Romería|Beber
+BOTA DE ESQUI|Nieve|Pista|Rígida|Fijación
+BOTA DE FUTBOL|Tacos|Césped|Chutar|Balón
+CARA DE BOBO|Tonto|Embobado|Expresión|Atontado
+CARA DE PILLO|Travieso|Pícaro|Sonrisa|Niño
+CARA DE NIÑO|Joven|Aniñado|Inocente|Rostro
+CARA DE POKER|Inexpresivo|Cartas|Disimular|Serio
+CARA DE HAMBRE|Comer|Ansia|Plato|Mirada
+PIEL DE SEDA|Suave|Tersa|Crema|Cuidada
+PIEL DE BEBE|Suave|Fina|Delicada|Recién nacido
+PATA NEGRA|Jamón|Ibérico|Calidad|Lo mejor
+PATA CHULA|Cojear|Pierna|Lesión|Mal
+SOPA DE POLLO|Enfermo|Caldo|Fideos|Abuela
+TARTA DE LIMON|Merengue|Ácido|Postre|Amarillo
+BOCATA DE ATUN|Pan|Lata|Merienda|Excursión
+CREMA DE CACAO|Untar|Pan|Chocolate|Avellanas
+CREMA DE MANOS|Hidratar|Seca|Invierno|Tubo
+CREMA DE SOL|Protector|Playa|Quemarse|Factor
+CREMA DE NOCHE|Dormir|Facial|Arrugas|Hidratante
+CREMA DE ORUJO|Licor|Galicia|Chupito|Sobremesa
+PURE DE FRUTAS|Bebé|Cuchara|Triturado|Plátano
+HELADO DE CAFE|Postre|Moca|Frío|Bola
+YOGUR GRIEGO|Espeso|Cremoso|Natural|Grecia
+YOGUR NATURAL|Sin sabor|Blanco|Desayuno|Probióticos
+YOGUR DE FRESA|Rosa|Postre|Niños|Lácteo
+YOGUR LIQUIDO|Beber|Botellita|Lácteo|Desayuno
+FLAN CASERO|Abuela|Caramelo|Huevo|Postre
+FLAN CHINO|Sobre|Polvo|Postre|Mandarín
+FLAN DE QUESO|Cremoso|Postre|Caramelo|Tarta
+PATATAS GAJO|Piel|Horno|Especias|Cuñas
+PATATAS PAJA|Finas|Crujientes|Fritas|Bolsa
+POLLO RELLENO|Navidad|Horno|Ciruelas|Asado
+HUEVOS FRITOS|Sartén|Puntilla|Aceite|Yema
+ARROZ CUBANO|Huevo|Plátano|Tomate|Blanco
+ARROZ AL HORNO|Valencia|Morcilla|Garbanzos|Cazuela
+ARROZ BASMATI|India|Aromático|Grano largo|Curry
+PAN CON ACEITE|Tostada|Oliva|Desayuno|Sal
+PAN CON AJO|Tostado|Mantequilla|Pizzería|Entrante
+CAFE IRLANDES|Whisky|Nata|Copa|Irlanda
+CAFE VIENES|Nata|Viena|Chocolate|Vaso
+CAFE SOLUBLE|Instantáneo|Polvo|Agua caliente|Rápido
+ZUMO DE UVA|Morado|Mosto|Dulce|Vendimia
+ZUMO DE LIMON|Ácido|Exprimir|Aliño|Amarillo
+ZUMO DE POMELO|Amargo|Rosa|Cítrico|Desayuno
+PIZZA CASERA|Masa|Horno|Ingredientes|Hecha en casa
+FILETE RUSO|Hamburguesa|Carne picada|Rebozado|Plato
+SACAR EL GENIO|Enfadarse|Carácter|Mal genio|Gritar
+SACAR UN CERO|Suspender|Examen|Nota|Desastre
+SACAR FALTAS|Criticar|Defectos|Pegas|Quisquilloso
+SACAR CUENTAS|Calcular|Números|Gastos|Presupuesto
+LLEVAR LUTO|Negro|Duelo|Muerte|Ropa
+LLEVAR UN MOTE|Apodo|Sobrenombre|Llamar|Burla
+LLEVAR ESCOTE|Vestido|Pecho|Escotado|Fiesta
+PEDIR LA HORA|Reloj|Desconocido|Calle|Preguntar
+PEDIR LA BAJA|Médico|Enfermo|Trabajo|Parte
+PEDIR FIADO|Tienda|Pagar luego|Deuda|Cuenta
+PEDIR CAMBIO|Monedas|Billete|Suelto|Caja
+PERDER PUNTOS|Carnet|Multa|Tráfico|Infracción
+PERDER AGUAS|Embarazada|Parto|Bolsa|Hospital
+PERDER AIRE|Rueda|Pinchazo|Neumático|Desinflar
+COGER EL TRUCO|Aprender|Pillar|Práctica|Dominar
+COGER COLOR|Moreno|Sol|Broncear|Playa
+COGER PESO|Engordar|Kilos|Báscula|Ganar
+COGER LA ONDA|Entender|Pillar|Captar|Indirecta
+TOMAR PARTIDO|Elegir bando|Posicionarse|Apoyar|Mojarse
+TOMAR EL MANDO|Dirigir|Liderar|Control|Capitán
+TOMAR UNA FOTO|Cámara|Disparar|Recuerdo|Móvil
+TOMAR LAS UVAS|Nochevieja|Doce|Campanadas|Suerte
+PASAR FACTURA|Consecuencias|Notar|Edad|Cansancio
+PASAR REVISTA|Revisar|Inspección|Repasar|Soldados
+PASAR EL TRAGO|Superar|Mal momento|Aguantar|Difícil
+CAER EN GRACIA|Simpatía|Agradar|Gustar|Buena impresión
+CAER ENFERMO|Enfermar|Malo|Cama|Fiebre
+CAER DE BRUCES|Boca abajo|Tropiezo|Cara|Suelo
+CAER EN PICADO|Desplome|Bajar|Bolsa|Avión
+CAER DORMIDO|Sueño|Rendido|Cama|Agotado
+SER DORMILON|Dormir mucho|Pereza|Despertador|Cama
+SER IMPUNTUAL|Llegar tarde|Retraso|Esperar|Reloj
+SER CABEZOTA|Testarudo|Terco|Obstinado|Tozudo
+SER CURRANTE|Trabajador|Esfuerzo|Incansable|Currar
+SER VAGO|Gandul|Holgazán|Pereza|No trabajar
+SER MANITAS|Arreglar|Herramientas|Habilidad|Bricolaje
+SER SOSO|Aburrido|Sin gracia|Insípido|Seco
+SER SALADO|Gracioso|Simpático|Chispa|Salero
+SER BORDE|Antipático|Grosero|Seco|Maleducado
+SER RARO|Extraño|Peculiar|Diferente|Bicho raro
+SER FAN|Seguidor|Admirador|Ídolo|Fanático
+SER DIESTRO|Mano derecha|Hábil|Escribir|Zurdo no
+SER MIOPE|Gafas|Lejos|Borroso|Vista
+SER ALERGICO|Estornudos|Polen|Reacción|Antihistamínico
+SER VEGANO|Sin carne|Plantas|Sin lácteos|Tofu
+SER CELIACO|Gluten|Trigo|Intolerancia|Pan especial
+SER HIJO UNICO|Sin hermanos|Mimado|Solo|Familia
+SER GEMELO|Idéntico|Hermano|Parto|Igual
+SER UN AMOR|Encantador|Cariñoso|Dulce|Adorable
+SER UN SANTO|Bueno|Paciente|Bondad|Aguantar
+SER UN GENIO|Inteligente|Brillante|Talento|Cerebro
+SER UN CAFRE|Bruto|Salvaje|Animal|Bestia
+SER UN PELOTA|Adular|Jefe|Lameculos|Halagar
+SER UN CHULO|Arrogante|Prepotente|Fanfarrón|Vacilón
+SER UN PIJO|Rico|Snob|Barrio bien|Estirado
+SER UN HORTERA|Cutre|Mal gusto|Chabacano|Ropa
+SER UN FRIKI|Cómics|Videojuegos|Raro|Fanático
+SER UN CHIVATO|Acusica|Soplón|Contar|Delatar
+SER UN TACAÑO|Agarrado|Rácano|No pagar|Dinero
+SER UN CASERO|Hogareño|Casa|Sofá|No salir
+SER UN MANDON|Mandar|Ordenar|Autoritario|Jefe
+SER UN LLORICA|Llorar|Lágrimas|Quejarse|Débil
+SER UN QUEJICA|Quejarse|Protestar|Lamentar|Pesado
+SER UN COTILLA|Chismes|Curioso|Rumores|Enterarse
+SER UN JETA|Caradura|Morro|Aprovechado|Descarado
+SER UN PATOSO|Torpe|Tropezar|Caerse|Desgarbado
+SER UN CAGUETA|Miedoso|Cobarde|Temblar|Huir
+SER UNA MARUJA|Ama de casa|Cotillear|Limpiar|Vecina
+SER UNA DIVA|Exigente|Estrella|Caprichosa|Divina
+SER UNA VELETA|Cambiar|Inconstante|Opinión|Viento
+SER UNA PATATA|Inútil|Malo|Desastre|Torpe
+SER UNA ROCA|Firme|Fuerte|Imperturbable|Duro
+SER UN TANQUE|Fuerte|Grande|Resistente|Musculoso
+SER UN TRASTO|Travieso|Inquieto|Niño|Revoltoso
+SER UN BUHO|Noche|Trasnochar|Despierto|Nocturno
+SER UN GALLITO|Chulo|Pelea|Presumir|Desafiante
+SER UN ZORRO|Astuto|Listo|Pícaro|Taimado
+SER UN CARACOL|Lento|Despacio|Tardar|Pachorra
+SER UN BURRO|Bruto|Ignorante|Torpe|Animal
+A LA VINAGRETA|Aliño|Vinagre|Aceite|Ensalada
+A LA CARBONARA|Pasta|Huevo|Beicon|Italia
+A LA PIMIENTA|Salsa|Solomillo|Picante|Grano
+A LA NARANJA|Pato|Salsa|Cítrico|Dulce
+A LA FRESCA|Calle|Verano|Noche|Sillas
+A LA SALIDA|Colegio|Esperar|Terminar|Puerta
+A LA FRANCESA|Tortilla|Despedirse|Francia|Irse
+A LA INGLESA|Puntualidad|Inglaterra|Desayuno|Té
+A LA ITALIANA|Pasta|Italia|Estilo|Pizza
+A LA AMERICANA|Pagar|Cada uno|Dividir|Cuenta
+A LA LIGERA|Sin pensar|Superficial|Frivolidad|Rápido
+A LA PAR|A la vez|Juntos|Igual|Simultáneo
+A LA TREMENDA|Dramático|Exagerar|Drama|Grave
+A LA PATA COJA|Saltar|Un pie|Rayuela|Juego
+AL ROJO VIVO|Caliente|Hierro|Tensión|Ardiente
+AL INSTANTE|Inmediato|Ya|Rápido|Enseguida
+AL CONTRARIO|Opuesto|Revés|Diferente|Lo inverso
+AL MICROONDAS|Calentar|Minuto|Plato|Pitido
+AL NATURAL|Sin maquillaje|Atún|Lata|Sencillo
+AL LIMITE|Extremo|Tope|Agotado|Borde
+AL ALBA|Amanecer|Temprano|Primera luz|Madrugada
+AL CARBON|Brasas|Pollo|Parrilla|Humo
+AL CURRY|India|Pollo|Especias|Amarillo
+AL WOK|Salteado|China|Verduras|Fuego
+AL PESTO|Albahaca|Pasta|Verde|Piñones
+EN MOTO|Casco|Dos ruedas|Moto|Viajar
+EN COCHE|Conducir|Carretera|Volante|Ir
+EN TREN|Vías|Estación|Vagón|Viajar
+EN AVION|Volar|Aeropuerto|Despegar|Viajar
+EN BARCO|Navegar|Puerto|Mar|Viajar
+EN PRIVADO|A solas|Confidencial|Sin testigos|Discreto
+EN PUBLICO|Delante de todos|Gente|Abierto|Público
+EN STOCK|Disponible|Almacén|Existencias|Tienda
+EN CUOTAS|Plazos|Pagar|Mensualidades|Financiar
+EN NEGRO|Sin contrato|Dinero|Ilegal|Sin factura
+EN HUELGA|Paro|Protesta|Sindicato|Trabajadores
+EN REMOJO|Garbanzos|Agua|Noche|Ablandar
+EN CONSERVA|Lata|Atún|Bote|Guardar
+EN ESCABECHE|Vinagre|Bonito|Conserva|Laurel
+EN ADOBO|Marinar|Pimentón|Cazón|Ajo
+EN SU PUNTO|Perfecto|Justo|Cocinado|Ni más ni menos
+EN LA GLORIA|Feliz|Cielo|Gusto|Bienestar
+EN LA RUINA|Arruinado|Sin dinero|Quiebra|Pobre
+EN LA CIMA|Cumbre|Éxito|Arriba|Lo más alto
+EN LA DUCHA|Cantar|Agua|Jabón|Mojado
+EN FORMA|Atleta|Sano|Deporte|Ágil
+EN CRISIS|Economía|Problemas|Mala racha|Recesión
+EN PAZ|Tranquilo|Calma|Sin guerra|Descanse
+MODO NOCHE|Pantalla|Oscuro|Móvil|Ojos
+PREFIJO|Teléfono|País|Número|Código
+PEGATINA|Adhesivo|Pegar|Álbum|Etiqueta
+SELFI|Foto|Móvil|Uno mismo|Cámara frontal
+PALO DE SELFI|Brazo|Foto|Turista|Extensible
+POWERBANK|Batería|Cargar|Viaje|Portátil
+TIPEX|Corregir|Blanco|Borrar|Boli
+BABI|Bata|Guardería|Cuadros|Mancharse
+BOLI BIC|Azul|Tapa|Escribir|Clásico
+PAPEL CHARON|Colores|Manualidades|Brillante|Cole
+GOMA EVA|Manualidades|Foam|Colores|Recortar
+PURPURINA|Brillo|Manualidades|Purpurinas|Carnaval
+EXPULSION|Colegio|Castigo|Echar|Tarjeta roja
+FIN DE CARRERA|Universidad|Viaje|Graduado|Fiesta
+MASTER|Posgrado|Universidad|Estudiar más|Título
+OPOSICIONES|Funcionario|Plaza|Estudiar|Examen
+TEMARIO|Temas|Estudiar|Oposición|Apuntes
+SIN PAUSA|Continuo|Seguido|Sin parar|Incesante
+SIN LIMITE|Infinito|Ilimitado|Tope|Barra libre
+SIN VERGUENZA|Descarado|Caradura|Desvergonzado|Morro
+SIN PERMISO|Prohibido|Por la cara|Sin preguntar|Colarse
+SIN RESERVA|Mesa|Restaurante|Esperar|Hueco
+SIN PLOMO|Gasolina|Surtidor|Coche|Noventa y cinco
+SIN ALCOHOL|Cerveza|Conducir|Cero|Refresco
+SIN TIRANTES|Vestido|Hombros|Palabra de honor|Top
+SIN CORDONES|Zapatillas|Velcro|Niños|Mocasines
+SIN FUERZAS|Agotado|Débil|Rendido|Flojo
+SIN APETITO|Inapetente|No comer|Malestar|Hambre no
+CON GANAS|Deseo|Ilusión|Entusiasmo|Querer
+CON GRACIA|Salero|Encanto|Divertido|Estilo
+CON ESTILO|Elegante|Moda|Clase|Personalidad
+CON CLASE|Distinción|Elegancia|Educación|Señorío
+CON CARIÑO|Afecto|Amor|Mimo|Ternura
+CON PINZAS|Cuidado|Desconfiar|Precaución|Dudar
+CON CALZADOR|Forzado|Meter|Apretado|Obligado
+CON SUERTE|Ojalá|Fortuna|Azar|Con un poco
+POR LO PRONTO|De momento|Primero|Por ahora|Inicialmente
+POR SEPARADO|Aparte|Individual|Cada uno|Dividido
+POR CAPITULOS|Serie|Episodios|Novela|Por partes
+POR KILOS|Peso|Fruta|Báscula|Granel
+POR DOCENAS|Huevos|Doce|Muchos|Montones
+POR PLACER|Gusto|Disfrutar|Por gusto|Ocio
+POR ENVIDIA|Celos|Rencor|Motivo|Envidioso
+POR MIEDO|Temor|Cobardía|Asustado|Razón
+POR PEREZA|Vagancia|No apetecer|Motivo|Desgana
+POR EL MORRO|Gratis|Caradura|Jeta|Sin pagar
+POR LOS SUELOS|Muy bajo|Hundido|Ánimo|Autoestima
+POR LAS NUBES|Carísimo|Precios|Alto|Disparado
+PARA ACABAR|Finalmente|Por último|Terminar|Conclusión
+PARA LLORAR|Triste|Penoso|Lamentable|Lágrimas
+PARA MORIRSE|Increíble|Buenísimo|Extremo|Riquísimo
+PARA ENMARCAR|Memorable|Perfecto|Cuadro|Recordar
+PARA ALQUILAR|Cartel|Piso|Inquilino|Disponible
+FIESTA MAYOR|Pueblo|Patrón|Verano|Orquesta
+FIESTA BLANCA|Ropa blanca|Ibiza|Verano|Discoteca
+CAJA NEGRA|Avión|Accidente|Grabación|Investigar
+CAJA TONTA|Televisión|Tele|Ver|Aparato
+CAJA DE PIZZA|Cartón|Repartidor|Grasa|Cuadrada
+CAJA SORPRESA|Regalo|Misterio|Abrir|Muelle
+TARJETA SIM|Móvil|Chip|Operadora|Número
+CUENTA NUEVA|Borrón|Empezar|Olvidar|Página
+CUENTA FALSA|Perfil|Redes|Fingir|Bot
+PASO ATRAS|Retroceder|Arrepentirse|Volver|Ceder
+PASO ADELANTE|Avanzar|Progreso|Decidirse|Mejorar
+PASO EN FALSO|Error|Tropezar|Metedura|Resbalón
+PASO LIGERO|Rápido|Prisa|Caminar|Marcha
+PASO FIRME|Seguro|Decidido|Avanzar|Constante
+PRECIO FIJO|No negociable|Cerrado|Mismo|Tarifa
+PRECIO FINAL|Total|Pagar|Impuestos|Ticket
+OFERTA DEL DIA|Hoy|Descuento|Escaparate|Ganga
+OFERTA FLASH|Rápida|Horas|Descuento|Online
+HORA LOCA|Boda|Fiesta|Disfraces|Baile
+HORA BRUJA|Medianoche|Brujas|Fantasmas|Miedo
+HORA DEL TE|Cinco|Inglaterra|Pastas|Tarde
+HORA PICO|Atasco|Gente|Metro|Lleno
+AGUA DE ROSAS|Tónico|Facial|Perfume|Pétalos
+AGUA TONICA|Gin|Burbujas|Amarga|Refresco
+AGUA CALIENTE|Ducha|Termo|Grifo|Baño
+AGUA HELADA|Fría|Cubitos|Nevera|Congelada
+AGUA POTABLE|Beber|Grifo|Limpia|Segura
+AGUA TURBIA|Sucia|Barro|Opaca|Charco
+AGUA DE FUEGO|Whisky|Indios|Alcohol|Licor
+AGUA VA|Aviso|Ventana|Cubo|Cuidado
+AGUA Y JABON|Lavar|Limpiar|Manos|Fregar
+TARDE DE CINE|Película|Palomitas|Sala|Butaca
+TARDE DE PLAYA|Arena|Sombrilla|Atardecer|Baño
+TARDE DE TOROS|Plaza|Torero|Corrida|Feria
+TARDE DE SOFA|Manta|Peli|Descansar|Siesta
+TARDE DE OTOÑO|Hojas|Lluvia|Castañas|Fresco
+MAÑANA DE SOL|Luz|Calor|Buen tiempo|Desayuno
+SEMANA BLANCA|Febrero|Vacaciones|Esquí|Colegio
+AÑO BISIESTO|Febrero|Veintinueve|Cuatro años|Calendario
+AÑO SABATICO|Descanso|Viajar|Sin trabajar|Pausa
+AÑO ESCOLAR|Curso|Septiembre|Junio|Colegio
+AÑO PASADO|Antes|Anterior|Recuerdo|Ayer
+AÑO QUE VIENE|Próximo|Futuro|Siguiente|Planes
+GORRA PLANA|Visera|Rapero|Moda|Plana
+PARTIDO DE IDA|Eliminatoria|Primero|Vuelta|Copa
+SALTO DE CAMA|Despertar|Levantarse|Prisa|Brinco
+SALTO DE AGUA|Cascada|Río|Caída|Montaña
+SALTO DE FE|Confiar|Arriesgar|Creer|Lanzarse
+SALTO DE LINEA|Texto|Tecla|Párrafo|Escribir
+TIRO AL PLATO|Escopeta|Disparo|Deporte|Aire
+TIRO DE GRACIA|Final|Rematar|Último|Golpe
+TIRO AL AIRE|Disparo|Advertencia|Arriba|Asustar
+TIRO A PUERTA|Chut|Portero|Gol|Fútbol
+PERRO DE AGUA|Rizado|Raza|Español|Nadar
+PERRO SABUESO|Olfato|Rastro|Caza|Orejas
+GATO ATIGRADO|Rayas|Tigre|Pelaje|Felino
+GATO DE ANGORA|Pelo largo|Blanco|Turquía|Felino
+GATO SIN PELO|Esfinge|Calvo|Raza|Arrugas
+PAJARO EN MANO|Refrán|Ciento volando|Seguro|Más vale
+PAJARO LOCO|Dibujos|Carpintero|Risa|Rojo
+COLA DEL SUPER|Caja|Carro|Esperar|Compra
+TALLA UNICA|Ropa|Para todos|Etiqueta|Tamaño
+CARNET JOVEN|Descuentos|Joven|Viajes|Tarjeta
+EMPADRONARSE|Ayuntamiento|Padrón|Domicilio|Registrarse
+FINIQUITO|Despido|Pago|Fin de contrato|Liquidación
+CONTRATO FIJO|Indefinido|Estabilidad|Trabajo|Firmar
+PUENTE LARGO|Festivo|Escapada|Días libres|Vacaciones
+HORNILLO|Camping|Gas|Cocinar|Fuego
+NAVAJA SUIZA|Multiusos|Herramientas|Bolsillo|Roja
+PARADOR|Hotel|Castillo|Histórico|Turismo
+CASA RURAL|Pueblo|Campo|Fin de semana|Chimenea
+ROOM SERVICE|Hotel|Habitación|Desayuno|Bandeja
+DUTY FREE|Aeropuerto|Sin impuestos|Perfumes|Tienda
+VUELO DIRECTO|Sin escalas|Avión|Rápido|Destino
+OVERBOOKING|Sobreventa|Plazas|Avión|Sin asiento
+MESA PLEGABLE|Camping|Plegar|Portátil|Playa
+HIDROPEDAL|Pedales|Playa|Alquilar|Tobogán
+BANDERA VERDE|Playa|Bañarse|Socorrista|Calma
+PALAS DE PLAYA|Pelota|Arena|Raqueta|Jugar
+NUDISTA|Desnudo|Playa|Naturismo|Sin ropa
+CALIMA|Polvo|Neblina|África|Canarias
+FRESQUITO|Brisa|Noche|Agradable|Fresco
+RASCA|Frío|Helada|Invierno|Pelete
+ROZADURA|Zapato|Talón|Herida|Rozar
+ARAÑAZO|Gato|Uñas|Raya|Rasguño
+FLATO|Correr|Costado|Pinchazo|Dolor
+LUMBAGO|Espalda|Lumbar|Dolor|Agacharse
+ACIDEZ|Ardor|Estómago|Antiácido|Quemazón
+EMPACHO|Comer mucho|Indigestión|Barriga|Hartura
+CATARRO|Resfriado|Mocos|Tos|Pañuelos
+TOS DE PERRO|Ronca|Niños|Laringitis|Ladrido
+OTITIS|Oído|Infección|Dolor|Gotas
+ANGINAS|Garganta|Inflamación|Tragar|Fiebre
+DECIMAS|Febrícula|Termómetro|Treinta y siete|Fiebre
+CABESTRILLO|Brazo|Pañuelo|Colgar|Lesión
+COLLARIN|Cuello|Cervicales|Accidente|Inmovilizar
+PAPILLA|Bebé|Cereales|Cuchara|Triturado
+POTITO|Tarrito|Bebé|Comida|Cristal
+CUMPLEMES|Bebé|Mes|Foto|Celebrar
+URTICARIA|Ronchas|Picor|Alergia|Piel
+REVISION|Médico|Chequeo|Coche|Control
+TULA|Pillar|Correr|Recreo|Juego
+COCINITA|Juguete|Cacharritos|Jugar|Niños
+TURRON DURO|Almendras|Navidad|Alicante|Romper
+TURRON BLANDO|Jijona|Navidad|Almendra|Pasta
+CARBON DULCE|Reyes|Malos|Azúcar|Negro
+ESPUMILLON|Árbol|Brillante|Navidad|Guirnalda
+COTILLON|Nochevieja|Confeti|Matasuegras|Fiesta
+PROPOSITOS|Año nuevo|Gimnasio|Dejar de fumar|Metas
+MONA DE PASCUA|Bizcocho|Huevo|Padrino|Semana Santa
+NAZARENO|Procesión|Capirote|Túnica|Semana Santa
+MASCLETA|Petardos|Valencia|Ruido|Fallas
+ENCIERRO|Toros|Correr|Pamplona|San Fermín
+TOMATINA|Tomates|Buñol|Batalla|Agosto
+CASTAÑERA|Castañas|Otoño|Calle|Puesto
+ECHAR EL ANCLA|Barco|Fondear|Puerto|Detenerse
+DAR CERA|Encerar|Coche|Karate|Brillo
+DAR UN PALO|Caro|Precio|Disgusto|Golpe
+DAR LECCIONES|Sermonear|Enseñar|Sabelotodo|Moralina
+DAR RABIA|Enfadar|Fastidiar|Coraje|Molestar
+DAR GRIMA|Escalofrío|Tiza|Desagrado|Dentera
+DAR MAL ROLLO|Desconfianza|Inquietud|Sospecha|Vibración
+DAR POR HECHO|Suponer|Asumir|Seguro|Contar con
+DAR LA PATADA|Echar|Despedir|Fuera|Expulsar
+DAR CAÑA|Meter prisa|Animar|Fiesta|Caña
+IR DE SPORT|Informal|Cómodo|Zapatillas|Ropa
+IR DE CHANDAL|Deporte|Cómodo|Domingo|Zapatillas
+IR A LA PISCINA|Bañador|Verano|Chapuzón|Toalla
+VOLVER LOCO|Desesperar|Agobiar|Enloquecer|Locura
+MEDIA SONRISA|Sonreír|Discreto|Mueca|Leve
+MEDIO LITRO|Botella|Agua|Cantidad|Quinientos
+MEDIA MARATON|Correr|Veintiún|Carrera|Kilómetros
+DOBLE CARA|Falso|Hipócrita|Traicionero|Dos caras
+DOBLE TURNO|Mañana y tarde|Trabajo|Cansancio|Horas
+DOBLE SENTIDO|Indirecta|Chiste|Ambigüedad|Picante
+DOBLE O NADA|Apuesta|Arriesgar|Juego|Todo
+CERO PATATERO|Nada|Nota|Nulo|Ninguno
+TRES EN RAYA|Cruces|Círculos|Papel|Juego
+CUATRO GATOS|Poca gente|Vacío|Pocos|Desierto
+SIETE VIDAS|Gato|Sobrevivir|Suerte|Resistente
+CIEN POR CIEN|Totalmente|Completo|Seguro|Absoluto
+MIL VECES|Repetir|Muchas veces|Siempre|Otra vez
+MILEURISTA|Sueldo|Joven|Precario|Mes
+PRIMERA PLANA|Periódico|Portada|Noticia|Titular
+PRIMERA CLASE|Avión|Lujo|Asiento|Caro
+SEGUNDA MANO|Usado|Barato|Mercadillo|Ocasión
+TERCERA EDAD|Mayores|Jubilados|Abuelos|Viejos
+ULTIMO AVISO|Advertencia|Final|Carta|Embarque
+PLATO UNICO|Comida|Completo|Un solo plato|Menú
+PICOTEO|Picar|Aperitivo|Tapas|Compartir
+CUBATA|Copa|Ron|Hielo|Discoteca
+CLARA DE LIMON|Cerveza|Gaseosa|Verano|Terraza
+GIN TONIC|Ginebra|Tónica|Copa|Hielo
+NAPOLITANA|Chocolate|Bollería|Hojaldre|Desayuno
+DONUT|Agujero|Glaseado|Rosquilla|Azúcar
+CAÑA DE CREMA|Hojaldre|Crema|Pastel|Merienda
+INDUCCION|Placa|Vitro|Cocina|Imán
+PAPEL DE HORNO|Bandeja|Hornear|Antiadherente|Galletas
+VAJILLA|Platos|Fuentes|Tazas|Porcelana
+CUBERTERIA|Cubiertos|Tenedores|Cucharas|Cuchillos
+CRISTALERIA|Copas|Vasos|Cristal|Mesa
+MESA CAMILLA|Brasero|Faldas|Invierno|Redonda
+DULCES SUEÑOS|Buenas noches|Dormir|Cama|Soñar
+MUCHO GUSTO|Presentación|Conocer|Saludar|Encantado
+QUE CALOR|Sudor|Verano|Abanico|Agosto
+QUE FRIO|Tiritar|Invierno|Abrigo|Helado
+QUE HAMBRE|Comer|Tripa|Rugir|Apetito
+QUE DESCANSO|Alivio|Por fin|Relax|Paz
+QUE COSAS|Vaya|Curioso|Sorpresa|La vida
+CASCO ANTIGUO|Calles|Histórico|Centro|Catedral
+MERCERIA|Hilos|Botones|Agujas|Tienda
+DROGUERIA|Limpieza|Detergente|Tienda|Productos
+CHURRERIA|Churros|Porras|Chocolate|Desayuno
+GESTORIA|Papeles|Trámites|Impuestos|Oficina
+LOCUTORIO|Llamadas|Internet|Cabinas|Tienda
+AUTOLAVADO|Coche|Rodillos|Espuma|Lavar
+BADEN|Resalto|Frenar|Calle|Velocidad
+MARQUESINA|Parada|Autobús|Techo|Esperar
+ULTIMA PARADA|Final|Línea|Bajarse|Terminal
+BAZAR|Tienda|Todo|Barato|Chino

@@ -1,0 +1,500 @@
+FARE COMPERE|Negozi|Centro commerciale|Buste|Vetrine
+GIRO DEI BAR|Tapas|Birrette|Giro|Amici
+SI TIRA AVANTI|Così così|Sopravvivere|Insomma|Resistere
+SOMMERSO|Occupato|Stress|Senza tempo|Fretta
+OBERATO|Occupato|Lavoro|Agenda piena|Senza tempo
+IN SERVIZIO|Ufficio|Lunedì|Giornata|Timbrare
+ALLE URNE|Elezioni|Urna|Scheda|Seggio
+USCIRE LA SERA|Discoteca|Festa|Tardi|Drink
+CENETTA|Ristorante|Sera|Coppia|Prenotazione
+CARISSIMO|Prezzo|Soldi|Pagare tanto|Conto
+COSTARE POCO|Affare|Risparmio|Pochi soldi|Offerta
+ANDARE BENE|Successo|Funzionare|Fortuna|Risultato
+SCAPPARE VIA|Fuggire|Scappare|Filare|Velocità
+CUCI LA BOCCA|Tacere|Silenzio|Bocca|Segreto
+PRANZO A CASA|Schiscetta|Cucinare|Risparmio|Famiglia
+CESTO|Vimini|Panni sporchi|Picnic|Cesta
+RETE DEL LETTO|Letto|Materasso|Doghe|Base
+TENDINA|Tenda|Finestra|Leggera|Trasparente
+BIDET|Bagno|Lavabo basso|Igiene|Sanitario
+FILO DENTALE|Denti|Filo|Gengive|Igiene
+RISCIACQUO|Bocca|Sciacquare|Alito|Menta
+SUCCO ANANAS|Tropicale|Frutta|Bicchiere|Giallo
+SUCCO ROSSO|Rosso|Bloody Mary|Aereo|Sale
+TORTA FRAGOLE|Panna|Rosso|Dolce|Compleanno
+PANE ALL AGLIO|Pizzeria|Burro|Tostato|Antipasto
+PAGNOTTA|Rustico|Forno a legna|Crosta|Tradizionale
+PANE VECCHIO|Duro|Pancotto|Briciole|Vecchio
+PANE DI SEGALE|Scuro|Cereale|Integrale|Germania
+GELATO PANNA|Bianco|Cono|Estate|Pallina
+PANINO LOMBO|Baguette|Maiale|Peperoni|Bar
+FESA TACCHINO|Piastra|Leggero|Dieta|Carne bianca
+CAFFE BOMBON|Latte condensato|Dolce|Strati|Valencia
+CAFFE DOPPIO|Forte|Ristretto|Due dosi|Svegliarsi
+UN ROSSO|Rosso|Pasto|Calice|Brindisi
+TUMBLER|Alto|Cocktail|Stretto|Bar
+TAZZA DI BRODO|Caldo|Inverno|Consommé|Raffreddore
+PIATTO DOCCIA|Bagno|Pavimento|Piatto|Scarico
+PIATTO CARTA|Picnic|Usa e getta|Compleanno|Cartone
+SEMI|Parco|Gusci|Panchina|Girasole
+BORSONE|Bagaglio|Manico|Weekend|Valigia
+SHOPPER|Spesa|Riutilizzabile|Cotone|Ecologica
+CARILLON|Ballerina|Melodia|Manovella|Portagioie
+CARTA VETRATA|Legno|Ruvido|Levigare|Falegname
+CARTA LUCIDA|Disegno|Copiare|Trasparente|Tratto
+SCOTCH|Attaccare|Trasparente|Rotolo|Regalo
+CHIAVE DI CASA|Porta|Portachiavi|Portone|Copia
+VALVOLA|Acqua|Idraulico|Chiudere|Tubo
+SEDIA SDRAIO|Pieghevole|Sabbia|Ombrellone|Asciugamano
+TAVOLINETTO|Salotto|Divano|Riviste|Basso
+BILIARDO|Stecca|Palle|Panno|Verde
+BAGNO DI CASA|Doccia|Lavandino|Water|Specchio
+CAMICIA SETA|Morbida|Elegante|Lucida|Tessuto fine
+COSTUMINO|Piscina|Nuotare|Spiaggia|Estate
+TRAJE DE LUCES|Torero|Ricamo|Arena|Oro
+ABITO DA SPOSA|Matrimonio|Bianco|Velo|Altare
+MUTA DA SUB|Neoprene|Mare|Immergersi|Scafandro
+ABITO SCURO|Etichetta|Gala|Elegante|Papillon
+FILM A CASA|Popcorn|Divano|Film|Coperta
+ORARIO VISITE|Ospedale|Pazienti|Orario|Famiglia
+CHIUSURA|Negozio|Bar|Ultimo|Saracinesca
+STAZIONE TAXI|Auto|Aspettare|Fila|Luce verde
+SOLA ANDATA|Viaggio|Senza ritorno|Treno|Semplice
+BARRIERE|Treno|Sbarra|Binari|Incrocio
+CARTELLO STOP|Ottagono|Rosso|Fermarsi|Traffico
+SEGNO DI VITA|Notizie|Farsi vivo|Chiamare|Scomparso
+PLAZA DE TOROS|Corrida|Toro|Sabbia|Tribune
+FIORI TAVOLA|Fiori|Ornamento|Banchetto|Decorazione
+SOGGIORNO|Divano|TV|Salotto|Famiglia
+SALA CINEMA|Poltrone|Schermo|Popcorn|Buio
+SALA RIUNIONI|Riunione|Ufficio|Tavolo lungo|Dirigenti
+SALA PARTO|Bebè|Ospedale|Ostetrica|Nascere
+AULA MAGNA|Scuola|Palco|Laurea|Sedie
+SALA FESTE|Banchetto|Sposi|Ballo|Invitati
+SALA DA TE|Pasticcini|Merenda|Tazze|Elegante
+CASALE|Rurale|Weekend|Orto|Camino
+MANICOMIO|Caos|Disordine|Urla|Confusione
+MONTE DI PIETA|Gioielli|Prestito|Pegno|Soldi
+NEGOZIO MODA|Camerino|Grucce|Taglia|Saldi
+FERIA DE ABRIL|Siviglia|Flamenco|Casette|Sevillanas
+LEZIONE BALLO|Salsa|Passi|Coppia|Scuola
+LEZIONE PIANO|Tasti|Spartito|Scale|Maestra
+PROF DI MATE|Numeri|Equazioni|Lavagna|Liceo
+ROADMAP|Piano|Passi|Itinerario|Obiettivi
+FOGLIA DI FICO|Statua|Coprire|Vite|Nudo
+FOGLIO BIANCO|Pagina|Scrivere|Bianco|Quaderno
+FOGLIA ALLORO|Stufato|Lenticchie|Aroma|Corona
+CARTA DEI VINI|Ristorante|Sommelier|Rosso|Scegliere
+LETTERINA|Giocattoli|Dicembre|Bambini|Chiedere
+ROMANZO ROSA|Romantico|Passione|Libro|Lieto fine
+GIOCO TAVOLO|Tabellone|Dadi|Pedine|Famiglia
+PRESTIGIO|Magia|Trucco|Mago|Carte
+ACQUASCOOTER|Mare|Velocità|Onde|Jet ski
+GIOCO DI RUOLO|Personaggio|Dadi|Draghi|Partita
+GIOCO DI LUCI|Spettacolo|Colori|Festa|Palco
+SERVIZIO DA TE|Teiera|Tazze|Vassoio|Porcellana
+CAMPO DA GOLF|Buche|Erba|Mazze|Bunker
+CAMPO DI GRANO|Spighe|Dorato|Raccolto|Agricoltura
+TIRO A VOLO|Bersaglio|Sparare|Mira|Fucile
+CAMPO TENNIS|Rete|Racchetta|Terra rossa|Linea
+PALAGHIACCIO|Pattinare|Freddo|Lame|Inverno
+CAMPO DA PADEL|Vetro|Racchetta|Doppio|Palla
+PISTA DA SCI|Neve|Seggiovia|Montagna|Discesa
+PISTA DA KART|Macchinine|Circuito|Casco|Gara
+PALLA DI FUOCO|Fiamme|Incantesimo|Meteora|Mago
+PALLINA|Cono|Coppetta|Gusto|Estate
+PALLA DI PELO|Gatto|Vomitare|Leccarsi|Animale
+COPPA GELATO|Dolce|Panna|Sciroppo|Cucchiaio lungo
+CALICE DI CAVA|Bollicine|Brindisi|Capodanno|Festeggiare
+CHIOMA|Rami|Foglie|Ombra|In alto
+COLPO DI SOLE|Estate|Sole|Capogiro|Insolazione
+TOSSE FORTE|Gola|Tossire|Soffocare|Improvviso
+ATTACCO D ASMA|Inalatore|Respirare|Polmoni|Fiato corto
+MAL DI PIEDI|Scarpe|Camminare|Tacchi|Stanchezza
+FACCIA DA CANE|Antipatico|Serio|Scontroso|Malumore
+ARIA DA SANTO|Innocente|Buono|Fingere|Angioletto
+FACCIA SCURA|Cipiglio|Aggrottare|Seccato|Broncio
+TESTA D AGLIO|Spicchi|Cucina|Odore|Vampiro
+JAMON|Supporto|Coltello|Fette|Serrano
+PIEDE DI PORCO|Leva|Forzare|Ladro|Attrezzo
+GAMBA TAVOLO|Mobile|Traballare|Sostegno|Quattro
+OCCHIO FALCO|Tennis|Replay|Linea|Tecnologia
+OCCHIO LINCE|Vista|Dettaglio|Acuta|Osservatore
+CATADIOTTRO|Strada|Riflettore|Notte|Bicicletta
+FISHEYE|Obiettivo|Spioncino|Grandangolo|Curvo
+UNGHIE IN GEL|Manicure|Finte|Smalto|Centro estetico
+PELO DI GATTO|Divano|Allergia|Vestiti|Peluria
+PELLE D OCA|Paura|Spavento|Brivido|Riccio
+ACQUA GASATA|Bottiglia|Sorgente|Naturale|Frizzante
+ACQUA SANTA|Chiesa|Acquasantiera|Battesimo|Prete
+ACQUA DI COCCO|Tropicale|Naturale|Idratante|Palma
+ACQUA DI MARE|Salata|Onde|Spiaggia|Pesci
+ACQUA PIOVANA|Nuvole|Pozzanghera|Raccogliere|Cielo
+ACQUA DOLCE|Fiume|Lago|Senza sale|Pesce
+ACQUA SALATA|Mare|Oceano|Sale|Brucia
+LATTE DI SOIA|Vegetale|Senza lattosio|Vegano|Brick
+LATTE D AVENA|Vegetale|Cereale|Senza lattosio|Caffè
+LATTE POLVERE|Neonato|Biberon|Sciogliere|Barattolo
+LATTE FRITTO|Dolce|Impanato|Cannella|Zucchero
+RISO A BANDA|Paella|Pesce|Alicante|Brodo
+RISO BRODOSO|Zuppa|Frutti di mare|Cremoso|Cucchiaio
+RISO FRITTO|Cinese|Wok|Uovo|Piselli
+UOVO DURO|Bollire|Insalata|Guscio|Duro
+OVETTO KINDER|Cioccolato|Sorpresa|Giocattolo|Bambini
+UOVO RIPIENO|Tonno|Maionese|Aperitivo|Metà
+UOVO POCHE|Acqua|Tuorlo morbido|Brunch|Aceto
+UOVO CRUDO|Non cotto|Sbattuto|Albume|Salmonella
+POLLO FRITTO|Croccante|Impanato|Alette|Secchiello
+SNACK SALATO|Sacchetto|Croccanti|Snack|Salate
+INSALATA RUSA|Maionese|Patate|Antipasto|Piselli
+PESCE AZZURRO|Sardina|Omega|Grasso|Salmone
+ARROSTO|Forno|Domenica|Sugo|Agnello
+CARNE SUINA|Lonza|Costine|Braciola|Suino
+CARNE CRUDA|Tartare|Carpaccio|Non cotta|Rossa
+CARNE MAGRA|Senza grasso|Dieta|Proteine|Filetto
+GRANA|Vecchio|Forte|Parmigiano|Secco
+TOMINO|Rotolo|Insalata|Forte|Bianco
+SPALMABILE|Crema|Toast|Bagel|Morbido
+FILANTE|Fondere|Fili|Pizza|Gratinato
+SALSA ROSA|Gamberi|Cocktail|Maionese|Ketchup
+SALSA VERDE|Prezzemolo|Bollito|Vongole|Basca
+TABASCO|Peperoncino|Salsa rossa|Brucia|Fuoco
+SALSA DI SOIA|Sushi|Salata|Scura|Cinese
+SALSA BIANCA|Lasagne|Farina|Latte|Bianca
+FROLLINO|Colazione|Inzuppare|Rotondo|Caffellatte
+VINO ROSSO|Uva nera|Chianti|Rosso|Calice
+VINO BIANCO|Pesce|Fresco|Uva bianca|Calice
+VINO ROSATO|Estate|Rosa|Fresco|Calice
+VINO DOLCE|Dessert|Moscato|Liquore|Bicchierino
+VINO SFUSO|Menu|Caraffa|Economico|Trattoria
+VIN BRULE|Natale|Spezie|Cannella|Mercatini
+BIRRA SCURA|Tostata|Irlanda|Scura|Schiuma
+BIRRA BIONDA|Lager|Chiara|Spina|Dorata
+TE INGLESE|Inglese|Teina|Forte|Bustina
+TE ROSSO|Pu erh|Dimagrire|Infuso|Cina
+TE AL LATTE|Inghilterra|Merenda|Tazza|Cinque
+TE FREDDO|Limone|Freddo|Estate|Lattina
+TE ALLA MENTA|Marocco|Moresco|Menta|Bicchiere
+MATCHA|Verde|Polvere|Giappone|Frusta
+ANIMA GEMELLA|Intimo|Fratello|Fiducia|Sempre
+AMICO INTIMO|Confidente|Vicino|Segreti|Migliore
+RAGAZZO FISSO|Presentare|Famiglia|Serio|Impegno
+FIGLIO GRANDE|Primogenito|Primo|Erede|Fratelli
+ULTIMOGENITO|Beniamino|Piccolo|Ultimo|Coccolato
+FIGLIO MEZZO|Sandwich|Mezzo|Dimenticato|Tre figli
+ADOTTATO|Adozione|Famiglia|Affido|Documenti
+FIGLIO DI PAPA|Ricco|Viziato|Pariolino|Eredità
+PADRE SINGLE|Solo|Crescere|Papà|Famiglia
+MADRE SINGLE|Sola|Crescere|Mamma|Famiglia
+MADRE FORTE|Combattente|Valorosa|Figli|Sacrificio
+CASA REALE|Re|Regina|Corona|Palazzo
+ANZIANA|Vecchio|Pensionato|Rispetto|Posto
+GIOVANI|Gioventù|Ragazzi|Moda|Discoteca
+BAD BOY|Ribelle|Giubbotto|Moto|Pericolo
+VIZIATELLO|Capricci|Viziato|Pianto|Maleducato
+GENIETTO|Genio|Talento|Precoce|Mozart
+BAMBINONE|Immaturo|Giochi|Adulto|Infantile
+FRIGNONE|Pianto|Notte|Ciuccio|Capriccio
+CANE GUIDA|Cieco|Imbracatura|Aiuto|Labrador
+CANE PASTORE|Pecore|Gregge|Campagna|Tedesco
+CAGNOLINO|Piccolo|Coccolato|Grembo|Pallina
+CANE POLIZIA|Fiuto|Droga|Agente|Addestrato
+CANE DA CACCIA|Fucile|Lepre|Pista|Segugio
+PERSIANO|Pelo lungo|Muso schiacciato|Elegante|Razza
+GATTO SIAMESE|Occhi azzurri|Razza|Thailandia|Miao
+SELVATICO|Selvaggio|Bosco|Lince|Felino
+GATTO STIVALI|Fiaba|Cappello|Spada|Shrek
+TEMPO LIBERO|Svago|Hobby|Riposo|Vacanze
+TIME OUT|Basket|Pausa|Allenatore|Lavagnetta
+EXTRA TIME|Aggiunto|Minuti|Pareggio|Fine
+TEMPO REALE|Diretta|Istantaneo|Adesso|Online
+TEMPO RECORD|Velocissimo|Primato|Velocità|Breve
+SAN SILVESTRO|Uva|Mezzanotte|Capodanno|Brindisi
+FINE MESE|Stipendio|Al verde|Dura|Trenta
+FINE FESTA|Ultimo|Chiusura|Fuochi|Addio
+PART TIME|Mattine|Contratto|Parziale|Quattro ore
+ETTO E MEZZO|Grammi|Peso|Salumeria|Quarto
+PRIMO GIORNO|Inizio|Ansia|Debutto|Scuola
+PRIMO AMORE|Gioventù|Bacio|Farfalle|Indimenticabile
+AMMEZZATO|Scale|Palazzo|Pianterreno|Pianerottolo
+PRIMO PREMIO|Vincitore|Oro|Trofeo|Lotteria
+SECONDO PIANO|Sfondo|Dietro|Discreto|Ombra
+ULTIMO GIORNO|Addio|Finale|Fine|Vacanze
+ULTIMO PIANO|Attico|In alto|Terrazza|Vista
+ULTIMO TRENO|Mezzanotte|Perderlo|Binario|Tardi
+ULTIMO MINUTO|Giusto|Fretta|Gol|Alla fine
+ULTIMO GRIDO|Moda|Novità|Tendenza|Il più nuovo
+VOLONTA|Condannato|Finale|Chiedere|Addio
+INFREDDOLITO|Tremare|Gelato|Inverno|Congelato
+CREPAPELLE|Risata|Piegarsi|Divertente|Barzelletta
+MORTO DI SETE|Acqua|Caldo|Secco|Bere
+PIENO ZEPPO|Affollato|Folla|Strapieno|Fino al tappo
+PIENO DI VITA|Energia|Allegro|Attivo|Vitale
+ANNULLARE|Cancellare|Palestra|Abbonamento|Uscire
+MATTO|Pazzo|Svitato|Fuori di testa|Camicia di forza
+PAZZO D AMORE|Innamorato|Passione|Cotta|Cuore
+FARE CASA|Mobili|Indipendenza|Arredare|Trasloco
+FRULLARE|Sbattere|Frusta|Pasticceria|Densa
+FARE CASINO|Rumore|Baccano|Chiasso|Scandalo
+PASTICCIO|Confusione|Disordine|Problema|Caos
+PRESEPIO|Natale|Statuine|Pastori|Capanna
+OCCUPARE|Riservare|Prima fila|Posto|Sedersi
+FERMARE TAXI|Mano|Strada|Fermare|Corsa
+RAFFREDDARSI|Raffreddore|Cappotto|Corrente|Tremare
+DARSI LA MANO|Saluto|Accordo|Stretta|Patto
+DARSI ARIE|Vantarsi|Spaccone|Montato|Importante
+SFIZIO|Capriccio|Spendere|Concedersi|Premio
+TOCCARE APICE|Massimo|Limite|Record|Vetta
+VINCERE LOTTO|Lotteria|Natale|Premio|Milionario
+COPERTO|Grigio|Nuvole|Senza sole|Nubi
+MARE CALMO|Tranquillo|Senza onde|Liscio|Piatto
+MARE AGITATO|Onde|Vento|Bandiera gialla|Mareggiata
+MARE LUNGO|Tensione|Onde|Sottofondo|Problemi
+NEBBIA FITTA|Foschia|Non si vede|Strada|Grigio
+PIOGGERELLA|Pioviggine|Fine|Gocce|Leggera
+BRACCIO ROTTO|Gesso|Frattura|Fascia|Osso
+PIEDI PIATTI|Plantari|Arco|Andatura|Podologo
+LABBRO ROTTO|Colpo|Ferita|Rissa|Sangue
+CORSIA BUS|Bus|Taxi|Linea|Vietata alle auto
+AREA VERDE|Parco|Alberi|Prato|Natura
+STRADA CHIUSA|Lavori|Transenna|Deviazione|Polizia
+CORTILE|Giardino|Merenda|Giocare|Scuola
+MEDIA DEI VOTI|Pagella|Media|Voti|Anno
+SOGLIA MINIMA|Università|Test|Corso|Minimo
+GIORNO ROSSO|Festa|Non lavorativo|Ponte|Calendario
+MUTUA|Medico|Certificato|Assenza|Lavoro
+LATERALE|Calcio|Linea|Mani|Fallo
+AUTOGOL|Errore|Difensore|Porta|Sfortuna
+ZERO A ZERO|Senza gol|Noioso|Pareggio|Partita
+CENTROCAMPO|Centro|Cerchio|Metà|Calcio
+ZONA WIFI|Internet|Gratis|Connessione|Segnale
+AUDIO VOCALE|Registrare|Segreteria|Ascoltare|Audio
+VOCALE LUNGO|WhatsApp|Minuti|Pesante|Ascoltare
+CHAT DI GRUPPO|Messaggi|Amici|Silenziare|Notifiche
+SPUNTE BLU|Blu|Letto|WhatsApp|Visualizzato
+ULTIMORA|Notizia|Urgente|Edizione|Telegiornale
+FAKE NEWS|Bufala|Bugia|Social|Falso
+BUONE VIBES|Atmosfera|Positivo|Gioia|Feeling
+BUON GUSTO|Eleganza|Stile|Classe|Arredo
+BUON PARTITO|Pretendente|Single|Ricco|Fidanzato
+OCCHIO BUONO|Azzeccare|Vista|Intuito|Scegliere
+MANGIONE|Ingordo|Appetito|Tutto|Mangiare
+BEL FISICO|Corpo|Linea|Snello|Attraente
+BUEN CAMINO|Pellegrino|Santiago|Saluto|Conchiglia
+BUON SERVIZIO|Gentilezza|Rispetto|Attenzione|Cortesia
+MANO FERMA|Salda|Chirurgo|Mano|Precisione
+RESISTENZA|Fondo|Corridore|Maratona|Durare
+BUONDI|Saluto|Mattina|Sole|Ciao
+MOMENTACCIO|Dispiacere|Momento duro|Passare|Prova
+BRUTTO TEMPO|Pioggia|Temporale|Freddo|Grigio
+CATTIVO ODORE|Puzza|Tanfo|Spazzatura|Naso
+RETROGUSTO|Bocca|Amaro|Resto|Sgradevole
+MAL D AMORE|Delusione|Cuore spezzato|Piangere|Rottura
+MALAUGURIO|Gatto nero|Segno|Superstizione|Sfortuna
+GIU DI CORDA|Malessere|Fiacco|Debole|Non bene
+FERITO GRAVE|Grave|Ambulanza|Lesione|Incidente
+SOSTA VIETATA|Carro attrezzi|Multa|Doppia fila|Auto
+MALE MINORE|Scegliere|Meno peggio|Opzione|Rassegnarsi
+BRAVA GENTE|Gentile|Buono|Nobile|Amabile
+BELL ASPETTO|Appetitoso|Aspetto|Buono|Promettente
+SERIE UTILE|Fortuna|Di fila|Vincere|Momento
+POLLICE VERDE|Giardino|Talento|Piante|Mano
+FINO ALL ORLO|Pieno|Orlo|Traboccante|Colmo
+CALLIGRAFIA|Scrittura|Leggibile|Bella|Scrivere
+BUONA MEMORIA|Ricordare|Dati|Elefante|Testa
+BUONA FEDE|Sincero|Intenzione|Onesto|Innocenza
+BELLA VITA|Vivere bene|Lusso|Godersela|Relax
+BUONA FORMA|Atleta|Sport|Forte|Sano
+BUONA IDEA|Colpo di genio|Lampadina|Trovata|Geniale
+COLLERICO|Malumore|Rabbia|Collera|Scontroso
+BRUTTA CERA|Pallido|Malato|Occhiaie|Aspetto
+SFIGA|Iella|Malasorte|Disgrazia|Peccato
+CATTIVA FAMA|Reputazione|Voci|Pettegolezzi|Nome
+ERBACCIA|Non muore mai|Giardino|Strappare|Infestante
+NOTTE INSONNE|Insonnia|Incubi|Senza dormire|Veglia
+MIRA SCARSA|Sbagliare|Bersaglio|Tiro|Fuori
+MALA PIANTA|Corrompere|Sventura|Malizia|Trascinare
+MALANIMO|Rancore|Cattiveria|Odio|Astio
+BRUTTO TIRO|Tradimento|Scherzo|Colpo basso|Fregatura
+POSTURA|Schiena|Gobbo|Sedersi|Dolore
+DRITTO|Senza girare|Avanti|Direzione|Strada
+TUTTO A UN EURO|Negozio|Economico|Bazar|Euro
+ALLATTARE|Neonato|Seno|Poppare|Mamma
+TUTT ORECCHI|Ascoltare|Attento|Racconta|Concentrato
+BOCCA A BOCCA|Respirazione|Bagnino|Voce|Pubblicità
+PIU VOLTE|Ripetere|Insistere|Sempre|Loop
+NE PIU NE MENO|Esatto|Giusto|Precisamente|Tale e quale
+ORA O MAI PIU|Occasione|Decidere|Ultimo|Subito
+DALLA A ALLA Z|Intero|Completo|Tutto|Dall inizio
+DALL ALBA|Lavorare|Tutto il giorno|Campi|Giornata
+UN GIOCHETTO|Facile|Semplice|Liscio|Banale
+ACQUA PASSATA|Dimenticato|Passato|Perdonare|È finita
+LETTO A PIANI|Due piani|Scaletta|Fratelli|Sopra e sotto
+DETTO FATTO|Rapido|Subito|Mantenere|All istante
+FORTE E CHIARO|Forte|Chiaro|Diretto|Messaggio
+FARE DA CAPRO|Colpa|Innocente|Caricarsi|Punizione
+SAPERE DI POCO|Corto|Di più|Insufficiente|Voglia
+DIVINO|Delizioso|Squisito|Sapore|Leccornia
+PEZZO GROSSO|Importante|Capo|Mafia|Potente
+MEMORIA CORTA|Dimenticare|Distratto|Dory|Ricordare
+FAME DA LUPI|Affamato|Mangiare|Appetito|Vorace
+SONNO PESANTE|Letargo|Dormire|Inverno|Lungo
+VERDE LIME|Colore|Fluo|Acido|Sgargiante
+BLU NAVY|Scuro|Divisa|Marinaio|Colore
+ROSA ANTICO|Tenue|Pastello|Cipria|Colore
+GRIGIO PERLA|Chiaro|Elegante|Brillio|Colore
+BIANCO SPORCO|Crudo|Avorio|Osso|Colore
+AZZURRO CIELO|Celeste|Chiaro|Bebè|Colore
+VERDE SCURO|Scuro|Vetro|Bottiglia|Colore
+VERDE OLIVA|Militare|Oliva|Kaki|Colore
+ROSA SHOCKING|Fucsia|Sgargiante|Barbie|Colore
+ROSSO FUOCO|Intenso|Fiamme|Pompiere|Colore
+GONNA LUNGA|Caviglie|Hippie|Ampia|Maxi
+GONNA CORTA|Mini|Ginocchio|Gambe|Estate
+SOPRABITO|Inverno|Lana|Ginocchia|Elegante
+LEGGINS|Fuseaux|Elastico|Palestra|Aderente
+INTIMO|Mutande|Slip|Reggiseno|Sotto
+BIANCHERIA|Lenzuola|Federa|Piumone|Cuscino
+PANNI SPORCHI|Cesto|Lavatrice|Macchie|Bucato
+ABITI FIRMATI|Logo|Costosi|Esclusivi|Stilista
+SGHIGNAZZARE|Risata|Esplodere|Divertente|All improvviso
+SENZA FRETTA|Calma|Tranquillo|Rilassato|Piano
+FARE UN SALTO|Visita|Un attimo|Chiacchierare|Compagnia
+NON DIGERIRE|Antipatico|Non sopportare|Mania|Rifiuto
+STRAMAZZARE|Svenimento|Per terra|Crollare|Botta
+MATITA OCCHI|Trucco|Riga|Palpebra|Nera
+CARTA E PENNA|Annotare|Scrivere|Appunti|Disegnare
+COCCIO|Tegame|Pignatta|Terracotta|Tradizionale
+PACCHETTO|Tabacco|Sigarette|Stecca|Fumare
+SECCHIO MOCIO|Mocio|Acqua|Strizzatore|Pavimento
+CUBO GHIACCIO|Cubetto|Bibita|Freddo|Freezer
+FORMINE|Paletta|Sabbia|Castello|Bambini
+MATRIMONIALE|Due persone|Coppia|Grande|Hotel
+ESTRAIBILE|Due letti|Sotto|Bambini|Salvaspazio
+TAPPETO SALTO|Saltare|Molle|Giardino|Rimbalzare
+DIVANO PELLE|Pelle|Salotto|Costoso|Poltrona
+MOTO DA CROSS|Fango|Salti|Sterrato|Moto
+BICI DA CITTA|Cestino|Città|Tranquilla|Pedalare
+PATTINI LINEA|Ruote|Roller|Pattinare|Fila
+JET PRIVATO|Lusso|Milionario|Aereo|Ricco
+BARCA A VELA|Vento|Albero|Velista|Navigare
+NAVE PIRATA|Teschio|Tesoro|Uncino|Bandiera
+BARCA DA PESCA|Reti|Pescatore|Porto|Pesci
+CUCCETTA|Cuccette|Notte|Viaggio lungo|Vagone letto
+TUNNEL ORRORE|Luna park|Paura|Giostra|Mostri
+RITO CIVILE|Comune|Sindaco|Firmare|Senza chiesa
+FUGHETTA|Weekend|Viaggetto|Staccare|Scappata
+PONTE MAGGIO|Festivo|Primavera|Viaggio|Lungo
+GIOSTRE|Luna park|Parco|Ruota panoramica|Montagne russe
+CIBO CINESE|Involtini|Riso cantonese|Bacchette|Ristorante
+MENU BAMBINI|Bambini|Crocchette|Giocattolo|Piccolo
+CAFFE E AMARO|Dopo pranzo|Liquore|Caffè|Bar
+BIRRA E TAPA|Birra|Stuzzichino|Bar|Porzione
+POLPO GALIZIA|Galiziano|Paprica|Tagliere|Patate
+SERRANO|Stagionato|Fette|Coscia|Iberico
+PROSCIUTTINO|Cotto|Panino|Fette|Rosa
+PA AMB TOMATA|Pomodoro|Catalogna|Olio|Bruschetta
+FLAMENQUIN|Cordova|Involtino|Impanato|Prosciutto
+SPAVENTO|Singhiozzo|Acqua|Trattenere il fiato|Rimedio
+MINIMIZZARE|Ridurre|Calmare|Non è grave|Ridimensionare
+CUCIRE A MANO|Ago|Filo|Senza macchina|Ditale
+FARE IL PASSO|Decidersi|Osare|Lanciarsi|Impegno
+UN AMORE|Incanto|Gentile|Caro|Adorabile
+UN FENOMENO|Genio|Macchina|Asso|Abile
+IMBRANATO|Goffo|Rompere|Maldestro|Disastro
+UN PALLOSO|Pesante|Noioso|Seccatore|Stancante
+BUFFONE|Buffo|Burlone|Far ridere|Stupidaggini
+FIFONE|Codardo|Paura|Pauroso|Scappare
+SVEGLIONE|Furbo|Rapido|Vista|Intuitivo
+LINGUACCIA|Parlatore|Pettegolo|Ripetere|Pappagallo
+MATITA HB|Esame|Grafite|Scrivere|Gomma
+BIRBANTE|Monello|Cattivo|Diavoletto|Furfante
+MOSCIO|Insipido|Noioso|Spento|Senza grinta
+UN REGALO|Occasione|Economico|Offerta|Fortuna
+UN LUSSO|Privilegio|Meraviglia|Eccezionale|Caro
+BANCONE BAR|Barista|Sgabello|Bar|Appoggiarsi
+UNO SCHIFO|Orribile|Disgustoso|Pessimo|Brutto
+UMANISTA|Letteratura|Lettere|Niente numeri|Storia
+CAMPAGNOLO|Rurale|Paese|Natura|Fattoria
+UNA TOMBA|Segreto|Tacere|Discreto|Fidarsi
+COMPATTI|Uniti|Gruppo|Insieme|Squadra
+UNA FURIA|Forte|Brava|Carattere|Rabbia
+UN MULO|Testardo|Cocciuto|Forza|Lavoratore
+UN GIOIELLO|Prezioso|Tesoro|Perla|Promessa
+UNA FIGATA|Incredibile|Pazzesco|Bomba|Mitico
+SCOCCIATURA|Fastidio|Seccatura|Noia|Disturbo
+UNA ROVINA|Caro|Spesa|Perdita|Rovinarsi
+UNA BOMBA|Esplosivo|Scandalo|Sensazione|Schianto
+CHE TENERO|Bello|Tenero|Grazioso|Adorabile
+UNA STREGA|Cattiva|Scopa|Arpia|Malvagia
+SU DI GIRI|Nervoso|Agitato|Energia|Elettrico
+CATTIVO GUSTO|Pacchiano|Brutto|Kitsch|Volgare
+INZUPPATO|Bagnato|Fradicio|Pioggia|Zuppo
+UNA BALENA|Grasso|Pesante|Grande|Pascolo
+COME OLIO|Facile|Fluido|Senza problemi|Seta
+DA REGINA|Viziata|Lusso|Trattamento|Corona
+SBRONZO|Ubriaco|Brillo|Vino|Botte
+BUSTINA|Istantanea|Liofilizzata|Pastina|Veloce
+ZECCA|Appiccicoso|Attaccato|Pesante|Scoglio
+RAGRINZITO|Rugoso|Vecchio|Secco|Uvetta
+ULTIMO ANNO|Maturità|Finale|Liceo|Esame
+RUBICONDO|Rosso|Vergogna|Arrossire|Paonazzo
+TREMANTE|Nervoso|Tremare|Gelatina|Budino
+COME UN GHIRO|Dormire|Profondo|Letargo|Russare
+UN MAIALE|Sporco|Porco|Mangione|Disordinato
+UN FIGO|Bello|Attraente|Schianto|Gnocco
+TALPA|Cieco|Non vedere|Occhiali|Sottoterra
+SVIZZERO|Puntuale|Esatto|In punto|Fisso
+PRECISO|Esatto|Funzionare|Svizzero|Perfetto
+SPENSIERATO|Felice|Gioia|Innocente|Contento
+IN UN LAMPO|Veloce|Velocità|Temporale|Fugace
+COME UN MULO|Lavorare|Tanto|Portare|Fatica
+COME UN LEONE|Coraggioso|Fiera|Ruggire|Lottare
+COME UN PAVONE|Orgoglioso|Gonfiarsi|Vantarsi|Piume
+MANO MORTA|Mani lunghe|Tentacoli|Molesto|Otto
+ORSONE|Grande|Peloso|Forte|Abbraccio
+SPIONE|Guardare|Curioso|Finestra|Spiare
+SETTIMO CIELO|Contento|Saltare|Allegro|Felice
+ZOMBIE|Senza dormire|Stanco|Trascinarsi|Morto vivente
+BRANDINA|Ospiti|Piegare|Extra|Salvaspazio
+COME SE NIENTE|Tranquillo|Ignorare|Normale|Indifferente
+COME SARDINE|Stretti|Metro|Scatoletta|Ammassati
+A FROTTE|Tanti|Piaga|Abbondanti|Bestie
+BASTA|Stufo|Stanco|Capelli|Sopportare
+PER L ETERNITA|Addio|Eterno|Ricordare|Sempre
+HASTA LA VISTA|Addio|Terminator|Ciao|Dopo
+NELLE NUVOLE|Distratto|Sognare|Svagato|Cielo
+ALLO STREMO|Esausto|Finale|Finito|Morente
+DISOCCUPATA|Senza lavoro|Sussidio|Ufficio|Licenziato
+NOVELLINO|Pivello|Alle prime armi|Bebè|Inesperto
+PELLE E OSSA|Magro|Scheletro|Smunto|Esile
+IN UN ATTIMO|Veloce|Subito|Momento|Istante
+BRASATO|Stufato|Pentola|Patate|Sugo
+NEANCHE MORTO|Mai|No|Rifiutare|Neanche per sogno
+UN ACCIDENTE|Niente|Non capire|Zero|Nessuna idea
+NEMMENO UNA|Niente|Secco|Nessuna|Vuoto
+BOCCA CUCITA|Silenzio|Tacere|Segreto|Muto
+CON LE CATTIVE|Forza|Obbligare|Violenza|Altrimenti
+SCROCCONE|Gratis|Faccia tosta|Senza pagare|Sbafo
+PER CONTO MIO|Da solo|Indipendente|Offro io|Pago io
+ALLA GRANDE|Bruto|Senza cura|Esagerato|Forza
+IN FRETTA|In fretta|Correndo|Fretta|Veloce
+ALL ANTICA|Tradizionale|Come prima|Classico|Nonni
+SALVO|Sicuro|Protetto|Senza pericolo|Rifugio
+A PUNTO|Pronto|Quasi|Preparato|Momento
+A PUGNI|Rissa|Pugni|Violenza|Botte
+OGNI DI|Quotidiano|Sempre|Routine|Ogni dì
+SOVENTE|Frequente|Molte volte|Abituale|Di frequente
+TALVOLTA|Ogni tanto|Intermittente|Raramente|Momenti
+IN CAMBIO|Baratto|Scambio|Pagamento|Compenso
+A FAVORE|Appoggiare|Sì|Votare|Pro
+DI PROPOSITO|Intenzione|Volutamente|Di proposito|Deliberato
+MALE PERDENTE|Capriccio|Perdere|Arrabbiarsi|Gioco
+PASSO FALSO|Inciampare|Errore|Storta|Scivolone
+MORTO DI NOIA|Annoiato|Ozio|Noia|Ozioso
+INFANGATO|Sporco|Pozzanghere|Stivali|Pioggia
+CORRIERA|Fermata|Correre|Autobus|In tempo
+FINO A TARDI|Nottambulo|Notte|Ore|Tardi
+TRENDY|Moda|Tendenza|Novità|Aggiornato
+FINO ALLA FINE|Finire|Non mollare|Completo|Ultimo
+OSSESSO|Frenetico|Senza sosta|Disperato|Indemoniato

@@ -3,9 +3,9 @@
 Estado al dejarlo (diciembre 2026):
 
 - **Publicados:** niveles 1–1500. No se quitan ni se reordenan; solo se corrigen en su sitio.
-- **En el juego:** 8.000 niveles (`TOTAL_LEVELS = 8000` en `data/levels.ts`), bloques `nuevos/<idioma>/03.txt` a `18.txt`.
-- **Siguiente:** bloque 19 (niveles 8001–8500).
-- **Objetivo:** 10.000 niveles (bloques 19 a 22).
+- **En el juego:** 9.000 niveles (`TOTAL_LEVELS = 9000` en `data/levels.ts`), bloques `nuevos/<idioma>/03.txt` a `20.txt`.
+- **Siguiente:** bloque 21 (niveles 9001–9500).
+- **Objetivo:** 10.000 niveles (bloques 21 a 22).
 
 ## Criterio de los niveles
 
@@ -57,6 +57,6 @@ Mientras se escribe, el bloque `N` va en `pendiente/N/<idioma>.txt`.
 
 ## Temas
 
-Igual que en el 15, el 16, el 17 y el 18: primero el español (`es`), con temas nuevos de uso diario, comprobando con `libres.mjs es` que las respuestas estén libres; después traducir línea a línea a los otros 9 idiomas.
+Igual que en el 15, el 16, el 17, el 18, el 19 y el 20: primero el español (`es`), con temas nuevos de uso diario, comprobando con `libres.mjs es` que las respuestas estén libres; después traducir línea a línea a los otros 9 idiomas.
 
 Las palabras sueltas comunes están casi agotadas en todos los idiomas; lo que mejor funciona son expresiones y frases verbales cortas (QUÉ + adjetivo, HACE + tiempo, DAR/TENER/ECHAR/IR + algo, formas de cocinar, sonidos de animales, juegos infantiles, situaciones cotidianas).

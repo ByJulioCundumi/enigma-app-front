@@ -1,0 +1,500 @@
+BUILDING WORK|Builders|Dust|Noise|Renovation
+IN THE LOOP|Informed|Updated|News|Aware
+KNACKERED|Asleep|Fed up|Tired|Sofa
+CRACKERS|Nuts|Bonkers|Madness|Weird
+TAKE STOCK|Review|Accounts|Year end|Summary
+DO KNITTING|Needles|Wool|Grandma|Jumper
+FACE UP TO|Confront|Courage|Stand firm|Problem
+BE A MUG|Fooled|Naive|Taken in|Scam
+SCROLLING|Phone|Finger|Social media|Swipe
+OVERSHADOW|Eclipse|Compete|Outshine|Dim
+TOUCH BOTTOM|Pool|Floor|Depth|Feet down
+MAKE PAELLA|Rice|Sunday|Valencia|Pan
+MAKE EXCUSES|Pretext|Lie|Dodge|Justify
+NITPICK|Objections|Complaints|Fault|Drawbacks
+LIGHT A CANDLE|Church|Saint|Pray|Promise
+PUT AN END|Finish|Stop|Cut off|Full stop
+RESTORE ORDER|Tidy|Organise|Chaos|Authority
+CAST DOUBT|Doubt|Distrust|Suspect|Challenge
+SLAG OFF|Criticise|Trash talk|Bad mouth|Rip apart
+HAVE THE FLU|Fever|Virus|Winter|Bed
+HAVE CHARM|Attractive|Appeal|Flirt|Charisma
+CROWD PULLER|Success|Pull|Popular|Draw
+TRICKY|Complicated|Depth|Interesting|More than it seems
+DRAMA QUEEN|Exaggerate|Theatre|Fake|Fuss
+BEER BELLY|Tummy|Pints|Fat|Paunch
+GROW A TASH|Hair|Lip|Man|Whiskers
+BE TAKEN|Boyfriend|Girlfriend|Committed|Relationship
+ON CALL DUTY|Doctor|Night|Shift|Hospital
+IN DEBT|Owe|Loan|Bank|In the red
+HEAD LICE|Head|Itch|Nit comb|School
+GEL BOTTLE|Shower|Soap|Foam|Bathroom
+SHAMPOO PUMP|Hair|Wash|Lather|Bottle
+PASTE TUBE|Teeth|Brush|Squeeze|Tube
+PEGS|Hang out|Line|Hang|Laundry
+USB CABLE|Charge|Computer|Plug in|Connect
+BATTERIES|Remote|Toy|Power|Rechargeable
+INCENSE|Smoke|Scent|Stick|Temple
+WATER HEATER|Hot water|Gas|Shower|Boiler
+POWER BILL|Electricity|Pay|Month|Kilowatts
+HALF LANDING|Stairs|Between floors|Neighbours|Hall
+ROSEBUSH|Roses|Thorns|Garden|Flowers
+VINE|Climb|Wall|Ivy|Plant
+DOG BED|Pet|Cushion|Sleep|Corner
+MILK BOX|Container|Litre|Fridge|Breakfast
+BROWN SUGAR|Cane|Dark|Sweeten|Coffee
+ROCK SALT|Grains|Meat|Roast|Kitchen
+CINNAMON BARK|Rice pudding|Spice|Stick|Aroma
+TOMATO SAUCE|Sauce|Pasta|Jar|Red
+WAGE DAY|Salary|Wages|Get paid|End of month
+EPIPHANY|January|Presents|Three kings|Magi
+OPENING NIGHT|Film|Cinema|First time|Theatre
+EXAM DAY|Nerves|Study|Grades|Classroom
+POOL DAY|Summer|Swimsuit|Towel|Dip
+WINDY DAY|Gusts|Umbrella|Messy hair|Kite
+REMOVAL DAY|Boxes|Van|New flat|Load
+SHOPPING DAY|Shops|Bags|Town centre|Spend
+PAMPER DAY|Massage|Relax|Jacuzzi|Bathrobe
+LAZY DAY|Sofa|Pyjamas|Nothing|Idle
+PIZZA NIGHT|Friday|Dinner|Family|Delivery
+NIGHT ON TOWN|Bars|Friends|Go out|Drinks
+GALA NIGHT|Black tie|Elegant|Awards|Red carpet
+LABOUR|Workers|Cost|Building|Staff
+WORKS WONDERS|Remedy|Effective|Miracle|Does the trick
+IRON FIST|Harsh|Rule|Strict|Authority
+POINT OF SALE|Shop|Buy|Place|Till
+PAGE MARKER|Page|Read|Ribbon|Marker
+PINCH OF SALT|Season|Dash|Taste|Cooking
+STIFF PEAKS|Egg whites|Whisk|Meringue|Eggs
+IN THE SIGHTS|Target|Aim|Crosshairs|Focus
+VIEWPOINT|Opinion|Perspective|See|Angle
+VANISHING PT|Drawing|Perspective|Horizon|Lines
+CROSS STITCH|Embroidery|Needle|Thread|Fabric
+ROGUE WAVE|Wave|Boat|Storm|Water
+CHANGE COURSE|Shift|Turn|Heading|Decision
+MEA CULPA|Repent|Guilt|Hypocrite|Show off
+PEDAL STROKE|Bicycle|Cyclist|Pedal|Push
+AT A GLANCE|Look|Quick|Intuition|Eye
+MAKEOVER|Hairdresser|Image|New style|Hair
+MINDSET SHIFT|Mentality|Attitude|Think different|Change
+SLEEP DEBT|Dark circles|Tiredness|Little sleep|Yawns
+BREATHLESS|Gasp|Breathe|Choke|Suffocate
+NO DRIVE|Listless|Laziness|Apathy|Unmotivated
+BACK TO SCHOOL|September|Backpack|Books|Uniform
+HOMECOMING|Return|Home|Trip|Go back
+KITCHEN TABLE|Breakfast|Stove|Family|Oilcloth
+DRAWING DESK|Sloped|Architect|Plans|Pencil
+SWEET TABLE|Wedding|Candy|Cakes|Party
+TOP TABLE|Wedding|Banquet|Bride|Head table
+BABY SEAT|Baby|Eat|Mush|Tray
+CAR SEAT|Child|Seat|Safety|Belt
+FRONT DOOR|Key|Entrance|Bell|Doormat
+COUNTRY BUS|Bus|Village|Intercity|Travel
+BUGGY|Pram|Walk|Wheels|Hood
+GUMBOOTS|Puddle|Rain|Rubber|Mud
+WINESKIN|Leather|Squirt|Pilgrimage|Drink
+SKI BOOT|Snow|Slope|Stiff|Binding
+FOOTBALL BOOT|Studs|Grass|Kick|Ball
+VACANT LOOK|Silly|Dazed|Expression|Dopey
+CHEEKY FACE|Naughty|Rascal|Grin|Kid
+BABY FACE|Young|Boyish|Innocent|Features
+STRAIGHT FACE|Blank|Cards|Hide|Serious
+HUNGRY LOOK|Eat|Craving|Plate|Stare
+SILKY SKIN|Soft|Smooth|Lotion|Cared for
+BABY SKIN|Soft|Fine|Delicate|Newborn
+TOP NOTCH|Ham|Iberian|Quality|The best
+GAMMY LEG|Limp|Leg|Injury|Bad
+CHICKEN BROTH|Ill|Broth|Noodles|Grandma
+LEMON TART|Meringue|Sour|Dessert|Yellow
+TUNA SARNIE|Bread|Tin|Snack|Trip
+CHOCO SPREAD|Spread|Bread|Chocolate|Hazelnuts
+HAND CREAM|Moisturise|Dry|Winter|Tube
+SUN CREAM|Protection|Beach|Burn|Factor
+NIGHT CREAM|Sleep|Face|Wrinkles|Moisturiser
+CREAM LIQUEUR|Liqueur|Galicia|Shot|After dinner
+FRUIT PUREE|Baby|Spoon|Blended|Banana
+COFFEE ICE|Dessert|Mocha|Cold|Scoop
+GREEK YOGURT|Thick|Creamy|Plain|Greece
+PLAIN YOGURT|No flavour|White|Breakfast|Probiotics
+STRAWBERRY YO|Pink|Pudding|Kids|Dairy
+DRINK YOGURT|Drink|Little bottle|Dairy|Breakfast
+HOMEMADE FLAN|Grandma|Caramel|Egg|Dessert
+PACKET FLAN|Sachet|Powder|Dessert|Instant
+CHEESE FLAN|Creamy|Dessert|Caramel|Cake
+WEDGES|Skin on|Oven|Spices|Potato
+SHOESTRING|Thin|Crispy|Fried|Bag
+STUFFED BIRD|Christmas|Oven|Prunes|Roast
+SUNNY SIDE UP|Pan|Crispy edge|Oil|Yolk
+CUBAN RICE|Egg|Plantain|Tomato|White
+BAKED RICE|Valencia|Black pudding|Chickpeas|Clay pot
+BASMATI|India|Fragrant|Long grain|Curry
+BREAD AND OIL|Toast|Olive|Breakfast|Salt
+GARLIC TOAST|Toasted|Butter|Pizzeria|Starter
+IRISH COFFEE|Whisky|Cream|Glass|Ireland
+VIENNA COFFEE|Whipped cream|Vienna|Chocolate|Glass
+COFFEE POWDER|Granules|Powder|Hot water|Quick
+GRAPE JUICE|Purple|Must|Sweet|Harvest
+LEMON JUICE|Sour|Squeeze|Dressing|Yellow
+CITRUS JUICE|Bitter|Pink|Citrus|Breakfast
+HOME PIZZA|Dough|Oven|Toppings|Made at home
+RISSOLE|Patty|Mince|Breaded|Dish
+LOSE IT|Get angry|Temper|Bad mood|Shout
+SCORE ZERO|Fail|Exam|Mark|Disaster
+PICK HOLES|Criticise|Flaws|Faults|Fussy
+WORK IT OUT|Calculate|Numbers|Expenses|Budget
+MOURNING|Black|Grief|Death|Clothes
+GO BY A NAME|Nickname|Alias|Call|Teasing
+LOW NECKLINE|Dress|Chest|Plunging|Party
+ASK THE TIME|Watch|Stranger|Street|Question
+SIGN OFF SICK|Doctor|Ill|Work|Leave
+BUY ON TICK|Shop|Pay later|Debt|Tab
+ASK FOR CHANGE|Coins|Note|Loose|Till
+LOSE POINTS|Licence|Fine|Traffic|Offence
+WATER BREAKS|Pregnant|Labour|Waters|Hospital
+LOSE AIR|Tyre|Puncture|Wheel|Deflate
+GET THE KNACK|Learn|Pick up|Practice|Master
+CATCH SOME SUN|Tanned|Sun|Bronze|Beach
+PILE ON KILOS|Gain|Kilos|Scales|Grow
+TWIG IT|Understand|Twig|Grasp|Hint
+TAKE SIDES|Pick a side|Stance|Support|Commit
+TAKE CHARGE|Lead|Direct|Control|Captain
+SNAP A PHOTO|Camera|Snap|Memory|Phone
+TWELVE GRAPES|New Year|Twelve|Chimes|Luck
+TAKE ITS TOLL|Consequences|Notice|Age|Weariness
+INSPECT|Review|Check|Go over|Soldiers
+GET THROUGH|Overcome|Bad moment|Endure|Hard
+GO DOWN WELL|Likeable|Please|Appeal|Good impression
+TAKE ILL|Get sick|Unwell|Bed|Fever
+FALL FLAT|Face down|Trip|Face|Ground
+NOSEDIVE|Plunge|Drop|Stock market|Plane
+DRIFT OFF|Sleep|Shattered|Bed|Exhausted
+HEAVY SLEEPER|Sleeps a lot|Lazy|Alarm|Bed
+ALWAYS LATE|Late|Delay|Wait|Clock
+PIGHEADED|Stubborn|Headstrong|Obstinate|Mule
+GRAFTER|Hard worker|Effort|Tireless|Toil
+LAZYBONES|Slacker|Idle|Laziness|No work
+DIY WHIZZ|Fix|Tools|Skill|DIY
+BORING|Dull|No spark|Bland|Dry
+WITTY|Funny|Charming|Spark|Wit
+BE RUDE|Unfriendly|Coarse|Curt|Bad mannered
+ODDBALL|Strange|Peculiar|Different|Weirdo
+BE A FAN|Follower|Admirer|Idol|Fanatic
+RIGHT HANDED|Right hand|Skilful|Write|Not lefty
+SHORTSIGHTED|Glasses|Far|Blurry|Eyes
+ALLERGIC|Sneezing|Pollen|Reaction|Antihistamine
+BE VEGAN|No meat|Plants|No dairy|Tofu
+COELIAC|Gluten|Wheat|Intolerance|Special bread
+NO SIBLINGS|No siblings|Spoilt|Alone|Family
+BE A TWIN|Identical|Brother|Birth|Same
+A LOVE|Lovely|Affectionate|Sweet|Adorable
+A SAINT|Good|Patient|Kindness|Put up with
+A GENIUS|Clever|Brilliant|Talent|Brains
+A BRUTE|Rough|Wild|Animal|Beast
+A CREEP|Flatter|Boss|Toady|Suck up
+CHANCER|Arrogant|Cocky|Braggart|Swagger
+POSH|Rich|Snob|Smart area|Stuck up
+TACKY|Cheesy|Bad taste|Garish|Clothes
+A NERD|Comics|Video games|Odd|Fanatic
+A SNITCH|Telltale|Grass|Tell|Betray
+A SKINFLINT|Stingy|Tight|Won't pay|Money
+HOMEBODY|Homely|House|Sofa|Stay in
+BOSSY|Order about|Command|Authoritarian|Boss
+BIG BABY|Cry|Tears|Whinge|Weak
+WHINGER|Complain|Protest|Moan|Annoying
+NOSY PARKER|Gossip|Curious|Rumours|Find out
+CHEEKY SOD|Nerve|Freeloader|Brazen|Cheek
+CLUMSY CLOT|Butterfingers|Trip|Fall over|Awkward
+SCAREDY|Fearful|Coward|Tremble|Run away
+HOUSEWIFE|Homemaker|Gossip|Clean|Neighbour
+A DIVA|Demanding|Star|Capricious|Divine
+TURNCOAT|Change|Fickle|Opinion|Wind
+USELESS|Hopeless|Bad|Disaster|Inept
+A ROCK|Steady|Strong|Unflappable|Tough
+A TANK|Strong|Big|Tough|Muscly
+LITTLE MONKEY|Naughty|Restless|Kid|Rowdy
+NIGHT BIRD|Night|Stay up|Awake|Nocturnal
+COCKY|Brash|Fight|Show off|Defiant
+SLY FOX|Cunning|Clever|Crafty|Wily
+SLOWCOACH|Slow|Dawdle|Take ages|Sluggish
+A DONKEY|Rough|Ignorant|Dense|Animal
+DRESSING|Vinaigrette style|Vinegar|Oil|Salad
+CARBONARA|Pasta|Egg|Bacon|Italy
+PEPPERCORN|Sauce|Steak|Spicy|Grain
+ORANGE SAUCE|Duck|Sauce|Citrus|Sweet
+OUT IN THE COOL|Outdoors|Summer|Night|Chairs
+AT HOME TIME|School|Wait|Finish|Gate
+FRENCH LEAVE|Omelette|Goodbye|France|Slip away
+ENGLISH STYLE|Punctual|England|Breakfast|Tea
+ITALIAN STYLE|Pasta|Italy|Style|Pizza
+GO DUTCH|Pay|Each one|Split|Bill
+LIGHTLY|Without thinking|Shallow|Frivolous|Quick
+IN TANDEM|Together|At once|Equal|Simultaneous
+MELODRAMATIC|Dramatic|Exaggerate|Drama|Serious
+ON ONE LEG|Jump|One foot|Hopscotch|Game
+RED HOT|Hot|Iron|Tension|Burning
+INSTANTLY|Immediate|Now|Fast|Straight away
+THE OPPOSITE|Opposite|Reverse|Different|Inverse
+MICROWAVED|Heat up|Minute|Plate|Beep
+AU NATUREL|No makeup|Tuna|Tin|Simple
+TO THE LIMIT|Extreme|Max|Exhausted|Edge
+AT FIRST LIGHT|Sunrise|Early|First light|Daybreak
+CHARGRILLED|Embers|Chicken|Grill|Smoke
+CURRIED|India|Chicken|Spices|Yellow
+STIR FRIED|Wok|China|Vegetables|Fire
+WITH PESTO|Basil|Pasta|Green|Pine nuts
+BY MOTORBIKE|Helmet|Two wheels|Motorbike|Travel
+BY CAR|Drive|Road|Steering wheel|Go
+BY TRAIN|Rails|Station|Carriage|Travel
+BY PLANE|Fly|Airport|Take off|Travel
+BY BOAT|Sail|Port|Sea|Travel
+PRIVATELY|Alone|Confidential|No witnesses|Discreet
+IN PUBLIC|In front of all|People|Open|Public
+IN STOCK|Available|Warehouse|Supplies|Shop
+ON FINANCE|Payments|Pay|Monthly|Finance
+CASH IN HAND|No contract|Money|Illegal|No invoice
+ON STRIKE|Walkout|Protest|Union|Workers
+SOAKING|Chickpeas|Water|Overnight|Soften
+CANNED|Tin|Tuna|Jar|Keep
+PICKLED|Vinegar|Tuna|Preserve|Bay leaf
+MARINATED|Marinade|Paprika|Dogfish|Garlic
+JUST RIGHT|Perfect|Exact|Cooked|No more no less
+IN HEAVEN|Happy|Sky|Bliss|Wellbeing
+SKINT|Ruined|No money|Bankrupt|Poor
+AT THE TOP|Summit|Success|Up|Highest
+IN THE SHOWER|Sing|Water|Soap|Wet
+FIT|Athlete|Healthy|Sport|Agile
+IN CRISIS|Economy|Problems|Bad patch|Recession
+AT PEACE|Calm|Quiet|No war|Rest
+NIGHT MODE|Screen|Dark|Phone|Eyes
+DIALLING CODE|Phone|Country|Number|Code
+DECAL|Adhesive|Stick|Album|Label
+SELFIE|Photo|Phone|Yourself|Front camera
+SELFIE POLE|Arm|Photo|Tourist|Extendable
+POWER BANK|Battery|Charge|Travel|Portable
+TIPPEX|Correct|White|Erase|Pen
+SMOCK|Overall|Nursery|Checked|Messy
+BALLPOINT|Blue|Cap|Write|Classic
+GLOSSY PAPER|Colours|Crafts|Shiny|School
+FOAM SHEET|Crafts|Foam|Colours|Cut out
+GLITTER GLUE|Sparkle|Crafts|Shiny|Carnival
+EXPULSION|School|Punishment|Kick out|Red card
+END OF DEGREE|University|Trip|Graduate|Party
+MASTERS|Postgrad|University|Study more|Degree
+CIVIL EXAMS|Civil servant|Post|Study|Exam
+SYLLABUS|Topics|Study|Exam|Notes
+ON AND ON|Continuous|In a row|Without stopping|Endless
+UNLIMITED|Infinite|Limitless|Cap|Open bar
+SHAMELESS|Brazen|Cheeky|Unashamed|Nerve
+UNAUTHORISED|Forbidden|Just like that|Without asking|Sneak in
+NO BOOKING|Table|Restaurant|Wait|Free spot
+UNLEADED|Petrol|Pump|Car|Ninety five
+NON ALCOHOLIC|Beer|Drive|Zero|Soft drink
+STRAPLESS|Dress|Shoulders|Bandeau|Top
+LACELESS|Trainers|Velcro|Kids|Loafers
+DRAINED|Exhausted|Weak|Worn out|Limp
+NO APPETITE|Off food|Not eating|Unwell|Not hungry
+EAGERLY|Desire|Excitement|Enthusiasm|Want
+GRACEFULLY|Charm|Flair|Fun|Style
+STYLISHLY|Elegant|Fashion|Class|Personality
+CLASSY|Distinction|Elegance|Manners|Refined
+WITH LOVE|Affection|Love|Care|Tenderness
+WITH CAUTION|Care|Distrust|Precaution|Doubt
+SHOEHORNED|Forced|Squeeze in|Tight|Made to fit
+WITH LUCK|Hopefully|Fortune|Chance|With a bit
+FOR NOW|At the moment|First|For the time|Initially
+SEPARATELY|Apart|Individual|Each one|Split
+IN EPISODES|Series|Episodes|Novel|In parts
+BY THE KILO|Weight|Fruit|Scales|Loose
+BY THE DOZEN|Eggs|Twelve|Many|Loads
+FOR PLEASURE|Enjoy|For fun|Like|Leisure
+OUT OF ENVY|Jealousy|Spite|Reason|Envious
+OUT OF FEAR|Fright|Cowardice|Scared|Reason
+OUT OF SLOTH|Laziness|Can't be bothered|Reason|Listless
+SCOT FREE|Gratis|Cheek|Nerve|Without paying
+ROCK BOTTOM|Very low|Sunk|Mood|Self esteem
+SKY HIGH|Very dear|Prices|High|Soaring
+TO FINISH|Finally|Lastly|End|Conclusion
+TEARJERKER|Sad|Pitiful|Woeful|Tears
+TO DIE FOR|Amazing|Delicious|Extreme|Yummy
+MEMORABLE|Unforgettable|Perfect|Frame|Remember
+TO RENT|Sign|Flat|Tenant|Available
+TOWN FESTIVAL|Village|Patron|Summer|Band
+WHITE PARTY|White clothes|Ibiza|Summer|Club
+BLACK BOX|Plane|Crash|Recording|Investigate
+GOGGLEBOX|Television|Telly|Watch|Set
+PIZZA BOX|Cardboard|Delivery|Grease|Square
+SURPRISE BOX|Gift|Mystery|Open|Spring
+SIM CARD|Phone|Chip|Network|Number
+CLEAN SLATE|Fresh start|Begin|Forget|Page
+FAKE ACCOUNT|Profile|Social media|Pretend|Bot
+STEP BACK|Retreat|Regret|Go back|Give in
+STEP FORWARD|Advance|Progress|Decide|Improve
+FALSE STEP|Mistake|Trip|Blunder|Slip
+BRISK PACE|Fast|Hurry|Walk|March
+FIRM STEP|Sure|Determined|Advance|Steady
+FIXED PRICE|Non negotiable|Closed|Same|Rate
+FINAL PRICE|Total|Pay|Taxes|Receipt
+DEAL OF DAY|Today|Discount|Window|Bargain
+FLASH SALE|Fast|Hours|Discount|Online
+CRAZY HOUR|Wedding|Party|Costumes|Dance
+MIDNIGHT HOUR|Midnight|Witches|Ghosts|Fear
+AFTERNOON TEA|Five|England|Biscuits|Afternoon
+PEAK HOUR|Traffic jam|Crowds|Tube|Packed
+ROSE WATER|Toner|Face|Perfume|Petals
+TONIC WATER|Gin|Bubbles|Bitter|Mixer
+HOT WATER|Shower|Boiler|Tap|Bath
+ICY WATER|Cold|Ice cubes|Fridge|Frozen
+SAFE WATER|Drink|Tap|Clean|Safe
+MURKY WATER|Dirty|Mud|Cloudy|Puddle
+FIREWATER|Whisky|Cowboys|Alcohol|Liquor
+WATCH OUT|Warning|Window|Bucket|Careful
+SOAP AND WATER|Wash|Clean|Hands|Scrub
+CINEMA TRIP|Film|Popcorn|Screen|Seat
+BEACH TRIP|Sand|Parasol|Sunset|Swim
+BULLFIGHT|Ring|Matador|Fight|Fair
+DUVET DAY|Blanket|Film|Rest|Nap
+AUTUMN DAY|Leaves|Rain|Chestnuts|Chilly
+SUNNY MORNING|Light|Warm|Good weather|Breakfast
+HALF TERM|February|Holidays|Skiing|School
+LEAP YEAR|February|Twenty nine|Four years|Calendar
+GAP YEAR|Break|Travel|No work|Pause
+SCHOOL YEAR|Term|September|June|School
+LAST YEAR|Before|Previous|Memory|Past
+NEXT YEAR|Coming|Future|Following|Plans
+SNAPBACK|Peak|Rapper|Fashion|Flat
+FIRST LEG|Knockout|First|Return|Cup
+OUT OF BED|Wake up|Get up|Rush|Jump
+CASCADE|Spray|River|Drop|Mountain
+LEAP OF FAITH|Trust|Risk|Believe|Dive in
+LINE BREAK|Text|Key|Paragraph|Type
+CLAY PIGEON|Shotgun|Shot|Sport|Air
+COUP DE GRACE|End|Finish off|Last|Blow
+WARNING SHOT|Shot|Warning|Upwards|Scare
+SHOT ON GOAL|Kick|Goalie|Goal|Football
+WATER DOG|Curly|Breed|Spanish|Swim
+BLOODHOUND|Smell|Trail|Hunt|Ears
+TABBY CAT|Stripes|Tiger|Coat|Feline
+ANGORA CAT|Long hair|White|Turkey|Feline
+SPHYNX CAT|Sphinx|Bald|Breed|Wrinkles
+BIRD IN HAND|Saying|Two in bush|Safe|Better
+WOODY|Cartoon|Woodpecker|Laugh|Red
+SUPERMARKET Q|Till|Trolley|Wait|Shopping
+ONE SIZE|Clothes|For all|Label|Size
+YOUTH CARD|Discounts|Young|Travel|Card
+REGISTER|Town hall|Census|Address|Sign up
+SEVERANCE|Dismissal|Payment|End of contract|Settlement
+PERMANENT JOB|Indefinite|Stability|Work|Sign
+BRIDGE DAY|Bank holiday|Getaway|Days off|Holidays
+CAMP STOVE|Camping|Gas|Cook|Flame
+SWISS KNIFE|Multitool|Tools|Pocket|Red
+STATE HOTEL|Hotel|Castle|Historic|Tourism
+HOLIDAY HOME|Village|Countryside|Weekend|Fireplace
+ROOM SERVICE|Hotel|Room|Breakfast|Tray
+DUTY FREE|Airport|Tax free|Perfumes|Shop
+DIRECT FLIGHT|Non stop|Plane|Fast|Destination
+OVERBOOKING|Oversold|Seats|Plane|No seat
+FOLDING TABLE|Camping|Fold|Portable|Beach
+PEDALO|Pedals|Beach|Hire|Slide
+GREEN FLAG|Beach|Swim|Lifeguard|Calm
+BAT AND BALL|Ball|Sand|Paddle|Play
+NUDIST|Naked|Beach|Naturism|No clothes
+SAHARAN DUST|Dust|Haze|Africa|Canaries
+BIT NIPPY|Breeze|Night|Pleasant|Cool
+BITTER COLD|Cold|Frost|Winter|Chilly
+CHAFING|Shoe|Heel|Sore|Rub
+GRAZE|Cat|Claws|Line|Scrape
+STITCH|Running|Side|Sharp pain|Ache
+LUMBAGO|Back|Lumbar|Pain|Bend
+HEARTBURN|Burning|Stomach|Antacid|Acid
+OVEREATING|Eat too much|Indigestion|Belly|Stuffed
+HEAD COLD|Cold|Snot|Cough|Tissues
+CROUP|Hoarse|Kids|Laryngitis|Bark
+EAR INFECTION|Ear|Infection|Pain|Drops
+TONSILLITIS|Throat|Swelling|Swallow|Fever
+SLIGHT FEVER|Low grade|Thermometer|Thirty seven|Temperature
+ARM SLING|Arm|Scarf|Hang|Injury
+NECK BRACE|Neck|Whiplash|Accident|Immobilise
+BABY CEREAL|Baby|Cereals|Spoon|Mush
+BABY FOOD JAR|Little jar|Baby|Food|Glass
+MONTHSARY|Baby|Month|Photo|Celebrate
+HIVES|Welts|Itch|Allergy|Skin
+MEDICAL|Doctor|Health|Car|Control
+TIG|Catch|Run|Playtime|Game
+TOY KITCHEN|Toy|Little pans|Play|Kids
+HARD NOUGAT|Almonds|Christmas|Alicante|Break
+SOFT NOUGAT|Jijona|Christmas|Almond|Paste
+SUGAR COAL|Three kings|Naughty|Sugar|Black
+TINSEL|Tree|Shiny|Christmas|Garland
+PARTY PACK|New Year|Confetti|Party blowers|Party
+RESOLUTIONS|New Year|Gym|Quit smoking|Goals
+EASTER CAKE|Sponge|Egg|Godfather|Holy Week
+PENITENT|Procession|Pointed hood|Robe|Holy Week
+FIREWORK SHOW|Bangers|Valencia|Noise|Fallas
+BULL RUN|Bulls|Run|Pamplona|San Fermin
+TOMATO FIGHT|Tomatoes|Bunol|Battle|August
+CHESTNUT CART|Chestnuts|Autumn|Street|Stall
+DROP ANCHOR|Boat|Moor|Port|Stop
+WAX ON|Wax|Car|Karate|Shine
+RIP OFF|Expensive|Price|Shock|Blow
+PREACH|Sermonise|Teach|Know it all|Moralise
+GET YOUR GOAT|Irritate|Bother|Rage|Get to
+GIVE CREEPS|Shiver|Chalk|Disgust|Cringe
+BAD VIBES|Distrust|Unease|Suspicion|Vibe
+ASSUME|Presume|Suppose|Sure|Count on
+GIVE THE BOOT|Kick out|Fire|Out|Expel
+STEP ON IT|Hurry|Push|Party|Go for it
+DRESS CASUAL|Informal|Comfy|Trainers|Clothes
+IN A TRACKSUIT|Sport|Comfy|Sunday|Trainers
+GO TO THE POOL|Swimsuit|Summer|Dip|Towel
+DRIVE MAD|Exasperate|Stress|Madden|Madness
+HALF SMILE|Smile|Discreet|Smirk|Slight
+HALF A LITRE|Bottle|Water|Amount|Five hundred
+HALF MARATHON|Run|Twenty one|Race|Kilometres
+TWO FACED|False|Hypocrite|Treacherous|Sneaky
+DOUBLE SHIFT|Morning and evening|Work|Tiredness|Hours
+INNUENDO|Hint|Joke|Ambiguity|Saucy
+DOUBLE OR QUIT|Bet|Risk|Game|All
+BIG FAT ZERO|Nothing|Mark|Null|None
+NOUGHTS|Crosses|Circles|Paper|Game
+HARDLY ANYONE|Few people|Empty|Few|Deserted
+NINE LIVES|Cat|Survive|Luck|Hardy
+HUNDRED PC|Totally|Complete|Sure|Absolute
+COUNTLESS|Repeat|Many times|Always|Again
+LOW EARNER|Salary|Young|Precarious|Month
+FRONT PAGE|Newspaper|Cover|News|Headline
+FIRST CLASS|Plane|Luxury|Seat|Expensive
+PRE OWNED|Used|Cheap|Flea market|Bargain
+OLD AGE|Elderly|Pensioners|Grandparents|Seniors
+LAST WARNING|Caution|Final|Letter|Boarding
+ONE POT MEAL|Meal|Complete|Single course|Menu
+GRAZING|Snack|Appetiser|Tapas|Share
+LONG DRINK|Glass|Rum|Ice|Club
+LEMON SHANDY|Beer|Lemonade|Summer|Terrace
+GIN AND TONIC|Gin|Tonic|Glass|Ice
+PAIN AU CHOC|Chocolate|Pastry|Puff|Breakfast
+DOUGHNUT|Hole|Glazed|Ring|Sugar
+CREAM HORN|Puff pastry|Custard|Cake|Snack
+INDUCTION|Hob|Ceramic|Cooker|Magnet
+BAKING PAPER|Tray|Bake|Non stick|Biscuits
+CROCKERY|Plates|Dishes|Cups|China
+SILVERWARE|Table set|Forks|Spoons|Knives
+GLASSWARE|Wine glasses|Tumblers|Glass|Table
+HEATER TABLE|Brazier|Skirt|Winter|Round
+SWEET DREAMS|Good night|Sleep|Bed|Dream
+NICE TO MEET|Introduction|Meet|Greet|Delighted
+SO HOT|Sweat|Summer|Fan|August
+SO COLD|Shiver|Winter|Coat|Frozen
+STARVING|Eat|Tummy|Rumble|Appetite
+SWEET RELIEF|Relief|At last|Relax|Peace
+FUNNY OLD LIFE|Well well|Curious|Surprise|Life
+OLD TOWN|Streets|Historic|Centre|Cathedral
+HABERDASHERY|Threads|Buttons|Needles|Shop
+HARDWARE SHOP|Cleaning|Detergent|Shop|Products
+CHURRO STALL|Churros|Fritters|Chocolate|Breakfast
+AGENCY OFFICE|Paperwork|Procedures|Taxes|Office
+CALL SHOP|Calls|Internet|Booths|Shop
+JET WASH|Car|Rollers|Foam|Wash
+SPEED BUMP|Hump|Brake|Street|Speed
+BUS CANOPY|Stop|Bus|Roof|Wait
+LAST STOP|End|Line|Get off|Terminus
+BAZAAR|Shop|Everything|Cheap|Market
