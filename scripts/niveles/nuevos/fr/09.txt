@@ -1,227 +1,90 @@
-# 4501
 ANTIQUAIRE|Antiquites|Boutique|Vieux|Collectionneur
 ARMURIER|Armes|Fusils|Atelier|Carabine
-MULETIER|Mules|Chemin|Charge|Convoi
 PASSEUR|Barque|Riviere|Ramer|Traverser
-APOTHICAIRE|Pharmacie|Ancien|Remedes|Flacons
-CHAUDRONNIER|Chaudrons|Cuivre|Metal|Marteau
-CARRIER|Pierre|Carriere|Tailler|Ciseau
-BOUGNAT|Charbon|Noir|Bois|Sac
-CHARRETIER|Charrette|Boeufs|Roues|Chemin
-VANNIER|Paniers|Osier|Tresser|Corbeille
 FERRAILLEUR|Ferraille|Metal|Casse|Recycler
-TANNEUR|Peaux|Cuir|Tannerie|Traiter
-TONDEUR|Moutons|Laine|Cisailles|Tondre
 GARDIEN DE FEU|Phare|Cote|Lumiere|Veiller
-FERRON|Forge|Fer|Enclume|Feu
-MARECHAL|Fers|Cheval|Sabots|Clous
-FERBLANTIER|Fer blanc|Boites|Souder|Metal
 IMPRIMEUR|Imprimerie|Livres|Encre|Gutenberg
 MEUNIER|Moulin|Farine|Ble|Meules
-FOURREUR|Fourrures|Manteaux|Vison|Boutique
 CRIEUR PUBLIC|Place|Annonce|Voix|Tambour
-SACRISTAIN|Eglise|Sacristie|Cloches|Pretre
 CHAPELIER|Chapeaux|Fou|Alice|Boutique
-SELLIER|Cuir|Selles|Harnais|Courroies
-TONNELIER|Tonneaux|Barriques|Bois|Vin
-VERRIER|Verre|Souffler|Four|Murano
 REMOULEUR|Couteaux|Aiguiser|Sifflet|Meule
-TEINTURIER|Teintures|Teindre|Tissus|Couleurs
-VENDANGEUR|Raisins|Vendanges|Vigne|Cueillir
-MACHINISTE|Theatre|Decors|Scene|Rideau
-STENOGRAPHE|Stenographie|Ecrire|Vite|Proces verbal
-HUISSIER|Tribunal|Officier|Ordre|Justice
-GOUVERNANTE|Enfants|Eduquer|Maison riche|Mary Poppins
-NOURRICE|Allaiter|Bebe|Elever|Soigner
 POSTILLON|Carrosse|Chevaux|Renes|Conduire
 CORSAIRE|Lettre de marque|Navire|Roi|Pillage
-FLIBUSTIER|Pirate|Caraibes|Pillage|Aventurier
 BOUCANIER|Pirate|Caraibes|Tortuga|Viande fumee
 BRETTEUR|Epee|Duel|Habile|Escrime
-LANCIER|Lance|Cavalerie|Cavalier|Soldat
-ARQUEBUSIER|Arquebuse|Poudre|Soldat|Tercios
-HALLEBARDIER|Hallebarde|Garde|Palais|Soldat
 LEGIONNAIRE|Rome|Legion|Soldat|Casque
 PELERIN ARME|Croisades|Jerusalem|Chevalier|Croix
 TEMPLIER|Ordre|Chevalier|Temple|Croix rouge
-BASTION|Defense|Muraille|Rempart|Forteresse
-BARBACANE|Muraille|Defense|Porte|Chateau
-RESERVOIR|Eau|Citerne|Pluie|Souterrain
-MEURTRIERE|Fleches|Fente|Mur|Tirer
-COURSIERE|Muraille|Chemin|Creneaux|Ronde
 PLACE FORTE|Forteresse|Ville|Defense|Enceinte
-FORTIN|Fort|Petit|Frontiere|Soldats
-PALISSADE|Pieux|Bois|Cloture|Defense
 BUNKER|Abri|Beton|Guerre|Souterrain
 POUDRIERE|Poudre|Explosifs|Depot|Danger
 ARMURERIE|Armes|Depot|Guerre|Munitions
 CRYPTE|Eglise|Souterrain|Tombes|Sombre
-BAPTISTERE|Bapteme|Fonts|Eglise|Eau
-SACRISTIE|Eglise|Vetements|Sacristain|Pretre
-ABSIDE|Eglise|Semi circulaire|Autel|Chevet
-ROSACE|Vitrail|Circulaire|Cathedrale|Facade
 BASILIQUE|Eglise|Saint Pierre|Temple|Grande
 MINARET|Mosquee|Tour|Muezzin|Appel
-ZIGGOURAT|Mesopotamie|Pyramide|Etages|Babylone
 PANTHEON|Tombes|Famille|Rome|Dieux
-NECROPOLE|Cimetiere|Antique|Tombes|Morts
 CATACOMBE|Rome|Tunnels|Chretiens|Tombes
-TONNELLE|Jardin|Grimpante|Ombre|Colonnes
 BELVEDERE|Vue|Balcon|Paysage|Haut
-BALUSTRADE|Balcon|Balustres|Rambarde|Pierre
-CORNICHE|Facade|Saillie|Toit|Moulure
-FRONTON|Triangle|Facade|Temple|Grec
-CHAPITEAU|Colonne|Corinthien|Ionique|Sommet
-PILASTRE|Colonne|Mur|Adosse|Rectangulaire
-CARIATIDE|Colonne|Femme|Statue|Erechtheion
-FRISE|Bande|Decoration|Parthenon|Relief
 VERRE PEINT|Verre|Couleurs|Eglise|Fenetre
 VOUTE|Plafond|Arc|Courbe|Sixtine
 AVANT TOIT|Toit|Saillie|Pluie|Hirondelles
-LINTEAU|Porte|Fenetre|Poutre|Dessus
-JAMBAGE|Porte|Cote|Cadre|Montant
 SEUIL|Porte|Entree|Passage|Franchir
 PLINTHE|Mur|Bas|Carreaux|Bordure
-LAMBRIS|Plafond|Bois|Mudejar|Panneaux
-MOUCHARABIEH|Grille|Fenetre|Voir sans etre vu|Bois
-GALETAS|Toit|Fenetre|Combles|Grenier
-ENTRESOL|Etage|Entre etages|Bas|Mezzanine
 VESTIBULE|Entree|Maison|Couloir|Portemanteau
 BUANDERIE|Linge|Laver|Bac|Etendre
 LANTERNEAU|Toit|Lumiere|Fenetre|Verre
-VOLET|Fenetre|Petite porte|Contrevent|Bois
-OCTANT|Astres|Navigation|Ancien|Mesurer
-BOME|Voilier|Mat|Voile|Coup
 HUBLOT|Navire|Fenetre|Ronde|Cabine
-CABESTAN|Navire|Ancre|Cordage|Tourner
-BITTE|Port|Amarrer|Navire|Cordage
-DARSE|Port|Eau|Abritee|Bateaux
-SLOOP|Voilier|Un mat|Petit|Regate
-CORVETTE|Navire|Guerre|Marine|Leger
-BRICK|Voilier|Deux mats|Rapide|Pirate
-# 4601
-JONQUE|Bateau|Chine|Voiles|Bambou
-SAMPAN|Barque|Asie|Riviere|Toit
-TRIMARAN|Trois coques|Voilier|Rapide|Regate
-BARQUE DE BOIS|Pirogue|Afrique|Migrants|Cayuco
-TRAINIERE|Aviron|Regate|Cantabrique|Banc
 CHALUTIER|Bateau|Peche|Filets|Port
 BALEINIER|Baleines|Harpon|Navire|Chasse
-BATHYSCAPHE|Profondeurs|Mer|Submersible|Pression
 ALBANIE|Tirana|Balkans|Aigle|Adriatique
 AZERBAIDJAN|Bakou|Caspienne|Petrole|Caucase
 BAHREIN|Golfe|Ile|Manama|Formule 1
 BIELORUSSIE|Minsk|Europe|Forets|Loukachenko
 BOSNIE|Sarajevo|Balkans|Mostar|Pont
-BOTSWANA|Gaborone|Kalahari|Diamants|Okavango
-BRUNEI|Sultan|Borneo|Petrole|Petit
-BURUNDI|Gitega|Tanganyika|Afrique|Tambours
-BHOUTAN|Himalaya|Bonheur|Royaume|Thimphou
 CAP VERT|Iles|Atlantique|Morna|Praia
 TCHAD|Ndjamena|Lac|Sahel|Afrique
-COMORES|Iles|Ocean Indien|Vanille|Moroni
-ERYTHREE|Asmara|Mer Rouge|Afrique|Corne
 SLOVENIE|Ljubljana|Bled|Alpes|Europe
-GABON|Libreville|Foret|Equateur|Gorilles
-GAMBIE|Banjul|Fleuve|Petit|Afrique
 GUINEE|Conakry|Afrique|Ouest|Bauxite
-GUYANA|Georgetown|Amerique du Sud|Anglais|Jungle
 KAZAKHSTAN|Astana|Steppe|Baikonour|Asie
-KIRGHIZISTAN|Bichkek|Montagnes|Yourtes|Asie
 KOSOVO|Pristina|Balkans|Jeune|Europe
-LESOTHO|Maseru|Montagnes|Enclave|Afrique
-LIBERIA|Monrovia|Afrique|Esclaves libres|Ouest
 LUXEMBOURG|Grand duche|Europe|Banques|Petit
 MACEDOINE|Skopje|Ohrid|Balkans|Alexandre
-MALAWI|Lilongwe|Lac|Afrique|Coeur chaud
 ILES MALDIVES|Atolls|Ocean Indien|Turquoise|Male
 MAURICE|Ile|Dodo|Ocean Indien|Port Louis
-MAURITANIE|Nouakchott|Sahara|Atlantique|Sable
 MOLDAVIE|Chisinau|Vin|Roumanie|Europe
 MONTENEGRO|Podgorica|Kotor|Adriatique|Balkans
-NAURU|Ile|Pacifique|Phosphate|Minuscule
-NIGER|Niamey|Sahel|Desert|Afrique
-PALAOS|Pacifique|Iles|Meduses|Plongee
-PAPOUASIE|Nouvelle Guinee|Ile|Tribus|Oceanie
-SAMOA|Apia|Pacifique|Tatouages|Iles
 SAINT MARIN|Titano|Micro Etat|Italie|Republique
 SEYCHELLES|Iles|Ocean Indien|Plages|Victoria
 SIERRA LEONE|Freetown|Diamants|Afrique|Ouest
 SRI LANKA|Colombo|The|Ile|Ceylan
-SURINAME|Paramaribo|Neerlandais|Amerique du Sud|Jungle
-TADJIKISTAN|Douchanbe|Pamir|Montagnes|Asie
-TIMOR|Dili|Ile|Asie|Oriental
-TOGO|Lome|Afrique|Ouest|Etroit
-TONGA|Royaume|Pacifique|Iles|Nukualofa
-TURKMENISTAN|Achgabat|Desert|Gaz|Porte de lEnfer
-TUVALU|Pacifique|Atoll|Minuscule|Funafuti
 OUZBEKISTAN|Tachkent|Samarcande|Route de la soie|Asie
-VANUATU|Iles|Pacifique|Volcans|Port Vila
-DJIBOUTI|Corne|Afrique|Mer Rouge|Port
-TIRANA|Albanie|Capitale|Couleurs|Balkans
-EREVAN|Armenie|Capitale|Ararat|Cognac
-BAKOU|Azerbaidjan|Capitale|Caspienne|Flammes
 MINSK|Bielorussie|Capitale|Avenues|Europe
 SARAJEVO|Bosnie|Capitale|Siege|JO 1984
 SOFIA|Bulgarie|Capitale|Vitocha|Cathedrale
-NICOSIE|Chypre|Capitale|Divisee|Mediterranee
-TALLINN|Estonie|Capitale|Medievale|Baltique
-ADDIS ABEBA|Ethiopie|Capitale|Union africaine|Cafe
-TBILISSI|Georgie|Capitale|Caucase|Bains
-ACCRA|Ghana|Capitale|Afrique|Cote
 KINGSTON|Jamaique|Capitale|Reggae|Bob Marley
 BEYROUTH|Liban|Capitale|Mediterranee|Cedres
 TRIPOLI|Libye|Capitale|Mediterranee|Afrique
-VILNIUS|Lituanie|Capitale|Baroque|Baltique
 RIGA|Lettonie|Capitale|Art nouveau|Baltique
-SKOPJE|Macedoine|Capitale|Statues|Vardar
-ANTANANARIVO|Madagascar|Capitale|Collines|Tana
-LA VALETTE|Malte|Capitale|Chevaliers|Port
-CHISINAU|Moldavie|Capitale|Vin|Parcs
-OULANBAATAR|Mongolie|Capitale|Froid|Gengis Khan
-PODGORICA|Montenegro|Capitale|Moraca|Balkans
 MANAGUA|Nicaragua|Capitale|Lac|Volcan
 ASUNCION|Paraguay|Capitale|Fleuve|Guarani
 DOHA|Qatar|Capitale|Gratte ciel|Mondial 2022
-KIGALI|Rwanda|Capitale|Propre|Collines
 GOREE|Senegal|Ile|Dakar|Atlantique
 BELGRADE|Serbie|Capitale|Danube|Save
 DAMAS|Syrie|Capitale|Antique|Souk
-MOGADISCIO|Somalie|Capitale|Ocean Indien|Corne
-COLOMBO|Sri Lanka|Ville|Port|The
-KHARTOUM|Soudan|Capitale|Nil Bleu|Nil Blanc
-PARAMARIBO|Suriname|Capitale|Neerlandais|Bois
-DOUCHANBE|Tadjikistan|Capitale|Montagnes|Asie
-DODOMA|Tanzanie|Capitale|Afrique|Interieur
-LOME|Togo|Capitale|Afrique|Cote
-ACHGABAT|Turkmenistan|Capitale|Marbre blanc|Desert
-KAMPALA|Ouganda|Capitale|Victoria|Collines
-TACHKENT|Ouzbekistan|Capitale|Metro|Asie
-SANAA|Yemen|Capitale|Tours en terre|Antique
-HARARE|Zimbabwe|Capitale|Afrique|Jacarandas
 BRATISLAVA|Slovaquie|Capitale|Danube|Chateau
-# 4701
-LJUBLJANA|Slovenie|Capitale|Dragon|Ponts
 ZAGREB|Croatie|Capitale|Cathedrale|Europe
 BUCAREST|Roumanie|Capitale|Parlement|Europe
 BERNE|Suisse|Capitale|Ours|Horloge
 ANKARA|Turquie|Capitale|Ataturk|Anatolie
 TEHERAN|Iran|Capitale|Elbourz|Bazar
 BAGDAD|Irak|Capitale|Tigre|Mille et une nuits
-AMMAN|Jordanie|Capitale|Collines|Citadelle
 RIYAD|Arabie saoudite|Capitale|Desert|Gratte ciel
 KABOUL|Afghanistan|Capitale|Montagnes|Hindou Kouch
 ISLAMABAD|Pakistan|Capitale|Mosquee|Planifiee
-DACCA|Bangladesh|Capitale|Pousse pousse|Delta
-VIENTIANE|Laos|Capitale|Mekong|Stupa
-PHNOM PENH|Cambodge|Capitale|Mekong|Palais royal
 CANBERRA|Australie|Capitale|Planifiee|Lac
 WELLINGTON|Nouvelle Zelande|Capitale|Vent|Port
 OTTAWA|Canada|Capitale|Parlement|Riviere
 LA PAZ|Bolivie|Gouvernement|Altitude|Telepherique
-CHUQUISACA|Bolivie|Capitale|Blanche|Constitutionnelle
-TEGUCIGALPA|Honduras|Capitale|Montagnes|Amerique centrale
-AULNE|Arbre|Berge|Humidite|Bois
 CHATAIGNIER|Arbre|Bogues|Automne|Chataignes
 BANANIER|Arbre|Bananes|Canaries|Regime
 TILIA|Arbre|Tisane|Fleurs|Calmant
@@ -229,59 +92,20 @@ AMANDIER|Arbre|Fleur blanche|Fevrier|Amandes
 NOISETIER|Arbre|Fruit sec|Noisettes|Arbuste
 ACAJOU|Bois|Rougeatre|Meubles|Tropical
 EBENE|Bois|Noir|Dur|Touches
-MAGNOLIER|Arbre|Fleur blanche|Grand|Parfum
 NOYER|Arbre|Noix|Bois|Meubles
-SABINE|Arbre|Conifere|Baies|Montagne
-GENEVRIER|Arbuste|Gin|Baies|Piquant
-ARBOUSIER|Arbre|Fruit rouge|Madrid|Ours
 VIOLA|Fleur|Violette|Jardin|Petales
-GIROFLEE|Fleur|Parfum|Jardin|Grappe
-AMARYLLIS|Fleur|Bulbe|Rouge|Trompette
-EDELWEISS|Fleur|Alpes|Blanche|Montagne
 PAEONIA|Fleur|Grosse|Rose|Printemps
-AIGLON|Rapace|Petit|Aigle|Napoleon II
-FOU DE BASSAN|Oiseau marin|Plonge|Ile|Blanc
-PIE GRIECHE|Oiseau|Epines|Rapace|Petit
-OUTARDE|Oiseau|Lourd|Steppe|Grand
-AVOCETTE|Oiseau|Bec courbe|Lagune|Noir et blanc
-TROGLODYTE|Oiseau|Minuscule|Queue dressee|Brun
-FOULQUE|Oiseau|Etang|Noire|Front blanc
-MILAN ROYAL|Rapace|Queue fourchue|Roux|Vole
-VERDIER|Oiseau|Vert|Chant|Graines
-GRIVE|Oiseau|Chant|Taches|Raisins
-HUARD|Oiseau|Plongeur|Lac|Arctique
 BOQUERON|Poisson|Petit|Vinaigre|Argent
 MAQUEREAU|Poisson|Bleu|Rayures|Conserve
-FIELA|Poisson|Allonge|Rocher|Ragout
 MEROU|Poisson|Gros|Rocher|Levres
 TURBOT|Poisson|Plat|Losange|Cher
-LAMPROIE|Poisson|Ventouse|Anguille|Riviere
-BROCHET|Poisson|Riviere|Dents|Predateur
-CHINCHARD|Poisson|Bleu|Saurel|Bon marche
 POISSON CLOWN|Anemone|Orange|Nemo|Recif
-POISSON SCIE|Rostre|Dents|Raie|Tropical
 ARACHNIDE|Dard|Venin|Desert|Pinces
 CLOPORTE|Se roule|Boule|Humidite|Carmin
-SCOLOPENDRE|Mille pattes|Grand|Venimeuse|Pattes
-LAPIS LAZULI|Pierre|Bleue|Egypte|Outremer
-SARDONYX|Pierre|Bandes|Noire|Agate
-ZIRCON|Gemme|Brillant|Mineral|Ancien
-PYRITE|Or des fous|Cubes|Dore|Fer
-GALENE|Plomb|Mineral|Gris|Cubes
-FELDSPATH|Mineral|Granit|Commun|Ceramique
-MICA|Mineral|Lamelles|Brillant|Granit
-GRES|Roche|Sable|Petra|Sedimentaire
-BANDURRIA|Cordes|Estudiantina|Mediator|Espagnole
-DIDGERIDOO|Australie|Tube|Aborigene|Souffler
-LUTH RUSSE|Russie|Triangulaire|Cordes|Folklore
 CHURRASCO|Viande|Braise|Argentine|Grill
-FEIJOADA|Bresil|Haricots noirs|Porc|Riz
 SALMOREJO|Cordoue|Tomate|Pain|Froid
 TRIPES|Madrid|Abats|Pois chiches|Epice
-ESCALIVADA|Catalogne|Grille|Poivron|Aubergine
-BRIGADEIRO|Bresil|Chocolat|Boulette|Fete
 PANNA COTTA|Italie|Creme|Dessert|Gelatine
-STRUDEL|Autriche|Pomme|Pate feuilletee|Roule
 BAKLAVA|Turquie|Miel|Pistache|Feuillete
 CAILLEBOTTE|Lait|Presure|Miel|Dessert
 TIAN|France|Legumes|Provence|Gratin
@@ -289,108 +113,53 @@ FICELLE|Pain|France|Longue|Croustillante
 BRETZEL|Noeud|Sel|Allemagne|Pain
 BAGEL|Pain|Trou|New York|Anneau
 PUREE DE POIS|Houmous|Tahini|Tartiner|Liban
-DIM SUM|Chine|Vapeur|Bouchees|Panier
-WONTON|Chine|Ravioli|Soupe|Farci
-TANDOORI|Inde|Four|Poulet|Epices
-BIBIMBAP|Coree|Riz|Oeuf|Bol
-PAD THAI|Thailande|Nouilles|Cacahuete|Saute
-CHAPATI|Inde|Pain plat|Ble|Poele
-NAAN|Inde|Pain|Four|Ail
 MISO|Japon|Soja|Soupe|Fermente
 ECUMOIRE|Cuisine|Trous|Frire|Sortir
 EPLUCHEUR|Eplucher|Cuisine|Lame|Pomme de terre
-TAMIS|Farine|Passer|Maille|Tamiser
 PRESSE CITRON|Orange|Jus|Agrumes|Presser
-# 4801
-TEMPERA|Peinture|Oeuf|Opaque|Medievale
-DETREMPE|Peinture|Eau|Opaque|Affiche
 EBAUCHE|Dessin|Brouillon|Premiere idee|Trait
-EAU FORTE|Gravure|Acide|Goya|Plaque
-XYLOGRAPHIE|Gravure|Bois|Bloc|Japon
-MAJOLIQUE|Ceramique|Emaillee|Italie|Faience
-MARQUETERIE|Bois|Incrustation|Meubles|Placage
-BOIS SCULPTE|Sculpture|Image|Gouge|Statue
-FILIGRANE|Fils|Or|Argent|Bijou fin
-TRACT|Papier|Prospectus|Propagande|Petit
-DIZAIN|Strophe|Dix vers|Espinela|Poeme
-ROMANCERO|Romances|Recueil|Poesie|Traditionnel
 SAGA|Famille|Nordique|Serie|Histoire
 CHRONIQUE|Recit|Faits|Journalisme|Temps
-NANOFICTION|Courte|Conte|Monterroso|Dinosaure
-APHORISME|Phrase|Courte|Sentence|Maxime
 ADAGE|Dicton|Sagesse|Populaire|Salomon
-EPIGRAMME|Poeme|Court|Spirituel|Satirique
-ELEGIE|Poeme|Lamentation|Mort|Triste
 ODE|Poeme|Louange|Neruda|Lyrique
 COPLA|Chanson|Populaire|Strophe|Andalouse
-SEGUEDILLE|Strophe|Danse|Flamenco|Populaire
 PREFACE|Livre|Introduction|Avant|Auteur
 GLOSSAIRE|Termes|Liste|Definitions|Fin
 DEDICACE|Livre|Pour toi|Premiere page|Offrir
 ERRATUM|Erreur|Imprimerie|Coquille|Correction
 APOSTILLE|Page|Bas|Numero|Precision
 COMPARAISON|Comme|Figure|Rhetorique|Image
-ALLEGORIE|Symbole|Metaphore|Figure|Representer
 SATIRE|Moquerie|Critique|Humour|Ridiculiser
 PARODIE|Imitation|Moquerie|Humour|Pastiche
-ANTITHESE|Contradiction|Contraste|Figure|Opposes
 ONOMATOPEE|Son|Ouaf|Tic tac|Imiter
-ALLITERATION|Repetition|Sons|Figure|Poesie
-ANAPHORE|Repetition|Debut|Vers|Figure
 ACRONYME|Sigle|Mot|OVNI|Abreviation
 PSEUDONYME|Faux nom|Auteur|Signature|Alias
-FEZ|Bonnet|Rouge|Maroc|Gland
-CANOTIER|Chapeau|Paille|Plat|Ete
-PHRYGIEN|Bonnet|Liberte|Revolution|Schtroumpfs
-GUIMPE|Religieuse|Tete|Tissu|Blanche
-COIFFE|Infirmiere|Tete|Bonne|Bonnet
 MITRE|Eveque|Pape|Pointue|Chapeau
 CAPIROTE|Penitent|Semaine sainte|Cone|Cagoule
 MANTILLA|Dentelle|Peigne|Espagnole|Voile
-ETOLE|Fourrure|Epaules|Pretre|Bande
-CARRE DE SOIE|Echarpe|Foulard|Cou|Elegant
-LAVALLIERE|Noeud|Cou|Petit|Smoking
-CEINTURON|Taille|Militaire|Bande|Soie
 JARRETIERE|Bas|Lingerie|Jarretelles|Cuisse
-CRINOLINE|Jupe|Cerceau|Large|XIXe siecle
-TOURNURE|Jupe|Gonfler|Arriere|Victorien
-CORSAGE|Poitrine|Ajuste|Vetement|Lacets
-POURPOINT|Vetement|Ajuste|Renaissance|Homme
-CHAUSSES|Bas|Jambes|Medieval|Collantes
-GREGUES|Culotte|Large|XVIe siecle|Bouffante
-COLLERETTE|Col|Dentelle|Plisse|Renaissance
 CAPOTE|Torero|Cape|Rose|Passe
 IMPER|Pluie|Impermeable|Capuche|Plastique
 DOUDOUNE|Manteau|Plumes|Hiver|Matelasse
 ANORAK|Veste|Capuche|Froid|Ski
 CANADIENNE|Manteau|Capuche|Fourrure|Hiver
 VESTE EN CUIR|Blouson|Courte|Moto|Motard
-BOLERO TORERO|Corrida|Courte|Brodee|Lumieres
 BLAZER|Veste|Boutons|Chic|Ecole
-TENUE DE GALA|Soiree|Noeud papillon|Revers|Smoking
-JAQUETTE|Mariage|Basques|Gala|Matin
 DJELLABA|Maroc|Tunique|Capuche|Longue
-CAFTAN|Tunique|Longue|Orient|Ample
-SARONG|Tissu|Taille|Asie|Jupe
 PAREO|Plage|Tissu|Nouer|Maillot
 SORTIE DE BAIN|Bain|Serviette|Robe de chambre|Eponge
 NUISETTE|Dormir|Femme|Longue|Pyjama
 ALPARGATE|Corde|Toile|Sandale|Ete
 BABOUCHE|Chausson|Maroc|Cuir|Pointue
 BOTTINE|Botte|Cheville|Courte|Talon
-BRODEQUIN|Botte|Lacets|Ancienne|Mi mollet
-CHOPINE|Chaussure|Liege|Haute|Ancienne
 JACQUET|Plateau|Pions|Des|Triangles
 MAHJONG|Chine|Tuiles|Jeu|Quatre vents
 MOTS MELES|Chercher|Mots|Grille|Passe temps
-TANGRAM|Pieces|Sept|Chine|Figures
 EMBOITEMENT|Pieces|Puzzle|Image|Assembler
 RUBIKS CUBE|Couleurs|Tourner|Faces|Casse tete
 MUS|Cartes|Enchere|Ordago|Partenaires
 TUTE|Cartes|Jeu espagnol|Annoncer|Bar
 BRISCA|Cartes|Atout|Jeu|Paquet
-CINQUILLO|Cartes|Cinq de deniers|Jeu|Suite
-STUD POKER|Cartes|Bluff|Jetons|Quinte flush
 VINGT ET UN|Blackjack|Cartes|Casino|Croupier
 LOTO SPORTIF|Pari|Football|Grille|Nul
 MINIGOLF|Trous|Balle|Obstacles|Putter
@@ -399,107 +168,47 @@ FLIPPER|Machine|Bille|Batteurs|Points
 MACHINE A SOUS|Machine|Pieces|Casino|Trois cerises
 KICKBOXING|Coups de pied|Gants|Combat|Ring
 CAPOEIRA|Bresil|Danse|Lutte|Berimbau
-KENJUTSU|Japon|Sabre|Bambou|Armure
 REGATE|Bateaux|Course|Voile|Aviron
 BOOGIE BOARD|Planche|Vagues|Allonge|Plage
-# 4901
-BOB A QUATRE|Luge|Glace|Equipe|Piste
-SLALOM GEANT|Ski|Portes|Zigzag|Descente
 PELOTE BASQUE|Fronton|Chistera|Main|Pays basque
-PENTATHLON|Cinq epreuves|Escrime|Equitation|Moderne
-HEPTATHLON|Sept epreuves|Athletisme|Feminin|Combine
-ORIENTATION|Carte|Boussole|Foret|Balises
 OLLIE|Planche|Roues|Figures|Rampe
 DEMI FINALE|Elimination|Avant derniere|Tournoi|Quatre
 SERVICE|Tennis|Debut|Mise en jeu|Balle
 FRAPPE|But|Tete|Tir|Conclusion
-PETIT PONT|Entre les jambes|Dribble|Football|Humilier
 DRIBBLE|Feinte|Esquiver|Football|Habilete
 BANC DE TOUCHE|Remplacants|Entraineur|Bord|Siege
 DOSSARD|Numero|Maillot|Dos|Athlete
 ULTRAS|Supporters|Radicaux|Tribune|Fumigenes
-GRADINS|Stade|Marches|Public|Places
-BARRE LESTEE|Poids|Halteres|Disques|Soulever
-QUARK UP|Particule|Proton|Subatomique|Physique
-PHOTON|Lumiere|Particule|Sans masse|Energie
-BOSON|Higgs|Particule|Physique|Force
-ION|Charge|Atome|Electron|Ionique
-ENTROPIE|Desordre|Thermodynamique|Energie|Chaos
-COUPLE MOTEUR|Moment|Rotation|Force|Torque
-GYROSCOPE|Rotation|Equilibre|Disque|Telephone
-REFRACTION|Lumiere|Eau|Deviation|Crayon brise
-DIFFRACTION|Onde|Fente|Lumiere|Interference
-ULTRASON|Echographie|Chauve souris|Frequence|Son
 INFRAROUGE|Chaleur|Telecommande|Invisible|Lumiere
 ULTRAVIOLET|Soleil|Rayons|Coup de soleil|Violet
 RAYONS X|Radiographie|Os|Rontgen|Medecin
-FISSION|Atome|Diviser|Nucleaire|Uranium
-ESSOREUSE|Tourner|Separer|Laboratoire|Rapide
-BURETTE|Tube|Laboratoire|Graduee|Robinet
 BEC BUNSEN|Flamme|Gaz|Laboratoire|Briquet
 TUBE A ESSAI|Verre|Laboratoire|Chimie|Portoir
-BOITE DE PETRI|Bacteries|Culture|Laboratoire|Verre
-DYNAMOMETRE|Force|Ressort|Mesurer|Newton
-HYGROMETRE|Humidite|Mesurer|Air|Meteo
-PLUVIOMETRE|Pluie|Mesurer|Litres|Recipient
-VOLTMETRE|Volts|Mesurer|Tension|Electricite
 VITAMINE|Orange|Sante|C|Nutriment
-MITOCHONDRIE|Cellule|Energie|Organite|Respiration
-RIBOSOME|Cellule|Proteines|Organite|ARN
-MEMBRANE|Cellule|Couche|Fine|Enveloppe
-CYTOPLASME|Cellule|Interieur|Liquide|Organites
-SPORE|Fougere|Champignon|Reproduction|Microscopique
-GYNECEE|Fleur|Femelle|Stigmate|Ovaire
-ETAMINE|Fleur|Male|Pollen|Anthere
-SEPALE|Fleur|Calice|Vert|Feuille
-EPIDERME|Peau|Couche|Exterieure|Cellules
-FOLLICULE|Poil|Racine|Peau|Ovaire
-GLANDE|Hormone|Secretion|Organe|Sueur
 CERUMEN|Oreille|Cire|Coton tige|Jaune
 ROT|Gaz|Bouche|Bebe|Bruit
 PICOTEMENT|Engourdi|Jambe|Chatouillement|Aiguilles
 PRURIT|Gratter|Moustique|Peau|Envie
 ERUPTION|Boutons|Peau|Rougeurs|Allergie
-URTICAIRE|Plaques|Allergie|Gratter|Peau
 HALLUX VALGUS|Pied|Gros orteil|Os|Chaussure
 FOULURE|Cheville|Tordre|Blessure|Douleur
-CONTUSION|Coup|Bleu|Blessure|Gonflement
 CASSE NOIX|Noix|Casser|Tchaikovski|Ballet
 AUTOCUISEUR|Pression|Vapeur|Rapide|Soupape
 PAELLERA|Paella|Poele|Large|Anses
-GRATINEUR|Four|Gratiner|Fromage|Dorer
 FRITEUSE|Huile|Frites|Frire|Panier
-YAOURTIERE|Yaourt|Lait|Fermenter|Appareil
 COQUETIER|Oeuf|A la coque|Support|Tasse
 POIVRIER|Poivre|Moulin|Table|Saliere
 SERVIETTIER|Serviettes|Table|Support|Papier
-BEURRIER|Beurre|Recipient|Couvercle|Table
 PANETIERE|Pain|Panier|Table|Garder
 SOUPIERE|Soupe|Louche|Couvercle|Plat
-SAUCIERE|Sauce|Bec|Anse|Table
-DECANTEUR|Vin|Cristal|Aerer|Bouteille
-TASTEVIN|Coupe|Degustation|Vin|Gouter
 LOURDEUR|Chaleur|Humide|Etouffant|Ete
-HOULE|Vagues|Mer|Agitee|Vent
 RESSAC|Vagues|Mer|Mouvement|Brisants
-PLEINE MER|Maree haute|Mer|Lune|Montee
-BASSE MER|Maree basse|Mer|Sable|Descente
 RAZ DE MAREE|Vagues|Geantes|Seisme|Mer
-FUMEROLLE|Volcan|Gaz|Vapeur|Fissure
-PARAMO|Plateau|Haut|Froid|Andes
 CLUSE|Passage|Etroit|Montagne|Gorge
-EAU DORMANTE|Riviere|Calme|Eau calme|Paix
 AFFLUENT|Riviere|Tributaire|Se jeter|Lit
 LANGUEUR|Manque|Nostalgie|Loin|Souvenir
 EXTASE|Ravissement|Plaisir|Transe|Sainte Therese
-PERPLEXITE|Doute|Confusion|Etonnement|Deroute
-MEFIANCE|Defiance|Soupcon|Crainte|Doute
-MALAISE|Inquietude|Gene|Trouble|Demangeaison
-AFFRES|Detresse|Inquietude|Naufrage|Crainte
-PUDEUR|Honte|Retenue|Intimite|Modestie
 HARDIESSE|Audace|Courage|Culot|Toupet
-TEMERITE|Imprudence|Risque|Courage|Folie
-PERFIDIE|Trahison|Deloyaute|Mechancete|Tromperie
 CUPIDITE|Avarice|Argent|Ambition|Desir
 TENACITE|Constance|Fermete|Insister|Perseverer
 RESILIENCE|S adapter|Surmonter|Force|Se relever

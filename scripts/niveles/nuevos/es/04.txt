@@ -54,7 +54,6 @@ DORMITORIO|Cama|Dormir|Habitación|Armario
 COCHERA|Coche|Puerta|Casa|Aparcar
 BUHARDILLA|Techo inclinado|Última planta|Ventanuco|Ático
 TEJADO|Tejas|Arriba|Lluvia|Casa
-CANALETA|Lluvia|Tejado|Agua|Desagüe
 PELDAÑO|Escalón|Subir|Escalera|Pisar
 PASAMANOS|Escalera|Agarrar|Barandilla|Mano
 VESTIBULO|Entrada|Recepción|Edificio|Hall
@@ -125,12 +124,9 @@ HOLOGRAMA|Tres dimensiones|Luz|Futurista|Imagen
 LASER|Rayo|Luz|Puntero|Rojo
 MICROSCOPIO|Lentes|Células|Laboratorio|Aumentar
 PROBETA|Tubo|Laboratorio|Vidrio|Medir
-MATRAZ|Vidrio|Química|Cuello|Laboratorio
-PIPETA|Gotas|Laboratorio|Tubo|Succionar
 PRISMA|Arcoíris|Vidrio|Luz|Triángulo
 LUPA|Aumentar|Detective|Lente|Mango
 BAROMETRO|Presión|Clima|Atmósfera|Aguja
-SISMOGRAFO|Terremoto|Medir|Ondas|Sacudida
 FOSIL|Piedra|Antiguo|Huesos|Dinosaurio
 MINERAL|Roca|Cristal|Tierra|Agua
 CUARZO|Cristal|Reloj|Roca|Transparente
@@ -186,10 +182,8 @@ AGUACERO|Lluvia fuerte|Mojarse|Paraguas|Torrencial
 VENTISCA|Nieve|Viento|Frío|Montaña
 NEVADA|Nieve|Blanco|Copos|Invierno
 HELADA|Hielo|Frío|Escarcha|Cultivos
-CALIMA|Polvo|Neblina|Calor|Sahara
 RAYO|Tormenta|Eléctrico|Cielo|Pararrayos
 GOTERA|Techo|Gota|Cubo|Humedad
-CANICULA|Calor|Verano|Agosto|Sofocante
 PRONOSTICO|Tiempo|Mañana|Meteorólogo|Predicción
 TERNURA|Cariño|Dulzura|Bebé|Abrazo
 NERVIOS|Examen|Ansiedad|Temblar|Mariposas
@@ -248,14 +242,11 @@ CRUZADA|Jerusalén|Cruz|Caballeros|Medieval
 CATAPULTA|Lanzar piedras|Asedio|Medieval|Muralla
 ARIETE|Puerta|Embestir|Tronco|Asedio
 BALLESTA|Virote|Arma|Disparar|Medieval
-ALABARDA|Lanza|Hacha|Guardia suiza|Arma
 ESTANDARTE|Bandera|Ejército|Insignia|Llevar
-HERALDO|Mensajero|Trompeta|Noticias|Rey
 TROVADOR|Poeta|Canciones|Medieval|Laúd
 JUGLAR|Malabares|Cantar|Medieval|Plaza
 MONJE|Monasterio|Capucha|Rezar|Hábito
 ABADIA|Abad|Monjes|Iglesia|Abadía
-CODICE|Manuscrito|Antiguo|Páginas|Maya
 IMPERIO|Emperador|Territorios|Romano|Poder
 REINO|Rey|Corona|Territorio|Súbditos
 DINASTIA|Familia|Gobernantes|Herencia|Ming
@@ -274,7 +265,6 @@ INCA|Perú|Machu Picchu|Imperio|Cusco
 MAYA|Calendario|Yucatán|Pirámides|Civilización
 ANEMONA|Tentáculos|Mar|Pez payaso|Roca
 CARACOLA|Concha|Mar|Oír el mar|Playa
-NAUTILO|Concha espiral|Mar|Fósil viviente|Molusco
 BARRACUDA|Dientes|Pez|Veloz|Depredador
 MORENA|Anguila|Roca|Mordisco|Mar
 LENGUADO|Pez plano|Fondo|Ojos de un lado|Filete
@@ -286,9 +276,6 @@ PLANCTON|Diminuto|Flota|Mar|Ballenas
 PERCEBE|Roca|Marisco|Galicia|Caro
 BOGAVANTE|Pinzas|Azul|Marisco|Caro
 CENTOLLA|Cangrejo|Grande|Patas largas|Marisco
-CORMORAN|Ave marina|Negro|Pesca|Bucea
-FRAGATA|Ave|Buche rojo|Barco|Velero
-DUGONGO|Vaca marina|Hierba|Lento|Mar
 BELUGA|Ballena blanca|Ártico|Canario del mar|Esturión
 MARIQUITA|Roja|Puntos negros|Suerte|Insecto
 CHINCHE|Cama|Picadura|Insecto|Plaga
@@ -301,14 +288,12 @@ GORGOJO|Granos|Arroz|Plaga|Escarabajo
 ZANCUDO|Mosquito|Picadura|Noche|Zumbido
 MOSCARDON|Mosca grande|Zumbido|Azul|Molesta
 GAVILAN|Rapaz|Pollitos|Ave|Cazador
-CERNICALO|Halcón pequeño|Rapaz|Ave|Bruto
 JILGUERO|Canta|Pájaro|Colores|Jaula
 MIRLO|Negro|Pico amarillo|Canta|Pájaro
 ESTORNINO|Bandadas|Negro|Pájaro|Imitador
 ALONDRA|Canta|Mañana|Pájaro|Campo
 OCA|Ganso|Juego|Casillas|Ave
 CACATUA|Cresta|Blanca|Loro|Australia
-FLAMINGO|Rosa|Una pata|Ave|Laguna
 LLAMA|Andes|Escupe|Lana|Fuego
 ALPACA|Lana suave|Andes|Perú|Peluda
 VICUÑA|Andes|Lana fina|Salvaje|Camélido
@@ -322,14 +307,9 @@ COMADREJA|Gallinas|Sigilosa|Pequeña|Delgada
 ARMIÑO|Blanco|Invierno|Piel|Nobleza
 VISON|Abrigo|Piel|Lujo|Agua
 LIRON|Duerme|Hibernación|Roedor|Árbol
-MANGOSTA|Serpientes|India|Rikki Tikki|Ágil
-OKAPI|Rayas|Jirafa|Congo|Selva
 ÑU|Migración|Sabana|Manada|Cuernos
 IMPALA|Salta|Sabana|Antílope|Cuernos
-OCELOTE|Felino|Manchas|Selva|Pequeño
-CARACAL|Orejas negras|Felino|Desierto|Salta
 HORMIGUERO|Lengua larga|Hormigas|Hocico|Garras
-WOMBAT|Australia|Marsupial|Madriguera|Gordito
 DINGO|Perro salvaje|Australia|Aullido|Amarillo
 PUPUSA|El Salvador|Masa|Queso|Curtido
 MOLE|México|Chocolate|Salsa|Pollo
@@ -343,8 +323,6 @@ PISTO|Verduras|Tomate|Sofrito|Manchego
 FABADA|Asturias|Alubias|Chorizo|Cuchara
 COCIDO|Garbanzos|Madrid|Olla|Caldo
 PATACON|Plátano|Frito|Aplastado|Crujiente
-MOFONGO|Puerto Rico|Plátano|Pilón|Ajo
-LOCRO|Argentina|Guiso|Zapallo|Maíz
 ALFAJOR|Dulce de leche|Galletas|Argentina|Coco
 CAJETA|Dulce|Leche de cabra|México|Caramelo
 BROWNIE|Chocolate|Bizcocho|Nueces|Cuadrado
@@ -375,7 +353,6 @@ MEDIALUNA|Argentina|Hojaldre|Desayuno|Curva
 CONCHA|Pan dulce|México|Azúcar|Mar
 TROMPO|Girar|Cuerda|Punta|Juguete
 YOYO|Subir y bajar|Cuerda|Juguete|Truco
-BALERO|Bola|Palo|Cuerda|Embocar
 CANICA|Vidrio|Bolita|Rodar|Juego
 PELUCHE|Osito|Suave|Abrazar|Juguete
 ROMPECABEZAS|Piezas|Armar|Imagen|Encajar
@@ -387,7 +364,6 @@ SUBIBAJA|Parque|Dos niños|Arriba abajo|Balancín
 CARRUSEL|Caballitos|Vueltas|Feria|Música
 NORIA|Rueda gigante|Feria|Cabinas|Vista
 BURBUJA|Jabón|Soplar|Redonda|Explotar
-DIABOLO|Cuerdas|Palos|Girar|Malabar
 PARCHIS|Fichas|Dado|Tablero|Cuatro colores
 BINGO|Cartón|Números|Línea|Premio
 TITERE|Muñeco|Mano|Teatro|Guiñol

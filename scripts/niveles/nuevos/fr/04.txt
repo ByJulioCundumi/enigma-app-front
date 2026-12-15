@@ -54,7 +54,6 @@ DORTOIR|Lits|Internat|Dormir|Colonie
 PARKING|Voiture|Places|Souterrain|Ticket
 MANSARDE|Toit en pente|Dernier étage|Lucarne|Combles
 TUILE|Toit|Terre cuite|Pluie|Ennui
-GOUTTIERE|Pluie|Toit|Eau|Chat
 PALIER|Étage|Escalier|Voisins|Niveau
 RAMPE|Escalier|Tenir|Main courante|Lancement
 HALL|Entrée|Accueil|Immeuble|Gare
@@ -125,12 +124,9 @@ HOLOGRAMME|Trois dimensions|Lumière|Futuriste|Image
 POINTEUR|Laser|Souris|Flèche|Indiquer
 LAMELLE|Microscope|Verre|Échantillon|Fine
 PAILLASSE|Laboratoire|Plan de travail|Chimiste|Matelas
-FIOLE|Verre|Chimie|Col|Potion
-PIPETTE|Gouttes|Laboratoire|Tube|Aspirer
 SPECTRE|Couleurs|Lumière|Arc-en-ciel|Fantôme
 JUMELLES|Voir loin|Deux lentilles|Oiseaux|Sœurs
 ANEMOMETRE|Vent|Mesure|Coupelles|Météo
-SISMOGRAPHE|Séisme|Mesurer|Ondes|Secousse
 AMMONITE|Fossile|Spirale|Disparue|Coquille
 MINERAL|Roche|Cristal|Terre|Eau
 QUARTZ|Cristal|Montre|Roche|Transparent
@@ -186,10 +182,8 @@ DELUGE|Pluie torrentielle|Noé|Inondation|Arche
 BLIZZARD|Neige|Vent|Froid|Tempête
 FLOCON|Neige|Blanc|Unique|Cristal
 GELEE|Givre|Froid|Confiture|Matin
-BRUME|Mer|Légère|Matin|Vapeur
 PARATONNERRE|Foudre|Toit|Tige|Protection
 FUITE|Toit|Goutte|Seau|Robinet
-CANICULE|Chaleur|Été|Août|Étouffant
 METEO|Prévisions|Temps|Bulletin|Télé
 DOUCEUR|Tendresse|Câlin|Sucre|Velours
 TRAC|Scène|Nervosité|Acteur|Avant d'entrer
@@ -248,14 +242,11 @@ CROISADE|Jérusalem|Croix|Chevaliers|Médiéval
 TREBUCHET|Siège|Lancer|Médiéval|Contrepoids
 BELIER|Porte|Siège|Mouton|Signe
 ARBALETE|Carreau|Arme|Tirer|Guillaume Tell
-HALLEBARDE|Lance|Hache|Garde suisse|Arme
 ETENDARD|Drapeau|Armée|Emblème|Porter
-HERAUT|Messager|Trompette|Annonce|Roi
 TROUBADOUR|Poète|Chansons|Médiéval|Occitan
 MENESTREL|Musicien|Errant|Médiéval|Chanter
 MOINE|Monastère|Capuche|Prier|Habit
 ABBAYE|Abbé|Moines|Église|Cluny
-CODEX|Manuscrit|Ancien|Pages|Maya
 EMPIRE|Empereur|Territoires|Romain|Pouvoir
 ROYAUME|Roi|Couronne|Territoire|Sujets
 DYNASTIE|Famille|Souverains|Héritiers|Ming
@@ -274,7 +265,6 @@ INCA|Pérou|Machu Picchu|Empire|Cuzco
 MAYA|Calendrier|Yucatan|Pyramides|Civilisation
 ANEMONE|Tentacules|Mer|Poisson-clown|Rocher
 CONQUE|Coquillage|Mer|Souffler|Spirale
-NAUTILE|Coquille spirale|Mer|Fossile vivant|Nemo
 BARRACUDA|Dents|Poisson|Rapide|Prédateur
 MURENE|Anguille|Rocher|Morsure|Récif
 SOLE|Poisson plat|Fond|Meunière|Filet
@@ -286,9 +276,6 @@ PLANCTON|Minuscule|Dérive|Mer|Baleines
 BALANE|Rocher|Coque|Crustacé|Collée
 ECREVISSE|Rivière|Pinces|Rouge|Eau douce
 TOURTEAU|Crabe|Gros|Bretagne|Pinces
-CORMORAN|Oiseau marin|Noir|Pêche|Plonge
-FOU|Bassan|Oiseau marin|Échecs|Roi
-DUGONG|Vache marine|Herbiers|Lent|Mer
 BELUGA|Baleine blanche|Arctique|Canari des mers|Esturgeon
 GENDARME|Rouge et noir|Insecte|Police|Punaise
 TIQUE|Chien|Lyme|Morsure|Parasite
@@ -301,14 +288,12 @@ CHARANCON|Grains|Riz|Ravageur|Rostre
 MOUCHERON|Petite mouche|Nuée|Agaçant|Vinaigre
 FRELON|Guêpe géante|Asiatique|Piqûre|Bourdonne
 EPERVIER|Rapace|Proie|Oiseau|Filet
-FAUCON|Rapace|Rapide|Pèlerin|Chasse
 CHARDONNERET|Chante|Oiseau|Couleurs|Cage
 MERLE|Noir|Bec jaune|Chante|Moqueur
 ETOURNEAU|Nuées|Noir|Oiseau|Imitateur
 ALOUETTE|Chante|Matin|Oiseau|Gentille
 OIE|Jars|Jeu|Foie gras|Cacarder
 CACATOES|Crête|Blanc|Perroquet|Australie
-AIGRETTE|Blanche|Héron|Plumes|Marais
 LAMA|Andes|Crache|Laine|Bât
 ALPAGA|Laine douce|Andes|Pérou|Pelucheux
 VIGOGNE|Andes|Laine fine|Sauvage|Camélidé
@@ -322,14 +307,9 @@ BELETTE|Poules|Sournoise|Petite|Mince
 HERMINE|Blanche|Hiver|Fourrure|Bretagne
 VISON|Manteau|Fourrure|Luxe|Eau
 LOIR|Dort|Hibernation|Rongeur|Arbre
-MANGOUSTE|Serpents|Inde|Rikki Tikki|Agile
-OKAPI|Rayures|Girafe|Congo|Forêt
 GNOU|Migration|Savane|Troupeau|Cornes
 IMPALA|Bondit|Savane|Antilope|Cornes
-OCELOT|Félin|Taches|Jungle|Petit
-CARACAL|Oreilles noires|Félin|Désert|Saute
 FOURMILIER|Langue longue|Fourmis|Museau|Griffes
-KOALA|Eucalyptus|Australie|Marsupial|Dort
 DINGO|Chien sauvage|Australie|Hurlement|Fauve
 PUPUSA|Salvador|Pâte de maïs|Fromage|Curtido
 MOLE|Mexique|Chocolat|Sauce|Poulet
@@ -343,8 +323,6 @@ PIPERADE|Basque|Poivrons|Tomates|Œufs
 CASSOULET|Haricots|Castelnaudary|Saucisse|Confit
 POTAUFEU|Bœuf|Légumes|Bouillon|Marmite
 TOSTONES|Banane plantain|Frite|Écrasée|Croustillant
-MOFONGO|Porto Rico|Plantain|Mortier|Ail
-LOCRO|Argentine|Ragoût|Courge|Maïs
 ALFAJOR|Confiture de lait|Biscuits|Argentine|Coco
 DULCEDELECHE|Caramel|Lait|Tartiner|Argentine
 BROWNIE|Chocolat|Carré|Noix|Fondant
@@ -375,7 +353,6 @@ FINANCIER|Amande|Petit gâteau|Lingot|Banquier
 CANNELE|Bordeaux|Rhum|Vanille|Caramélisé
 TOUPIE|Tourner|Ficelle|Pointe|Jouet
 YOYO|Monte et descend|Ficelle|Jouet|Tour
-BILBOQUET|Boule|Bâton|Ficelle|Attraper
 BILLE|Verre|Rouler|Agate|Cour d'école
 NOUNOURS|Peluche|Doux|Câlin|Ourson
 CASSETETE|Énigme|Difficile|Problème|Réfléchir
@@ -387,7 +364,6 @@ TAPECUL|Bascule|Parc|Deux enfants|Haut et bas
 MANEGE|Chevaux de bois|Tourner|Fête|Musique
 GRANDEROUE|Fête foraine|Nacelles|Vue|Géante
 BULLE|Savon|Souffler|Ronde|Éclater
-DIABOLO|Ficelle|Baguettes|Tourner|Menthe
 TRICTRAC|Plateau|Dés|Ancien|Pions
 LOTO|Carton|Numéros|Quine|Gros lot
 GUIGNOL|Marionnette|Lyon|Gendarme|Théâtre

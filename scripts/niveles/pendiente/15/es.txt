@@ -1,0 +1,500 @@
+BUENAS TARDES|Saludo|Mediodía|Después de comer|Hola
+HASTA MAÑANA|Despedida|Mañana|Adiós|Mañana nos vemos
+NOS VEMOS|Despedida|Pronto|Adiós|Quedar
+CUIDATE|Despedida|Salud|Cariño|Abrigo
+BUEN VIAJE|Despedida|Maleta|Aeropuerto|Vacaciones
+FELIZ NAVIDAD|Diciembre|Árbol|Regalos|Turrón
+FELIZ AÑO|Uvas|Medianoche|Enero|Brindis
+QUE APROVECHE|Comida|Mesa|Plato|Disfrutar
+CON PERMISO|Pasar|Educación|Puerta|Disculpe
+ANIMO|Apoyo|Tú puedes|Fuerza|Adelante
+VAMOS|Ir|Venga|En marcha|Ya
+SOCORRO|Ayuda|Gritar|Peligro|Salvavidas
+CUIDADO|Peligro|Atención|Ojo|Señal
+OJALA|Deseo|Esperanza|Quizá|Ilusión
+QUIZAS|Tal vez|Duda|A lo mejor|Puede
+POR FIN|Al final|Esperar|Alivio|Llegó
+POR SI ACASO|Prevenir|Paraguas|Seguridad|Duda
+DE REPENTE|Sorpresa|Rápido|Sin avisar|Pum
+SIN DUDA|Seguro|Claro|Certeza|Sí
+QUE SUERTE|Lotería|Trébol|Afortunado|Ganar
+QUE RABIA|Enfado|Fastidio|Puñetazo|Grrr
+QUE PENA|Tristeza|Lástima|Ay|Lamentar
+QUE BONITO|Precioso|Flores|Paisaje|Admirar
+QUE RICO|Sabroso|Comida|Delicioso|Ñam
+QUE VERGUENZA|Rojo|Corte|Taparse|Ridículo
+QUE GUAY|Genial|Chulo|Mola|Joven
+QUE SORPRESA|Regalo|Fiesta|Inesperado|Oh
+QUE ALIVIO|Uf|Tranquilo|Respirar|Peso
+QUE LIO|Desorden|Confusión|Jaleo|Enredo
+QUE ROLLO|Aburrido|Pesado|Bostezo|Plasta
+QUE FUERTE|Alucinar|Increíble|Cotilleo|Flipar
+HACE SOL|Cielo azul|Gafas|Calor|Buen tiempo
+HACE VIENTO|Aire|Paraguas|Cometa|Soplar
+HACE FRIO|Invierno|Abrigo|Bufanda|Hielo
+HACE CALOR|Verano|Sudor|Abanico|Agosto
+ESTA NUBLADO|Gris|Nubes|Sin sol|Lluvia
+ESTA NEVANDO|Blanco|Copos|Invierno|Muñeco
+MEDIA HORA|Treinta|Minutos|Reloj|Tiempo
+CUARTO DE HORA|Quince|Minutos|Reloj|Rato
+DE MADRUGADA|Noche|Temprano|Oscuro|Tres de la mañana
+A LAS TANTAS|Tarde|Noche|Fiesta|Volver
+HORA DE DORMIR|Cama|Pijama|Noche|Cuento
+HORA DEL BAÑO|Bañera|Niños|Espuma|Tarde
+SIESTA LARGA|Sofá|Dormir|Tarde|Verano
+MANTA Y SOFA|Domingo|Película|Frío|Descanso
+TOMAR UN CAFE|Bar|Taza|Amigos|Charla
+TOMAR UNA COPA|Bar|Noche|Amigos|Vino
+OTRA RONDA|Camarero|Bebidas|Amigos|Repetir
+PAGAR LA RONDA|Invitar|Bar|Amigos|Bebidas
+LA ULTIMA|Bar|Despedida|Copa|Cerrar
+INVITAR A CAFE|Pagar|Amigo|Taza|Detalle
+PAGAR A MEDIAS|Mitad|Cuenta|Pareja|Compartir
+VASO DE AGUA|Beber|Grifo|Sed|Cristal
+VASO DE LECHE|Vaca|Blanco|Noche|Galletas
+TAZA DE TE|Infusión|Inglés|Bolsita|Cinco
+TAZA DE CAFE|Mañana|Desayuno|Cafeína|Despertar
+PLATO DE SOPA|Cuchara|Caliente|Caldo|Invierno
+COPA DE VINO|Tinto|Cena|Uva|Brindar
+JARRA DE AGUA|Mesa|Restaurante|Vasos|Agua
+BARRA DE PAN|Panadería|Baguette|Crujiente|Cortar
+TARRO DE MIEL|Abeja|Dulce|Oso|Cuchara
+LATA DE ATUN|Pescado|Abrelatas|Aceite|Ensalada
+BOTE DE TOMATE|Salsa|Rojo|Conserva|Pasta
+PAN CON TOMATE|Desayuno|Cataluña|Aceite|Tostada
+HUEVOS ROTOS|Patatas|Yema|Plato|Jamón
+SOPA DE AJO|Castilla|Pan|Huevo|Invierno
+PURE DE PATATA|Suave|Mantequilla|Niños|Tenedor
+TE CON LIMON|Infusión|Cítrico|Resfriado|Taza
+AGUA CON GAS|Burbujas|Botella|Restaurante|Chispa
+COLACAO|Cacao|Leche|Desayuno|Grumos
+BOCATA|Pan|Excursión|Hambre|Bocadillo
+CACAHUETES|Bar|Sal|Mono|Cáscara
+NUECES|Cerebro|Cáscara|Árbol|Navidad
+CHUPITO|Vaso pequeño|Fiesta|Trago|Licor
+SORBO|Beber|Poquito|Pajita|Probar
+BOCADO|Comer|Mordisco|Hambre|Pequeño
+MORDISCO|Dientes|Manzana|Perro|Bocado
+PELLIZCO|Sal|Dedos|Poquito|Pizca
+PEDAZO|Trozo|Tarta|Parte|Porción
+MIGAJA|Pan|Pequeño|Mesa|Paloma
+REBOZAR|Harina|Huevo|Freír|Calamares
+TROCEAR|Cuchillo|Trozos|Tabla|Cortar
+PICAR|Cebolla|Cuchillo|Fino|Llorar
+BATIR|Huevos|Tenedor|Merengue|Varillas
+ALIÑAR|Ensalada|Aceite|Vinagre|Sal
+SAZONAR|Especias|Sal|Pimienta|Sabor
+TOSTAR|Pan|Tostadora|Dorado|Crujiente
+GUISAR|Olla|Fuego lento|Abuela|Guiso
+ESTOFAR|Carne|Cazuela|Horas|Salsa
+GRATINAR|Queso|Horno|Dorado|Macarrones
+FLAMBEAR|Fuego|Licor|Sartén|Llama
+SOFREIR|Cebolla|Ajo|Aceite|Base
+ESCALFAR|Huevo|Agua|Sin cáscara|Hervir
+REMOVER|Cuchara|Olla|Dar vueltas|Mezclar
+ENFRIAR|Nevera|Frío|Bajar temperatura|Soplar
+EMPLATAR|Plato|Presentar|Chef|Restaurante
+DEGUSTAR|Probar|Sabor|Menú|Vino
+PICOTEAR|Pájaro|Comer poco|Aperitivo|Picar
+REPETIR|Otra vez|Plato|Más|Bis
+EMPACHARSE|Comer mucho|Tripa|Atracón|Barriga
+ATRAGANTARSE|Toser|Espina|Garganta|Agua
+AL HORNO|Asado|Bandeja|Pollo|Grados
+A LA PLANCHA|Filete|Sin aceite|Sano|Calor
+AL VAPOR|Agua|Verduras|Sano|Olla
+A LA BRASA|Carbón|Barbacoa|Humo|Parrilla
+AL AJILLO|Gambas|Ajo|Aceite|Cazuela
+EMPANADO|Pan rallado|Filete|Freír|Crujiente
+EN SALSA|Plato|Mojar pan|Tomate|Guiso
+EN ALMIBAR|Melocotón|Dulce|Lata|Jarabe
+POCO HECHO|Carne|Rojo|Filete|Sangre
+MUY HECHO|Carne|Pasado|Seco|Cocido
+AL PUNTO|Carne|Perfecto|Jugoso|Filete
+MOVER LA COLA|Perro|Contento|Rabo|Saludar
+DAR LA PATA|Perro|Truco|Mano|Premio
+HACER EL NIDO|Pájaro|Ramitas|Árbol|Huevos
+PONER UN HUEVO|Gallina|Cacarear|Granja|Corral
+PIAR|Pájaro|Pío|Nido|Polluelo
+CACAREAR|Gallina|Corral|Huevo|Ruido
+MUGIR|Vaca|Mu|Prado|Granja
+BALAR|Oveja|Bee|Rebaño|Pastor
+RELINCHAR|Caballo|Hiii|Cuadra|Galope
+REBUZNAR|Burro|Iaa|Granja|Asno
+GRUÑIR|Cerdo|Perro|Enfado|Oink
+AULLAR|Lobo|Luna|Noche|Auu
+CROAR|Rana|Charca|Cruac|Verde
+ZUMBAR|Abeja|Mosca|Bzzz|Oído
+MURMURAR|Voz baja|Rumor|Cotilleo|Susurro
+TARTAMUDEAR|Hablar|Repetir sílabas|Nervios|Trabarse
+BALBUCEAR|Bebé|Hablar|Primeras palabras|Torpe
+SORBER|Sopa|Pajita|Ruido|Chupar
+CHUPAR|Piruleta|Helado|Caramelo|Lengua
+JADEAR|Correr|Respirar|Perro|Cansado
+TROTAR|Caballo|Correr|Suave|Ritmo
+BRINCAR|Saltar|Alegría|Niño|Rebotar
+AGARRAR|Coger|Fuerte|Mano|Sujetar
+ESTRUJAR|Apretar|Exprimir|Papel|Bola
+AGITAR|Mover|Botella|Antes de usar|Bandera
+REMATAR|Gol|Cabeza|Final|Balón
+DRIBLAR|Regatear|Balón|Jugador|Esquivar
+ENCESTAR|Canasta|Baloncesto|Punto|Aro
+MARCAR|Gol|Punto|Portería|Celebrar
+GOLEAR|Muchos goles|Paliza|Equipo|Partido
+DERRAPAR|Coche|Curva|Rueda|Patinar
+REPOSTAR|Gasolinera|Depósito|Gasolina|Llenar
+QUEDAR EMPATE|Partido|Igualados|Sin ganar|Tablas
+JUGAR LIMPIO|Deportividad|Reglas|Honrado|Fair play
+JUGAR SUCIO|Trampa|Falta|Juego feo|Patada
+METER UN GOL|Portería|Celebrar|Balón|Delantero
+ROMPER RECORD|Marca|Superar|Atleta|Primero
+GANAR TIEMPO|Retrasar|Esperar|Reloj|Prórroga
+TECLEAR|Teclado|Dedos|Escribir|Ordenador
+COPIAR Y PEGAR|Ratón|Texto|Ordenador|Duplicar
+GUARDAR|Archivo|Disquete|No perder|Botón
+HACER CLIC|Ratón|Botón|Enlace|Pulsar
+DOBLE CLIC|Ratón|Dos veces|Abrir|Carpeta
+CHATEAR|Mensajes|Móvil|Escribir|Amigos
+TUITEAR|Pájaro|Red social|Escribir|Corto
+RETUITEAR|Compartir|Red social|Pájaro|Repetir
+SILENCIAR|Callar|Grupo|Notificaciones|Mudo
+DESINSTALAR|Aplicación|Quitar|Borrar|Programa
+FORMATEAR|Ordenador|Borrar todo|Disco|Reiniciar
+HACKEAR|Pirata|Ordenador|Contraseña|Entrar
+BIZUM|Móvil|Pagar|Amigo|Enviar dinero
+INVERTIR|Dinero|Bolsa|Ganar|Riesgo
+COBRAR|Sueldo|Final de mes|Dinero|Nómina
+DEBER DINERO|Préstamo|Devolver|Amigo|Deuda
+A PLAZOS|Pagar|Cuotas|Meses|Poco a poco
+CAMBIO|Monedas|Pagar|Billete|Devolver
+SUELTO|Monedas|Caja|Cambio|Bolsillo
+CALDERILLA|Monedas|Céntimos|Bolsillo|Hucha
+OUTLET|Tienda|Barato|Marcas|Rebajas
+EN OFERTA|Descuento|Barato|Cartel|Precio
+EN REBAJAS|Enero|Descuento|Tiendas|Ropa
+DE OCASION|Segunda mano|Coche|Barato|Usado
+PROBARSE ROPA|Probador|Talla|Espejo|Tienda
+DE ESTRENO|Nuevo|Ropa|Primera vez|Cine
+DE GALA|Elegante|Traje|Fiesta|Vestido largo
+DE ETIQUETA|Esmoquin|Formal|Boda|Pajarita
+DE CHANDAL|Deporte|Cómodo|Sudadera|Domingo
+DE UNIFORME|Colegio|Policía|Igual|Trabajo
+EN PIJAMA|Cama|Casa|Noche|Domingo
+EN BAÑADOR|Playa|Piscina|Verano|Agua
+EN CHANCLAS|Playa|Pies|Verano|Piscina
+SIN CAMISETA|Calor|Pecho|Verano|Playa
+DESVELARSE|No dormir|Noche|Despertar|Insomnio
+ROBAR SABANAS|Pareja|Cama|Frío|Noche
+VASO DE NOCHE|Mesilla|Agua|Sed|Cama
+POSPONER|Despertador|Cinco minutos|Retrasar|Botón
+LEGAÑAS|Ojos|Mañana|Dormir|Limpiar
+BABA|Boca|Almohada|Bebé|Dormir
+DESPEINADO|Pelo|Viento|Mañana|Revuelto
+PELOS DE LOCO|Despeinado|Mañana|Rizos|Desorden
+RAYA AL LADO|Peinado|Peine|Pelo|Lado
+PELUQUIN|Calvo|Pelo falso|Cabeza|Viento
+GRANO|Piel|Cara|Adolescente|Espinilla
+MERCROMINA|Herida|Rojo|Rodilla|Botiquín
+SUPOSITORIO|Fiebre|Bebé|Medicina|Culete
+IR DE BODA|Traje|Invitado|Novios|Iglesia
+IR DE PESCA|Caña|Río|Cebo|Barca
+IR DE CAZA|Escopeta|Perro|Monte|Conejo
+IR A MISA|Iglesia|Domingo|Cura|Rezar
+IR AL BAÑO|Aseo|Pipí|Permiso|Lavarse
+IR EN BARCO|Mar|Puerto|Olas|Mareo
+IR EN AVION|Aeropuerto|Volar|Billete|Nubes
+IR EN TAXI|Taxista|Taxímetro|Calle|Prisa
+IR DE COPAS|Noche|Bar|Amigos|Fiesta
+IR DE MARCHA|Discoteca|Noche|Bailar|Sábado
+IR DE FIESTA|Bailar|Amigos|Noche|Música
+IR AL SUPER|Compra|Carro|Lista|Leche
+IR DE CAMPING|Tienda|Saco|Naturaleza|Caravana
+IR AL ZOO|Animales|Jaula|Elefante|Niños
+IR AL MUSEO|Cuadros|Arte|Entrada|Guía
+IR AL PARQUE|Columpios|Árboles|Niños|Pasear
+IR AL TEATRO|Obra|Escenario|Butaca|Actores
+IR AL CIRCO|Payaso|Carpa|Trapecio|Malabares
+HABLAR ALTO|Gritar|Volumen|Fuerte|Oír
+HABLAR BAJO|Susurrar|Silencio|Bebé|Biblioteca
+HABLAR SOLO|Loco|Pensar|Nadie|Voz
+HABLAR CLARO|Sincero|Directo|Verdad|Sin rodeos
+MIRAR MAL|Enfado|Ojos|Desprecio|Ceño
+MIRAR AL CIELO|Estrellas|Nubes|Arriba|Rezar
+MIRAR LA HORA|Reloj|Prisa|Tarde|Muñeca
+METER LA PATA|Error|Equivocarse|Torpe|Ups
+METER PRISA|Rápido|Agobiar|Venga|Reloj
+TIRAR PIEDRAS|Río|Lanzar|Niños|Agua
+DEJAR DE FUMAR|Tabaco|Salud|Parches|Pulmones
+BUSCAR PISO|Alquiler|Mudanza|Agencia|Casa
+BUSCAR PAREJA|Amor|Soltero|Aplicación|Cita
+VER LA TELE|Sofá|Mando|Programa|Pantalla
+VER UNA PELI|Cine|Palomitas|Sofá|Película
+VER EL FUTBOL|Partido|Bar|Gol|Sofá
+VER EL MAR|Playa|Olas|Azul|Horizonte
+OIR LA RADIO|Emisora|Coche|Noticias|Locutor
+OIR MUSICA|Cascos|Canciones|Altavoz|Lista
+LEER UN CUENTO|Niños|Cama|Érase una vez|Libro
+DECIR ADIOS|Despedida|Mano|Irse|Chao
+DECIR HOLA|Saludo|Mano|Llegar|Buenas
+DECIR QUE SI|Aceptar|Asentir|Cabeza|Vale
+DECIR QUE NO|Negar|Rechazar|Cabeza|Nunca
+GUARDAR COLA|Esperar|Fila|Turno|Paciencia
+SABER NADAR|Piscina|Brazadas|Agua|Aprender
+SABER COCINAR|Cocina|Recetas|Chef|Olla
+LA GALLINITA|Ciega|Juego|Ojos tapados|Pillar
+LA RAYUELA|Tiza|Saltar|Casillas|Piedra
+PIEDRA PAPEL|Tijera|Manos|Juego|Decidir
+EL TELEFONO|Juego|Susurrar|Oreja|Mensaje
+MIMICA|Gestos|Sin hablar|Adivinar|Película
+CHISTE MALO|Gracia|Risa floja|Papá|Ja
+BROMA PESADA|Susto|Gamberro|Pasarse|Risa
+INOCENTADA|Diciembre|Broma|Monigote|Inocente
+CAMARA OCULTA|Broma|Televisión|Grabar|Sorpresa
+GUERRA DE AGUA|Verano|Pistolas|Mojarse|Globos
+TIRA Y AFLOJA|Cuerda|Tirar|Equipos|Fuerza
+POMPAS|Jabón|Soplar|Burbujas|Niños
+BARCO DE PAPEL|Doblar|Charco|Flotar|Origami
+AVION DE PAPEL|Doblar|Volar|Clase|Lanzar
+LEGO|Piezas|Construir|Colores|Juguete
+BOCA ABAJO|Tumbado|Barriga|Dormir|Al revés
+BOCA ARRIBA|Tumbado|Espalda|Cielo|Techo
+PATAS ARRIBA|Desorden|Habitación|Revuelto|Caos
+AL REVES|Contrario|Dado la vuelta|Jersey|Espejo
+A CUESTAS|Espalda|Llevar|Mochila|Peso
+A CABALLITO|Espalda|Niño|Papá|Hombros
+EN BRAZOS|Bebé|Llevar|Cariño|Novia
+DE RODILLAS|Suelo|Rezar|Pedir|Anillo
+DE ESPALDAS|Detrás|Sin mirar|Girado|Nuca
+CARA A CARA|Frente|Ojos|Encuentro|Directo
+MANO A MANO|Juntos|Duelo|Equipo|Dos
+CODO CON CODO|Juntos|Ayuda|Trabajo|Equipo
+UNO A UNO|Fila|Turno|Orden|Individual
+DIA A DIA|Rutina|Diario|Poco a poco|Cotidiano
+DE MAL HUMOR|Enfadado|Gruñón|Mañana|Ceño
+DE BUEN HUMOR|Contento|Sonrisa|Alegre|Chistes
+EN SILENCIO|Callado|Biblioteca|Sin ruido|Shh
+EN VOZ ALTA|Leer|Clase|Gritar|Todos oyen
+EN VOZ BAJA|Susurro|Secreto|Bebé|Oreja
+EN SECRETO|Nadie sabe|Escondido|Callar|Confidencia
+EN DIRECTO|Televisión|Ahora|Concierto|Vivo
+A TOPE|Máximo|Volumen|Lleno|Fuerte
+A FONDO|Limpieza|Total|Acelerador|Profundo
+A MEDIAS|Mitad|Sin acabar|Compartir|Incompleto
+A OJO|Calcular|Sin medir|Cocina|Más o menos
+A MANO|Escribir|Lavar|Sin máquina|Artesanal
+CON PRISAS|Rápido|Agobio|Tarde|Corriendo
+SIN PRISA|Tranquilo|Despacio|Calma|Relax
+ECHAR AZUCAR|Café|Cucharilla|Dulce|Sobre
+ECHAR LA CULPA|Señalar|Acusar|Él fue|Excusa
+ECHAR CHISPAS|Enfadado|Furioso|Fuego|Rabia
+ECHAR RAICES|Planta|Quedarse|Hogar|Asentarse
+ECHAR HUMO|Chimenea|Enfadado|Coche|Fuego
+ECHAR UN CABLE|Ayudar|Mano|Favor|Amigo
+ECHAR LA LLAVE|Cerrar|Puerta|Cerradura|Seguridad
+ECHAR CUENTAS|Calcular|Números|Dinero|Sumar
+ECHAR UN PULSO|Brazo|Fuerza|Mesa|Ganar
+ECHAR UN OJO|Vigilar|Mirar|Cuidar|Rato
+LLEVAR GAFAS|Miopía|Ojos|Ver|Cristales
+LLEVAR PRISA|Correr|Tarde|Rápido|Reloj
+LLEVARSE BIEN|Amigos|Llevarse|Simpatía|Paz
+LLEVARSE MAL|Discutir|Enemigos|Pelear|Roces
+COGER EL TREN|Estación|Andén|Billete|Vagón
+COGER OLAS|Surf|Tabla|Mar|Ola
+COGER CARIÑO|Afecto|Querer|Mascota|Apego
+COGER FLORES|Campo|Ramo|Primavera|Margarita
+COGER SETAS|Monte|Otoño|Cesta|Bosque
+COGER LA GRIPE|Fiebre|Virus|Invierno|Cama
+COGER EL MOVIL|Llamada|Contestar|Mano|Sonar
+COGER AIRE|Respirar|Pulmones|Bucear|Hondo
+COGER FUERZAS|Descansar|Energía|Recuperar|Comer
+COGER MANIA|Tirria|Odiar|Rabia|Persona
+PERDER EL TREN|Estación|Tarde|Andén|Correr
+PERDER PESO|Adelgazar|Dieta|Kilos|Báscula
+PERDER LA VOZ|Afonía|Garganta|Gritar|Ronco
+PERDER EL HILO|Olvidar|Conversación|Distraerse|Qué decía
+QUEDAR BIEN|Impresión|Educado|Regalo|Elegante
+QUEDAR MAL|Ridículo|Vergüenza|Plantón|Feo
+QUEDARSE SOLO|Soledad|Todos se van|Vacío|Abandonar
+MONTAR EN BICI|Pedalear|Casco|Ruedas|Parque
+TOMAR NOTA|Apuntar|Camarero|Libreta|Pedido
+TOMAR MEDIDAS|Metro|Sastre|Cinta|Talla
+TOMAR EL PULSO|Muñeca|Corazón|Médico|Latidos
+PASAR FRIO|Tiritar|Invierno|Sin abrigo|Helado
+PASAR CALOR|Sudar|Verano|Agobio|Sol
+PASAR HAMBRE|Tripa|Sin comida|Pobreza|Ruido
+PASAR PAGINA|Olvidar|Seguir|Libro|Nueva etapa
+PASAR LA NOCHE|Dormir|Hotel|Casa|Hasta mañana
+PASAR APUROS|Problemas|Dinero|Agobio|Aprieto
+CAER BIEN|Simpático|Agradable|Amistad|Gustar
+CAER MAL|Antipático|No gustar|Pesado|Manía
+CAER RENDIDO|Agotado|Dormirse|Sofá|Cansado
+MATAR MOSCAS|Matamoscas|Insecto|Aburrido|Periódico
+PEDIR LA MANO|Anillo|Boda|Rodilla|Novia
+PEDIR UN DESEO|Estrella fugaz|Velas|Genio|Pozo
+PEDIR TURNO|Último|Cola|Número|Carnicería
+PEDIR CITA|Médico|Teléfono|Hora|Peluquería
+ABRIR LOS OJOS|Despertar|Mirar|Párpados|Darse cuenta
+ABRIR LA BOCA|Dentista|Bostezo|Comer|Aaa
+APAGAR LA TELE|Mando|Botón|Dormir|Silencio
+CANTAR BAJITO|Nana|Susurrar|Bebé|Tararear
+BAILAR LENTO|Pareja|Abrazados|Balada|Romántico
+GANAR DINERO|Trabajo|Sueldo|Negocio|Euros
+GANAR PESO|Engordar|Kilos|Comer|Báscula
+SUBIR AL COCHE|Puerta|Asiento|Viaje|Cinturón
+BAJAR DEL BUS|Parada|Puerta|Llegar|Timbre
+LAVAR LA ROPA|Lavadora|Detergente|Sucio|Tender
+SECAR EL PELO|Secador|Toalla|Ducha|Aire
+CORTAR EL PELO|Peluquería|Tijeras|Flequillo|Corto
+DEPILARSE|Cera|Piernas|Pelos|Cuchilla
+CALZARSE|Zapatos|Pies|Cordones|Salir
+ASOMARSE|Ventana|Balcón|Mirar|Cabeza
+ESCONDERSE|Escondite|Armario|Ocultarse|Nadie ve
+PERDERSE|Mapa|Calle|Desorientado|Bosque
+DORMIRSE|Sueño|Ojos|Sofá|Llegar tarde
+ABURRIRSE|Bostezo|Nada que hacer|Rollo|Domingo
+DIVERTIRSE|Pasarlo bien|Reír|Fiesta|Jugar
+ENAMORARSE|Corazón|Mariposas|Flechazo|Amor
+DIVORCIARSE|Separarse|Abogado|Matrimonio|Fin
+JUBILARSE|Pensión|Mayor|Dejar de trabajar|Abuelo
+TOMAR EL PELO|Engañar|Broma|Burlarse|Vacilar
+COSER UN BOTON|Aguja|Hilo|Camisa|Ojal
+COLGAR CUADRO|Clavo|Martillo|Pared|Marco
+MONTAR MUEBLE|Instrucciones|Destornillador|Tornillos|Piezas
+PINTAR PARED|Brocha|Rodillo|Color|Pintura
+CORTAR CESPED|Cortacésped|Jardín|Hierba|Verde
+PODAR|Tijeras|Árbol|Ramas|Jardín
+RECOGER HOJAS|Otoño|Rastrillo|Árbol|Suelo
+QUITAR NIEVE|Pala|Invierno|Puerta|Blanco
+HACER MUÑECO|Nieve|Zanahoria|Bufanda|Bolas
+DESLIZARSE|Tobogán|Hielo|Resbalar|Bajar
+CHISPEAR|Llover poco|Gotas|Nubes|Llovizna
+PARAGUAS ROTO|Viento|Varillas|Lluvia|Del revés
+SECARSE|Toalla|Ducha|Agua|Sol
+ABANICARSE|Abanico|Calor|Aire|Verano
+PONER EL AIRE|Aire acondicionado|Calor|Fresco|Mando
+BOLSA DE AGUA|Caliente|Cama|Invierno|Barriga
+GORRO DE DUCHA|Pelo|Plástico|Agua|Hotel
+JABON DE MANOS|Lavabo|Espuma|Higiene|Dispensador
+TOALLITAS|Bebé|Húmedas|Limpiar|Paquete
+ROLLO DE PAPEL|Váter|Higiénico|Baño|Cartón
+FILM|Plástico|Envolver|Cocina|Transparente
+PELADOR|Patatas|Cáscara|Cocina|Utensilio
+CAJA DE CARTON|Mudanza|Paquete|Cinta|Gato
+POST IT|Nota|Amarillo|Pegar|Recordar
+CARTABON|Regla|Triángulo|Dibujo|Escuadra
+FUNCION|Teatro|Colegio|Actuar|Padres
+ORLA|Graduación|Fotos|Clase|Recuerdo
+BIRRETE|Graduación|Lanzar|Cabeza|Universidad
+REPETIR CURSO|Suspender|Colegio|Otra vez|Año
+BEDEL|Conserje|Universidad|Llaves|Pasillo
+CLAUSTRO|Profesores|Reunión|Colegio|Director
+GOLAZO|Gol|Increíble|Escuadra|Grito
+PALO|Portería|Poste|Casi|Balón
+CANTERA|Jóvenes|Club|Futuro|Fútbol
+TRASPASO|Fichaje|Club|Millones|Jugador
+BOTAS DE TACOS|Fútbol|Césped|Pies|Tacos
+TRIBUNA|Estadio|Asientos|Público|Grada
+HACER MALETA|Viaje|Ropa|Doblar|Equipaje
+ASPIRAR|Aspiradora|Polvo|Alfombra|Limpiar
+REMENDAR|Coser|Agujero|Parche|Pantalón
+ZURCIR|Calcetín|Aguja|Agujero|Hilo
+HACER PUNTO|Agujas|Lana|Bufanda|Abuela
+HACER PAN|Harina|Levadura|Horno|Amasar
+HACER PIZZA|Masa|Tomate|Queso|Horno
+HACER CAFE|Cafetera|Mañana|Aroma|Taza
+HACER ZUMO|Naranjas|Exprimidor|Vaso|Mañana
+HACER HIELO|Congelador|Cubitos|Agua|Frío
+HACER FALTA|Necesitar|Faltar|Imprescindible|Hace falta
+HACER BROMAS|Reír|Gracioso|Chistes|Burlar
+HACER EL TONTO|Payaso|Reírse|Bobadas|Tontear
+HACER MAGIA|Mago|Truco|Varita|Chistera
+HACER RAFTING|Río|Balsa|Remos|Rápidos
+HACER ESQUI|Nieve|Montaña|Esquís|Pista
+HACER DEDO|Carretera|Pulgar|Coche|Viajar
+HACER NOCHE|Dormir|Hotel|Parar|Viaje
+HACER CUENTAS|Números|Calculadora|Dinero|Restar
+HACER LA PAZ|Abrazo|Fin pelea|Perdón|Amigos
+HACER UN TRATO|Acuerdo|Mano|Negocio|Pacto
+HACER UN HUECO|Sitio|Espacio|Apartar|Agenda
+HACER SITIO|Moverse|Espacio|Sofá|Apretarse
+HACER MIGAS|Amigos|Llevarse bien|Conectar|Química
+DAR UN GOLPE|Golpear|Puño|Mesa|Fuerte
+DAR PENA|Tristeza|Lástima|Perrito|Pobre
+DAR RISA|Gracia|Chiste|Carcajada|Reír
+DAR MIEDO|Susto|Oscuridad|Película|Monstruo
+DAR ASCO|Asqueroso|Cucaracha|Puaj|Repugnar
+DAR IGUAL|Indiferente|Me da lo mismo|Pasotismo|Encogerse
+DAR LA RAZON|Aceptar|Tener razón|Discusión|Ceder
+DAR CONSEJO|Ayudar|Opinión|Sabio|Recomendar
+DAR EL PESAME|Funeral|Lo siento|Condolencias|Abrazo
+DAR CUERDA|Reloj|Juguete|Girar|Antiguo
+DAR VOCES|Gritar|Llamar|Fuerte|Calle
+DAR CLASE|Profesor|Alumnos|Enseñar|Pizarra
+DAR LA CARA|Valiente|Responsable|No esconderse|Afrontar
+DAR LA NOTA|Llamar la atención|Hacer el ridículo|Exagerar|Escena
+DAR EL SI|Boda|Aceptar|Altar|Quiero
+TENER CUIDADO|Precaución|Ojo|Peligro|Despacio
+TENER GANAS|Desear|Querer|Ilusión|Apetecer
+TENER TOS|Toser|Garganta|Jarabe|Resfriado
+TENER CARIÑO|Querer|Afecto|Amigo|Mascota
+TENER ENCHUFE|Contactos|Trabajo|Favor|Recomendado
+TENER MORRO|Caradura|Jeta|Aprovecharse|Fresco
+TENER GRACIA|Gracioso|Chistes|Simpático|Salero
+TENER ARTE|Talento|Bailar|Duende|Estilo
+TENER CHISPA|Ingenio|Alegría|Gracia|Vivo
+TENER MAÑA|Habilidad|Manos|Arreglar|Destreza
+TENER BUEN OJO|Acertar|Gusto|Elegir|Mirada
+ESTAR LLENO|Comer|Barriga|Satisfecho|No caber más
+ESTAR VACIO|Nada|Hueco|Nevera|Sin gente
+ESTAR ROTO|Averiado|Estropeado|Pedazos|Arreglar
+ESTAR LIBRE|Desocupado|Sin planes|Soltero|Disponible
+ESTAR OCUPADO|Trabajo|Sin tiempo|Agenda|Baño
+ESTAR LISTO|Preparado|Ya|Vestido|Salir
+ESTAR DE PIE|Levantado|Piernas|Sin sentarse|Erguido
+ESTAR SENTADO|Silla|Culo|Descansar|Sofá
+ESTAR TUMBADO|Cama|Horizontal|Sofá|Descansar
+ESTAR DORMIDO|Sueño|Roncar|Cama|Ojos cerrados
+ESTAR HARTO|Cansado|Basta|Aburrido|No poder más
+ESTAR MAREADO|Barco|Vueltas|Náuseas|Coche
+ESTAR A DIETA|Lechuga|Kilos|Régimen|Báscula
+ESTAR DE LUTO|Negro|Funeral|Pena|Familia
+ESTAR DE BROMA|Bromear|No en serio|Risa|Guasa
+ESTAR EN FORMA|Gimnasio|Músculos|Sano|Deporte
+ESTAR A GUSTO|Cómodo|Bien|Relajado|Agusto
+ESTAR AL DIA|Noticias|Actualizado|Informado|Moderno
+ESTAR PEZ|No saber nada|Examen|Perdido|Ignorante
+PONERSE MALO|Enfermar|Fiebre|Gripe|Cama
+PONERSE BUENO|Curarse|Mejorar|Sanar|Salud
+PONERSE DE PIE|Levantarse|Silla|Respeto|Himno
+PONER UN TUIT|Escribir|Red social|Pájaro|Publicar
+PONER EL GRITO|Quejarse|Enfadado|Protestar|Cielo
+PONER CARAS|Gestos|Muecas|Disgusto|Expresión
+PONER PEGAS|Problemas|Excusas|Quejas|Objeciones
+PONER VERDE|Criticar|Hablar mal|Cotilleo|Despellejar
+PONER UN PIE|Pisar|Entrar|Paso|Suelo
+PONER EL MOVIL|Silencio|Mesa|Vibrar|Cargar
+SACAR FOTOS|Cámara|Recuerdo|Flash|Viaje
+SACAR PECHO|Orgullo|Presumir|Pavonearse|Fuerte
+SACAR PUNTA|Lápiz|Sacapuntas|Afilar|Virutas
+SACAR BRILLO|Limpiar|Frotar|Zapatos|Relucir
+DAR SUEÑO|Bostezar|Aburrido|Cansancio|Clase
+VOLVERSE LOCO|Locura|Perder la cabeza|Agobio|Manicomio
+CHASCAR DEDOS|Chasquido|Ritmo|Mano|Clac
+TOCAR EL PIANO|Teclas|Blancas y negras|Música|Pianista
+BAILAR SALSA|Cuba|Pareja|Caderas|Ritmo latino
+BAILAR EL VALS|Boda|Vueltas|Viena|Tres por cuatro
+HACER KARAOKE|Micrófono|Cantar|Pantalla|Letra
+HACER UN PUZLE|Piezas|Encajar|Mesa|Paciencia
+HACER SUDOKU|Números|Casillas|Lápiz|Periódico
+JUGAR AL BINGO|Cartón|Números|Línea|Abuelas
+JUGAR A LA OCA|Tablero|Dados|De oca a oca|Casillas
+ASAR CASTAÑAS|Otoño|Puesto|Calle|Cucurucho
+COMER PIPAS|Banco|Cáscaras|Parque|Sal
+COMER UVAS|Nochevieja|Doce|Campanadas|Suerte
+COMER TURRON|Navidad|Almendra|Dulce|Diciembre
+PELAR GAMBAS|Marisco|Dedos|Navidad|Cabeza
+ABRIR UNA LATA|Abrelatas|Conserva|Anilla|Refresco
+ABRIR EL GRIFO|Agua|Lavabo|Fregadero|Girar
+HACER LA LISTA|Compra|Papel|Apuntar|Supermercado
+SEGUIR RECTO|Dirección|Calle|No girar|Adelante
+DE CABEZA|Tirarse|Piscina|Salto|Rápido
+HACER TE|Tetera|Agua caliente|Bolsita|Infusión

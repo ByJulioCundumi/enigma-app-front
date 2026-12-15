@@ -54,7 +54,6 @@ SCHLAFZIMMER|Bett|Schlafen|Kleiderschrank|Nacht
 GARAGE|Auto|Tor|Werkstatt|Parken
 DACHBODEN|Dachschräge|Oben|Gerümpel|Speicher
 DACHZIEGEL|Dach|Ton|Rot|Regen
-DACHRINNE|Regen|Dach|Wasser|Abfluss
 STUFE|Treppe|Steigen|Niveau|Schritt
 GELÄNDER|Treppe|Festhalten|Hand|Brüstung
 FOYER|Eingang|Empfang|Theater|Halle
@@ -125,12 +124,9 @@ HOLOGRAMM|Dreidimensional|Licht|Futuristisch|Bild
 LASER|Strahl|Licht|Zeiger|Rot
 OBJEKTTRÄGER|Mikroskop|Glas|Probe|Dünn
 REAGENZGLAS|Röhrchen|Labor|Glas|Ständer
-KOLBEN|Glas|Chemie|Hals|Motor
-PIPETTE|Tropfen|Labor|Röhrchen|Saugen
 PRISMA|Regenbogen|Glas|Licht|Dreieck
 BRENNGLAS|Sonne|Feuer|Linse|Bündeln
 THERMOMETER|Grad|Fieber|Messen|Celsius
-SEISMOGRAPH|Erdbeben|Messen|Wellen|Erschütterung
 AMMONIT|Fossil|Spirale|Ausgestorben|Schale
 MINERAL|Gestein|Kristall|Erde|Wasser
 QUARZ|Kristall|Uhr|Gestein|Durchsichtig
@@ -186,10 +182,8 @@ PLATZREGEN|Starkregen|Nass|Schirm|Plötzlich
 SCHNEESTURM|Schnee|Wind|Kalt|Gebirge
 SCHNEEFALL|Schnee|Weiß|Flocken|Winter
 FROST|Eis|Kalt|Raureif|Minusgrade
-DUNST|Dampf|Hitze|Schleier|Smog
 DONNERSCHLAG|Gewitter|Laut|Blitz|Krachen
 LECK|Dach|Tropfen|Eimer|Undicht
-HITZEWELLE|Heiß|Sommer|August|Schwitzen
 VORHERSAGE|Wetter|Morgen|Meteorologe|Prognose
 ZÄRTLICHKEIT|Zuneigung|Sanft|Baby|Streicheln
 NERVOSITÄT|Prüfung|Aufregung|Zittern|Lampenfieber
@@ -248,14 +242,11 @@ KREUZZUG|Jerusalem|Kreuz|Ritter|Mittelalter
 KATAPULT|Steine schleudern|Belagerung|Mittelalter|Mauer
 RAMMBOCK|Tor|Rammen|Baumstamm|Belagerung
 LANGBOGEN|Pfeile|England|Bogenschütze|Eibe
-HELLEBARDE|Lanze|Axt|Schweizergarde|Waffe
 STANDARTE|Fahne|Heer|Wappen|Tragen
-HEROLD|Bote|Trompete|Verkünden|König
 TROUBADOUR|Dichter|Lieder|Mittelalter|Laute
 SPIELMANN|Musikant|Fahrend|Mittelalter|Gaukler
 MÖNCH|Kloster|Kutte|Beten|Tonsur
 ABTEI|Abt|Mönche|Kirche|Kloster
-KODEX|Handschrift|Alt|Seiten|Regeln
 IMPERIUM|Kaiser|Gebiete|Römisch|Macht
 KÖNIGREICH|König|Krone|Land|Untertanen
 DYNASTIE|Familie|Herrscher|Erben|Ming
@@ -274,7 +265,6 @@ INKA|Peru|Machu Picchu|Reich|Cusco
 MAYA|Kalender|Yucatán|Pyramiden|Hochkultur
 ANEMONE|Tentakel|Meer|Clownfisch|Felsen
 TRITONSHORN|Muschel|Meer|Blasen|Spirale
-NAUTILUS|Spiralschale|Meer|Lebendes Fossil|Nemo
 BARRAKUDA|Zähne|Fisch|Schnell|Räuber
 MURÄNE|Aal|Felsen|Biss|Riff
 SEEZUNGE|Plattfisch|Grund|Müllerin|Filet
@@ -286,9 +276,6 @@ PLANKTON|Winzig|Treiben|Meer|Wale
 SEEPOCKE|Felsen|Schiffsrumpf|Festsitzend|Krebstier
 FLUSSKREBS|Fluss|Scheren|Rot|Süßwasser
 SEESPINNE|Lange Beine|Krabbe|Groß|Meeresfrucht
-KORMORAN|Seevogel|Schwarz|Fischen|Taucht
-FREGATTVOGEL|Kehlsack|Rot|Segelt|Tropen
-DUGONG|Seekuh|Seegras|Langsam|Meer
 BELUGA|Weißwal|Arktis|Kanarienvogel|Stör
 MARIENKÄFER|Rot|Schwarze Punkte|Glück|Insekt
 BETTWANZE|Bett|Stich|Insekt|Plage
@@ -301,14 +288,12 @@ KORNKÄFER|Getreide|Reis|Schädling|Rüssel
 SCHNAKE|Mücke|Stich|Abend|Summen
 BRUMMER|Dicke Fliege|Laut|Blau|Lästig
 HABICHT|Greifvogel|Beute|Vogel|Jäger
-TURMFALKE|Rüttelflug|Greifvogel|Kirchturm|Klein
 STIEGLITZ|Distelfink|Singt|Bunt|Vogel
 AMSEL|Schwarz|Gelber Schnabel|Singt|Garten
 STAR|Schwärme|Schwarm|Vogel|Berühmtheit
 LERCHE|Singt|Morgen|Vogel|Feld
 GANTER|Gänserich|Vogel|Schnattern|Männchen
 KAKADU|Haube|Weiß|Papagei|Australien
-LÖFFLER|Löffelschnabel|Weiß|Watvogel|Sumpf
 LAMA|Anden|Spucken|Wolle|Lasttier
 ALPAKA|Weiche Wolle|Anden|Peru|Flauschig
 VIKUNJA|Anden|Feine Wolle|Wild|Kamel
@@ -322,14 +307,9 @@ WIESEL|Flink|Schlank|Raubtier|Hühner
 HERMELIN|Weiß|Winter|Pelz|Adel
 NERZ|Mantel|Pelz|Luxus|Wasser
 HASELMAUS|Schläft|Winterschlaf|Nager|Hecke
-MUNGO|Schlangen|Indien|Rikki Tikki|Flink
-OKAPI|Streifen|Giraffe|Kongo|Wald
 GNU|Wanderung|Savanne|Herde|Hörner
 IMPALA|Springt|Savanne|Antilope|Hörner
-OZELOT|Katze|Flecken|Dschungel|Klein
-KARAKAL|Schwarze Ohren|Katze|Wüste|Springt
 AMEISENBÄR|Lange Zunge|Ameisen|Schnauze|Krallen
-WOMBAT|Australien|Beuteltier|Bau|Pummelig
 DINGO|Wildhund|Australien|Heulen|Sandfarben
 PUPUSA|El Salvador|Maisteig|Käse|Curtido
 MOLE|Mexiko|Schokolade|Soße|Huhn
@@ -343,8 +323,6 @@ RATATOUILLE|Gemüse|Provence|Eintopf|Pixar
 LABSKAUS|Hamburg|Rote Bete|Seemann|Spiegelei
 EISBEIN|Schweinshaxe|Berlin|Sauerkraut|Gepökelt
 TOSTONES|Kochbanane|Frittiert|Platt|Knusprig
-MOFONGO|Puerto Rico|Kochbanane|Mörser|Knoblauch
-LOCRO|Argentinien|Eintopf|Kürbis|Mais
 ALFAJOR|Dulce de leche|Kekse|Argentinien|Kokos
 DULCEDELECHE|Karamell|Milch|Aufstrich|Argentinien
 BROWNIE|Schokolade|Quadrat|Nüsse|Saftig
@@ -375,7 +353,6 @@ ZIMTSCHNECKE|Zimt|Hefeteig|Schweden|Spirale
 BAUMKUCHEN|Schichten|Ringe|Schokolade|Salzwedel
 DREIDEL|Kreisel|Chanukka|Buchstaben|Drehen
 KENDAMA|Kugel|Becher|Schnur|Japan
-FANGBECHER|Kugel|Stab|Schnur|Auffangen
 KLICKER|Murmel|Glas|Rollen|Spiel
 KUSCHELTIER|Plüsch|Weich|Knuddeln|Spielzeug
 KNOBELEI|Rätsel|Tüfteln|Schwierig|Denken
@@ -387,7 +364,6 @@ WIPPE|Spielplatz|Zwei Kinder|Auf und ab|Balance
 AUTOSCOOTER|Kirmes|Rammen|Wagen|Strom
 RIESENRAD|Riesig|Kirmes|Gondeln|Prater
 SEIFENBLASE|Seife|Pusten|Rund|Platzen
-DIABOLO|Schnur|Stäbe|Drehen|Jonglieren
 HALMA|Brettspiel|Stern|Hüpfen|Figuren
 BINGO|Karte|Zahlen|Reihe|Gewinn
 HANDPUPPE|Kasperle|Hand|Theater|Puppe

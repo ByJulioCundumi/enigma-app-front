@@ -1,0 +1,500 @@
+FLOTADOR|Piscina|Niño|Hinchable|No hundirse
+BRONCEADO|Sol|Piel morena|Verano|Playa
+CHANCLETA|Playa|Pie|Goma|Verano
+FOGATA|Fuego|Campamento|Leña|Noche
+MALVAVISCO|Golosina|Blanco|Esponjoso|Hoguera
+REPELENTE|Mosquitos|Spray|Picaduras|Verano
+PICADURA|Mosquito|Roncha|Picor|Abeja
+CESTA|Picnic|Mimbre|Asa|Llevar
+CUBITO|Hielo|Refresco|Frío|Congelador
+SACO DE DORMIR|Acampar|Cremallera|Noche|Tienda
+COCOTERO|Palmera|Fruta|Tropical|Isla
+CHIRINGUITO|Playa|Bar|Bebidas|Verano
+BANDERA ROJA|Playa|Peligro|No bañarse|Socorrista
+SURFISTA|Olas|Tabla|Mar|Deporte
+TABLA DE SURF|Olas|Mar|Deporte|Equilibrio
+MOTO DE AGUA|Mar|Velocidad|Motor|Verano
+EMBARCADERO|Barcos|Muelle|Río|Subir
+PUESTA DE SOL|Tarde|Naranja|Horizonte|Atardecer
+LUNA LLENA|Noche|Redonda|Lobo|Cielo
+LUNA NUEVA|Noche|Oscura|Fase|No se ve
+MAREA ALTA|Mar|Playa|Luna|Subir
+GOTA DE LLUVIA|Nube|Agua|Caer|Cristal
+COPO DE NIEVE|Invierno|Blanco|Frío|Cristal
+BOLA DE NIEVE|Invierno|Lanzar|Blanca|Juego
+OLA DE FRÍO|Invierno|Temperatura|Abrigarse|Hielo
+TEMPORAL|Tormenta|Viento|Mar|Lluvia
+DESPEGUE|Avión|Pista|Subir|Aeropuerto
+ATERRIZAJE|Avión|Bajar|Pista|Ruedas
+TURBULENCIA|Avión|Sacudida|Cinturón|Vuelo
+VENTANILLA|Avión|Asiento|Mirar|Nubes
+COPILOTO|Avión|Cabina|Ayudante|Volar
+CABINA|Piloto|Avión|Mandos|Cerrada
+EQUIPAJE|Maletas|Viaje|Aeropuerto|Facturar
+TRIPULACIÓN|Avión|Azafatas|Barco|Equipo
+ESCALA|Vuelo|Parada|Conexión|Aeropuerto
+RETRASO|Vuelo|Tarde|Esperar|Hora
+CANCELACIÓN|Vuelo|Suspender|Anular|Plan
+DETECTOR|Metales|Aeropuerto|Pitido|Seguridad
+AUTOESCUELA|Carné|Conducir|Profesor|Examen
+PINCHAZO|Rueda|Clavo|Aire|Coche
+CRUCE|Calles|Semáforo|Esquina|Atravesar
+CEDA EL PASO|Señal|Triángulo|Tráfico|Preferencia
+STOP|Señal|Rojo|Octógono|Parar
+SENTIDO ÚNICO|Calle|Flecha|Tráfico|Dirección
+ATAJO|Camino|Corto|Rápido|Atravesar
+DESVÍO|Carretera|Obras|Otra ruta|Señal
+HORA PUNTA|Tráfico|Atasco|Mañana|Gente
+ACCIDENTE|Choque|Coche|Ambulancia|Herido
+ABOLLADURA|Coche|Golpe|Chapa|Hundido
+AUTOSTOPISTA|Pulgar|Carretera|Viajar|Gratis
+ABDOMINALES|Barriga|Ejercicio|Suelo|Tableta
+FLEXIONES|Brazos|Suelo|Ejercicio|Pecho
+SENTADILLAS|Piernas|Agacharse|Ejercicio|Glúteos
+ESTIRAMIENTO|Músculos|Antes|Flexibilidad|Yoga
+CHÁNDAL|Ropa|Deporte|Pantalón|Cómodo
+MASAJISTA|Espalda|Manos|Relajar|Aceite
+DIETA|Comer|Peso|Adelgazar|Verdura
+AGUJETAS|Dolor|Músculos|Día siguiente|Ejercicio
+RESACA|Alcohol|Dolor de cabeza|Mañana|Fiesta
+PARACETAMOL|Pastilla|Fiebre|Dolor|Farmacia
+IBUPROFENO|Pastilla|Inflamación|Dolor|Farmacia
+GOTAS|Ojos|Frasco|Medicina|Pocas
+MOLESTIA|Dolor|Leve|Incómodo|Fastidio
+ENJUAGUE|Boca|Dientes|Líquido|Escupir
+TAPABOCAS|Cara|Virus|Cubrir|Médico
+HILO DENTAL|Dientes|Entre|Limpiar|Dentista
+OJERAS|Ojos|Sueño|Oscuras|Cansancio
+HOYUELOS|Mejillas|Sonrisa|Agujero|Cara
+CALVA|Cabeza|Sin pelo|Brillo|Abuelo
+COLETERO|Pelo|Goma|Coleta|Atar
+PINTAÚÑAS|Esmalte|Color|Dedos|Manicura
+CORTAÚÑAS|Dedos|Cortar|Pequeño|Higiene
+TOALLERO|Baño|Colgar|Pared|Secarse
+ALFOMBRILLA|Ratón|Baño|Suelo|Pequeña
+PLANTA DEL PIE|Cosquillas|Suelo|Caminar|Abajo
+CAJA FUERTE|Dinero|Combinación|Banco|Seguridad
+CALABOZO|Cárcel|Celda|Prisionero|Castillo
+BARROTES|Cárcel|Hierro|Ventana|Jaula
+PISTA FALSA|Detective|Engaño|Misterio|Despistar
+TORNIQUETE|Metro|Girar|Entrada|Pasar
+EFECTIVO|Billetes|Monedas|Pagar|Tarjeta
+VUELTO|Pagar|Sobra|Tienda|Monedas
+CARRO|Supermercado|Ruedas|Empujar|Compra
+TALLA|Ropa|Grande|Mediana|Pequeña
+DEPENDIENTE|Tienda|Atender|Vender|Mostrador
+CAJERA|Supermercado|Cobrar|Caja|Ticket
+ENCARGADO|Jefe|Tienda|Responsable|Turno
+DUEÑO|Propietario|Casa|Perro|Empresa
+SOCIO|Club|Empresa|Compañero|Carné
+EMPRESARIO|Negocio|Empresa|Dinero|Corbata
+PRESENTACIÓN|Diapositivas|Reunión|Hablar|Pantalla
+DIAPOSITIVA|Presentación|Pantalla|Proyector|Pasar
+RELOJ DE ARENA|Tiempo|Vidrio|Girar|Caer
+RELOJ DE PARED|Hora|Colgado|Agujas|Cocina
+GIRA|Concierto|Ciudades|Banda|Viajar
+ALFOMBRA ROJA|Famosos|Estreno|Fotos|Gala
+AUTÓGRAFO|Firma|Famoso|Fan|Papel
+FAN|Admirador|Cantante|Póster|Seguidor
+PAPARAZZI|Fotos|Famosos|Escondido|Revista
+REVISTA|Kiosco|Portada|Páginas|Mensual
+TITULAR|Periódico|Noticia|Grande|Portada
+NOTICIA|Periódico|Telediario|Información|Hoy
+EPISODIO|Serie|Capítulo|Ver|Temporada
+TEMPORADA|Serie|Episodios|Verano|Año
+SERIE|Televisión|Episodios|Ver|Personajes
+SPOILER|Final|Contar|Película|Arruinar
+REGLETA|Enchufes|Cable|Varios|Corriente
+APAGÓN|Luz|Oscuras|Corte|Velas
+GENERADOR|Electricidad|Motor|Gasolina|Emergencia
+PLACA SOLAR|Tejado|Sol|Energía|Panel
+PRESA|Río|Agua|Pantano|Muro
+POSTE|Calle|Cables|Madera|Alto
+CLOACA|Alcantarilla|Ratas|Subterráneo|Agua sucia
+PATA DE PALO|Pirata|Pierna|Madera|Cojo
+CALAVERA|Cráneo|Pirata|Hueso|Halloween
+ESTACA|Vampiro|Madera|Clavar|Punta
+POCIÓN|Bruja|Mágica|Caldero|Beber
+HECHIZO|Magia|Bruja|Varita|Conjuro
+CARETA|Cara|Disfraz|Esconder|Carnaval
+ANTIFAZ|Ojos|Máscara|Zorro|Carnaval
+PARCHE|Ojo|Pirata|Tapar|Coser
+FAMILIA|Padres|Hijos|Hermanos|Casa
+PARIENTE|Familia|Tío|Primo|Sangre
+GEMELAS|Iguales|Hermanas|Nacer|Mismo día
+CUMPLEAÑERO|Tarta|Velas|Regalos|Fiesta
+TARTA DE BODA|Pisos|Novios|Nata|Celebración
+DAMA DE HONOR|Boda|Novia|Amiga|Vestido
+RAMO|Flores|Novia|Lanzar|Boda
+ANILLO DE BODA|Dedo|Oro|Casarse|Alianza
+LUNA DE MIEL|Viaje|Recién casados|Boda|Romántico
+CONFITE|Dulce|Boda|Azúcar|Bautizo
+DISCURSO|Hablar|Público|Micrófono|Boda
+INVITACIÓN|Fiesta|Tarjeta|Invitados|Boda
+FELICITACIÓN|Cumpleaños|Tarjeta|Enhorabuena|Navidad
+ENVOLTORIO|Regalo|Papel|Romper|Lazo
+GORRITO|Fiesta|Cumpleaños|Cono|Cabeza
+MATASUEGRAS|Fiesta|Soplar|Papel|Pito
+SUELA|Zapato|Abajo|Goma|Pisar
+PLANTILLA|Zapato|Dentro|Pie|Cómoda
+BETÚN|Zapatos|Brillo|Negro|Cepillo
+LIMPIABOTAS|Zapatos|Brillo|Calle|Oficio
+CHAPOTEAR|Charco|Agua|Salpicar|Niño
+BRASA|Carbón|Rojo|Barbacoa|Fuego
+ALARMA DE HUMO|Techo|Pitido|Incendio|Cocina
+HIDRANTE|Bomberos|Calle|Agua|Rojo
+PARAMÉDICO|Ambulancia|Emergencia|Rescate|Sanitario
+RAMPA|Silla de ruedas|Subir|Inclinada|Skate
+POMO|Puerta|Girar|Redondo|Abrir
+MANIVELA|Girar|Mano|Palanca|Antigua
+SILICONA|Pistola|Pegar|Caliente|Manualidades
+OBRA|Albañiles|Construcción|Grúa|Teatro
+GRAVA|Piedras|Pequeñas|Camino|Cemento
+GUIJARRO|Piedra|Río|Redonda|Lisa
+CARTÓN|Caja|Marrón|Papel|Reciclar
+MUDANZA|Cajas|Casa nueva|Camión|Cambiar
+EMBALAJE|Proteger|Paquete|Cinta|Envío
+DIRECCIÓN|Calle|Número|Sobre|Casa
+CÓDIGO POSTAL|Número|Carta|Ciudad|Sobre
+PEDIDO|Tienda online|Comprar|Paquete|Esperar
+ENTREGA|Repartidor|Paquete|Recibir|Domicilio
+COMPOTA|Manzana|Cocida|Puré|Postre
+ZUMO|Naranja|Exprimir|Vaso|Desayuno
+SIROPE|Arce|Dulce|Tortitas|Líquido
+CHUCHERÍA|Golosina|Kiosco|Niños|Azúcar
+FRUTOS SECOS|Nueces|Almendras|Picar|Bolsa
+PEPINILLO|Vinagre|Verde|Hamburguesa|Pequeño
+SALCHICHÓN|Embutido|Rodajas|Bocadillo|Cerdo
+LONCHA|Jamón|Fina|Queso|Cortar
+QUESO RALLADO|Pasta|Pizza|Polvo|Gratinar
+HUEVO FRITO|Sartén|Yema|Aceite|Desayuno
+FIDEOS|Sopa|Finos|Pasta|Caldo
+CALDO DE POLLO|Sopa|Caliente|Enfermo|Abuela
+POLLO ASADO|Horno|Domingo|Muslo|Dorado
+ALITAS|Pollo|Picantes|Barbacoa|Dedos
+NUGGETS|Pollo|Empanado|Niños|Rápida
+CARNE PICADA|Albóndigas|Hamburguesa|Molida|Boloñesa
+BISTEC|Carne|Filete|Plancha|Vaca
+PAN DE MOLDE|Sándwich|Rebanadas|Blando|Tostadora
+MIGA|Pan|Blanda|Dentro|Pájaros
+RACIÓN|Plato|Bar|Compartir|Cantidad
+APERITIVO|Antes de comer|Picar|Bar|Aceitunas
+PRIMER PLATO|Comida|Sopa|Menú|Empezar
+MENÚ|Restaurante|Platos|Elegir|Precio
+CUENTA|Restaurante|Pagar|Camarero|Pedir
+RESERVA|Restaurante|Mesa|Hotel|Llamar
+COMENSAL|Mesa|Comer|Invitado|Restaurante
+BUFÉ|Libre|Servirse|Hotel|Comida
+SOBREMESA|Después de comer|Charla|Mesa|Café
+CAFÉ CON LECHE|Desayuno|Taza|Marrón|Mezcla
+DESCAFEINADO|Café|Sin|Noche|Dormir
+AZUCARILLO|Café|Terrón|Dulce|Cuadrado
+SACARINA|Endulzar|Sin azúcar|Pastilla|Dieta
+NATA MONTADA|Postre|Blanca|Batir|Fresas
+ESPECIAS|Cocina|Sabor|Canela|Pimienta
+COLORANTE|Color|Comida|Gotas|Artificial
+MAICENA|Harina|Maíz|Espesar|Salsa
+BOL|Cuenco|Cereales|Redondo|Sopa
+TAPADERA|Olla|Cubrir|Cocina|Vapor
+TUPPER|Plástico|Comida|Guardar|Tapa
+PAPEL DE PLATA|Aluminio|Envolver|Bocadillo|Brillante
+PAPEL FILM|Plástico|Transparente|Envolver|Cocina
+MONDADIENTES|Palillo|Dientes|Restaurante|Madera
+EXTRACTOR|Humo|Cocina|Campana|Aire
+CUBO DE BASURA|Cocina|Tapa|Bolsa|Tirar
+RECICLAJE|Contenedor|Verde|Plástico|Reutilizar
+LATA|Refresco|Metal|Conserva|Abrir
+ENVASE|Recipiente|Producto|Plástico|Vacío
+PLATO HONDO|Sopa|Cuchara|Profundo|Vajilla
+ENSALADERA|Lechuga|Bol|Grande|Mesa
+MOLDE|Pastel|Horno|Forma|Gelatina
+PIZCA|Sal|Poco|Dedos|Receta
+CHORRO|Aceite|Agua|Grifo|Salir
+PUÑADO|Mano|Cantidad|Arroz|Coger
+RODAJA|Limón|Corte|Redonda|Fina
+TROZO|Pedazo|Pastel|Parte|Cortar
+RALLADURA|Limón|Rallar|Piel|Naranja
+CÁSCARA|Huevo|Plátano|Pelar|Fuera
+PEPITA|Semilla|Sandía|Pequeña|Escupir
+ENCURTIDOS|Vinagre|Frasco|Pepinillos|Cebolletas
+COBERTURA|Móvil|Rayitas|Señal|Llamar
+DATOS|Internet|Móvil|Gigas|Tarifa
+PERFIL|Red social|Foto|Usuario|Lado
+FOTO DE PERFIL|Red social|Cara|Cuenta|Imagen
+ME GUSTA|Corazón|Pulgar|Redes|Publicación
+COMENTARIO|Opinión|Escribir|Publicación|Debajo
+COMPARTIR|Repartir|Amigos|Redes|Dar
+PUBLICACIÓN|Redes|Subir|Foto|Seguidores
+DIRECTO|En vivo|Transmisión|Ahora|Televisión
+VIDEOLLAMADA|Cámara|Ver|Hablar|Pantalla
+BUZÓN DE VOZ|Mensaje|Llamada|Contestador|Grabar
+TONO|Llamada|Sonido|Móvil|Melodía
+VIBRACIÓN|Móvil|Temblor|Silencio|Zumbido
+MODO AVIÓN|Móvil|Desconectar|Vuelo|Ajustes
+CAPTURA|Pantalla|Imagen|Guardar|Atrapar
+ÁLBUM|Fotos|Recuerdos|Disco|Páginas
+FILTRO|Foto|Efecto|Redes|Café
+ZOOM|Acercar|Cámara|Ampliar|Lente
+TEMPORIZADOR|Cuenta atrás|Cocina|Minutos|Alarma
+PALO SELFIE|Foto|Móvil|Brazo largo|Turista
+INSTALAR|Aplicación|Programa|Descargar|Poner
+REINICIAR|Apagar|Encender|Ordenador|Volver
+DESBLOQUEAR|Móvil|Contraseña|Huella|Pantalla
+CÓDIGO QR|Cuadrado|Escanear|Cámara|Menú
+ESCANEAR|Documento|Copia|Máquina|Digital
+FOLIO|Papel|Blanco|Impresora|Hoja
+ANTIVIRUS|Ordenador|Proteger|Programa|Amenaza
+ASUNTO|Correo|Título|Tema|Mensaje
+DESTINATARIO|Correo|Carta|Recibe|Persona
+ADJUNTAR|Correo|Archivo|Clip|Enviar
+ENVIAR|Mandar|Correo|Botón|Mensaje
+REENVIAR|Correo|Otra vez|Mensaje|Pasar
+BORRAR|Eliminar|Goma|Papelera|Tecla
+BLOQUEAR|Contacto|Impedir|Pantalla|Cerrar
+CHAT|Mensajes|Conversación|Grupo|Escribir
+STICKER|Pegatina|Chat|Dibujo|Divertido
+AUDIO|Sonido|Mensaje|Grabar|Escuchar
+NOTA DE VOZ|Grabar|Chat|Hablar|Mensaje
+VISTO|Leído|Mensaje|Doble check|Azul
+EN LÍNEA|Conectado|Internet|Chat|Ahora
+DESCONECTADO|Sin internet|Apagado|Offline|Fuera
+TELETRABAJO|Casa|Ordenador|Oficina|Remoto
+TUTORIAL|Aprender|Vídeo|Pasos|Cómo
+CURSO ONLINE|Aprender|Internet|Clases|Certificado
+PARTIDA|Juego|Jugar|Ganar|Empezar
+JEFE FINAL|Videojuego|Último|Difícil|Nivel
+VIDA EXTRA|Videojuego|Corazón|Otra oportunidad|Bonus
+PUNTUACIÓN|Puntos|Juego|Récord|Marcador
+RANKING|Clasificación|Primero|Puestos|Lista
+MISIÓN|Objetivo|Agente|Videojuego|Cumplir
+GEMAS|Piedras preciosas|Juego|Brillantes|Tesoro
+ACTUALIZAR|Nueva versión|Aplicación|Descargar|Mejorar
+STREAMER|Directo|Videojuegos|Chat|Twitch
+YOUTUBER|Vídeos|Canal|Suscriptores|Internet
+SUSCRIPTOR|Canal|Seguir|Revista|Campana
+TENDENCIA|Moda|Redes|Popular|Ahora
+BAILE|Música|Pareja|Moverse|Fiesta
+COREOGRAFÍA|Baile|Pasos|Ensayo|Grupo
+BOLERA|Bolos|Pista|Bola|Strike
+MONTAÑA RUSA|Feria|Vagones|Gritos|Velocidad
+TÓMBOLA|Feria|Premios|Papeletas|Sorteo
+CASETA|Feria|Pequeña|Perro|Madera
+TERRARIO|Cristal|Reptiles|Tortuga|Arena
+EXPOSICIÓN|Museo|Cuadros|Visitar|Galería
+PANORÁMICA|Vista|Foto|Amplia|Mirador
+SOUVENIR|Viaje|Recuerdo|Tienda|Turista
+IMÁN DE NEVERA|Recuerdo|Pegar|Cocina|Viaje
+GOMA DE BORRAR|Lápiz|Error|Estuche|Rosa
+LÁPIZ DE COLOR|Dibujar|Pintar|Estuche|Madera
+DEBERES|Casa|Profesor|Cuaderno|Tarea
+EJERCICIO|Gimnasio|Libro|Correr|Practicar
+PROBLEMA|Matemáticas|Resolver|Dificultad|Solución
+RESUMEN|Corto|Texto|Estudiar|Ideas principales
+ESQUEMA|Flechas|Estudiar|Ideas|Dibujo
+REDACCIÓN|Escribir|Texto|Tema|Clase de lengua
+LECTURA|Leer|Libro|Comprensión|Voz alta
+SUSPENSO|Nota|Examen|Mal|Recuperar
+APROBADO|Nota|Examen|Bien|Pasar
+RECUPERACIÓN|Examen|Segunda vez|Septiembre|Suspenso
+EXAMEN FINAL|Último|Estudiar|Curso|Nota
+LIBRO DE TEXTO|Asignatura|Colegio|Páginas|Mochila
+FIN DE CURSO|Junio|Vacaciones|Fiesta|Notas
+FESTIVO|Día|No trabajar|Calendario|Rojo
+DÍA LIBRE|Descanso|No trabajar|Vacaciones|Permiso
+HORAS EXTRA|Trabajo|Más|Pagar|Quedarse
+NÓMINA|Sueldo|Mes|Empresa|Recibo
+SUELDO|Salario|Trabajo|Mes|Cobrar
+PAGA EXTRA|Navidad|Verano|Dinero|Más
+PARO|Sin trabajo|Desempleo|Buscar|Oficina
+JORNADA|Trabajo|Horas|Día|Completa
+TURNO DE NOCHE|Trabajar|Oscuro|Hospital|Vigilante
+OFICINISTA|Oficina|Ordenador|Papeles|Mesa
+BECARIO|Prácticas|Estudiante|Aprender|Café
+PROVEEDOR|Empresa|Suministra|Vender|Mercancía
+BENEFICIO|Ganancia|Empresa|Dinero|Ventaja
+PÉRDIDAS|Dinero|Negocio|Menos|Ruina
+COMPETENCIA|Rival|Empresa|Mercado|Concurso
+LOGOTIPO|Marca|Símbolo|Empresa|Diseño
+ANUNCIO|Publicidad|Televisión|Producto|Cartel
+CARTEL|Pared|Anuncio|Póster|Pegar
+FOLLETO|Papel|Publicidad|Información|Repartir
+CUPÓN|Descuento|Recortar|Código|Ahorrar
+DOS POR UNO|Oferta|Gratis|Comprar|Llevar
+LIQUIDACIÓN|Rebajas|Cierre|Todo|Barato
+BLACK FRIDAY|Noviembre|Ofertas|Viernes|Compras
+CHARCUTERÍA|Jamón|Embutidos|Tienda|Queso
+PREMIO GORDO|Lotería|Navidad|Millones|Suerte
+MILLONARIO|Rico|Dinero|Lotería|Mansión
+FORTUNA|Dinero|Suerte|Rico|Herencia
+CASERO|Alquiler|Piso|Dueño|Hecho en casa
+INQUILINO|Alquiler|Piso|Vivir|Pagar
+COMUNIDAD|Vecinos|Edificio|Reunión|Grupo
+LLAVE MAESTRA|Abre todas|Hotel|Puertas|Conserje
+SETO|Jardín|Arbustos|Valla verde|Podar
+CÉSPED|Jardín|Verde|Cortar|Hierba
+JARDINERA|Balcón|Flores|Ventana|Alargada
+ARENERO|Parque|Niños|Pala|Arena
+ABRIGARSE|Frío|Bufanda|Chaqueta|Invierno
+ADELGAZAR|Peso|Dieta|Kilos|Perder
+ENGORDAR|Peso|Kilos|Comer mucho|Ganar
+AHORRAR|Dinero|Hucha|Guardar|Gastar menos
+AMASAR|Pan|Masa|Manos|Harina
+APLASTAR|Pisar|Chafar|Fuerza|Plano
+APRETAR|Botón|Fuerte|Mano|Presionar
+ARRANCAR|Coche|Motor|Hierba|Quitar
+ASUSTAR|Miedo|Bu|Fantasma|Sorpresa
+AVISAR|Advertir|Llamar|Peligro|Decir
+BAÑARSE|Agua|Bañera|Mar|Piscina
+CALENTAR|Microondas|Fuego|Calor|Comida
+CARGAR|Móvil|Batería|Peso|Llevar
+CASARSE|Boda|Anillo|Pareja|Iglesia
+CHARLAR|Hablar|Amigos|Café|Conversar
+CHILLAR|Gritar|Fuerte|Agudo|Susto
+COLGAR|Teléfono|Percha|Cuadro|Pared
+COLOREAR|Lápices|Dibujo|Niños|Rellenar
+CONGELAR|Hielo|Frío|Congelador|Guardar
+COPIAR|Examen|Igual|Pegar|Duplicar
+CORREGIR|Errores|Profesor|Rojo|Arreglar
+CRUZAR|Calle|Paso de cebra|Otro lado|Puente
+DESAYUNAR|Mañana|Café|Tostada|Comer
+DESCONGELAR|Nevera|Hielo|Calentar|Microondas
+DESMAYARSE|Caer|Mareo|Suelo|Perder el sentido
+DESPEDIRSE|Adiós|Mano|Irse|Abrazo
+DISCULPARSE|Perdón|Error|Lo siento|Pedir
+DISPARAR|Pistola|Bala|Gatillo|Foto
+DUCHARSE|Agua|Jabón|Baño|Mañana
+ENFADARSE|Rabia|Mal humor|Discutir|Gritar
+ENSUCIAR|Manchar|Barro|Sucio|Limpiar
+EQUIVOCARSE|Error|Fallar|Mal|Perdón
+ESCUPIR|Saliva|Boca|Suelo|Asco
+ESTIRAR|Músculos|Alargar|Brazos|Goma
+EXPLOTAR|Bomba|Globo|Estallar|Ruido
+FRENAR|Coche|Pedal|Parar|Velocidad
+GOTEAR|Grifo|Agua|Gotas|Techo
+GRABAR|Vídeo|Cámara|Voz|Guardar
+GUIÑAR|Ojo|Cerrar|Complicidad|Coquetear
+HABLAR|Boca|Palabras|Conversar|Idioma
+IMAGINAR|Mente|Soñar|Fantasía|Pensar
+INFLAR|Globo|Aire|Soplar|Rueda
+JURAR|Promesa|Palabra|Juramento|Mano
+LADRAR|Perro|Guau|Ruido|Ladrón
+LLENAR|Vaso|Hasta arriba|Vaciar|Completar
+MAULLAR|Gato|Miau|Sonido|Noche
+MERENDAR|Tarde|Bocadillo|Comer|Niños
+MOJARSE|Lluvia|Agua|Empapado|Paraguas
+NEGAR|Decir no|Cabeza|Mentir|Rechazar
+OBEDECER|Hacer caso|Órdenes|Perro|Padres
+PAGAR|Dinero|Caja|Cuenta|Tarjeta
+PELAR|Patata|Plátano|Piel|Cuchillo
+PESAR|Báscula|Kilos|Balanza|Peso
+PINCHAR|Aguja|Rueda|Tenedor|Globo
+PLANTAR|Semilla|Árbol|Tierra|Jardín
+PREOCUPARSE|Nervios|Problema|Pensar|Miedo
+QUEJARSE|Protestar|Reclamar|Lamentar|Molestia
+QUEMAR|Fuego|Calor|Ceniza|Arder
+RASCAR|Picor|Uñas|Espalda|Gato
+RECOGER|Ordenar|Habitación|Juguetes|Coger
+REGALAR|Dar|Cumpleaños|Envolver|Sorpresa
+REGAÑAR|Reñir|Padres|Mal|Castigo
+RELLENAR|Formulario|Pavo|Huecos|Completar
+RESBALAR|Hielo|Caer|Suelo mojado|Plátano
+RODAR|Rueda|Girar|Película|Pelota
+ROER|Ratón|Dientes|Hueso|Morder
+RUGIR|León|Fuerte|Sonido|Tigre
+SACUDIR|Alfombra|Agitar|Polvo|Mover
+SANGRAR|Herida|Rojo|Corte|Nariz
+SENTARSE|Silla|Sofá|Descansar|Sitio
+SERVIR|Plato|Camarero|Bebida|Útil
+SOLTAR|Liberar|Dejar caer|Mano|Cuerda
+SUBRAYAR|Línea|Texto|Importante|Rotulador
+SUDAR|Calor|Ejercicio|Gotas|Desodorante
+TACHAR|Error|Raya|Lista|Borrar
+TARAREAR|Canción|Sin letra|Boca cerrada|Música
+TEÑIR|Pelo|Color|Tinte|Ropa
+TIRAR|Basura|Lanzar|Cuerda|Puerta
+TRADUCIR|Idioma|Diccionario|Traductor|Inglés
+TROPEZAR|Caer|Piedra|Pie|Escalón
+UNTAR|Mantequilla|Tostada|Cuchillo|Mermelada
+VACIAR|Vaso|Quitar|Papelera|Llenar
+VOMITAR|Estómago|Mareo|Náuseas|Enfermo
+VOTAR|Elecciones|Urna|Papeleta|Candidato
+ZAMBULLIRSE|Agua|Piscina|Tirarse|Cabeza
+SECUESTRAR|Rehén|Rescate|Raptar|Policía
+ALIMENTAR|Comida|Dar de comer|Animales|Bebé
+CAPTURAR|Atrapar|Policía|Ladrón|Red
+CUMPLIR|Promesa|Años|Palabra|Deber
+MOVER|Cambiar de sitio|Mueble|Empujar|Desplazar
+AFORTUNADO|Suerte|Lotería|Trébol|Feliz
+AGRIO|Limón|Sabor|Ácido|Vinagre
+APRETADO|Ajustado|Pantalón|Estrecho|Pequeño
+ATRASADO|Tarde|Reloj|Retraso|Lento
+BORROSO|Foto|Desenfocado|Gafas|No se ve
+CALLADO|Silencio|Tímido|No habla|Quieto
+CHISMOSO|Cotilla|Secretos|Contar|Vecino
+COJO|Pierna|Muleta|Andar|Pata
+CONGELADO|Hielo|Frío|Nevera|Duro
+DELGADO|Flaco|Fino|Poco peso|Estrecho
+DESORDENADO|Habitación|Caos|Ropa tirada|Recoger
+DIVERTIDO|Risa|Gracioso|Juego|Pasarlo bien
+DORMIDO|Sueño|Cama|Roncar|Despertar
+ENAMORADO|Corazón|Pareja|Amor|Mariposas
+FINO|Delgado|Elegante|Papel|Hilo
+FLOJO|Suelto|Débil|Tornillo|Nudo
+FRIOLERO|Frío|Manta|Abrigo|Siempre
+GLOTÓN|Comer mucho|Hambre|Plato|Repetir
+GOLOSO|Dulces|Chocolate|Pasteles|Azúcar
+GRUESO|Gordo|Ancho|Libro|Abrigo
+GUAPO|Bonito|Atractivo|Cara|Bello
+HERIDO|Ambulancia|Sangre|Venda|Accidente
+HONRADO|Honesto|Sincero|No roba|Confiable
+HUECO|Vacío|Agujero|Dentro|Tronco
+IMPACIENTE|Esperar|Prisa|Nervioso|Ya
+INMENSO|Enorme|Grande|Océano|Gigante
+JUGUETÓN|Cachorro|Gato|Jugar|Travieso
+LOCO|Chiflado|Mente|Raro|Disparate
+MIMADO|Consentido|Caprichos|Niño|Malcriado
+MOLESTO|Fastidio|Enfadado|Mosca|Incómodo
+MUDO|No habla|Silencio|Signos|Callado
+OBEDIENTE|Hace caso|Perro|Bueno|Órdenes
+OPTIMISTA|Positivo|Vaso medio lleno|Esperanza|Alegre
+PESIMISTA|Negativo|Vaso medio vacío|Lo peor|Triste
+ORDENADO|Limpio|Organizado|Habitación|Cajones
+PRESUMIDO|Espejo|Vanidoso|Lucirse|Guapo
+RARO|Extraño|Diferente|Peculiar|Poco común
+SALUDABLE|Sano|Frutas|Deporte|Bueno
+SEGURO|Sin peligro|Protegido|Cierto|Póliza
+SENSIBLE|Lágrimas|Emociones|Delicado|Dientes
+SOSO|Sin sal|Aburrido|Sin gracia|Sabor
+TARDÓN|Lento|Llega tarde|Esperar|Siempre
+TRAVIESO|Niño|Bromas|Diablillo|Castigo
+VAGO|Perezoso|Sofá|No trabaja|Pereza
+VALIOSO|Caro|Joya|Tesoro|Importante
+CHARLATÁN|Habla mucho|Cotorra|Lengua|Conversación
+ENVIDIOSO|Celos|Quiere lo tuyo|Verde|Rabia
+ROMÁNTICO|Flores|Cena|Velas|Amor
+MADRUGADOR|Temprano|Despertador|Mañana|Gallo
+DORMILÓN|Sueño|Cama|Siesta|Mucho
+FIESTERO|Fiestas|Noche|Bailar|Salir
+SABELOTODO|Listillo|Respuestas|Presumir|Todo
+QUEJICA|Protesta|Siempre|Llorón|Lamentar
+MIRÓN|Mirar|Cotilla|Ventana|Observar
+EMBARAZADA|Bebé|Barriga|Nueve meses|Madre
+EMPAPADO|Mojado|Lluvia|Agua|Chorreando
+ELEGANTE|Traje|Fino|Vestido|Estilo
+DESNUDO|Sin ropa|Piel|Ducha|Vestido
+DESCALZO|Sin zapatos|Pies|Playa|Suelo
+DIBUJANTE|Lápiz|Cómic|Dibujos|Artista
+RESPIRACIÓN|Pulmones|Aire|Nariz|Aliento
+OLVIDO|Memoria|Despiste|Recordar|No acordarse
+BOMBÓN|Chocolate|Caja|Relleno|Regalo
+PATATA|Tubérculo|Freír|Tortilla|Puré
+CUCHARADA|Cuchara|Medida|Jarabe|Azúcar
+LETRA|Canción|Abecedario|Escribir|Mayúscula
+BANDA|Música|Grupo|Ladrones|Tocar
+DÚO|Dos|Pareja|Cantar|Juntos
+CANCIONERO|Canciones|Libro|Letras|Guitarra
+PERMISO|Autorización|Dejar|Papel|Conducir
+TALLER|Mecánico|Coche|Arreglar|Herramientas
+CHOQUE|Coches|Golpe|Accidente|Impacto
+ATROPELLO|Peatón|Coche|Accidente|Calle
+PESO IDEAL|Báscula|Dieta|Kilos|Salud

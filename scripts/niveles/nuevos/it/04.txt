@@ -54,7 +54,6 @@ CAMERETTA|Bambini|Letto|Giocattoli|Stanza
 BOX|Auto|Garage|Doccia|Cavallo
 SOFFITTA|Tetto|Ultimo piano|Polvere|Vecchie cose
 TEGOLA|Tetto|Coppo|Pioggia|Guaio
-GRONDAIA|Pioggia|Tetto|Acqua|Scarico
 GRADINO|Scalino|Salire|Scala|Piede
 CORRIMANO|Scala|Tenersi|Ringhiera|Mano
 ATRIO|Ingresso|Portineria|Palazzo|Cuore
@@ -125,12 +124,9 @@ OLOGRAMMA|Tre dimensioni|Luce|Futuristico|Immagine
 LASER|Raggio|Luce|Puntatore|Rosso
 MICROSCOPIO|Lenti|Cellule|Laboratorio|Ingrandire
 ALAMBICCO|Distillare|Rame|Grappa|Alchimia
-BEUTA|Vetro|Chimica|Collo|Laboratorio
-PIPETTA|Gocce|Laboratorio|Tubo|Aspirare
 PRISMA|Arcobaleno|Vetro|Luce|Triangolo
 BINOCOLO|Vedere lontano|Due lenti|Uccelli|Teatro
 BAROMETRO|Pressione|Clima|Atmosfera|Lancetta
-SISMOGRAFO|Terremoto|Misurare|Onde|Scossa
 AMMONITE|Fossile|Spirale|Estinta|Conchiglia
 MINERALE|Roccia|Cristallo|Terra|Acqua
 QUARZO|Cristallo|Orologio|Roccia|Trasparente
@@ -186,10 +182,8 @@ DILUVIO|Pioggia torrenziale|Noè|Arca|Universale
 TORMENTA|Neve|Vento|Freddo|Montagna
 NEVICATA|Neve|Bianco|Fiocchi|Inverno
 GELATA|Brina|Freddo|Raccolto|Notte
-FOSCHIA|Nebbiolina|Caldo|Umidità|Velo
 SAETTA|Fulmine|Veloce|Cielo|Freccia
 PERDITA|Tetto|Goccia|Secchio|Tubo
-CANICOLA|Caldo|Estate|Agosto|Afa
 PREVISIONI|Meteo|Domani|Bollettino|Tempo
 TENEREZZA|Affetto|Dolcezza|Neonato|Coccole
 ANSIA|Esame|Agitazione|Tremare|Farfalle
@@ -248,14 +242,11 @@ CROCIATA|Gerusalemme|Croce|Cavalieri|Medioevo
 CATAPULTA|Lanciare pietre|Assedio|Medioevo|Mura
 TESTUGGINE|Scudi|Romani|Formazione|Tartaruga
 DARDO|Freccia|Corto|Lanciare|Pungiglione
-ALABARDA|Lancia|Ascia|Guardia svizzera|Arma
 STENDARDO|Bandiera|Esercito|Insegna|Palio
-ARALDO|Messaggero|Tromba|Notizie|Stemma
 TROVATORE|Poeta|Canzoni|Medioevo|Verdi
 MENESTRELLO|Musico|Girovago|Medioevo|Cantare
 MONACO|Monastero|Cappuccio|Pregare|Saio
 ABBAZIA|Abate|Monaci|Chiesa|Montecassino
-MINIATURA|Codice|Pergamena|Piccola|Dipinto
 IMPERO|Imperatore|Territori|Romano|Potere
 REGNO|Re|Corona|Territorio|Sudditi
 DINASTIA|Famiglia|Sovrani|Eredi|Ming
@@ -274,7 +265,6 @@ INCA|Perù|Machu Picchu|Impero|Cusco
 MAYA|Calendario|Yucatan|Piramidi|Civiltà
 ANEMONE|Tentacoli|Mare|Pesce pagliaccio|Scoglio
 MUREX|Porpora|Conchiglia|Spine|Fenici
-NAUTILO|Conchiglia a spirale|Mare|Fossile vivente|Nemo
 BARRACUDA|Denti|Pesce|Veloce|Predatore
 MURENA|Anguilla|Scoglio|Morso|Mare
 SOGLIOLA|Pesce piatto|Fondale|Mugnaia|Filetto
@@ -286,9 +276,6 @@ PLANCTON|Minuscolo|Galleggia|Mare|Balene
 BALANO|Scoglio|Chiglia|Crostaceo|Attaccato
 CANNOCCHIA|Crostaceo|Brodetto|Adriatico|Pannocchia
 GRANSEOLA|Granchio|Grande|Zampe lunghe|Venezia
-CORMORANO|Uccello marino|Nero|Pesca|Si tuffa
-FREGATA|Uccello|Gozzo rosso|Nave|Tropici
-DUGONGO|Mucca di mare|Alghe|Lento|Mare
 BELUGA|Balena bianca|Artico|Canarino del mare|Storione
 COCCINELLA|Rossa|Puntini neri|Fortuna|Insetto
 CIMICE|Letto|Puntura|Puzza|Insetto
@@ -301,14 +288,12 @@ PUNTERUOLO|Palme|Rosso|Coleottero|Attrezzo
 MOSCERINO|Piccolo|Frutta|Sciame|Fastidioso
 MOSCONE|Mosca grande|Ronzio|Blu|Fastidioso
 SPARVIERO|Rapace|Prede|Uccello|Cacciatore
-GHEPPIO|Falchetto|Rapace|Uccello|Spirito santo
 CARDELLINO|Canta|Uccellino|Colori|Gabbia
 MERLO|Nero|Becco giallo|Canta|Giorni della
 STORNO|Stormi|Nero|Uccello|Imitatore
 ALLODOLA|Canta|Mattino|Uccello|Campi
 OCA|Gioco|Starnazza|Paperina|Giuliva
 CACATUA|Ciuffo|Bianco|Pappagallo|Australia
-FENICOTTERO|Rosa|Una zampa|Uccello|Laguna
 CAMELIDE|Ande|Gruppo|Cammello|Famiglia
 ALPACA|Lana morbida|Ande|Perù|Peloso
 VIGOGNA|Ande|Lana fine|Selvatica|Pregiata
@@ -322,14 +307,9 @@ DONNOLA|Galline|Furtiva|Piccola|Snella
 ERMELLINO|Bianco|Inverno|Pelliccia|Leonardo
 VISONE|Cappotto|Pelliccia|Lusso|Acqua
 GHIRO|Dorme|Letargo|Roditore|Albero
-MANGUSTA|Serpenti|India|Rikki Tikki|Agile
-OKAPI|Strisce|Giraffa|Congo|Foresta
 GNU|Migrazione|Savana|Mandria|Corna
 IMPALA|Salta|Savana|Antilope|Corna
-OCELOT|Felino|Macchie|Giungla|Piccolo
-CARACAL|Orecchie nere|Felino|Deserto|Salta
 FORMICHIERE|Lingua lunga|Formiche|Muso|Artigli
-VOMBATO|Australia|Marsupiale|Tana|Paffuto
 DINGO|Cane selvatico|Australia|Ululato|Fulvo
 PUPUSA|El Salvador|Massa|Formaggio|Curtido
 MOLE|Messico|Cioccolato|Salsa|Pollo
@@ -343,8 +323,6 @@ CAPONATA|Melanzane|Sicilia|Agrodolce|Sedano
 CASSOEULA|Verza|Maiale|Milano|Inverno
 BOLLITO|Carne lessa|Salsa verde|Piemonte|Brodo
 TOSTONES|Platano|Fritto|Schiacciato|Croccante
-MOFONGO|Porto Rico|Platano|Mortaio|Aglio
-LOCRO|Argentina|Stufato|Zucca|Mais
 ALFAJOR|Dulce de leche|Biscotti|Argentina|Cocco
 DULCEDELECHE|Caramello|Latte|Spalmabile|Argentina
 BROWNIE|Cioccolato|Quadrato|Noci|Americano
@@ -375,7 +353,6 @@ SFOGLIATELLA|Napoli|Ricotta|Riccia|Frolla
 BABA|Rum|Napoli|Fungo|Dolce
 TROTTOLA|Girare|Spago|Punta|Giocattolo
 YOYO|Su e giù|Filo|Giocattolo|Trucchi
-KENDAMA|Pallina|Coppetta|Filo|Giappone
 BIGLIA|Vetro|Rotolare|Pista|Spiaggia
 PELUCHE|Orsacchiotto|Morbido|Abbracciare|Giocattolo
 ROMPICAPO|Enigma|Difficile|Problema|Pensare
@@ -387,7 +364,6 @@ SALISCENDI|Su e giù|Bambini|Bilico|Altalena
 CAROSELLO|Cavallini|Giri|Fiera|Musica
 AUTOSCONTRO|Luna park|Macchinine|Urti|Pista
 BOLLA|Sapone|Soffiare|Rotonda|Scoppiare
-DIABOLO|Fili|Bastoncini|Girare|Giocoleria
 DOMINO|Tessere|Punti|Effetto|Gioco
 BINGO|Cartella|Numeri|Linea|Premio
 BURATTINO|Pupazzo|Mano|Teatro|Pinocchio

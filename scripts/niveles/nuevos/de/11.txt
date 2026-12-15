@@ -1,187 +1,53 @@
-# 5501
 TITICACASEE|See|Peru|Bolivien|Anden
-TANGANJIKA|See|Afrika|Tansania|Tief
 BAIKALSEE|See|Sibirien|Tiefster|Russland
-LADOGASEE|See|Russland|Sankt Petersburg|Europa
-ONEGASEE|See|Russland|Karelien|Norden
-PLATTENSEE|See|Ungarn|Balaton|Sommer
-BODENSEE|See|Deutschland|Schweiz|Rhein
-GENFERSEE|See|Genf|Schweiz|Frankreich
 GARDASEE|See|Italien|Verona|Groß
-LANGENSEE|See|Italien|Schweiz|Maggiore
-LOMOND|See|Schottland|Loch|Glasgow
-ERIESEE|See|Große Seen|Ohio|Kanada
 ONTARIOSEE|See|Toronto|Große Seen|Kanada
 MICHIGANSEE|See|Chicago|Große Seen|USA
-ARALSEE|Meer|Kasachstan|Ausgetrocknet|Verschwindet
-TURKANASEE|See|Kenia|Jade|Afrika
-MARACAIBO|See|Venezuela|Erdöl|Zulia
-ATITLAN|See|Guatemala|Vulkane|Maya
-TAHOE|See|Kalifornien|Nevada|Skifahren
-BALCHASCH|See|Kasachstan|Halbsalzig|Asien
-URMIASEE|See|Iran|Salzig|Asien
-TIBERIAS|See|Galiläa|Israel|Jesus
-ENRIQUILLO|See|Dominikanisch|Salzig|Krokodile
-POOPO|See|Bolivien|Oruro|Trocken
-LLANQUIHUE|See|Chile|Osorno|Süden
-SANABRIA|See|Zamora|Gletscher|Spanien
-BANYOLES|See|Girona|Rudern|Katalonien
 GOBI|Wüste|Mongolei|China|Kalt
 KALAHARI|Wüste|Botswana|Afrika|Buschleute
 ATACAMA|Wüste|Chile|Trocken|Sternwarte
-NAMIB|Wüste|Namibia|Dünen|Küste
 MOJAVE|Wüste|Kalifornien|Las Vegas|Nevada
-TAKLAMAKAN|Wüste|China|Xinjiang|Seidenstraße
-THAR|Wüste|Indien|Pakistan|Rajasthan
-OGADEN|Wüste|Äthiopien|Somali|Dürr
-DANAKIL|Wüste|Äthiopien|Afar|Heiß
-MONEGROS|Wüste|Aragonien|Huesca|Dürr
-BARDENAS|Wüste|Navarra|Reales|Dürr
-KARAKUM|Wüste|Turkmenistan|Schwarzer Sand|Asien
-KYSYLKUM|Wüste|Usbekistan|Roter Sand|Asien
-SIMPSON|Wüste|Australien|Rote Dünen|Outback
-TANAMI|Wüste|Australien|Norden|Dürr
-SECHURA|Wüste|Peru|Piura|Küste
 IGUAZU|Wasserfälle|Argentinien|Brasilien|Teufelsschlund
 NIAGARA|Wasserfälle|Kanada|New York|Fass
-KAIETEUR|Wasserfall|Guyana|Dschungel|Sturz
-GULLFOSS|Wasserfall|Island|Goldener Kreis|Eis
-DETTIFOSS|Wasserfall|Island|Mächtig|Norden
-TUGELA|Wasserfall|Südafrika|Drakensberge|Hoch
-SUTHERLAND|Wasserfall|Neuseeland|Milford|Hoch
-KRIMML|Wasserfall|Österreich|Salzburg|Alpen
-PLITVICE|Seen|Kroatien|Wasserfälle|Park
-BASASEACHI|Wasserfall|Mexiko|Chihuahua|Schlucht
-GOCTA|Wasserfall|Peru|Amazonas|Hoch
 GIBRALTAR|Meerenge|Felsen|Tarifa|Säulen
 BOSPORUS|Meerenge|Istanbul|Türkei|Brücke
-DARDANELLEN|Meerenge|Türkei|Gallipoli|Hellespont
 MAGELLAN|Meerenge|Chile|Patagonien|Seefahrer
 BERING|Meerenge|Alaska|Russland|Sibirien
-HORMUS|Meerenge|Iran|Persischer Golf|Erdöl
-MALAKKA|Meerenge|Malaysia|Sumatra|Singapur
-MESSINA|Meerenge|Sizilien|Kalabrien|Italien
-BONIFACIO|Meerenge|Korsika|Sardinien|Mündung
-KERTSCH|Meerenge|Krim|Brücke|Schwarzes Meer
-DRAKE|Passage|Kap Hoorn|Antarktis|Wellen
-SKAGERRAK|Meerenge|Norwegen|Dänemark|Ostsee
-KATTEGAT|Meerenge|Dänemark|Schweden|Ostsee
-ÖRESUND|Meerenge|Kopenhagen|Malmö|Brücke
-OTRANTO|Straße|Italien|Albanien|Adria
 ADRIA|Meer|Italien|Kroatien|Venedig
-IONISCHES|Meer|Griechenland|Korfu|Italien
 ÄGÄIS|Meer|Griechenland|Inseln|Türkei
-TYRRHENISCH|Meer|Italien|Sardinien|Neapel
-LIGURISCHES|Meer|Genua|Monaco|Riviera
 KANTABRISCH|Meer|Nordspanien|Rau|Golf
-ALBORAN|Meer|Málaga|Insel|Mittelmeer
-MARMARAMEER|Meer|Türkei|Istanbul|Binnen
-ASOWSCHES|Meer|Krim|Russland|Flach
 KASPISCHES|Meer|Binnen|Kaviar|Baku
-ANDAMANEN|Meer|Thailand|Inseln|Indischer Ozean
-SARGASSO|Meer|Algen|Atlantik|Bermuda
-BEAUFORT|Meer|Arktis|Alaska|Windskala
-BARENTS|Meer|Arktis|Murmansk|Norwegen
-OCHOTSK|Meer|Russland|Kamtschatka|Eis
-WEDDELL|Meer|Antarktis|Robben|Eis
 TIMBUKTU|Stadt|Mali|Niger|Handschriften
-SAMARKAND|Stadt|Usbekistan|Seidenstraße|Moscheen
-BUCHARA|Stadt|Usbekistan|Seidenstraße|Alt
-PALMYRA|Ruinen|Syrien|Oase|Zenobia
 BABYLON|Antike|Mesopotamien|Gärten|Turm
-NINIVE|Antike|Assyrien|Mossul|Jona
 KARTHAGO|Antike|Tunesien|Hannibal|Punisch
-MYKENE|Ruinen|Griechenland|Agamemnon|Löwentor
 POMPEJI|Ruinen|Vesuv|Asche|Neapel
-HERCULANEUM|Ruinen|Vesuv|Römisch|Neapel
-EPHESOS|Ruinen|Türkei|Bibliothek|Artemis
-PERSEPOLIS|Ruinen|Iran|Dareios|Persien
-BAGAN|Tempel|Myanmar|Pagoden|Ebene
-TIKAL|Ruinen|Guatemala|Maya|Pyramiden
-PALENQUE|Ruinen|Chiapas|Maya|Pakal
-# 5601
-COPAN|Ruinen|Honduras|Maya|Treppe
 NAZCA|Linien|Peru|Wüste|Kolibri
-TIWANAKU|Ruinen|Bolivien|Sonnentor|Titicaca
-KNOSSOS|Palast|Kreta|Minotaurus|Labyrinth
 PYTHIA|Orakel|Griechenland|Apollon|Priesterin
 ALTIS|Heiligtum|Griechenland|Spiele|Zeus
-THEBEN|Antike|Ägypten|Griechenland|Ödipus
-MEMPHIS|Antike|Ägypten|Hauptstadt|Pharaonen
 LUXOR|Tempel|Ägypten|Nil|Theben
-KARNAK|Tempel|Ägypten|Amun|Säulen
 GIZEH|Pyramiden|Ägypten|Sphinx|Cheops
-ITALICA|Ruinen|Sevilla|Römisch|Trajan
-NUMANTIA|Ruinen|Soria|Keltiberisch|Belagerung
-SAGUNT|Stadt|Valencia|Hannibal|Römisches Theater
-EMPURIES|Ruinen|Girona|Griechisch|Römisch
 ATAPUERCA|Fundstätte|Burgos|Fossilien|Urmenschen
 ALTAMIRA|Höhle|Kantabrien|Bisons|Malereien
-CARNAC|Megalithen|Bretagne|Menhire|Steinreihen
-NEWGRANGE|Grabhügel|Irland|Sonnenwende|Jungsteinzeit
-URUK|Antike|Sumer|Gilgamesch|Mesopotamien
 PERSEPHONE|Göttin|Demeter|Hades|Frühling
-HESTIA|Göttin|Herd|Feuer|Olymp
 NEMESIS|Göttin|Rache|Gerechtigkeit|Feind
-HEKATE|Göttin|Magie|Kreuzwege|Nacht
-GAEA|Göttin|Erde|Mutter|Uranos
-RHEA|Titanin|Kronos|Mutter|Zeus
 PROMETHEUS|Titan|Feuer|Adler|Leber
 PENELOPE|Ithaka|Weben|Gattin|Warten
 HEKTOR|Troja|Prinz|Achilles|Priamos
-AGAMEMNON|König|Mykene|Troja|Iphigenie
-MENELAOS|König|Sparta|Helena|Troja
-PRIAMOS|König|Troja|Hektor|Paris
 KASSANDRA|Seherin|Troja|Apollon|Niemand glaubt
 AENEAS|Trojaner|Vergil|Rom|Aeneis
 IASON|Held|Argonauten|Vlies|Medea
 MEDEA|Zauberin|Kolchis|Jason|Tragödie
 ARIADNE|Kreta|Faden|Theseus|Labyrinth
-BELLEROPHON|Held|Pegasus|Chimäre|Korinth
 ÖDIPUS|König|Theben|Sphinx|Komplex
-ANTIGONE|Tragödie|Sophokles|Bruder|Theben
-EURYDIKE|Nymphe|Orpheus|Unterwelt|Umdrehen
 MIDAS|König|Gold|Berühren|Eselsohren
 SISYPHOS|Strafe|Felsbrocken|Berg|Ewig
-TANTALOS|Strafe|Durst|Hunger|Qual
 CHARON|Fährmann|Styx|Münze|Unterwelt
 POLYPHEM|Zyklop|Odysseus|Auge|Höhle
-SKYLLA|Ungeheuer|Meerenge|Sechs Köpfe|Odyssee
-CHARYBDIS|Ungeheuer|Strudel|Meerenge|Odyssee
 KIRKE|Zauberin|Schweine|Odysseus|Insel
 KALYPSO|Nymphe|Odysseus|Insel|Sieben Jahre
-DRYADE|Nymphe|Baum|Wald|Eiche
-NAJADE|Nymphe|Quelle|Fluss|Süßwasser
-NEREIDE|Nymphe|Meer|Nereus|Wellen
-KALLIOPE|Muse|Epische Dichtung|Homer|Beredsamkeit
-TERPSICHORE|Muse|Tanz|Leier|Ballett
-KLIO|Muse|Geschichte|Schriftrolle|Ruhm
-THALIA|Muse|Komödie|Maske|Theater
-MELPOMENE|Muse|Tragödie|Maske|Theater
-BALDUR|Gott|Nordisch|Licht|Mistel
-HEIMDALL|Gott|Nordisch|Wächter|Bifröst
-YGGDRASIL|Baum|Nordisch|Welten|Esche
-FENRIR|Wolf|Nordisch|Loki|Riese
-RAGNARÖK|Ende|Nordisch|Schlacht|Götter
-THOT|Gott|Ägypten|Ibis|Schrift
 BASTET|Göttin|Ägypten|Katze|Heim
-AMUN|Gott|Ägypten|Widder|Theben
-ATON|Gott|Ägypten|Sonnenscheibe|Echnaton
-PTAH|Gott|Ägypten|Memphis|Handwerker
-HATHOR|Göttin|Ägypten|Kuh|Liebe
-SACHMET|Göttin|Ägypten|Löwin|Krieg
-TLALOC|Gott|Aztekisch|Regen|Wasser
-VIRACOCHA|Gott|Inka|Schöpfer|Titicaca
-INTI|Gott|Inka|Sonne|Cusco
-KUKULCAN|Gott|Maya|Schlange|Chichén Itzá
-BRAHMA|Gott|Hindu|Schöpfer|Vier Gesichter
-VISHNU|Gott|Hindu|Blau|Erhalter
 SHIVA|Gott|Hindu|Zerstörer|Tanz
-KALI|Göttin|Hindu|Schwarz|Zunge
 KRISHNA|Gott|Hindu|Flöte|Blau
-LAKSHMI|Göttin|Hindu|Reichtum|Lotus
-HANUMAN|Gott|Hindu|Affe|Rama
-INDRA|Gott|Hindu|Blitz|Regen
 DULCINEA|Toboso|Geliebte|Quijote|Dame
 ROCINANTE|Pferd|Quijote|Mager|La Mancha
 CELESTINA|Kupplerin|Rojas|Calisto|Melibea
@@ -194,31 +60,15 @@ DOKTOR FAUST|Goethe|Pakt|Teufel|Seele
 MORIARTY|Professor|Schurke|Holmes|Verbrecherkönig
 GEPPETTO|Tischler|Pinocchio|Vater|Wal
 CORRIDO|Musik|Mexiko|Ballade|Erzählung
-GUAJIRA|Musik|Kuba|Bäuerlich|Guantanamera
-DEMBOW|Musik|Puerto Rico|Rhythmus|Urban
-MADRIGAL|Musik|Stimmen|Renaissance|Polyphonie
-MOTETTE|Musik|Chor|Geistlich|Polyphonie
-SUITE|Musik|Tänze|Bach|Hotel
 PRÄLUDIUM|Musik|Einleitung|Chopin|Vorher
-# 5701
-POLONAISE|Musik|Tanz|Chopin|Polen
 RHAPSODIE|Musik|Liszt|Ungarisch|Frei
 ARIETTE|Musik|Oper|Solist|Sopran
 VORSPIEL|Musik|Oper|Beginn|Orchester
-KODA|Musik|Schluss|Anhang|Ende
-FUSA|Note|Notenwert|Kurz|Mensural
 KREUZ|Musik|Vorzeichen|Erhöhen|Raute
 BE|Musik|Vorzeichen|Erniedrigen|Symbol
-AUFLÖSER|Musik|Vorzeichen|Aufheben|Natürlich
-TREMOLO|Musik|Wiederholen|Schnell|Zittern
-VIBRATO|Musik|Stimme|Schwingen|Saiten
-STAKKATO|Musik|Abgestoßen|Getrennt|Kurze Noten
-LEGATO|Musik|Gebunden|Verbunden|Weich
 CRESCENDO|Musik|Zunehmen|Lautstärke|Nach und nach
 ADAGIO|Musik|Tempo|Langsam|Albinoni
-ANDANTE|Musik|Tempo|Gehend|Mäßig
 ALLEGRO|Musik|Tempo|Schnell|Fröhlich
-PRESTO|Musik|Tempo|Sehr schnell|Geschwindigkeit
 SOUL|Musik|Schwarz|Aretha|Seele
 FUNK|Musik|Groove|James Brown|Bass
 GRUNGE|Musik|Seattle|Neunziger|Flanell
@@ -238,93 +88,28 @@ CENTER|Basketball|Groß|Zone|Unter dem Korb
 ROCHADE|Schach|König|Turm|Kurz
 SCHACHGEBOT|Schachspiel|König|Drohung|Matt
 PATT|Schach|Remis|Kein Zug|Unentschieden
-GAMBIT|Schach|Bauer|Opfer|Eröffnung
 ALFIL|Schachspiel|Diagonal|Figur|Läufer
-COMPILER|Programm|Code|Übersetzt|Maschine
-CACHE|Speicher|Schnell|Temporär|Browser
 MEGABYTE|Speicher|Tausend Kilobyte|MB|Daten
 GIGABYTE|Speicher|Tausend Mega|GB|Daten
 HAUPTPLATINE|Computer|Schaltung|Bauteile|Motherboard
 ANHANG|E-Mail|Datei|Büroklammer|Senden
-HYPERLINK|Verweis|Web|Klick|Seite
 BACKDOOR|Virus|Hintertür|Täuschung|Bösartig
 MALWARE|Programm|Bösartig|Virus|Antivirus
 FORUM|Internet|Debatte|Beiträge|Thread
-KETSCH|Segelboot|Zwei Masten|Besan|Boot
-FALUA|Boot|Ruder|Hafen|Klein
-FELUKE|Boot|Nil|Lateinsegel|Ägypten
-DRACHENBOOT|Schiff|Wikinger|Drache|Ruder
-TRIERE|Schiff|Griechisch|Ruderer|Krieg
-SCHALUPPE|Boot|Klein|Beiboot|Hafen
-MUSCHELFLOSS|Plattform|Muscheln|Ria|Galicien
-PRAHM|Boot|Fracht|Fluss|Flach
-TRÄGER|Schiff|Flugzeuge|Deck|Marine
 ZERSTÖRER|Schiff|Krieg|Schnell|Marine
-TRAWLER|Boot|Fischerei|Netz|Grund
 PATERA|Boot|Migranten|Meerenge|Klein
 MOTORBOOT|Boot|Motor|Schnell|Wasser
-BESANMAST|Mast|Heck|Segel|Schiff
-FOCKMAST|Mast|Bug|Segel|Schiff
-BUGSPRIET|Mast|Bug|Schräg|Schiff
-RAH|Schiff|Mast|Segel|Waagerecht
-LOGGE|Schiff|Geschwindigkeit|Knoten|Leine
-SCHIFFSLÄNGE|Schiff|Bug bis Heck|Maß|Lang
-TIEFGANG|Schiff|Tiefe|Kiel|Maß
-BILGE|Schiff|Boden|Schmutzwasser|Pumpe
-WANT|Tau|Mast|Halten|Seitlich
-TAKELAGE|Taue|Rigg|Schiff|Segelboot
-FALL|Tau|Hissen|Segel|Flagge
-SCHOT|Tau|Segel|Trimmen|Spannen
-FOCK|Segel|Dreieckig|Bug|Segelboot
-GAFFELSEGEL|Segel|Trapez|Heck|Gaffel
-QUERHAUS|Kirche|Schiff|Kreuz|Vierung
 PORTIKUS|Eingang|Säulen|Herrlichkeit|Galerie
-ATRIUM|Hof|Eingang|Kirche|Römisch
-ARCHIVOLTE|Bogen|Portal|Romanik|Profile
-FIALE|Gotik|Spitze|Turm|Gipfel
-STÜTZPFEILER|Mauer|Verstärkung|Gotik|Pfeiler
-STREBEBOGEN|Gotik|Bogen|Stützen|Gewölbe
-SCHAFT|Säule|Körper|Basis|Kapitell
-PLINTHE|Säule|Sockel|Quadratisch|Turnen
-ARCHITRAV|Säulen|Balken|Fries|Klassisch
-KRAGSTEIN|Vorsprung|Träger|Stütze|Mauer
-AJIMEZ|Fenster|Zwei Bögen|Säule|Mudéjar
-ALFIZ|Bogen|Profil|Rechteck|Maurisch
-MUQARNAS|Ornament|Islamisch|Gewölbe|Alhambra
-DECKENFELD|Decke|Vertiefung|Kassette|Holzdecke
-VIERUNGSTURM|Turm|Vierung|Kuppel|Kathedrale
-GLOCKENWAND|Glocken|Mauer|Kirche|Öffnungen
-MINAR|Turm|Moschee|Muezzin|Gebetsruf
-MIHRAB|Nische|Moschee|Mekka|Gebet
-MASTABA|Grab|Ägypten|Rechteckig|Alt
 MENHIR|Stein|Megalith|Aufrecht|Obelix
 DOLMEN|Megalith|Grab|Platte|Steine
-STEINKREIS|Megalith|Kreis|Steine|Vorgeschichte
-TALAYOT|Turm|Menorca|Mallorca|Vorgeschichtlich
-# 5801
-CASTRO|Siedlung|Keltisch|Galicien|Rund
 THERMEN|Bäder|Römisch|Warm|Spa
-PFEILSCHARTE|Burg|Schlitz|Bogenschütze|Mauer
-PECHNASE|Burg|Vorbau|Heißes Öl|Verteidigung
-RAVELIN|Festung|Verteidigung|Graben|Dreieck
-ALCAZABA|Festung|Maurisch|Málaga|Almería
-TYPOGRAF|Beruf|Buchstaben|Druckerei|Schrift
-FLIESENLEGER|Beruf|Boden|Fliesen|Baustelle
-STUCKATEUR|Beruf|Decke|Gips|Stuck
-POLSTERER|Beruf|Matratzen|Wolle|Bett
 WURSTHÄNDLER|Beruf|Wurst|Laden|Schinken
 KIOSKMANN|Beruf|Zeitungen|Zeitschriften|Süßigkeiten
 TABAKHÄNDLER|Beruf|Tabak|Briefmarken|Laden
 LOSVERKÄUFER|Beruf|Lotterie|Lose|Glück
-NACHTWACHE|Beruf|Nacht|Schlüssel|Wachen
-SCHREIBER|Beruf|Alt|Feder|Urkunden
-PROKURATOR|Beruf|Gericht|Anwalt|Vertritt
-VOLLSTRECKER|Testament|Erbe|Ausführen|Nachlass
-GUTACHTER|Beruf|Wert|Wohnung|Preis
 AUKTIONATOR|Beruf|Hammer|Gebote|Zuschlag
 SOMMELIER|Beruf|Weine|Restaurant|Verkostung
 KÜCHENHILFE|Küche|Helfer|Lehrling|Schälen
-TOPFSPÜLER|Küche|Helfer|Töpfe|Abwasch
 KONDITOR|Beruf|Torten|Süßes|Ofen
 BARISTA|Beruf|Kaffee|Schaum|Café
 MIXOLOGE|Beruf|Cocktails|Theke|Mischen
@@ -334,67 +119,39 @@ ILLUSIONIST|Zauberer|Tricks|Bühne|Magie
 MARIONETTIST|Marionetten|Fäden|Theater|Puppen
 FAKIR|Nägel|Bett|Indien|Fasten
 SCHLUCKER|Zirkus|Schwert|Kehle|Jahrmarkt
-ULNA|Knochen|Arm|Ellbogen|Speiche
 HUMERUS|Knochen|Arm|Schulter|Ellbogen
 STEISS|Knochen|Wirbelsäule|Ende|Po
-KREUZBEIN|Knochen|Becken|Wirbelsäule|Heilig
 OBERKIEFER|Knochen|Kiefer|Zähne|Gesicht
 JOCHBEIN|Gesicht|Wange|Knochen|Rouge
 LEISTE|Körper|Oberschenkel|Bauch|Falte
-RACHEN|Hals|Schlauch|Rachenentzündung|Schlucken
-DUODENUM|Darm|Magen|Geschwür|Dünndarm
-RIPPENFELL|Lunge|Membran|Entzündung|Brustkorb
-ALVEOLE|Lunge|Luft|Bläschen|Zahn
 BRONCHIE|Lunge|Röhre|Luftröhre|Bronchitis
 AORTA|Arterie|Herz|Groß|Blut
-HERZKAMMER|Herz|Hohlraum|Links|Gehirn
-VORHOF|Herz|Hohlraum|Oben|Ohr
-HERZMUSKEL|Herz|Muskel|Infarkt|Wand
 BIZEPS|Muskel|Arm|Beugen|Kraft
 TRIZEPS|Muskel|Arm|Hinten|Strecken
-DELTAMUSKEL|Muskel|Schulter|Dreieck|Fitness
 BRUSTMUSKEL|Muskel|Brust|Bankdrücken|Fitness
 GESÄSSMUSKEL|Muskel|Po|Kniebeuge|Hintern
 QUADRIZEPS|Muskel|Oberschenkel|Knie|Bein
-HYPOTHALAMUS|Gehirn|Hormone|Hunger|Temperatur
-KLEINHIRN|Gehirn|Gleichgewicht|Nacken|Koordination
-HYPOPHYSE|Drüse|Gehirn|Hormone|Hirnanhang
 SCHILDDRÜSE|Drüse|Hals|Hormone|Jod
-THYMUS|Drüse|Brust|Immunsystem|Bries
-UVULA|Hals|Glöckchen|Gaumen|Hängend
-KEHLDECKEL|Hals|Deckel|Schlucken|Kehlkopf
 SCHNEIDEZAHN|Zahn|Vorne|Schneiden|Maus
-VORMAHLZAHN|Zahn|Backenzahn|Eckzahn|Kauen
-ZAHNBEIN|Zahn|Schmelz|Darunter|Elfenbein
 STEHAUFMANN|Spielzeug|Puppe|Gleichgewicht|Steht auf
 CHINCHON|Karten|Spiel|Blatt|Folge
-BACCARA|Karten|Kasino|Bank|Punto
-TAUZIEHEN|Spiel|Seil|Ziehen|Mannschaften
 KRONKORKEN|Spiel|Deckel|Finger|Rennen
-KNÖCHELSPIEL|Spiel|Knochen|Werfen|Alt
 DUFFLECOAT|Mantel|Knebel|Kapuze|Holz
-SAFARIJACKE|Jacke|Taschen|Safari|Khaki
 CARDIGAN|Jacke|Strick|Knöpfe|Wolle
 STRICKWESTE|Jacke|Strick|Knöpfe|Feine Wolle
-PUMPHOSE|Hose|Weit|Knöchel|Golf
 TRÄGERHOSE|Hose|Hosenträger|Latz|Jeans
 BERMUDAS|Hose|Kurz|Knie|Sommer
 STRETCHHOSE|Strumpfhose|Eng|Sport|Elastisch
 MINIROCK|Rock|Kurz|Sechziger|Oberschenkel
 KILT|Rock|Schottland|Tartan|Dudelsack
-SARAPE|Decke|Mexiko|Farben|Schultern
-HUIPIL|Bluse|Maya|Bestickt|Guatemala
 GUAYABERA|Hemd|Karibik|Falten|Taschen
 SOUTANE|Priester|Schwarz|Lang|Knöpfe
-KASEL|Priester|Messe|Gewand|Altar
-SKAPULIER|Religiös|Stoff|Hals|Jungfrau
 FLORENTINER|Hut|Breite Krempe|Hochzeit|Dame
 FEDORA|Hut|Krempe|Filz|Gangster
 STURMHAUBE|Mütze|Gesicht|Kälte|Augen
 SEIDENTUCH|Halstuch|Hals|Fein|Leicht
 STULPEN|Handschuhe|Fingerlos|Wolle|Hände
 GUMMISTIEFEL|Stiefel|Gummi|Regen|Pfützen
-SLIPPER|Schuh|Flach|Schleife|Torero
 BALLETTSCHUH|Schuhe|Flach|Tanz|Frau
 SCHLAGBESEN|Küche|Rühren|Draht|Sahne
 PASSIERMÜHLE|Küche|Kurbel|Püree|Passieren
@@ -402,104 +159,29 @@ FLANFORM|Küche|Form|Flan|Karamell
 DAMPFGARER|Küche|Dampf|Korb|Gemüse
 ZERKLEINERER|Küche|Hacken|Fleisch|Elektrisch
 KAPSELHEBER|Küche|Kronkorken|Bier|Öffnen
-# 5901
 ESSIGFLASCHE|Tisch|Essig|Würzen|Salat
 ÖLFLASCHE|Tisch|Öl|Würzen|Behälter
-ÖLKANNE|Gefäß|Öl|Kegelförmig|Küche
 PORRON|Wein|Trinken|Strahl|Katalonien
 EISSCHALE|Eis|Würfel|Gefrierfach|Tablett
 SPÜLTUCH|Putzen|Lappen|Saugfähig|Küche
-ISOBARE|Karte|Linie|Luftdruck|Wetter
-CIERZO|Wind|Aragonien|Norden|Kalt
-TRAMONTANA|Wind|Empordà|Norden|Wahnsinn
-SAMUM|Wind|Wüste|Sand|Heiß
-HARMATTAN|Wind|Sahara|Staub|Trocken
-PASSATWIND|Wind|Tropen|Beständig|Seefahrer
-TERRAL|Wind|Málaga|Land|Heiß
-SOLANO|Wind|Osten|Heiß|Sonne
 STURZFLUT|Fluss|Anschwellen|Überschwemmung|Wasser
-ANSCHWEMMUNG|Überflutung|Schlamm|Sediment|Ablagerung
 SEISMUS|Beben|Erschütterung|Skala|Erde
 NACHBEBEN|Erdbeben|Danach|Zweites|Erschütterung
 EPIZENTRUM|Erdbeben|Oberfläche|Zentrum|Herd
-KALZIT|Mineral|Kalkstein|Karbonat|Kristall
-CINNABARIT|Mineral|Quecksilber|Rot|Almadén
-AZURIT|Mineral|Blau|Kupfer|Pigment
-JASPIS|Stein|Undurchsichtig|Rot|Schmuck
-PERIDOT|Edelstein|Grün|Olivin|August
-KARNEOL|Stein|Rötlich|Chalcedon|Ring
-BERYLL|Mineral|Smaragd|Aquamarin|Kristall
-KORUND|Mineral|Rubin|Saphir|Hart
-BAUXIT|Mineral|Aluminium|Rötlich|Bergwerk
-MAGNETIT|Mineral|Magnet|Eisen|Schwarz
-HÄMATIT|Mineral|Eisen|Rot|Blut
-KASSITERIT|Mineral|Zinn|Dunkel|Bergwerk
-FLUORIT|Mineral|Fluoreszierend|Violett|Würfel
-HALIT|Mineral|Salz|Steinsalz|Würfel
-ASBEST|Mineral|Faser|Dämmung|Giftig
 KALKSTEIN|Gestein|Kalk|Höhle|Zement
-MERGEL|Gestein|Ton|Kalk|Boden
-GNEIS|Gestein|Metamorph|Bänder|Granit
-SCHIEFER|Gestein|Schichten|Metamorph|Platten
-DOLOMIT|Gestein|Magnesium|Alpen|Dolomiten
 GEODE|Gestein|Hohl|Kristalle|Amethyst
-AMMONOID|Fossil|Schale|Spirale|Jura
-TRILOBIT|Fossil|Gliederfüßer|Meer|Paläozoikum
 BLATTLAUS|Insekt|Schädling|Rosen|Ameisen
 HORNISSE|Insekt|Groß|Stich|Wespe
-KRIEBELMÜCKE|Insekt|Klein|Sticht|Mücke
 DOPPELFÜSSER|Tier|Beine|Einrollen|Hundertfüßer
-WEBERKNECHT|Spinnentier|Lange Beine|Opa|Feld
-DECKFLÜGEL|Flügel|Hart|Käfer|Panzer
-GULDEN|Münze|Holland|Alt|Florenz
 DRACHME|Währung|Griechenland|Alt|Euro
 PESETA|Währung|Spanien|Alt|Duro
 BOLIVAR|Währung|Venezuela|Befreier|Geldschein
-COLON|Währung|Costa Rica|Seefahrer|Geldschein
-LEMPIRA|Währung|Honduras|Häuptling|Geldschein
-GUARANI|Währung|Paraguay|Sprache|Volk
-DINAR|Währung|Algerien|Kuwait|Serbien
-DIRHAM|Währung|Marokko|Emirate|Arabisch
-RIAL|Währung|Iran|Oman|Jemen
-SCHEKEL|Währung|Israel|Antik|Jerusalem
-ZLOTY|Währung|Polen|Warschau|Groschen
-FORINT|Währung|Ungarn|Budapest|Geldschein
-HRYWNJA|Währung|Ukraine|Kiew|Geldschein
-RAND|Währung|Südafrika|Krugerrand|Geldschein
-BAHT|Währung|Thailand|Bangkok|Geldschein
 KILOWATT|Einheit|Leistung|Tausend Watt|Rechnung
-HERTZ|Einheit|Frequenz|Wellen|Radio
-PASCAL|Einheit|Druck|Blaise|Sprache
-LUMEN|Einheit|Licht|Strom|Glühbirne
 YARD|Maß|Englisch|Drei Fuß|Football
 LEGUA|Maß|Alt|Entfernung|Zwanzigtausend
-ZENTNER|Maß|Gewicht|Hundert|Weizen
-FANEGA|Maß|Getreide|Land|Alt
 UNZE|Maß|Gewicht|Gold|Schokolade
-PARSEC|Maß|Astronomie|Entfernung|Sterne
-MIKRON|Maß|Mikrometer|Winzig|Tausendstel
 GALLONE|Maß|Flüssigkeit|Benzin|USA
 PINT|Maß|Bier|Pub|Krug
-BERYLLIUM|Element|Metall|Leicht|Be
-BOR|Element|Borax|Halbmetall|B
 CHROM|Element|Glanz|Metall|Cr
-MANGAN|Element|Metall|Stahl|Mn
-GALLIUM|Element|Schmilzt in der Hand|Metall|Ga
 ARSEN|Element|Gift|Halbmetall|As
-SELEN|Element|Mond|Kopierer|Se
-BROM|Element|Flüssig|Rötlich|Br
-KRYPTON|Element|Edelgas|Superman|Kr
-STRONTIUM|Element|Feuerwerk|Rot|Sr
-XENON|Element|Edelgas|Scheinwerfer|Xe
-BARIUM|Element|Kontrastmittel|Röntgen|Ba
-TUNGSTEN|Element|Schwer|Glühfaden|W
-BISMUT|Element|Kristalle|Regenbogen|Bi
-RADON|Element|Gas|Radioaktiv|Rn
-POLONIUM|Element|Curie|Radioaktiv|Po
-CÄSIUM|Element|Atomuhr|Metall|Cs
-PALLADIUM|Element|Metall|Katalysator|Pd
-IRIDIUM|Element|Meteorit|Dicht|Ir
-KAROBE|Baum|Schoten|Mittelmeer|Kakao
-LARIX|Baum|Nadelbaum|Patagonien|Uralt
-ARAUKARIE|Baum|Chile|Pinienkerne|Andentanne
 SANDELHOLZ|Baum|Duft|Indien|Weihrauch

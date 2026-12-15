@@ -250,8 +250,6 @@ PAPPEL|Baum|Hoch|Fluss|Blätter
 ULME|Baum|Blätter|Holz|Allee
 ZYPRESSE|Baum|Friedhof|Säule|Toskana
 EUKALYPTUS|Koala|Australien|Duft|Baum
-KAPOKBAUM|Heiliger Baum|Maya|Faser|Tropisch
-JACARANDA|Lila Blüten|Baum|Violett|Frühling
 FLECHTE|Pilz|Alge|Fels|Symbiose
 DAHLIE|Blume|Mexiko|Blütenblätter|Garten
 VEILCHEN|Blume|Violett|Duft|Blau sein
@@ -262,7 +260,6 @@ KLETTERROSE|Kletterpflanze|Rose|Mauer|Blüten
 LOTUS|Blume|Wasser|Buddha|Indien
 SEEROSE|Teich|Blatt|Schwimmen|Frosch
 CASSIS|Schwarze Beere|Likör|Klein|Sauer
-LULO|Naranjilla|Frucht|Kolumbien|Saft
 GRAVIOLA|Frucht|Stacheln|Weißes Fleisch|Saft
 CHERIMOYA|Frucht|Schwarze Kerne|Fruchtfleisch|Süß
 LITSCHI|Frucht|China|Rote Schale|Weißes Fleisch
@@ -277,22 +274,16 @@ TAMARINDE|Schote|Süßsauer|Getränk|Mark
 CAYENNE|Rot|Pulver|Scharf|Pfeffer
 KURKUMA|Gelb|Wurzel|Curry|Gewürz
 ANIS|Likör|Stern|Samen|Süß
-KARDAMOM|Gewürz|Kapsel|Grün|Indien
 LAUCH|Gemüse|Suppe|Lange Zwiebel|Grün
 MANGOLD|Blatt|Gemüse|Stiel|Grün
-YAMSWURZEL|Knolle|Wurzel|Suppe|Karibik
-ZUCKERMAIS|Mais|Körner|Dose|Salat
 BOHNE|Hülsenfrucht|Kidney|Schote|Ranke
 SAUBOHNE|Hülsenfrucht|Schote|Grün|Dicke
-AMARANT|Korn|Anden|Pseudogetreide|Gesund
 GERSTE|Getreide|Bier|Korn|Malz
 ROGGEN|Getreide|Brot|Korn|Whisky
 HIRSE|Getreide|Vögel|Korn|Klein
-ERDNUSSFLIPS|Snack|Tüte|Knabbern|Erdnuss
 CASHEW|Nuss|Gebogen|Snack|Kerne
 PINIENKERN|Pinie|Samen|Pesto|Zapfen
 SESAM|Samen|Brötchen|Öl|Öffne dich
-LEINSAMEN|Lein|Samen|Ballaststoffe|Öl
 CHIA|Samen|Pudding|Wasser|Omega
 CHIHUAHUA|Hund|Winzig|Mexiko|Kläffer
 DALMATINER|Hund|Flecken|101|Feuerwehr
@@ -302,7 +293,6 @@ DOBERMANN|Hund|Wache|Schwarz|Ohren
 BEAGLE|Hund|Snoopy|Spürnase|Ohren
 WINDHUND|Hund|Schnell|Rennen|Schlank
 BOXER|Hund|Schnauze|Deutsch|Verspielt
-DACKEL|Wurstel|Lang|Kurze Beine|Dackelblick
 HUSKY|Hund|Schlitten|Blaue Augen|Schnee
 LABRADOR|Hund|Blindenhund|Golden|Schwimmer
 MASTIFF|Hund|Riesig|Wache|Herde
@@ -318,11 +308,9 @@ ESSSTÄBCHEN|Chinesisch|Sushi|Paar|Holz
 MÜSLISCHALE|Schale|Suppe|Müsli|Frühstück
 KAFFEEMÜHLE|Kaffee|Bohnen|Mahlen|Kurbel
 BEISSZANGE|Zange|Schmied|Greifen|Nägel
-RASPEL|Feile|Holz|Raspeln|Tischler
 SICHEL|Mähen|Gebogen|Weizen|Hammer
 SENSE|Tod|Lange Klinge|Mähen|Gras
 MACHETE|Dschungel|Schneiden|Zuckerrohr|Klinge
-DICHTUNG|Ring|Gummi|Wasserhahn|Undicht
 KITT|Risse|Fenster|Füllen|Paste
 HANDSCHUHE|Hände|Kalt|Finger|Paar
 STRICKMÜTZE|Wolle|Kopf|Kalt|Bommel
@@ -471,7 +459,6 @@ FRISBEE|Scheibe|Werfen|Strand|Hund
 WIPPBRETT|Spielplatz|Auf und ab|Kinder|Brett
 BASSTROMMEL|Trommel|Groß|Pedal|Kapelle
 BECKENPAAR|Schlagzeug|Metall|Krachen|Zusammenschlagen
-PANFLÖTE|Flöte|Anden|Rohre|Blasen
 KESSELPAUKE|Trommel|Orchester|Kupfer|Kessel
 TRETROLLER|Räder|Lenker|Elektro|Fuß
 LONGBOARD|Brett|Rollen|Cruisen|Lang

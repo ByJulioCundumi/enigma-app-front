@@ -1,12 +1,8 @@
-# 4001
-CROGIOLO|Fondere|Metallo|Alchimia|Miscuglio
-CERALACCA|Sigillo|Lettera|Rossa|Antico
 OCCHIALINO|Occhio|Lente|Aristocratico|Vetro
 CORRETTORE|Bianco|Errore|Inchiostro|Coprire
 ATTIZZATOIO|Camino|Brace|Ferro|Rimestare
 SIFONE|Lavandino|Intasato|Acqua sporca|Tubo
 TESTIERA|Letto|Schienale|Cuscino|Legno
-SOTTOVESTE|Gonna|Sotto|Pizzo|Nonna
 FRAC|Coda|Elegante|Papillon|Gala
 LEGGINGS|Aderenti|Gambe|Palestra|Elastici
 CAPPELLO DURO|Bombetta|Chaplin|Rotondo|Inglese
@@ -17,7 +13,6 @@ VELCRO|Chiusura|Strappo|Scarpe|Rumore
 ASOLA|Bottone|Buco|Camicia|Cucire
 FILATOIO|Filare|Lana|Bella addormentata|Fuso
 BRUGOLA|Vite|Esagonale|Ikea|Attrezzo
-BATTIPORTA|Porta|Bussare|Colpo|Bronzo
 PENTOLINO|Pentola|Cucina|Stufato|Manico
 FORNELLO|Cucina|Fuoco|Fiamma|Gas
 SPAZZOLONE|Pavimento|Secchio|Bagnato|Pulire
@@ -26,7 +21,6 @@ SOROBAN|Contare|Palline|Antico|Calcolare
 SELCIATO|Strada|Pietra|Sanpietrini|Centro storico
 DISTILLATORE|Distillare|Grappa|Rame|Gocce
 ALCOVA|Camera|Letto|Nicchia|Intimo
-BISACCIA|Borsa|Cavallo|Asino|Doppia
 AMIDO|Stirare|Camicia|Rigido|Mais
 AMULETO|Fortuna|Protezione|Ciondolo|Talismano
 AMO|Pesca|Gancio|Esca|Canna
@@ -39,9 +33,7 @@ ABBEVERATOIO|Acqua|Animali|Fontana|Bere
 TANICA|Benzina|Plastica|Acqua|Contenitore
 LOGBOOK|Nave|Bussola|Capitano|Registro
 BOMBOLA|Gas|Cucina|Butano|Cambiare
-NAPPA|Ornamento|Frangia|Tocco|Pendente
 CARAFFA|Acqua fresca|Vetro|Beccuccio|Versare
-BRIGLIA|Cavallo|Redini|Morso|Testa
 CALDERONE|Strega|Pozione|Ferro|Fuoco
 CALZASCARPE|Scarpa|Tallone|Infilare|Aiuto
 LUCERNA|Olio|Luce|Antica|Fiamma
@@ -55,7 +47,6 @@ CIOTOLA|Zuppa|Riso|Fonda|Cereali
 CUNEO|Fermare|Porta|Legno|Triangolo
 VOLTA|Tetto|Chiesa|Arco|Sistina
 ARGINE|Acqua|Muro|Fiume|Contenere
-BALDACCHINO|Letto|Tessuto|Principessa|Colonne
 BOCCAPORTO|Nave|Apertura|Ponte|Sottomarino
 STUOIA|Spiaggia|Yoga|Arrotolare|Paglia
 STAFFA|Cavallo|Piede|Montare|Sella
@@ -63,7 +54,6 @@ FEDERA|Cuscino|Tessuto|Coprire|Letto
 CEPPI|Prigioniero|Catena|Caviglia|Ferro
 FERRATURA|Cavallo|Ferro|Fortuna|Zoccolo
 CASSETTINA|Risparmi|Monete|Fessura|Spiccioli
-TURIBOLO|Chiesa|Fumo|Dondolare|Incenso
 GABBIA|Uccello|Sbarre|Leone|Chiuso
 SCUDISCIO|Domatore|Cuoio|Cavallo|Schiocco
 PENTOLONE|Pentola|Obelix|Pozione|Coperchio
@@ -74,13 +64,11 @@ CATINO|Acqua|Lavare|Bacinella|Piedi
 PARASOLE|Sole|Spiaggia|Ombra|Sabbia
 FERMACAPELLI|Capelli|Fermaglio|Nero|Sottile
 PETTINESSA|Capelli|Flamenco|Mantiglia|Ornamento
-PERNO|Vite|Dado|Metallo|Unire
 TORCHIO|Schiacciare|Uva|Olio|Pressa
 TAPPO|Bottiglia|Sughero|Vino|Chiudere
 VASETTO|Marmellata|Vetro|Coperchio|Conserva
 GIARA|Argilla|Olio|Vino|Pirandello
 ORCIO|Argilla|Anfora|Recipiente|Archeologia
-PICCONE|Piccozza|Scavare|Minatore|Pala
 SABOT|Legno|Olanda|Scarpa|Infermiera
 TUTORE|Braccio rotto|Osso|Immobilizzare|Bendaggio
 FERMAGLIO|Spillatrice|Carta|Metallo|Unire
@@ -89,7 +77,6 @@ MARCATORE|Fluorescente|Testo|Giallo|Sottolineare
 LAPIS|Scrivere|Legno|Cancellare|Punta
 PORTAMINE|Mina|Clic|Disegno tecnico|Ricarica
 ACCORDATORE|Pianoforte|Strumento|Nota|Regolare
-CORISTA|Forchetta|La|Vibrazione|Accordare
 AMPLI|Chitarra|Volume|Cassa|Elettrico
 JUKEBOX|Monete|Canzoni|Bar|Dischi
 ALTOPARLANTI|Suono|Musica|Casse|Volume
@@ -99,7 +86,6 @@ EMOTICON|Faccina|Messaggio|Sorriso|Chat
 HARDWARE|Computer|Componenti|Fisico|Software
 LATTA|Metallo|Scatola|Conserva|Stagno
 CAUCCIU|Albero|Gomma|Elastico|Pneumatico
-# 4101
 MARMITTA|Auto|Fumo|Moto|Silenziatore
 STRISCE|Pedoni|Zebre|Attraversare|Strada
 GUARDRAIL|Strada|Metallo|Curva|Protezione
@@ -109,7 +95,6 @@ CARAVAN|Rimorchio|Campeggio|Coda|Carovana
 SCAVATRICE|Lama|Scavare|Cantiere|Cingoli
 MIETITREBBIA|Grano|Campo|Macchina|Raccolto
 SEGGIOVIA|Sci|Montagna|Salire|Cavo
-AEROSTATO|Pallone|Aria calda|Volare|Cesta
 DIRIGIBILE|Zeppelin|Gas|Volare|Hindenburg
 DELTAPLANO|Volare|Aliante|Montagna|Imbracatura
 PORTAEREI|Nave|Aerei|Marina|Pista
@@ -183,9 +168,7 @@ OTTAGONALE|Otto|Lati|Stop|Figura
 ELLISSE|Ovale|Orbita|Curva|Pianeta
 SPIRA|Lumaca|Girare|Vortice|Molla
 PARABOLA|Curva|Lancio|Gesù|Antenna
-IPERBOLE|Esagerazione|Curva|Figura retorica|Matematica
 DIAGONALE|Linea|Inclinata|Angolo|Quadrato
-SPIGOLO|Bordo|Cubo|Linea|Tavolo
 ANGOLO RETTO|Novanta gradi|Squadra|Angolo|Perpendicolare
 FLUORO|Denti|Dentifricio|Gas|Elemento
 ARGON|Gas nobile|Elemento|Lampadina|Inerte
@@ -194,71 +177,27 @@ SILICIO|Chip|Valle|Sabbia|Elemento
 CALCESTRUZZO|Cemento|Costruzione|Armato|Grigio
 BITUME|Strada|Nero|Catrame|Via
 CRISTALLO|Finestra|Trasparente|Rompere|Murano
-GAGATE|Nero|Pietra|Lucido|Gioiello
 SATIN|Tessuto|Lucido|Satinato|Liscio
 BLU COBALTO|Blu|Metallo|Elemento|Batteria
 MAGNESIO|Minerale|Elemento|Crampi|Metallo
-MALACHITE|Verde|Minerale|Pietra|Rame
 TALCO|Polvere|Neonato|Morbido|Minerale
-# 4201
-ALTIPIANO|Pianoro|Ande|Bolivia|Altitudine
 SPELONCA|Caverna|Roccia|Buia|Azzurra
 MANGROVIA|Palude|Uccelli|Granchi|Acqua salata
-PROMONTORIO|Capo|Altura|Costa|Mare
-VORAGINE|Abisso|Grotta|Verticale|Profonda
-FALDA|Acqua|Sotterranea|Pozzo|Freatica
 STALATTITE|Grotta|Soffitto|Calcare|Gocce
 STALAGMITE|Grotta|Pavimento|Calcare|Colonna
 SLAVINA|Neve|Montagna|Valanga|Pericolo
-CULMINE|Punto più alto|Cielo|Verticale|Apice
-PUNTO BASSO|Punto opposto|Sotto|Piedi|Zenit
-ISOTOPO|Atomo|Neutroni|Radioattivo|Carbonio 14
-CATALISI|Reazione|Chimica|Accelerare|Enzima
 MUTAZIONE|Gene|Cambiamento|DNA|Evoluzione
 FOTOSINTESI|Piante|Luce|Clorofilla|Ossigeno
 SPETTRO|Fantasma|Luce|Colori|Arcobaleno
 FREQUENZA|Radio|Hertz|Onda|Ripetizione
 DECIBEL|Suono|Rumore|Unità|Volume
-OHM|Resistenza|Unità|Elettricità|Omega
-AMPERE|Corrente|Unità|Elettricità|Amperometro
 NEWTON|Mela|Gravità|Forza|Fisico
-KELVIN|Temperatura|Zero assoluto|Scala|Unità
 ROVER|Marte|Robot|Ruote|Esplorare
 AUREOLA|Luce|Santo|Anello|Angelo
-MEANDRO|Fiume|Curva|Serpeggiare|Valle
-ANTICICLONE|Alta pressione|Bel tempo|Sole|Azzorre
 ETTARO|Terreno|Superficie|Campo|Diecimila metri
-LOGARITMO|Matematica|Esponente|Base|Scala
 CARATO|Oro|Diamante|Purezza|Peso
-CIANO|Blu|Verde|Stampante|Colore
-TARSIO|Occhi grandi|Primate|Filippine|Notturno
-AYE AYE|Lemure|Madagascar|Dito lungo|Notturno
-GERBILLO|Roditore|Deserto|Saltare|Coda lunga
-ZIBETTO|Caffè|Felino|Asia|Macchie
-GENETTA|Macchie|Coda a strisce|Notturna|Agile
-MOFETTA|Furetto|Odore|Mustelide|Bosco
-BALENOTTERA|Balena|Fanoni|Gigante|Comune
-NUMBAT|Australia|Termiti|Strisce|Marsupiale
-FENNEC|Volpe|Deserto|Orecchie grandi|Sahara
-MANUL|Gatto|Mongolia|Peloso|Selvatico
-IRBIS|Leopardo|Nevi|Himalaya|Grigio
 PANDA ROSSO|Bambù|Himalaya|Coda|Rossiccio
-ADDAX|Antilope|Deserto|Corna|Sahara
-ORICE|Antilope|Corna lunghe|Deserto|Arabia
-BUCERO|Becco|Casco|Uccello|Tropicale
-JABIRU|Cicogna|Calvo|Africa|Spazzino
-KOOKABURRA|Australia|Risata|Uccello|Martin pescatore
-CENERINO|Pappagallo|Parlare|Grigio|Coda rossa
-GHIANDAIA|Uccello|Ghiande|Blu|Imitare
-RIGOGOLO|Uccello|Giallo|Canto|Nido appeso
-COATI|Muso|Coda a strisce|America|Procione
-MARTORA|Mustelide|Pelliccia|Bosco|Albero
-KUDU|Antilope|Corna a spirale|Africa|Strisce
-SERVAL|Felino|Orecchie|Africa|Salto
-LUCANO|Coleottero|Corna|Mandibole|Bosco
-ECHIDNA|Aculei|Uova|Australia|Muso
 TOPORAGNO|Piccolo|Insettivoro|Muso|Topo
-GHIOTTONE|Mustelide|Feroce|Artico|Ingordo
 PESCE SPADA|Rostro|Mare|Veloce|Pesca
 RAZZA|Pesce|Piatta|Pungiglione|Mare
 PESCE PALLA|Gonfiarsi|Veleno|Fugu|Spine
@@ -267,18 +206,13 @@ PAPPAGALLINO|Uccello|Gabbia|Verde|Cocorita
 PICCHIO|Uccello|Becco|Tronco|Falegname
 CAVIETTA|Roditore|Animale|Esperimento|Piccolo
 INDIVIA|Foglia|Amara|Insalata|Belga
-DRAGONCELLO|Erba|Bernese|Estragone|Aromatico
-ASSENZIO|Liquore|Verde|Fata verde|Anice
 PANCETTA|Maiale|Lardo|Bacon|Carbonara
 KEFIR|Latte|Fermentato|Yogurt|Bevanda
 MUESLI|Cereali|Avena|Colazione|Noci
-PATATA DOLCE|Dolce|Arancione|Arrosto|Tubero
 CIPOLLINA|Verde|Cipolla|Erba|Sottile
-SEDANO RAPA|Radice|Bianca|Carota|Inverno
 FAGIOLINO|Verde|Fagiolo|Legume|Sottile
 PASTA SFOGLIA|Pasta|Strati|Burro|Croissant
 MOUSSE|Cioccolato|Spuma|Dessert|Soffice
-POLENTINA|Mais|Nord Italia|Farina|Gialla
 PANNA COTTA|Dessert|Stampo|Caramello|Panna
 SASHIMI|Pesce|Crudo|Giappone|Soia
 SOUFFLE|Uovo|Forno|Gonfia|Francese
@@ -290,18 +224,11 @@ NOCE MOSCATA|Spezia|Grattugiare|Besciamella|Aromatica
 MENTUCCIA|Mojito|Foglia|Tè|Fresca
 INFUSO|Tisana|Nervi|Tiglio|Calmare
 ENSAIMADA|Maiorca|Spirale|Zucchero|Brioche
-ROTOLO|Torta|Arrotolato|Marmellata|Farcito
-ZAMBIA|Lusaka|Cascate Vittoria|Rame|Africa
 NAMIBIA|Windhoek|Deserto|Dune|Africa
-MALI|Bamako|Timbuctù|Niger|Sahel
-FIGI|Isole|Pacifico|Suva|Rugby
 BELIZE|America centrale|Barriera|Caraibi|Maya
 CANDELOTTO|Ghiaccio|Tetto|Appeso|Punta
-SCIROCCO|Vento|Sahara|Caldo|Mediterraneo
-MAESTRALE|Vento|Provenza|Freddo|Nord-ovest
 SUGHERA|Albero|Sughero|Corteccia|Tappi
 LECCIO|Albero|Ghiande|Sempreverde|Quercia
-# 4301
 MEDIOLANUM|Italia|Moda|Duomo|Lombardia
 OPORTO|Portogallo|Vino|Douro|Ponti
 MARSIGLIA|Francia|Porto|Mediterraneo|Bouillabaisse
@@ -311,7 +238,6 @@ BAVIERA|Germania|Birra|Oktoberfest|Monaco
 AMBURGO|Germania|Porto|Elba|Hamburger
 FRANCOFORTE|Germania|Banche|Salsiccia|Grattacieli
 SALISBURGO|Austria|Mozart|Festival|Alpi
-CRACOVIA|Polonia|Castello|Wawel|Medievale
 DUBROVNIK|Croazia|Mura|Adriatico|Game of Thrones
 ZURIGO|Svizzera|Banche|Lago|Orologi
 COPENAGHEN|Danimarca|Sirenetta|Tivoli|Biciclette
@@ -341,7 +267,6 @@ NAIROBI|Kenya|Safari|Capitale|Parco nazionale
 CUZCO|Perù|Inca|Ande|Ombelico del mondo
 ZANZIBAR|Isola|Spezie|Tanzania|Freddie Mercury
 MELBOURNE|Australia|Tennis|Tram|Caffè
-ROTORUA|Nuova Zelanda|Geyser|Maori|Vulcani
 NEW YORK|Grande Mela|Grattacieli|Broadway|Central Park
 BOSTON|Tè|Harvard|Maratona|Massachusetts
 LAS VEGAS|Casinò|Nevada|Deserto|Scommesse
@@ -393,32 +318,21 @@ TROLL|Ponte|Norvegia|Mostro|Internet
 NESSIE|Loch Ness|Mostro|Scozia|Leggenda
 BACCO|Vino|Dio|Roma|Festa
 EROS|Amore|Frecce|Cupido|Dio
-NIKE|Vittoria|Dea|Ali|Samotracia
 ISIDE|Dea|Egitto|Osiride|Magia
 QUETZALCOATL|Serpente piumato|Azteco|Dio|Vento
-DEMETRA|Raccolto|Dea|Persefone|Grano
-FREYA|Nordica|Dea|Amore|Gatti
 ARPIA|Donna uccello|Mostro|Artigli|Greca
 FAUNO|Bosco|Capra|Flauto|Romano
 SANTORINI|Grecia|Isola|Case bianche|Vulcano
 TENERIFE|Canarie|Teide|Isola|Carnevale
-# 4401
-CANTATA|Bach|Coro|Voci|Opera
-ORATORIO|Händel|Messia|Coro|Religioso
 REQUIEM|Mozart|Messa|Morti|Funerale
 NOTTURNO|Chopin|Notte|Pianoforte|Romantico
 JINGLE|Pubblicità|Melodia|Orecchiabile|Radio
 CHIAVE DI FA|Pentagramma|Simbolo|Musica|Note
-SEMICROMA|Nota|Veloce|Croma|Musica
-ARPEGGIATO|Accordo|Note|Chitarra|Spezzato
 OTTAVA|Otto|Note|Scala|Do
 TENORINO|Voce|Pavarotti|Opera lirica|Maschile
 BARITONO|Voce|Grave|Opera lirica|Uomo
 SOPRANO|Voce|Acuta|Donna|Opera lirica
-CONTRALTO|Voce|Grave|Femminile|Coro
 FALSETTO|Voce|Acuta|Bee Gees|Forzata
-MINUETTO|Danza|Mozart|Elegante|Corte
-CAPOTASTO|Chitarra|Tasto|Tonalità|Morsetto
 CARBONCINO|Disegno|Nero|Schizzo|Bastoncino
 AUTORITRATTO|Pittore|Se stesso|Frida|Specchio
 PAESAGGIO|Montagne|Veduta|Campagna|Pittura
@@ -427,26 +341,20 @@ VIGNETTA|Fumetto|Riquadro|Disegno|Striscia
 NUVOLETTA|Fumetto|Parole|Supereroi|Striscia
 BUSTO|Scultura|Testa|Spalle|Marmo
 RILIEVO|Scultura|Parete|Sporgente|Mappa
-LITOGRAFIA|Pietra|Incisione|Stampa|Arte
-SERIGRAFIA|Magliette|Telaio|Warhol|Stampare
 BAROCCO|Stile|Ornato|Bernini|Seicento
 GOTICO|Cattedrale|Archi acuti|Vetrate|Cupo
 ROMANICO|Arco a tutto sesto|Chiesa|Medievale|Muri spessi
 RINASCIMENTO|Leonardo|Firenze|Umanesimo|Quattrocento
 CUBISMO|Picasso|Forme|Geometria|Braque
 SURREALISMO|Dalí|Sogni|Orologi molli|Magritte
-DADAISMO|Assurdo|Avanguardia|Duchamp|Antiarte
 REALISMO|Realtà|Stile|Courbet|Fedele
 ROMANTICISMO|Sentimento|Ottocento|Leopardi|Passione
 MINIMALISMO|Meno è meglio|Semplice|Design|Essenziale
 POP ART|Warhol|Lattine|Colori|Fumetti
 FARSA|Commedia|Inganno|Bugia|Teatro
 DIALOGO|Conversazione|Due|Parlare|Teatro
-RETROSCENA|Teatro|Dietro|Sipario|Palcoscenico
 PALCHETTO|Teatro|Balconata|Opera lirica|Posti
 PLATEA|Teatro|Poltrone|Sotto|Pubblico
-SUGGERITORE|Teatro|Sussurrare|Battute|Nascosto
-ATTREZZERIA|Teatro|Oggetti|Scena|Attrezzista
 COSTUMI|Abiti|Teatro|Travestimento|Guardaroba
 SCRIPT|Film|Battute|Scrivere|Scene
 CAST|Attori|Film|Ruoli|Interpreti
@@ -460,7 +368,6 @@ THRILLER|Suspense|Film|Paura|Intrigo
 EPOPEA|Poema|Eroi|Omero|Saga
 CODARDIA|Paura|Fifone|Fuggire|Coraggio
 CAUTELA|Attenzione|Giudizio|Virtù|Precauzione
-TEMPERANZA|Moderazione|Virtù|Calma|Equilibrio
 SINCERITA|Verità|Onesto|Franco|Bugia
 PUNTUALITA|Ora|Orologio|Arrivare|Ritardo
 DISCIPLINA|Ordine|Regole|Costanza|Esercito
@@ -475,31 +382,15 @@ INFLESSIONE|Pronuncia|Straniero|Regione|Parlata
 DECRETO|Legge|Governo|Ordine|Firmare
 DIMISSIONI|Lavoro|Lasciare|Liquidazione|Disoccupato
 BAGAGLIERIA|Bagagli|Stazione|Armadietto|Deposito
-CLAUSTRO|Monastero|Cortile|Portici|Colonne
-FORCA|Esecuzione|Palco|Boia|Impiccagione
-GOGNA|Castigo|Piazza|Vergogna|Berlina
-PALA D ALTARE|Altare|Chiesa|Dipinti|Dorata
 SIGLA|Firma|Scarabocchio|Iniziali|Tratto
-COCCARDA|Distintivo|Colori|Patria|Nastro
 SCALINATA|Scale|Esterno|Grande|Piazza di Spagna
-PORTICATO|Arco|Portico|Colonne|Bologna
 CASSAPANCA|Baule|Legno|Riporre|Coperchio
-GALEA|Nave|Rematori|Schiavi|Romana
-GARITTA|Sentinella|Casotto|Guardia|Caserma
-GUANTO D ARME|Armatura|Mano|Cavaliere|Acciaio
-REDINGOTE|Giacca|Lunga|Ottocento|Elegante
-RAGANELLA|Rumore|Girare|Settimana santa|Legno
 MANSARDA|Soffitta|Armadio|Sopra|Riporre
 GIOIELLO|Gemma|Prezioso|Tesoro|Portagioie
 ALCHIMIA|Oro|Pietra filosofale|Trasmutare|Magia
 BRACE|Fuoco|Rossa|Carbone|Grigliata
 SEGHERIA|Legno|Tronchi|Sega|Assi
-TELAIETTO|Ricamo|Cornice|Tessuto|Tela
 BOCCHINO|Strumento|Pipa|Sigaretta|Labbra
 PLUVIALE|Tetto|Acqua|Pioggia|Tubo
-CARBONAIA|Carbone|Cantina|Deposito|Nero
 MANGIATOIA|Animali|Mangime|Uccelli|Cibo
-TORBIERA|Muschio|Palude|Combustibile|Irlanda
-TROMBA D ARIA|Acqua|Tornado|Mare|Vortice
-FORTUNALE|Tempesta|Vento|Forte|Improvviso
 ULIVO|Olive|Albero|Pace|Mediterraneo

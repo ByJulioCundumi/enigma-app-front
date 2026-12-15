@@ -1,0 +1,500 @@
+BRACCIOLI|Piscina|Bambino|Gonfiabili|Galleggiare
+ABBRONZATURA|Sole|Pelle scura|Estate|Spiaggia
+CIABATTE|Spiaggia|Piede|Gomma|Estate
+FUOCHERELLO|Fuoco|Campeggio|Legna|Notte
+DOLCETTO|Dolciume|Bianco|Soffice|Fuoco
+ANTIZANZARE|Zanzare|Spray|Punture|Estate
+PUNTURA|Zanzara|Bolla|Prurito|Ape
+CESTA|Picnic|Vimini|Manico|Portare
+CUBETTO|Ghiaccio|Bibita|Freddo|Freezer
+SACCO A PELO|Campeggio|Cerniera|Notte|Tenda
+PALMA DA COCCO|Palma|Frutto|Tropicale|Isola
+CHIRINGUITO|Spiaggia|Bar|Bevande|Estate
+MARE MOSSO|Spiaggia|Pericolo|Bandiera rossa|Bagnino
+SURFISTA|Onde|Tavola|Mare|Sport
+TAVOLA DA SURF|Onde|Mare|Sport|Equilibrio
+MOTO D ACQUA|Mare|Velocità|Motore|Estate
+PONTILE|Barche|Molo|Fiume|Salire
+CREPUSCOLO|Sera|Arancione|Orizzonte|Sole che cala
+LUNA PIENA|Notte|Rotonda|Lupo|Cielo
+LUNA NUOVA|Notte|Buia|Fase|Non si vede
+ALTA MAREA|Mare|Spiaggia|Luna|Salire
+GOCCIA|Nuvola|Acqua|Cadere|Pioggia
+FIOCCO DI NEVE|Inverno|Bianco|Freddo|Cristallo
+PALLA DI NEVE|Inverno|Lanciare|Bianca|Gioco
+ONDATA DI GELO|Inverno|Temperatura|Coprirsi|Ghiaccio
+MALTEMPO|Tempesta|Vento|Mare|Pioggia
+DECOLLO|Aereo|Pista|Salire|Aeroporto
+ATTERRAGGIO|Aereo|Scendere|Pista|Ruote
+TURBOLENZA|Aereo|Scossoni|Cintura|Volo
+FINESTRINO|Aereo|Sedile|Guardare|Nuvole
+COPILOTA|Aereo|Cabina|Aiutante|Volare
+CABINA PILOTI|Pilota|Aereo|Comandi|Chiusa
+BAGAGLIO|Valigie|Viaggio|Aeroporto|Imbarcare
+EQUIPAGGIO|Aereo|Hostess|Nave|Squadra
+SCALO|Volo|Sosta|Coincidenza|Aeroporto
+RITARDO|Volo|Tardi|Aspettare|Ora
+ANNULLO|Volo|Sospendere|Cancellare|Piano
+RILEVATORE|Metalli|Aeroporto|Bip|Sicurezza
+SCUOLA GUIDA|Patente|Guidare|Istruttore|Esame
+FORATURA|Ruota|Chiodo|Aria|Auto
+CROCEVIA|Strade|Semaforo|Angolo|Attraversare
+CEDI IL PASSO|Cartello|Triangolo|Traffico|Precedenza
+STOP|Cartello|Rosso|Ottagono|Fermarsi
+SENSO UNICO|Strada|Freccia|Traffico|Direzione
+SCORCIATOIA|Strada|Corta|Veloce|Attraversare
+DEVIAZIONE|Strada|Lavori|Altro percorso|Cartello
+ORA DI PUNTA|Traffico|Ingorgo|Mattina|Gente
+INCIDENTE|Scontro|Auto|Ambulanza|Ferito
+AMMACCATURA|Auto|Colpo|Carrozzeria|Infossato
+POLLICE IN SU|Autostop|Strada|Viaggiare|Gratis
+ADDOMINALI|Pancia|Esercizio|Pavimento|Tartaruga
+FLESSIONI|Braccia|Pavimento|Esercizio|Petto
+SQUAT|Gambe|Accovacciarsi|Esercizio|Glutei
+STRETCHING|Muscoli|Prima|Flessibilità|Yoga
+TUTA|Vestito|Sport|Pantaloni|Comoda
+MASSAGGI|Schiena|Mani|Rilassare|Olio
+DIETA|Mangiare|Peso|Dimagrire|Verdura
+ACIDO LATTICO|Dolore|Muscoli|Giorno dopo|Esercizio
+POSTUMI|Alcol|Mal di testa|Mattina|Festa
+PARACETAMOLO|Pastiglia|Febbre|Dolore|Farmacia
+IBUPROFENE|Pastiglia|Infiammazione|Dolore|Farmacia
+GOCCE|Occhi|Flacone|Medicina|Poche
+FASTIDIO|Dolore|Lieve|Scomodo|Seccatura
+COLLUTORIO|Bocca|Denti|Liquido|Sputare
+FFP|Viso|Virus|Coprire|Medico
+INTERDENTALE|Denti|Filo|Pulire|Dentista
+OCCHIAIE|Occhi|Sonno|Scure|Stanchezza
+FOSSETTE|Guance|Sorriso|Buco|Viso
+PELATO|Testa|Senza capelli|Lucida|Nonno
+ELASTICINO|Capelli|Gomma|Coda|Legare
+SMALTO UNGHIE|Unghie|Colore|Dita|Manicure
+TAGLIAUNGHIE|Dita|Tagliare|Piccolo|Igiene
+ASCIUGAMANO|Bagno|Appendere|Asciugarsi|Spugna
+TAPPETINO|Mouse|Bagno|Pavimento|Piccolo
+PIANTA|Solletico|Pavimento|Camminare|Piede
+CASSAFORTE|Soldi|Combinazione|Banca|Sicurezza
+CELLA|Prigione|Sbarre|Prigioniero|Castello
+SBARRE|Carcere|Ferro|Finestra|Gabbia
+FALSA PISTA|Detective|Inganno|Mistero|Depistare
+TORNELLO|Metro|Girare|Ingresso|Passare
+CONTANTI|Banconote|Monete|Pagare|Carta
+RESTO|Pagare|Avanzo|Negozio|Monete
+CARRETTO|Supermercato|Ruote|Spingere|Spesa
+NUMERO|Scarpe|Grande|Piede|Misura
+COMMESSO|Negozio|Servire|Vendere|Bancone
+CASSIERA|Supermercato|Incassare|Cassa|Scontrino
+RESPONSABILE|Capo|Negozio|Gestore|Turno
+PADRONE|Proprietario|Casa|Cane|Azienda
+SOCIO|Club|Azienda|Collega|Tessera
+IMPRENDITORE|Affari|Azienda|Soldi|Cravatta
+SLIDE|Diapositive|Riunione|Parlare|Schermo
+DIAPOSITIVA|Presentazione|Schermo|Proiettore|Avanti
+CLESSIDRA|Tempo|Vetro|Girare|Sabbia
+PENDOLA|Ora|Appeso|Lancette|Parete
+TOURNEE|Concerto|Città|Band|Viaggiare
+TAPPETO ROSSO|Famosi|Prima|Foto|Gala
+AUTOGRAFO|Firma|Famoso|Fan|Carta
+FAN|Ammiratore|Cantante|Poster|Seguace
+PAPARAZZI|Foto|Famosi|Nascosto|Rivista
+RIVISTA|Edicola|Copertina|Pagine|Mensile
+TITOLO|Giornale|Notizia|Grande|Prima pagina
+NOTIZIA|Giornale|Telegiornale|Informazione|Oggi
+EPISODIO|Serie|Capitolo|Guardare|Stagione
+STAGIONE|Serie|Episodi|Estate|Anno
+SERIE TV|Televisione|Episodi|Guardare|Personaggi
+SPOILER|Finale|Raccontare|Film|Rovinare
+MULTIPRESA|Prese|Cavo|Diverse|Corrente
+BLACKOUT|Luce|Buio|Interruzione|Candele
+GENERATORE|Elettricità|Motore|Benzina|Emergenza
+FOTOVOLTAICO|Tetto|Sole|Energia|Pannello
+SBARRAMENTO|Fiume|Acqua|Bacino|Muro
+PALO DI LEGNO|Strada|Cavi|Legno|Alto
+TOMBINO|Strada|Topi|Sotterraneo|Acqua sporca
+GAMBA DI LEGNO|Pirata|Gamba|Legno|Zoppo
+TESCHIO|Cranio|Pirata|Osso|Halloween
+PALETTO|Vampiro|Legno|Conficcare|Punta
+POZIONE|Strega|Magica|Calderone|Bere
+INCANTESIMO|Magia|Strega|Bacchetta|Formula
+MASCHERONE|Viso|Costume|Nascondere|Carnevale
+ZORRO|Occhi|Maschera|Spada|Eroe
+BENDA NERA|Occhio|Pirata|Coprire|Cucire
+FAMIGLIA|Genitori|Figli|Fratelli|Casa
+PARENTE|Famiglia|Zio|Cugino|Sangue
+GEMELLE|Uguali|Sorelle|Nascere|Stesso giorno
+FESTEGGIATO|Torta|Candeline|Regali|Festa
+TORTA NUZIALE|Piani|Sposi|Panna|Celebrazione
+DAMIGELLA|Matrimonio|Sposa|Amica|Vestito
+BOUQUET|Fiori|Sposa|Lanciare|Matrimonio
+FEDE NUZIALE|Dito|Oro|Sposarsi|Anello
+LUNA DI MIELE|Viaggio|Sposini|Matrimonio|Romantico
+CONFETTO|Dolce|Matrimonio|Zucchero|Battesimo
+DISCORSO|Parlare|Pubblico|Microfono|Matrimonio
+INVITO|Festa|Biglietto|Invitati|Matrimonio
+AUGURI|Compleanno|Biglietto|Congratulazioni|Natale
+INCARTO|Regalo|Carta|Strappare|Fiocco
+CAPPELLINO|Festa|Compleanno|Cono|Testa
+TROMBETTA|Festa|Soffiare|Carta|Fischietto
+SUOLA|Scarpa|Sotto|Gomma|Calpestare
+SOLETTA|Scarpa|Dentro|Piede|Comoda
+LUCIDO|Scarpe|Brillante|Nero|Spazzola
+LUSTRASCARPE|Scarpe|Brillare|Strada|Mestiere
+SGUAZZARE|Pozzanghera|Acqua|Schizzare|Bambino
+TIZZONE|Carbone|Rosso|Grigliata|Fuoco
+SENSORE FUMO|Soffitto|Bip|Incendio|Cucina
+ANTINCENDIO|Pompieri|Strada|Acqua|Rosso
+AMBULANZIERE|Ambulanza|Emergenza|Soccorso|Sanitario
+RAMPA|Sedia a rotelle|Salire|Inclinata|Skate
+POMELLO|Porta|Girare|Rotondo|Aprire
+MANICO|Girare|Mano|Leva|Antica
+SILICONE|Pistola|Incollare|Caldo|Fai da te
+LAVORI EDILI|Muratori|Costruzione|Gru|Mattoni
+GHIAIA|Pietre|Piccole|Vialetto|Cemento
+CIOTTOLO|Pietra|Fiume|Rotondo|Liscio
+SCATOLONE|Scatola|Marrone|Carta|Riciclare
+CAMBIO CASA|Scatoloni|Casa nuova|Camion|Cambiare
+IMBALLAGGIO|Proteggere|Pacco|Nastro|Spedizione
+INDIRIZZO|Via|Numero|Busta|Casa
+CAP|Numero|Lettera|Città|Busta
+ORDINAZIONE|Negozio online|Comprare|Pacco|Aspettare
+CONSEGNA|Corriere|Pacco|Ricevere|Domicilio
+COMPOSTA|Mela|Cotta|Purea|Dessert
+SPREMUTA|Arancia|Spremere|Bicchiere|Colazione
+MELASSA|Albero|Dolce|Pancake|Sciroppo
+ZUCCHERINO|Dolciume|Edicola|Bambini|Dolce
+FRUTTA SECCA|Noci|Mandorle|Spuntino|Sacchetto
+CETRIOLINO|Aceto|Verde|Hamburger|Piccolo
+SOPPRESSATA|Insaccato|Fette|Panino|Maiale
+FETTA|Prosciutto|Sottile|Formaggio|Tagliare
+GRATTUGIATO|Pasta|Pizza|Formaggio|Gratinare
+UOVO FRITTO|Padella|Tuorlo|Olio|Colazione
+CAPELLINI|Brodo|Sottili|Pasta|Minestra
+BRODO DI POLLO|Minestra|Caldo|Malato|Nonna
+POLLO ARROSTO|Forno|Domenica|Coscia|Dorato
+ALI DI POLLO|Pollo|Piccanti|Barbecue|Dita
+NUGGETS|Pollo|Impanato|Bambini|Fast food
+TRITA|Polpette|Hamburger|Carne|Ragù
+FIORENTINA|Carne|Filetto|Griglia|Manzo
+PANCARRE|Tramezzino|Fette|Morbido|Tostapane
+MOLLICA|Pane|Morbida|Dentro|Uccellini
+PORZIONE|Piatto|Bar|Condividere|Quantità
+APERITIVO|Prima di mangiare|Stuzzichini|Bar|Olive
+PRIMO PIATTO|Pranzo|Pasta|Menu|Iniziare
+LISTINO|Ristorante|Piatti|Scegliere|Prezzo
+SCONTRINO|Ristorante|Pagare|Cassa|Chiedere
+PRENOTAZIONE|Ristorante|Tavolo|Hotel|Chiamare
+COMMENSALE|Tavola|Mangiare|Invitato|Ristorante
+BUFFET|Libero|Servirsi|Hotel|Cibo
+DOPOCENA|Chiacchiere|Tavola|Caffè|Dopo cena
+CAFFELATTE|Colazione|Tazza|Marrone|Miscela
+DECAFFEINATO|Caffè|Senza|Notte|Dormire
+ZOLLETTA|Caffè|Cubetto|Dolce|Quadrata
+SACCARINA|Dolcificare|Senza zucchero|Pastiglia|Dieta
+PANNA MONTATA|Dessert|Bianca|Montare|Fragole
+SPEZIE|Cucina|Sapore|Cannella|Pepe
+COLORANTE|Colore|Cibo|Gocce|Artificiale
+AMIDO DI MAIS|Farina|Mais|Addensare|Salsa
+CIOTOLINA|Ciotola|Cereali|Rotonda|Minestra
+COPERCHIO|Pentola|Coprire|Cucina|Vapore
+CONTENITORE|Plastica|Cibo|Conservare|Coperchio
+STAGNOLA|Alluminio|Avvolgere|Panino|Lucida
+PELLICOLA|Plastica|Trasparente|Avvolgere|Cucina
+STECCHINO|Bastoncino|Denti|Ristorante|Legno
+CAPPA|Fumo|Cucina|Aspirare|Aria
+SPAZZATURA|Cucina|Coperchio|Sacchetto|Buttare
+RICICLAGGIO|Bidone|Verde|Plastica|Riutilizzare
+LATTINA|Bibita|Metallo|Conserva|Aprire
+CONFEZIONE|Recipiente|Prodotto|Plastica|Vuota
+PIATTO FONDO|Minestra|Cucchiaio|Profondo|Stoviglie
+INSALATIERA|Lattuga|Ciotola|Grande|Tavola
+STAMPO|Torta|Forno|Forma|Gelatina
+PIZZICO|Sale|Poco|Dita|Ricetta
+FILO D OLIO|Olio|Versare|Insalata|Sottile
+MANCIATA|Mano|Quantità|Riso|Prendere
+RONDELLA|Limone|Taglio|Rotonda|Sottile
+PEZZO|Pezzetto|Torta|Parte|Tagliare
+SCORZA|Limone|Grattugiare|Buccia|Arancia
+GUSCIO|Uovo|Noce|Rompere|Fuori
+SEMINO|Semente|Anguria|Piccolo|Sputare
+SOTTACETI|Aceto|Barattolo|Cetrioli|Cipolline
+COPERTURA|Cellulare|Tacche|Segnale|Chiamare
+DATI|Internet|Cellulare|Giga|Tariffa
+PROFILO|Social|Foto|Utente|Lato
+FOTO PROFILO|Social|Viso|Account|Immagine
+MI PIACE|Cuore|Pollice|Social|Post
+COMMENTO|Opinione|Scrivere|Post|Sotto
+CONDIVIDERE|Dividere|Amici|Social|Dare
+POST|Social|Pubblicare|Foto|Follower
+DIRETTA|In live|Trasmissione|Adesso|Televisione
+VIDEOCALL|Telecamera|Vedere|Parlare|Schermo
+SEGRETERIA|Messaggio|Chiamata|Registrare|Telefono
+SUONERIA|Chiamata|Suono|Cellulare|Melodia
+VIBRAZIONE|Cellulare|Tremolio|Silenzioso|Ronzio
+MODO AEREO|Cellulare|Disconnettere|Volo|Impostazioni
+CATTURA|Schermo|Immagine|Salvare|Screenshot
+ALBUM|Foto|Ricordi|Disco|Pagine
+FILTRO|Foto|Effetto|Social|Caffè
+ZOOM|Avvicinare|Fotocamera|Ingrandire|Obiettivo
+TIMER|Conto alla rovescia|Cucina|Minuti|Allarme
+SELFIE|Foto|Cellulare|Se stessi|Turista
+INSTALLARE|App|Programma|Scaricare|Mettere
+RIAVVIARE|Spegnere|Accendere|Computer|Ripartire
+SBLOCCARE|Cellulare|Password|Impronta|Schermo
+CODICE QR|Quadrato|Scansionare|Fotocamera|Menu
+SCANSIONARE|Documento|Copia|Macchina|Digitale
+FOGLIO|Carta|Bianco|Stampante|Pagina
+ANTIVIRUS|Computer|Proteggere|Programma|Minaccia
+OGGETTO|Email|Titolo|Tema|Messaggio
+DESTINATARIO|Email|Lettera|Riceve|Persona
+ALLEGARE|Email|File|Graffetta|Inviare
+INVIARE|Mandare|Email|Pulsante|Messaggio
+INOLTRARE|Email|Di nuovo|Messaggio|Passare
+ELIMINARE|Togliere|Gomma|Cestino|Tasto
+BLOCCARE|Contatto|Impedire|Schermo|Chiudere
+CHAT|Messaggi|Conversazione|Gruppo|Scrivere
+STICKER|Adesivo|Chat|Disegno|Divertente
+AUDIO|Suono|Messaggio|Registrare|Ascoltare
+NOTA AUDIO|Registrare|Chat|Parlare|Messaggio
+VISUALIZZATO|Letto|Messaggio|Doppia spunta|Blu
+ONLINE|Connesso|Internet|Chat|Adesso
+DISCONNESSO|Senza internet|Spento|Offline|Fuori
+SMART WORKING|Casa|Computer|Ufficio|Remoto
+TUTORIAL|Imparare|Video|Passaggi|Come fare
+CORSO ONLINE|Imparare|Internet|Lezioni|Certificato
+PARTITA|Gioco|Giocare|Vincere|Iniziare
+BOSS FINALE|Videogioco|Ultimo|Difficile|Livello
+VITA EXTRA|Videogioco|Cuore|Altra possibilità|Bonus
+PUNTEGGIO|Punti|Gioco|Record|Tabellone
+CLASSIFICA|Graduatoria|Primo|Posizioni|Lista
+MISSIONE|Obiettivo|Agente|Videogioco|Compiere
+GEMME|Pietre preziose|Gioco|Brillanti|Tesoro
+AGGIORNARE|Nuova versione|App|Scaricare|Migliorare
+STREAMER|Diretta|Videogiochi|Chat|Twitch
+YOUTUBER|Video|Canale|Iscritti|Internet
+ISCRITTO|Canale|Seguire|Rivista|Campanella
+TENDENZA|Moda|Social|Popolare|Adesso
+BALLO|Musica|Coppia|Muoversi|Festa
+COREOGRAFIA|Ballo|Passi|Prove|Gruppo
+BIRILLI|Bowling|Pista|Palla|Strike
+OTTOVOLANTE|Luna park|Vagoni|Urla|Velocità
+LOTTERIA|Sagra|Premi|Biglietti|Estrazione
+BANCARELLA|Fiera|Piccola|Stand|Legno
+TERRARIO|Vetro|Rettili|Tartaruga|Sabbia
+MOSTRA|Museo|Quadri|Visitare|Galleria
+PANORAMA|Vista|Foto|Ampia|Belvedere
+SOUVENIR|Viaggio|Ricordo|Negozio|Turista
+CALAMITA|Ricordo|Attaccare|Frigo|Viaggio
+GOMMINA|Matita|Errore|Astuccio|Rosa
+MATITE|Disegnare|Colorare|Astuccio|Legno
+COMPITO|Casa|Professore|Quaderno|Lavoro
+ESERCIZIO|Palestra|Libro|Correre|Praticare
+PROBLEMA|Matematica|Risolvere|Difficoltà|Soluzione
+RIASSUNTO|Breve|Testo|Studiare|Idee principali
+SCHEMA|Frecce|Studiare|Idee|Disegno
+TEMA|Scrivere|Testo|Argomento|Italiano
+LETTURA|Leggere|Libro|Comprensione|Ad alta voce
+BOCCIATO|Voto|Esame|Male|Recuperare
+PROMOSSO|Voto|Esame|Bene|Passare
+RECUPERO|Esame|Seconda volta|Settembre|Insufficienza
+ESAME FINALE|Ultimo|Studiare|Corso|Voto
+LIBRO DI TESTO|Materia|Scuola|Pagine|Zaino
+FINE ANNO|Giugno|Vacanze|Festa|Pagella
+FESTIVO|Giorno|Non lavorare|Calendario|Rosso
+GIORNO LIBERO|Riposo|Non lavorare|Vacanza|Permesso
+STRAORDINARI|Lavoro|In più|Pagare|Restare
+BUSTA PAGA|Stipendio|Mese|Azienda|Ricevuta
+STIPENDIO|Salario|Lavoro|Mese|Incassare
+BONUS|Natale|Dicembre|Soldi|In più
+DISOCCUPATO|Senza lavoro|Cercare|Ufficio|Curriculum
+GIORNATA|Lavoro|Ore|Giorno|Piena
+TURNO DI NOTTE|Lavorare|Buio|Ospedale|Guardia
+IMPIEGATA|Ufficio|Computer|Carte|Scrivania
+STAGISTA|Tirocinio|Studente|Imparare|Caffè
+FORNITORE|Azienda|Rifornisce|Vendere|Merce
+PROFITTO|Guadagno|Azienda|Soldi|Vantaggio
+PERDITE|Soldi|Affari|Meno|Rovina
+CONCORRENZA|Rivale|Azienda|Mercato|Gara
+LOGOTIPO|Marchio|Simbolo|Azienda|Design
+SPOT|Pubblicità|Televisione|Prodotto|Cartellone
+MANIFESTO|Muro|Annuncio|Poster|Attaccare
+VOLANTINO|Carta|Pubblicità|Informazioni|Distribuire
+BUONO SCONTO|Sconto|Ritagliare|Codice|Risparmiare
+PRENDI DUE|Offerta|Gratis|Comprare|Paghi uno
+SVENDITA|Saldi|Chiusura|Tutto|Economico
+BLACK FRIDAY|Novembre|Offerte|Venerdì|Acquisti
+SALUMERIA|Prosciutto|Salumi|Negozio|Formaggio
+JACKPOT|Lotteria|Natale|Milioni|Fortuna
+MILIONARIO|Ricco|Soldi|Lotteria|Villa
+RICCHEZZA|Soldi|Sorte|Ricco|Eredità
+LOCATORE|Affitto|Appartamento|Proprietario|Palazzo
+INQUILINO|Affitto|Appartamento|Abitare|Pagare
+CONDOMINIO|Vicini|Palazzo|Riunione|Gruppo
+PASSE PARTOUT|Apre tutto|Hotel|Porte|Portiere
+SIEPE|Giardino|Cespugli|Recinto verde|Potare
+PRATO|Giardino|Verde|Tagliare|Erba
+FIORIERA|Balcone|Fiori|Finestra|Lunga
+SABBIERA|Parco|Bambini|Paletta|Sabbia
+COPRIRSI|Freddo|Sciarpa|Giacca|Inverno
+DIMAGRIRE|Peso|Dieta|Chili|Perdere
+INGRASSARE|Peso|Chili|Mangiare troppo|Prendere
+RISPARMIARE|Soldi|Salvadanaio|Mettere da parte|Spendere meno
+IMPASTARE|Pane|Pasta|Mani|Farina
+SCHIACCIARE|Pestare|Appiattire|Forza|Piatto
+PREMERE|Pulsante|Forte|Mano|Spingere
+STRAPPARE|Erbacce|Dente|Tirare|Togliere
+SPAVENTARE|Paura|Bu|Fantasma|Sorpresa
+AVVISARE|Avvertire|Chiamare|Pericolo|Dire
+FARE IL BAGNO|Acqua|Vasca|Mare|Piscina
+RISCALDARE|Microonde|Fuoco|Calore|Cibo
+CARICARE|Cellulare|Batteria|Peso|Portare
+SPOSARSI|Matrimonio|Anello|Coppia|Chiesa
+CHIACCHIERA|Parlare|Amici|Caffè|Conversare
+STRILLARE|Gridare|Forte|Acuto|Spavento
+RIAGGANCIARE|Telefono|Fine chiamata|Cornetta|Tasto
+COLORARE|Matite|Disegno|Bambini|Riempire
+CONGELARE|Ghiaccio|Freddo|Freezer|Conservare
+COPIARE|Esame|Uguale|Incollare|Duplicare
+CORREGGERE|Errori|Professore|Rosso|Sistemare
+ATTRAVERSARE|Strada|Strisce|Altro lato|Ponte
+FAR COLAZIONE|Mattina|Bar|Brioche|Mangiare
+SCONGELARE|Frigo|Ghiaccio|Riscaldare|Microonde
+SVENIRE|Cadere|Capogiro|Pavimento|Perdere i sensi
+SALUTARSI|Ciao|Mano|Andarsene|Abbraccio
+SCUSARSI|Perdono|Errore|Mi dispiace|Chiedere
+SPARARE|Pistola|Proiettile|Grilletto|Colpo
+FARE LA DOCCIA|Acqua|Sapone|Bagno|Mattina
+ARRABBIARSI|Rabbia|Malumore|Litigare|Urlare
+SPORCARE|Macchiare|Fango|Sporco|Pulire
+SBAGLIARE|Errore|Fallire|Male|Scusa
+SPUTARE|Saliva|Bocca|Terra|Schifo
+ALLUNGARE|Muscoli|Stendere|Braccia|Elastico
+ESPLODERE|Bomba|Palloncino|Scoppiare|Rumore
+FRENARE|Auto|Pedale|Fermarsi|Velocità
+GOCCIOLARE|Rubinetto|Acqua|Gocce|Soffitto
+REGISTRARE|Video|Telecamera|Voce|Salvare
+AMMICCARE|Occhio|Chiudere|Complicità|Flirtare
+DIRE|Bocca|Parole|Conversare|Lingua
+IMMAGINARE|Mente|Sognare|Fantasia|Pensare
+GONFIARE|Palloncino|Aria|Soffiare|Gomma
+GIURARE|Promessa|Parola|Giuramento|Mano
+ABBAIARE|Cane|Bau|Rumore|Ladro
+RIEMPIRE|Bicchiere|Fino all'orlo|Svuotare|Completare
+MIAGOLARE|Gatto|Miao|Suono|Notte
+FARE MERENDA|Pomeriggio|Panino|Mangiare|Bambini
+BAGNARSI|Pioggia|Acqua|Fradicio|Ombrello
+NEGARE|Dire di no|Testa|Mentire|Rifiutare
+OBBEDIRE|Dare retta|Ordini|Cane|Genitori
+PAGARE|Soldi|Cassa|Conto|Carta
+SBUCCIARE|Patata|Banana|Buccia|Coltello
+PESARE|Bilancia|Chili|Peso|Misurare
+PUNGERE|Ago|Spina|Ape|Palloncino
+PIANTARE|Seme|Albero|Terra|Giardino
+PREOCCUPARSI|Nervi|Problema|Pensare|Paura
+LAMENTARSI|Protestare|Reclamare|Brontolare|Fastidio
+BRUCIARE|Fuoco|Calore|Cenere|Fiamme
+GRATTARSI|Prurito|Unghie|Schiena|Gatto
+RIORDINARE|Ordine|Camera|Giocattoli|Raccogliere
+REGALARE|Dare|Compleanno|Incartare|Sorpresa
+SGRIDARE|Rimproverare|Genitori|Male|Punizione
+COMPILARE|Modulo|Riempire|Spazi|Completare
+SCIVOLARE|Ghiaccio|Cadere|Pavimento bagnato|Banana
+ROTOLARE|Ruota|Girare|Discesa|Palla
+ROSICCHIARE|Topo|Denti|Osso|Mordere
+RUGGIRE|Leone|Forte|Suono|Tigre
+SCUOTERE|Tappeto|Agitare|Polvere|Muovere
+SANGUINARE|Ferita|Rosso|Taglio|Naso
+SEDERSI|Sedia|Divano|Riposare|Posto
+SERVIRE|Piatto|Cameriere|Bevanda|Utile
+MOLLARE|Liberare|Lasciar cadere|Mano|Corda
+SOTTOLINEARE|Linea|Testo|Importante|Evidenziatore
+SUDARE|Caldo|Esercizio|Gocce|Deodorante
+BARRARE|Errore|Riga|Lista|Cancellare
+CANTICCHIARE|Canzone|Senza parole|Bocca chiusa|Musica
+TINGERE|Capelli|Colore|Tinta|Vestiti
+BUTTARE|Spazzatura|Lanciare|Cestino|Liberarsi
+TRADURRE|Lingua|Dizionario|Traduttore|Inglese
+INCIAMPARE|Cadere|Sasso|Piede|Gradino
+SPALMARE|Burro|Fetta biscottata|Coltello|Marmellata
+SVUOTARE|Bicchiere|Togliere|Cestino|Riempire
+VOMITARE|Stomaco|Nausea|Mal di mare|Malato
+VOTARE|Elezioni|Urna|Scheda|Candidato
+TUFFARSI|Acqua|Piscina|Saltare|Testa
+RAPIRE|Ostaggio|Riscatto|Sequestrare|Polizia
+NUTRIRE|Cibo|Dare da mangiare|Animali|Neonato
+CATTURARE|Prendere|Polizia|Ladro|Rete
+MANTENERE|Promessa|Parola|Impegno|Dovere
+SPOSTARE|Cambiare posto|Mobile|Spingere|Muovere
+FORTUNATO|Fortuna|Lotteria|Quadrifoglio|Felice
+ASPRO|Limone|Sapore|Acido|Aceto
+ATTILLATO|Aderente|Pantaloni|Piccolo|Stretto
+IN RITARDO|Tardi|Orologio|Ritardo|Lento
+SFOCATO|Foto|Non a fuoco|Occhiali|Non si vede
+ZITTO|Silenzio|Timido|Non parla|Quieto
+PETTEGOLO|Chiacchierone|Segreti|Raccontare|Vicino
+ZOPPO|Gamba|Stampella|Camminare|Zampa
+CONGELATO|Ghiaccio|Freddo|Frigo|Duro
+SNELLO|Sottile|Magro|Poco peso|Stretto
+DISORDINATO|Camera|Caos|Vestiti in giro|Riordinare
+SPASSOSO|Risata|Buffo|Gioco|Spasso
+ADDORMENTATO|Sonno|Letto|Russare|Svegliarsi
+INNAMORATO|Cuore|Coppia|Amore|Farfalle
+SOTTILISSIMO|Fine|Elegante|Carta|Filo
+ALLENTATO|Sciolto|Debole|Vite|Nodo
+FREDDOLOSO|Freddo|Coperta|Cappotto|Sempre
+INGORDO|Mangiare tanto|Fame|Piatto|Bis
+GOLOSO|Dolci|Cioccolato|Torte|Zucchero
+SPESSO|Grosso|Largo|Libro|Cappotto
+BELLO|Carino|Attraente|Viso|Affascinante
+FERITO|Ambulanza|Sangue|Benda|Incidente
+ONESTO|Sincero|Leale|Non ruba|Affidabile
+CAVITA|Vuoto|Buco|Dentro|Tronco
+IMPAZIENTE|Aspettare|Fretta|Nervoso|Subito
+IMMENSO|Enorme|Grande|Oceano|Gigante
+GIOCOSO|Cucciolo|Gatto|Giocare|Birichino
+PAZZO|Matto|Mente|Strano|Follia
+VIZIATO|Coccolato|Capricci|Bambino|Maleducato
+INFASTIDITO|Seccato|Arrabbiato|Mosca|Scomodo
+MUTO|Non parla|Silenzio|Segni|Zitto
+OBBEDIENTE|Dà retta|Cane|Bravo|Ordini
+OTTIMISTA|Positivo|Bicchiere mezzo pieno|Speranza|Allegro
+PESSIMISTA|Negativo|Bicchiere mezzo vuoto|Il peggio|Triste
+ORDINATO|Pulito|Organizzato|Camera|Cassetti
+VANITOSO|Specchio|Presuntuoso|Mettersi in mostra|Bello
+STRANO|Bizzarro|Diverso|Particolare|Insolito
+SANO|In forma|Frutta|Sport|Buono
+AL SICURO|Senza pericolo|Protetto|Illeso|Casa
+SENSIBILE|Lacrime|Emozioni|Delicato|Denti
+INSIPIDO|Senza sale|Noioso|Senza gusto|Sapore
+LENTONE|Lento|Sempre in ritardo|Aspettare|Lumaca
+BIRICHINO|Bambino|Scherzi|Diavoletto|Punizione
+PIGRO|Fannullone|Divano|Non lavora|Pigrizia
+PREZIOSO|Caro|Gioiello|Tesoro|Importante
+LOGORROICO|Parla tanto|Pappagallo|Lingua|Conversazione
+INVIDIOSO|Gelosia|Vuole il tuo|Verde|Rabbia
+ROMANTICO|Fiori|Cena|Candele|Amore
+MATTINIERA|Presto|Sveglia|Mattina|Gallo
+DORMIGLIONE|Sonno|Letto|Pisolino|Tanto
+FESTAIOLO|Feste|Notte|Ballare|Uscire
+SAPUTELLO|Saccente|Risposte|Vantarsi|Tutto
+PIAGNUCOLONE|Protesta|Sempre|Frignone|Lamentarsi
+GUARDONE|Guardare|Curioso|Finestra|Osservare
+INCINTA|Bebè|Pancia|Nove mesi|Madre
+FRADICIO|Bagnato|Pioggia|Acqua|Gocciolante
+ELEGANTE|Completo|Raffinato|Vestito|Stile
+NUDO|Senza vestiti|Pelle|Doccia|Vestito
+SCALZO|Senza scarpe|Piedi|Spiaggia|Pavimento
+DISEGNATORE|Matita|Fumetto|Disegni|Artista
+RESPIRAZIONE|Polmoni|Aria|Naso|Fiato
+DIMENTICANZA|Memoria|Distrazione|Ricordare|Scordare
+CIOCCOLATINO|Cioccolato|Scatola|Ripieno|Regalo
+PATATA LESSA|Tubero|Bollire|Purè|Patatine
+CUCCHIAIATA|Cucchiaio|Misura|Sciroppo|Zucchero
+MAIUSCOLA|Alfabeto|Scrivere|Grande|Inizio frase
+BAND|Musica|Gruppo|Suonare|Rock
+IN DUE|Coppia|Cantare|Insieme|Duo
+CANZONIERE|Canzoni|Libro|Testi|Chitarra
+PERMESSO|Autorizzazione|Lasciare|Carta|Chiedere
+AUTOFFICINA|Meccanico|Auto|Riparare|Attrezzi
+SCONTRO|Auto|Colpo|Incidente|Impatto
+INVESTIRE|Pedone|Auto|Incidente|Strada
+PESO IDEALE|Bilancia|Dieta|Chili|Salute

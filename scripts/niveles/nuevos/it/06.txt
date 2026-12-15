@@ -57,7 +57,6 @@ CHEF|Cucina|Cappello|Ristorante|Stella
 INTERPRETE|Lingue|Tradurre|Simultanea|Cabina
 CAJETA|Messico|Caramello|Latte di capra|Spalmare
 CREPE|Francia|Sottile|Nutella|Padella
-KRAPFEN|Fritto|Crema|Zucchero|Alto Adige
 RAMEN|Spaghetti|Giappone|Brodo|Bacchette
 TEMPURA|Pastella|Giappone|Gamberi|Fritto
 KIMCHI|Corea|Cavolo|Fermentato|Piccante
@@ -67,9 +66,7 @@ MACCHERONI|Pasta|Tubi|Pomodoro|Formaggio
 CRESPELLE|Ripiene|Besciamella|Forno|Sottili
 PANZEROTTO|Pizza|Fritto|Ripieno|Puglia
 FONDUTA|Formaggio|Svizzera|Intingere|Pentola
-CHEESEBURGER|Panino|Carne|Cheddar|Fast food
 HOT DOG|Salsiccia|Panino|Senape|Caldo
-TRAMEZZINO|Pancarré|Prosciutto|Formaggio|Bar
 SFILATINO|Pane|Lungo|Merenda|Bar
 SPEZZATINO|Pentola|Carne|Patate|Lento
 ZUPPA DI CECI|Ceci|Quaresima|Cucchiaio|Calda
@@ -217,13 +214,11 @@ DENTICE|Pesce|Denti|Mare|Rosato
 SPIGOLA|Pesce|Branzino|Mare|Forno
 CODA DI ROSPO|Pesce|Brutto|Testa grande|Rana pescatrice
 CARPA|Pesce|Stagno|Koi|Dorata
-PESCE GATTO|Pesce|Baffi|Fiume|Fondo
 CAPASANTA|Conchiglia|Pellegrino|Frutti di mare|Ventaglio
 MAZZANCOLLA|Frutti di mare|Piastra|Grande|Aglio
 CAVIA|Roditore|Animale|Esperimenti|Laboratorio
 BABBUINO|Scimmia|Sedere rosso|Africa|Zanne
 AURICOLARI|Orecchie|Musica|Filo|Senza fili
-MALWARE|Computer|Infezione|Hacker|Antivirus
 SENSORE|Rilevatore|Movimento|Luce|Allarme
 CHIP|Silicio|Scheda|Elettronica|Minuscolo
 DISCO|Musica|Rigido|Rotondo|Vinile
@@ -234,7 +229,6 @@ BLOG|Diario|Internet|Post|Scrivere
 FOLLOWER|Fan|Social|Seguire|Influencer
 RICERCA|Google|Internet|Cercare|Risultati
 COLLEGAMENTO|Link|Clic|Web|Ipertesto
-GONIOMETRO|Angoli|Gradi|Semicerchio|Righello
 TACCUINO|Appunti|Piccolo|Note|Spirale
 LAUREA|Università|Dottore|Tesi|Corona d'alloro
 AULA|Classe|Banchi|Lavagna|Alunni
@@ -281,7 +275,6 @@ GIRADISCHI|Vinile|Puntina|Girare|DJ
 GRAMMOFONO|Tromba|Antico|Disco|Manovella
 VALZER|Ballo|Vienna|Tre quarti|Strauss
 POLKA|Ballo|Boemia|Pois|Allegra
-ZARZUELA|Opera|Spagna|Comica|Teatro
 SERENATA|Balcone|Chitarra|Notte|Innamorato
 NINNA NANNA|Culla|Bambino|Dormire|Nonna
 PALCOSCENICO|Teatro|Attori|Tavole|Recitare
@@ -325,7 +318,6 @@ PARCHIMETRO|Parcheggio|Monete|Ticket|Strisce blu
 CICLISTA|Bicicletta|Pedalare|Casco|Maglia
 CERCHIONE|Ruota|Auto|Lega|Pneumatico
 MARCE|Cambio|Auto|Leva|Velocità
-GORGONE|Medusa|Serpenti|Pietra|Sguardo
 ERA|Dea|Zeus|Moglie|Olimpo
 APOLLO|Dio|Sole|Lira|Missione
 ARTEMIDE|Dea|Caccia|Luna|Arco
@@ -414,7 +406,6 @@ PENDENTE|Orecchio|Gioiello|Ciondolo|Appeso
 TIARA|Corona|Principessa|Diamanti|Testa
 GIROCOLLO|Collo|Collana|Aderente|Gioiello
 MEDAGLIONE|Pendente|Grande|Gioiello|Collo
-CAMMEO|Rilievo|Profilo|Spilla|Antico
 RELIQUIARIO|Foto|Ciondolo|Ricordo|Aprire
 CAVIGLIERA|Caviglia|Gioiello|Braccialetto|Piede
 ALTARE|Chiesa|Tavola|Candele|Sacrificio
@@ -467,7 +458,6 @@ BAVAGLINO|Bebè|Mangiare|Collo|Macchie
 SEGGIOLONE|Bebè|Sedia alta|Mangiare|Vassoio
 FIAMMIFERO|Scatola|Accendere|Fuoco|Strofinare
 LUMINO|Luce|Cimitero|Candela|Piccolo
-TIZZONE|Brace|Legno|Bruciato|Fuoco
 PASSEGGINO|Bebè|Passeggiare|Carrozzina|Ruote
 POMPEI|Vesuvio|Rovine|Scavi|Eruzione
 AMSTERDAM|Canali|Biciclette|Olanda|Anna Frank

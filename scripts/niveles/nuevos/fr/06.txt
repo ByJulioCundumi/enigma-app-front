@@ -57,7 +57,6 @@ CHEF|Cuisine|Toque|Restaurant|Étoile
 INTERPRETE|Langues|Traduire|Simultané|Cabine
 CAJETA|Mexique|Caramel|Lait de chèvre|Tartiner
 CREPERIE|Bretagne|Galettes|Cidre|Restaurant
-BUGNE|Lyon|Carnaval|Frit|Sucre glace
 RAMEN|Nouilles|Japon|Bouillon|Baguettes
 TEMPURA|Pané|Japon|Crevettes|Frit
 KIMCHI|Corée|Chou|Fermenté|Épicé
@@ -67,9 +66,7 @@ MACARONI|Pâtes|Tubes|Tomate|Fromage
 CANNELLONI|Pâtes|Farcis|Béchamel|Tubes
 CALZONE|Pizza|Pliée|Farcie|Italie
 FONDUE|Fromage|Suisse|Tremper|Caquelon
-CHEESEBURGER|Pain|Steak|Cheddar|Fast food
 HOT DOG|Saucisse|Pain|Moutarde|Chaud
-CROQUE|Pain de mie|Jambon|Fromage|Monsieur
 JAMBON BEURRE|Baguette|Parisien|Casse croûte|Sandwich
 BLANQUETTE|Veau|Sauce blanche|Mijoté|Marmite
 POTAGE|Pois chiches|Carême|Épinards|Soupe épaisse
@@ -217,13 +214,11 @@ ROUGET|Poisson|Rouge|Barbillons|Méditerranée
 BAR|Poisson|Loup|Mer|Four
 LOTTE|Poisson|Laid|Grosse tête|Baudroie
 CARPE|Poisson|Étang|Koï|Dorée
-SILURE|Poisson|Moustaches|Rivière|Fond
 SAINT JACQUES|Coquille|Pèlerin|Fruit de mer|Éventail
 GAMBAS|Fruit de mer|Plancha|Ail|Crevettes
 COCHON D INDE|Cobaye|Animal|Expériences|Rongeur
 BABOUIN|Singe|Fesses rouges|Afrique|Crocs
 ECOUTEURS|Oreilles|Musique|Fil|Sans fil
-MALWARE|Ordinateur|Infection|Pirate|Antivirus
 CAPTEUR|Détecteur|Mouvement|Lumière|Alarme
 MICROPUCE|Silicium|Carte|Électronique|Minuscule
 DISQUE|Musique|Dur|Rond|Vinyle
@@ -234,7 +229,6 @@ BLOG|Journal|Internet|Articles|Écrire
 ABONNE|Fan|Réseaux|Suivre|Influenceur
 RECHERCHE|Google|Internet|Résultats|Chercher
 LIEN|Clic|Web|Hypertexte|URL
-EQUERRE|Triangle|Dessin|Règle|Technique
 CARNET|Notes|Petit|Spirale|Calepin
 LICENCE|Université|Trois ans|Diplôme|Permis
 AMPHI|Université|Gradins|Cours|Étudiants
@@ -281,7 +275,6 @@ TOURNE DISQUE|Vinyle|Diamant|Tourner|DJ
 GRAMOPHONE|Pavillon|Ancien|Disque|Manivelle
 VALSE|Danse|Vienne|Trois temps|Strauss
 POLKA|Danse|Bohême|Pois|Joyeuse
-ZARZUELA|Opéra|Espagne|Comique|Théâtre
 SERENADE|Balcon|Guitare|Nuit|Amoureux
 COMPTINE|Chanson|Enfants|Rimes|École
 COULISSES|Théâtre|Derrière|Scène|Secrets
@@ -325,7 +318,6 @@ HORODATEUR|Stationnement|Pièces|Ticket|Rue
 CYCLISTE|Vélo|Pédaler|Casque|Maillot
 ROUE|Ronde|Voiture|Crevaison|Vélo
 VITESSES|Boîte|Voiture|Levier|Changer
-GORGONE|Méduse|Serpents|Pierre|Regard
 HERA|Déesse|Zeus|Épouse|Olympe
 APOLLON|Dieu|Soleil|Lyre|Mission
 ARTEMIS|Déesse|Chasse|Lune|Arc
@@ -414,7 +406,6 @@ CREOLE|Oreille|Bijou|Anneau|Grande
 DIADEME|Couronne|Princesse|Diamants|Tête
 RAS DE COU|Cou|Collier|Serré|Bijou
 MEDAILLON|Pendentif|Grand|Bijou|Cou
-CAMEE|Relief|Profil|Broche|Ancien
 RELIQUAIRE|Photo|Pendentif|Souvenir|Ouvrir
 GOURMETTE|Poignet|Bijou|Gravée|Chaîne
 AUTEL|Église|Table|Bougies|Sacrifice
@@ -467,7 +458,6 @@ BAVOIR|Bébé|Manger|Cou|Taches
 CHAISE HAUTE|Bébé|Siège haut|Manger|Plateau
 ALLUME FEU|Cheminée|Cube|Barbecue|Flamme
 LAMPION|Lumière|Fête|Papier|Quatorze juillet
-TISON|Braise|Bois|Brûlé|Feu
 POUSSETTE|Bébé|Promener|Landau|Roues
 NAPLES|Italie|Pizza|Vésuve|Maradona
 ROTTERDAM|Port|Pays Bas|Érasme|Moderne

@@ -1,4 +1,3 @@
-# 3501
 SPAZZINO|Scopa|Strada|Pulizia|Foglie secche
 PARRUCCHIERE|Forbici|Taglio|Phon|Piega
 BECCHINO|Cimitero|Pala|Tomba|Sepoltura
@@ -11,7 +10,6 @@ IMPERATRICE|Corona|Impero|Trono|Sissi
 ZARINA|Russia|Romanov|Corona|Caterina
 SULTANO|Ottomano|Palazzo|Harem|Turbante
 SCEICCO|Arabo|Petrolio|Deserto|Tunica
-CALIFFO|Baghdad|Islam|Sovrano|Omayyadi
 MOSCHETTIERE|Spada|Dumas|D'Artagnan|Re
 CACCIATORE|Fucile|Preda|Bosco|Trofeo
 ESPLORATORE|Mappa|Giungla|Avventura|Bussola
@@ -63,10 +61,8 @@ GANCIO|Appendere|Pirata|Gru|Pesca
 FIL DI FERRO|Metallo|Sottile|Recinto|Spinato
 CANNOCCHIALE|Lontano|Lente|Pirata|Vedere
 PERISCOPIO|Sottomarino|Specchi|Guardare|Superficie
-SESTANTE|Navigazione|Stelle|Angolo|Marinaio
 BANDERUOLA|Vento|Tetto|Gallo|Direzione
 PARAFULMINE|Temporale|Edificio|Franklin|Asta
-ANEMOMETRO|Vento|Velocità|Misurare|Meteorologia
 CARTOLINA|Posta|Viaggio|Foto|Francobollo
 TELEGRAMMA|Morse|Messaggio|Urgente|Antico
 PACCO|Scatola|Spedizione|Posta|Corriere
@@ -99,7 +95,6 @@ BOCCAGLIO|Tubo|Immersione|Respirare|Maschera
 PINNE|Piedi|Sub|Nuotare|Gomma
 GAVITELLO|Mare|Galleggiare|Segnale|Ormeggio
 GHIRLANDA|Festa|Decorazione|Luci|Appendere
-# 3601
 LAZO|Corda|Cowboy|Rodeo|Catturare
 MASCHERA|Carnevale|Viso|Costume|Nascondere
 FIONDA|Elastico|Sasso|Tirare|Monello
@@ -179,7 +174,6 @@ ISRAELE|Gerusalemme|Tel Aviv|Mar Morto|Medio Oriente
 GIORDANIA|Amman|Petra|Mar Morto|Deserto
 QATAR|Doha|Mondiali 2022|Golfo|Gas
 KUWAIT|Golfo|Petrolio|Emirato|Deserto
-OMAN|Mascate|Sultanato|Incenso|Golfo
 YEMEN|Sana'a|Caffè|Moka|Arabia
 SUDAN|Khartum|Nilo|Africa|Deserto
 LIBIA|Tripoli|Sahara|Petrolio|Mediterraneo
@@ -200,7 +194,6 @@ MALESIA|Kuala Lumpur|Torri Petronas|Borneo|Asia
 SINGAPORE|Città-Stato|Leone|Marina Bay|Asia
 BAHAMAS|Nassau|Caraibi|Isole|Spiagge
 PADEL|Racchetta|Pareti|Campo|Doppio
-# 3701
 BADMINTON|Volano|Racchetta|Rete|Piuma
 CRICKET|Mazza|Inghilterra|India|Wicket
 SUMO|Giappone|Lottatore|Ring|Peso
@@ -210,7 +203,6 @@ TREKKING|Montagna|Scarponi|Sentiero|Camminare
 RAFTING|Fiume|Gommone|Rapide|Pagaia
 SNOWBOARD|Neve|Tavola|Pista|Salti
 PARKOUR|Saltare|Muri|Città|Acrobazie
-BIATHLON|Sci|Carabina|Tiro|Inverno
 STAFFETTA|Testimone|Corsa|Squadra|Quattro
 CURLING|Ghiaccio|Pietra|Scopa|Scivolare
 SQUASH|Racchetta|Parete|Pallina|Campo chiuso
@@ -222,13 +214,9 @@ BALALAICA|Russia|Triangolo|Corde|Folclore
 BANDONEON|Tango|Mantice|Argentina|Bottoni
 FLICORNO|Ottone|Banda|Pistoni|Fiato
 MARIMBA|Lamine|Legno|Bacchette|Guatemala
-VIBRAFONO|Lamine|Metallo|Jazz|Vibrazione
-CARILLON|Campane|Torre|Melodia|Chiesa
-CLAVICEMBALO|Tastiera|Barocco|Corde|Bach
 PIFFERO|Fiato|Pastore|Flauto|Legno
 RIBECA|Corde|Archetto|Medievale|Violino
 CONGA|Tamburo|Cuba|Mani|Percussioni
-THEREMIN|Elettronico|Antenne|Mani|Fantascienza
 MOLARE|Dente|Masticare|Giudizio|Dentista
 ZANNA|Dente|Vampiro|Lupo|Affilata
 PALMO|Mano|Linee|Applauso|Leggere
@@ -255,11 +243,9 @@ PIERCING|Orecchio|Naso|Anello|Forare
 FATA MORGANA|Deserto|Illusione|Caldo|Stretto
 ABISSO|Profondo|Vuoto|Caduta|Buio
 FIORDO|Norvegia|Ghiacciaio|Mare|Montagne
-TAIGA|Foresta|Siberia|Conifere|Freddo
 PAMPA|Argentina|Pianura|Gaucho|Erba
 RIVA|Fiume|Mare|Bordo|Sabbia
 NEVISCHIO|Pioggia|Freddo|Inverno|Ghiaccio
-QUASAR|Galassia|Luce|Lontano|Energia
 BOOTE|Costellazione|Arturo|Bifolco|Stelle
 GRANDE CARRO|Costellazione|Orsa|Sette stelle|Nord
 ONDA|Mare|Surf|Schiuma|Spiaggia
@@ -297,11 +283,7 @@ STELO|Fiore|Pianta|Foglie|Tronco
 PETALO|Fiore|Rosa|M'ama non m'ama|Corolla
 SPINA|Rosa|Pungere|Cactus|Punta
 GERMOGLIO|Seme|Nascere|Verde|Primavera
-PULCINELLA|Uccello|Becco|Islanda|Scogliera
-MARABU|Uccello|Africa|Becco|Spazzino
 FARAONA|Uccello|Piume|Fattoria|Africa
-CASUARIO|Uccello|Australia|Casco|Corridore
-# 3801
 LEONE MARINO|Foca|Baffi|Pinne|Circo
 FORBICINA|Insetto|Pinze|Coda|Giardino
 DODO|Uccello|Estinto|Mauritius|Non vola
@@ -313,7 +295,6 @@ DAINO|Cervo|Macchie|Palchi|Parco
 PANGOLINO|Squame|Formiche|Palla|Africa
 WALLABY|Canguro|Piccolo|Australia|Saltare
 MANDRILLO|Scimmia|Muso|Colori|Naso rosso
-GIBBONE|Scimmia|Braccia lunghe|Asia|Cantare
 BONOBO|Primate|Congo|Scimpanzé|Pacifico
 FACOCERO|Cinghiale|Zanne|Savana|Pumbaa
 CUCULO|Uccello|Orologio|Nido altrui|Primavera
@@ -328,16 +309,13 @@ ORFEO|Lira|Euridice|Inferi|Musica
 CERBERO|Cane|Tre teste|Inferi|Guardiano
 SATIRO|Capra|Bosco|Flauto|Dioniso
 MUSA|Ispirazione|Arte|Nove|Poeta
-GOLEM|Argilla|Gigante|Praga|Creatura
 OSIRIDE|Egitto|Dio|Morte|Mummia
 ANUBI|Egitto|Sciacallo|Mummie|Dio
 HORUS|Egitto|Falco|Occhio|Dio
 GANESH|India|Elefante|Dio|Saggezza
 LEPRECAUNO|Irlanda|Folletto|Oro|Trifoglio
 GALEONE|Nave|Vele|Tesoro|Spagna
-RISCIO|Carretto|Tirare|Asia|Passeggero
 MONOROTAIA|Treno|Un binario|Sopraelevato|Aeroporto
-GOLETTA|Veliero|Alberi|Barca|Pesca
 TAGLIAERBA|Prato|Giardino|Motore|Erba
 POPPA|Nave|Dietro|Timone|Prua
 PRUA|Nave|Davanti|Polena|Poppa
@@ -346,7 +324,6 @@ BABORDO|Nave|Sinistra|Rosso|Tribordo
 TRIBORDO|Nave|Destra|Verde|Babordo
 TOLDA|Nave|Pavimento|Marinai|Coperta
 CABINA|Nave|Dormire|Cuccetta|Crociera
-CHIGLIA|Nave|Fondo|Scafo|Stabilità
 NAUFRAGIO|Nave|Affondare|Titanic|Relitto
 PAGODA|Torre|Cina|Tempio|Piani
 MONOLITE|Pietra|Blocco|Unico|Antico
@@ -388,8 +365,6 @@ MOSCHETTO|Arma|Polvere da sparo|Antico|Soldato
 FUCILE|Arma|Canna lunga|Mirino|Sparo
 SILURO|Sottomarino|Esplosivo|Acqua|Nave
 BAIONETTA|Fucile|Lama|Soldato|Punta
-ARCIERE|Frecce|Arco|Bersaglio|Robin Hood
-VEDETTA|Torre|Sorvegliare|Alto|Mura
 PLASMA|Stato|Gas|Sangue|Televisore
 FUSIONE|Unire|Nucleo|Sole|Energia
 VOLT|Elettricità|Unità|Tensione|Pila
@@ -402,7 +377,6 @@ IARDA|Distanza|Inglese|Piedi|Unità
 SPANNA|Misura|Mano|Dita|Palmo
 NODO|Corda|Legare|Velocità|Cravatta
 TONNELLATA|Mille chili|Peso|Camion|Pesante
-# 3901
 STATISTICA|Dati|Grafici|Media|Sondaggio
 PROBABILITA|Caso|Dadi|Percentuale|Possibile
 CALCOLO|Matematica|Operazione|Numeri|Risultato
@@ -436,7 +410,6 @@ CRUCIVERBA|Caselle|Parole|Giornale|Definizioni
 SUDOKU|Numeri|Nove|Caselle|Giappone
 ONICE|Pietra|Nera|Gioiello|Levigata
 AGATA|Pietra|Bande|Colori|Biglia
-TORMALINA|Gemma|Colori|Cristallo|Rosa
 GIAIETTO|Gemma|Nera|Lignite|Lutto
 BASALTO|Roccia|Vulcanica|Nera|Lava
 POMICE|Pietra|Galleggia|Vulcano|Piedi
@@ -450,7 +423,6 @@ WEEKEND|Sabato|Domenica|Riposo|Venerdì
 CARNEVALE|Maschere|Venezia|Sfilata|Febbraio
 SAN VALENTINO|Amore|Cuori|Febbraio|Rose
 RAMADAN|Digiuno|Islam|Luna|Mese
-DIWALI|India|Luci|Candele|Festa
 MAGENTA|Colore|Rosa|Fucsia|Stampante
 BORDEAUX|Colore|Vino|Rosso scuro|Francia
 BANCHETTO|Cibo|Festa|Tavola|Invitati

@@ -1,227 +1,90 @@
-# 4501
 ANTIQUARIAN|Antiques|Shop|Old|Collector
 GUNSMITH|Guns|Rifles|Workshop|Shotgun
-MULETEER|Mules|Road|Load|Pack train
 FERRYMAN|Boat|River|Row|Cross
-APOTHECARY|Pharmacy|Old|Remedies|Jars
-BOILERMAKER|Boilers|Copper|Metal|Hammer
-STONEMASON|Stone|Quarry|Carve|Chisel
-COLLIER|Coal|Black|Mine|Sack
-CARTER|Cart|Oxen|Wheels|Road
-BASKETMAKER|Baskets|Wicker|Weave|Hamper
 SCRAP DEALER|Scrap|Metal|Junkyard|Recycle
-TANNER|Hides|Leather|Tannery|Treat
-SHEARER|Sheep|Wool|Shears|Fleece
 KEEPER|Lighthouse|Coast|Light|Watch
-FORGER|Forge|Iron|Anvil|Fire
-FARRIER|Horseshoes|Horse|Hooves|Nails
-TINSMITH|Tin|Cans|Solder|Metal
 TYPESETTER|Press|Books|Ink|Gutenberg
 MILLER|Mill|Flour|Wheat|Stones
-FURRIER|Furs|Coats|Mink|Shop
 TOWN CRIER|Square|Announcement|Voice|Bell
-SEXTON|Church|Bells|Graveyard|Priest
 HATTER|Hats|Mad|Alice|Shop
-SADDLER|Leather|Saddles|Harness|Straps
-COOPER|Casks|Barrels|Wood|Wine
-GLASSBLOWER|Glass|Blow|Furnace|Murano
 KNIFE GRINDER|Knives|Sharpen|Whistle|Wheel
-DYER|Dyes|Dye|Fabrics|Colors
-GRAPE PICKER|Grapes|Harvest|Vineyard|Pick
-STAGEHAND|Theater|Scenery|Stage|Curtain
-STENOGRAPHER|Shorthand|Write|Fast|Minutes
-BAILIFF|Court|Officer|Order|Sheriff
-GOVERNESS|Children|Teach|Rich house|Mary Poppins
-WET NURSE|Breastfeed|Baby|Nanny|Care
 COACHMAN|Carriage|Horses|Reins|Drive
 PRIVATEER|Letter of marque|Ship|King|Plunder
-FREEBOOTER|Pirate|Caribbean|Plunder|Adventurer
 BUCCANEER|Pirate|Caribbean|Tortuga|Smoked meat
 SWORDSMAN|Sword|Duel|Skilled|Fencing
-LANCER|Lance|Cavalry|Rider|Soldier
-ARQUEBUSIER|Arquebus|Gunpowder|Soldier|Tercio
-HALBERDIER|Halberd|Guard|Palace|Soldier
 LEGIONARY|Rome|Legion|Soldier|Helmet
 CRUSADER|Crusades|Jerusalem|Knight|Cross
 TEMPLAR|Order|Knight|Temple|Red cross
-BULWARK|Defense|Wall|Bastion|Fortress
-BARBICAN|Wall|Defense|Gate|Castle
-WATER TANK|Water|Store|Rain|Underground
-ARROWSLIT|Arrows|Slit|Wall|Shoot
-WALL WALK|Wall|Path|Battlements|Patrol
 CITADEL|Fortress|City|Defense|Enclosure
-BLOCKHOUSE|Fort|Small|Border|Soldiers
-STOCKADE|Stakes|Wood|Fence|Defense
 BUNKER|Shelter|Concrete|War|Underground
 POWDERHOUSE|Gunpowder|Explosives|Store|Danger
 ARSENAL|Weapons|Store|War|Ammunition
 CRYPT|Church|Underground|Tombs|Dark
-BAPTISTERY|Baptism|Font|Church|Water
-VESTRY|Church|Vestments|Sexton|Priest
-APSE|Church|Semicircular|Altar|East end
-ROSE WINDOW|Stained glass|Circular|Cathedral|Facade
 SAINT PETERS|Church|Vatican|Dome|Large
 MINARET|Mosque|Tower|Muezzin|Call
-ZIGGURAT|Mesopotamia|Pyramid|Stepped|Babylon
 PANTHEON|Tombs|Family|Rome|Gods
-NECROPOLIS|Cemetery|Ancient|Tombs|Dead
 CATACOMB|Rome|Tunnels|Christians|Tombs
-PERGOLA|Garden|Climbing plant|Shade|Columns
 LOOKOUT|Views|Balcony|Landscape|High
-BALUSTRADE|Balcony|Balusters|Railing|Stone
-CORNICE|Facade|Ledge|Roof|Molding
-PEDIMENT|Triangle|Facade|Temple|Greek
-CAPITAL|Column|Corinthian|Ionic|Top
-PILASTER|Column|Wall|Attached|Rectangular
-CARYATID|Column|Woman|Statue|Erechtheion
-FRIEZE|Band|Decoration|Parthenon|Relief
 LEADED GLASS|Glass|Colors|Church|Window
 BARREL VAULT|Ceiling|Arch|Curve|Sistine
 EAVES|Roof|Overhang|Rain|Swallows
-LINTEL|Door|Window|Beam|Above
-DOORJAMB|Door|Side|Frame|Post
 THRESHOLD|Door|Entrance|Step|Cross
 SKIRTING|Wall|Bottom|Tiles|Baseboard
-COFFERING|Ceiling|Wood|Mudejar|Panels
-LATTICE|Grille|Window|See unseen|Wood
-MANSARD|Roof|Window|French|Attic
-MEZZANINE|Floor|Between floors|Low|Loft
 FOYER|Entrance|House|Corridor|Coat rack
 WASHHOUSE|Clothes|Wash|Sink|Hang out
 ROOFLIGHT|Roof|Light|Window|Glass
-SHUTTER|Window|Small door|Wooden|Close
-ASTROLABE|Stars|Navigation|Ancient|Measure
-BOOM|Sailboat|Mast|Sail|Hit
 PORTHOLE|Ship|Window|Round|Cabin
-CAPSTAN|Ship|Anchor|Rope|Turn
-BOLLARD|Port|Moor|Ship|Rope
-WET DOCK|Port|Water|Sheltered|Ships
-SLOOP|Sailboat|One mast|Small|Regatta
-CORVETTE|Ship|War|Navy|Light
-BRIGANTINE|Sailboat|Two masts|Fast|Pirate
-# 4601
-JUNK|Boat|China|Sails|Bamboo
-SAMPAN|Boat|Asia|River|Roof
-TRIMARAN|Three hulls|Sailboat|Fast|Regatta
-LOG CANOE|Canoe|Africa|Migrants|Wood
-GIG|Rowing|Regatta|Bay of Biscay|Thwart
 SEINER|Boat|Fishing|Nets|Port
 WHALER|Whales|Harpoon|Ship|Hunt
-BATHYSCAPHE|Depths|Sea|Submersible|Pressure
 ALBANIA|Tirana|Balkans|Eagle|Adriatic
 AZERBAIJAN|Baku|Caspian|Oil|Caucasus
 BAHRAIN|Gulf|Island|Manama|Formula 1
 BELARUS|Minsk|Europe|Forests|Lukashenko
 BOSNIA|Sarajevo|Balkans|Mostar|Bridge
-BOTSWANA|Gaborone|Kalahari|Diamonds|Okavango
-BRUNEI|Sultan|Borneo|Oil|Small
-BURUNDI|Gitega|Tanganyika|Africa|Drums
-BHUTAN|Himalaya|Happiness|Kingdom|Thimphu
 CAPE VERDE|Islands|Atlantic|Morna|Praia
 CHAD|Ndjamena|Lake|Sahel|Africa
-COMOROS|Islands|Indian Ocean|Vanilla|Moroni
-ERITREA|Asmara|Red Sea|Africa|Horn
 SLOVENIA|Ljubljana|Bled|Alps|Europe
-GABON|Libreville|Rainforest|Equator|Gorillas
-GAMBIA|Banjul|River|Small|Africa
 GUINEA|Conakry|Africa|West|Bauxite
-GUYANA|Georgetown|South America|English|Jungle
 KAZAKHSTAN|Astana|Steppe|Baikonur|Asia
-KYRGYZSTAN|Bishkek|Mountains|Yurts|Asia
 KOSOVO|Pristina|Balkans|Young|Europe
-LESOTHO|Maseru|Mountains|Enclave|Africa
-LIBERIA|Monrovia|Africa|Freed slaves|West
 LUXEMBOURG|Grand duchy|Europe|Banks|Small
 MACEDONIA|Skopje|Ohrid|Balkans|Alexander
-MALAWI|Lilongwe|Lake|Africa|Warm heart
 MALDIVES|Atolls|Indian Ocean|Turquoise|Male
 MAURITIUS|Island|Dodo|Indian Ocean|Port Louis
-MAURITANIA|Nouakchott|Sahara|Atlantic|Sand
 MOLDOVA|Chisinau|Wine|Romania|Europe
 MONTENEGRO|Podgorica|Kotor|Adriatic|Balkans
-NAURU|Island|Pacific|Phosphate|Tiny
-NIGER|Niamey|Sahel|Desert|Africa
-PALAU|Pacific|Islands|Jellyfish|Diving
-PAPUA|New Guinea|Island|Tribes|Oceania
-SAMOA|Apia|Pacific|Tattoos|Islands
 SAN MARINO|Titano|Microstate|Italy|Republic
 SEYCHELLES|Islands|Indian Ocean|Beaches|Victoria
 SIERRA LEONE|Freetown|Diamonds|Africa|West
 SRI LANKA|Colombo|Tea|Island|Ceylon
-SURINAME|Paramaribo|Dutch|South America|Jungle
-TAJIKISTAN|Dushanbe|Pamir|Mountains|Asia
-TIMOR|Dili|Island|Asia|East
-TOGO|Lome|Africa|West|Narrow
-TONGA|Kingdom|Pacific|Islands|Nukualofa
-TURKMENISTAN|Ashgabat|Desert|Gas|Door to Hell
-TUVALU|Pacific|Atoll|Tiny|Funafuti
 UZBEKISTAN|Tashkent|Samarkand|Silk Road|Asia
-VANUATU|Islands|Pacific|Volcanoes|Port Vila
-DJIBOUTI|Horn|Africa|Red Sea|Port
-TIRANA|Albania|Capital|Colors|Balkans
-YEREVAN|Armenia|Capital|Ararat|Brandy
-BAKU|Azerbaijan|Capital|Caspian|Flames
 MINSK|Belarus|Capital|Avenues|Europe
 SARAJEVO|Bosnia|Capital|Siege|1984 Olympics
 SOFIA|Bulgaria|Capital|Vitosha|Cathedral
-NICOSIA|Cyprus|Capital|Divided|Mediterranean
-TALLINN|Estonia|Capital|Medieval|Baltic
-ADDIS ABABA|Ethiopia|Capital|African Union|Coffee
-TBILISI|Georgia|Capital|Caucasus|Baths
-ACCRA|Ghana|Capital|Africa|Coast
 KINGSTON|Jamaica|Capital|Reggae|Bob Marley
 BEIRUT|Lebanon|Capital|Mediterranean|Cedars
 TRIPOLI|Libya|Capital|Mediterranean|Africa
-VILNIUS|Lithuania|Capital|Baroque|Baltic
 RIGA|Latvia|Capital|Art nouveau|Baltic
-SKOPJE|Macedonia|Capital|Statues|Vardar
-ANTANANARIVO|Madagascar|Capital|Hills|Tana
-VALLETTA|Malta|Capital|Knights|Harbor
-CHISINAU|Moldova|Capital|Wine|Parks
-ULAANBAATAR|Mongolia|Capital|Cold|Genghis Khan
-PODGORICA|Montenegro|Capital|Moraca|Balkans
 MANAGUA|Nicaragua|Capital|Lake|Volcano
 ASUNCION|Paraguay|Capital|River|Guarani
 DOHA|Qatar|Capital|Skyscrapers|2022 World Cup
-KIGALI|Rwanda|Capital|Clean|Hills
 DAKAR|Senegal|Capital|Rally|Atlantic
 BELGRADE|Serbia|Capital|Danube|Sava
 DAMASCUS|Syria|Capital|Ancient|Souk
-MOGADISHU|Somalia|Capital|Indian Ocean|Horn
-COLOMBO|Sri Lanka|City|Port|Tea
-KHARTOUM|Sudan|Capital|Blue Nile|White Nile
-PARAMARIBO|Suriname|Capital|Dutch|Wooden
-DUSHANBE|Tajikistan|Capital|Mountains|Asia
-DODOMA|Tanzania|Capital|Africa|Inland
-LOME|Togo|Capital|Africa|Coast
-ASHGABAT|Turkmenistan|Capital|White marble|Desert
-KAMPALA|Uganda|Capital|Victoria|Hills
-TASHKENT|Uzbekistan|Capital|Metro|Asia
-SANAA|Yemen|Capital|Mud towers|Ancient
-HARARE|Zimbabwe|Capital|Africa|Jacarandas
 BRATISLAVA|Slovakia|Capital|Danube|Castle
-# 4701
-LJUBLJANA|Slovenia|Capital|Dragon|Bridges
 ZAGREB|Croatia|Capital|Cathedral|Europe
 BUCHAREST|Romania|Capital|Parliament|Europe
 BERN|Switzerland|Capital|Bears|Clock
 ANKARA|Turkey|Capital|Ataturk|Anatolia
 TEHRAN|Iran|Capital|Alborz|Bazaar
 BAGHDAD|Iraq|Capital|Tigris|Arabian Nights
-AMMAN|Jordan|Capital|Hills|Citadel
 RIYADH|Saudi Arabia|Capital|Desert|Skyscrapers
 KABUL|Afghanistan|Capital|Mountains|Hindu Kush
 ISLAMABAD|Pakistan|Capital|Mosque|Planned
-DHAKA|Bangladesh|Capital|Rickshaws|Delta
-VIENTIANE|Laos|Capital|Mekong|Stupa
-PHNOM PENH|Cambodia|Capital|Mekong|Royal Palace
 CANBERRA|Australia|Capital|Planned|Lake
 WELLINGTON|New Zealand|Capital|Wind|Harbor
 OTTAWA|Canada|Capital|Parliament|River
 LA PAZ|Bolivia|Government|Altitude|Cable car
-SUCRE|Bolivia|Capital|White|Constitutional
-TEGUCIGALPA|Honduras|Capital|Mountains|Central America
-ALDER|Tree|Riverbank|Damp|Wood
 CHESTNUT TREE|Tree|Burs|Autumn|Roasted
 BANANA PLANT|Tree|Bananas|Canaries|Bunch
 LINDEN|Tree|Tea|Flowers|Calming
@@ -229,59 +92,20 @@ ALMOND TREE|Tree|White blossom|February|Almonds
 HAZEL|Tree|Nut|Hazelnuts|Shrub
 MAHOGANY|Wood|Reddish|Furniture|Tropical
 EBONY|Wood|Black|Hard|Piano keys
-MAGNOLIA TREE|Tree|White flower|Large|Scent
 WALNUT TREE|Tree|Nuts|Wood|Furniture
-SAVIN|Tree|Conifer|Berries|Hills
-JUNIPER|Shrub|Gin|Berries|Prickly
-ARBUTUS|Tree|Red fruit|Madrid|Bear
 PANSY|Flower|Purple|Garden|Petals
-STOCK|Flower|Scent|Garden|Cluster
-AMARYLLIS|Flower|Bulb|Red|Trumpet
-EDELWEISS|Flower|Alps|White|Mountain
 PAEONIA|Flower|Large|Pink|Spring
-EAGLET|Raptor|Chick|Eagle|Young
-GANNET|Seabird|Dives|Island|White
-SHRIKE|Bird|Thorns|Butcher|Small
-BUSTARD|Bird|Heavy|Steppe|Large
-AVOCET|Bird|Curved bill|Lagoon|Black and white
-WREN|Bird|Tiny|Cocked tail|Brown
-COOT|Bird|Lagoon|Black|White forehead
-KITE|Raptor|Forked tail|Red|Flies
-GREENFINCH|Bird|Green|Song|Seeds
-THRUSH|Bird|Song|Spots|Grapes
-LOON|Bird|Diver|Lake|Arctic
 BOQUERON|Fish|Small|Vinegar|Silver
 MACKEREL|Fish|Oily|Stripes|Canned
-CONGER|Fish|Long|Rock|Stew
 GROUPER|Fish|Big|Rock|Lips
 TURBOT|Fish|Flat|Diamond|Expensive
-LAMPREY|Fish|Sucker|Eel|River
-PIKE|Fish|River|Teeth|Predator
-SCAD|Fish|Oily|Horse mackerel|Cheap
 CLOWNFISH|Anemone|Orange|Nemo|Reef
-SAWFISH|Snout|Teeth|Ray|Tropical
 SCORPION|Stinger|Venom|Desert|Pincers
 WOODLOUSE|Pill bug|Rolls up|Damp|Carmine
-SCOLOPENDRA|Many legs|Large|Venomous|Centipede
-LAPIS LAZULI|Stone|Blue|Egypt|Ultramarine
-SARDONYX|Stone|Bands|Black|Agate
-ZIRCON|Gem|Brilliant|Mineral|Ancient
-PYRITE|Fools gold|Cubes|Golden|Iron
-GALENA|Lead|Mineral|Gray|Cubes
-FELDSPAR|Mineral|Granite|Common|Ceramics
-MICA|Mineral|Sheets|Shiny|Granite
-SANDSTONE|Rock|Sand|Petra|Sedimentary
-BANDURRIA|Strings|Student band|Pick|Spanish
-DIDGERIDOO|Australia|Tube|Aboriginal|Blow
-RUSSIAN LUTE|Russia|Triangular|Strings|Folk
 CHURRASCO|Meat|Grill|Argentina|Barbecue
-FEIJOADA|Brazil|Black beans|Pork|Rice
 SALMOREJO|Cordoba|Tomato|Bread|Cold
 TRIPE|Madrid|Offal|Chickpeas|Spicy
-ESCALIVADA|Catalonia|Roasted|Pepper|Eggplant
-BRIGADEIRO|Brazil|Chocolate|Ball|Party
 PANNA COTTA|Italy|Cream|Dessert|Gelatin
-STRUDEL|Austria|Apple|Pastry|Rolled
 BAKLAVA|Turkey|Honey|Pistachio|Pastry
 JUNKET|Milk|Rennet|Honey|Dessert
 TIAN|France|Vegetables|Provence|Baked
@@ -289,108 +113,53 @@ FRENCH STICK|Bread|France|Long|Crusty
 BREZEL|Knot|Salt|Germany|Bread
 BEIGEL|Bread|Hole|New York|Ring
 CHICKPEA DIP|Chickpeas|Tahini|Spread|Lebanon
-DIM SUM|China|Steamed|Bites|Basket
-WONTON|China|Dumpling|Soup|Filled
-TANDOORI|India|Clay oven|Chicken|Spices
-BIBIMBAP|Korea|Rice|Egg|Bowl
-PAD THAI|Thailand|Noodles|Peanut|Stir fried
-CHAPATI|India|Flatbread|Wheat|Pan
-NAAN|India|Bread|Oven|Garlic
 MISO|Japan|Soy|Soup|Fermented
 SKIMMER|Kitchen|Holes|Fry|Lift out
 PEELER|Peel|Kitchen|Blade|Potato
-SIFTER|Flour|Strain|Mesh|Sift
 JUICER|Orange|Juice|Lemon|Squeeze
-# 4801
-TEMPERA|Paint|Egg|Opaque|Medieval
-GOUACHE|Paint|Water|Opaque|Poster
 ROUGH DRAFT|Drawing|Draft|First idea|Stroke
-ETCHING|Engraving|Acid|Goya|Plate
-WOODCUT|Engraving|Wood|Block|Japan
-MAJOLICA|Ceramic|Glazed|Italy|Earthenware
-MARQUETRY|Wood|Inlay|Furniture|Veneer
-CARVING|Sculpture|Wood|Image|Gouge
-FILIGREE|Threads|Gold|Silver|Fine jewel
-LEAFLET|Paper|Flyer|Propaganda|Small
-DECIMA|Stanza|Ten lines|Espinela|Poem
-BALLADRY|Ballads|Collection|Poetry|Traditional
 SAGA|Family|Norse|Series|Story
 CHRONICLE|Account|Events|Journalism|Time
-MICROFICTION|Short|Story|Monterroso|Dinosaur
-APHORISM|Phrase|Short|Maxim|Saying
 ADAGE|Saying|Wisdom|Popular|Solomon
-EPIGRAM|Poem|Short|Witty|Satirical
-ELEGY|Poem|Lament|Death|Sad
 ODE|Poem|Praise|Neruda|Lyric
 COUPLET|Song|Popular|Stanza|Andalusian
-SEGUIDILLA|Stanza|Dance|Flamenco|Popular
 PREFACE|Book|Introduction|Before|Author
 WORDLIST|Terms|List|Definitions|End
 DEDICATION|Book|For you|First page|Offer
 ERRATUM|Error|Printing|Misprint|Correction
 FOOTNOTE|Page|Bottom|Number|Clarification
 SIMILE|Comparison|Like|Figure|Rhetoric
-ALLEGORY|Symbol|Metaphor|Figure|Represent
 SATIRE|Mockery|Criticism|Humor|Ridicule
 PARODY|Imitation|Mockery|Humor|Spoof
-OXYMORON|Contradiction|Deafening silence|Figure|Opposites
 ONOMATOPOEIA|Sound|Woof|Tick tock|Imitate
-ALLITERATION|Repetition|Sounds|Figure|Poetry
-ANAPHORA|Repetition|Start|Verse|Figure
 ACRONYM|Initials|Word|UFO|Abbreviation
 PSEUDONYM|False name|Author|Signature|Alias
-FEZ|Hat|Red|Morocco|Tassel
-BOATER|Hat|Straw|Flat|Summer
-PHRYGIAN CAP|Red|Liberty|Revolution|Smurfs
-WIMPLE|Nun|Head|Cloth|White
-MOBCAP|Nurse|Head|Maid|Cap
 MITRE|Bishop|Pope|Pointed|Hat
 CAPIROTE|Penitent|Holy Week|Cone|Hood
 MANTILLA|Lace|Comb|Spanish|Veil
-STOLE|Fur|Shoulders|Priest|Band
-FOULARD|Scarf|Silk|Neck|Elegant
-DICKY BOW|Bow|Neck|Small|Tuxedo
-SASH|Waist|Military|Band|Silk
 GARTER BELT|Stockings|Lingerie|Garters|Thigh
-CRINOLINE|Skirt|Hoop|Wide|19th century
-BUSTLE|Skirt|Puff out|Rear|Victorian
-BODICE|Chest|Fitted|Garment|Laces
-DOUBLET|Garment|Fitted|Renaissance|Man
-CHAUSSES|Stockings|Legs|Medieval|Tight
-PUMPKIN HOSE|Breeches|Wide|16th century|Puffed
-RUFF|Collar|Lace|Pleated|Renaissance
 CAPOTE|Bullfighter|Cape|Pink|Pass
 SLICKER|Rain|Waterproof|Hood|Plastic
 PUFFER|Coat|Down|Winter|Quilted
 ANORAK|Jacket|Hood|Cold|Ski
 PARKA|Coat|Hood|Fur|Winter
 BOMBER|Jacket|Short|Leather|Biker
-TORERO JACKET|Bullfighter|Short|Embroidered|Lights
 BLAZER|Jacket|Buttons|Smart|School
-DINNER SUIT|Gala|Bow tie|Lapels|Evening
-CUTAWAY|Wedding|Tails|Gala|Morning
 DJELLABA|Morocco|Tunic|Hood|Long
-CAFTAN|Tunic|Long|East|Loose
-SARONG|Cloth|Waist|Asia|Skirt
 PAREO|Beach|Cloth|Tie|Swimsuit
 TERRY ROBE|Bath|Towel|Robe|Fluffy
 NIGHTGOWN|Sleep|Woman|Long|Pajamas
 ESPADRILLE|Esparto|Canvas|Sandal|Summer
 BABOUCHE|Slipper|Morocco|Leather|Pointed
 ANKLE BOOT|Boot|Ankle|Short|Heel
-BUSKIN|Boot|Laces|Old|Calf length
-CHOPINE|Shoe|Cork|Tall|Old
 BACKGAMMON|Board|Pieces|Dice|Triangles
 MAHJONG|China|Tiles|Game|Four winds
 WORD SEARCH|Find|Words|Grid|Puzzle
-TANGRAM|Pieces|Seven|China|Shapes
 JIGSAW PUZZLE|Pieces|Fit|Picture|Assemble
 RUBIKS CUBE|Colors|Twist|Faces|Puzzle
 MUS|Cards|Bid|Ordago|Partners
 TUTE|Cards|Spanish deck|Call|Bar
 BRISCOLA|Cards|Trump|Deck|Game
-CINQUILLO|Cards|Five of coins|Game|Sequence
-STUD POKER|Cards|Bluff|Chips|Royal flush
 BLACKJACK|Twenty one|Cards|Casino|Dealer
 FOOTBALL POOL|Bet|Football|Coupon|Draw
 MINIGOLF|Holes|Ball|Obstacles|Putter
@@ -399,107 +168,47 @@ PINBALL|Machine|Ball|Flippers|Points
 SLOT MACHINE|Machine|Coins|Casino|Three cherries
 KICKBOXING|Kicks|Gloves|Fight|Ring
 CAPOEIRA|Brazil|Dance|Fight|Berimbau
-KENJUTSU|Japan|Sword|Bamboo|Armor
 REGATTA|Boats|Race|Sail|Rowing
 BODYBOARD|Board|Waves|Lying down|Beach
-# 4901
-BOBSLEIGH|Sled|Ice|Team|Track
-GIANT SLALOM|Skiing|Gates|Zigzag|Descent
 BASQUE PELOTA|Fronton|Basket|Hand|Basque Country
-PENTATHLON|Five events|Fencing|Riding|Modern
-HEPTATHLON|Seven events|Athletics|Women|Combined
-ORIENTEERING|Map|Compass|Forest|Checkpoints
 KICKFLIP|Board|Wheels|Tricks|Ramp
 SEMIFINAL|Knockout|Next to last|Tournament|Four
 SERVE|Tennis|Start|Service|Ball
 SHOT|Goal|Header|Finish|Strike
-PANNA|Between legs|Dribble|Street football|Humiliate
 DRIBBLE|Weave|Dodge|Football|Skill
 SUBS BENCH|Substitutes|Coach|Touchline|Seat
 BIB NUMBER|Number|Shirt|Back|Athlete
 ULTRAS|Fans|Radical|Stand|Flares
-TERRACES|Stadium|Steps|Crowd|Seats
-HALTERE|Weights|Bar|Plates|Lift
-UP QUARK|Particle|Proton|Subatomic|Physics
-PHOTON|Light|Particle|Massless|Energy
-BOSON|Higgs|Particle|Physics|Force
-ION|Charge|Atom|Electron|Ionic
-ENTROPY|Disorder|Thermodynamics|Energy|Chaos
-TORQUE|Moment|Twist|Force|Engine
-GYROSCOPE|Rotation|Balance|Disc|Phone
-REFRACTION|Light|Water|Bending|Broken pencil
-DIFFRACTION|Wave|Slit|Light|Interference
-SONOGRAM|Scan|Bat|Frequency|Sound
 INFRARED|Heat|Remote|Invisible|Light
 ULTRAVIOLET|Sun|Rays|Sunburn|Purple
 RADIOGRAPHY|X rays|Bones|Rontgen|Doctor
-FISSION|Atom|Split|Nuclear|Uranium
-CENTRIFUGE|Spin|Separate|Laboratory|Fast
-BURETTE|Tube|Laboratory|Graduated|Tap
 BUNSEN|Burner|Flame|Gas|Lighter
 SAMPLE TUBE|Glass|Laboratory|Chemistry|Rack
-PETRI DISH|Bacteria|Culture|Laboratory|Glass
-DYNAMOMETER|Force|Spring|Measure|Newton
-HYGROMETER|Humidity|Measure|Air|Weather
-RAIN GAUGE|Rain|Measure|Liters|Container
-VOLTMETER|Volts|Measure|Voltage|Electricity
 VITAMIN|Orange|Health|C|Nutrient
-MITOCHONDRIA|Cell|Energy|Organelle|Respiration
-RIBOSOME|Cell|Proteins|Organelle|RNA
-MEMBRANE|Cell|Layer|Thin|Envelope
-CYTOPLASM|Cell|Interior|Fluid|Organelles
-SPORE|Fern|Fungus|Reproduction|Microscopic
-PISTIL|Flower|Female|Stigma|Ovary
-STAMEN|Flower|Male|Pollen|Anther
-CALYX LOBE|Flower|Sepal|Green|Leaf
-EPIDERMIS|Skin|Layer|Outer|Cells
-FOLLICLE|Hair|Root|Skin|Ovary
-GLAND|Hormone|Secretion|Organ|Sweat
 EARWAX|Ear|Wax|Cotton bud|Yellow
 BURP|Gas|Mouth|Baby|Noise
 TINGLING|Asleep|Leg|Prickling|Numb
 ITCH|Scratch|Mosquito|Skin|Itchiness
 RASH|Spots|Skin|Redness|Allergy
-HIVES|Welts|Allergy|Itch|Skin
 BUNION|Foot|Big toe|Bone|Shoe
 TWISTED ANKLE|Foot|Sprain|Injury|Pain
-CONTUSION|Blow|Bruise|Injury|Swelling
 NUTCRACKER|Nuts|Crack|Tchaikovsky|Ballet
 PRESSURE POT|Pressure|Steam|Fast|Valve
 PAELLA PAN|Paella|Pan|Wide|Handles
-GRATIN GRILL|Oven|Gratin|Cheese|Brown
 DEEP FRYER|Oil|Fries|Fry|Basket
-YOGURT MAKER|Yogurt|Milk|Ferment|Appliance
 EGG CUP|Egg|Soft boiled|Holder|Cup
 PEPPER MILL|Pepper|Grinder|Table|Salt shaker
 NAPKIN RACK|Napkins|Table|Stand|Paper
-BUTTER DISH|Butter|Container|Lid|Table
 BREADBASKET|Bread|Basket|Table|Keep
 SOUP TUREEN|Soup|Ladle|Lid|Dish
-GRAVY BOAT|Sauce|Spout|Handle|Table
-DECANTER|Wine|Crystal|Aerate|Bottle
-WINE TASTER|Glass|Tasting|Wine|Sip
 MUGGINESS|Heat|Humid|Stifling|Summer
-SWELL|Waves|Sea|Rough|Wind
 BREAKERS|Waves|Sea|Motion|Foam
-HIGH TIDE|Sea|Moon|Rise|Flood
-LOW TIDE|Sea|Sand|Ebb|Fall
 SEAQUAKE|Waves|Giant|Earthquake|Sea
-FUMAROLE|Volcano|Gases|Steam|Crack
-PARAMO|Plateau|High|Cold|Andes
 DEFILE|Pass|Narrow|Mountain|Gorge
-BACKWATER|River|Calm|Still water|Peace
 TRIBUTARY|River|Feeder|Flow into|Channel
 LONGING|Miss|Nostalgia|Far away|Memory
 ECSTASY|Rapture|Pleasure|Trance|Saint Teresa
-PERPLEXITY|Doubt|Confusion|Wonder|Bewilderment
-WARINESS|Distrust|Suspicion|Fear|Doubt
-UNEASE|Restlessness|Discomfort|Disquiet|Itch
-ANGUISH|Distress|Worry|Shipwreck|Fear
-MODESTY|Shame|Decorum|Privacy|Reserve
 DARING|Boldness|Courage|Cheek|Audacity
-RECKLESSNESS|Imprudence|Risk|Courage|Madness
-PERFIDY|Betrayal|Disloyalty|Evil|Deceit
 CUPIDITY|Avarice|Money|Ambition|Desire
 TENACITY|Constancy|Firmness|Insist|Persevere
 RESILIENCE|Adapt|Overcome|Strength|Recover

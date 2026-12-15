@@ -1,187 +1,53 @@
-# 5501
 TITICACA|Lake|Peru|Bolivia|Andes
-TANGANYIKA|Lake|Africa|Tanzania|Deep
 BAIKAL|Lake|Siberia|Deepest|Russia
-LADOGA|Lake|Russia|Saint Petersburg|Europe
-ONEGA|Lake|Russia|Karelia|North
-BALATON|Lake|Hungary|Hungarian sea|Summer
-CONSTANCE|Lake|Germany|Switzerland|Rhine
-LEMAN|Lake|Geneva|Switzerland|France
 GARDA|Lake|Italy|Verona|Large
-MAGGIORE|Lake|Italy|Switzerland|Major
-LOMOND|Lake|Scotland|Loch|Glasgow
-ERIE|Lake|Great Lakes|Ohio|Canada
 ONTARIO|Lake|Toronto|Great Lakes|Canada
 MICHIGAN|Lake|Chicago|Great Lakes|United States
-ARAL|Sea|Kazakhstan|Dried up|Vanishing
-TURKANA|Lake|Kenya|Jade|Africa
-MARACAIBO|Lake|Venezuela|Oil|Zulia
-ATITLAN|Lake|Guatemala|Volcanoes|Maya
-TAHOE|Lake|California|Nevada|Skiing
-BALKHASH|Lake|Kazakhstan|Half salty|Asia
-URMIA|Lake|Iran|Salty|Asia
-TIBERIAS|Lake|Galilee|Israel|Jesus
-ENRIQUILLO|Lake|Dominican|Salty|Crocodiles
-POOPO|Lake|Bolivia|Oruro|Dry
-LLANQUIHUE|Lake|Chile|Osorno|South
-SANABRIA|Lake|Zamora|Glacial|Spain
-BANYOLES|Lake|Girona|Rowing|Catalonia
 GOBI|Desert|Mongolia|China|Cold
 KALAHARI|Desert|Botswana|Africa|Bushmen
 ATACAMA|Desert|Chile|Dry|Observatory
-NAMIB|Desert|Namibia|Dunes|Coast
 MOJAVE|Desert|California|Las Vegas|Nevada
-TAKLAMAKAN|Desert|China|Xinjiang|Silk Road
-THAR|Desert|India|Pakistan|Rajasthan
-OGADEN|Desert|Ethiopia|Somali|Arid
-DANAKIL|Desert|Ethiopia|Afar|Hot
-MONEGROS|Desert|Aragon|Huesca|Arid
-BARDENAS|Desert|Navarre|Reales|Arid
-KARAKUM|Desert|Turkmenistan|Black sand|Asia
-KYZYLKUM|Desert|Uzbekistan|Red sand|Asia
-SIMPSON|Desert|Australia|Red dunes|Outback
-TANAMI|Desert|Australia|North|Arid
-SECHURA|Desert|Peru|Piura|Coast
 IGUAZU|Falls|Argentina|Brazil|Devil's Throat
 NIAGARA|Falls|Canada|New York|Barrel
-KAIETEUR|Falls|Guyana|Jungle|Drop
-GULLFOSS|Waterfall|Iceland|Golden Circle|Ice
-DETTIFOSS|Waterfall|Iceland|Powerful|North
-TUGELA|Waterfall|South Africa|Drakensberg|Tall
-SUTHERLAND|Waterfall|New Zealand|Milford|Tall
-KRIMML|Waterfall|Austria|Salzburg|Alps
-PLITVICE|Lakes|Croatia|Waterfalls|Park
-BASASEACHI|Waterfall|Mexico|Chihuahua|Canyon
-GOCTA|Waterfall|Peru|Amazonas|Tall
 GIBRALTAR|Strait|Rock|Tarifa|Pillars
 BOSPHORUS|Strait|Istanbul|Turkey|Bridge
-DARDANELLES|Strait|Turkey|Gallipoli|Hellespont
 MAGELLAN|Strait|Chile|Patagonia|Navigator
 BERING|Strait|Alaska|Russia|Siberia
-HORMUZ|Strait|Iran|Persian Gulf|Oil
-MALACCA|Strait|Malaysia|Sumatra|Singapore
-MESSINA|Strait|Sicily|Calabria|Italy
-BONIFACIO|Strait|Corsica|Sardinia|Mouths
-KERCH|Strait|Crimea|Bridge|Black Sea
-DRAKE|Passage|Cape Horn|Antarctica|Waves
-SKAGERRAK|Strait|Norway|Denmark|Baltic
-KATTEGAT|Strait|Denmark|Sweden|Baltic
-ORESUND|Strait|Copenhagen|Malmo|Bridge
-OTRANTO|Strait|Italy|Albania|Adriatic
 ADRIATIC|Sea|Italy|Croatia|Venice
-IONIAN|Sea|Greece|Corfu|Italy
 AEGEAN|Sea|Greece|Islands|Turkey
-TYRRHENIAN|Sea|Italy|Sardinia|Naples
-LIGURIAN|Sea|Genoa|Monaco|Riviera
 CANTABRIAN|Sea|North Spain|Rough|Gulf
-ALBORAN|Sea|Malaga|Island|Mediterranean
-MARMARA|Sea|Turkey|Istanbul|Inland
-AZOV|Sea|Crimea|Russia|Shallow
 CASPIAN|Sea|Landlocked|Caviar|Baku
-ANDAMAN|Sea|Thailand|Islands|Indian Ocean
-SARGASSO|Sea|Seaweed|Atlantic|Bermuda
-BEAUFORT|Sea|Arctic|Alaska|Wind scale
-BARENTS|Sea|Arctic|Murmansk|Norway
-OKHOTSK|Sea|Russia|Kamchatka|Ice
-WEDDELL|Sea|Antarctica|Seals|Ice
 TIMBUKTU|City|Mali|Niger|Manuscripts
-SAMARKAND|City|Uzbekistan|Silk Road|Mosques
-BUKHARA|City|Uzbekistan|Silk Road|Ancient
-PALMYRA|Ruins|Syria|Oasis|Zenobia
 BABYLON|Ancient|Mesopotamia|Gardens|Tower
-NINEVEH|Ancient|Assyria|Mosul|Jonah
 CARTHAGE|Ancient|Tunisia|Hannibal|Punic
-MYCENAE|Ruins|Greece|Agamemnon|Lion Gate
 POMPEII|Ruins|Vesuvius|Ash|Naples
-HERCULANEUM|Ruins|Vesuvius|Roman|Naples
-EPHESUS|Ruins|Turkey|Library|Artemis
-PERSEPOLIS|Ruins|Iran|Darius|Persia
-BAGAN|Temples|Myanmar|Pagodas|Plain
-TIKAL|Ruins|Guatemala|Maya|Pyramids
-PALENQUE|Ruins|Chiapas|Maya|Pakal
-# 5601
-COPAN|Ruins|Honduras|Maya|Stairway
 NAZCA|Lines|Peru|Desert|Hummingbird
-TIWANAKU|Ruins|Bolivia|Gate of the Sun|Titicaca
-KNOSSOS|Palace|Crete|Minotaur|Labyrinth
 DELPHI|Oracle|Greece|Apollo|Pythia
 OLYMPIA|Sanctuary|Greece|Games|Zeus
-THEBES|Ancient|Egypt|Greece|Oedipus
-MEMPHIS|Ancient|Egypt|Capital|Pharaohs
 LUXOR|Temple|Egypt|Nile|Thebes
-KARNAK|Temple|Egypt|Amun|Columns
 GIZA|Pyramids|Egypt|Sphinx|Cheops
-ITALICA|Ruins|Seville|Roman|Trajan
-NUMANTIA|Ruins|Soria|Celtiberian|Siege
-SAGUNTO|City|Valencia|Hannibal|Roman theatre
-EMPURIES|Ruins|Girona|Greek|Roman
 ATAPUERCA|Site|Burgos|Fossils|Hominins
 ALTAMIRA|Cave|Cantabria|Bison|Paintings
-CARNAC|Megaliths|Brittany|Menhirs|Alignments
-NEWGRANGE|Mound|Ireland|Solstice|Neolithic
-URUK|Ancient|Sumer|Gilgamesh|Mesopotamia
 PERSEPHONE|Goddess|Demeter|Hades|Spring
-HESTIA|Goddess|Hearth|Fire|Olympus
 NEMESIS|Goddess|Revenge|Justice|Enemy
-HECATE|Goddess|Magic|Crossroads|Night
-GAEA|Goddess|Earth|Mother|Uranus
-RHEIA|Titaness|Cronus|Mother|Zeus
 PROMETHEUS|Titan|Fire|Eagle|Liver
 PENELOPE|Ithaca|Weaving|Wife|Waiting
 HECTOR|Troy|Prince|Achilles|Priam
-AGAMEMNON|King|Mycenae|Troy|Iphigenia
-MENELAUS|King|Sparta|Helen|Troy
-PRIAM|King|Troy|Hector|Paris
 CASSANDRA|Prophetess|Troy|Apollo|Never believed
 AENEAS|Trojan|Virgil|Rome|Aeneid
 JASON|Hero|Argonauts|Fleece|Medea
 MEDEA|Sorceress|Colchis|Jason|Tragedy
 ARIADNE|Crete|Thread|Theseus|Labyrinth
-BELLEROPHON|Hero|Pegasus|Chimera|Corinth
 OEDIPUS|King|Thebes|Sphinx|Complex
-ANTIGONE|Tragedy|Sophocles|Brother|Thebes
-EURYDICE|Nymph|Orpheus|Underworld|Looking back
 MIDAS|King|Gold|Touch|Donkey ears
 SISYPHUS|Punishment|Boulder|Hill|Eternal
-TANTALUS|Punishment|Thirst|Hunger|Torment
 CHARON|Ferryman|Styx|Coin|Underworld
 POLYPHEMUS|Cyclops|Odysseus|Eye|Cave
-SCYLLA|Monster|Strait|Six heads|Odyssey
-CHARYBDIS|Monster|Whirlpool|Strait|Odyssey
 CIRCE|Sorceress|Pigs|Odysseus|Island
 CALYPSO|Nymph|Odysseus|Island|Seven years
-DRYAD|Nymph|Tree|Forest|Oak
-NAIAD|Nymph|Spring|River|Fresh water
-NEREID|Nymph|Sea|Nereus|Waves
-CALLIOPE|Muse|Epic poetry|Homer|Eloquence
-TERPSICHORE|Muse|Dance|Lyre|Dancing
-CLIO|Muse|History|Scroll|Fame
-THALIA|Muse|Comedy|Mask|Theatre
-MELPOMENE|Muse|Tragedy|Mask|Theatre
-BALDER|God|Norse|Light|Mistletoe
-HEIMDALL|God|Norse|Guardian|Bifrost
-YGGDRASIL|Tree|Norse|Worlds|Ash
-FENRIR|Wolf|Norse|Loki|Giant
-RAGNAROK|End|Norse|Battle|Gods
-THOTH|God|Egypt|Ibis|Writing
 BASTET|Goddess|Egypt|Cat|Home
-AMUN|God|Egypt|Ram|Thebes
-ATEN|God|Egypt|Sun disc|Akhenaten
-PTAH|God|Egypt|Memphis|Craftsmen
-HATHOR|Goddess|Egypt|Cow|Love
-SEKHMET|Goddess|Egypt|Lioness|War
-TLALOC|God|Aztec|Rain|Water
-VIRACOCHA|God|Inca|Creator|Titicaca
-INTI|God|Inca|Sun|Cusco
-KUKULKAN|God|Maya|Serpent|Chichen Itza
-BRAHMA|God|Hindu|Creator|Four faces
-VISHNU|God|Hindu|Blue|Preserver
 SHIVA|God|Hindu|Destroyer|Dance
-KALI|Goddess|Hindu|Black|Tongue
 KRISHNA|God|Hindu|Flute|Blue
-LAKSHMI|Goddess|Hindu|Wealth|Lotus
-HANUMAN|God|Hindu|Monkey|Rama
-INDRA|God|Hindu|Thunderbolt|Rain
 DULCINEA|Toboso|Beloved|Quixote|Lady
 ROCINANTE|Horse|Quixote|Skinny|La Mancha
 CELESTINA|Procuress|Rojas|Calisto|Melibea
@@ -194,31 +60,15 @@ FAUST|Goethe|Pact|Devil|Soul
 MORIARTY|Professor|Villain|Holmes|Napoleon of crime
 GEPPETTO|Carpenter|Pinocchio|Father|Whale
 CORRIDO|Music|Mexico|Ballad|Narrative
-GUAJIRA|Music|Cuba|Peasant|Guantanamera
-DEMBOW|Music|Puerto Rico|Rhythm|Urban
-MADRIGAL|Music|Voices|Renaissance|Polyphony
-MOTET|Music|Choral|Sacred|Polyphony
-SUITE|Music|Dances|Bach|Hotel
 PRELUDE|Music|Introduction|Chopin|Before
-# 5701
-POLONAISE|Music|Dance|Chopin|Poland
 RHAPSODY|Music|Liszt|Hungarian|Free form
 ARIETTA|Music|Opera|Soloist|Soprano
 SINFONIA|Music|Opera|Opening|Orchestra
-CODA|Music|Ending|Tail|Close
-THIRTY SECOND|Note|Value|Short|Quaver
 SHARP|Music|Accidental|Raise|Hash sign
 FLAT|Music|Accidental|Lower|Symbol
-NATURAL|Music|Accidental|Cancel|Sign
-TREMOLO|Music|Repeat|Fast|Trembling
-VIBRATO|Music|Voice|Oscillate|Strings
-STACCATO|Music|Detached|Separate|Short notes
-LEGATO|Music|Smooth|Joined|Connected
 CRESCENDO|Music|Increase|Volume|Little by little
 ADAGIO|Music|Tempo|Slow|Albinoni
-ANDANTE|Music|Tempo|Walking pace|Moderate
 ALLEGRO|Music|Tempo|Fast|Cheerful
-PRESTO|Music|Tempo|Very fast|Speed
 SOUL|Music|Black|Aretha|Spirit
 FUNK|Music|Groove|James Brown|Bass
 GRUNGE|Music|Seattle|Nineties|Flannel
@@ -238,93 +88,28 @@ PIVOT|Basketball|Tall|Paint|Low post
 CASTLING|Chess|King|Rook|Short
 IN CHECK|Chess|King|Threat|Mate
 STALEMATE|Chess|Draw|No moves|Tie
-GAMBIT|Chess|Pawn|Sacrifice|Opening
 ALFIL|Chess|Diagonal|Piece|Bishop
-COMPILER|Program|Code|Translate|Machine
-CACHE|Memory|Fast|Temporary|Browser
 MEGABYTE|Memory|Thousand kilobytes|MB|Data
 GIGABYTE|Memory|Thousand megs|GB|Data
 MAINBOARD|Computer|Circuit|Components|Motherboard
 ATTACHMENT|Email|File|Paperclip|Send
-WEBLINK|Link|Web|Click|Page
 TROJAN HORSE|Virus|Wooden|Deceit|Malicious
 BADWARE|Software|Malicious|Virus|Antivirus
 FORUM|Internet|Debate|Posts|Thread
-KETCH|Sailboat|Two masts|Mizzen|Boat
-LAUNCH|Boat|Oars|Harbour|Small
-FELUCCA|Boat|Nile|Lateen sail|Egypt
-DRAKKAR|Ship|Viking|Dragon|Oars
-TRIREME|Ship|Greek|Rowers|War
-SHALLOP|Boat|Small|Rowing|Harbour
-MUSSEL RAFT|Platform|Mussels|Estuary|Galicia
-SCOW|Boat|Cargo|River|Flat
-FLATTOP|Ship|Aircraft|Deck|Navy
 DESTROYER|Ship|War|Fast|Navy
-DRAGGER|Boat|Fishing|Net|Seabed
 OPEN BOAT|Boat|Migrants|Strait|Small
 SPEEDBOAT|Launch|Motor|Fast|Water
-MIZZEN|Mast|Stern|Sail|Ship
-FOREMAST|Mast|Bow|Sail|Ship
-BOWSPRIT|Spar|Bow|Angled|Ship
-YARDARM|Ship|Mast|Sail|Horizontal
-LOG LINE|Ship|Speed|Knots|Rope
-LENGTH|Ship|Bow to stern|Measure|Long
-DRAUGHT|Ship|Depth|Keel|Beer
-BILGE|Ship|Bottom|Dirty water|Pump
-SHROUD|Rope|Mast|Support|Side
-RIGGING|Ropes|Tackle|Ship|Sailboat
-HALYARD|Rope|Hoist|Sail|Flag
-MAINSHEET|Rope|Sail|Trim|Tension
-JIB|Sail|Triangular|Bow|Sailboat
-GAFF SAIL|Sail|Trapezoid|Stern|Spar
-TRANSEPT|Church|Nave|Cross|Crossing
 PORTICO|Entrance|Columns|Glory|Gallery
-ATRIUM|Courtyard|Entrance|Church|Roman
-ARCHIVOLT|Arch|Portal|Romanesque|Mouldings
-PINNACLE|Gothic|Finial|Tower|Peak
-BUTTRESS|Wall|Support|Gothic|Pillar
-ARC BOUTANT|Gothic|Arch|Support|Vault
-SHAFT|Column|Body|Base|Capital
-PLINTH|Column|Base|Square|Pedestal
-ARCHITRAVE|Columns|Beam|Frieze|Classical
-CORBEL|Projection|Bracket|Support|Wall
-MULLION|Window|Two arches|Column|Divider
-ALFIZ|Arch|Moulding|Rectangle|Moorish
-MUQARNAS|Ornament|Islamic|Vault|Alhambra
-LACUNAR|Ceiling|Recess|Panel|Sunken
-CIMBORIO|Tower|Crossing|Dome|Cathedral
-BELL GABLE|Bells|Wall|Church|Openings
-MINAR|Tower|Mosque|Muezzin|Call
-MIHRAB|Niche|Mosque|Mecca|Prayer
-MASTABA|Tomb|Egypt|Rectangular|Ancient
 MENHIR|Stone|Megalith|Standing|Obelix
 DOLMEN|Megalith|Tomb|Slab|Stones
-CROMLECH|Megalith|Circle|Stones|Prehistory
-TALAYOT|Tower|Menorca|Majorca|Prehistoric
-# 5801
-HILLFORT|Village|Celtic|Galicia|Round
 THERMAE|Baths|Roman|Hot|Spa
-LOOPHOLE|Castle|Slit|Arrows|Wall
-MACHICOLIS|Castle|Overhang|Boiling oil|Defence
-RAVELIN|Fortress|Defence|Moat|Triangle
-ALCAZABA|Fortress|Moorish|Malaga|Almeria
-TYPOGRAPHER|Trade|Letters|Printing|Font
-TILER|Trade|Floor|Tiles|Building
-PLASTERER|Trade|Ceiling|Plaster|Mouldings
-UPHOLSTERER|Trade|Mattresses|Wool|Bed
 PORK BUTCHER|Trade|Sausages|Shop|Ham
 NEWSAGENT|Trade|Newspapers|Magazines|Sweets
 CIGAR SELLER|Trade|Tobacco|Stamps|Shop
 TICKET SELLER|Trade|Lottery|Tickets|Luck
-NIGHT GUARD|Trade|Night|Keys|Watch
-SCRIVENER|Trade|Old|Quill|Documents
-SOLICITOR|Trade|Court|Lawyer|Represents
-EXECUTOR|Will|Inheritance|Carry out|Estate
-APPRAISER|Trade|Value|Flat|Price
 AUCTIONEER|Trade|Gavel|Bids|Sold
 SOMMELIER|Trade|Wines|Restaurant|Tasting
 KITCHEN HAND|Kitchen|Helper|Apprentice|Peeling
-SCULLION|Kitchen|Helper|Pots|Washing up
 PASTRY CHEF|Trade|Cakes|Sweets|Oven
 BARISTA|Trade|Coffee|Foam|Cafe
 MIXOLOGIST|Trade|Cocktails|Bar|Mixing
@@ -334,67 +119,39 @@ ILLUSIONIST|Magician|Tricks|Stage|Magic
 PUPPET MASTER|Puppets|Marionettes|Strings|Theatre
 FAKIR|Nails|Bed|India|Fasting
 SWALLOWER|Circus|Sword|Throat|Fair
-ULNA|Bone|Arm|Elbow|Radius
 HUMERUS|Bone|Arm|Shoulder|Elbow
 COCCYX|Bone|Spine|End|Tailbone
-SACRUM|Bone|Pelvis|Spine|Sacred
 MAXILLA|Bone|Jaw|Teeth|Face
 CHEEKBONE|Face|Cheek|Bone|Blush
 GROIN|Body|Thigh|Abdomen|Crease
-PHARYNX|Throat|Tube|Pharyngitis|Swallow
-DUODENUM|Intestine|Stomach|Ulcer|Small
-PLEURA|Lung|Membrane|Pleurisy|Thorax
-ALVEOLUS|Lung|Air|Sac|Tooth
 AIRWAY|Lung|Tube|Trachea|Bronchitis
 AORTA|Artery|Heart|Large|Blood
-VENTRICLE|Heart|Chamber|Left|Brain
-AURICLE|Heart|Chamber|Upper|Ear
-MYOCARDIUM|Heart|Muscle|Infarction|Wall
 BICEPS|Muscle|Arm|Flex|Strength
 TRICEPS|Muscle|Arm|Back|Extend
-DELTOID|Muscle|Shoulder|Triangle|Gym
 PECTORAL|Muscle|Chest|Bench press|Gym
 GLUTEUS|Muscle|Buttocks|Squat|Bottom
 QUADRICEPS|Muscle|Thigh|Knee|Leg
-HYPOTHALAMUS|Brain|Hormones|Hunger|Temperature
-CEREBELLUM|Brain|Balance|Nape|Coordination
-PITUITARY|Gland|Brain|Hormones|Hypophysis
 THYROID|Gland|Neck|Hormones|Iodine
-THYMUS|Gland|Chest|Immunity|Thyme
-STAPHYLE|Throat|Little bell|Palate|Uvula
-EPIGLOTTIS|Throat|Lid|Swallow|Larynx
 INCISOR|Tooth|Front|Cut|Mouse
-PREMOLAR|Tooth|Molar|Canine|Chew
-DENTINE|Tooth|Enamel|Beneath|Ivory
 ROLY POLY|Toy|Doll|Balance|Gets up
 CONQUIAN|Cards|Game|Deck|Runs
-BACCARAT|Cards|Casino|Banker|Punto
-TUG OF WAR|Game|Rope|Pull|Teams
 BOTTLE CAPS|Game|Caps|Fingers|Race
-KNUCKLEBONES|Game|Bone|Throw|Ancient
 DUFFLE COAT|Coat|Toggles|Hood|Wooden
-BUSH JACKET|Jacket|Pockets|Safari|Khaki
 CARDI|Jacket|Knit|Buttons|Wool
 TWINSET|Jacket|Knit|Buttons|Fine wool
-PLUS FOURS|Trousers|Baggy|Ankle|Golf
 DUNGAREES|Trousers|Braces|Bib|Denim
 BERMUDAS|Trousers|Short|Knee|Summer
 YOGA PANTS|Tights|Tight|Sport|Stretchy
 MINISKIRT|Skirt|Short|Sixties|Thigh
 FILIBEG|Skirt|Scotland|Tartan|Bagpipes
-SERAPE|Blanket|Mexico|Colours|Shoulders
-HUIPIL|Blouse|Maya|Embroidered|Guatemala
 GUAYABERA|Shirt|Caribbean|Pleats|Pockets
 CASSOCK|Priest|Black|Long|Buttons
-CHASUBLE|Priest|Mass|Vestment|Altar
-SCAPULAR|Religious|Cloth|Neck|Virgin
 PICTURE HAT|Hat|Wide brim|Wedding|Lady
 FEDORA|Hat|Brim|Felt|Gangster
 BALACLAVA|Cap|Face|Cold|Eyes
 NECKERCHIEF|Scarf|Neck|Silk|Light
 MITTS|Gloves|Fingerless|Wool|Hands
 WELLIES|Boots|Rubber|Rain|Puddles
-PUMPS|Shoes|Flat|Bow|Bullfighter
 BALLET FLATS|Shoes|Flat|Ballet|Women
 BEATER|Kitchen|Whisk|Wire|Cream
 FOOD MILL|Kitchen|Crank|Puree|Strain
@@ -402,104 +159,29 @@ FLAN MOULD|Kitchen|Mould|Flan|Caramel
 STEAMER|Kitchen|Steam|Basket|Vegetables
 CHOPPER|Kitchen|Mince|Meat|Electric
 OPENER|Kitchen|Caps|Beer|Open
-# 5901
 CRUET|Table|Vinegar|Dressing|Salad
 OIL CRUET|Table|Oil|Dressing|Container
-OIL JAR|Vessel|Oil|Conical|Kitchen
 PORRON|Wine|Drink|Stream|Catalonia
 ICE TRAY|Ice|Cubes|Freezer|Tray
 DISHCLOTH|Cleaning|Cloth|Absorbent|Kitchen
-ISOBAR|Map|Line|Pressure|Weather
-CIERZO|Wind|Aragon|North|Cold
-TRAMONTANE|Wind|Emporda|North|Madness
-SIMOOM|Wind|Desert|Sand|Hot
-HARMATTAN|Wind|Sahara|Dust|Dry
-TRADE WIND|Wind|Tropics|Constant|Sailors
-TERRAL|Wind|Malaga|Land|Hot
-SOLANO|Wind|East|Hot|Sun
 FLASH FLOOD|River|Surge|Flooding|Water
-ALLUVIUM|Flood|Mud|Sediment|Deposit
 SEISM|Earthquake|Tremor|Scale|Ground
 AFTERSHOCK|Earthquake|After|Second|Tremor
 EPICENTER|Earthquake|Surface|Centre|Focus
-CALCITE|Mineral|Limestone|Carbonate|Crystal
-CINNABAR|Mineral|Mercury|Red|Almaden
-AZURITE|Mineral|Blue|Copper|Pigment
-JASPER|Stone|Opaque|Red|Ornamental
-PERIDOT|Gem|Green|Olivine|August
-CARNELIAN|Stone|Reddish|Chalcedony|Ring
-BERYL|Mineral|Emerald|Aquamarine|Crystal
-CORUNDUM|Mineral|Ruby|Sapphire|Hard
-BAUXITE|Mineral|Aluminium|Reddish|Mine
-MAGNETITE|Mineral|Magnet|Iron|Black
-HEMATITE|Mineral|Iron|Red|Blood
-CASSITERITE|Mineral|Tin|Dark|Mine
-FLUORITE|Mineral|Fluorescent|Violet|Cubes
-HALITE|Mineral|Salt|Rock salt|Cubes
-ASBESTOS|Mineral|Fibre|Insulation|Toxic
 LIMESTONE|Rock|Lime|Cave|Cement
-MARL|Rock|Clay|Lime|Soil
-GNEISS|Rock|Metamorphic|Bands|Granite
-SCHIST|Rock|Layers|Metamorphic|Slate
-DOLOMITE|Rock|Magnesium|Alps|Dolomites
 GEODE|Rock|Hollow|Crystals|Amethyst
-AMMONOID|Fossil|Shell|Spiral|Jurassic
-TRILOBITE|Fossil|Arthropod|Marine|Paleozoic
 APHID|Insect|Pest|Roses|Ants
 HORNET|Insect|Large|Sting|Wasp
-SANDFLY|Insect|Tiny|Bites|Mosquito
 MILLIPEDE|Animal|Legs|Curl up|Centipede
-HARVESTMAN|Arachnid|Long legs|Daddy longlegs|Field
-ELYTRON|Wing|Hard|Beetle|Shell
-FLORIN|Coin|Holland|Old|Florence
 DRACHMA|Currency|Greece|Old|Euro
 PESETA|Currency|Spain|Old|Duro
 BOLIVAR|Currency|Venezuela|Liberator|Banknote
-CORDOBA|Currency|Nicaragua|Founder|Banknote
-LEMPIRA|Currency|Honduras|Chief|Banknote
-GUARANI|Currency|Paraguay|Language|People
-DINAR|Currency|Algeria|Kuwait|Serbia
-DIRHAM|Currency|Morocco|Emirates|Arab
-RIAL|Currency|Iran|Oman|Yemen
-SHEKEL|Currency|Israel|Ancient|Jerusalem
-ZLOTY|Currency|Poland|Warsaw|Grosz
-FORINT|Currency|Hungary|Budapest|Banknote
-HRYVNIA|Currency|Ukraine|Kyiv|Banknote
-RAND|Currency|South Africa|Krugerrand|Banknote
-BAHT|Currency|Thailand|Bangkok|Banknote
 KILOWATT|Unit|Power|Thousand watts|Bill
-HERTZ|Unit|Frequency|Waves|Radio
-PASCAL|Unit|Pressure|Blaise|Language
-LUMEN|Unit|Light|Flux|Bulb
 YARD|Measure|Imperial|Three feet|American football
 LEGUA|Measure|Old|Distance|Twenty thousand
-QUINTAL|Measure|Weight|Hundred|Wheat
-FANEGA|Measure|Grain|Land|Old
 TROY OUNCE|Measure|Weight|Gold|Bullion
-PARSEC|Measure|Astronomy|Distance|Stars
-MICRON|Measure|Micrometre|Tiny|Thousandth
 US GALLON|Measure|Liquid|Petrol|America
 PINT|Measure|Beer|Pub|Half
-BERYLLIUM|Element|Metal|Light|Be
-BORON|Element|Borax|Metalloid|B
 CHROMIUM|Element|Shine|Metal|Cr
-MANGANESE|Element|Metal|Steel|Mn
-GALLIUM|Element|Melts in hand|Metal|Ga
 ARSENIC|Element|Poison|Metalloid|As
-SELENIUM|Element|Moon|Photocopier|Se
-BROMINE|Element|Liquid|Reddish|Br
-KRYPTON|Element|Noble gas|Superman|Kr
-STRONTIUM|Element|Fireworks|Red|Sr
-XENON|Element|Noble gas|Headlights|Xe
-BARIUM|Element|Contrast|X-ray|Ba
-TUNGSTEN|Element|Wolfram|Filament|W
-BISMUTH|Element|Crystals|Rainbow|Bi
-RADON|Element|Gas|Radioactive|Rn
-POLONIUM|Element|Curie|Radioactive|Po
-CAESIUM|Element|Atomic clock|Metal|Cs
-PALLADIUM|Element|Metal|Catalyst|Pd
-IRIDIUM|Element|Meteorite|Dense|Ir
-CAROB|Tree|Pods|Mediterranean|Cocoa
-LARCH|Tree|Conifer|Patagonia|Ancient
-MONKEY PUZZLE|Tree|Chile|Pine nuts|Pehuen
 SANDALWOOD|Tree|Scent|India|Incense

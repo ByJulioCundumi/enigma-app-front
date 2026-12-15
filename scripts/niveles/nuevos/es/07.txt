@@ -1,4 +1,3 @@
-# 3501
 BARRENDERO|Escoba|Calle|Limpieza|Hojas secas
 PELUQUERO|Tijeras|Corte|Secador|Peinado
 SEPULTURERO|Cementerio|Pala|Tumba|Entierro
@@ -11,7 +10,6 @@ EMPERATRIZ|Corona|Imperio|Trono|Sissi
 ZAR|Rusia|Romanov|Corona|San Petersburgo
 SULTAN|Otomano|Palacio|Harén|Turbante
 JEQUE|Árabe|Petróleo|Desierto|Túnica
-CALIFA|Bagdad|Islam|Gobernante|Omeya
 MOSQUETERO|Espada|Dumas|D'Artagnan|Rey
 CAZADOR|Escopeta|Presa|Bosque|Trofeo
 EXPLORADOR|Mapa|Selva|Aventura|Brújula
@@ -63,10 +61,8 @@ GANCHO|Colgar|Pirata|Grúa|Garfio
 ALAMBRE|Metal|Fino|Valla|Púas
 PRISMATICOS|Lejos|Lentes|Aves|Ver
 PERISCOPIO|Submarino|Espejos|Mirar|Superficie
-SEXTANTE|Navegación|Estrellas|Ángulo|Marinero
 VELETA|Viento|Tejado|Gallo|Dirección
 PARARRAYOS|Rayo|Tormenta|Edificio|Franklin
-ANEMOMETRO|Viento|Velocidad|Medir|Meteorología
 POSTAL|Correo|Viaje|Foto|Sello
 TELEGRAMA|Morse|Mensaje|Urgente|Antiguo
 PAQUETE|Caja|Envío|Correo|Repartidor
@@ -99,7 +95,6 @@ SNORKEL|Tubo|Bucear|Respirar|Gafas
 NEOPRENO|Traje|Surf|Buceo|Frío
 BOYA|Mar|Flotar|Señal|Ancla
 GUIRNALDA|Fiesta|Decoración|Luces|Colgar
-# 3601
 LAZO|Cuerda|Vaquero|Rodeo|Atrapar
 MASCARA|Carnaval|Cara|Disfraz|Ocultar
 TIRAGOMAS|Goma|Piedra|Disparar|Travieso
@@ -179,7 +174,6 @@ ISRAEL|Jerusalén|Tel Aviv|Mar Muerto|Oriente Medio
 JORDANIA|Amán|Petra|Mar Muerto|Desierto
 QATAR|Doha|Mundial 2022|Golfo|Gas
 KUWAIT|Golfo|Petróleo|Emirato|Desierto
-OMAN|Mascate|Sultanato|Incienso|Golfo
 YEMEN|Saná|Café|Moca|Arabia
 SUDAN|Jartum|Nilo|África|Desierto
 LIBIA|Trípoli|Sáhara|Petróleo|Mediterráneo
@@ -200,7 +194,6 @@ MALASIA|Kuala Lumpur|Torres Petronas|Borneo|Asia
 SINGAPUR|Ciudad-Estado|León|Marina Bay|Asia
 BAHAMAS|Nasáu|Caribe|Islas|Playas
 PADEL|Pala|Pared|Pista|Dobles
-# 3701
 BADMINTON|Volante|Raqueta|Red|Pluma
 CRICKET|Bate|Inglaterra|India|Wicket
 SUMO|Japón|Luchador|Ring|Peso
@@ -210,7 +203,6 @@ SENDERISMO|Montaña|Botas|Ruta|Caminar
 RAFTING|Río|Balsa|Rápidos|Remar
 SNOWBOARD|Nieve|Tabla|Pista|Saltos
 PARKOUR|Saltar|Muros|Ciudad|Acrobacias
-BIATLON|Esquí|Rifle|Tiro|Invierno
 RELEVOS|Testigo|Carrera|Equipo|Cuatro
 CURLING|Hielo|Piedra|Escoba|Deslizar
 SQUASH|Raqueta|Pared|Pelota|Pista cerrada
@@ -222,13 +214,9 @@ BALALAIKA|Rusia|Triángulo|Cuerdas|Folclore
 BANDONEON|Tango|Fuelle|Argentina|Botones
 TROMPA|Metal|Orquesta|Enroscada|Corno
 MARIMBA|Láminas|Madera|Baquetas|Guatemala
-VIBRAFONO|Láminas|Metal|Jazz|Vibración
-CARILLON|Campanas|Torre|Melodía|Iglesia
-CLAVECIN|Teclado|Barroco|Cuerdas|Bach
 OCARINA|Barro|Viento|Agujeros|Zelda
 VIOLA|Cuerdas|Arco|Violín|Orquesta
 CONGA|Tambor|Cuba|Manos|Percusión
-THEREMIN|Electrónico|Antenas|Manos|Ciencia ficción
 MUELA|Diente|Masticar|Juicio|Dentista
 COLMILLO|Diente|Vampiro|Lobo|Afilado
 PALMA|Mano|Líneas|Aplauso|Leer
@@ -255,11 +243,9 @@ PIERCING|Oreja|Nariz|Arete|Perforar
 ESPEJISMO|Desierto|Ilusión|Calor|Agua falsa
 ABISMO|Profundo|Vacío|Caída|Oscuro
 FIORDO|Noruega|Glaciar|Mar|Montañas
-TAIGA|Bosque|Siberia|Coníferas|Frío
 PAMPA|Argentina|Llanura|Gaucho|Hierba
 ORILLA|Río|Mar|Borde|Arena
 AGUANIEVE|Lluvia|Nieve|Frío|Invierno
-PULSAR|Estrella|Neutrones|Radio|Pulsos
 ORION|Cazador|Constelación|Cinturón|Estrellas
 OSA MAYOR|Constelación|Carro|Siete estrellas|Norte
 OLA|Mar|Surf|Espuma|Playa
@@ -297,11 +283,7 @@ TALLO|Flor|Planta|Hojas|Tronco
 PETALO|Flor|Rosa|Me quiere|Corola
 ESPINA|Rosa|Pinchar|Cactus|Punta
 BROTE|Semilla|Nacer|Verde|Primavera
-FRAILECILLO|Ave|Pico|Islandia|Acantilado
-IBIS|Ave|Egipto|Pico curvo|Pantano
 PAVO REAL|Ave|Cola|Plumas|Abanico
-CASUARIO|Ave|Australia|Casco|Corredor
-# 3801
 LEON MARINO|Foca|Bigotes|Aletas|Circo
 TIJERETA|Insecto|Pinzas|Cola|Jardín
 DODO|Ave|Extinto|Mauricio|No vuela
@@ -313,7 +295,6 @@ GAMO|Ciervo|Manchas|Astas|Parque
 PANGOLIN|Escamas|Hormigas|Bola|África
 WALABI|Canguro|Pequeño|Australia|Saltar
 MANDRIL|Mono|Cara|Colores|Nariz roja
-GIBON|Mono|Brazos largos|Asia|Cantar
 BONOBO|Simio|Congo|Chimpancé|Pacífico
 FACOQUERO|Jabalí|Colmillos|Sabana|Pumba
 CUCO|Ave|Reloj|Nido ajeno|Primavera
@@ -328,16 +309,13 @@ ORFEO|Lira|Eurídice|Infierno|Música
 CERBERO|Perro|Tres cabezas|Infierno|Guardián
 SATIRO|Cabra|Bosque|Flauta|Dionisio
 MUSA|Inspiración|Arte|Nueve|Poeta
-GOLEM|Barro|Gigante|Praga|Criatura
 OSIRIS|Egipto|Dios|Muerte|Momia
 ANUBIS|Egipto|Chacal|Momias|Dios
 HORUS|Egipto|Halcón|Ojo|Dios
 GANESHA|India|Elefante|Dios|Sabiduría
 LEPRECHAUN|Irlanda|Duende|Oro|Trébol
 GALEON|Barco|Velas|Tesoro|España
-RICKSHAW|Carro|Tirar|Asia|Pasajero
 MONORRAIL|Tren|Un raíl|Elevado|Aeropuerto
-GOLETA|Velero|Mástiles|Barco|Pesca
 MOTOSIERRA|Cortar|Árbol|Leñador|Motor
 POPA|Barco|Atrás|Timón|Proa
 PROA|Barco|Delante|Mascarón|Popa
@@ -346,7 +324,6 @@ BABOR|Barco|Izquierda|Rojo|Estribor
 ESTRIBOR|Barco|Derecha|Verde|Babor
 CUBIERTA|Barco|Suelo|Marineros|Fregar
 CAMAROTE|Barco|Dormir|Litera|Crucero
-QUILLA|Barco|Fondo|Casco|Estabilidad
 NAUFRAGIO|Barco|Hundirse|Titanic|Restos
 PAGODA|Torre|China|Templo|Pisos
 OBELISCO|Piedra|Egipto|Columna|Plaza
@@ -388,8 +365,6 @@ MOSQUETE|Arma|Pólvora|Antiguo|Soldado
 RIFLE|Arma|Cañón largo|Mira|Disparo
 TORPEDO|Submarino|Explosivo|Agua|Barco
 BAYONETA|Fusil|Cuchilla|Soldado|Punta
-CARCAJ|Flechas|Arquero|Espalda|Funda
-ATALAYA|Torre|Vigilar|Alto|Muralla
 PLASMA|Estado|Gas|Sangre|Televisión
 FUSION|Unir|Núcleo|Sol|Energía
 VOLTIO|Electricidad|Unidad|Tensión|Pila
@@ -402,7 +377,6 @@ MILLA|Distancia|Inglaterra|Kilómetro|Unidad
 PULGADA|Medida|Pantalla|Dedo|Pie
 NUDO|Cuerda|Atar|Velocidad|Corbata
 TONELADA|Mil kilos|Peso|Camión|Pesado
-# 3901
 ESTADISTICA|Datos|Gráficos|Media|Encuesta
 PROBABILIDAD|Azar|Dados|Porcentaje|Posible
 ALGEBRA|Matemáticas|Ecuación|Incógnita|Letras
@@ -436,7 +410,6 @@ CRUCIGRAMA|Casillas|Palabras|Periódico|Pistas
 SUDOKU|Números|Nueve|Casillas|Japón
 ONIX|Piedra|Negra|Joya|Pulida
 AGATA|Piedra|Bandas|Colores|Canica
-TURMALINA|Gema|Colores|Cristal|Rosa
 AGUAMARINA|Gema|Azul|Mar|Berilo
 BASALTO|Roca|Volcánica|Negra|Lava
 POMEZ|Piedra|Flota|Volcán|Pies
@@ -450,7 +423,6 @@ FIN DE SEMANA|Sábado|Domingo|Descanso|Viernes
 CARNAVAL|Disfraces|Río|Desfile|Febrero
 SAN VALENTIN|Amor|Corazones|Febrero|Rosas
 RAMADAN|Ayuno|Islam|Luna|Mes
-DIWALI|India|Luces|Velas|Fiesta
 MAGENTA|Color|Rosa|Fucsia|Impresora
 BURDEOS|Color|Vino|Rojo oscuro|Francia
 BANQUETE|Comida|Fiesta|Mesa|Invitados

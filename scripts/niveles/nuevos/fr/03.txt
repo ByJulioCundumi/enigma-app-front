@@ -325,7 +325,6 @@ BANJO|Cordes|Country|Rond|Pincer
 PICCOLO|Petite flûte|Aigu|Vent|Orchestre
 CONTREBASSE|Grave|Cordes|Jazz|Énorme
 CLAIRON|Militaire|Vent|Réveil|Cuivre
-BASSON|Vent|Grave|Bois|Orchestre
 CORNEMUSE|Écosse|Bretagne|Sac|Vent
 GONG|Frapper|Métal|Rond|Asie
 MANDOLINE|Cordes|Italie|Petite|Médiator

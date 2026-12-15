@@ -1,12 +1,8 @@
-# 4001
-CRUCIBLE|Melt|Metal|Alchemy|Melting pot
-SEALING WAX|Seal|Letter|Red|Old
 MONOCLE|Eye|Lens|Aristocrat|Glass
 CORRECTION|White|Mistake|Tipp-Ex|Cover
 STOKER|Fireplace|Embers|Iron|Stir
 DRAIN|Sink|Clog|Dirty water|Grate
 HEADBOARD|Bed|Back|Pillow|Wood
-PETTICOAT|Skirt|Under|Lace|Grandma
 TAILCOAT|Tails|Elegant|Bow tie|Gala
 LEGGINGS|Tight|Legs|Gym|Stretchy
 BOWLER HAT|Hat|Chaplin|Round|English
@@ -17,7 +13,6 @@ VELCRO|Fastener|Hook and loop|Sneakers|Rip
 BUTTONHOLE|Button|Slit|Shirt|Sew
 DISTAFF|Spin|Wool|Sleeping Beauty|Prick
 SPANNER|Nut|Adjustable|Plumber|Tool
-KNOCKER|Door|Knock|Bang|Brass
 STEWPAN|Pot|Kitchen|Stew|Handle
 STOVE|Kitchen|Fire|Burner|Gas
 SWAB|Floor|Bucket|Wet|Clean
@@ -26,7 +21,6 @@ ABACUS|Count|Beads|Ancient|Calculate
 COBBLESTONE|Street|Stone|Paved|Old town
 STILL|Distill|Liquor|Copper|Moonshine
 BEDCHAMBER|Bedroom|Bed|Room|Private
-SADDLEBAG|Bag|Horse|Donkey|Pair
 STARCH|Ironing|Shirt|Stiff|Corn
 AMULET|Luck|Protection|Pendant|Charm
 FISHHOOK|Fishing|Hook|Bait|Rod
@@ -39,9 +33,7 @@ TROUGH|Water|Animals|Drink|Farm
 JERRY CAN|Petrol|Plastic|Water|Container
 LOGBOOK|Ship|Diary|Captain|Record
 GAS CYLINDER|Butane|Gas|Kitchen|Orange
-TASSEL|Ornament|Fringe|Mortarboard|Hanging
 CLAY JUG|Cool water|Clay|Spain|Spout
-BRIDLE|Horse|Reins|Bit|Head
 BREW POT|Witch|Potion|Iron|Fire
 SHOEHORN|Shoe|Heel|Slip on|Help
 OIL LAMP|Oil|Light|Old|Flame
@@ -55,7 +47,6 @@ BOWL|Soup|Rice|Deep|Cereal
 WEDGE|Prop|Door|Wood|Triangle
 DOME|Roof|Church|Round|Vatican
 DIKE|Water|Wall|Harbor|Hold back
-CANOPY|Bed|Fabric|Princess|Posts
 HATCH|Ship|Opening|Deck|Submarine
 MAT|Beach|Yoga|Roll up|Straw
 STIRRUP|Horse|Foot|Ride|Saddle
@@ -63,7 +54,6 @@ CASE|Pillow|Phone|Protect|Cover
 SHACKLE|Prisoner|Chain|Ankle|Iron
 HORSESHOE|Horse|Iron|Luck|Hoof
 MONEYBOX|Pig|Savings|Coins|Slot
-CENSER|Church|Smoke|Swing|Incense
 CAGE|Bird|Bars|Lion|Locked
 WHIP|Tamer|Leather|Indiana Jones|Crack
 STEWPOT|Pot|Obelix|Potion|Lid
@@ -74,13 +64,11 @@ BASIN|Water|Wash|Tub|Feet
 SUN UMBRELLA|Sun|Beach|Shade|Pole
 BARRETTE|Hair|Clip|Hold|Bobby pin
 MANTILLA COMB|Hair|Flamenco|Lace|Spain
-STUD|Screw|Nut|Metal|Join
 PRESS|Squeeze|Grapes|Journalists|Hydraulic
 STOPPER|Bottle|Cork|Bathtub|Plug
 JAR|Jam|Glass|Lid|Preserve
 AMPHORA|Clay|Oil|Wine|Large
 EWER|Clay|Jug|Container|Archaeology
-PICKAXE|Pick|Dig|Miner|Shovel
 CLOG|Wood|Holland|Shoe|Nurse
 PLASTER CAST|Broken arm|Plaster|Bone|Immobilize
 STAPLE|Stapler|Paper|Metal|Join
@@ -89,7 +77,6 @@ FELT TIP|Fluorescent|Text|Yellow|Mark
 STYLUS|Write|Point|Tablet|Wax
 CLUTCH PENCIL|Lead|Click|Drafting|Refill
 TUNER|Piano|Instrument|Note|Adjust
-TUNING FORK|Fork|A note|Vibration|Tune
 AMPLIFIER|Guitar|Volume|Loud|Electric
 JUKEBOX|Coins|Songs|Diner|Records
 LOUDSPEAKER|Sound|Music|Stereo|Volume
@@ -99,7 +86,6 @@ EMOTICON|Smiley|Message|Smile|Chat
 COMPONENTS|Computer|Parts|Physical|Software
 TINPLATE|Can|Metal|Preserves|Toy
 RUBBER|Eraser|Tree|Tire|Elastic
-# 4101
 EXHAUST PIPE|Car|Smoke|Motorbike|Muffler
 CROSSWALK|Pedestrian|Stripes|Cross|Street
 GUARDRAIL|Road|Metal|Bend|Protection
@@ -109,7 +95,6 @@ CARAVAN|Trailer|Camping|Traffic jam|Convoy
 BULLDOZER|Blade|Dig|Construction|Tracks
 HARVESTER|Wheat|Field|Machine|Crop
 CHAIRLIFT|Ski|Mountain|Up|Cable
-AEROSTAT|Balloon|Hot air|Fly|Basket
 AIRSHIP|Zeppelin|Gas|Fly|Hindenburg
 HANG GLIDER|Fly|Glide|Mountain|Harness
 CARRIER|Ship|Planes|Navy|Flight deck
@@ -183,9 +168,7 @@ STOP SIGN|Eight|Sides|Red|Shape
 ELLIPSE|Oval|Orbit|Curve|Planet
 SPIRAL|Snail|Turn|Whirl|Coil
 PARABOLA|Curve|Throw|Satellite dish|Graph
-HYPERBOLE|Exaggeration|Figure of speech|Overstatement|Rhetoric
 OBLIQUE|Line|Slanted|Corner|Square
-EDGE|Border|Cube|Line|Ridge
 RIGHT ANGLE|Ninety degrees|Set square|Corner|Perpendicular
 FLUORIDE|Teeth|Toothpaste|Gas|Element
 ARGON|Noble gas|Element|Light bulb|Inert
@@ -194,71 +177,27 @@ SILICON|Chip|Valley|Sand|Element
 CONCRETE|Cement|Building|Reinforced|Grey
 ASPHALT|Road|Black|Tar|Street
 PANE|Window|Transparent|Break|Glazier
-JET|Black|Stone|Shiny|Gemstone
 SATEEN|Fabric|Shiny|Smooth|Silky
 COBALT|Blue|Metal|Element|Battery
 MAGNESIUM|Mineral|Element|Cramps|Metal
-MALACHITE|Green|Mineral|Stone|Copper
 TALC|Powder|Baby|Soft|Mineral
-# 4201
-ALTIPLANO|Plateau|Andes|Bolivia|Altitude
 GROTTO|Cave|Rock|Dark|Shrine
 SALT MARSH|Wetland|Birds|Tide|Salty
-PROMONTORY|Cape|Cliff|Coast|Sea
-SINKHOLE|Abyss|Cave|Vertical|Deep
-AQUIFER|Water|Underground|Well|Reserve
 STALACTITE|Cave|Ceiling|Limestone|Drips
 STALAGMITE|Cave|Floor|Limestone|Column
 SNOWSLIDE|Snow|Mountain|Avalanche|Skier
-ZENITH|Highest point|Sky|Overhead|Peak
-NADIR|Opposite point|Lowest|Below|Zenith
-RADIOISOTOPE|Atom|Neutrons|Radioactive|Carbon 14
-CATALYST|Reaction|Chemistry|Speed up|Converter
 MUTATION|Gene|Change|DNA|Evolution
 CHLOROPHYLL|Plants|Light|Green|Oxygen
 SPECTRUM|Light|Colors|Rainbow|Range
 FREQUENCY|Radio|Hertz|Wave|Repetition
 DECIBEL|Sound|Noise|Unit|Loudness
-OHM|Resistance|Unit|Electricity|Omega
-AMPERE|Current|Unit|Electricity|Amp
 NEWTON|Apple|Gravity|Force|Physicist
-KELVIN|Temperature|Absolute zero|Scale|Unit
 ROVER|Mars|Robot|Wheels|Explore
 AUREOLE|Light|Saint|Ring|Angel
-MEANDER|River|Bend|Wind|Valley
-ANTICYCLONE|High pressure|Fair weather|Sun|Azores
 HECTARE|Land|Area|Field|Ten thousand
-LOGARITHM|Mathematics|Exponent|Base|Scale
 CARAT|Gold|Diamond|Purity|Weight
-CYAN|Blue|Green|Printer|Color
-TARSIER|Big eyes|Primate|Philippines|Nocturnal
-AYE AYE|Lemur|Madagascar|Long finger|Nocturnal
-JERBOA|Rodent|Desert|Hop|Long tail
-CIVET|Coffee|Cat|Asia|Spots
-GENET|Spots|Ringed tail|Nocturnal|Agile
-POLECAT|Ferret|Smell|Weasel|Woods
-FIN WHALE|Whale|Rorqual|Giant|Baleen
-NUMBAT|Australia|Termites|Stripes|Marsupial
-FENNEC|Fox|Desert|Big ears|Sahara
-MANUL|Cat|Mongolia|Fluffy|Wild
-SNOW LEOPARD|Leopard|Snow|Himalaya|Grey
 RED PANDA|Bamboo|Himalaya|Tail|Reddish
-ADDAX|Antelope|Desert|Horns|Sahara
-ORYX|Antelope|Long horns|Desert|Arabia
-HORNBILL|Beak|Casque|Bird|Tropical
-MARABOU|Stork|Bald|Africa|Scavenger
-KOOKABURRA|Australia|Laugh|Bird|Kingfisher
-GREY PARROT|Talk|Grey|Red tail|African
-JAY|Bird|Acorns|Blue|Mimic
-ORIOLE|Bird|Yellow|Song|Hanging nest
-COATI|Snout|Ringed tail|America|Raccoon
-MARTEN|Weasel|Fur|Forest|Tree
-KUDU|Antelope|Spiral horns|Africa|Stripes
-SERVAL|Wild cat|Ears|Africa|Leap
-STAG BEETLE|Beetle|Antlers|Jaws|Forest
-ECHIDNA|Spines|Eggs|Australia|Snout
 SHREW|Tiny|Insect eater|Snout|Mouse
-WOLVERINE|Weasel|Fierce|Arctic|X-Men
 SWORDFISH|Bill|Sea|Fast|Fishing
 STINGRAY|Fish|Flat|Sting|Sea
 PUFFERFISH|Puff up|Poison|Fugu|Spines
@@ -267,18 +206,13 @@ BUDGIE|Bird|Cage|Green|Pet
 WOODPECKER|Bird|Beak|Trunk|Peck
 CAVY|Guinea pig|Rodent|Pet|Experiment
 ENDIVE|Leaf|Bitter|Salad|Belgian
-TARRAGON|Herb|Bearnaise|French|Aromatic
-ABSINTHE|Liqueur|Green|Green fairy|Anise
 PANCETTA|Pork|Bacon|Italian|Fat
 KEFIR|Milk|Fermented|Yogurt|Drink
 MUESLI|Cereal|Oats|Breakfast|Nuts
-KUMARA|Sweet potato|Sweet|Orange|Roasted
 SCALLION|Green|Onion|Tender|Salad
-CELERIAC|Root|White|Celery|Winter
 GREEN BEAN|Green|Pod|Legume|String
 PUFF PASTRY|Dough|Layers|Butter|Croissant
 MOUSSE|Chocolate|Foam|Dessert|Airy
-POLENTA|Corn|Italy|Flour|Yellow
 BLANCMANGE|Dessert|Mold|English|Wobbly
 SASHIMI|Fish|Raw|Japan|Soy
 SOUFFLE|Egg|Oven|Rises|French
@@ -290,18 +224,11 @@ NUTMEG|Spice|Grate|Bechamel|Aromatic
 SPEARMINT|Mint|Mojito|Leaf|Tea
 LINDEN TEA|Infusion|Nerves|Linden|Calm
 ENSAIMADA|Majorca|Spiral|Icing sugar|Pastry
-SWISS ROLL|Cake|Rolled|Cream|Sponge
-ZAMBIA|Lusaka|Victoria Falls|Copper|Africa
 NAMIBIA|Windhoek|Desert|Dunes|Africa
-MALI|Bamako|Timbuktu|Niger|Sahel
-FIJI|Islands|Pacific|Suva|Rugby
 BELIZE|Central America|Reef|Caribbean|Maya
 ICICLE|Ice|Roof|Hanging|Point
-SIROCCO|Wind|Sahara|Warm|Mediterranean
-MISTRAL|Wind|Provence|Cold|North
 CORK OAK|Tree|Cork|Bark|Pasture
 HOLM OAK|Tree|Acorns|Evergreen|Spain
-# 4301
 MILAN|Italy|Fashion|Duomo|Lombardy
 PORTO|Portugal|Wine|Douro|Bridges
 MARSEILLE|France|Port|Mediterranean|Anthem
@@ -311,7 +238,6 @@ MUNICH|Germany|Beer|Oktoberfest|Bavaria
 HAMBURG|Germany|Port|Elbe|Burger
 FRANKFURT|Germany|Banks|Sausage|Skyscrapers
 SALZBURG|Austria|Mozart|Sound of Music|Alps
-KRAKOW|Poland|Castle|Wawel|Medieval
 DUBROVNIK|Croatia|Walls|Adriatic|Game of Thrones
 ZURICH|Switzerland|Banks|Lake|Watches
 COPENHAGEN|Denmark|Little Mermaid|Tivoli|Bicycles
@@ -341,7 +267,6 @@ NAIROBI|Kenya|Safari|Capital|National Park
 CUZCO|Peru|Incas|Andes|Navel of the world
 ZANZIBAR|Island|Spices|Tanzania|Freddie Mercury
 MELBOURNE|Australia|Tennis|Trams|Coffee
-AUCKLAND|New Zealand|Sails|Volcanoes|Sky Tower
 NEW YORK|Big Apple|Skyscrapers|Broadway|Central Park
 BOSTON|Tea Party|Harvard|Marathon|Massachusetts
 LAS VEGAS|Casinos|Nevada|Desert|Gambling
@@ -393,32 +318,21 @@ TROLL|Bridge|Norway|Monster|Internet
 NESSIE|Loch Ness|Monster|Scotland|Legend
 BACCHUS|Wine|God|Rome|Party
 EROS|Love|Arrows|Cupid|God
-NIKE|Victory|Goddess|Wings|Samothrace
 ISIS|Goddess|Egypt|Osiris|Magic
 QUETZALCOATL|Feathered serpent|Aztec|God|Wind
-DEMETER|Harvest|Goddess|Persephone|Wheat
-FREYJA|Norse|Goddess|Love|Cats
 HARPY|Bird woman|Monster|Claws|Greek
 FAUN|Forest|Goat|Flute|Roman
 SANTORINI|Greece|Island|White houses|Volcano
 TENERIFE|Canaries|Teide|Island|Carnival
-# 4401
-CANTATA|Bach|Choir|Voices|Work
-ORATORIO|Handel|Messiah|Choir|Religious
 REQUIEM|Mozart|Mass|Dead|Funeral
 NOCTURNE|Chopin|Night|Piano|Romantic
 JINGLE|Advert|Tune|Catchy|Radio
 TREBLE CLEF|Stave|Symbol|Music|Notes
-SEMIQUAVER|Note|Fast|Quaver|Music
-ARPEGGIO|Chord|Notes|Guitar|Broken
 OCTAVE|Eight|Notes|Scale|Do
 TENOR|Voice|Pavarotti|Opera|Male
 BARITONE|Voice|Low|Opera|Man
 SOPRANO|Voice|High|Woman|Opera
-CONTRALTO|Voice|Low|Female|Choir
 FALSETTO|Voice|High|Bee Gees|Forced
-MINUET|Dance|Mozart|Elegant|Court
-CAPO|Guitar|Fret|Key|Clamp
 CHARCOAL|Drawing|Black|Sketch|Burnt stick
 SELF PORTRAIT|Painter|Oneself|Frida|Mirror
 LANDSCAPE|Mountains|View|Countryside|Painting
@@ -427,26 +341,20 @@ PANEL|Comic|Frame|Drawing|Strip
 COMIC|Panels|Superheroes|Speech bubble|Strip
 BUST|Sculpture|Head|Shoulders|Marble
 RELIEF|Sculpture|Wall|Raised|Map
-LITHOGRAPH|Stone|Print|Printing|Art
-SCREEN PRINT|T-shirts|Mesh|Warhol|Stencil
 BAROQUE|Style|Ornate|Bach|17th century
 GOTHIC|Cathedral|Pointed arches|Stained glass|Dark
 ROMANESQUE|Round arch|Church|Medieval|Thick walls
 RENAISSANCE|Leonardo|Florence|Humanism|Rebirth
 CUBISM|Picasso|Shapes|Geometry|Braque
 SURREALISM|Dali|Dreams|Melting clocks|Magritte
-DADAISM|Absurd|Avant-garde|Duchamp|Anti-art
 REALISM|Reality|Style|Courbet|Faithful
 ROMANTICISM|Feeling|19th century|Byron|Passion
 MINIMALISM|Less is more|Simple|Design|Sparse
 POP ART|Warhol|Cans|Colors|Comics
 FARCE|Comedy|Trick|Lies|Theater
 DIALOGUE|Conversation|Two|Talk|Theater
-BACKSTAGE|Theater|Behind|Curtains|Stage
 LOGE|Theater|Balcony|Opera|Seats
 STALLS|Theater|Seats|Downstairs|Audience
-PROMPTER|Theater|Whisper|Lines|Hidden
-PROPS|Theater|Objects|Scene|Property
 COSTUMES|Outfits|Theater|Disguise|Wardrobe
 SCRIPT|Film|Lines|Write|Scenes
 CAST|Actors|Ensemble|Film|Roles
@@ -460,7 +368,6 @@ THRILLER|Suspense|Film|Fear|Intrigue
 EPIC|Poem|Heroes|Homer|Saga
 COWARDICE|Fear|Chicken|Run away|Courage
 PRUDENCE|Care|Sense|Virtue|Caution
-TEMPERANCE|Moderation|Virtue|Calm|Balance
 SINCERITY|Truth|Honest|Frank|Lie
 PUNCTUALITY|Time|Clock|Arrive|Late
 DISCIPLINE|Order|Rules|Persistence|Army
@@ -475,31 +382,15 @@ ACCENT|Mark|Pronounce|Foreign|Syllable
 DECREE|Law|Government|Order|Sign
 DISMISSAL|Job|Fire|Severance|Unemployed
 LEFT LUGGAGE|Luggage|Station|Storage|Locker
-COLONNADE|Monastery|Courtyard|Arcade|Columns
-GIBBET|Execution|Platform|Hangman|Gallows
-PILLORY|Punishment|Square|Shame|Stocks
-TRIPTYCH|Altar|Church|Paintings|Three panels
 FLOURISH|Signature|Scribble|Rubric|Stroke
-COCKADE|Badge|Colors|Nation|Ribbon
 STAIRWAY|Stairs|Outside|Grand|Stone
-ARCADE|Arch|Porch|Columns|Covered walk
 COFFER|Trunk|Wood|Store|Lid
-GALLEY|Ship|Rowers|Slaves|Roman
-SENTRY BOX|Guard|Hut|Watch|Barracks
-GAUNTLET|Armor|Hand|Knight|Steel
-FROCK COAT|Jacket|Long|19th century|Elegant
-NOISEMAKER|Noise|Spin|Easter|Wood
 GARRET|Attic|Wardrobe|Upstairs|Store
 JEWEL|Gem|Precious|Treasure|Jewelry box
 ALCHEMIST|Gold|Philosopher's stone|Transmute|Magic
 CINDER|Coal|Fire|Glowing|Hot
 SAWMILL|Wood|Logs|Saw|Planks
-TAMBOUR|Embroidery|Hoop|Fabric|Canvas
 MOUTHPIECE|Instrument|Pipe|Cigarette|Lips
 EAVESTROUGH|Roof|Water|Rain|Drainpipe
-COAL CELLAR|Coal|Basement|Store|Black
 FEEDER|Animals|Feed|Birds|Food
-PEAT BOG|Moss|Wetland|Fuel|Ireland
-WATERSPOUT|Water|Tornado|Sea|Whirl
-TEMPEST|Storm|Biscay|Wind|Sudden
 OLIVE TREE|Olives|Tree|Peace|Mediterranean

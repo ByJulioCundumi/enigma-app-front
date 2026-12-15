@@ -1,255 +1,31 @@
-# 6001
-RODANO|Fiume|Lione|Ginevra|Camargue
-GARONNA|Fiume|Bordeaux|Tolosa|Francia
-PO|Fiume|Italia|Torino|Pianura padana
-ARNO|Fiume|Firenze|Pisa|Toscana
-IENISEI|Fiume|Siberia|Artico|Krasnojarsk
-LIMPOPO|Fiume|Sudafrica|Kipling|Mozambico
-MISSOURI|Fiume|Stati Uniti|Affluente|Mississippi
-NERVION|Fiume|Bilbao|Estuario|Guggenheim
-BIDASOA|Fiume|Confine|Irun|Hendaye
-TURIA|Fiume|Valencia|Giardino|Vecchio alveo
-GENIL|Fiume|Granada|Sierra Nevada|Affluente
-PISUERGA|Fiume|Valladolid|Proverbio|Castiglia
 MANZANARES|Fiume|Madrid|Ponte di Toledo|Madrid Río
-JARAMA|Fiume|Madrid|Circuito|Battaglia
-HENARES|Fiume|Alcalá|Guadalajara|Corridoio
-TORMES|Fiume|Salamanca|Lazarillo|Ponte romano
-ESLA|Fiume|León|Zamora|Affluente
-NALON|Fiume|Asturie|Bacino minerario|Langreo
-ARGA|Fiume|Pamplona|Navarra|Puente la Reina
-CINCA|Fiume|Huesca|Monzón|Affluente
-SEGRE|Fiume|Lleida|Puigcerdà|Affluente
-LLOBREGAT|Fiume|Barcellona|Delta|Montserrat
-TER|Fiume|Girona|Ripoll|Catalogna
-MOSELLA|Fiume|Vino|Treviri|Lussemburgo
-MOSA|Fiume|Liegi|Verdun|Belgio
-SCHELDA|Fiume|Anversa|Gand|Belgio
-NECKAR|Fiume|Heidelberg|Stoccarda|Germania
-DRAVA|Fiume|Austria|Croazia|Slovenia
-SAVA|Fiume|Belgrado|Zagabria|Lubiana
-TIBISCO|Fiume|Ungheria|Affluente|Danubio
-DNESTR|Fiume|Moldavia|Ucraina|Mar Nero
-NEVA|Fiume|San Pietroburgo|Ladoga|Ermitage
-DVINA|Fiume|Riga|Lettonia|Baltico
-PECIORA|Fiume|Russia|Urali|Artico
-KAMA|Fiume|Russia|Perm|Affluente
-IRTYS|Fiume|Siberia|Omsk|Kazakistan
-HELMAND|Fiume|Afghanistan|Deserto|Kandahar
-BRAHMAPUTRA|Fiume|Tibet|Bangladesh|Assam
-SALWEEN|Fiume|Birmania|Thailandia|Tibet
-IRRAWADDY|Fiume|Birmania|Mandalay|Rangoon
-OKAVANGO|Fiume|Delta|Botswana|Kalahari
-UBANGI|Fiume|Bangui|Affluente|Congo
-KASAI|Fiume|Angola|Affluente|Congo
 HUDSON|Fiume|New York|Manhattan|Ammaraggio
-OHIO|Fiume|Pittsburgh|Cincinnati|Affluente
-TENNESSEE|Fiume|Knoxville|Chattanooga|Diga
-FRASER|Fiume|Vancouver|Salmone|Canada
-MACKENZIE|Fiume|Canada|Artico|Lago degli Schiavi
-LERMA|Fiume|Messico|Chapala|Toluca
-USUMACINTA|Fiume|Guatemala|Tabasco|Maya
-GRIJALVA|Fiume|Tabasco|Chiapas|Villahermosa
-CAUCA|Fiume|Colombia|Affluente|Magdalena
-ATRATO|Fiume|Chocó|Colombia|Piovoso
-MARANON|Fiume|Perù|Rio delle Amazzoni|Ande
-UCAYALI|Fiume|Perù|Pucallpa|Amazzonia
-XINGU|Fiume|Brasile|Belo Monte|Amazzonia
-TOCANTINS|Fiume|Brasile|Palmas|Belém
-PILCOMAYO|Fiume|Chaco|Paraguay|Bolivia
-BIOBIO|Fiume|Cile|Concepción|Mapuche
-MAULE|Fiume|Cile|Talca|Vino
-DARLING|Fiume|Australia|Affluente|Murray
-MURRAY|Fiume|Australia|Adelaide|Darling
-WAIKATO|Fiume|Nuova Zelanda|Hamilton|Maori
-JUNGFRAU|Montagna|Svizzera|Berna|Vergine
-ALMANZOR|Picco|Gredos|Ávila|Condottiero
-MONCAYO|Monte|Saragozza|Soria|Bécquer
-TOUBKAL|Montagna|Marocco|Atlante|Marrakech
 STROMBOLI|Vulcano|Eolie|Sicilia|Rossellini
 KRAKATOA|Vulcano|Indonesia|1883|Eruzione
-IZTACCIHUATL|Vulcano|Messico|Donna dormiente|Popocatépetl
-RAINIER|Vulcano|Seattle|Washington|Ghiacciaio
-LHOTSE|Montagna|Himalaya|Everest|Ottomila
-MAKALU|Montagna|Himalaya|Nepal|Ottomila
-DHAULAGIRI|Montagna|Himalaya|Nepal|Bianca
-MANASLU|Montagna|Nepal|Ottomila|Himalaya
-CHO OYU|Montagna|Tibet|Ottomila|Dea turchese
-NANGA PARBAT|Montagna|Pakistan|Assassina|Ottomila
-KOSCIUSZKO|Monte|Australia|Più alto|Polacco
-SAJAMA|Vulcano|Bolivia|Innevato|Oruro
-FITZ ROY|Monte|Patagonia|Chaltén|Arrampicata
-TRONADOR|Monte|Bariloche|Ande|Ghiacciaio
-OSORNO|Vulcano|Cile|Llanquihue|Cono
-VILLARRICA|Vulcano|Cile|Pucón|Attivo
-LANIN|Vulcano|Neuquén|Argentina|Cile
-MAUNA KEA|Vulcano|Hawaii|Telescopi|Dormiente
-MAUNA LOA|Vulcano|Hawaii|Enorme|Attivo
-KILAUEA|Vulcano|Hawaii|Lava|Pele
-HEKLA|Vulcano|Islanda|Porta dell'inferno|Attivo
-KATLA|Vulcano|Islanda|Ghiacciaio|Subglaciale
-MONTE PERDIDO|Picco|Ordesa|Huesca|Tre Sorelle
-POSETS|Picco|Huesca|Pirenei|Benasque
-MALADETA|Massiccio|Pirenei|Aneto|Benasque
-GREDOS|Sierra|Ávila|Stambecco|Almanzor
-GUADARRAMA|Sierra|Madrid|Segovia|Navacerrada
-PENALARA|Picco|Madrid|Guadarrama|Laguna
-URBION|Picchi|Soria|Duero|Laguna Nera
-TABOR|Monte|Galilea|Trasfigurazione|Israele
-ERMON|Monte|Golan|Neve|Libano
-ATHOS|Monte|Grecia|Monasteri|Monaci
-PARNASO|Monte|Delfi|Muse|Poeti
-# 6101
-ELICONA|Monte|Beozia|Muse|Ippocrene
-PELIO|Monte|Tessaglia|Centauri|Ossa
-TAIGETO|Monte|Sparta|Peloponneso|Catena
-PINDO|Catena|Grecia|Epiro|Tessaglia
-KAZBEK|Monte|Georgia|Prometeo|Caucaso
-SNOWDON|Monte|Galles|Più alto|Treno
-BEN NEVIS|Monte|Scozia|Più alto|Fort William
-MARMOLADA|Montagna|Dolomiti|Ghiacciaio|Regina
-ORTLES|Montagna|Alto Adige|Alpi|Italia
-ZUGSPITZE|Montagna|Germania|Più alta|Baviera
-TATRA|Monti|Slovacchia|Polonia|Zakopane
 CARPAZI|Catena|Romania|Transilvania|Dracula
 APPENNINI|Catena|Italia|Colonna|Spina dorsale
 PIRENEI|Catena|Francia|Spagna|Andorra
 CAUCASO|Catena|Georgia|Elbrus|Europa e Asia
 ROCCIOSE|Montagne|Colorado|Canada|Catena
-APPALACHI|Montagne|Stati Uniti|Est|Sentiero
-KARAKORUM|Catena|Pakistan|K2|Ghiacciai
-HINDU KUSH|Catena|Afghanistan|Pakistan|Asia
-PAMIR|Catena|Tagikistan|Tetto del mondo|Altopiano
-TIAN SHAN|Catena|Kirghizistan|Monti Celesti|Cina
-ALTAI|Catena|Mongolia|Siberia|Kazakistan
-ZAGROS|Catena|Iran|Iraq|Kurdistan
-CELEBES|Isola|Indonesia|Sulawesi|Forma strana
 CORFU|Isola|Grecia|Ionio|Sissi
-CABRERA|Isola|Baleari|Parco nazionale|Maiorca
-TABARCA|Isola|Alicante|Santa Pola|Riserva marina
-AROUSA|Isola|Galizia|Ria|Pontevedra
-HAINAN|Isola|Cina|Tropicale|Sanya
 HOKKAIDO|Isola|Giappone|Sapporo|Nord
-HONSHU|Isola|Giappone|Tokyo|Principale
-KYUSHU|Isola|Giappone|Nagasaki|Sud
-SACHALIN|Isola|Russia|Pacifico|Čechov
-LUZON|Isola|Filippine|Manila|Grande
-MINDANAO|Isola|Filippine|Davao|Sud
-LOMBOK|Isola|Indonesia|Bali|Rinjani
 KOMODO|Isola|Indonesia|Drago|Varano
 NUOVA GUINEA|Isola|Papua|Pacifico|Grande
 BORA BORA|Isola|Polinesia|Laguna|Tahiti
-CHILOE|Isola|Cile|Palafitte|Chiese
 MALVINE|Isole|Atlantico del Sud|Falkland|Argentina
-HISPANIOLA|Isola|Haiti|Dominicana|Colombo
 MARTINICA|Isola|Caraibi|Francia|Giuseppina
 GUADALUPA|Isola|Caraibi|Francia|Farfalla
 ARUBA|Isola|Caraibi|Paesi Bassi|Venezuela
 CURACAO|Isola|Caraibi|Liquore blu|Willemstad
-BONAIRE|Isola|Caraibi|Immersioni|Fenicotteri
 TERRANOVA|Isola|Canada|Banchi|Cane
-BAFFIN|Isola|Canada|Artico|Inuit
-SVALBARD|Isole|Norvegia|Artico|Semi
-FAROE|Isole|Danimarca|Atlantico|Pecore
-SHETLAND|Isole|Scozia|Pony|Lana
-ORCADI|Isole|Scozia|Neolitico|Scapa Flow
-EBRIDI|Isole|Scozia|Lewis|Atlantico
-SKYE|Isola|Scozia|Ebridi|Ponte
-IONA|Isola|Scozia|Monastero|San Columba
-GUERNSEY|Isola|Manica|Victor Hugo|Mucca
-WIGHT|Isola|Inghilterra|Festival|Osborne
-ISCHIA|Isola|Napoli|Terme|Capri
 LAMPEDUSA|Isola|Pelagie|Gattopardo|Agrigento
-PANTELLERIA|Isola|Sicilia|Capperi|Tunisia
-MICONO|Isola|Cicladi|Mulini|Festa
-NASSO|Isola|Cicladi|Arianna|Più grande
 LESBO|Isola|Grecia|Saffo|Mitilene
-CHIO|Isola|Grecia|Mastice|Omero
-SAMO|Isola|Grecia|Pitagora|Vino
 ITACA|Isola|Grecia|Ulisse|Penelope
-CEFALONIA|Isola|Ionio|Capitano Corelli|Grecia
-ZANTE|Isola|Ionio|Relitto|Zacinto
-EUBEA|Isola|Grecia|Egeo|Calcide
-GERBA|Isola|Tunisia|Sinagoga|Lotofagi
-SOCOTRA|Isola|Yemen|Albero del drago|Oceano Indiano
-ALTAIR|Stella|Aquila|Triangolo estivo|Luminosa
-DENEB|Stella|Cigno|Coda|Triangolo estivo
-CAPELLA|Stella|Auriga|Capra|Gialla
-POLLUCE|Stella|Gemelli|Castore|Gemello
-SPICA|Stella|Vergine|Azzurra|Grano
-REGOLO|Stella|Leone|Cuore|Re
-ACHERNAR|Stella|Eridano|Schiacciata|Australe
-FOMALHAUT|Stella|Pesce Australe|Bocca|Autunno
-ALGOL|Stella|Perseo|Medusa|Variabile
-MIZAR|Stella|Orsa Maggiore|Doppia|Alcor
-BELLATRIX|Stella|Orione|Spalla|Guerriera
-IO|Luna|Giove|Vulcani|Galileo
-GANIMEDE|Luna|Giove|Più grande|Galileo
-CALLISTO|Luna|Giove|Crateri|Galileo
-ENCELADO|Luna|Saturno|Geyser|Ghiaccio
-PHOBOS|Luna|Marte|Paura|Più grande
-DEIMOS|Luna|Marte|Terrore|Piccola
-MIMAS|Luna|Saturno|Cratere|Morte Nera
-TETI|Luna|Saturno|Canyon|Ghiaccio
-DIONE|Luna|Saturno|Ghiaccio|Cassini
-GIAPETO|Luna|Saturno|Due colori|Cresta
-IPERIONE|Luna|Saturno|Spugna|Irregolare
-MIRANDA|Luna|Urano|Scogliera|Shakespeare
-ARIEL|Luna|Urano|Shakespeare|Luminosa
-UMBRIEL|Luna|Urano|Scura|Pope
-TITANIA|Luna|Urano|Più grande|Regina delle fate
-OBERON|Luna|Urano|Re delle fate|Esterna
-CERERE|Pianeta nano|Asteroidi|Piazzi|Dea romana
-# 6201
-VESTA|Asteroide|Dea del focolare|Dawn|Luminoso
-IGEA|Asteroide|Fascia|Salute|Rotondo
-ERIS|Pianeta nano|Discordia|Plutone|Disnomia
-HAUMEA|Pianeta nano|Allungato|Hawaii|Anello
-MAKEMAKE|Pianeta nano|Isola di Pasqua|Fascia di Kuiper|Dio
-SEDNA|Pianeta nano|Inuit|Lontano|Rosso
-IADI|Ammasso|Toro|Aldebaran|Ninfe
-CEFEO|Costellazione|Re|Cassiopea|Andromeda
-BOVARO|Costellazione|Arturo|Pastore|Orsa Maggiore
 CROCE DEL SUD|Costellazione|Australe|Bandiera|Bussola
 PICCOLO CARRO|Costellazione|Polare|Orsa Minore|Nord
-CANE MAGGIORE|Costellazione|Sirio|Cane|Orione
-AURIGA|Costellazione|Cocchiere|Capella|Capra
-OFIUCO|Costellazione|Serpentario|Esculapio|Zodiaco
-ERIDANO|Costellazione|Fiume|Achernar|Fetonte
-GIGANTE ROSSA|Stella|Vecchia|Gonfia|Betelgeuse
-NOVA|Stella|Esplosione|Nuova|Lampo improvviso
-AMMASSO|Stelle|Gruppo|Globulare|Aperto
 APOGEO|Orbita|Lontano|Luna|Massimo
-PERIGEO|Orbita|Vicino|Luna|Superluna
-ECLITTICA|Cammino del Sole|Zodiaco|Piano|Eclissi
-AZIMUT|Angolo|Orizzonte|Bussola|Nord
-OCCULTAZIONE|Astronomia|Coprire|Luna|Stella
-TRANSITO|Astronomia|Venere|Disco solare|Passaggio
-OPPOSIZIONE|Astronomia|Marte|Di fronte|Sole
-PARALLASSE|Distanza|Angolo|Stella|Spostamento
-FOTOSFERA|Sole|Superficie|Luce|Strato
-CROMOSFERA|Sole|Strato|Rossa|Eclissi
-BRILLAMENTO|Sole|Fiammata|Esplosione|Raggi X
-PALLA DI FUOCO|Meteora|Luminoso|Bolide|Cielo
 PERSEIDI|Sciame|Agosto|Lacrime|San Lorenzo
-LEONIDI|Sciame|Novembre|Tempel|Leone
-GEMINIDI|Sciame|Dicembre|Fetonte|Gemelli
-TETRAEDRO|Poliedro|Quattro facce|Triangoli|Piramide
-OTTAEDRO|Poliedro|Otto facce|Triangoli|Platonico
-DODECAEDRO|Poliedro|Dodici facce|Pentagoni|Platonico
-ICOSAEDRO|Poliedro|Venti facce|Triangoli|Dado
-ESAEDRO|Poliedro|Sei facce|Cubo|Regolare
-ROMBOIDE|Parallelogramma|Obliquo|Lati|Figura
-TRAPEZOIDE|Quadrilatero|Irregolare|Senza paralleli|Figura
-ETTAGONO|Poligono|Sette lati|Figura|Moneta
-ENNAGONO|Poligono|Nove lati|Figura|Enneagramma
-DECAGONO|Poligono|Dieci lati|Figura|Regolare
-DODECAGONO|Poligono|Dodici lati|Figura|Sterlina
 ELICOIDE|Spirale|Vite|DNA|Elica
-BISETTRICE|Retta|Angolo|Metà|Incentro
-ASSE|Retta|Segmento|Perpendicolare|Circocentro
-APOTEMA|Poligono|Centro|Lato|Distanza
-SECANTE|Retta|Taglia|Circonferenza|Due punti
 TANGENZIALE|Retta|Tocca|Un punto|Curva
 SEMICERCHIO|Metà|Cerchio|Arco|Diametro
 ACUTO|Angolo|Meno di novanta|Chiuso|Piccolo
@@ -257,69 +33,24 @@ OTTUSO|Angolo|Più di novanta|Aperto|Lento
 SCALENO|Triangolo|Lati disuguali|Diversi|Figura
 ISOSCELE|Triangolo|Due lati uguali|Figura|Base
 EQUILATERO|Triangolo|Lati uguali|Regolare|Figura
-BARICENTRO|Triangolo|Mediane|Gravità|Centro
-ORTOCENTRO|Triangolo|Altezze|Punto|Centro
-INCENTRO|Triangolo|Bisettrici|Inscritta|Centro
-CIRCOCENTRO|Triangolo|Assi|Circoscritta|Centro
-SENO|Trigonometria|Cateto opposto|Ipotenusa|Funzione
-COSENO|Trigonometria|Cateto adiacente|Ipotenusa|Funzione
 ESPONENTE|Potenza|Numero|Piccolo|In alto
 MATRICE|Tabella|Righe|Colonne|Algebra
 VETTORE|Freccia|Direzione|Modulo|Verso
-POLINOMIO|Algebra|Termini|Grado|Espressione
-BINOMIO|Algebra|Due termini|Newton|Quadrato
-MONOMIO|Algebra|Un termine|Coefficiente|Espressione
-MINUENDO|Sottrazione|Primo|Numero|Maggiore
-SOTTRAENDO|Sottrazione|Secondo|Numero|Togliere
 ADDENDO|Somma|Termine|Numero|Addizione
 DISPARI|Numero|Non divisibile|Uno|Tre
-VARIANZA|Statistica|Dispersione|Quadrato|Media
-DEVIAZIONE|Statistica|Standard|Dispersione|Sigma
-TOPOLOGIA|Matematica|Ciambella|Tazza|Spazi
-DETERMINANTE|Matrice|Numero|Quadrata|Algebra
 ARTICOLO|Grammatica|Il|La|Determinante
 SOGGETTO|Grammatica|Frase|Verbo|Predicato
-PREDICATIVO|Grammatica|Essere|Copula|Nome
-VOCATIVO|Grammatica|Chiamare|Virgola|Caso
-APPOSIZIONE|Grammatica|Nome|Accanto|Spiegazione
-TRITTONGO|Grammatica|Tre vocali|Sillaba|Aiuole
 INIZIALISMO|Lettere|ONU|Iniziali|Abbreviare
 ABBREVIATURA|Accorciare|Punto|Ecc|Parola
-PARONIMO|Parola|Simile|Eminente|Imminente
-NEOLOGISMO|Parola|Nuova|Creazione|Dizionario
-ARCAISMO|Parola|Antica|Disuso|Vetusta
 ANGLICISMO|Parola|Inglese|Prestito|Straniera
-FRANCESISMO|Parola|Francese|Prestito|Straniera
 GERUNDIO|Verbo|Ando|Endo|Forma
-PARTICIPIO|Verbo|Ato|Ito|Forma
 INFINITIVO|Verbo|Are|Ere|Ire
-CONGIUNTIVO|Modo|Verbo|Desiderio|Dubbio
 IMPERATIVO|Modo|Verbo|Ordine|Comando
-INDICATIVO|Modo|Verbo|Realtà|Fatti
 PRETERITO|Tempo|Verbo|Passato|Remoto
 CONDIZIONALE|Modo|Verbo|Rei|Ipotesi
 ESAGERAZIONE|Figura|Iperbole|Retorica|Mille volte
-METONIMIA|Figura|Retorica|Contiguità|Nome
-SINEDDOCHE|Figura|Parte per tutto|Retorica|Tropo
-# 6301
-EPITETO|Aggettivo|Bianca neve|Retorica|Qualificativo
-IPERBATO|Figura|Ordine alterato|Retorica|Góngora
-POLISINDETO|Figura|Molte e|Congiunzioni|Retorica
-ASINDETO|Figura|Senza nessi|Virgole|Retorica
-CHIASMO|Figura|Incrocio|Simmetria|Retorica
-PLEONASMO|Ridondanza|Salire su|Figura|Superfluo
 EUFEMISMO|Parola dolce|Attenuare|Tabù|Delicato
-TERZINA|Strofa|Tre versi|Sonetto|Dante
-PENTAMETRO|Verso|Cinque piedi|Metrica|Giambico
-ALESSANDRINO|Verso|Doppio settenario|Emistichio|Racine
-OTTONARIO|Verso|Otto sillabe|Romanza|Breve
-CESURA|Pausa|Verso|Emistichio|Taglio
-EGLOGA|Poema|Pastori|Virgilio|Bucolico
-APOLOGO|Racconto|Morale|Favola|Breve
-EPISTOLARE|Romanzo|Lettere|Corrispondenza|Genere
-COLOPHON|Libro|Fine|Stampa|Finito di stampare
 BRIGATA|Unità|Esercito|Reggimenti|Generale
-SOTTOTENENTE|Grado|Ufficiale|Esercito|Rango
 CADETTO|Grado|Allievo ufficiale|Bandiera|Rango
 MAGGIOR|Grado|Capo|Battaglione|Rango
 MARESCIALLO|Grado|Massimo|Napoleone|Campo
@@ -328,8 +59,6 @@ PLOTONE|Unità|Soldati|Esecuzione|Ciclismo
 BATTAGLIONE|Unità|Compagnie|Esercito|Maggiore
 REGGIMENTO|Unità|Colonnello|Battaglioni|Esercito
 ESERCITO|Terra|Soldati|Forze armate|Truppe
-COORTE|Roma|Legione|Unità|Dieci
-CENTURIA|Roma|Cento|Centurione|Unità
 FALANGE|Macedonia|Lance|Formazione|Dito
 TERCIO|Fiandre|Fanteria|Picche|Unità
 FLOTTA|Navi|Insieme|Navale|Pesca
@@ -341,164 +70,60 @@ FIANCO|Lato|Costato|Attacco|Esercito
 BARRICATA|Ostacolo|Strada|Rivoluzione|Difesa
 IMBOSCATA|Trappola|Attacco|Sorpresa|Nascosti
 ARMISTIZIO|Cessate il fuoco|Patto|Guerra|Fine
-RESA|Capitolazione|Accordo|Sconfitta|Consegna
 SEDIZIONE|Ribellione|Bounty|Nave|Rivolta
 DISERTORE|Soldato|Abbandona|Fuga|Traditore
-GUASTATORE|Soldato|Genio|Trincee|Mine
 GRANATIERE|Soldato|Granata|Alto|Guardia
-USSARO|Soldato|Cavalleria|Ungheria|Leggera
 BALESTRIERE|Soldato|Balestra|Dardo|Medievale
-FROMBOLIERE|Soldato|Fionda|Baleari|Pietre
-PRETORIANO|Guardia|Imperatore|Roma|Scorta
-OPLITA|Soldato|Greco|Scudo|Lancia
-OSPITALIERE|Ordine|Malta|Cavaliere|San Giovanni
 MERCENARIO|Soldato|Paga|Ventura|Assoldato
 GUERRIGLIERO|Combattente|Irregolare|Monte|Banda
 BLASONE|Scudo|Stemma|Lignaggio|Araldica
-GULES|Araldica|Rosso|Smalto|Colore
-AZZURRO|Araldica|Blu|Smalto|Colore
-SINOPLE|Araldica|Verde|Smalto|Colore
 PORPORA|Araldica|Viola|Smalto|Colore
-VAIO|Araldica|Pelliccia|Campane|Blu e argento
-INQUARTATO|Scudo|Quattro parti|Araldica|Diviso
-BORDURA|Araldica|Bordo|Pezza|Orlo
-DECUSSE|Araldica|Croce di Sant'Andrea|Croce|X
-SCAGLIONE|Araldica|Compasso|Pezza|Tetto
-LAMBRECCHINI|Araldica|Ornamento|Elmo|Foglie
-CIMIERO|Araldica|Elmo|Sommità|Pennacchio
 EMBLEMA|Araldica|Motto|Impresa|Insegna
 MOTTO|Frase|Scudo|Slogan|Impresa
-SOSTEGNO|Araldica|Regge|Figura umana|Angelo
 FIORDALISO|Araldica|Francia|Borbone|Firenze
-RAMPANTE|Araldica|Leone|Eretto|Artigli
-MANTICORA|Creatura|Leone|Scorpione|Persia
 LEVIATANO|Mostro|Marino|Bibbia|Hobbes
-BANSHEE|Spirito|Irlanda|Urlo|Morte
-LICANTROPO|Lupo mannaro|Luna piena|Argento|Trasformazione
 CHUPACABRA|Creatura|Porto Rico|Capre|Leggenda
-BASAJAUN|Mitologia|Basca|Bosco|Gigante
-TRASGO|Folletto|Dispettoso|Casa|Leggenda
 MEIGA|Strega|Galizia|Incantesimo|Galiziana
-SANTA COMPANA|Processione|Anime|Galizia|Notte
-CUELEBRE|Serpente|Alato|Asturie|Xana
-XANA|Ninfa|Asturie|Fonte|Oro
 LLORONA|Leggenda|Messicana|Figli|Pianto
-CADEJO|Cane|Leggenda|America centrale|Nero
-NAHUAL|Stregone|Animale|Messico|Trasformazione
 CHOTIS|Ballo|Madrid|Chulapo|Mattone
-QUICKSTEP|Ballo|Sala|Veloce|Foxtrot
-ZOUK|Ballo|Antille|Brasile|Coppia
 KIZOMBA|Ballo|Angola|Coppia|Lento
-FORRO|Ballo|Brasile|Nordest|Fisarmonica
-FREVO|Ballo|Recife|Ombrellino|Carnevale
-HUAPANGO|Ballo|Messico|Huasteca|Zapateado
-MARINERA|Ballo|Perù|Fazzoletto|Trujillo
-CUECA|Ballo|Cile|Fazzoletto|Nazionale
-CHACARERA|Ballo|Argentina|Santiago|Folclore
-MALAMBO|Ballo|Argentina|Gaucho|Tip tap
-JOROPO|Ballo|Venezuela|Arpa|Pianure
-BAMBUCO|Ballo|Colombia|Andino|Tiple
 MILONGA|Ballo|Buenos Aires|Tango|Sala
-CANDOMBE|Ballo|Uruguay|Tamburi|Montevideo
-DANZON|Ballo|Cuba|Veracruz|Sala
 SIRTAKI|Ballo|Grecia|Zorba|Lento poi veloce
-# 6401
-KAZACHOK|Ballo|Cosacco|Accovacciato|Ucraina
-GAVOTTA|Danza|Francese|Barocca|Suite
-SARABANDA|Danza|Lenta|Barocca|Suite
-PAVANA|Danza|Rinascimento|Pavone|Ravel
-GIGA|Danza|Veloce|Suite|Irlanda
-ALLEMANDA|Danza|Barocca|Suite|Moderata
-CIACCONA|Danza|Variazioni|Bach|Barocca
-PASSACAGLIA|Danza|Variazioni|Basso ostinato|Barocca
-AURRESKU|Danza|Basca|Onore|Txistu
-ESPATADANTZA|Danza|Basca|Spade|Durango
-PALOTEO|Danza|Bastoni|Aragona|Castiglia
-VERDIALES|Canto|Malaga|Pandas|Festa
-SOLEA|Canto|Flamenco|Solitudine|Triana
-BULERIA|Canto|Flamenco|Jerez|Battimani
-TANGUILLO|Canto|Cadice|Carnevale|Flamenco
-SIGUIRIYA|Canto|Flamenco|Jondo|Tragico
-PETENERA|Canto|Flamenco|Sfortuna|Paterna
-FARRUCA|Ballo|Flamenco|Galiziano|Uomo
-ZAMBRA|Ballo|Gitano|Sacromonte|Granada
-PIPERADE|Piatto|Basco|Peperoni|Uovo
-MARMITAKO|Stufato|Tonno|Patate|Basco
-PORRUSALDA|Zuppa|Porri|Patate|Basca
 EMPANADILLA|Fagottino|Fritto|Tonno|Piccolo
 SOBRASADA|Insaccato|Maiorca|Paprica|Spalmabile
-BOTILLO|Insaccato|Bierzo|León|Costine
-LACON|Spalla|Maiale|Cime di rapa|Galizia
 CECINA|Carne|Stagionata|León|Manzo
 CHISTORRA|Salsiccia|Navarra|Sottile|Fritta
 FUET|Salame|Catalogna|Sottile|Stagionato
 LONGANIZA|Salsiccia|Lunga|Maiale|Aragona
 BUTIFARRA|Salsiccia|Catalogna|Fagioli|Brace
 CODA DI TORO|Stufato|Cordova|Vino|Coda
-SUQUET|Stufato|Pesce|Catalogna|Patate
 CALDERETA|Stufato|Aragosta|Minorca|Agnello
 FIDEUA|Piatto|Gandia|Spaghettini|Frutti di mare
-ALLIOLI|Salsa|Aglio|Olio|Mortaio
-MOJO PICON|Salsa|Canarie|Piccante|Rossa
-GOFIO|Farina|Tostata|Canarie|Guanci
-PESTINOS|Dolce|Fritto|Miele|Andalusia
-FILLOAS|Dolce|Galizia|Crêpe|Carnevale
-CASADIELLES|Dolce|Asturie|Noci|Fritto
-PANELLETS|Dolce|Ognissanti|Pinoli|Catalogna
 MANTECADO|Dolce|Natale|Estepa|Strutto
 SOBAO|Pan di spagna|Cantabria|Pasiego|Burro
 QUICHE|Torta|Salata|Lorena|Uovo
-PORKOLT|Stufato|Ungheria|Paprica|Manzo
 STROGONOFF|Stufato|Russo|Panna|Manzo
 BORSCHT|Zuppa|Barbabietola|Ucraina|Rossa
 PIEROGI|Ravioli|Polonia|Bolliti|Patate
 MOUSSAKA|Piatto|Grecia|Melanzane|Besciamella
 TABULE|Insalata|Bulgur|Prezzemolo|Libano
-TAJINE|Stufato|Marocco|Pentola|Conica
 SHAWARMA|Carne|Spiedo|Pane|Medio Oriente
 SAMOSA|Fagottino|India|Triangolare|Fritto
 GYOZA|Raviolo|Giappone|Piastra|Maiale
 UDON|Spaghetti|Giappone|Spessi|Grano
-MOQUECA|Stufato|Brasile|Pesce|Cocco
 OSSOBUCO|Stufato|Milano|Vitello|Midollo
 FOCACCIA|Pane|Genova|Rosmarino|Olio
-RONCAL|Formaggio|Navarra|Pecora|Valle
-ZAMORANO|Formaggio|Pecora|Stagionato|Castiglia
-GAMONEDO|Formaggio|Asturie|Affumicato|Erborinato
-AFUEGA PITU|Formaggio|Asturie|Paprica|Cono
-STILTON|Formaggio|Inglese|Erborinato|Porto
-MUNSTER|Formaggio|Alsazia|Crosta arancione|Forte
-TALEGGIO|Formaggio|Lombardia|Quadrato|Morbido
-FONTINA|Formaggio|Aosta|Fonduta|Valle
-ASIAGO|Formaggio|Veneto|Mucca|Altopiano
-APPENZELLER|Formaggio|Svizzera|Erbe|Duro
-PRIORAT|Vino|Tarragona|Ardesia|Rosso
-ALBARINO|Vino|Bianco|Rías Baixas|Galizia
-VERDEJO|Vitigno|Rueda|Bianco|Valladolid
 TEMPRANILLO|Vitigno|Rosso|Rioja|Ribera
-GRENACHE|Vitigno|Rosso|Aragona|Priorat
 MERLOT|Vitigno|Bordeaux|Rosso|Morbido
 MALBEC|Vitigno|Mendoza|Argentina|Rosso
-SYRAH|Vitigno|Rosso|Rodano|Shiraz
 CHARDONNAY|Vitigno|Bianco|Borgogna|Chablis
-SAUVIGNON|Vitigno|Bianco|Loira|Sancerre
-RIESLING|Vitigno|Bianco|Germania|Mosella
 CABERNET|Vitigno|Rosso|Bordeaux|Napa
 MOSCATO|Vitigno|Dolce|Asti|Uva passa
-PEDRO XIMENEZ|Vino|Dolce|Montilla|Uva passa
-AMONTILLADO|Vino|Sherry|Poe|Botte
-OLOROSO|Vino|Sherry|Ossidativo|Ambrato
-TXAKOLI|Vino|Basco|Bianco|Versato dall'alto
 LAMBRUSCO|Vino|Frizzante|Rosso|Emilia
 CHIANTI|Vino|Toscana|Gallo nero|Rosso
-TOKAJ|Vino|Ungheria|Dolce|Re dei vini
-CACHACA|Acquavite|Brasile|Canna|Caipirinha
 GRAPPA|Acquavite|Italia|Vinacce|Uva
-CALVADOS|Acquavite|Mela|Normandia|Sidro
-ARMAGNAC|Acquavite|Guascogna|Uva|Brandy
 BOURBON|Whisky|Kentucky|Mais|Botte
 SOJU|Liquore|Corea|Riso|Verde
-KVAS|Bevanda|Russia|Pane|Fermentata
 IDROMELE|Bevanda|Miele|Vichinghi|Fermentata
 QUEIMADA|Bevanda|Galizia|Incantesimo|Grappa
 DAIQUIRI|Cocktail|Rum|Lime|Hemingway

@@ -1,0 +1,500 @@
+GUTEN TAG|Gruß|Mittag|Nach dem Essen|Hallo
+BIS MORGEN|Abschied|Morgen|Tschüss|Nächster Tag
+BIS DANN|Abschied|Bald|Tschüss|Wiedersehen
+PASS AUF DICH|Abschied|Gesundheit|Zuneigung|Jacke
+GUTE REISE|Abschied|Koffer|Flughafen|Urlaub
+FROHES FEST|Dezember|Baum|Geschenke|Nikolaus
+GUTES NEUES|Trauben|Mitternacht|Januar|Anstoßen
+MAHLZEIT|Essen|Tisch|Teller|Genießen
+DARF ICH|Vorbei|Höflichkeit|Tür|Entschuldigung
+DU KANNST DAS|Unterstützung|Kraft|Mut|Los
+AUF GEHTS|Gehen|Los|Jetzt|Starten
+ZU HILFE|Beistand|Schreien|Gefahr|Rettungsring
+VORSICHT|Gefahr|Achtung|Auge|Schild
+HOFFENTLICH|Wunsch|Hoffnung|Vielleicht|Traum
+EVENTUELL|Zweifel|Möglich|Wahrscheinlich|Wer weiß
+ENDLICH|Schließlich|Warten|Erleichterung|Angekommen
+FÜR ALLE FÄLLE|Vorbeugen|Schirm|Sicherheit|Zweifel
+PLÖTZLICH|Überraschung|Schnell|Ohne Warnung|Bumm
+OHNE ZWEIFEL|Sicher|Klar|Gewissheit|Ja
+SO EIN GLÜCK|Lotto|Kleeblatt|Glückspilz|Gewinnen
+SO EIN ÄRGER|Wut|Verdruss|Faust|Grrr
+SCHADE|Traurigkeit|Jammer|Ach|Bedauern
+WIE SCHÖN|Hübsch|Blumen|Landschaft|Bewundern
+LECKER|Köstlich|Essen|Gut|Mjam
+WIE PEINLICH|Rot|Scham|Verstecken|Lächerlich
+VOLL KRASS|Super|Toll|Geil|Jugend
+ÜBERRASCHUNG|Geschenk|Party|Unerwartet|Oh
+PUH|Erleichterung|Ruhig|Atmen|Last
+WAS FÜR CHAOS|Unordnung|Wirrwarr|Durcheinander|Lärm
+LANGWEILIG|Öde|Zäh|Gähnen|Fad
+UNFASSBAR|Wow|Unglaublich|Klatsch|Krass
+SONNE SCHEINT|Blauer Himmel|Brille|Wärme|Schönwetter
+ES WINDET|Luft|Schirm|Drachen|Blasen
+ES IST KALT|Winter|Mantel|Schal|Eis
+ES IST HEISS|Sommer|Schweiß|Fächer|August
+WOLKIG|Grau|Bewölkt|Ohne Sonne|Regen
+ES SCHNEIT|Weiß|Flocken|Winter|Schneemann
+HALBE STUNDE|Dreißig|Minuten|Uhr|Zeit
+FÜNFZEHN MIN|Viertel|Minuten|Uhr|Moment
+FRÜHMORGENS|Nacht|Früh|Dunkel|Drei Uhr
+SPÄT NACHTS|Spät|Nacht|Party|Heimkommen
+BETTZEIT|Bett|Schlafanzug|Nacht|Geschichte
+BADEZEIT|Wanne|Kinder|Schaum|Abend
+LANGER SCHLAF|Sofa|Schlafen|Nachmittag|Sommer
+KUSCHELDECKE|Sonntag|Film|Kalt|Sofa
+KAFFEEPAUSE|Café|Tasse|Freunde|Plaudern
+EINEN TRINKEN|Bar|Abend|Freunde|Wein
+NOCHMAL RUNDE|Kellner|Getränke|Freunde|Wiederholen
+RUNDE ZAHLEN|Einladen|Bar|Freunde|Getränke
+ABSACKER|Bar|Abschied|Glas|Schließen
+ICH LADE EIN|Zahlen|Freund|Tasse|Nett
+GETRENNT|Hälfte|Rechnung|Paar|Teilen
+GLAS WASSER|Trinken|Hahn|Durst|Glas
+GLAS MILCH|Kuh|Weiß|Abend|Kekse
+TASSE TEE|Aufguss|Englisch|Beutel|Fünf Uhr
+TASSE KAFFEE|Morgen|Frühstück|Koffein|Aufwachen
+TELLER SUPPE|Löffel|Heiß|Brühe|Winter
+GLAS WEIN|Rot|Abendessen|Traube|Anstoßen
+TISCHWASSER|Tisch|Restaurant|Gläser|Karaffe
+STANGENBROT|Bäckerei|Baguette|Knusprig|Schneiden
+HONIGGLAS|Biene|Süß|Bär|Löffel
+DOSENFISCH|Thunfisch|Dosenöffner|Öl|Salat
+TOMATENDOSE|Soße|Rot|Konserve|Nudeln
+TOMATENBROT|Frühstück|Katalonien|Öl|Scheibe
+EI MIT POMMES|Kartoffeln|Eigelb|Teller|Schinken
+KNOBISUPPE|Kastilien|Brot|Ei|Winter
+STAMPF|Weich|Butter|Kinder|Gabel
+ZITRONENTEE|Aufguss|Zitrus|Erkältung|Tasse
+SPRUDEL|Blasen|Flasche|Restaurant|Kohlensäure
+HEISSE SCHOKO|Kakao|Milch|Frühstück|Pulver
+STULLE|Brot|Ausflug|Hunger|Pausenbrot
+ERDNÜSSE|Bar|Salz|Affe|Schale
+WALNÜSSE|Gehirn|Schale|Baum|Weihnachten
+KURZER|Gläschen|Party|Schluck|Schnaps
+SCHLUCK|Trinken|Bisschen|Strohhalm|Probieren
+HAPPEN|Essen|Biss|Hunger|Klein
+BISS|Zähne|Apfel|Hund|Happen
+MESSERSPITZE|Salz|Finger|Bisschen|Würzen
+STÜCKCHEN|Teil|Kuchen|Portion|Scheibe
+BRÖSEL|Brot|Winzig|Tisch|Taube
+PANIEREN|Mehl|Ei|Frittieren|Tintenfisch
+ZERKLEINERN|Messer|Stücke|Brett|Schneiden
+HACKEN|Zwiebel|Messer|Fein|Weinen
+VERQUIRLEN|Eier|Gabel|Baiser|Schneebesen
+DRESSING|Salat|Öl|Essig|Salz
+WÜRZEN|Gewürze|Salz|Pfeffer|Geschmack
+TOASTEN|Brot|Toaster|Golden|Knusprig
+SCHMOREN|Topf|Kleine Flamme|Oma|Eintopf
+DÜNSTEN|Fleisch|Kasserolle|Stunden|Soße
+GRATINIEREN|Käse|Ofen|Golden|Makkaroni
+FLAMBIEREN|Feuer|Likör|Pfanne|Flamme
+ANBRATEN|Zwiebel|Knoblauch|Öl|Basis
+POCHIEREN|Ei|Wasser|Ohne Schale|Sieden
+UMRÜHREN|Löffel|Topf|Drehen|Mischen
+ABKÜHLEN|Kühlschrank|Kalt|Senken|Pusten
+ANRICHTEN|Teller|Präsentieren|Koch|Restaurant
+VERKOSTEN|Probieren|Geschmack|Menü|Wein
+KNABBERN|Vogel|Wenig essen|Snack|Schnabel
+NACHSCHLAG|Nochmal|Teller|Mehr|Zugabe
+VOLLSTOPFEN|Zu viel essen|Bauch|Satt|Wampe
+VERSCHLUCKEN|Husten|Gräte|Hals|Wasser
+AUS DEM OFEN|Braten|Blech|Hähnchen|Grad
+VOM GRILL|Steak|Ohne Öl|Gesund|Hitze
+GEDÄMPFT|Wasser|Gemüse|Gesund|Topf
+GEGRILLT|Kohle|Grillen|Rauch|Glut
+KNOBLAUCHÖL|Garnelen|Knoblauch|Öl|Pfännchen
+WIENER ART|Semmelbrösel|Schnitzel|Frittieren|Knusprig
+IN SOSSE|Gericht|Tunken|Tomate|Eintopf
+IN SIRUP|Pfirsich|Süß|Dose|Sirup
+BLUTIG|Fleisch|Rot|Steak|Blut
+GUT DURCH|Fleisch|Zu lang|Trocken|Gar
+MEDIUM|Fleisch|Perfekt|Saftig|Steak
+WEDELN|Hund|Fröhlich|Schwanz|Begrüßen
+PFOTE GEBEN|Hund|Trick|Hand|Leckerli
+NEST BAUEN|Vogel|Zweige|Baum|Eier
+EIER LEGEN|Huhn|Gackern|Bauernhof|Stall
+PIEPSEN|Vogel|Piep|Nest|Küken
+GACKERN|Huhn|Stall|Ei|Lärm
+MUHEN|Kuh|Muh|Weide|Bauernhof
+BLÖKEN|Schaf|Mäh|Herde|Hirte
+WIEHERN|Pferd|Stall|Galopp|Hii
+IAHEN|Esel|Iah|Bauernhof|Grautier
+GRUNZEN|Schwein|Hund|Wut|Oink
+HEULEN|Wolf|Mond|Nacht|Auuu
+QUAKEN|Frosch|Teich|Quak|Grün
+SUMMSEN|Biene|Fliege|Bzzz|Ohr
+NUSCHELN|Leise|Gerücht|Klatsch|Raunen
+STAMMELN|Sprechen|Silben|Nervös|Stocken
+BRABBELN|Baby|Sprechen|Erste Wörter|Lallen
+SCHLÜRFEN|Suppe|Strohhalm|Geräusch|Saugen
+LUTSCHEN|Lolli|Eis|Bonbon|Zunge
+HECHELN|Rennen|Atmen|Hund|Müde
+TRABEN|Pferd|Laufen|Sanft|Rhythmus
+HOPSEN|Springen|Freude|Kind|Federn
+PACKEN|Nehmen|Fest|Hand|Halten
+QUETSCHEN|Drücken|Saft|Papier|Ball
+RÜTTELN|Bewegen|Flasche|Vor Gebrauch|Fahne
+EINNETZEN|Tor|Kopf|Abschluss|Ball
+AUSSPIELEN|Dribbling|Ball|Spieler|Ausweichen
+KORB WERFEN|Korb|Basketball|Punkt|Ring
+TREFFER|Tor|Punkt|Netz|Jubeln
+KLATSCHE|Viele Tore|Kantersieg|Team|Spiel
+SCHLEUDERN|Auto|Kurve|Rad|Rutschen
+TANKEN|Tankstelle|Tank|Benzin|Füllen
+NULL NULL|Spiel|Gleichstand|Ohne Sieger|Remis
+FAIRPLAY|Sportlichkeit|Regeln|Ehrlich|Fair
+FOULSPIEL|Betrug|Foul|Unfair|Tritt
+TOR SCHIESSEN|Netz|Jubeln|Ball|Stürmer
+NEUER REKORD|Marke|Übertreffen|Athlet|Erster
+ZEIT SCHINDEN|Verzögern|Warten|Uhr|Nachspielzeit
+TIPPEN|Tastatur|Finger|Schreiben|Computer
+KOPIEREN|Maus|Text|Computer|Einfügen
+SPEICHERN|Datei|Diskette|Nicht verlieren|Knopf
+KLICKEN|Maus|Knopf|Link|Drücken
+DOPPELKLICK|Maus|Zweimal|Öffnen|Ordner
+CHATTEN|Nachrichten|Handy|Schreiben|Freunde
+TWITTERN|Vogel|Soziales Netz|Schreiben|Kurz
+RETWEETEN|Teilen|Soziales Netz|Vogel|Wiederholen
+TON AUS|Schweigen|Gruppe|Mitteilungen|Lautlos
+APP LÖSCHEN|App|Entfernen|Weg|Programm
+FORMATIEREN|Computer|Alles löschen|Festplatte|Neustart
+DATENKLAU|Pirat|Computer|Passwort|Eindringen
+ÜBERWEISEN|Handy|Zahlen|Freund|Senden
+ANLEGEN|Geld|Börse|Gewinnen|Risiko
+ZAHLTAG|Lohn|Monatsende|Geld|Abrechnung
+IN DER KREIDE|Kredit|Zurückzahlen|Freund|Schuld
+RATENZAHLUNG|Zahlen|Raten|Monate|Nach und nach
+RAUSGEBEN|Münzen|Zahlen|Schein|Zurückgeben
+KLEINGELD|Münzen|Kasse|Wechselgeld|Tasche
+CENTSTÜCKE|Münzen|Cent|Tasche|Sparschwein
+OUTLET|Laden|Billig|Marken|Schnäppchen
+IM ANGEBOT|Rabatt|Billig|Schild|Preis
+IM SALE|Januar|Rabatt|Läden|Kleidung
+GEBRAUCHT|Second Hand|Auto|Billig|Alt
+ANPROBIEREN|Umkleide|Größe|Spiegel|Laden
+EINWEIHEN|Neu|Kleidung|Erstes Mal|Kino
+FESTLICH|Elegant|Anzug|Feier|Langes Kleid
+IM SMOKING|Smoking|Formell|Hochzeit|Fliege
+JOGGINGHOSE|Sport|Bequem|Kapuzenpulli|Sonntag
+IN UNIFORM|Schule|Polizei|Gleich|Arbeit
+SCHLAFANZUG|Bett|Haus|Nacht|Sonntag
+IN BADEHOSE|Strand|Pool|Sommer|Wasser
+IN FLIPFLOPS|Strand|Füße|Sommer|Pool
+OBENOHNE|Hitze|Brust|Sommer|Strand
+SCHLAFLOS|Nicht schlafen|Nacht|Wecker|Insomnie
+DECKE KLAUEN|Partner|Bett|Kalt|Nacht
+GLAS AM BETT|Nachttisch|Wasser|Durst|Nacht
+NOCH FÜNF|Wecker|Minuten|Aufschieben|Knopf
+SCHLAF IM AUGE|Augen|Morgen|Schlafen|Wischen
+SABBER|Mund|Kissen|Baby|Schlafen
+ZERZAUST|Haare|Wind|Morgen|Strubbelig
+WUSCHELKOPF|Zerzaust|Morgen|Locken|Unordnung
+SCHEITEL|Frisur|Kamm|Haare|Seite
+TOUPET|Glatze|Falsches Haar|Kopf|Wind
+MITESSER|Haut|Gesicht|Teenager|Pickel
+JODTINKTUR|Wunde|Rot|Knie|Brennt
+FIEBERSAFT|Fieber|Baby|Medizin|Löffel
+ZUR HOCHZEIT|Anzug|Gast|Brautpaar|Kirche
+ANGELN GEHEN|Rute|Fluss|Köder|Boot
+JAGEN GEHEN|Gewehr|Hund|Wald|Hase
+IN DIE MESSE|Kirche|Sonntag|Pfarrer|Beten
+AUFS KLO|Toilette|Pipi|Erlaubnis|Waschen
+BOOTSFAHRT|Meer|Hafen|Wellen|Seekrank
+FLUGREISE|Flughafen|Flugzeug|Ticket|Wolken
+IM TAXI|Taxifahrer|Taxameter|Straße|Eile
+EINEN HEBEN|Abend|Kneipe|Freunde|Party
+IN DEN CLUB|Disko|Nacht|Tanzen|Samstag
+FEIERN GEHEN|Tanzen|Freunde|Nacht|Musik
+EINKAUFEN|Supermarkt|Wagen|Liste|Milch
+IM ZELT|Zelt|Schlafsack|Natur|Wohnwagen
+IN DEN ZOO|Tiere|Käfig|Elefant|Kinder
+INS MUSEUM|Bilder|Kunst|Eintritt|Führer
+IN DEN PARK|Schaukel|Bäume|Kinder|Spazieren
+INS THEATER|Stück|Bühne|Sessel|Schauspieler
+IN DEN ZIRKUS|Clown|Zelt|Trapez|Jongleur
+LAUT REDEN|Schreien|Lautstärke|Stark|Hören
+LEISE REDEN|Flüstern|Stille|Baby|Bibliothek
+MIT SICH REDEN|Verrückt|Denken|Niemand|Stimme
+KLARTEXT|Ehrlich|Direkt|Wahrheit|Ohne Umschweife
+TODESBLICK|Wut|Augen|Verachtung|Stirnrunzeln
+IN DEN HIMMEL|Sterne|Wolken|Oben|Beten
+AUF DIE UHR|Armbanduhr|Eile|Spät|Handgelenk
+FETTNAPF|Fehler|Irren|Tollpatsch|Ups
+HETZEN|Schnell|Druck|Los|Uhr
+STEINE WERFEN|Fluss|Werfen|Kinder|Wasser
+RAUCHSTOPP|Tabak|Gesundheit|Pflaster|Lunge
+WOHNUNGSJAGD|Miete|Umzug|Makler|Zuhause
+PARTNERSUCHE|Liebe|Single|App|Date
+FERNSEHEN|Sofa|Fernbedienung|Sendung|Bildschirm
+FILMABEND|Kino|Popcorn|Sofa|Film
+SPORTSCHAU|Spiel|Kneipe|Tor|Sofa
+MEERBLICK|Strand|Wellen|Blau|Horizont
+RADIO HÖREN|Sender|Auto|Nachrichten|Moderator
+MUSIK HÖREN|Kopfhörer|Lieder|Lautsprecher|Playlist
+ES WAR EINMAL|Kinder|Bett|Märchen|Buch
+WINKEN|Abschied|Hand|Gehen|Tschüss
+HALLO SAGEN|Gruß|Hand|Ankommen|Hi
+JA SAGEN|Annehmen|Nicken|Kopf|Okay
+NEIN SAGEN|Verneinen|Ablehnen|Kopf|Niemals
+ANSTELLEN|Warten|Schlange|Dran sein|Geduld
+SCHWIMMER|Pool|Züge|Wasser|Lernen
+KOCHEN KÖNNEN|Küche|Rezepte|Koch|Topf
+BLINDE KUH|Blind|Spiel|Augenbinde|Fangen
+HÜPFSPIEL|Kreide|Springen|Kästchen|Stein
+SCHERE STEIN|Papier|Hände|Spiel|Entscheiden
+STILLE POST|Spiel|Flüstern|Ohr|Nachricht
+SCHARADE|Gesten|Ohne Sprechen|Raten|Film
+FLACHWITZ|Schwach|Papa|Haha|Wortspiel
+STREICH|Schreck|Spaßvogel|Übertreiben|Lachen
+APRILSCHERZ|April|Scherz|Rücken|Reinlegen
+REINGELEGT|Streich|Fernsehen|Filmen|Überraschung
+WASSERBOMBEN|Sommer|Pistolen|Nass|Ballons
+TAUZIEHEN|Seil|Ziehen|Teams|Kraft
+SEIFENBLASEN|Seife|Pusten|Kugeln|Kinder
+PAPIERSCHIFF|Falten|Pfütze|Schwimmen|Origami
+FLIEGER BAUEN|Falten|Fliegen|Klasse|Werfen
+BAUSTEINE|Steine|Bauen|Farben|Spielzeug
+AUF DEM BAUCH|Liegend|Bauch|Schlafen|Flach
+AUF DEM RÜCKEN|Liegend|Rücken|Himmel|Decke
+KOPFSTEHEN|Unordnung|Zimmer|Umgedreht|Chaos
+ANDERSRUM|Gegenteil|Umgedreht|Pulli|Spiegel
+HUCKEPACK|Rücken|Tragen|Rucksack|Last
+HOPPE REITER|Rücken|Kind|Papa|Schultern
+AUF DEM ARM|Baby|Tragen|Zärtlich|Braut
+AUF KNIEN|Boden|Beten|Bitten|Ring
+RÜCKLINGS|Hinten|Ohne Blick|Umgedreht|Nacken
+AUGE IN AUGE|Vorne|Augen|Treffen|Direkt
+ZWEIKAMPF|Zusammen|Duell|Team|Zwei
+SEITE AN SEITE|Zusammen|Hilfe|Arbeit|Team
+EINER NACH DEM|Reihe|Dran|Ordnung|Einzeln
+TAG FÜR TAG|Routine|Täglich|Nach und nach|Alltag
+MIES DRAUF|Sauer|Grummelig|Morgen|Stirn
+GUT DRAUF|Zufrieden|Lächeln|Fröhlich|Witze
+SCHWEIGEND|Still|Bibliothek|Ohne Lärm|Psst
+LAUT VORLESEN|Lesen|Klasse|Schreien|Alle hören
+FLÜSTERND|Geflüster|Geheimnis|Baby|Ohr
+GEHEIM|Niemand weiß|Versteckt|Schweigen|Vertraulich
+LIVE|Fernsehen|Jetzt|Konzert|Direkt
+VOLLE PULLE|Maximum|Lautstärke|Voll|Stark
+GRÜNDLICH|Putzen|Total|Gaspedal|Tief
+HALB FERTIG|Hälfte|Unfertig|Teilen|Unvollständig
+PI MAL DAUMEN|Schätzen|Ohne Messen|Küche|Ungefähr
+VON HAND|Schreiben|Waschen|Ohne Maschine|Handarbeit
+HEKTISCH|Schnell|Stress|Spät|Rennen
+GEMÄCHLICH|Ruhig|Langsam|Ruhe|Entspannt
+ZUCKERN|Kaffee|Löffel|Süß|Tütchen
+SCHULD GEBEN|Zeigen|Beschuldigen|Er wars|Ausrede
+KOCHEN VOR WUT|Sauer|Wütend|Feuer|Zorn
+SESSHAFT|Pflanze|Bleiben|Heim|Niederlassen
+QUALMEN|Schornstein|Sauer|Auto|Feuer
+MITHELFEN|Helfen|Hand|Gefallen|Freund
+ABSCHLIESSEN|Schließen|Tür|Schloss|Sicherheit
+RECHNEN|Berechnen|Zahlen|Geld|Addieren
+ARMDRÜCKEN|Arm|Kraft|Tisch|Gewinnen
+AUFPASSEN|Bewachen|Schauen|Kümmern|Moment
+VIERAUGE|Kurzsichtig|Augen|Sehen|Gläser
+IN EILE|Rennen|Spät|Schnell|Uhr
+GUT VERSTEHEN|Freunde|Verstehen|Sympathie|Frieden
+STREITEN|Zanken|Feinde|Kämpfen|Reibung
+ZUG NEHMEN|Bahnhof|Gleis|Ticket|Waggon
+WELLEN|Surfen|Brett|Meer|Welle reiten
+LIEBGEWINNEN|Zuneigung|Mögen|Haustier|Bindung
+STRAUSS|Feld|Pflücken|Frühling|Gänseblümchen
+PILZE SAMMELN|Wald|Herbst|Korb|Forst
+GRIPPEKRANK|Fieber|Virus|Winter|Bett
+RANGEHEN|Anruf|Antworten|Hand|Klingeln
+LUFT HOLEN|Atmen|Lunge|Tauchen|Tief
+AUFTANKEN|Ausruhen|Energie|Erholen|Essen
+NICHT LEIDEN|Ärger|Hassen|Wut|Person
+ZUG VERPASSEN|Bahnhof|Spät|Gleis|Rennen
+SCHLANKER|Diät|Kur|Kilos|Waage
+HEISER|Stimmlos|Hals|Schreien|Kratzig
+ABSCHWEIFEN|Vergessen|Gespräch|Abgelenkt|Was sagte ich
+IMPONIEREN|Eindruck|Höflich|Geschenk|Elegant
+BLAMIEREN|Lächerlich|Scham|Panne|Peinlich
+EINSAM|Einsamkeit|Alle gehen|Leer|Verlassen
+BIKEN|Treten|Helm|Räder|Park
+NOTIEREN|Aufschreiben|Kellner|Notizbuch|Bestellung
+MASS NEHMEN|Maßband|Schneider|Band|Größe
+PULS FÜHLEN|Handgelenk|Herz|Arzt|Schläge
+FRÖSTELN|Zittern|Winter|Ohne Mantel|Eisig
+SCHWÜL|Schweiß|Sommer|Hitze|Sonne
+HUNGERN|Bauch|Ohne Essen|Armut|Knurren
+NEUANFANG|Vergessen|Weitermachen|Buch|Neue Phase
+ÜBERNACHTEN|Schlafen|Hotel|Haus|Bis morgen
+IN NOT|Probleme|Geld|Stress|Klemme
+NETT|Sympathisch|Angenehm|Freundschaft|Mögen
+FIES|Unangenehm|Nicht mögen|Lästig|Doof
+KO SEIN|Erschöpft|Einschlafen|Sofa|Müde
+DAUMEN DREHEN|Klatsche|Nichtstun|Langeweile|Zeitung
+ANTRAG MACHEN|Ring|Hochzeit|Knie|Verlobte
+WUNSCH FREI|Sternschnuppe|Kerzen|Flaschengeist|Brunnen
+NUMMER ZIEHEN|Letzter|Schlange|Nummer|Metzger
+TERMIN MACHEN|Arzt|Telefon|Uhrzeit|Friseur
+AUGEN AUF|Aufwachen|Schauen|Lider|Verstehen
+MUND AUF|Zahnarzt|Gähnen|Essen|Aaah
+TV AUS|Fernbedienung|Knopf|Schlafen|Stille
+SUMMEN LEISE|Wiegenlied|Flüstern|Baby|Melodie
+ENGTANZ|Paar|Umarmt|Ballade|Romantisch
+KOHLE MACHEN|Arbeit|Gehalt|Geschäft|Euro
+ZULEGEN|Kilos|Essen|Waage|Gewicht
+EINSTEIGEN|Tür|Sitz|Reise|Gurt
+AUSSTEIGEN|Haltestelle|Tür|Ankommen|Klingel
+WASCHTAG|Maschine|Waschmittel|Schmutzig|Aufhängen
+FÖHNEN|Föhn|Handtuch|Dusche|Luft
+HAARSCHNITT|Friseur|Schere|Pony|Kurz
+WAXING|Wachs|Beine|Haare|Rasierer
+SCHUHE AN|Schuhe|Füße|Schnürsenkel|Raus
+HINAUSLEHNEN|Fenster|Balkon|Schauen|Kopf
+VERKRIECHEN|Verstecken spielen|Schrank|Verbergen|Unsichtbar
+VERIRREN|Karte|Straße|Orientierungslos|Wald
+EINNICKEN|Schlaf|Augen|Sofa|Verspätung
+NICHTS LOS|Gähnen|Nichts zu tun|Öde|Sonntag
+AMÜSIEREN|Vergnügen|Lachen|Party|Spielen
+VERLIEBEN|Herz|Schmetterlinge|Liebe auf den|Liebe
+SCHEIDUNG|Trennen|Anwalt|Ehe|Ende
+IN RENTE GEHEN|Rente|Alt|Aufhören|Opa
+VERARSCHEN|Täuschen|Scherz|Veräppeln|Necken
+KNOPF ANNÄHEN|Nadel|Faden|Hemd|Knopfloch
+BILD HÄNGEN|Nagel|Hammer|Wand|Rahmen
+MÖBEL BAUEN|Anleitung|Schraubenzieher|Schrauben|Teile
+TAPEZIEREN|Tapete|Kleister|Wand|Rolle
+RASEN MÄHEN|Mäher|Garten|Gras|Grün
+BESCHNEIDEN|Schere|Baum|Äste|Garten
+LAUB HARKEN|Herbst|Rechen|Baum|Boden
+SCHNEE RÄUMEN|Schaufel|Winter|Tür|Weiß
+SCHNEEMANN|Schnee|Karotte|Schal|Kugeln
+RUTSCHEN|Rutsche|Eis|Gleiten|Runter
+NIESELN|Feiner Regen|Tropfen|Wolken|Niesel
+SCHIRM KAPUTT|Wind|Speichen|Regen|Umgestülpt
+ABTROCKNEN|Handtuch|Dusche|Wasser|Sonne
+FÄCHELN|Fächer|Hitze|Luft|Sommer
+KLIMA AN|Klimaanlage|Hitze|Kühl|Fernbedienung
+WÄRMFLASCHE|Heiß|Bett|Winter|Bauch
+DUSCHHAUBE|Haare|Plastik|Wasser|Hotel
+FLÜSSIGSEIFE|Waschbecken|Schaum|Hygiene|Spender
+FEUCHTTÜCHER|Baby|Feucht|Putzen|Packung
+KLOROLLE|Klo|Hygiene|Bad|Pappe
+FOLIENROLLE|Plastik|Einwickeln|Küche|Durchsichtig
+SCHÄLER|Kartoffeln|Schale|Küche|Werkzeug
+PAPPKARTON|Umzug|Paket|Klebeband|Katze
+KLEBEZETTEL|Notiz|Gelb|Kleben|Erinnern
+GEODREIECK|Lineal|Dreieck|Zeichnen|Winkel
+AUFFÜHRUNG|Theater|Schule|Spielen|Eltern
+KLASSENFOTO|Abschluss|Fotos|Klasse|Erinnerung
+DOKTORHUT|Abschluss|Werfen|Kopf|Uni
+BLAUER BRIEF|Durchfallen|Schule|Nochmal|Zeugnis
+HAUSWART|Pförtner|Schule|Schlüssel|Flur
+ELTERNABEND|Lehrer|Treffen|Schule|Direktor
+TRAUMTOR|Tor|Unglaublich|Winkel|Schrei
+TORPFOSTEN|Tor|Stange|Knapp|Ball
+NACHWUCHS|Jugend|Verein|Zukunft|Fußball
+NEUZUGANG|Wechsel|Verein|Millionen|Spieler
+KICKSCHUH|Fußball|Rasen|Füße|Stollen
+RÄNGE|Stadion|Sitze|Fans|Publikum
+KOFFER PACKEN|Reise|Kleidung|Falten|Gepäck
+STAUBSAUGEN|Sauger|Staub|Teppich|Putzen
+AUSBESSERN|Nähen|Loch|Flicken|Hose
+STOPFEN|Socke|Nadel|Loch|Faden
+STRICKZEUG|Nadeln|Wolle|Schal|Oma
+BROT BACKEN|Mehl|Hefe|Ofen|Kneten
+PIZZA MACHEN|Teig|Tomate|Käse|Ofen
+KAFFEE KOCHEN|Kaffeemaschine|Morgen|Aroma|Tasse
+SAFT PRESSEN|Orangen|Presse|Glas|Morgen
+EISWÜRFELBOX|Gefrierfach|Würfel|Wasser|Kalt
+FEHLEN|Brauchen|Mangeln|Unverzichtbar|Nötig
+WITZELN|Lachen|Lustig|Witze|Necken
+HERUMALBERN|Clown|Lachen|Quatsch|Albern
+ZAUBERN|Zauberer|Trick|Zauberstab|Zylinder
+WILDWASSER|Fluss|Floß|Paddel|Stromschnellen
+SKIURLAUB|Schnee|Berg|Ski|Piste
+PER ANHALTER|Straße|Daumen|Auto|Reisen
+RAST MACHEN|Schlafen|Hotel|Anhalten|Reise
+DURCHRECHNEN|Zahlen|Taschenrechner|Geld|Subtrahieren
+VERSÖHNEN|Umarmung|Streitende|Vergebung|Freunde
+DEAL MACHEN|Abmachung|Hand|Geschäft|Pakt
+PLATZ MACHEN|Platz|Raum|Wegräumen|Kalender
+RUTSCHEN SIE|Bewegen|Raum|Sofa|Enger
+GUT KÖNNEN|Freunde|Verstehen|Verbindung|Chemie
+ZUSCHLAGEN|Schlagen|Faust|Tisch|Stark
+LEIDTUN|Traurigkeit|Mitleid|Welpe|Arm
+ZUM LACHEN|Lustig|Witz|Gelächter|Lachen
+ANGST MACHEN|Schreck|Dunkel|Film|Monster
+EKELN|Eklig|Kakerlake|Igitt|Abscheu
+EGAL|Gleichgültig|Einerlei|Achselzucken|Wurst
+RECHT GEBEN|Annehmen|Recht haben|Streit|Nachgeben
+TIPP GEBEN|Helfen|Meinung|Weise|Empfehlen
+BEILEID|Beerdigung|Tut mir leid|Trauer|Umarmung
+AUFZIEHEN|Uhr|Spielzeug|Drehen|Alt
+GRÖLEN|Schreien|Rufen|Laut|Straße
+UNTERRICHTEN|Lehrer|Schüler|Lehren|Tafel
+DAZU STEHEN|Mutig|Verantwortlich|Nicht fliehen|Stellen
+SZENE MACHEN|Aufmerksamkeit|Lächerlich|Übertreiben|Theater
+JAWORT|Hochzeit|Annehmen|Altar|Ja ich will
+VORSICHTIG|Achtsam|Auge|Gefahr|Langsam
+LUST HABEN|Wünschen|Wollen|Laune|Bock
+HUSTENREIZ|Husten|Hals|Sirup|Erkältung
+LIEB HABEN|Lieben|Zuneigung|Freund|Haustier
+VITAMIN B|Kontakte|Job|Gefallen|Beziehungen
+FRECHHEIT|Dreist|Unverschämt|Ausnutzen|Stirn
+HUMORVOLL|Lustig|Witze|Sympathisch|Humor
+BEGABT|Talent|Tanzen|Gabe|Stil
+SCHWUNG|Pep|Freude|Lebhaft|Energie
+GESCHICK|Fähigkeit|Hände|Reparieren|Fingerfertig
+GUTES AUGE|Treffen|Geschmack|Wählen|Blick
+SATT|Essen|Bauch|Voll|Nicht mehr
+LEERE|Nichts|Hohl|Kühlschrank|Niemand
+KAPUTT|Defekt|Beschädigt|Stücke|Reparieren
+FREI|Verfügbar|Ohne Pläne|Single|Offen
+BESETZT|Arbeit|Keine Zeit|Kalender|Klo
+FERTIG|Bereit|Schon|Angezogen|Raus
+STEHEND|Aufrecht|Beine|Nicht sitzen|Gerade
+SITZEND|Stuhl|Po|Ausruhen|Sofa
+LIEGEND|Bett|Waagerecht|Sofa|Ruhen
+IM TIEFSCHLAF|Schlaf|Schnarchen|Bett|Augen zu
+DIE NASE VOLL|Müde|Genug|Gelangweilt|Es reicht
+SCHWINDLIG|Boot|Drehen|Übelkeit|Auto
+AUF DIÄT|Salat|Kilos|Kur|Waage
+IN TRAUER|Schwarz|Beerdigung|Kummer|Familie
+NUR SPASS|Scherzen|Nicht ernst|Lachen|Witz
+FIT|Fitnessstudio|Muskeln|Gesund|Sport
+WOHLFÜHLEN|Bequem|Gut|Entspannt|Ruhig
+INFORMIERT|Nachrichten|Aktuell|Bescheid|Modern
+AHNUNGSLOS|Nichts wissen|Prüfung|Verloren|Unwissend
+KRANK WERDEN|Fieber|Grippe|Bett|Virus
+GENESEN|Heilen|Besser|Erholen|Gesundheit
+SICH ERHEBEN|Stuhl|Respekt|Hymne|Stehen
+TWEET POSTEN|Schreiben|Soziales Netz|Vogel|Posten
+MECKERN|Beschweren|Sauer|Protestieren|Himmel
+GRIMASSE|Gesten|Fratzen|Ekel|Ausdruck
+HAARE SPALTEN|Probleme|Ausreden|Klagen|Einwände
+LÄSTERN|Kritisieren|Schlechtreden|Klatsch|Rücken
+FUSS SETZEN|Treten|Eintreten|Schritt|Boden
+HANDY WEG|Stille|Tisch|Vibrieren|Laden
+KNIPSEN|Kamera|Erinnerung|Blitz|Reise
+PRAHLEN|Stolz|Angeben|Stolzieren|Stark
+ANSPITZEN|Bleistift|Spitzer|Spitz|Späne
+WIENERN|Putzen|Reiben|Schuhe|Glänzen
+SCHLAFMITTEL|Gähnen|Langweilig|Müdigkeit|Unterricht
+DURCHDREHEN|Wahnsinn|Kopf verlieren|Stress|Klapse
+SCHNIPSEN|Schnipp|Rhythmus|Hand|Klick
+PIANO|Tasten|Schwarz Weiß|Musik|Pianist
+SALSA TANZEN|Kuba|Paar|Hüften|Latino
+WIENER WALZER|Hochzeit|Drehen|Wien|Dreivierteltakt
+MITSINGEN|Mikro|Singen|Bildschirm|Text
+PUZZELN|Teile|Einsetzen|Tisch|Geduld
+SUDOKU LÖSEN|Zahlen|Kästchen|Bleistift|Zeitung
+BINGO SPIELEN|Karte|Zahlen|Reihe|Omas
+GÄNSESPIEL|Brett|Würfel|Gans|Felder
+MARONI|Herbst|Stand|Straße|Tüte
+KERNE|Bank|Schalen|Park|Salz
+TRAUBEN ESSEN|Silvester|Zwölf|Glocken|Glück
+TURRON ESSEN|Weihnachten|Mandel|Süß|Dezember
+PULEN|Meeresfrüchte|Finger|Weihnachten|Garnelen
+DOSE ÖFFNEN|Dosenöffner|Konserve|Ring|Limo
+WASSER AN|Hahn|Waschbecken|Spüle|Drehen
+NOTIZZETTEL|Einkauf|Papier|Notieren|Supermarkt
+GERADEAUS|Richtung|Straße|Nicht abbiegen|Vorne
+KOPFÜBER|Tauchen|Pool|Sprung|Schnell
+TEE KOCHEN|Teekanne|Heißes Wasser|Beutel|Aufguss

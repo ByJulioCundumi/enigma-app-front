@@ -57,7 +57,6 @@ CHEF|Cocina|Gorro|Restaurante|Estrella
 INTERPRETE|Idiomas|Traducir|Simultáneo|Cabina
 DULCE DE LECHE|Argentina|Caramelo|Untar|Alfajor
 CREPE|Francia|Fina|Nutella|Sartén
-DONUT|Agujero|Glaseado|Homer|Rosquilla
 RAMEN|Fideos|Japón|Caldo|Palillos
 TEMPURA|Rebozado|Japón|Langostinos|Frito
 KIMCHI|Corea|Col|Fermentado|Picante
@@ -67,9 +66,7 @@ MACARRONES|Pasta|Tubos|Tomate|Queso
 CANELONES|Pasta|Rellenos|Bechamel|Navidad
 CALZONE|Pizza|Doblada|Rellena|Italia
 FONDUE|Queso|Suiza|Mojar|Olla
-HAMBURGUESA|Pan|Carne|Queso|Comida rápida
 PERRITO|Salchicha|Pan|Mostaza|Caliente
-SANDWICH|Pan de molde|Jamón|Queso|Rebanadas
 BOCADILLO|Pan|Barra|Merienda|Relleno
 GUISO|Olla|Carne|Cuchara|Caldo
 POTAJE|Garbanzos|Cuaresma|Espinacas|Cuchara
@@ -217,13 +214,11 @@ DORADA|Pescado|Al horno|Mediterráneo|Plateada
 LUBINA|Pescado|Robalo|Mar|Horno
 RAPE|Pescado|Feo|Cabeza|Marisco
 CARPA|Pez|Estanque|Koi|Circo
-BAGRE|Pez|Bigotes|Río|Gato
 VIEIRA|Concha|Santiago|Peregrino|Marisco
 GAMBA|Marisco|Plancha|Pequeña|Ajillo
 CONEJILLO|De Indias|Cobaya|Mascota|Experimentos
 BABUINO|Mono|Trasero rojo|África|Colmillos
 AURICULARES|Oídos|Música|Cascos|Cable
-VIRUS|Ordenador|Enfermedad|Contagio|Antivirus
 SENSOR|Detector|Movimiento|Luz|Alarma
 CHIP|Silicio|Tarjeta|Electrónica|Diminuto
 DISCO|Música|Duro|Bola de espejos|Vinilo
@@ -234,7 +229,6 @@ BLOG|Bitácora|Internet|Entradas|Escribir
 SEGUIDOR|Fan|Redes|Seguir|Influencer
 BUSCADOR|Google|Internet|Buscar|Resultados
 ENLACE|Link|Clic|Web|Vínculo
-CARTABON|Escuadra|Dibujo técnico|Regla|Triángulo
 LIBRETA|Apuntes|Pequeña|Notas|Espiral
 TITULO|Libro|Universidad|Nombre|Campeón
 AULA|Clase|Pupitres|Pizarra|Alumnos
@@ -281,7 +275,6 @@ TOCADISCOS|Vinilo|Aguja|Girar|Música
 GRAMOFONO|Bocina|Antiguo|Disco|Manivela
 VALS|Baile|Viena|Tres por cuatro|Strauss
 POLKA|Baile|Bohemia|Lunares|Alegre
-OPERETA|Ópera|Ligera|Cómica|Teatro
 SERENATA|Balcón|Guitarra|Noche|Enamorado
 NANA|Canción de cuna|Bebé|Dormir|Abuela
 TELON|Teatro|Cortina|Subir|Bajar
@@ -325,7 +318,6 @@ PARQUIMETRO|Aparcar|Monedas|Ticket|Calle
 CICLISTA|Bicicleta|Pedalear|Casco|Maillot
 RUEDA|Redonda|Coche|Pinchazo|Bicicleta
 MARCHAS|Cambio|Coche|Palanca|Velocidades
-GORGONA|Medusa|Serpientes|Piedra|Mirada
 HERA|Diosa|Zeus|Esposa|Olimpo
 APOLO|Dios|Sol|Lira|Misión
 ARTEMISA|Diosa|Caza|Luna|Arco
@@ -414,7 +406,6 @@ PENDIENTE|Oreja|Joya|Aro|Cuesta
 TIARA|Corona|Princesa|Diamantes|Cabeza
 GARGANTILLA|Cuello|Collar|Ajustada|Joya
 MEDALLON|Colgante|Grande|Joya|Cuello
-CAMAFEO|Relieve|Perfil|Broche|Antiguo
 RELICARIO|Foto|Colgante|Recuerdo|Abrir
 TOBILLERA|Tobillo|Joya|Pulsera|Protección
 ALTAR|Iglesia|Mesa|Velas|Sacrificio
@@ -467,7 +458,6 @@ BABERO|Bebé|Comer|Cuello|Manchas
 TRONA|Bebé|Silla alta|Comer|Bandeja
 CERILLA|Fósforo|Caja|Encender|Fuego
 FAROL|Luz|Calle|Mentira|Póker
-TIZON|Brasa|Madera|Quemada|Fuego
 COCHECITO|Bebé|Pasear|Carrito|Ruedas
 NAPOLES|Italia|Pizza|Vesubio|Maradona
 AMSTERDAM|Canales|Bicicletas|Holanda|Ana Frank

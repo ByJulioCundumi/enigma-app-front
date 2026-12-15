@@ -325,7 +325,6 @@ LUTE|Strings|Medieval|Pluck|Pear-shaped
 PICCOLO|Small flute|High|Wind|Orchestra
 DOUBLE BASS|Low|Strings|Jazz|Huge
 BUGLE|Military|Wind|Reveille|Brass
-BASSOON|Wind|Low|Wood|Orchestra
 KILT|Scotland|Skirt|Tartan|Pipes
 GONG|Strike|Metal|Round|Asia
 MANDOLIN|Strings|Italy|Small|Pick

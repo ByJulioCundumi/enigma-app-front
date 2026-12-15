@@ -1,12 +1,8 @@
-# 4001
-CREUSET|Fondre|Métal|Alchimie|Mélange
-CIRE|Sceau|Lettre|Rouge|Cachet
 LORGNON|Œil|Lentille|Aristocrate|Verre
 BLANCO|Blanc|Erreur|Encre|Effacer
 TISONNIER|Cheminée|Braises|Fer|Remuer
 SIPHON|Évier|Bouché|Eaux usées|Grille
 TETE DE LIT|Lit|Dossier|Oreiller|Bois
-JUPON|Jupe|Dessous|Dentelle|Grand-mère
 QUEUE DE PIE|Queue|Élégant|Nœud papillon|Gala
 LEGGING|Moulant|Jambes|Sport|Élastique
 CHAPEAU ROND|Chapeau|Chaplin|Melon|Anglais
@@ -17,7 +13,6 @@ VELCRO|Fermeture|Scratch|Baskets|Bruit
 BOUTONNIERE|Bouton|Trou|Chemise|Coudre
 ROUET|Filer|Laine|Belle au bois dormant|Fuseau
 CLE ANGLAISE|Écrou|Réglable|Plombier|Outil
-HEURTOIR|Porte|Frapper|Coup|Bronze
 FAITOUT|Marmite|Cuisine|Ragoût|Anses
 FOURNEAU|Cuisine|Feu|Brûleur|Gaz
 SERPILLIERE|Sol|Seau|Mouillé|Nettoyer
@@ -26,7 +21,6 @@ BOULIER|Compter|Boules|Ancien|Calculer
 PAVE|Rue|Pierre|Mai 68|Vieille ville
 ALAMBIC|Distiller|Eau-de-vie|Cuivre|Gouttes
 ALCOVE|Chambre|Lit|Niche|Intime
-BESACE|Sac|Cheval|Âne|Double
 AMIDON|Repasser|Chemise|Rigide|Maïs
 AMULETTE|Chance|Protection|Pendentif|Talisman
 HAMECON|Pêche|Crochet|Appât|Canne
@@ -39,9 +33,7 @@ ABREUVOIR|Eau|Animaux|Fontaine|Boire
 BIDON|Essence|Plastique|Eau|Jerrican
 LIVRE DE BORD|Navire|Journal|Capitaine|Registre
 BONBONNE|Butane|Gaz|Cuisine|Orange
-POMPON|Ornement|Franges|Bonnet|Pendre
 GARGOULETTE|Eau fraîche|Argile|Espagne|Bec
-BRIDE|Cheval|Rênes|Mors|Tête
 CHAUDRON|Sorcière|Potion|Fer|Feu
 CHAUSSE PIED|Chaussure|Talon|Enfiler|Aide
 LAMPE A HUILE|Huile|Lumière|Ancienne|Flamme
@@ -55,7 +47,6 @@ ECUELLE|Soupe|Riz|Creux|Céréales
 CALE|Caler|Porte|Bois|Triangle
 COUPOLE|Toit|Église|Ronde|Vatican
 DIGUE|Eau|Mur|Port|Retenir
-BALDAQUIN|Lit|Tissu|Princesse|Colonnes
 ECOUTILLE|Navire|Ouverture|Pont|Sous-marin
 TAPIS DE YOGA|Plage|Yoga|Enrouler|Paille
 ETRIER|Cheval|Pied|Monter|Selle
@@ -63,7 +54,6 @@ HOUSSE|Oreiller|Téléphone|Protéger|Couvrir
 ENTRAVE|Prisonnier|Chaîne|Cheville|Fer
 FER A CHEVAL|Cheval|Fer|Chance|Sabot
 CAGNOTTE|Cochon|Économies|Pièces|Fente
-ENCENSOIR|Église|Fumée|Balancer|Encens
 CAGE|Oiseau|Barreaux|Lion|Enfermé
 CRAVACHE|Dompteur|Cuir|Cheval|Claquement
 PANORAMIX|Potion|Druide|Obélix|Gaulois
@@ -74,13 +64,11 @@ CUVETTE|Eau|Laver|Bassine|Pieds
 PAILLOTE|Soleil|Plage|Ombre|Sable
 CHOUCHOU|Cheveux|Élastique|Tenir|Queue de cheval
 MANTILLE|Cheveux|Flamenca|Dentelle|Espagnole
-BOULON|Vis|Écrou|Métal|Assembler
 PRESSOIR|Écraser|Raisins|Vin|Huile
 BONDE|Bouteille|Tonneau|Baignoire|Fermer
 BOCAL|Confiture|Verre|Couvercle|Conserve
 JARRE|Argile|Huile|Vin|Grande
 AMPHORE|Argile|Antique|Récipient|Archéologie
-PIOCHE|Pic|Creuser|Mineur|Pelle
 GALOCHE|Bois|Hollande|Chaussure|Semelle
 PLATRE|Bras cassé|Os|Immobiliser|Blanc
 ATTACHE|Agrafeuse|Papier|Métal|Attacher ensemble
@@ -89,7 +77,6 @@ FLUO|Surligneur|Texte|Jaune|Souligner
 MINE DE PLOMB|Écrire|Bois|Gommer|Pointe
 PORTE MINE|Mine|Clic|Dessin technique|Recharge
 ACCORDEUR|Piano|Instrument|Note|Ajuster
-ACCORDOIR|Fourche|La|Vibration|Accorder
 AMPLI|Guitare|Volume|Enceinte|Électrique
 JUKE BOX|Pièces|Chansons|Bar|Disques
 ENCEINTES|Son|Musique|Baffles|Volume
@@ -99,7 +86,6 @@ EMOTICONE|Smiley|Message|Sourire|Chat
 MATERIEL|Ordinateur|Composants|Physique|Logiciel
 FER BLANC|Boîte|Métal|Conserve|Jouet
 CAOUTCHOUC|Gomme|Arbre|Pneu|Élastique
-# 4101
 ECHAPPEMENT|Voiture|Fumée|Moto|Silencieux
 ZEBRURES|Piéton|Rayures|Traverser|Rue
 GLISSIERE|Route|Métal|Virage|Protection
@@ -109,7 +95,6 @@ CARAVANE|Remorque|Camping|Bouchon|Convoi
 TRACTOPELLE|Pelle|Creuser|Chantier|Engin
 MOISSONNEUSE|Blé|Champ|Machine|Récolte
 TELESIEGE|Ski|Montagne|Monter|Câble
-AEROSTAT|Ballon|Air chaud|Voler|Nacelle
 DIRIGEABLE|Zeppelin|Gaz|Voler|Hindenburg
 AILE DELTA|Voler|Planeur|Montagne|Harnais
 PORTE AVIONS|Navire|Avions|Marine|Pont d'envol
@@ -183,9 +168,7 @@ OCTOGONAL|Huit|Côtés|Stop|Figure
 ELLIPSE|Ovale|Orbite|Courbe|Planète
 HELICE|Escargot|Tourner|Tourbillon|Ressort
 PARABOLE|Courbe|Lancer|Jésus|Antenne
-HYPERBOLE|Exagération|Courbe|Figure de style|Maths
 OBLIQUE|Ligne|Inclinée|Coin|Carré
-BORD|Cube|Ligne|Contour|Limite
 ANGLE DROIT|Quatre-vingt-dix degrés|Équerre|Coin|Perpendiculaire
 FLUOR|Dents|Dentifrice|Gaz|Élément
 ARGON|Gaz noble|Élément|Ampoule|Inerte
@@ -194,71 +177,27 @@ SILICIUM|Puce|Vallée|Sable|Élément
 BETON|Ciment|Construction|Armé|Gris
 ASPHALTE|Route|Noir|Goudron|Rue
 CARREAU|Fenêtre|Transparent|Casser|Vitrier
-JAIS|Noir|Pierre|Brillant|Bijou
 SATINE|Tissu|Brillant|Lisse|Doux
 COBALT|Bleu|Métal|Élément|Batterie
 DOLOMIE|Minéral|Roche|Magnésium|Montagnes
-MALACHITE|Vert|Minéral|Pierre|Cuivre
 TALC|Poudre|Bébé|Doux|Minéral
-# 4201
-ALTIPLANO|Plateau|Andes|Bolivie|Altitude
 CAVERNE|Roche|Sombre|Lourdes|Préhistoire
 MANGROVE|Marais|Oiseaux|Crabes|Eau salée
-PROMONTOIRE|Cap|Hauteur|Côte|Mer
-GOUFFRE|Abîme|Grotte|Vertical|Profond
-AQUIFERE|Eau|Souterraine|Puits|Phréatique
 STALACTITE|Grotte|Plafond|Calcaire|Gouttes
 STALAGMITE|Grotte|Sol|Calcaire|Colonne
 AVALANCHE|Neige|Montagne|Glissement|Danger
-ZENITH|Point le plus haut|Ciel|Vertical|Apogée
-NADIR|Point opposé|Bas|Pieds|Zénith
-ISOTOPE|Atome|Neutrons|Radioactif|Carbone 14
-CATALYSEUR|Réaction|Chimie|Accélérer|Voiture
 MUTATION|Gène|Changement|ADN|Évolution
 CHLOROPHYLLE|Plantes|Lumière|Vert|Feuille
 AURA|Lumière|Couleurs|Halo|Énergie
 FREQUENCE|Radio|Hertz|Onde|Répétition
 DECIBEL|Son|Bruit|Unité|Volume
-OHM|Résistance|Unité|Électricité|Oméga
-AMPERE|Courant|Unité|Électricité|Ampèremètre
 NEWTON|Pomme|Gravité|Force|Physicien
-KELVIN|Température|Zéro absolu|Échelle|Unité
 ROVER|Mars|Robot|Roues|Explorer
 AUREOLE|Lumière|Saint|Anneau|Ange
-MEANDRE|Rivière|Courbe|Serpenter|Vallée
-ANTICYCLONE|Haute pression|Beau temps|Soleil|Açores
 HECTARE|Terrain|Surface|Champ|Dix mille mètres
-LOGARITHME|Maths|Exposant|Base|Échelle
 CARAT|Or|Diamant|Pureté|Poids
-CYAN|Bleu|Vert|Imprimante|Couleur
-TARSIER|Grands yeux|Primate|Philippines|Nocturne
-AYE AYE|Lémurien|Madagascar|Long doigt|Nocturne
-GERBOISE|Rongeur|Désert|Sauter|Longue queue
-CIVETTE|Café|Félin|Asie|Taches
-GENETTE|Taches|Queue rayée|Nocturne|Agile
-PUTOIS|Furet|Odeur|Mustélidé|Forêt
-RORQUAL|Baleine|Fanons|Géant|Commun
-NUMBAT|Australie|Termites|Rayures|Marsupial
-FENNEC|Renard|Désert|Grandes oreilles|Sahara
-MANUL|Chat|Mongolie|Poilu|Sauvage
-IRBIS|Léopard|Neiges|Himalaya|Gris
 PANDA ROUX|Bambou|Himalaya|Queue|Rougeâtre
-ADDAX|Antilope|Désert|Cornes|Sahara
-ORYX|Antilope|Longues cornes|Désert|Arabie
-CALAO|Bec|Casque|Oiseau|Tropical
-JABIRU|Cigogne|Chauve|Afrique|Charognard
-KOOKABURRA|Australie|Rire|Oiseau|Martin-chasseur
-JACO|Perroquet|Parler|Gris|Queue rouge
-GEAI|Oiseau|Glands|Bleu|Imiter
-LORIOT|Oiseau|Jaune|Chant|Nid suspendu
-COATI|Museau|Queue rayée|Amérique|Raton
-MARTRE|Mustélidé|Fourrure|Forêt|Arbre
-KOUDOU|Antilope|Cornes spirales|Afrique|Rayures
-SERVAL|Félin|Oreilles|Afrique|Saut
-LUCANE|Coléoptère|Cornes|Mandibules|Cerf-volant
-ECHIDNE|Piquants|Œufs|Australie|Museau
 MUSARAIGNE|Petite|Insectivore|Museau|Souris
-GLOUTON|Mustélidé|Féroce|Arctique|Carcajou
 ESPADON|Rostre|Mer|Rapide|Pêche
 PASTENAGUE|Poisson|Plate|Dard|Mer
 FUGU|Gonfler|Poison|Japon|Épines
@@ -267,18 +206,13 @@ PERRUCHE|Oiseau|Cage|Verte|Animal
 PIC VERT|Oiseau|Bec|Tronc|Charpentier
 COBAYE|Rongeur|Animal|Expérience|Petit
 CHICON|Feuille|Amère|Salade|Belge
-ESTRAGON|Herbe|Béarnaise|Français|Aromatique
-ABSINTHE|Liqueur|Verte|Fée verte|Anis
 PANCETTA|Porc|Lard|Bacon|Gras
 KEFIR|Lait|Fermenté|Yaourt|Boisson
 MUESLI|Céréales|Avoine|Petit-déjeuner|Noix
-BATATE|Sucrée|Orange|Rôtie|Tubercule
 CIBOULETTE|Vert|Oignon|Herbe|Fine
-CELERI RAVE|Racine|Blanche|Carotte|Hiver
 HARICOT VERT|Vert|Haricot|Légume|Fin
 FEUILLETAGE|Pâte|Couches|Beurre|Croissant
 BAVAROIS|Chocolat|Moule|Dessert|Léger
-POLENTA|Maïs|Italie|Farine|Jaune
 CREME BRULEE|Dessert|Caramel|Œufs|Chalumeau
 SASHIMI|Poisson|Cru|Japon|Soja
 SOUFFLE|Œuf|Four|Gonfle|Français
@@ -290,18 +224,11 @@ MUSCADE|Épice|Râper|Béchamel|Noix
 MENTHE|Mojito|Feuille|Thé|Fraîche
 TISANE|Infusion|Nerfs|Tilleul|Calmer
 ENSAIMADA|Majorque|Spirale|Sucre|Brioche
-ROULE|Gâteau|Enroulé|Confiture|Bûche
-ZAMBIE|Lusaka|Chutes Victoria|Cuivre|Afrique
 NAMIBIE|Windhoek|Désert|Dunes|Afrique
-MALI|Bamako|Tombouctou|Niger|Sahel
-FIDJI|Îles|Pacifique|Suva|Rugby
 BELIZE|Amérique centrale|Récif|Caraïbes|Mayas
 GLACON|Glace|Toit|Pendu|Pointe
-SIROCCO|Vent|Sahara|Chaud|Méditerranée
-MISTRAL|Vent|Provence|Froid|Nord
 CHENE LIEGE|Arbre|Liège|Écorce|Bouchon
 YEUSE|Arbre|Glands|Chêne vert|Méditerranée
-# 4301
 MILAN|Italie|Mode|Duomo|Lombardie
 PORTO|Portugal|Vin|Douro|Ponts
 MASSILIA|France|Port|Méditerranée|Phocéenne
@@ -311,7 +238,6 @@ MUNICH|Allemagne|Bière|Oktoberfest|Bavière
 HAMBOURG|Allemagne|Port|Elbe|Hamburger
 FRANCFORT|Allemagne|Banques|Saucisse|Gratte-ciel
 SALZBOURG|Autriche|Mozart|La Mélodie du bonheur|Alpes
-CRACOVIE|Pologne|Château|Wawel|Médiévale
 RAGUSE|Croatie|Remparts|Adriatique|Game of Thrones
 ZURICH|Suisse|Banques|Lac|Montres
 COPENHAGUE|Danemark|Petite Sirène|Tivoli|Vélos
@@ -341,7 +267,6 @@ NAIROBI|Kenya|Safari|Capitale|Parc national
 CUZCO|Pérou|Incas|Andes|Nombril du monde
 ZANZIBAR|Île|Épices|Tanzanie|Freddie Mercury
 MELBOURNE|Australie|Tennis|Tramways|Café
-ROTORUA|Nouvelle-Zélande|Geysers|Maoris|Volcans
 MANHATTAN|Big Apple|Gratte-ciel|Broadway|Central Park
 BOSTON|Thé|Harvard|Marathon|Massachusetts
 LAS VEGAS|Casinos|Nevada|Désert|Paris
@@ -393,32 +318,21 @@ TROLL|Pont|Norvège|Monstre|Internet
 NESSIE|Loch Ness|Monstre|Écosse|Légende
 BACCHUS|Vin|Dieu|Rome|Fête
 EROS|Amour|Flèches|Cupidon|Dieu
-NIKE|Victoire|Déesse|Ailes|Samothrace
 ISIS|Déesse|Égypte|Osiris|Magie
 QUETZALCOATL|Serpent à plumes|Aztèque|Dieu|Vent
-DEMETER|Récolte|Déesse|Perséphone|Blé
-FREYA|Nordique|Déesse|Amour|Chats
 HARPIE|Femme oiseau|Monstre|Griffes|Grecque
 SILENE|Forêt|Satyre|Flûte|Dionysos
 SANTORIN|Grèce|Île|Maisons blanches|Volcan
 TENERIFE|Canaries|Teide|Île|Carnaval
-# 4401
-CANTATE|Bach|Chœur|Voix|Œuvre
-ORATORIO|Haendel|Messie|Chœur|Religieux
 REQUIEM|Mozart|Messe|Morts|Funérailles
 NOCTURNE|Chopin|Nuit|Piano|Romantique
 JINGLE|Pub|Mélodie|Entêtant|Radio
 CLE DE FA|Portée|Symbole|Musique|Notes
-DOUBLE CROCHE|Note|Rapide|Croche|Musique
-ACCORD BRISE|Accord|Notes|Guitare|Successives
 OCTAVE|Huit|Notes|Gamme|Do
 TENOR|Voix|Pavarotti|Opéra|Masculine
 BARYTON|Voix|Grave|Opéra|Homme
 SOPRANO|Voix|Aiguë|Femme|Opéra
-CONTRALTO|Voix|Grave|Féminine|Chœur
 FAUSSET|Voix|Aiguë|Bee Gees|Forcée
-MENUET|Danse|Mozart|Élégant|Cour
-CAPODASTRE|Guitare|Frette|Ton|Pince
 FUSAIN|Dessin|Noir|Esquisse|Bâton
 AUTOPORTRAIT|Peintre|Soi-même|Frida|Miroir
 PAYSAGE|Montagnes|Vue|Campagne|Peinture
@@ -427,26 +341,20 @@ VIGNETTE|BD|Case|Dessin|Planche
 BD|Bulles|Super-héros|Album|Planches
 BUSTE|Sculpture|Tête|Épaules|Marbre
 BAS RELIEF|Sculpture|Mur|Saillie|Temple
-LITHOGRAPHIE|Pierre|Gravure|Impression|Art
-SERIGRAPHIE|T-shirts|Écran|Warhol|Pochoir
 BAROQUE|Style|Chargé|Bach|XVIIe siècle
 GOTHIQUE|Cathédrale|Ogives|Vitraux|Sombre
 EGLISE ROMANE|Plein cintre|Médiéval|Murs épais|Abbaye
 RENAISSANCE|Léonard|Florence|Humanisme|XVe siècle
 CUBISME|Picasso|Formes|Géométrie|Braque
 SURREALISME|Dalí|Rêves|Montres molles|Magritte
-DADAISME|Absurde|Avant-garde|Duchamp|Anti-art
 REALISME|Réalité|Style|Courbet|Fidèle
 ROMANTISME|Sentiment|XIXe siècle|Hugo|Passion
 MINIMALISME|Moins c'est plus|Simple|Design|Épuré
 POP ART|Warhol|Boîtes|Couleurs|BD
 FARCE|Comédie|Tromperie|Mensonge|Théâtre
 DIALOGUE|Conversation|Deux|Parler|Théâtre
-CANTONADE|Théâtre|Derrière|Rideaux|Scène
 AVANT SCENE|Théâtre|Balcon|Opéra|Sièges
 PARTERRE|Théâtre|Fauteuils|En bas|Public
-SOUFFLEUR|Théâtre|Chuchoter|Texte|Caché
-ACCESSOIRES|Théâtre|Objets|Scène|Accessoiriste
 COSTUMES|Habits|Théâtre|Déguisement|Garde-robe
 SCRIPT|Film|Dialogues|Écrire|Scènes
 DISTRIBUTION|Acteurs|Film|Rôles|Générique
@@ -460,7 +368,6 @@ THRILLER|Suspense|Film|Peur|Intrigue
 EPOPEE|Poème|Héros|Homère|Chanson de geste
 LACHETE|Peur|Poltron|Fuir|Courage
 PRECAUTION|Soin|Sagesse|Vertu|Prudence
-TEMPERANCE|Modération|Vertu|Calme|Équilibre
 SINCERITE|Vérité|Honnête|Franc|Mensonge
 PONCTUALITE|Heure|Horloge|Arriver|Retard
 DISCIPLINE|Ordre|Règles|Constance|Armée
@@ -475,31 +382,15 @@ INTONATION|Prononciation|Étranger|Région|Parler
 DECRET|Loi|Gouvernement|Ordre|Signer
 LICENCIEMENT|Travail|Renvoyer|Indemnité|Chômage
 CONSIGNE|Bagages|Gare|Casier|Dépôt
-CLOITRE|Monastère|Cour|Arcades|Colonnes
-ECHAFAUD|Exécution|Estrade|Bourreau|Guillotine
-PILORI|Châtiment|Place|Honte|Exposer
-RETABLE|Autel|Église|Peintures|Doré
 PARAPHE|Signature|Griffonnage|Initiales|Trait
-COCARDE|Insigne|Couleurs|Patrie|Ruban
 PERRON|Marches|Extérieur|Grand|Pierre
-ARCADE|Arc|Portique|Colonnes|Galerie
 BAHUT|Malle|Bois|Ranger|Couvercle
-GALERE|Navire|Rameurs|Esclaves|Romain
-GUERITE|Sentinelle|Cabane|Garde|Caserne
-GANT DE FER|Armure|Main|Chevalier|Acier
-REDINGOTE|Veste|Longue|XIXe siècle|Élégante
-CRECELLE|Bruit|Tourner|Semaine sainte|Bois
 COMBLES|Toit|Mansarde|En haut|Ranger
 JOYAU|Gemme|Précieux|Trésor|Écrin
 ALCHIMIE|Or|Pierre philosophale|Transmuter|Magie
 BRAISE|Feu|Rouge|Charbon|Barbecue
 SCIERIE|Bois|Troncs|Scie|Planches
-TOILE A BRODER|Broderie|Cadre|Tissu|Aiguille
 EMBOUCHURE|Instrument|Trompette|Lèvres|Fleuve
 CHENEAU|Toit|Eau|Pluie|Descente
-CHARBONNIER|Charbon|Cave|Dépôt|Noir
 MANGEOIRE|Animaux|Nourriture|Oiseaux|Foin
-TOURBIERE|Mousse|Marais|Combustible|Irlande
-TROMBE D EAU|Eau|Tornade|Mer|Tourbillon
-OURAGAN|Tempête|Vent|Fort|Soudain
 OLIVIER|Olives|Arbre|Paix|Méditerranée

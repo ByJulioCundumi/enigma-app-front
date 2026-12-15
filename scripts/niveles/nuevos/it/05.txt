@@ -250,8 +250,6 @@ BETULLA|Albero|Corteccia bianca|Nord|Foglie
 OLMO|Albero|Foglie|Legno|Viale
 PIGNA|Pino|Squame|Pinoli|Bosco
 EUCALIPTO|Koala|Australia|Aroma|Albero
-CEIBA|Albero sacro|Maya|Kapok|Tropicale
-JACARANDA|Fiori lilla|Albero|Viola|Primavera
 LICHENE|Fungo|Alga|Roccia|Simbiosi
 DALIA|Fiore|Messico|Petali|Giardino
 VIOLETTA|Fiore|Viola|Colore|Timida
@@ -262,7 +260,6 @@ BUGANVILLEA|Rampicante|Fucsia|Muro|Fiori
 LOTO|Fiore|Acqua|Buddha|India
 NINFEA|Stagno|Foglia|Galleggiare|Monet
 ALCHECHENGI|Bacca|Lanterna|Arancione|Decorazione
-LULO|Naranjilla|Frutto|Colombia|Succo
 GUANABANA|Frutto|Spine|Polpa bianca|Succo
 CHERIMOLIA|Frutto|Semi neri|Polpa|Dolce
 LITCHI|Frutto|Cina|Buccia rossa|Polpa bianca
@@ -277,22 +274,16 @@ TAMARINDO|Baccello|Agrodolce|Bibita|Polpa
 PAPRICA|Rossa|Polvere|Chorizo|Ungheria
 CURCUMA|Gialla|Radice|Curry|Spezia
 ANICE|Liquore|Stellato|Seme|Dolce
-CARDAMOMO|Spezia|Baccello|Verde|India
 PORRO|Verdura|Zuppa|Cipolla lunga|Verde
 BIETOLA|Foglia|Verdura|Coste|Verde
-IGNAME|Tubero|Radice|Zuppa|Caraibi
-SPIGA|Grano|Chicchi|Campo|Stelo
 FAGIOLO|Legume|Borlotto|Baccello|Pasta e
 CECE|Legume|Hummus|Farinata|Tondo
-AMARANTO|Cereale|Ande|Chicco|Sano
 ORZO|Cereale|Birra|Chicco|Caffè d'
 SEGALE|Cereale|Pane|Chicco|Whisky
 MIGLIO|Cereale|Uccelli|Chicco|Unità
-NOCCIOLINA|Burro|Guscio|Aperitivo|Americana
 NOCE PECAN|Noce|Torta|America|Frutto secco
 PESTO|Basilico|Genova|Pinoli|Mortaio
 SESAMO|Seme|Pane|Olio|Apriti
-SEMIDILINO|Seme|Fibra|Olio|Omega
 CHIA|Seme|Budino|Acqua|Omega
 CHIHUAHUA|Cane|Minuscolo|Messico|Abbaiatore
 DALMATA|Cane|Macchie|101|Pompieri
@@ -302,7 +293,6 @@ DOBERMANN|Cane|Guardia|Nero|Orecchie
 BEAGLE|Cane|Snoopy|Fiuto|Orecchie
 LEVRIERO|Cane|Veloce|Corse|Magro
 BOXER|Cane|Muso|Tedesco|Giocherellone
-BASSOTTO|Cane salsiccia|Lungo|Zampe corte|Tedesco
 HUSKY|Cane|Slitta|Occhi azzurri|Neve
 LABRADOR|Cane|Guida|Dorato|Nuotatore
 MASTINO|Cane|Grande|Guardia|Napoletano
@@ -318,11 +308,9 @@ BACCHETTE|Cinese|Sushi|Paio|Legno
 SCODELLA|Ciotola|Zuppa|Cereali|Colazione
 MACININO|Caffè|Pepe|Macinare|Manovella
 PINZE|Afferrare|Fabbro|Officina|Attrezzo
-RASPA|Lima|Legno|Raschiare|Falegname
 FALCE|Mietere|Curva|Grano|Martello
 FALCE FIENAIA|Morte|Lama lunga|Falciare|Erba
 MACHETE|Giungla|Tagliare|Canna|Lama
-RONDELLA|Dado|Anello|Metallo|Bullone
 STUCCO|Crepe|Muro|Tappare|Pasta
 GUANTI|Mani|Freddo|Dita|Paio
 CUFFIA|Lana|Testa|Freddo|Piscina
@@ -471,7 +459,6 @@ FRISBEE|Disco|Lanciare|Spiaggia|Cane
 BILICO|Parco|Su e giù|Bambini|Equilibrio
 GRANCASSA|Tamburo|Grande|Banda|Pedale
 PIATTI|Batteria|Metallo|Colpire|Cucina
-FLAUTO DI PAN|Flauto|Ande|Canne|Fiato
 TIMPANI|Tamburo|Orchestra|Rame|Pentolone
 MONOPATTINO|Ruote|Manubrio|Elettrico|Piede
 SKATEBOARD|Tavola|Rotelle|Acrobazie|Rampa

@@ -1,187 +1,53 @@
-# 5501
 TITICACA|Lago|Perù|Bolivia|Ande
-TANGANICA|Lago|Africa|Tanzania|Profondo
 BAIKAL|Lago|Siberia|Profondo|Russia
-LADOGA|Lago|Russia|San Pietroburgo|Europa
-ONEGA|Lago|Russia|Carelia|Nord
-LAGO BALATON|Ungheria|Mare ungherese|Estate|Siófok
-COSTANZA|Lago|Germania|Svizzera|Reno
-LEMANO|Lago|Ginevra|Svizzera|Francia
 GARDA|Lago|Verona|Sirmione|Grande
-MAGGIORE|Lago|Svizzera|Stresa|Isole Borromee
-LOMOND|Lago|Scozia|Loch|Glasgow
-ERIE|Lago|Grandi Laghi|Ohio|Canada
 ONTARIO|Lago|Toronto|Grandi Laghi|Canada
 MICHIGAN|Lago|Chicago|Grandi Laghi|Stati Uniti
-ARAL|Mare|Kazakistan|Prosciugato|Scompare
-TURKANA|Lago|Kenya|Giada|Africa
-MARACAIBO|Lago|Venezuela|Petrolio|Zulia
-ATITLAN|Lago|Guatemala|Vulcani|Maya
-TAHOE|Lago|California|Nevada|Sci
-BALKASH|Lago|Kazakistan|Semisalato|Asia
-URMIA|Lago|Iran|Salato|Asia
-TIBERIADE|Lago|Galilea|Israele|Gesù
-ENRIQUILLO|Lago|Dominicana|Salato|Coccodrilli
-POOPO|Lago|Bolivia|Oruro|Secco
-LLANQUIHUE|Lago|Cile|Osorno|Sud
-SANABRIA|Lago|Zamora|Glaciale|Spagna
-BANYOLES|Lago|Girona|Canottaggio|Catalogna
 DESERTO GOBI|Mongolia|Cina|Freddo|Cammelli
 KALAHARI|Deserto|Botswana|Africa|Boscimani
 ATACAMA|Deserto|Cile|Secco|Osservatorio
-NAMIB|Deserto|Namibia|Dune|Costa
 MOJAVE|Deserto|California|Las Vegas|Nevada
-TAKLAMAKAN|Deserto|Cina|Xinjiang|Via della Seta
-THAR|Deserto|India|Pakistan|Rajasthan
-OGADEN|Deserto|Etiopia|Somalo|Arido
-DANCALIA|Deserto|Etiopia|Afar|Caldo
-MONEGROS|Deserto|Aragona|Huesca|Arido
-BARDENAS|Deserto|Navarra|Reales|Arido
-KARAKUM|Deserto|Turkmenistan|Sabbia nera|Asia
-KYZYLKUM|Deserto|Uzbekistan|Sabbia rossa|Asia
-SIMPSON|Deserto|Australia|Dune rosse|Outback
-TANAMI|Deserto|Australia|Nord|Arido
-SECHURA|Deserto|Perù|Piura|Costa
 IGUAZU|Cascate|Argentina|Brasile|Gola del Diavolo
 NIAGARA|Cascate|Canada|New York|Barile
-KAIETEUR|Cascate|Guyana|Giungla|Salto
-GULLFOSS|Cascata|Islanda|Circolo d'oro|Ghiaccio
-DETTIFOSS|Cascata|Islanda|Potente|Nord
-TUGELA|Cascata|Sudafrica|Drakensberg|Alta
-SUTHERLAND|Cascata|Nuova Zelanda|Milford|Alta
-KRIMML|Cascata|Austria|Salisburgo|Alpi
-PLITVICE|Laghi|Croazia|Cascate|Parco
-BASASEACHI|Cascata|Messico|Chihuahua|Canyon
-GOCTA|Cascata|Perù|Amazonas|Alta
 GIBILTERRA|Stretto|Rocca|Tarifa|Colonne
 BOSFORO|Stretto|Istanbul|Turchia|Ponte
-DARDANELLI|Stretto|Turchia|Gallipoli|Ellesponto
 MAGELLANO|Stretto|Cile|Patagonia|Navigatore
 BERING|Stretto|Alaska|Russia|Siberia
-HORMUZ|Stretto|Iran|Golfo Persico|Petrolio
-MALACCA|Stretto|Malesia|Sumatra|Singapore
-MESSINA|Stretto|Sicilia|Calabria|Ponte
-BONIFACIO|Bocche|Corsica|Sardegna|Stretto
-KERCH|Stretto|Crimea|Ponte|Mar Nero
-DRAKE|Passaggio|Capo Horn|Antartide|Onde
-SKAGERRAK|Stretto|Norvegia|Danimarca|Baltico
-KATTEGAT|Stretto|Danimarca|Svezia|Baltico
-ORESUND|Stretto|Copenaghen|Malmö|Ponte
-OTRANTO|Canale|Puglia|Albania|Adriatico
 ADRIATICO|Mare|Croazia|Venezia|Rimini
-IONIO|Mare|Grecia|Corfù|Calabria
 EGEO|Mare|Grecia|Isole|Turchia
-TIRRENO|Mare|Sardegna|Napoli|Tirreni
-LIGURE|Mare|Genova|Monaco|Riviera
 CANTABRICO|Mare|Nord Spagna|Agitato|Golfo
-ALBORAN|Mare|Malaga|Isola|Mediterraneo
-MARMARA|Mare|Turchia|Istanbul|Interno
-AZOV|Mare|Crimea|Russia|Poco profondo
 CASPIO|Mare|Chiuso|Caviale|Baku
-ANDAMANE|Mare|Thailandia|Isole|Oceano Indiano
-SARGASSI|Mare|Alghe|Atlantico|Bermuda
-BEAUFORT|Mare|Artico|Alaska|Scala vento
-BARENTS|Mare|Artico|Murmansk|Norvegia
-OKHOTSK|Mare|Russia|Kamchatka|Ghiaccio
-WEDDELL|Mare|Antartide|Foche|Ghiaccio
 TIMBUCTU|Città|Mali|Niger|Manoscritti
-SAMARCANDA|Città|Uzbekistan|Via della Seta|Moschee
-BUKHARA|Città|Uzbekistan|Via della Seta|Antica
-PALMIRA|Rovine|Siria|Oasi|Zenobia
 BABILONIA|Antica|Mesopotamia|Giardini|Torre
-NINIVE|Antica|Assiria|Mosul|Giona
 CARTHAGO|Antica|Tunisia|Annibale|Punica
-MICENE|Rovine|Grecia|Agamennone|Porta dei Leoni
 POMPEII|Rovine|Vesuvio|Cenere|Napoli
-ERCOLANO|Rovine|Vesuvio|Romana|Napoli
-EFESO|Rovine|Turchia|Biblioteca|Artemide
-PERSEPOLI|Rovine|Iran|Dario|Persia
-BAGAN|Templi|Birmania|Pagode|Pianura
-TIKAL|Rovine|Guatemala|Maya|Piramidi
-PALENQUE|Rovine|Chiapas|Maya|Pakal
-# 5601
-COPAN|Rovine|Honduras|Maya|Scalinata
 NAZCA|Linee|Perù|Deserto|Colibrì
-TIAHUANACO|Rovine|Bolivia|Porta del Sole|Titicaca
-KNOSSOS|Palazzo|Creta|Minotauro|Labirinto
 DELFI|Oracolo|Grecia|Apollo|Pizia
 OLIMPIA|Santuario|Grecia|Giochi|Zeus
-TEBE|Antica|Egitto|Grecia|Edipo
-MENFI|Antica|Egitto|Capitale|Faraoni
 LUXOR|Tempio|Egitto|Nilo|Tebe
-KARNAK|Tempio|Egitto|Amon|Colonne
 GIZA|Piramidi|Egitto|Sfinge|Cheope
-ITALICA|Rovine|Siviglia|Romana|Traiano
-NUMANZIA|Rovine|Soria|Celtibera|Assedio
-SAGUNTO|Città|Valencia|Annibale|Teatro romano
-AMPURIAS|Rovine|Girona|Greca|Romana
 ATAPUERCA|Sito|Burgos|Fossili|Ominidi
 ALTAMIRA|Grotta|Cantabria|Bisonti|Pitture
-CARNAC|Megaliti|Bretagna|Menhir|Allineamenti
-NEWGRANGE|Tumulo|Irlanda|Solstizio|Neolitico
-URUK|Antica|Sumeri|Gilgamesh|Mesopotamia
 PERSEFONE|Dea|Demetra|Ade|Primavera
-ESTIA|Dea|Focolare|Fuoco|Olimpo
 NEMESI|Dea|Vendetta|Giustizia|Nemico
-ECATE|Dea|Magia|Crocicchi|Notte
-GEA|Dea|Terra|Madre|Urano
-REA|Titanide|Crono|Madre|Zeus
 PROMETEO|Titano|Fuoco|Aquila|Fegato
 PENELOPE|Itaca|Tessere|Sposa|Attesa
 ETTORE|Troia|Principe|Achille|Priamo
-AGAMENNONE|Re|Micene|Troia|Ifigenia
-MENELAO|Re|Sparta|Elena|Troia
-PRIAMO|Re|Troia|Ettore|Paride
 CASSANDRA|Profetessa|Troia|Apollo|Mai creduta
 ENEA|Troiano|Virgilio|Roma|Eneide
 GIASONE|Eroe|Argonauti|Vello d'oro|Medea
 MEDEA|Maga|Colchide|Giasone|Tragedia
 ARIANNA|Creta|Filo|Teseo|Labirinto
-BELLEROFONTE|Eroe|Pegaso|Chimera|Corinto
 EDIPO|Re|Tebe|Sfinge|Complesso
-ANTIGONE|Tragedia|Sofocle|Fratello|Tebe
-EURIDICE|Ninfa|Orfeo|Inferi|Voltarsi
 MIDA|Re|Oro|Toccare|Orecchie d'asino
 SISIFO|Punizione|Masso|Monte|Eterno
-TANTALO|Punizione|Sete|Fame|Supplizio
 CARONTE|Traghettatore|Stige|Obolo|Inferi
 POLIFEMO|Ciclope|Ulisse|Occhio|Grotta
-SCILLA|Mostro|Stretto|Sei teste|Odissea
-CARIDDI|Mostro|Vortice|Stretto|Odissea
 CIRCE|Maga|Maiali|Ulisse|Isola
 CALIPSO|Ninfa|Ulisse|Isola|Sette anni
-DRIADE|Ninfa|Albero|Bosco|Quercia
-NAIADE|Ninfa|Sorgente|Fiume|Acqua dolce
-NEREIDE|Ninfa|Mare|Nereo|Onde
-CALLIOPE|Musa|Poesia epica|Omero|Eloquenza
-TERSICORE|Musa|Danza|Lira|Ballo
-CLIO|Musa|Storia|Pergamena|Fama
-TALIA|Musa|Commedia|Maschera|Teatro
-MELPOMENE|Musa|Tragedia|Maschera|Teatro
-BALDR|Dio|Norreno|Luce|Vischio
-HEIMDALL|Dio|Norreno|Guardiano|Bifrost
-YGGDRASIL|Albero|Norreno|Mondi|Frassino
-FENRIR|Lupo|Norreno|Loki|Gigante
-RAGNAROK|Fine|Norreno|Battaglia|Dei
-THOT|Dio|Egitto|Ibis|Scrittura
 BASTET|Dea|Egitto|Gatta|Casa
-AMON|Dio|Egitto|Ariete|Tebe
-ATON|Dio|Egitto|Disco solare|Akhenaton
-PTAH|Dio|Egitto|Menfi|Artigiani
-HATHOR|Dea|Egitto|Vacca|Amore
-SEKHMET|Dea|Egitto|Leonessa|Guerra
-TLALOC|Dio|Azteco|Pioggia|Acqua
-VIRACOCHA|Dio|Inca|Creatore|Titicaca
-INTI|Dio|Inca|Sole|Cusco
-KUKULCAN|Dio|Maya|Serpente|Chichén Itzá
-BRAHMA|Dio|Indù|Creatore|Quattro volti
-VISHNU|Dio|Indù|Blu|Preservatore
 SHIVA|Dio|Indù|Distruttore|Danza
-KALI|Dea|Indù|Nera|Lingua
 KRISHNA|Dio|Indù|Flauto|Blu
-LAKSHMI|Dea|Indù|Ricchezza|Loto
-HANUMAN|Dio|Indù|Scimmia|Rama
-INDRA|Dio|Indù|Fulmine|Pioggia
 DULCINEA|Toboso|Amata|Chisciotte|Dama
 RONZINANTE|Cavallo|Chisciotte|Magro|Mancia
 CELESTINA|Mezzana|Rojas|Calisto|Melibea
@@ -194,31 +60,15 @@ FAUST|Goethe|Patto|Diavolo|Anima
 MORIARTY|Professore|Cattivo|Holmes|Napoleone crimine
 POLENDINA|Falegname|Pinocchio|Geppetto|Soprannome
 CORRIDO|Musica|Messico|Ballata|Narrativa
-GUAJIRA|Musica|Cuba|Contadina|Guantanamera
-DEMBOW|Musica|Porto Rico|Ritmo|Urbana
-MADRIGALE|Musica|Voci|Rinascimento|Polifonia
-MOTTETTO|Musica|Corale|Sacra|Polifonia
-SUITE|Musica|Danze|Bach|Albergo
 PRELUDIO|Musica|Introduzione|Chopin|Prima
-# 5701
-POLACCA|Musica|Danza|Chopin|Polonia
 RAPSODIA|Musica|Liszt|Ungherese|Libera
 ARIETTA|Musica|Opera|Solista|Soprano
 INTRODUZIONE|Musica|Opera|Inizio|Orchestra
-CODETTA|Musica|Finale|Chiusura|Ultima parte
-BISCROMA|Nota|Figura|Breve|Croma
 ALTERAZIONE|Musica|Diesis|Alzare|Cancelletto
 BEMOLLE|Musica|Alterazione|Abbassare|Simbolo
-BEQUADRO|Musica|Alterazione|Annullare|Naturale
-TREMOLO|Musica|Ripetere|Veloce|Tremito
-VIBRATO|Musica|Voce|Oscillare|Archi
-STACCATO|Musica|Separato|Distinto|Note brevi
-LEGATO|Musica|Unito|Morbido|Fluido
 CRESCENDO|Musica|Aumentare|Volume|Poco a poco
 ADAGIETTO|Musica|Tempo|Lento|Mahler
-ANDANTE|Musica|Tempo|Al passo|Moderato
 ALLEGRO|Musica|Tempo|Veloce|Gioioso
-PRESTO|Musica|Tempo|Molto veloce|Velocità
 SOUL MUSIC|Musica|Nera|Aretha|Anima
 FUNK|Musica|Groove|James Brown|Basso
 GRUNGE|Musica|Seattle|Anni novanta|Flanella
@@ -238,93 +88,28 @@ PIVOT|Basket|Alto|Area|Post basso
 ARROCCO|Scacchi|Re|Torre|Corto
 SCACCO|Scacchi|Re|Minaccia|Matto
 STALLO|Scacchi|Patta|Senza mosse|Pareggio
-GAMBETTO|Scacchi|Pedone|Sacrificio|Apertura
 ALFIERE|Scacchi|Diagonale|Pezzo|Vescovo
-COMPILATORE|Programma|Codice|Traduce|Macchina
-CACHE|Memoria|Veloce|Temporanea|Browser
 MEGABYTE|Memoria|Mille kilobyte|MB|Dati
 GIGABYTE|Memoria|Mille mega|GB|Dati
 SCHEDA MADRE|Computer|Circuito|Componenti|Principale
 ALLEGATO|Email|File|Graffetta|Inviare
-IPERLINK|Link|Web|Clic|Pagina
 TROJAN|Virus|Cavallo|Inganno|Malevolo
 SPYWARE|Programma|Malevolo|Virus|Antivirus
 FORUM|Internet|Dibattito|Messaggi|Thread
-KETCH|Veliero|Due alberi|Mezzana|Barca
-FALUA|Imbarcazione|Remi|Porto|Piccola
-FELUCA|Barca|Nilo|Vela latina|Egitto
-DRAKKAR|Nave|Vichinga|Drago|Remi
-TRIREME|Nave|Greca|Rematori|Guerra
-SCIALUPPA|Barca|Piccola|Lancia|Porto
-ZATTERA COZZE|Piattaforma|Mitili|Ria|Galizia
-BETTOLINA|Barca|Carico|Fiume|Piatta
-PORTAVIONI|Nave|Aerei|Ponte|Marina
 CACCIA|Nave|Guerra|Veloce|Marina
-PARANZA|Barca|Pesca|Rete|Fondale
 BARCHINO|Barca|Migranti|Stretto|Piccola
 MOTOSCAFO|Barca|Motore|Veloce|Acqua
-MEZZANA|Albero|Poppa|Vela|Nave
-TRINCHETTO|Albero|Prua|Vela|Nave
-BOMPRESSO|Albero|Prua|Inclinato|Nave
-VERGA|Nave|Albero|Vela|Orizzontale
-SOLCOMETRO|Nave|Velocità|Nodi|Corda
-LUNGHEZZA|Nave|Prua a poppa|Misura|Lungo
-PESCAGGIO|Nave|Profondità|Chiglia|Misura
-SENTINA|Nave|Fondo|Acqua sporca|Pompa
-SARTIA|Cavo|Albero|Sostenere|Laterale
-ATTREZZATURA|Cavi|Manovre|Nave|Veliero
-DRIZZA|Cavo|Issare|Vela|Bandiera
-SCOTTA|Cavo|Vela|Orientare|Tesare
-FIOCCO|Vela|Triangolare|Prua|Veliero
-RANDA AURICA|Vela|Trapezio|Poppa|Picco
-TRANSETTO|Chiesa|Navata|Croce|Crociera
 PRONAO|Ingresso|Colonne|Gloria|Galleria
-NARTECE|Cortile|Ingresso|Chiesa|Romano
-ARCHIVOLTO|Arco|Portale|Romanico|Modanature
-PINNACOLO|Gotico|Guglia|Torre|Cima
-CONTRAFFORTE|Muro|Rinforzo|Gotico|Pilastro
-ARCO RAMPANTE|Gotico|Sostenere|Volta|Contrafforte
-FUSTO|Colonna|Corpo|Base|Capitello
-PLINTO|Colonna|Base|Quadrato|Ginnastica
-EPISTILIO|Colonne|Trave|Fregio|Classico
-MENSOLA|Sporgenza|Ripiano|Supporto|Muro
-BIFORA|Finestra|Due archi|Colonnina|Mudéjar
-ALFIZ|Arco|Modanatura|Rettangolo|Moresco
-MUQARNAS|Ornamento|Islamico|Volta|Alhambra
-CASSETTONE|Soffitto|Incavo|Pannello|Rinascimento
-TIBURIO|Torre|Crociera|Cupola|Cattedrale
-CAMPANARIO|Campane|Muro|Chiesa|Aperture
-MINAR|Torre|Moschea|Muezzin|Chiamata
-MIHRAB|Nicchia|Moschea|Mecca|Preghiera
-MASTABA|Tomba|Egitto|Rettangolare|Antica
 MENHIR|Pietra|Megalite|Verticale|Obelix
 DOLMEN|Megalite|Tomba|Lastra|Pietre
-CROMLECH|Megalite|Cerchio|Pietre|Preistoria
-TALAYOT|Torre|Minorca|Maiorca|Preistorica
-# 5801
-CASTRO|Villaggio|Celtico|Galizia|Rotondo
 BAGNI ROMANI|Terme|Calde|Antichità|Spa
-BALESTRIERA|Castello|Fessura|Frecce|Muro
-CADITOIA|Castello|Sporgenza|Olio|Difesa
-RIVELLINO|Fortezza|Difesa|Fossato|Triangolo
-ALCAZABA|Fortezza|Moresca|Malaga|Almería
-STAMPATORE|Mestiere|Lettere|Tipografia|Carattere
-POSATORE|Mestiere|Pavimento|Piastrelle|Cantiere
-STUCCATORE|Mestiere|Soffitto|Gesso|Modanature
-MATERASSAIO|Mestiere|Materassi|Lana|Letto
 SALUMIERE|Mestiere|Salumi|Negozio|Prosciutto
 EDICOLANTE|Mestiere|Giornali|Riviste|Caramelle
 TABACCAIO|Mestiere|Tabacco|Francobolli|Negozio
 LOTTISTA|Mestiere|Lotteria|Biglietti|Fortuna
-METRONOTTE|Mestiere|Notte|Chiavi|Vigilare
-SCRIVANO|Mestiere|Antico|Penna|Documenti
-PROCURATORE|Mestiere|Tribunale|Avvocato|Rappresenta
-ESECUTORE|Testamento|Eredità|Eseguire|Lascito
-PERITO|Mestiere|Valore|Casa|Prezzo
 BATTITORE|Mestiere|Asta|Offerte|Aggiudicato
 DEGUSTATORE|Mestiere|Vini|Ristorante|Calice
 SGUATTERO|Cucina|Aiutante|Apprendista|Pelare
-GUATTERO|Cucina|Aiutante|Pentole|Lavare
 DOLCIERE|Mestiere|Torte|Dolci|Forno
 CAFFETTIERE|Mestiere|Caffè|Schiuma|Bar
 MIXOLOGIST|Mestiere|Cocktail|Bancone|Mescolare
@@ -334,67 +119,39 @@ ILLUSIONISTA|Mago|Trucchi|Palco|Magia
 BURATTINAIO|Burattini|Marionette|Fili|Teatro
 FACHIRO|Chiodi|Letto|India|Digiuno
 INGOIASPADE|Circo|Spada|Gola|Fiera
-ULNA|Osso|Braccio|Gomito|Radio
 OMERO|Osso|Braccio|Spalla|Gomito
 OSSO COCCIGE|Colonna|Fine|Codino|Bacino
-OSSO SACRO|Bacino|Colonna|Sacrale|Vertebre
 MASCELLARE|Osso|Mandibola|Denti|Viso
 ZIGOMO|Viso|Guancia|Osso|Fard
 INGUINE|Corpo|Coscia|Addome|Piega
-FARINGE|Gola|Tubo|Faringite|Deglutire
-DUODENO|Intestino|Stomaco|Ulcera|Tenue
-PLEURA|Polmone|Membrana|Pleurite|Torace
-ALVEOLO|Polmone|Aria|Sacco|Dente
 BRONCO|Polmone|Tubo|Trachea|Bronchite
 ARTERIA AORTA|Cuore|Grande|Sangue|Principale
-VENTRICOLO|Cuore|Cavità|Sinistro|Cervello
-ORECCHIETTA|Cuore|Cavità|Sopra|Atrio
-MIOCARDIO|Cuore|Muscolo|Infarto|Parete
 BICIPITE|Muscolo|Braccio|Flettere|Forza
 TRICIPITE|Muscolo|Braccio|Dietro|Estendere
-DELTOIDE|Muscolo|Spalla|Triangolo|Palestra
 PETTORALI|Muscolo|Petto|Panca|Palestra
 GRANDE GLUTEO|Muscolo|Sedere|Squat|Natica
 QUADRICIPITE|Muscolo|Coscia|Ginocchio|Gamba
-IPOTALAMO|Cervello|Ormoni|Fame|Temperatura
-CERVELLETTO|Cervello|Equilibrio|Nuca|Coordinazione
-IPOFISI|Ghiandola|Cervello|Ormoni|Pituitaria
 TIROIDE|Ghiandola|Collo|Ormoni|Iodio
-PINEALE|Ghiandola|Cervello|Melatonina|Sonno
-UVULA|Gola|Campanella|Palato|Pendente
-EPIGLOTTIDE|Gola|Coperchio|Deglutire|Laringe
 INCISIVO|Dente|Davanti|Tagliare|Topo
-PREMOLARE|Dente|Molare|Canino|Masticare
-DENTINA|Dente|Smalto|Sotto|Avorio
 MISIRIZZI|Giocattolo|Pupazzo|Equilibrio|Si rialza
 CHINCHON|Carte|Gioco|Mazzo|Scala
-BACCARAT|Carte|Casinò|Banco|Punto
-TIRO FUNE|Gioco|Corda|Tirare|Squadre
 TAPPI|Gioco|Bottiglie|Dita|Corsa
-ALIOSSI|Gioco|Osso|Lanciare|Antico
 MONTGOMERY|Cappotto|Alamari|Cappuccio|Legno
-SAHARIANA|Giacca|Tasche|Safari|Cachi
 CARDI|Giacca|Maglia|Bottoni|Lana
 GOLFINO|Giacca|Maglia|Bottoni|Lana fine
-ZUAVA|Pantaloni|Larghi|Ginocchio|Golf
 PETTORINA|Pantaloni|Bretelle|Jeans|Lavoro
 BERMUDA|Pantaloni|Corti|Ginocchio|Estate
 FUSEAUX|Calzamaglia|Aderenti|Sport|Elastici
 MINIGONNA|Gonna|Corta|Anni sessanta|Coscia
 KILT|Gonna|Scozia|Tartan|Cornamusa
-SARAPE|Coperta|Messico|Colori|Spalle
-HUIPIL|Blusa|Maya|Ricamata|Guatemala
 GUAYABERA|Camicia|Caraibi|Pieghe|Tasche
 TONACA|Prete|Nera|Lunga|Bottoni
-CASULA|Prete|Messa|Paramento|Altare
-SCAPOLARE|Religioso|Stoffa|Collo|Madonna
 CAPPELLINA|Cappello|Tesa larga|Matrimonio|Signora
 FEDORA|Cappello|Tesa|Feltro|Gangster
 MEFISTO|Berretto|Viso|Freddo|Occhi
 SCIARPINA|Sciarpa|Collo|Seta|Leggero
 MEZZIGUANTI|Guanti|Senza dita|Lana|Mani
 GALOSCE|Stivali|Gomma|Pioggia|Pozzanghere
-BALLERINE|Scarpe|Basse|Fiocco|Torero
 SCARPETTE|Scarpe|Basse|Danza|Donna
 SBATTITORE|Cucina|Sbattere|Filo|Panna
 PASSAVERDURE|Cucina|Manovella|Purè|Passare
@@ -402,104 +159,29 @@ STAMPO FLAN|Cucina|Stampo|Budino|Caramello
 VAPORIERA|Cucina|Vapore|Cestello|Verdure
 TRITATUTTO|Cucina|Tritare|Carne|Elettrico
 LEVACAPSULE|Cucina|Tappi|Birra|Aprire
-# 5901
 ACETIERA|Tavola|Aceto|Condire|Insalata
 OLIERA|Tavola|Olio|Condire|Recipiente
-OLIARA|Vaso|Olio|Conico|Cucina
 PORRON|Vino|Bere|Getto|Catalogna
 CUBETTIERA|Ghiaccio|Cubetti|Freezer|Vaschetta
 STROFINACCIO|Pulizia|Panno|Assorbente|Cucina
-ISOBARA|Mappa|Linea|Pressione|Meteo
-CIERZO|Vento|Aragona|Nord|Freddo
-TRAMONTANA|Vento|Empordà|Nord|Follia
-SIMUN|Vento|Deserto|Sabbia|Caldo
-HARMATTAN|Vento|Sahara|Polvere|Secco
-ALISEO|Vento|Tropici|Costante|Navigatori
-TERRAL|Vento|Malaga|Terra|Caldo
-SOLANO|Vento|Est|Caldo|Sole
 PIENA|Fiume|Crescita|Inondazione|Acqua
-ALLUVIONE|Inondazione|Fango|Sedimento|Disastro
 SISMA|Terremoto|Scossa|Scala|Terra
 REPLICA|Terremoto|Dopo|Copia|Risposta
 EPICENTRO|Terremoto|Superficie|Centro|Ipocentro
-CALCITE|Minerale|Calcare|Carbonato|Cristallo
-CINABRO|Minerale|Mercurio|Rosso|Almadén
-AZZURRITE|Minerale|Blu|Rame|Pigmento
-DIASPRO|Pietra|Opaca|Rossa|Ornamentale
-PERIDOTO|Gemma|Verde|Olivina|Agosto
-CORNIOLA|Pietra|Rossastra|Calcedonio|Anello
-BERILLO|Minerale|Smeraldo|Acquamarina|Cristallo
-CORINDONE|Minerale|Rubino|Zaffiro|Duro
-BAUXITE|Minerale|Alluminio|Rossastra|Miniera
-MAGNETITE|Minerale|Calamita|Ferro|Nera
-EMATITE|Minerale|Ferro|Rosso|Sangue
-CASSITERITE|Minerale|Stagno|Scuro|Miniera
-FLUORITE|Minerale|Fluorescente|Viola|Cubi
-HALITE|Minerale|Sale|Salgemma|Cubi
-AMIANTO|Minerale|Asbesto|Fibra|Tossico
 CALCARE|Roccia|Calce|Grotta|Cemento
-MARNA|Roccia|Argilla|Calce|Suolo
-GNEISS|Roccia|Metamorfica|Bande|Granito
-SCISTO|Roccia|Lamine|Metamorfica|Ardesia
-DOLOMIA|Roccia|Magnesio|Dolomiti|Alpi
 GEODE|Roccia|Cava|Cristalli|Ametista
-AMMONOIDE|Fossile|Conchiglia|Spirale|Giurassico
-TRILOBITE|Fossile|Artropode|Marino|Paleozoico
 AFIDE|Insetto|Parassita|Rose|Formiche
 VESPA CRABRO|Insetto|Grande|Puntura|Calabrone
-CULICOIDE|Insetto|Piccolo|Punge|Zanzara
 DIPLOPODE|Animale|Zampe|Arrotolarsi|Millepiedi
-OPILIONE|Aracnide|Zampe lunghe|Ragno|Campo
-ELITRA|Ala|Dura|Scarabeo|Corazza
-FIORINO|Moneta|Olanda|Antica|Firenze
 DRACMA|Moneta|Grecia|Antica|Euro
 PESETA|Moneta|Spagna|Antica|Duro
 BOLIVAR|Moneta|Venezuela|Libertador|Banconota
-COLON|Moneta|Costa Rica|Navigatore|Banconota
-LEMPIRA|Moneta|Honduras|Cacicco|Banconota
-GUARANI|Moneta|Paraguay|Lingua|Popolo
-DINARO|Moneta|Algeria|Kuwait|Serbia
-DIRHAM|Moneta|Marocco|Emirati|Arabo
-RIAL|Moneta|Iran|Oman|Yemen
-SHEKEL|Moneta|Israele|Antica|Gerusalemme
-ZLOTY|Moneta|Polonia|Varsavia|Grosz
-FORINT|Moneta|Ungheria|Budapest|Banconota
-GRIVNA|Moneta|Ucraina|Kiev|Banconota
-RAND|Moneta|Sudafrica|Krugerrand|Banconota
-BAHT|Moneta|Thailandia|Bangkok|Banconota
 CHILOWATT|Unità|Potenza|Mille watt|Bolletta
-HERTZ|Unità|Frequenza|Onde|Radio
-PASCAL|Unità|Pressione|Blaise|Linguaggio
-LUMEN|Unità|Luce|Flusso|Lampadina
 YARD|Misura|Inglese|Tre piedi|Football americano
 LEGA MARINA|Misura|Antica|Distanza|Ventimila
-QUINTALE|Misura|Peso|Cento|Grano
-FANEGA|Misura|Grano|Terra|Antica
 ONCIA|Misura|Peso|Oro|Cioccolato
-PARSEC|Misura|Astronomia|Distanza|Stelle
-MICRON|Misura|Micrometro|Minuscolo|Millesimo
 GALLONE|Misura|Liquido|Benzina|Stati Uniti
 PINTA|Misura|Birra|Pub|Boccale
-BERILLIO|Elemento|Metallo|Leggero|Be
-BORO|Elemento|Borace|Semimetallo|B
 CROMIO|Elemento|Brillante|Metallo|Cr
-MANGANESE|Elemento|Metallo|Acciaio|Mn
-GALLIO|Elemento|Fonde in mano|Metallo|Ga
 ARSENICO|Elemento|Veleno|Semimetallo|As
-SELENIO|Elemento|Luna|Fotocopiatrice|Se
-BROMO|Elemento|Liquido|Rossastro|Br
-CRIPTON|Elemento|Gas nobile|Superman|Kr
-STRONZIO|Elemento|Fuochi d'artificio|Rosso|Sr
-XENO|Elemento|Gas nobile|Fari|Xe
-BARIO|Elemento|Contrasto|Radiografia|Ba
-WOLFRAMIO|Elemento|Tungsteno|Filamento|W
-BISMUTO|Elemento|Cristalli|Arcobaleno|Bi
-RADON|Elemento|Gas|Radioattivo|Rn
-POLONIO|Elemento|Curie|Radioattivo|Po
-CESIO|Elemento|Orologio atomico|Metallo|Cs
-PALLADIO|Elemento|Metallo|Catalizzatore|Pd
-IRIDIO|Elemento|Meteorite|Denso|Ir
-CARRUBO|Albero|Baccelli|Mediterraneo|Cacao
-LARIX|Albero|Conifera|Patagonia|Larice
-ARAUCARIA|Albero|Cile|Pinoli|Pehuén
 SANTALO|Albero|Profumo|India|Incenso

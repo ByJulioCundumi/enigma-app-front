@@ -1,4 +1,3 @@
-# 3501
 KEHRER|Besen|Straße|Sauber|Laub
 COIFFEUR|Schere|Haarschnitt|Föhn|Salon
 TOTENGRÄBER|Friedhof|Schaufel|Grab|Beerdigung
@@ -11,7 +10,6 @@ KAISERIN|Krone|Reich|Thron|Sisi
 ZARIN|Russland|Romanow|Krone|Katharina
 SULTAN|Osmanisch|Palast|Harem|Turban
 SCHEICH|Arabisch|Öl|Wüste|Gewand
-KALIF|Bagdad|Islam|Herrscher|Kalifat
 MUSKETIER|Degen|Dumas|D'Artagnan|König
 WILDHÜTER|Wald|Revier|Tiere|Gewehr
 ENTDECKER|Karte|Dschungel|Abenteuer|Kompass
@@ -63,10 +61,8 @@ HAKEN|Aufhängen|Pirat|Kran|Angeln
 DRAHT|Metall|Dünn|Zaun|Stacheldraht
 FELDSTECHER|Weit|Linsen|Vögel|Sehen
 PERISKOP|U-Boot|Spiegel|Schauen|Oberfläche
-SEXTANT|Navigation|Sterne|Winkel|Seemann
 WETTERFAHNE|Wind|Dach|Hahn|Richtung
 BLITZSCHUTZ|Gewitter|Gebäude|Franklin|Stange
-ANEMOMETER|Wind|Geschwindigkeit|Messen|Wetter
 POSTKARTE|Post|Reise|Foto|Briefmarke
 TELEGRAMM|Morse|Nachricht|Dringend|Alt
 PAKET|Karton|Versand|Post|Kurier
@@ -99,7 +95,6 @@ SCHNORCHEL|Rohr|Tauchen|Atmen|Maske
 NEOPRENANZUG|Surfen|Tauchen|Kalt|Gummi
 BOJE|Meer|Schwimmen|Signal|Anker
 GIRLANDE|Party|Deko|Lichter|Aufhängen
-# 3601
 LASSO|Seil|Cowboy|Rodeo|Einfangen
 VERKLEIDUNG|Karneval|Kostüm|Gesicht|Verstecken
 SCHLEUDER|Gummi|Stein|Werfen|Lausbub
@@ -179,7 +174,6 @@ ISRAEL|Jerusalem|Tel Aviv|Totes Meer|Nahost
 JORDANIEN|Amman|Petra|Totes Meer|Wüste
 KATAR|Doha|WM 2022|Golf|Gas
 KUWAIT|Golf|Erdöl|Emirat|Wüste
-OMAN|Maskat|Sultanat|Weihrauch|Golf
 JEMEN|Sanaa|Kaffee|Mokka|Arabien
 SUDAN|Khartum|Nil|Afrika|Wüste
 LIBYEN|Tripolis|Sahara|Erdöl|Mittelmeer
@@ -200,7 +194,6 @@ MALAYSIA|Kuala Lumpur|Petronas|Borneo|Asien
 SINGAPUR|Stadtstaat|Löwe|Marina Bay|Asien
 BAHAMAS|Nassau|Karibik|Inseln|Strände
 PADEL|Schläger|Wände|Platz|Doppel
-# 3701
 FEDERBALL|Schläger|Netz|Feder|Garten
 KRICKET|Schläger|England|Indien|Wicket
 SUMO|Japan|Ringer|Ring|Schwer
@@ -210,7 +203,6 @@ TREKKING|Berge|Stiefel|Pfad|Gehen
 RAFTING|Fluss|Schlauchboot|Stromschnellen|Paddel
 SKELETON|Eis|Schlitten|Kopfüber|Bahn
 PARKOUR|Springen|Mauern|Stadt|Akrobatik
-BIATHLON|Ski|Gewehr|Schießen|Winter
 STAFFEL|Stab|Lauf|Team|Vier
 CURLING|Eis|Stein|Besen|Gleiten
 SQUASH|Schläger|Wand|Ball|Halle
@@ -222,13 +214,9 @@ BALALAIKA|Russland|Dreieck|Saiten|Folklore
 BANDONEON|Tango|Balg|Argentinien|Knöpfe
 JAGDHORN|Blech|Jäger|Gewunden|Signal
 MARIMBA|Platten|Holz|Schlägel|Guatemala
-VIBRAFON|Platten|Metall|Jazz|Vibration
-CELESTA|Tasten|Glöckchen|Orchester|Zuckerfee
-CEMBALO|Tasten|Barock|Saiten|Bach
 OKARINA|Ton|Blasen|Löcher|Zelda
 VIOLA|Saiten|Bogen|Geige|Orchester
 CONGA|Trommel|Kuba|Hände|Percussion
-THEREMIN|Elektronisch|Antennen|Hände|Sciencefiction
 BACKENZAHN|Zahn|Kauen|Weisheit|Zahnarzt
 FANGZAHN|Zahn|Vampir|Wolf|Spitz
 HANDFLÄCHE|Hand|Linien|Klatschen|Lesen
@@ -255,11 +243,9 @@ PIERCING|Ohr|Nase|Ring|Stechen
 FATA MORGANA|Wüste|Illusion|Hitze|Trugbild
 ABGRUND|Tief|Leere|Sturz|Dunkel
 SCHÄRE|Insel|Schweden|Felsen|Meer
-TAIGA|Wald|Sibirien|Nadelbäume|Kalt
 PAMPA|Argentinien|Ebene|Gaucho|Gras
 UFER|Fluss|Meer|Rand|Sand
 SCHNEEREGEN|Regen|Kalt|Winter|Matsch
-QUASAR|Galaxie|Licht|Fern|Energie
 ORION|Jäger|Sternbild|Gürtel|Sterne
 GROSSER BÄR|Sternbild|Wagen|Sieben Sterne|Norden
 WELLE|Meer|Surfen|Schaum|Strand
@@ -297,11 +283,7 @@ STÄNGEL|Blume|Pflanze|Blätter|Stiel
 BLÜTENBLATT|Blume|Rose|Er liebt mich|Krone
 DORN|Rose|Stechen|Kaktus|Spitze
 KNOSPE|Samen|Sprießen|Grün|Frühling
-LUND|Vogel|Schnabel|Island|Klippe
-IBIS|Vogel|Ägypten|Krummer Schnabel|Sumpf
 PFAU|Vogel|Schwanz|Federn|Rad schlagen
-KASUAR|Vogel|Australien|Helm|Läufer
-# 3801
 SEELÖWE|Robbe|Schnurrhaare|Flossen|Zirkus
 ZIKADE|Insekt|Zirpen|Sommer|Baum
 DODO|Vogel|Ausgestorben|Mauritius|Fliegt nicht
@@ -313,7 +295,6 @@ DAMHIRSCH|Hirsch|Flecken|Schaufeln|Park
 SCHUPPENTIER|Schuppen|Ameisen|Kugel|Afrika
 WALLABY|Känguru|Klein|Australien|Springen
 MANDRILL|Affe|Gesicht|Farben|Rote Nase
-GIBBON|Affe|Lange Arme|Asien|Singen
 BONOBO|Menschenaffe|Kongo|Schimpanse|Friedlich
 WARZENEBER|Wildschwein|Hauer|Savanne|Pumbaa
 KUCKUCK|Vogel|Uhr|Fremdes Nest|Frühling
@@ -328,16 +309,13 @@ ORPHEUS|Leier|Eurydike|Unterwelt|Musik
 ZERBERUS|Hund|Drei Köpfe|Unterwelt|Wächter
 SATYR|Bock|Wald|Flöte|Dionysos
 MUSE|Inspiration|Kunst|Neun|Dichter
-GOLEM|Lehm|Riese|Prag|Geschöpf
 OSIRIS|Ägypten|Gott|Tod|Mumie
 ANUBIS|Ägypten|Schakal|Mumien|Gott
 HORUS|Ägypten|Falke|Auge|Gott
 GANESHA|Indien|Elefant|Gott|Weisheit
 LEPRECHAUN|Irland|Kobold|Gold|Kleeblatt
 GALEONE|Schiff|Segel|Schatz|Spanien
-RIKSCHA|Wagen|Ziehen|Asien|Fahrgast
 MAGNETBAHN|Zug|Schiene|Erhöht|Transrapid
-SCHONER|Segelschiff|Masten|Boot|Fischfang
 MOTORSÄGE|Schneiden|Baum|Holzfäller|Motor
 HECK|Schiff|Hinten|Ruder|Bug
 BUG|Schiff|Vorne|Galionsfigur|Heck
@@ -346,7 +324,6 @@ BACKBORD|Schiff|Links|Rot|Steuerbord
 STEUERBORD|Schiff|Rechts|Grün|Backbord
 DECK|Schiff|Boden|Matrosen|Schrubben
 KAJÜTE|Schiff|Schlafen|Koje|Kreuzfahrt
-KIEL|Schiff|Unten|Rumpf|Stabilität
 SCHIFFBRUCH|Schiff|Sinken|Titanic|Wrack
 PAGODE|Turm|China|Tempel|Stockwerke
 OBELISK|Stein|Ägypten|Säule|Platz
@@ -388,8 +365,6 @@ MUSKETE|Waffe|Schießpulver|Alt|Soldat
 GEWEHR|Waffe|Lauf|Zielfernrohr|Schuss
 TORPEDO|U-Boot|Sprengstoff|Wasser|Schiff
 BAJONETT|Gewehr|Klinge|Soldat|Spitze
-BOGENSCHÜTZE|Pfeile|Bogen|Zielscheibe|Robin Hood
-WACHTURM|Turm|Wache|Hoch|Mauer
 PLASMA|Zustand|Gas|Blut|Fernseher
 KERNFUSION|Verschmelzen|Kern|Sonne|Energie
 VOLT|Strom|Einheit|Spannung|Batterie
@@ -402,7 +377,6 @@ MEILE|Entfernung|England|Kilometer|Einheit
 ELLE|Maß|Arm|Alt|Knochen
 KNOTEN|Seil|Binden|Geschwindigkeit|Krawatte
 TONNE|Tausend Kilo|Gewicht|Lastwagen|Schwer
-# 3901
 STATISTIK|Daten|Grafiken|Durchschnitt|Umfrage
 ZUFALL|Würfel|Prozent|Glück|Möglich
 ALGEBRA|Mathematik|Gleichung|Unbekannte|Buchstaben
@@ -436,7 +410,6 @@ KREUZWORT|Kästchen|Rätsel|Zeitung|Senkrecht
 SUDOKU|Zahlen|Neun|Kästchen|Japan
 ONYX|Stein|Schwarz|Schmuck|Poliert
 ACHAT|Stein|Bänder|Farben|Murmel
-TURMALIN|Edelstein|Farben|Kristall|Rosa
 AQUAMARIN|Edelstein|Blau|Meer|Beryll
 BASALT|Gestein|Vulkanisch|Schwarz|Lava
 BIMSSTEIN|Schwimmt|Vulkan|Füße|Porös
@@ -450,7 +423,6 @@ WOCHENENDE|Samstag|Sonntag|Ruhe|Freitag
 FASTNACHT|Kostüme|Umzug|Februar|Narren
 VALENTINSTAG|Liebe|Herzen|Februar|Rosen
 RAMADAN|Fasten|Islam|Mond|Monat
-DIWALI|Indien|Lichter|Kerzen|Fest
 MAGENTA|Farbe|Rosa|Fuchsia|Drucker
 BORDEAUX|Farbe|Wein|Dunkelrot|Frankreich
 FESTMAHL|Essen|Fest|Tafel|Gäste

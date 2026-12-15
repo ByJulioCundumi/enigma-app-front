@@ -57,7 +57,6 @@ KÜCHENCHEF|Küche|Mütze|Restaurant|Stern
 DOLMETSCHER|Sprachen|Übersetzen|Simultan|Kabine
 CAJETA|Mexiko|Karamell|Ziegenmilch|Aufstrich
 CREPE|Frankreich|Dünn|Nutella|Pfanne
-SPRITZKUCHEN|Frittiert|Glasur|Ring|Bäcker
 RAMEN|Nudeln|Japan|Brühe|Stäbchen
 TEMPURA|Teig|Japan|Garnelen|Frittiert
 KIMCHI|Korea|Kohl|Fermentiert|Scharf
@@ -67,9 +66,7 @@ MAKKARONI|Pasta|Röhren|Tomate|Käse
 CANNELLONI|Pasta|Gefüllt|Béchamel|Röhren
 CALZONE|Pizza|Gefaltet|Gefüllt|Italien
 FONDUE|Käse|Schweiz|Eintauchen|Topf
-HAMBURGER|Brötchen|Fleisch|Käse|Fast Food
 HOTDOG|Würstchen|Brötchen|Senf|Heiß
-CLUBSANDWICH|Toastbrot|Schinken|Schichten|Zahnstocher
 BELEGTES BROT|Brot|Pausenbrot|Belag|Brotzeit
 SCHMORTOPF|Topf|Fleisch|Ofen|Deftig
 ERBSENSUPPE|Erbsen|Würstchen|Löffel|Gulaschkanone
@@ -217,13 +214,11 @@ GOLDBRASSE|Fisch|Ofen|Mittelmeer|Silbern
 WOLFSBARSCH|Fisch|Meer|Ofen|Branzino
 SEETEUFEL|Fisch|Hässlich|Großer Kopf|Angler
 KARPFEN|Fisch|Teich|Koi|Silvester
-WELS|Fisch|Barteln|Fluss|Grund
 KAMMMUSCHEL|Muschel|Pilger|Meeresfrucht|Fächer
 SCAMPI|Meeresfrucht|Gegrillt|Knoblauch|Italienisch
 MEERSCHWEIN|Nager|Haustier|Versuche|Quieken
 PAVIAN|Affe|Roter Hintern|Afrika|Reißzähne
 OHRHÖRER|Ohren|Musik|Kabellos|Klein
-TROJANER|Computer|Schadsoftware|Hacker|Pferd
 MELDER|Rauch|Bewegung|Alarm|Feuer
 HALBLEITER|Silizium|Elektronik|Transistor|Winzig
 SCHALLPLATTE|Musik|Rund|Vinyl|Rille
@@ -234,7 +229,6 @@ BLOG|Webtagebuch|Internet|Beiträge|Schreiben
 FOLLOWER|Fan|Soziale Medien|Folgen|Influencer
 SUCHLEISTE|Google|Internet|Tippen|Ergebnisse
 LINK|Klick|Web|Verweis|URL
-GEODREIECK|Dreieck|Zeichnen|Lineal|Winkel
 NOTIZBLOCK|Notizen|Klein|Spirale|Kritzeln
 ABSCHLUSS|Universität|Diplom|Titel|Zeugnis
 KLASSENRAUM|Klasse|Bänke|Tafel|Schüler
@@ -281,7 +275,6 @@ TONABNEHMER|Vinyl|Nadel|Platte|Arm
 GRAMMOPHON|Trichter|Antik|Platte|Kurbel
 WALZER|Tanz|Wien|Dreivierteltakt|Strauss
 MAZURKA|Tanz|Polen|Chopin|Dreier
-SINGSPIEL|Oper|Deutsch|Mozart|Theater
 SERENADE|Balkon|Gitarre|Nacht|Verliebt
 WIEGENLIED|Schlaflied|Baby|Schlafen|Oma
 VORHANG|Theater|Stoff|Heben|Fallen
@@ -325,7 +318,6 @@ PARKUHR|Parken|Münzen|Ticket|Straße
 RADFAHRER|Fahrrad|Treten|Helm|Trikot
 RAD|Rund|Auto|Platten|Fahrrad
 GÄNGE|Schaltung|Auto|Hebel|Schalten
-GORGO|Medusa|Schlangen|Stein|Blick
 HERA|Göttin|Zeus|Gattin|Olymp
 DELPHI|Orakel|Tempel|Griechenland|Pythia
 ARTEMIS|Göttin|Jagd|Mond|Bogen
@@ -414,7 +406,6 @@ OHRSTECKER|Ohr|Schmuck|Klein|Ohrloch
 TIARA|Krone|Prinzessin|Diamanten|Kopf
 HALSREIF|Hals|Kette|Eng|Schmuck
 MEDAILLON|Anhänger|Groß|Schmuck|Hals
-KAMEE|Relief|Profil|Brosche|Antik
 AMULETT|Foto|Anhänger|Andenken|Öffnen
 FUSSKETTCHEN|Knöchel|Schmuck|Armband|Fuß
 ALTAR|Kirche|Tisch|Kerzen|Opfer
@@ -467,7 +458,6 @@ LÄTZCHEN|Baby|Essen|Hals|Flecken
 HOCHSTUHL|Baby|Hoher Sitz|Essen|Tablett
 ZÜNDHOLZ|Schachtel|Anzünden|Feuer|Reiben
 LAMPION|Licht|Fest|Papier|Sommerfest
-GLUT|Kohle|Holz|Glühend|Feuer
 KINDERWAGEN|Baby|Spazieren|Buggy|Räder
 NEAPEL|Italien|Pizza|Vesuv|Maradona
 AMSTERDAM|Grachten|Fahrräder|Holland|Anne Frank

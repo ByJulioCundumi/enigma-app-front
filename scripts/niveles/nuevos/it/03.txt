@@ -325,7 +325,6 @@ BANJO|Corde|Country|Rotondo|Pizzicare
 CLARINETTO|Fiato|Legno|Ancia|Jazz
 CONTRABBASSO|Grave|Corde|Jazz|Enorme
 CORNETTA|Ottone|Pistoni|Banda|Piccola tromba
-FAGOTTO|Fiato|Grave|Legno|Orchestra
 CORNAMUSA|Scozia|Sacca|Fiato|Kilt
 GONG|Colpire|Metallo|Rotondo|Asia
 MANDOLINO|Corde|Napoli|Piccolo|Plettro

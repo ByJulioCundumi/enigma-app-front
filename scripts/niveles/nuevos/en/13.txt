@@ -1,0 +1,500 @@
+FLOATIE|Pool|Child|Inflatable|Stay afloat
+SUNTAN|Sun|Brown skin|Summer|Beach
+BEACH SANDAL|Beach|Foot|Rubber|Summer
+CAMPFIRE|Fire|Camping|Firewood|Night
+MARSHMALLOW|Candy|White|Fluffy|Bonfire
+REPELLENT|Mosquitoes|Spray|Bites|Summer
+STING|Mosquito|Welt|Itch|Bee
+PICNIC BASKET|Picnic|Wicker|Handle|Carry
+ICE CUBE|Frozen|Soda|Cold|Freezer
+SLEEPING BAG|Camping|Zipper|Night|Tent
+COCONUT TREE|Palm|Fruit|Tropical|Island
+BEACH BAR|Sand|Bar|Drinks|Summer
+RED FLAG|Beach|Danger|No swimming|Lifeguard
+SURFER|Waves|Board|Sea|Sport
+WAVE RIDING|Waves|Sea|Board|Balance
+JET SKI|Sea|Speed|Motor|Summer
+JETTY|Boats|Pier|River|Board
+SETTING SUN|Evening|Orange|Horizon|Twilight
+FULL MOON|Night|Round|Wolf|Sky
+NEW MOON|Night|Dark|Phase|Not visible
+HIGH TIDE|Sea|Beach|Moon|Rise
+RAINDROP|Cloud|Water|Fall|Window
+FLAKE OF SNOW|Winter|White|Cold|Crystal
+SNOWBALL|Winter|Throw|White|Game
+COLD SNAP|Winter|Temperature|Bundle up|Ice
+BAD WEATHER|Thunder|Wind|Sea|Rain
+LIFTOFF|Plane|Runway|Rise|Airport
+LANDING|Plane|Descend|Runway|Wheels
+BUMPY FLIGHT|Plane|Shaking|Seatbelt|Air pocket
+WINDOW SEAT|Plane|Seat|Look|Clouds
+COPILOT|Plane|Cockpit|Assistant|Fly
+COCKPIT|Pilot|Plane|Controls|Closed
+BAGGAGE|Suitcases|Trip|Airport|Check in
+CREW|Plane|Flight attendants|Ship|Team
+LAYOVER|Flight|Stop|Connection|Airport
+DELAY|Flight|Late|Wait|Hour
+CANCELLATION|Flight|Call off|Annul|Plan
+METAL SCANNER|Metal|Airport|Beep|Security
+DRIVING TEST|License|Drive|Instructor|Exam
+FLAT TIRE|Wheel|Nail|Air|Car
+CROSSROADS|Streets|Traffic light|Corner|Cross
+YIELD|Sign|Triangle|Traffic|Priority
+STOP|Sign|Red|Octagon|Halt
+ONE WAY|Street|Arrow|Traffic|Direction
+SHORTCUT|Path|Short|Quick|Cut through
+DETOUR|Road|Roadworks|Other route|Sign
+RUSH HOUR|Traffic|Jam|Morning|Crowds
+ACCIDENT|Crash|Car|Ambulance|Injured
+DENT|Car|Hit|Bodywork|Sunken
+HITCHHIKER|Thumb|Road|Travel|Free
+SIT UPS|Belly|Exercise|Floor|Six pack
+PUSH UPS|Arms|Floor|Exercise|Chest
+SQUATS|Legs|Crouch|Exercise|Glutes
+STRETCHING|Muscles|Before|Flexibility|Yoga
+TRACKSUIT|Clothes|Sport|Trousers|Comfy
+MASSEUR|Back|Hands|Relax|Oil
+DIET|Eat|Weight|Slim down|Vegetables
+SORE MUSCLES|Pain|Muscles|Next day|Exercise
+HANGOVER|Alcohol|Headache|Morning|Party
+PARACETAMOL|Pill|Fever|Pain|Pharmacy
+IBUPROFEN|Pill|Inflammation|Pain|Pharmacy
+DROPS|Eyes|Bottle|Medicine|Few
+DISCOMFORT|Pain|Mild|Uneasy|Bother
+MOUTHWASH|Mouth|Teeth|Liquid|Spit
+SURGICAL MASK|Face|Virus|Cover|Doctor
+FLOSS|Teeth|Between|Clean|Dentist
+DARK CIRCLES|Eyes|Sleepy|Dark|Tired
+DIMPLES|Cheeks|Smile|Hole|Face
+BALD SPOT|Head|No hair|Shine|Grandpa
+HAIR TIE|Hair|Elastic|Ponytail|Tie up
+NAIL VARNISH|Enamel|Color|Fingers|Manicure
+NAIL CLIPPER|Fingers|Cut|Small|Hygiene
+TOWEL RAIL|Bathroom|Hang|Wall|Dry off
+MOUSE PAD|Computer|Desk|Under|Small
+SOLE OF FOOT|Tickles|Floor|Walk|Bottom
+SAFE|Money|Combination|Bank|Security
+LOCKUP|Prison|Cell|Prisoner|Castle
+BARS|Jail|Iron|Window|Cage
+RED HERRING|Detective|Deception|Mystery|Mislead
+TURNSTILE|Subway|Turn|Entrance|Pass
+CASH|Bills|Coins|Pay|Card
+SMALL CHANGE|Pay|Leftover|Shop|Coins
+TROLLEY|Supermarket|Wheels|Push|Shopping
+CLOTHES SIZE|Clothes|Large|Medium|Small
+SALESCLERK|Store|Serve|Sell|Counter
+CASHIER|Supermarket|Charge|Till|Receipt
+MANAGER|Boss|Store|In charge|Shift
+OWNER|Proprietor|House|Dog|Company
+PARTNER|Club|Business|Colleague|Card
+BUSINESSMAN|Business|Company|Money|Tie
+PRESENTATION|Slides|Meeting|Speak|Screen
+SLIDESHOW|Presentation|Screen|Projector|Next
+HOURGLASS|Time|Glass|Flip|Sand
+WALL CLOCK|Time|Hanging|Hands|Kitchen
+TOUR|Concert|Cities|Band|Travel
+RED CARPET|Celebrities|Premiere|Photos|Gala
+AUTOGRAPH|Signature|Famous|Fan|Paper
+SUPERFAN|Admirer|Singer|Poster|Follower
+PAPARAZZI|Photos|Celebrities|Hidden|Magazine
+MAGAZINE|Newsstand|Cover|Pages|Monthly
+HEADLINE|Newspaper|News|Big|Front page
+NEWS STORY|Newspaper|Bulletin|Information|Today
+EPISODE|Series|Chapter|Watch|Season
+SEASON|Series|Episodes|Summer|Year
+SERIES|Television|Episodes|Watch|Characters
+SPOILER|Ending|Tell|Movie|Ruin
+POWER STRIP|Sockets|Cable|Several|Electricity
+BLACKOUT|Light|Dark|Outage|Candles
+GENERATOR|Electricity|Engine|Gasoline|Emergency
+SOLAR PANEL|Roof|Sun|Energy|Panel
+DAM|River|Water|Reservoir|Wall
+POLE|Street|Cables|Wood|Tall
+SEWAGE|Drain|Rats|Underground|Dirty water
+PEG LEG|Pirate|Leg|Wood|Limp
+CROSSBONES|Cranium|Pirate|Bone|Halloween
+STAKE|Vampire|Wood|Drive in|Point
+ELIXIR|Witch|Magic|Cauldron|Drink
+SPELL|Magic|Witch|Wand|Charm
+FANCY MASK|Face|Costume|Hide|Carnival
+EYE MASK|Eyes|Disguise|Zorro|Carnival
+EYE PATCH|Eye|Pirate|Cover|Sew
+FAMILY|Parents|Children|Siblings|Home
+RELATIVE|Family|Uncle|Cousin|Blood
+TWIN SISTERS|Identical|Sisters|Born|Same day
+BIRTHDAY BOY|Cake|Candles|Presents|Party
+WEDDING CAKE|Tiers|Couple|Cream|Celebration
+BRIDESMAID|Wedding|Bride|Friend|Dress
+POSY|Flowers|Bride|Throw|Wedding
+WEDDING RING|Finger|Gold|Marry|Band
+HONEYMOON|Trip|Newlyweds|Wedding|Romantic
+DRAGEE|Sweet|Wedding|Sugar|Christening
+SPEECH|Talk|Audience|Microphone|Wedding
+INVITATION|Party|Card|Guests|Wedding
+GREETING CARD|Birthday|Card|Congratulations|Christmas
+WRAPPING|Present|Paper|Tear|Bow
+PAPER CROWN|Party|Birthday|Cone|Head
+PARTY HORN|Party|Blow|Paper|Whistle
+SHOE SOLE|Shoe|Bottom|Rubber|Step
+INSOLE|Shoe|Inside|Foot|Comfy
+SHOE POLISH|Shoes|Shine|Black|Brush
+SHOESHINE|Shoes|Shine|Street|Job
+SPLASH|Puddle|Water|Splatter|Child
+EMBER|Charcoal|Red|Barbecue|Fire
+SMOKE ALARM|Ceiling|Beep|Fire|Kitchen
+HYDRANT|Firefighters|Street|Water|Red
+RESCUER|Ambulance|Emergency|Rescue|First aid
+RAMP|Wheelchair|Go up|Sloped|Skate
+DOORKNOB|Door|Turn|Round|Open
+CRANK|Turn|Hand|Lever|Old
+SILICONE|Gun|Glue|Hot|Crafts
+CONSTRUCTION|Builders|Building site|Crane|Bricks
+GRAVEL|Stones|Small|Path|Cement
+RIVER STONE|River|Round|Smooth|Skim
+CARDBOARD|Box|Brown|Paper|Recycle
+MOVING DAY|Boxes|New house|Truck|Change
+PACKAGING|Protect|Parcel|Tape|Shipping
+ADDRESS|Street|Number|Envelope|House
+ZIP CODE|Number|Letter|City|Envelope
+ONLINE ORDER|Online shop|Buy|Parcel|Wait
+DELIVERY|Courier|Parcel|Receive|Home
+APPLESAUCE|Apple|Cooked|Puree|Dessert
+FRUIT JUICE|Orange|Squeeze|Glass|Breakfast
+SYRUP|Maple|Sweet|Pancakes|Liquid
+SWEETIE|Sweet|Newsstand|Kids|Sugar
+MIXED NUTS|Walnuts|Almonds|Snack|Bag
+GHERKIN|Vinegar|Green|Burger|Small
+PEPPERONI|Cold cut|Slices|Pizza|Pork
+SLICE|Ham|Thin|Cheese|Cut
+GRATED CHEESE|Pasta|Pizza|Powder|Gratin
+FRIED EGG|Pan|Yolk|Oil|Breakfast
+NOODLES|Soup|Thin|Pasta|Broth
+CHICKEN SOUP|Broth|Hot|Sick|Grandma
+ROAST CHICKEN|Oven|Sunday|Drumstick|Golden
+CHICKEN WINGS|Chicken|Spicy|Barbecue|Fingers
+NUGGETS|Chicken|Breaded|Kids|Fast food
+MINCED MEAT|Meatballs|Burger|Ground|Bolognese
+STEAK|Meat|Fillet|Grill|Beef
+SLICED BREAD|Sandwich|Slices|Soft|Toaster
+CRUMB|Bread|Soft|Inside|Birds
+PORTION|Dish|Bar|Share|Amount
+APPETIZER|Before eating|Snack|Bar|Olives
+FIRST COURSE|Meal|Soup|Menu|Start
+MENU|Restaurant|Dishes|Choose|Price
+TAB|Restaurant|Pay|Waiter|Ask
+BOOKING|Restaurant|Table|Hotel|Call
+DINER|Table|Eat|Guest|Restaurant
+BUFFET|All you can eat|Help yourself|Hotel|Food
+AFTER DINNER|Chat|Table|Coffee|Linger
+LATTE|Breakfast|Cup|Brown|Milk
+DECAF|Coffee|Without|Night|Sleep
+SUGAR CUBE|Coffee|Lump|Sweet|Square
+SACCHARIN|Sweeten|Sugar free|Tablet|Diet
+WHIPPED CREAM|Dessert|White|Whisk|Strawberries
+SPICES|Kitchen|Flavor|Cinnamon|Pepper
+FOOD COLORING|Color|Food|Drops|Artificial
+CORNSTARCH|Flour|Maize|Thicken|Sauce
+CEREAL BOWL|Dish|Cereal|Round|Soup
+LID|Pot|Cover|Kitchen|Steam
+TUPPERWARE|Plastic|Food|Store|Lid
+TIN FOIL|Aluminium|Wrap|Sandwich|Shiny
+CLING FILM|Plastic|Transparent|Wrap|Kitchen
+TOOTHPICK|Stick|Teeth|Restaurant|Wood
+EXTRACTOR|Smoke|Kitchen|Hood|Air
+WASTEBIN|Kitchen|Lid|Bag|Throw away
+RECYCLING|Container|Green|Plastic|Reuse
+CAN|Soda|Metal|Preserves|Open
+PACKAGE|Vessel|Product|Plastic|Empty
+SOUP PLATE|Soup|Spoon|Deep|Tableware
+SALAD BOWL|Lettuce|Bowl|Big|Table
+MOLD|Cake|Oven|Shape|Jelly
+PINCH|Salt|Little|Fingers|Recipe
+SQUIRT|Oil|Water|Tap|Spurt
+HANDFUL|Hand|Amount|Rice|Grab
+ROUND SLICE|Lemon|Cut|Round|Thin
+CHUNK|Piece|Cake|Part|Cut
+ZEST|Lemon|Grate|Peel|Orange
+SHELL|Egg|Nut|Crack|Outside
+PIP|Seed|Watermelon|Small|Spit
+PICKLES|Vinegar|Jar|Gherkins|Onions
+COVERAGE|Phone|Bars|Signal|Call
+DATA|Internet|Phone|Gigabytes|Plan
+PROFILE|Social network|Photo|User|Side
+PROFILE PIC|Social network|Face|Account|Image
+LIKE|Heart|Thumbs up|Social media|Post
+COMMENT|Opinion|Write|Post|Below
+SHARE|Split|Friends|Social media|Give
+POST|Social media|Upload|Photo|Followers
+LIVESTREAM|Real time|Broadcast|Now|Television
+VIDEO CALL|Camera|See|Talk|Screen
+VOICEMAIL|Message|Call|Answering machine|Record
+RINGTONE|Call|Sound|Phone|Melody
+VIBRATION|Phone|Tremor|Silent|Buzz
+AIRPLANE MODE|Phone|Disconnect|Flight|Settings
+SCREENGRAB|Screen|Image|Save|Capture
+ALBUM|Photos|Memories|Record|Pages
+FILTER|Photo|Effect|Social media|Coffee
+ZOOM|Closer|Camera|Enlarge|Lens
+TIMER|Countdown|Kitchen|Minutes|Alarm
+SELFIE STICK|Photo|Phone|Long arm|Tourist
+INSTALL|App|Program|Download|Set up
+RESTART|Turn off|Turn on|Computer|Again
+UNLOCK|Phone|Password|Fingerprint|Screen
+QR CODE|Square|Scan|Camera|Menu
+SCAN|Document|Copy|Machine|Digital
+PRINTER PAPER|Paper|White|Sheet|Page
+ANTIVIRUS|Computer|Protect|Program|Threat
+SUBJECT LINE|Email|Title|Topic|Message
+RECIPIENT|Email|Letter|Receives|Person
+ATTACH|Email|File|Paperclip|Send
+SEND|Dispatch|Email|Button|Message
+FORWARD|Email|Again|Message|Pass on
+DELETE|Remove|Eraser|Trash|Key
+BLOCK|Contact|Prevent|Screen|Shut out
+CHAT|Messages|Conversation|Group|Type
+STICKER|Decal|Chat|Drawing|Funny
+AUDIO|Sound|Message|Record|Listen
+VOICE NOTE|Record|Chat|Speak|Message
+SEEN|Read|Message|Double tick|Blue
+ONLINE|Connected|Internet|Chat|Now
+OFFLINE|No internet|Switched off|Disconnected|Out
+REMOTE WORK|Home|Computer|Office|Laptop
+TUTORIAL|Learn|Video|Steps|How to
+ONLINE COURSE|Learn|Internet|Classes|Certificate
+MATCHUP|Game|Play|Win|Start
+FINAL BOSS|Video game|Last|Hard|Level
+EXTRA LIFE|Video game|Heart|Another chance|Bonus
+SCORE|Points|Game|Record|Scoreboard
+RANKING|Standings|First|Positions|List
+MISSION|Goal|Agent|Video game|Accomplish
+GEMS|Precious stones|Game|Shiny|Treasure
+UPDATE|New version|App|Download|Improve
+GAMER|Live|Video games|Chat|Twitch
+YOUTUBER|Videos|Channel|Subscribers|Internet
+SUBSCRIBER|Channel|Follow|Magazine|Bell
+TREND|Fashion|Social media|Popular|Now
+DANCING|Music|Partner|Move|Party
+CHOREOGRAPHY|Dance|Steps|Rehearsal|Group
+BOWLING ALLEY|Pins|Lane|Ball|Strike
+THRILL RIDE|Fair|Loops|Screams|Speed
+RAFFLE|Fair|Prizes|Tickets|Draw
+BOOTH|Fair|Small|Stand|Wooden
+TERRARIUM|Glass|Reptiles|Turtle|Sand
+EXHIBITION|Museum|Paintings|Visit|Gallery
+PANORAMA|View|Photo|Wide|Lookout
+KEEPSAKE|Trip|Memory|Shop|Tourist
+FRIDGE MAGNET|Keepsake|Stick|Kitchen|Trip
+PENCIL ERASER|Rub out|Mistake|Pencil case|Pink
+CRAYON PENCIL|Draw|Paint|Pencil case|Wood
+ASSIGNMENT|Home|Teacher|Notebook|Task
+EXERCISE|Gym|Book|Run|Practice
+PROBLEM|Math|Solve|Difficulty|Solution
+SUMMARY|Short|Text|Study|Main ideas
+OUTLINE|Arrows|Study|Ideas|Diagram
+ESSAY|Write|Text|Topic|Language class
+READING|Read|Book|Comprehension|Aloud
+FAIL|Grade|Exam|Bad|Retake
+PASS|Grade|Exam|Good|Get through
+RETAKE|Exam|Second time|September|Failed
+FINAL EXAM|Last|Study|Course|Grade
+TEXTBOOK|Subject|School|Pages|Backpack
+END OF YEAR|June|Holidays|Party|Grades
+BANK HOLIDAY|Day|No work|Calendar|Red
+DAY OFF|Rest|No work|Vacation|Leave
+OVERTIME|Work|More|Pay|Stay late
+PAYSLIP|Salary|Month|Company|Receipt
+SALARY|Wage|Work|Month|Get paid
+EXTRA PAY|Christmas|Summer|Money|Bonus
+UNEMPLOYMENT|No job|Jobless|Search|Office
+WORKDAY|Work|Hours|Day|Full time
+NIGHT SHIFT|Work|Dark|Hospital|Guard
+OFFICE WORKER|Office|Computer|Papers|Desk
+INTERN|Internship|Student|Learn|Coffee
+SUPPLIER|Company|Supplies|Sell|Goods
+PROFIT|Gain|Company|Money|Advantage
+LOSSES|Money|Business|Less|Ruin
+COMPETITION|Rival|Company|Market|Contest
+EMBLEM|Brand|Symbol|Company|Design
+ADVERT|Advertising|Television|Product|Poster
+POSTER|Wall|Ad|Print|Stick up
+LEAFLET|Paper|Advertising|Information|Hand out
+COUPON|Discount|Cut out|Code|Save
+TWO FOR ONE|Offer|Free|Buy|Take
+CLEARANCE|Sales|Closing|Everything|Cheap
+BLACK FRIDAY|November|Deals|Friday|Shopping
+DELI|Ham|Cold cuts|Shop|Cheese
+FIRST PRIZE|Lottery|Christmas|Millions|Luck
+MILLIONAIRE|Rich|Money|Lottery|Mansion
+FORTUNE|Money|Luck|Rich|Inheritance
+LANDLORD|Rent|Flat|Owner|Building
+TENANT|Rent|Flat|Live|Pay
+COMMUNITY|Neighbors|Building|Meeting|Group
+MASTER KEY|Opens all|Hotel|Doors|Janitor
+HEDGEROW|Garden|Bushes|Green fence|Trim
+LAWN|Garden|Green|Mow|Grass
+PLANTER|Balcony|Flowers|Window|Long
+SANDBOX|Park|Kids|Shovel|Sand
+WRAP UP|Cold|Scarf|Jacket|Winter
+LOSE WEIGHT|Weight|Diet|Kilos|Slim
+GAIN WEIGHT|Weight|Kilos|Overeat|Put on
+SAVE|Money|Piggy bank|Keep|Spend less
+KNEAD|Bread|Dough|Hands|Flour
+FLATTEN|Step on|Crush|Force|Flat
+SQUEEZE|Button|Hard|Hand|Press
+PULL OUT|Car|Engine|Weeds|Remove
+SCARE|Fear|Boo|Ghost|Surprise
+WARN|Advise|Call|Danger|Tell
+BATHE|Water|Bathtub|Sea|Pool
+HEAT UP|Microwave|Fire|Heat|Food
+CHARGE|Phone|Battery|Weight|Carry
+GET MARRIED|Wedding|Ring|Couple|Church
+CHAT AWAY|Talk|Friends|Coffee|Converse
+SHRIEK|Scream|Loud|Shrill|Fright
+HANG UP|Phone|Hanger|Picture|Wall
+COLOR IN|Pencils|Drawing|Kids|Fill
+DEEP FREEZE|Ice|Cold|Freezer|Keep
+COPY|Exam|Same|Paste|Duplicate
+CORRECT|Mistakes|Teacher|Red|Fix
+CROSS|Street|Zebra crossing|Other side|Bridge
+EAT BREAKFAST|Morning|Coffee|Toast|Eat
+DEFROST|Fridge|Ice|Heat|Microwave
+PASS OUT|Fall|Dizzy|Floor|Swoon
+SAY GOODBYE|Bye|Hand|Leave|Hug
+APOLOGIZE|Sorry|Mistake|Excuse me|Ask
+SHOOT|Gun|Bullet|Trigger|Photo
+TAKE A SHOWER|Water|Soap|Bathroom|Morning
+GET ANGRY|Rage|Bad mood|Argue|Shout
+GET DIRTY|Stain|Mud|Messy|Clean
+MAKE MISTAKES|Error|Fail|Wrong|Sorry
+SPIT|Saliva|Mouth|Ground|Gross
+STRETCH|Muscles|Lengthen|Arms|Rubber
+EXPLODE|Bomb|Balloon|Burst|Noise
+HIT THE BRAKES|Car|Pedal|Stop|Speed
+DRIP|Tap|Water|Drops|Ceiling
+FILM|Video|Camera|Voice|Save
+WINKING|Eye|Close|Complicity|Flirt
+SPEAK|Mouth|Words|Converse|Language
+IMAGINE|Mind|Dream|Fantasy|Think
+INFLATE|Balloon|Air|Blow|Tire
+SWEAR|Promise|Word|Oath|Hand
+YAP|Dog|Woof|Noise|Thief
+FILL|Glass|To the top|Empty|Complete
+MEOW|Cat|Purr|Sound|Night
+HAVE A SNACK|Afternoon|Sandwich|Eat|Kids
+GET WET|Rain|Water|Soaked|Umbrella
+DENY|Say no|Head|Lie|Reject
+OBEY|Do as told|Orders|Dog|Parents
+PAY|Money|Checkout|Bill|Card
+PEEL|Potato|Banana|Skin|Knife
+WEIGH|Scale|Kilos|Balance|Weight
+PRICK|Needle|Tire|Fork|Balloon
+PLANT|Seed|Tree|Soil|Garden
+FRET|Nerves|Problem|Think|Fear
+COMPLAIN|Protest|Claim|Moan|Annoyance
+SCORCH|Fire|Heat|Ash|Blaze
+SCRATCH|Itch|Nails|Back|Cat
+TIDY UP|Order|Bedroom|Toys|Pick up
+GIVE AWAY|Give|Birthday|Wrap|Surprise
+SCOLD|Tell off|Parents|Bad|Punishment
+FILL IN|Form|Turkey|Gaps|Complete
+SLIP|Ice|Fall|Wet floor|Banana
+ROLL|Wheel|Spin|Film|Ball
+GNAW|Mouse|Teeth|Bone|Bite
+ROAR|Lion|Loud|Sound|Tiger
+SHAKE|Rug|Wave|Dust|Move
+BLEED|Wound|Red|Cut|Nose
+SIT DOWN|Chair|Sofa|Rest|Seat
+DISH UP|Dish|Waiter|Drink|Useful
+LET GO|Free|Drop|Hand|Rope
+UNDERLINE|Line|Text|Important|Marker
+PERSPIRE|Heat|Exercise|Drops|Deodorant
+CROSS OUT|Mistake|Line|List|Erase
+HUMMING|Song|No lyrics|Closed mouth|Music
+DYE|Hair|Color|Tint|Clothes
+THROW AWAY|Rubbish|Toss|Bin|Get rid of
+TRANSLATE|Language|Dictionary|Translator|English
+STUMBLE|Fall|Stone|Foot|Step
+SPREAD|Butter|Toast|Knife|Jam
+EMPTY OUT|Glass|Remove|Bin|Fill
+VOMIT|Stomach|Dizzy|Nausea|Sick
+CAST A VOTE|Elections|Ballot box|Ballot|Candidate
+PLUNGE|Water|Pool|Jump in|Head first
+KIDNAP|Hostage|Ransom|Abduct|Police
+FEED|Food|Give food|Animals|Baby
+CAPTURE|Catch|Police|Thief|Net
+FULFILL|Promise|Years|Word|Duty
+MOVE|Relocate|Furniture|Push|Shift
+LUCKY|Luck|Lottery|Clover|Happy
+SOUR|Lemon|Taste|Acid|Vinegar
+TIGHT|Snug|Trousers|Narrow|Small
+BEHIND|Late|Clock|Delay|Slow
+BLURRY|Photo|Out of focus|Glasses|Unclear
+QUIET|Silence|Shy|Says nothing|Still
+BUSYBODY|Nosy|Secrets|Tell|Neighbor
+LAME|Leg|Crutch|Walk|Paw
+FROZEN|Ice|Cold|Fridge|Hard
+SLIM|Thin|Slender|Light|Narrow
+MESSY|Bedroom|Chaos|Clothes everywhere|Tidy up
+FUN|Laughter|Funny|Game|Good time
+ASLEEP|Sleep|Bed|Snore|Wake up
+IN LOVE|Heart|Couple|Love|Butterflies
+DELICATE|Thin|Elegant|Paper|Thread
+LOOSE|Slack|Weak|Screw|Knot
+CHILLY|Cold|Blanket|Coat|Always
+GREEDY|Overeat|Hungry|Plate|Seconds
+SWEET TOOTH|Sweets|Chocolate|Cakes|Sugar
+THICK|Fat|Wide|Book|Coat
+HANDSOME|Pretty|Attractive|Face|Beautiful
+INJURED|Ambulance|Blood|Bandage|Accident
+HONEST|Truthful|Sincere|Never steals|Reliable
+HOLLOW|Empty|Hole|Inside|Trunk
+IMPATIENT|Wait|Hurry|Nervous|Now
+IMMENSE|Enormous|Big|Ocean|Giant
+PLAYFUL|Puppy|Cat|Play|Naughty
+CRAZY|Nuts|Mind|Weird|Madness
+SPOILED|Pampered|Whims|Child|Brat
+ANNOYED|Bother|Angry|Fly|Uneasy
+MUTE|Cannot talk|Silence|Sign language|Quiet
+OBEDIENT|Does as told|Dog|Good|Orders
+OPTIMIST|Positive|Glass half full|Hope|Cheerful
+PESSIMIST|Negative|Glass half empty|The worst|Sad
+TIDY|Clean|Organized|Bedroom|Drawers
+VAIN|Mirror|Conceited|Show off|Pretty
+STRANGE|Odd|Different|Peculiar|Unusual
+HEALTHY|Fit|Fruit|Sport|Good
+SAFE AND SOUND|No danger|Protected|Unharmed|Home
+SENSITIVE|Tears|Emotions|Delicate|Teeth
+BLAND|No salt|Boring|Dull|Flavor
+SLOWPOKE|Slow|Always late|Wait|Always
+NAUGHTY|Child|Pranks|Little devil|Punishment
+IDLE|Lazy bones|Sofa|Does not work|Couch potato
+VALUABLE|Expensive|Jewel|Treasure|Important
+CHATTERBOX|Talks a lot|Parrot|Tongue|Conversation
+ENVIOUS|Jealousy|Wants yours|Green|Rage
+ROMANTIC|Flowers|Dinner|Candles|Love
+EARLY RISER|Early|Alarm clock|Morning|Rooster
+SLEEPYHEAD|Sleep|Bed|Nap|A lot
+PARTY ANIMAL|Parties|Night|Dance|Go out
+KNOW IT ALL|Smart aleck|Answers|Show off|Everything
+WHINER|Protests|Always|Crybaby|Moan
+PEEPING TOM|Watch|Nosy|Window|Spy
+PREGNANT|Baby|Belly|Nine months|Mother
+SOAKED|Wet|Rain|Water|Dripping
+ELEGANT|Suit|Classy|Dress|Style
+NAKED|No clothes|Skin|Shower|Bare
+BAREFOOT|No shoes|Feet|Beach|Floor
+CARTOONIST|Pencil|Comic|Drawings|Artist
+BREATHING|Lungs|Air|Nose|Breath
+OBLIVION|Memory|Absentminded|Remember|Forget
+BONBON|Chocolate|Box|Filling|Present
+SPUD|Tuber|Fry|Mash|Chips
+SPOONFUL|Spoon|Measure|Syrup|Sugar
+UPPERCASE|Alphabet|Write|Big|Start of sentence
+BAND|Music|Group|Play|Rock
+DUO|Two|Pair|Sing|Together
+SONGBOOK|Songs|Book|Lyrics|Guitar
+PERMISSION|Authorization|Allow|Paper|Ask
+AUTO REPAIR|Mechanic|Car|Repair|Tools
+COLLISION|Cars|Hit|Accident|Impact
+RUN OVER|Pedestrian|Car|Accident|Street
+IDEAL WEIGHT|Scale|Diet|Kilos|Health

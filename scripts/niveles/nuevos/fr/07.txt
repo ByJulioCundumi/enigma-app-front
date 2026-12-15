@@ -1,4 +1,3 @@
-# 3501
 BALAYEUR|Balai|Rue|Nettoyage|Feuilles mortes
 VISAGISTE|Ciseaux|Coupe|Coiffure|Salon
 FOSSOYEUR|Cimetière|Pelle|Tombe|Enterrement
@@ -11,7 +10,6 @@ IMPERATRICE|Couronne|Empire|Trône|Sissi
 TSARINE|Russie|Romanov|Couronne|Catherine
 SULTAN|Ottoman|Palais|Harem|Turban
 CHEIKH|Arabe|Pétrole|Désert|Tunique
-CALIFE|Bagdad|Islam|Souverain|Omeyyade
 MOUSQUETAIRE|Épée|Dumas|D'Artagnan|Roi
 TRAPPEUR|Pièges|Fourrures|Forêt|Canada
 EXPLORATEUR|Carte|Jungle|Aventure|Boussole
@@ -63,10 +61,8 @@ GRAPPIN|Accrocher|Pirate|Corde|Abordage
 FIL DE FER|Métal|Fin|Clôture|Barbelé
 LONGUE VUE|Loin|Lentille|Pirate|Voir
 PERISCOPE|Sous-marin|Miroirs|Regarder|Surface
-ASTROLABE|Navigation|Étoiles|Angle|Marin
 GIROUETTE|Vent|Toit|Coq|Direction
 PARAFOUDRE|Foudre|Orage|Protection|Électricité
-MANCHE A AIR|Vent|Aéroport|Direction|Rayures
 CARTE POSTALE|Courrier|Voyage|Photo|Timbre
 TELEGRAMME|Morse|Message|Urgent|Ancien
 COLIS|Carton|Envoi|Poste|Livreur
@@ -99,7 +95,6 @@ PALMES|Plongée|Pieds|Nager|Masque
 NEOPRENE|Surf|Plongée|Froid|Combinaison
 BOUEE|Mer|Flotter|Signal|Ancre
 BANDEROLE|Fête|Décoration|Suspendre|Message
-# 3601
 LASSO|Corde|Cow-boy|Rodéo|Attraper
 DEGUISEMENT|Carnaval|Costume|Cacher|Fête
 LANCE PIERRE|Élastique|Caillou|Tirer|Garnement
@@ -179,7 +174,6 @@ ISRAEL|Jérusalem|Tel Aviv|Mer Morte|Moyen-Orient
 JORDANIE|Amman|Petra|Mer Morte|Désert
 QATAR|Doha|Mondial 2022|Golfe|Gaz
 KOWEIT|Golfe|Pétrole|Émirat|Désert
-OMAN|Mascate|Sultanat|Encens|Golfe
 YEMEN|Sanaa|Café|Moka|Arabie
 SOUDAN|Khartoum|Nil|Afrique|Désert
 LIBYE|Tripoli|Sahara|Pétrole|Méditerranée
@@ -200,7 +194,6 @@ MALAISIE|Kuala Lumpur|Tours Petronas|Bornéo|Asie
 SINGAPOUR|Cité-État|Lion|Marina Bay|Asie
 BAHAMAS|Nassau|Caraïbes|Îles|Plages
 PADEL|Raquette|Mur|Terrain|Double
-# 3701
 BADMINTON|Volant|Raquette|Filet|Plume
 CRICKET|Batte|Angleterre|Inde|Guichet
 KENDO|Japon|Sabre de bambou|Armure|Art martial
@@ -210,7 +203,6 @@ RANDONNEE|Montagne|Chaussures|Sentier|Marcher
 RAFTING|Rivière|Radeau|Rapides|Pagayer
 SKELETON|Glace|Luge|Tête la première|Vitesse
 PARKOUR|Sauter|Murs|Ville|Acrobaties
-BIATHLON|Ski|Carabine|Tir|Hiver
 ESTAFETTE|Course|Témoin|Équipe|Messager
 CURLING|Glace|Pierre|Balai|Glisser
 SQUASH|Raquette|Mur|Balle|Salle
@@ -222,13 +214,9 @@ BALALAIKA|Russie|Triangle|Cordes|Folklore
 BANDONEON|Tango|Soufflet|Argentine|Boutons
 SAXHORN|Cuivre|Orchestre|Pistons|Fanfare
 MARIMBA|Lames|Bois|Mailloches|Guatemala
-VIBRAPHONE|Lames|Métal|Jazz|Vibration
-CARILLON|Cloches|Tour|Mélodie|Église
-CLAVECIN|Clavier|Baroque|Cordes|Bach
 OCARINA|Terre cuite|Vent|Trous|Zelda
 ALTO|Cordes|Archet|Violon|Orchestre
 CONGA|Tambour|Cuba|Mains|Percussion
-THEREMINE|Électronique|Antennes|Mains|Science-fiction
 MOLAIRE|Dent|Mâcher|Sagesse|Dentiste
 CROC|Dent|Vampire|Loup|Pointu
 PAUME|Main|Lignes|Applaudir|Lire
@@ -255,11 +243,9 @@ PIERCING|Oreille|Nez|Anneau|Percer
 MIRAGE|Désert|Illusion|Chaleur|Fausse eau
 ABIME|Profond|Vide|Chute|Sombre
 FJORD|Norvège|Glacier|Mer|Montagnes
-TAIGA|Forêt|Sibérie|Conifères|Froid
 PAMPA|Argentine|Plaine|Gaucho|Herbe
 RIVAGE|Rivière|Mer|Bord|Sable
 NEIGE FONDUE|Pluie|Froid|Hiver|Verglas
-QUASAR|Galaxie|Lumière|Lointain|Énergie
 ORION|Chasseur|Constellation|Ceinture|Étoiles
 PETITE OURSE|Constellation|Étoile polaire|Nord|Ciel
 VAGUE|Mer|Surf|Écume|Plage
@@ -297,11 +283,7 @@ TIGE|Fleur|Plante|Feuilles|Tronc
 PETALE|Fleur|Rose|Il m'aime|Corolle
 EPINE|Rose|Piquer|Cactus|Pointe
 POUSSE|Graine|Naître|Vert|Printemps
-MACAREUX|Oiseau|Bec|Islande|Falaise
-MARABOUT|Oiseau|Afrique|Bec|Charognard
 PINTADE|Oiseau|Plumes|Ferme|Afrique
-CASOAR|Oiseau|Australie|Casque|Coureur
-# 3801
 OTARIE|Phoque|Moustaches|Nageoires|Cirque
 PERCE OREILLE|Insecte|Pinces|Queue|Jardin
 DODO|Oiseau|Disparu|Maurice|Ne vole pas
@@ -313,7 +295,6 @@ DAIM|Cerf|Taches|Bois|Parc
 PANGOLIN|Écailles|Fourmis|Boule|Afrique
 WALLABY|Kangourou|Petit|Australie|Sauter
 MANDRILL|Singe|Visage|Couleurs|Nez rouge
-GIBBON|Singe|Longs bras|Asie|Chanter
 BONOBO|Primate|Congo|Chimpanzé|Pacifique
 PHACOCHERE|Sanglier|Défenses|Savane|Pumbaa
 COUCOU|Oiseau|Horloge|Nid d'autrui|Printemps
@@ -328,16 +309,13 @@ ORPHEE|Lyre|Eurydice|Enfers|Musique
 CERBERE|Chien|Trois têtes|Enfers|Gardien
 SATYRE|Bouc|Forêt|Flûte|Dionysos
 MUSE|Inspiration|Art|Neuf|Poète
-GOLEM|Argile|Géant|Prague|Créature
 OSIRIS|Égypte|Dieu|Mort|Momie
 ANUBIS|Égypte|Chacal|Momies|Dieu
 HORUS|Égypte|Faucon|Œil|Dieu
 GANESH|Inde|Éléphant|Dieu|Sagesse
 LEPRECHAUN|Irlande|Lutin|Or|Trèfle
 BRIGANTIN|Navire|Voiles|Deux mâts|Pirates
-POUSSE POUSSE|Charrette|Tirer|Asie|Passager
 MONORAIL|Train|Un rail|Surélevé|Aéroport
-GOELETTE|Voilier|Mâts|Bateau|Pêche
 TAILLE HAIE|Couper|Jardin|Moteur|Haie
 POUPE|Navire|Arrière|Gouvernail|Proue
 PROUE|Navire|Avant|Figure|Poupe
@@ -346,7 +324,6 @@ BABORD|Navire|Gauche|Rouge|Tribord
 TRIBORD|Navire|Droite|Vert|Bâbord
 TILLAC|Navire|Sol|Marins|Briquer
 COUCHETTE|Navire|Dormir|Lit|Croisière
-CARENE|Navire|Fond|Coque|Stabilité
 CHAVIRAGE|Navire|Couler|Retourné|Tempête
 PAGODE|Tour|Chine|Temple|Étages
 OBELISQUE|Pierre|Égypte|Colonne|Concorde
@@ -388,8 +365,6 @@ MOUSQUET|Arme|Poudre|Ancien|Soldat
 FUSIL|Arme|Long canon|Lunette|Tir
 TORPILLE|Sous-marin|Explosif|Eau|Navire
 BAIONNETTE|Fusil|Lame|Soldat|Pointe
-ARCHER|Flèches|Arc|Cible|Robin des Bois
-VIGIE|Tour|Guetter|Haut|Remparts
 PLASMA|État|Gaz|Sang|Télévision
 FUSION|Unir|Noyau|Soleil|Énergie
 VOLT|Électricité|Unité|Tension|Pile
@@ -402,7 +377,6 @@ LIEUE|Distance|Ancienne|Bottes de sept|Unité
 YARD|Mesure|Anglais|Pieds|Unité
 AMARRE|Corde|Attacher|Quai|Bateau
 TONNE|Mille kilos|Poids|Camion|Lourd
-# 3901
 STATISTIQUE|Données|Graphiques|Moyenne|Sondage
 PROBABILITE|Hasard|Dés|Pourcentage|Possible
 CALCUL|Mathématiques|Opération|Nombres|Résultat
@@ -436,7 +410,6 @@ MOTS CROISES|Cases|Grille|Journal|Définitions
 SUDOKU|Chiffres|Neuf|Cases|Japon
 ONYX|Pierre|Noire|Bijou|Polie
 AGATE|Pierre|Bandes|Couleurs|Bille
-TOURMALINE|Gemme|Couleurs|Cristal|Rose
 AIGUE MARINE|Gemme|Bleue|Mer|Béryl
 BASALTE|Roche|Volcanique|Noire|Lave
 PIERRE PONCE|Flotte|Volcan|Pieds|Poreuse
@@ -450,7 +423,6 @@ WEEKEND|Samedi|Dimanche|Repos|Vendredi
 MARDI GRAS|Déguisements|Crêpes|Défilé|Février
 VALENTIN|Amour|Cœurs|Février|Roses
 RAMADAN|Jeûne|Islam|Lune|Mois
-DIWALI|Inde|Lumières|Bougies|Fête
 MAGENTA|Couleur|Rose|Fuchsia|Imprimante
 POURPRE|Couleur|Rouge|Violet|Royal
 BANQUET|Repas|Fête|Table|Invités

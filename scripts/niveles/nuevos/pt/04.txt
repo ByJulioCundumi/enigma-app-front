@@ -54,7 +54,6 @@ DORMITÓRIO|Cama|Dormir|Quarto|Armário
 VAGA|Estacionamento|Carro|Ocupada|Emprego
 MANSARDA|Telhado inclinado|Último andar|Janela|Sótão
 TELHA|Telhado|Barro|Chuva|Casa
-CALHA|Chuva|Telhado|Água|Escoar
 DEGRAU|Escada|Subir|Pisar|Passo
 CORRIMÃO|Escada|Segurar|Apoio|Mão
 SAGUÃO|Entrada|Recepção|Prédio|Hall
@@ -125,12 +124,9 @@ HOLOGRAMA|Três dimensões|Luz|Futurista|Imagem
 PONTEIRO|Laser|Apontar|Relógio|Seta
 MICROSCÓPIO|Lentes|Células|Laboratório|Ampliar
 PROVETA|Tubo|Laboratório|Vidro|Medir
-FRASCO|Vidro|Química|Gargalo|Laboratório
-PIPETA|Gotas|Laboratório|Tubo|Sugar
 ESPECTRO|Cores|Luz|Arco-íris|Fantasma
 LUPA|Aumentar|Detetive|Lente|Cabo
 BARÔMETRO|Pressão|Clima|Atmosfera|Agulha
-SISMÓGRAFO|Terremoto|Medir|Ondas|Tremor
 AMONITE|Fóssil|Espiral|Extinto|Concha
 MINERAL|Rocha|Cristal|Terra|Água
 QUARTZO|Cristal|Relógio|Rocha|Transparente
@@ -186,10 +182,8 @@ TORÓ|Chuva forte|Encharcar|Guarda-chuva|Temporal
 NEVASCA|Neve|Vento|Frio|Montanha
 NEVADA|Neve|Branco|Flocos|Inverno
 CERRAÇÃO|Neblina|Densa|Manhã|Visibilidade
-BRUMA|Névoa|Mar|Manhã|Leve
 TROVOADA|Trovões|Tempestade|Barulho|Raios
 GOTEIRA|Teto|Pingo|Balde|Umidade
-CANÍCULA|Calor|Verão|Sufocante|Sol forte
 PREVISÃO|Tempo|Amanhã|Meteorologista|Futuro
 TERNURA|Carinho|Doçura|Bebê|Abraço
 NERVOSISMO|Prova|Ansiedade|Tremer|Frio na barriga
@@ -248,14 +242,11 @@ CRUZADA|Jerusalém|Cruz|Cavaleiros|Medieval
 TRABUCO|Cerco|Arremessar|Medieval|Contrapeso
 ARÍETE|Portão|Golpear|Tronco|Cerco
 BESTA|Virote|Arma|Disparar|Fera
-ALABARDA|Lança|Machado|Guarda suíça|Arma
 ESTANDARTE|Bandeira|Exército|Insígnia|Carregar
-ARAUTO|Mensageiro|Trombeta|Notícias|Rei
 TROVADOR|Poeta|Canções|Medieval|Alaúde
 MENESTREL|Músico|Errante|Medieval|Cantar
 MONGE|Mosteiro|Capuz|Rezar|Hábito
 ABADIA|Abade|Monges|Igreja|Westminster
-CÓDICE|Manuscrito|Antigo|Páginas|Maia
 IMPERATRIZ|Imperador|Coroa|Sissi|Leopoldina
 REINO|Rei|Coroa|Território|Súditos
 DINASTIA|Família|Governantes|Herança|Ming
@@ -274,7 +265,6 @@ INCA|Peru|Machu Picchu|Império|Cusco
 MAIA|Calendário|Iucatã|Pirâmides|Civilização
 ANÊMONA|Tentáculos|Mar|Peixe-palhaço|Rocha
 BÚZIO|Concha|Mar|Candomblé|Ouvir o mar
-NÁUTILO|Concha espiral|Mar|Fóssil vivo|Molusco
 BARRACUDA|Dentes|Peixe|Veloz|Predador
 MOREIA|Enguia|Rocha|Mordida|Recife
 LINGUADO|Peixe chato|Fundo|Olhos de um lado|Filé
@@ -286,9 +276,6 @@ PLÂNCTON|Minúsculo|Flutua|Mar|Baleias
 CRACA|Rocha|Casco|Crustáceo|Grudada
 PITU|Camarão de rio|Grande|Água doce|Pinças
 CENTOLA|Caranguejo|Grande|Patas longas|Frutos do mar
-BIGUÁ|Ave aquática|Preto|Mergulha|Pesca
-FRAGATA|Ave|Papo vermelho|Navio|Tropical
-DUGONGO|Vaca marinha|Capim|Lento|Mar
 BELUGA|Baleia branca|Ártico|Canário do mar|Esturjão
 JOANINHA|Vermelha|Pintas pretas|Sorte|Inseto
 PERCEVEJO|Cama|Picada|Inseto|Praga
@@ -301,14 +288,12 @@ GORGULHO|Grãos|Arroz|Praga|Besouro
 PERNILONGO|Mosquito|Picada|Noite|Zumbido
 VAREJEIRA|Mosca grande|Zumbido|Azul|Carne
 FALCÃO|Rapina|Veloz|Ave|Caçador
-CARCARÁ|Ave de rapina|Nordeste|Pega|Mata
 PINTASSILGO|Canta|Passarinho|Cores|Gaiola
 MELRO|Preto|Bico amarelo|Canta|Pássaro
 ESTORNINHO|Bandos|Preto|Pássaro|Imitador
 COTOVIA|Canta|Manhã|Pássaro|Campo
 MARRECO|Pato|Lagoa|Selvagem|Grasna
 CACATUA|Crista|Branca|Papagaio|Austrália
-COLHEREIRO|Rosa|Bico chato|Pantanal|Ave
 LHAMA|Andes|Cospe|Lã|Carga
 ALPACA|Lã macia|Andes|Peru|Peluda
 VICUNHA|Andes|Lã fina|Selvagem|Camelídeo
@@ -322,14 +307,9 @@ DONINHA|Galinhas|Sorrateira|Pequena|Esguia
 ARMINHO|Branco|Inverno|Pele|Nobreza
 VISOM|Casaco|Pele|Luxo|Água
 ARGANAZ|Dorme|Hibernação|Roedor|Árvore
-MANGUSTO|Serpentes|Índia|Rikki Tikki|Ágil
-OCAPI|Listras|Girafa|Congo|Floresta
 GNU|Migração|Savana|Manada|Chifres
 IMPALA|Salta|Savana|Antílope|Chifres
-OCELOTE|Felino|Manchas|Selva|Pequeno
-CARACAL|Orelhas pretas|Felino|Deserto|Salta
 PANGOLIM|Escamas|Formigas|Enrola|Ásia
-VOMBATE|Austrália|Marsupial|Toca|Gordinho
 DINGO|Cão selvagem|Austrália|Uivo|Amarelado
 PUPUSA|El Salvador|Massa|Queijo|Curtido
 MOLE|México|Chocolate|Molho|Frango
@@ -343,8 +323,6 @@ MOQUECA|Peixe|Bahia|Dendê|Panela de barro
 FEIJOADA|Feijão preto|Sábado|Laranja|Couve
 BAIÃO DE DOIS|Ceará|Arroz|Feijão|Queijo coalho
 ACARAJÉ|Bahia|Baiana|Vatapá|Dendê
-MOFONGO|Porto Rico|Banana-da-terra|Pilão|Alho
-LOCRO|Argentina|Guisado|Abóbora|Milho
 ALFAJOR|Doce de leite|Biscoitos|Argentina|Coco
 DOCE DE LEITE|Caramelo|Colher|Mineiro|Pote
 BROWNIE|Chocolate|Bolo|Nozes|Quadrado
@@ -375,7 +353,6 @@ BROA|Milho|Pão|Padaria|Fubá
 EMPADA|Salgado|Massa|Frango|Palmito
 PIÃO|Girar|Fieira|Ponta|Brinquedo
 IOIÔ|Sobe e desce|Cordão|Brinquedo|Truque
-BILBOQUÊ|Bola|Pino|Cordão|Encaixar
 GUDE|Bolinhas|Vidro|Jogo|Buraco
 URSINHO|Pelúcia|Macio|Abraçar|Brinquedo
 QUEBRA CABEÇA|Peças|Montar|Imagem|Encaixar
@@ -387,7 +364,6 @@ GANGORRA|Parque|Duas crianças|Sobe e desce|Equilíbrio
 CARROSSEL|Cavalinhos|Voltas|Parque|Música
 RODA GIGANTE|Roda grande|Parque|Cabines|Vista
 BOLHA|Sabão|Soprar|Redonda|Estourar
-DIABOLÔ|Cordão|Varetas|Girar|Malabares
 LUDO|Peões|Dado|Tabuleiro|Quatro cores
 BINGO|Cartela|Números|Linha|Prêmio
 FANTOCHE|Boneco|Mão|Teatro|Meia

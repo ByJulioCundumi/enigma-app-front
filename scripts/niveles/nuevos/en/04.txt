@@ -54,7 +54,6 @@ BEDROOM|Bed|Sleep|Closet|Room
 CARPORT|Car|Roof|Shelter|Park
 LOFT|Top floor|Slanted roof|Studio|Upstairs
 SHINGLES|Roof|Tiles|Rain|Overlapping
-GUTTER|Rain|Roof edge|Water|Drain
 RUNG|Ladder|Step|Climb|Bar
 HANDRAIL|Stairs|Hold|Banister|Hand
 LOBBY|Entrance|Reception|Building|Hall
@@ -125,12 +124,9 @@ HOLOGRAM|3D|Light|Futuristic|Image
 LASER|Beam|Light|Pointer|Red
 MICROSCOPE|Lenses|Cells|Lab|Magnify
 TEST TUBE|Tube|Lab|Glass|Rack
-FLASK|Glass|Chemistry|Neck|Lab
-PIPETTE|Drops|Lab|Tube|Suction
 PRISM|Rainbow|Glass|Light|Triangle
 MAGNIFIER|Enlarge|Detective|Lens|Handle
 BAROMETER|Pressure|Weather|Atmosphere|Needle
-SEISMOGRAPH|Earthquake|Measure|Waves|Shaking
 AMMONITE|Fossil|Spiral|Extinct|Shell
 MINERAL|Rock|Crystal|Earth|Water
 QUARTZ|Crystal|Watch|Rock|Clear
@@ -186,10 +182,8 @@ DOWNPOUR|Heavy rain|Soaked|Umbrella|Torrential
 WHITEOUT|Snow|Wind|Blind|Mountain
 SNOWFALL|Snow|White|Flakes|Winter
 FROST|Ice|Cold|Window|Crops
-HAZE|Dust|Mist|Heat|Smog
 THUNDERBOLT|Storm|Electric|Sky|Zeus
 LEAK|Roof|Drip|Bucket|Damp
-HEAT WAVE|Hot|Summer|August|Sweltering
 FORECAST|Weather|Tomorrow|Meteorologist|Prediction
 TENDERNESS|Affection|Sweetness|Baby|Gentle
 JITTERS|Exam|Anxiety|Shaky|Butterflies
@@ -248,14 +242,11 @@ CRUSADE|Jerusalem|Cross|Knights|Medieval
 CATAPULT|Hurl stones|Siege|Medieval|Wall
 BATTERING RAM|Gate|Smash|Log|Siege
 CROSSBOW|Bolt|Weapon|Shoot|Medieval
-HALBERD|Spear|Axe|Swiss Guard|Weapon
 BANNER|Flag|Army|Emblem|Carry
-HERALD|Messenger|Trumpet|News|King
 TROUBADOUR|Poet|Songs|Medieval|Lute
 MINSTREL|Juggle|Sing|Medieval|Wandering
 FRIAR|Tuck|Robe|Monk|Franciscan
 ABBEY|Abbot|Monks|Church|Westminster
-CODEX|Manuscript|Ancient|Pages|Maya
 EMPIRE|Emperor|Territories|Roman|Power
 KINGDOM|King|Crown|Realm|Subjects
 DYNASTY|Family|Rulers|Heirs|Ming
@@ -274,7 +265,6 @@ INCA|Peru|Machu Picchu|Empire|Cusco
 MAYA|Calendar|Yucatan|Pyramids|Civilization
 ANEMONE|Tentacles|Sea|Clownfish|Rock
 CONCH|Shell|Sea|Hear the ocean|Beach
-NAUTILUS|Spiral shell|Sea|Living fossil|Mollusk
 BARRACUDA|Teeth|Fish|Fast|Predator
 MORAY|Eel|Rock|Bite|Reef
 SOLE|Flatfish|Bottom|Dover|Fillet
@@ -286,9 +276,6 @@ PLANKTON|Tiny|Drifts|Sea|Whales
 BARNACLE|Rock|Ship hull|Stuck|Crustacean
 CRAYFISH|River|Pincers|Crawfish|Boil
 SPIDER CRAB|Long legs|Big|Crab|Seafood
-CORMORANT|Sea bird|Black|Fishing|Dives
-FRIGATEBIRD|Bird|Red pouch|Soars|Tropical
-DUGONG|Sea cow|Seagrass|Slow|Sea
 BELUGA|White whale|Arctic|Canary of sea|Sturgeon
 LADYBUG|Red|Black spots|Luck|Insect
 BEDBUG|Bed|Bite|Insect|Infestation
@@ -301,14 +288,12 @@ WEEVIL|Grain|Rice|Pest|Snout
 GNAT|Tiny fly|Swarm|Annoying|Bite
 BLOWFLY|Big fly|Buzz|Blue|Annoying
 HAWK|Raptor|Prey|Bird|Eyes
-KESTREL|Small falcon|Hover|Bird|Raptor
 GOLDFINCH|Sings|Bird|Colors|Yellow
 BLACKBIRD|Black|Yellow beak|Sings|Pie
 STARLING|Flocks|Murmuration|Bird|Mimic
 LARK|Sings|Morning|Bird|Field
 GANDER|Male goose|Bird|Honk|Sauce
 COCKATOO|Crest|White|Parrot|Australia
-SPOONBILL|Pink|Flat beak|Wading bird|Spoon
 LLAMA|Andes|Spits|Wool|Pack animal
 ALPACA|Soft wool|Andes|Peru|Fluffy
 VICUNA|Andes|Fine wool|Wild|Camelid
@@ -322,14 +307,9 @@ WEASEL|Hens|Sneaky|Slim|Pop goes
 ERMINE|White|Winter|Fur|Nobility
 MINK|Coat|Fur|Luxury|Water
 DORMOUSE|Sleeps|Hibernation|Rodent|Alice
-MONGOOSE|Snakes|India|Rikki Tikki|Agile
-OKAPI|Stripes|Giraffe|Congo|Forest
 GNU|Migration|Savanna|Herd|Wildebeest
 IMPALA|Leaps|Savanna|Antelope|Chevy
-OCELOT|Feline|Spots|Jungle|Small
-CARACAL|Black ears|Feline|Desert|Leaps
 ANTEATER|Long tongue|Ants|Snout|Claws
-WOMBAT|Australia|Marsupial|Burrow|Chubby
 DINGO|Wild dog|Australia|Howl|Sandy
 PUPUSA|El Salvador|Corn dough|Cheese|Curtido
 MOLE POBLANO|Mexico|Chocolate|Sauce|Chicken
@@ -343,8 +323,6 @@ RATATOUILLE|Vegetables|Provence|Stew|Pixar
 CASSOULET|Beans|French|Sausage|Stew
 HOTPOT|Stew|Pot|Simmer|Lancashire
 TOSTONES|Plantain|Fried|Smashed|Crispy
-MOFONGO|Puerto Rico|Plantain|Mortar|Garlic
-LOCRO|Argentina|Stew|Squash|Corn
 ALFAJOR|Dulce de leche|Cookies|Argentina|Coconut
 DULCE DE LECHE|Caramel|Milk|Spread|Argentina
 BROWNIE|Chocolate|Square|Nuts|Fudgy
@@ -375,7 +353,6 @@ CRESCENT|Moon shape|Roll|Curve|Pastry
 CONCHA|Sweet bread|Mexico|Sugar shell|Bakery
 SPINNING TOP|Spin|String|Point|Toy
 YOYO|Up and down|String|Toy|Tricks
-KENDAMA|Ball|Cup|String|Japanese
 MARBLES|Glass|Roll|Shoot|Game
 TEDDY BEAR|Plush|Soft|Hug|Toy
 JIGSAW|Pieces|Puzzle|Picture|Fit
@@ -387,7 +364,6 @@ SEESAW|Park|Two kids|Up and down|Balance
 CAROUSEL|Horses|Spin|Fair|Music
 FERRIS WHEEL|Giant wheel|Fair|Cabins|View
 BUBBLE|Soap|Blow|Round|Pop
-DIABOLO|Strings|Sticks|Spin|Juggling
 LUDO|Pieces|Dice|Board|Four colors
 BINGO|Card|Numbers|Line|Prize
 SOCK PUPPET|Sock|Hand|Show|Eyes

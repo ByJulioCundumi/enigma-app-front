@@ -250,8 +250,6 @@ ALAMO|Árbol|Chopo|Ribera|Hojas temblonas
 OLMO|Árbol|Peras|Hojas|Madera
 CIPRES|Árbol|Cementerio|Columna|Conífera
 EUCALIPTO|Koala|Australia|Aroma|Árbol
-CEIBA|Árbol sagrado|Maya|Algodón|Tropical
-JACARANDA|Flores lilas|Árbol|Morado|Primavera
 LIQUEN|Hongo|Alga|Roca|Simbiosis
 DALIA|Flor|México|Pétalos|Jardín
 VIOLETA|Flor|Morado|Color|Lila
@@ -262,7 +260,6 @@ BUGANVILLA|Enredadera|Fucsia|Muro|Flores
 LOTO|Flor|Agua|Buda|India
 NENUFAR|Estanque|Hoja|Flotar|Rana
 GROSELLA|Fruto rojo|Pequeña|Mermelada|Ácida
-LULO|Naranjilla|Fruta|Colombia|Jugo
 GUANABANA|Fruta|Espinas|Pulpa blanca|Jugo
 CHIRIMOYA|Fruta|Semillas negras|Pulpa|Dulce
 LICHI|Fruta|China|Cáscara roja|Pulpa blanca
@@ -277,22 +274,16 @@ TAMARINDO|Vaina|Agridulce|Agua de|Pulpa
 PIMENTON|Rojo|Polvo|Chorizo|Paprika
 CURCUMA|Amarilla|Raíz|Curry|Especia
 ANIS|Licor|Estrella|Semilla|Dulce
-CARDAMOMO|Especia|Vaina|Verde|India
 PUERRO|Verdura|Sopa|Cebolla larga|Verde
 ACELGA|Hoja|Verdura|Tallo|Verde
-ÑAME|Tubérculo|Raíz|Sopa|Caribe
-CHOCLO|Mazorca|Maíz|Elote|Granos
 ALUBIA|Frijol|Judía|Legumbre|Fabada
 HABA|Legumbre|Vaina|Verde|Grano
-QUINUA|Grano|Andes|Cereal|Saludable
 CEBADA|Cereal|Cerveza|Grano|Malta
 CENTENO|Cereal|Pan|Grano|Whisky
 MIJO|Cereal|Pájaros|Grano|Pequeño
-CACAHUETE|Maní|Mantequilla|Cáscara|Fruto seco
 ANACARDO|Marañón|Fruto seco|Curvado|Nuez
 PIÑON|Pino|Semilla|Pesto|Piña
 SESAMO|Ajonjolí|Semilla|Pan|Aceite
-LINAZA|Lino|Semilla|Fibra|Aceite
 CHIA|Semilla|Pudin|Agua|Omega
 CHIHUAHUA|Perro|Pequeño|México|Ladrador
 DALMATA|Perro|Manchas|101|Bomberos
@@ -302,7 +293,6 @@ DOBERMAN|Perro|Guardián|Negro|Orejas
 BEAGLE|Perro|Snoopy|Olfato|Orejas
 GALGO|Perro|Rápido|Carreras|Delgado
 BOXER|Perro|Hocico|Alemán|Juguetón
-TECKEL|Perro salchicha|Largo|Patas cortas|Alemán
 HUSKY|Perro|Trineo|Ojos azules|Nieve
 LABRADOR|Perro|Guía|Dorado|Nadador
 MASTIN|Perro|Grande|Guardián|Ganado
@@ -318,11 +308,9 @@ PALILLOS|Comida china|Sushi|Par|Madera
 TAZON|Bol|Sopa|Cereal|Desayuno
 MOLINILLO|Café|Pimienta|Moler|Manivela
 TENAZAS|Pinza|Herrero|Agarrar|Clavos
-ESCOFINA|Lima|Madera|Raspar|Carpintero
 HOZ|Segar|Curva|Trigo|Martillo
 GUADAÑA|Muerte|Hoja larga|Segar|Hierba
 MACHETE|Selva|Cortar|Caña|Hoja
-ARANDELA|Tuerca|Anillo|Metal|Tornillo
 MASILLA|Grietas|Pared|Tapar|Pasta
 GUANTES|Manos|Frío|Dedos|Par
 GORRO|Lana|Cabeza|Frío|Pompón
@@ -471,7 +459,6 @@ FRISBI|Disco|Lanzar|Playa|Perro
 BALANCIN|Parque|Sube y baja|Niños|Tabla
 BOMBO|Tambor|Grande|Lotería|Platillo
 PLATILLOS|Batería|Metal|Chocar|Volador
-ZAMPOÑA|Flauta|Andes|Cañas|Viento
 TIMBAL|Tambor|Orquesta|Cobre|Salsa
 PATINETE|Ruedas|Manillar|Eléctrico|Pie
 MONOPATIN|Skate|Tabla|Ruedas|Trucos

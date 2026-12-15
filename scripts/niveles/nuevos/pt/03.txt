@@ -325,7 +325,6 @@ BANJO|Cordas|Country|Redondo|Dedilhar
 CLARINETE|Sopro|Madeira|Palheta|Preto
 CONTRABAIXO|Grave|Cordas|Jazz|Enorme
 CORNETA|Militar|Sopro|Alvorada|Metal
-FAGOTE|Sopro|Grave|Madeira|Orquestra
 GAITA DE FOLE|Escócia|Galícia|Fole|Sopro
 GONGO|Bater|Metal|Redondo|Ásia
 BANDOLIM|Cordas|Itália|Pequeno|Palheta

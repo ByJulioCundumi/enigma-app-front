@@ -1,0 +1,500 @@
+BON APRES MIDI|Salut|Midi|Après déjeuner|Bonjour
+A DEMAIN|Au revoir|Demain|Salut|Lendemain
+A PLUS|Au revoir|Bientôt|Salut|Se voir
+PRENDS SOIN|Au revoir|Santé|Tendresse|Manteau
+BON VOYAGE|Au revoir|Valise|Aéroport|Vacances
+JOYEUX NOEL|Décembre|Sapin|Cadeaux|Père Noël
+BONNE ANNEE|Raisins|Minuit|Janvier|Toast
+A TABLE|Repas|Table|Assiette|Savourer
+EXCUSEZ MOI|Passer|Politesse|Porte|Pardon
+VAS Y|Soutien|Tu peux|Force|Allez
+ON Y VA|Aller|Allez|En route|Maintenant
+AU SECOURS|Aide|Crier|Danger|Bouée
+ATTENTION|Danger|Prudence|Oeil|Panneau
+JESPERE|Souhait|Espoir|Peut-être|Rêve
+PEUT ETRE|Doute|Possible|Probable|Qui sait
+ENFIN|Finalement|Attendre|Soulagement|Arrivé
+AU CAS OU|Prévenir|Parapluie|Sécurité|Doute
+SOUDAIN|Surprise|Rapide|Sans prévenir|Boum
+SANS DOUTE|Sûr|Bien sûr|Certitude|Oui
+QUELLE CHANCE|Loto|Trèfle|Veinard|Gagner
+QUELLE RAGE|Colère|Agacement|Poing|Grrr
+DOMMAGE|Tristesse|Hélas|Oh|Regretter
+QUE CEST BEAU|Joli|Fleurs|Paysage|Admirer
+MIAM|Délicieux|Nourriture|Bon|Savoureux
+LA HONTE|Rouge|Gêne|Se cacher|Ridicule
+TROP COOL|Génial|Super|Classe|Jeune
+OH SURPRISE|Cadeau|Fête|Inattendu|Oh
+SOULAGE|Ouf|Calme|Respirer|Poids
+QUEL BAZAR|Désordre|Confusion|Pagaille|Fouillis
+QUEL ENNUI|Ennuyeux|Lourd|Bâillement|Barbant
+CEST DINGUE|Halluciner|Incroyable|Potin|Fou
+IL FAIT BEAU|Ciel bleu|Lunettes|Chaleur|Soleil
+IL Y A DU VENT|Air|Parapluie|Cerf-volant|Souffler
+IL FAIT FROID|Hiver|Manteau|Écharpe|Glace
+IL FAIT CHAUD|Été|Sueur|Éventail|Août
+CIEL GRIS|Gris|Nuages|Sans soleil|Pluie
+IL NEIGE|Blanc|Flocons|Hiver|Bonhomme
+DEMI HEURE|Trente|Minutes|Horloge|Temps
+QUART DHEURE|Quinze|Minutes|Horloge|Moment
+A LAUBE|Nuit|Tôt|Sombre|Trois heures
+TARD LE SOIR|Tard|Nuit|Fête|Rentrer
+HEURE DU DODO|Lit|Pyjama|Nuit|Histoire
+HEURE DU BAIN|Baignoire|Enfants|Mousse|Soir
+GROSSE SIESTE|Canapé|Dormir|Après-midi|Été
+COCOONING|Dimanche|Film|Froid|Canapé
+UN PETIT CAFE|Bar|Tasse|Amis|Discuter
+BOIRE UN VERRE|Bar|Soir|Amis|Vin
+UNE AUTRE|Serveur|Boissons|Amis|Répéter
+MA TOURNEE|Inviter|Bar|Amis|Boissons
+LE DERNIER|Bar|Au revoir|Verre|Fermer
+OFFRIR UN CAFE|Payer|Ami|Tasse|Gentil
+MOITIE MOITIE|Moitié|Addition|Couple|Diviser
+VERRE DEAU|Boire|Robinet|Soif|Verre
+VERRE DE LAIT|Vache|Blanc|Soir|Biscuits
+TASSE DE THE|Infusion|Anglais|Sachet|Cinq heures
+TASSE DE CAFE|Matin|Petit déjeuner|Caféine|Réveil
+BOL DE SOUPE|Cuillère|Chaud|Bouillon|Hiver
+VERRE DE VIN|Rouge|Dîner|Raisin|Trinquer
+CARAFE DEAU|Table|Restaurant|Verres|Eau
+PAIN FRAIS|Boulangerie|Baguette|Croustillant|Couper
+POT DE MIEL|Abeille|Sucré|Ours|Cuillère
+BOITE DE THON|Poisson|Ouvre-boîte|Huile|Salade
+SAUCE TOMATE|Sauce|Rouge|Conserve|Pâtes
+PAIN TOMATE|Petit déjeuner|Catalogne|Huile|Tartine
+OEUFS CASSES|Pommes de terre|Jaune|Assiette|Jambon
+SOUPE A LAIL|Castille|Pain|Oeuf|Hiver
+PUREE MAISON|Doux|Beurre|Enfants|Fourchette
+THE CITRON|Infusion|Agrume|Rhume|Tasse
+EAU GAZEUSE|Bulles|Bouteille|Restaurant|Pétillant
+BOL DE CACAO|Cacao|Lait|Petit déjeuner|Grumeaux
+CASSE CROUTE|Pain|Excursion|Faim|Sandwich
+CACAHUETES|Bar|Sel|Singe|Coque
+CERNEAU|Cerveau|Coquille|Arbre|Noël
+SHOOTER|Petit verre|Fête|Gorgée|Liqueur
+GORGEE|Boire|Un peu|Paille|Goûter
+BOUCHEE|Manger|Morceau|Faim|Petit
+CROQUER|Dents|Pomme|Chien|Bouchée
+SOUPCON|Sel|Doigts|Un peu|Pincée
+PART|Morceau|Gâteau|Portion|Tranche
+MIETTE|Pain|Minuscule|Table|Pigeon
+PANER|Farine|Oeuf|Frire|Calamars
+DECOUPER|Couteau|Morceaux|Planche|Couper
+HACHER|Oignon|Couteau|Fin|Pleurer
+FOUETTER|Oeufs|Fourchette|Meringue|Fouet
+ASSAISONNER|Salade|Huile|Vinaigre|Sel
+EPICER|Épices|Sel|Poivre|Goût
+TOASTER|Pain|Grille-pain|Doré|Croustillant
+MIJOTER|Marmite|Feu doux|Mamie|Ragoût
+BRAISER|Viande|Cocotte|Heures|Sauce
+GRATINER|Fromage|Four|Doré|Macaronis
+METTRE LE FEU|Feu|Liqueur|Poêle|Flamme
+FAIRE REVENIR|Oignon|Ail|Huile|Base
+POCHER|Oeuf|Eau|Sans coquille|Frémir
+TOUILLER|Cuillère|Marmite|Tourner|Mélanger
+REFROIDIR|Frigo|Froid|Baisser|Souffler
+DRESSER|Assiette|Présenter|Chef|Restaurant
+SAVOURER|Goûter|Saveur|Menu|Vin
+PICORER|Oiseau|Manger peu|Apéro|Bec
+RESSERVIR|Encore|Assiette|Plus|Bis
+SE GOINFRER|Manger trop|Ventre|Gavé|Bedaine
+SETOUFFER|Tousser|Arête|Gorge|Eau
+AU FOUR|Rôti|Plaque|Poulet|Degrés
+A LA PLANCHA|Steak|Sans huile|Sain|Chaleur
+A LA VAPEUR|Eau|Légumes|Sain|Cocotte
+AU BARBECUE|Charbon|Grill|Fumée|Braise
+A LAIL|Crevettes|Ail|Huile|Cassolette
+PANE|Chapelure|Escalope|Frire|Croustillant
+EN SAUCE|Plat|Saucer|Tomate|Ragoût
+AU SIROP|Pêche|Sucré|Boîte|Sirop
+SAIGNANT|Viande|Rouge|Steak|Sang
+BIEN CUIT|Viande|Trop cuit|Sec|Cuit
+A POINT|Viande|Parfait|Juteux|Steak
+FRETILLER|Chien|Content|Queue|Saluer
+LA PATTE|Chien|Tour|Main|Friandise
+FAIRE SON NID|Oiseau|Brindilles|Arbre|Oeufs
+PONDRE|Poule|Caqueter|Ferme|Poulailler
+PIAILLER|Oiseau|Piou|Nid|Oisillon
+CAQUETER|Poule|Poulailler|Oeuf|Bruit
+MEUGLER|Vache|Meuh|Pré|Ferme
+BELER|Mouton|Bêê|Troupeau|Berger
+HENNIR|Cheval|Écurie|Galop|Hiii
+BRAIRE|Âne|Hi-han|Ferme|Baudet
+GROGNER|Cochon|Chien|Colère|Groin
+HURLEMENT|Loup|Lune|Nuit|Ahou
+COASSER|Grenouille|Mare|Croa|Vert
+BOURDONNER|Abeille|Mouche|Bzzz|Oreille
+MARMONNER|Voix basse|Rumeur|Ragot|Murmure
+BEGAYER|Parler|Répéter|Nerfs|Bafouiller
+BABILLER|Bébé|Parler|Premiers mots|Gazouiller
+ASPIRER|Soupe|Paille|Bruit|Sucer
+SUCER|Sucette|Glace|Bonbon|Langue
+HALETER|Courir|Respirer|Chien|Fatigué
+TROTTER|Cheval|Courir|Doux|Rythme
+SAUTILLER|Sauter|Joie|Enfant|Rebondir
+EMPOIGNER|Prendre|Fort|Main|Tenir
+ECRABOUILLER|Serrer|Jus|Papier|Boule
+AGITER|Bouger|Bouteille|Avant emploi|Drapeau
+REPRENDRE|But|Tête|Finale|Ballon
+PETIT PONT|Dribble|Ballon|Joueur|Esquiver
+DUNKER|Panier|Basket|Point|Cercle
+MARQUER|But|Point|Cage|Fêter
+CARTON PLEIN|Beaucoup de buts|Raclée|Équipe|Match
+DERAPER|Voiture|Virage|Roue|Glisser
+FAIRE LE PLEIN|Station|Réservoir|Essence|Remplir
+MATCH NUL|Match|Égalité|Sans gagner|Nul
+FAIR PLAY|Sportivité|Règles|Honnête|Loyal
+JEU SALE|Triche|Faute|Jeu laid|Coup
+MARQUER UN BUT|Cage|Fêter|Ballon|Attaquant
+BATTRE RECORD|Marque|Dépasser|Athlète|Premier
+TEMPORISER|Retarder|Attendre|Horloge|Prolongation
+TAPER|Clavier|Doigts|Écrire|Ordinateur
+COPIER COLLER|Souris|Texte|Ordinateur|Dupliquer
+SAUVEGARDER|Fichier|Disquette|Ne pas perdre|Bouton
+CLIQUER|Souris|Bouton|Lien|Appuyer
+DOUBLE CLIC|Souris|Deux fois|Ouvrir|Dossier
+CHATTER|Messages|Portable|Écrire|Amis
+TWEETER|Oiseau|Réseau social|Écrire|Court
+RETWEETER|Partager|Réseau social|Oiseau|Répéter
+COUPER LE SON|Taire|Groupe|Notifications|Muet
+DESINSTALLER|Appli|Enlever|Effacer|Programme
+FORMATER|Ordinateur|Tout effacer|Disque|Redémarrer
+PIRATER|Pirate|Ordinateur|Mot de passe|Entrer
+VIREMENT|Portable|Payer|Ami|Envoyer
+INVESTIR|Argent|Bourse|Gagner|Risque
+ETRE PAYE|Salaire|Fin du mois|Argent|Fiche de paie
+ETRE ENDETTE|Prêt|Rembourser|Ami|Dette
+EN TROIS FOIS|Payer|Mensualités|Mois|Petit à petit
+APPOINT|Pièces|Payer|Billet|Rendre
+FERRAILLE|Pièces|Caisse|Monnaie|Poche
+CENTIMES|Pièces|Cents|Poche|Tirelire
+DESTOCKAGE|Magasin|Pas cher|Marques|Soldes
+EN PROMO|Réduction|Pas cher|Affiche|Prix
+EN SOLDES|Janvier|Réduction|Magasins|Vêtements
+DOCCASION|Seconde main|Voiture|Pas cher|Usagé
+ESSAYER|Cabine|Taille|Miroir|Magasin
+TOUT NEUF|Neuf|Vêtements|Première fois|Cinéma
+TENUE DE GALA|Élégant|Costume|Fête|Robe longue
+TENUE CHIC|Smoking|Formel|Mariage|Noeud papillon
+EN SURVET|Sport|Confortable|Sweat|Dimanche
+EN UNIFORME|École|Police|Pareil|Travail
+EN PYJAMA|Lit|Maison|Nuit|Dimanche
+EN MAILLOT|Plage|Piscine|Été|Eau
+EN TONGS|Plage|Pieds|Été|Piscine
+TORSE NU|Chaleur|Poitrine|Été|Plage
+PAS DORMI|Ne pas dormir|Nuit|Réveil|Insomnie
+VOLE COUETTE|Couple|Lit|Froid|Nuit
+VERRE AU LIT|Table de nuit|Eau|Soif|Chevet
+REPETER|Réveil|Cinq minutes|Retarder|Bouton
+CHASSIE|Yeux|Matin|Dormir|Essuyer
+BAVER|Bouche|Oreiller|Bébé|Dormir
+DECOIFFE|Cheveux|Vent|Matin|Ébouriffé
+TIGNASSE|Ébouriffé|Matin|Boucles|Désordre
+RAIE A GAUCHE|Coiffure|Peigne|Cheveux|Côté
+MOUMOUTE|Chauve|Faux cheveux|Tête|Vent
+POINT NOIR|Peau|Visage|Ado|Bouton
+BETADINE|Plaie|Rouge|Genou|Trousse
+SUPPOSITOIRE|Fièvre|Bébé|Médicament|Fesses
+AU MARIAGE|Costume|Invité|Mariés|Église
+ALLER PECHER|Canne|Rivière|Appât|Barque
+ALLER CHASSER|Fusil|Chien|Bois|Lapin
+A LA MESSE|Église|Dimanche|Curé|Prier
+AUX TOILETTES|WC|Pipi|Permission|Se laver
+EN BATEAU|Mer|Port|Vagues|Mal de mer
+EN AVION|Aéroport|Voler|Billet|Nuages
+EN TAXI|Chauffeur|Compteur|Rue|Pressé
+BOIRE UN COUP|Soir|Bar|Amis|Fête
+EN BOITE|Discothèque|Nuit|Danser|Samedi
+FAIRE LA FETE|Danser|Amis|Nuit|Musique
+LES COURSES|Supermarché|Caddie|Liste|Lait
+PLANTER TENTE|Tente|Sac de couchage|Nature|Caravane
+ALLER AU ZOO|Animaux|Cage|Éléphant|Enfants
+ALLER AU MUSEE|Tableaux|Art|Entrée|Guide
+ALLER AU PARC|Balançoire|Arbres|Enfants|Promenade
+AU THEATRE|Pièce|Scène|Fauteuil|Acteurs
+AU CIRQUE|Clown|Chapiteau|Trapèze|Jongleur
+PARLER FORT|Crier|Volume|Fort|Entendre
+PARLER BAS|Chuchoter|Silence|Bébé|Bibliothèque
+PARLER SEUL|Fou|Penser|Personne|Voix
+PARLER FRANC|Sincère|Direct|Vérité|Sans détour
+REGARD NOIR|Colère|Yeux|Mépris|Froncer
+LEVER LES YEUX|Étoiles|Nuages|En haut|Prier
+QUELLE HEURE|Montre|Pressé|Tard|Poignet
+GAFFER|Erreur|Se tromper|Maladroit|Oups
+BOUSCULER|Vite|Stresser|Allez|Horloge
+RICOCHETS|Rivière|Lancer|Enfants|Cailloux
+EX FUMEUR|Tabac|Santé|Patchs|Poumons
+VISITE APPART|Loyer|Déménagement|Agence|Maison
+DRAGUER|Amour|Célibataire|Appli|Rendez-vous
+TELE DU SOIR|Canapé|Télécommande|Émission|Écran
+SOIREE FILM|Cinéma|Pop-corn|Canapé|Film
+SOIREE FOOT|Match|Bar|But|Canapé
+VOIR LA MER|Plage|Vagues|Bleu|Horizon
+A LA RADIO|Station|Voiture|Infos|Animateur
+CASQUE AUDIO|Écouteurs|Chansons|Enceinte|Playlist
+CONTE DU SOIR|Enfants|Lit|Il était une fois|Livre
+FAIRE COUCOU|Adieu|Main|Partir|Salut
+DIRE BONJOUR|Salut|Main|Arriver|Coucou
+DIRE OUI|Accepter|Hocher|Tête|Daccord
+DIRE NON|Nier|Refuser|Tête|Jamais
+FILE DATTENTE|Attendre|Queue|Tour|Patience
+SAVOIR NAGER|Piscine|Brasse|Eau|Apprendre
+CORDON BLEU|Cuisine|Recettes|Chef|Casserole
+YEUX BANDES|Aveugle|Jeu|Foulard|Attraper
+A CLOCHE PIED|Craie|Sauter|Cases|Caillou
+CHIFOUMI|Ciseaux|Mains|Jeu|Décider
+PASSE LE MOT|Jeu|Chuchoter|Oreille|Message
+PANTOMIME|Gestes|Sans parler|Deviner|Film
+BLAGUE NULLE|Rire jaune|Papa|Ha|Calembour
+CANULAR|Peur|Voyou|Trop loin|Rire
+PREMIER AVRIL|Avril|Farce|Dos|Poisson
+CAMERA CACHEE|Farce|Télé|Filmer|Surprise
+BATAILLE DEAU|Été|Pistolets|Se mouiller|Ballons
+TIR A LA CORDE|Corde|Tirer|Équipes|Force
+BULLES|Savon|Souffler|Rondes|Enfants
+BATEAU PAPIER|Plier|Flaque|Flotter|Origami
+AVION PAPIER|Plier|Voler|Classe|Lancer
+LEGO|Briques|Construire|Couleurs|Jouet
+SUR LE VENTRE|Allongé|Ventre|Dormir|À plat
+SUR LE DOS|Allongé|Dos|Ciel|Plafond
+PAGAILLE|Désordre|Chambre|Retourné|Chaos
+A LENVERS|Contraire|Retourné|Pull|Miroir
+PORTER A DOS|Porter|Sac à dos|Poids|Épaules
+A DADA|Dos|Enfant|Papa|Épaules
+DANS LES BRAS|Bébé|Porter|Tendresse|Mariée
+A GENOUX|Sol|Prier|Demander|Bague
+DE DOS|Derrière|Sans regarder|Tourné|Nuque
+FACE A FACE|Devant|Yeux|Rencontre|Direct
+MANO A MANO|Ensemble|Duel|Équipe|Deux
+COTE A COTE|Ensemble|Aide|Travail|Équipe
+UN PAR UN|File|Tour|Ordre|Individuel
+AU QUOTIDIEN|Routine|Quotidien|Petit à petit|Tous les jours
+GROGNON|Fâché|Bougon|Matin|Sourcils
+BIEN LUNE|Content|Sourire|Joyeux|Blagues
+EN SILENCE|Silencieux|Bibliothèque|Sans bruit|Chut
+A VOIX HAUTE|Lire|Classe|Crier|Tous entendent
+A VOIX BASSE|Murmure|Secret|Bébé|Oreille
+EN SECRET|Personne ne sait|Caché|Se taire|Confidence
+EN DIRECT|Télé|Maintenant|Concert|Live
+A FOND|Maximum|Volume|Plein|Fort
+EN PROFONDEUR|Nettoyage|Total|Accélérateur|Profond
+A MOITIE|Moitié|Pas fini|Partager|Incomplet
+A LOEIL|Calculer|Sans mesurer|Cuisine|À peu près
+A LA MAIN|Écrire|Laver|Sans machine|Artisanal
+A LA HATE|Vite|Stress|Tard|En courant
+PIANO PIANO|Tranquille|Lentement|Calme|Relax
+SUCRER|Café|Cuillère|Sucré|Sachet
+ACCUSER|Montrer|Blâmer|Cest lui|Excuse
+FULMINER|Fâché|Furieux|Feu|Rage
+SENRACINER|Plante|Rester|Foyer|Sinstaller
+FUMER|Cheminée|Fâché|Voiture|Feu
+COUP DE MAIN|Aider|Main|Service|Ami
+FERMER A CLE|Fermer|Porte|Serrure|Sécurité
+FIN DE MOIS|Calculer|Chiffres|Argent|Additionner
+BRAS DE FER|Bras|Force|Table|Gagner
+SURVEILLER|Garder|Regarder|Soccuper|Moment
+BINOCLARD|Myopie|Yeux|Voir|Verres
+A LA BOURRE|Courir|Tard|Vite|Montre
+BONNE ENTENTE|Amis|Entente|Sympathie|Paix
+SENTENDRE MAL|Disputer|Ennemis|Se battre|Frictions
+PRENDRE TGV|Gare|Quai|Billet|Wagon
+PRENDRE VAGUE|Surf|Planche|Mer|Vague
+SATTACHER|Affection|Aimer|Animal|Attachement
+CUEILLETTE|Champ|Bouquet|Printemps|Marguerite
+CHAMPIS|Bois|Automne|Panier|Forêt
+ETRE GRIPPE|Fièvre|Virus|Hiver|Lit
+DECROCHER|Appel|Répondre|Main|Sonner
+INSPIRER|Souffle|Poumons|Plonger|Profond
+SE REQUINQUER|Reposer|Énergie|Récupérer|Manger
+NE PAS SENTIR|Agacement|Détester|Rage|Personne
+RATER LE TRAIN|Gare|Tard|Quai|Courir
+MINCIR|Maigrir|Régime|Kilos|Balance
+PERDRE LA VOIX|Aphonie|Gorge|Crier|Enroué
+PERDRE LE FIL|Oublier|Conversation|Distrait|Je disais
+EPATER|Impression|Poli|Cadeau|Élégant
+FAIRE TACHE|Ridicule|Honte|Lapin|Moche
+RESTER SEUL|Solitude|Tous partent|Vide|Abandon
+PEDALER|Vélo|Casque|Roues|Parc
+GRIFFONNER|Noter|Serveur|Carnet|Commande
+TOUR DE TAILLE|Mètre|Tailleur|Ruban|Taille
+PULSATIONS|Poignet|Coeur|Médecin|Battements
+FRISSONNER|Grelotter|Hiver|Sans manteau|Gelé
+SUER|Transpirer|Été|Étouffer|Soleil
+CREVER DE FAIM|Ventre|Sans nourriture|Pauvreté|Gargouiller
+PAGE TOURNEE|Oublier|Avancer|Livre|Nouvelle étape
+PASSER LA NUIT|Dormir|Hôtel|Maison|Jusquà demain
+FAUCHE|Problèmes|Argent|Stress|Pétrin
+SYMPA|Sympathique|Agréable|Amitié|Plaire
+RELOU|Désagréable|Déplaire|Lourd|Grippe
+KO|Crevé|Sendormir|Canapé|Fatigué
+TUE MOUCHE|Tapette|Insecte|Ennui|Journal
+EPOUSE MOI|Bague|Mariage|Genou|Fiancée
+SOUHAIT|Étoile filante|Bougies|Génie|Puits
+NUMERO|Dernier|File|Ticket|Boucherie
+PRENDRE RDV|Médecin|Téléphone|Heure|Coiffeur
+OUVRIR LOEIL|Se réveiller|Regarder|Paupières|Comprendre
+FAIRE AAAH|Dentiste|Bâillement|Bouche|Ouvrir
+ECRAN NOIR|Télécommande|Bouton|Dormir|Silence
+FREDONNEMENT|Berceuse|Chuchoter|Bébé|Air
+SLOW|Couple|Enlacés|Ballade|Romantique
+GAGNER SA VIE|Travail|Salaire|Affaires|Euros
+KILOS EN TROP|Grossir|Kilos|Manger|Balance
+MONTER DEDANS|Porte|Siège|Voyage|Ceinture
+ARRET DEMANDE|Arrêt|Porte|Bus|Sonnette
+LINGE SALE|Machine|Lessive|Sale|Étendre
+BRUSHING|Sèche-cheveux|Serviette|Douche|Air
+COUPE COURTE|Coiffeur|Ciseaux|Frange|Court
+SEPILER|Cire|Jambes|Poils|Rasoir
+SE CHAUSSER|Chaussures|Pieds|Lacets|Sortir
+SE PENCHER|Fenêtre|Balcon|Regarder|Tête
+SE CACHER|Cache-cache|Placard|Dissimuler|Invisible
+SE PERDRE|Carte|Rue|Désorienté|Forêt
+SENDORMIR|Sommeil|Yeux|Canapé|Retard
+SENNUYER|Bâillement|Rien à faire|Barbant|Dimanche
+SECLATER|Bien samuser|Rire|Fête|Jouer
+CRAQUER|Coeur|Papillons|Coup de foudre|Amour
+DIVORCER|Séparer|Avocat|Mariage|Fin
+POT DE DEPART|Retraite|Âgé|Arrêter|Collègues
+SE MOQUER|Tromper|Blague|Railler|Taquiner
+RECOUDRE|Aiguille|Fil|Chemise|Bouton
+PLANTER CLOU|Clou|Marteau|Mur|Cadre
+MEUBLE EN KIT|Notice|Tournevis|Vis|Pièces
+PEINDRE LE MUR|Pinceau|Rouleau|Couleur|Peinture
+COUPER HERBE|Tondeuse|Jardin|Pelouse|Vert
+TAILLER|Sécateur|Arbre|Branches|Jardin
+RATISSER|Automne|Râteau|Arbre|Sol
+DENEIGER|Pelle|Hiver|Porte|Blanc
+BONHOMME|Neige|Carotte|Écharpe|Boules
+GLISSADE|Toboggan|Glace|Déraper|Descendre
+BRUINER|Pluie fine|Gouttes|Nuages|Crachin
+PARAPLUIE KO|Vent|Baleines|Pluie|Retourné
+ESSUYER|Serviette|Douche|Eau|Soleil
+SEVENTER|Éventail|Chaleur|Air|Été
+METTRE LA CLIM|Climatisation|Chaleur|Frais|Télécommande
+BOUILLOTTE|Chaude|Lit|Hiver|Ventre
+CHARLOTTE|Cheveux|Plastique|Eau|Hôtel
+SAVONNETTE|Lavabo|Mousse|Hygiène|Distributeur
+LINGETTES|Bébé|Humides|Nettoyer|Paquet
+PAPIER WC|WC|Hygiénique|Toilettes|Rouleau
+FILM ETIRABLE|Plastique|Emballer|Cuisine|Transparent
+EPLUCHURES|Pommes de terre|Peau|Cuisine|Poubelle
+GROS CARTON|Déménagement|Colis|Scotch|Chat
+POST IT|Note|Jaune|Coller|Rappel
+EQUERRE|Règle|Triangle|Dessin|Angle
+SPECTACLE|Théâtre|École|Jouer|Parents
+PHOTO CLASSE|Remise|Photos|Élèves|Souvenir
+TOQUE|Diplôme|Lancer|Tête|Université
+REDOUBLER|Échouer|École|Encore|Année
+APPARITEUR|Concierge|Université|Clés|Couloir
+REUNION PROFS|Profs|Réunion|École|Directeur
+GOLAZO|But|Incroyable|Lucarne|Cri
+SUR LE POTEAU|Cage|Montant|Presque|Ballon
+PEPINIERE|Jeunes|Club|Avenir|Football
+MERCATO|Recrue|Club|Millions|Joueur
+CRAMPONS|Football|Pelouse|Pieds|Clous
+GRADINS|Stade|Sièges|Public|Tribune
+FAIRE VALISE|Voyage|Vêtements|Plier|Bagages
+PASSER LASPI|Aspirateur|Poussière|Tapis|Nettoyer
+RAPIECER|Coudre|Trou|Pièce|Pantalon
+REPRISER|Chaussette|Aiguille|Trou|Fil
+TRICOT|Aiguilles|Laine|Écharpe|Mamie
+FAIRE DU PAIN|Farine|Levure|Four|Pétrir
+PIZZA MAISON|Pâte|Tomate|Fromage|Four
+FAIRE DU CAFE|Cafetière|Matin|Arôme|Tasse
+JUS FRAIS|Oranges|Presse-agrumes|Verre|Matin
+CUBE DE GLACE|Congélateur|Cubes|Eau|Froid
+FAIRE DEFAUT|Avoir besoin|Falloir|Indispensable|Il faut
+PLAISANTER|Rire|Drôle|Blagues|Taquiner
+FAIRE LE PITRE|Clown|Rire|Bêtises|Andouille
+FAIRE MAGIE|Magicien|Tour|Baguette|Chapeau
+EAUX VIVES|Rivière|Radeau|Pagaies|Rapides
+FAIRE DU SKI|Neige|Montagne|Skis|Piste
+FAIRE DU STOP|Route|Pouce|Voiture|Voyager
+FAIRE ETAPE|Dormir|Hôtel|Sarrêter|Voyage
+ADDITIONNER|Chiffres|Calculette|Argent|Soustraire
+FAIRE LA PAIX|Câlin|Fin dispute|Pardon|Amis
+TOPE LA|Accord|Main|Affaire|Pacte
+CASER|Place|Espace|Écarter|Agenda
+SE POUSSER|Bouger|Espace|Canapé|Se serrer
+ACCROCHER|Amis|Bien sentendre|Connexion|Feeling
+COGNER|Taper|Poing|Table|Fort
+FAIRE PITIE|Tristesse|Pauvre|Chiot|Pitié
+FAIRE RIRE|Drôle|Blague|Éclat|Rire
+TERRIFIER|Frayeur|Noir|Film|Monstre
+DEGOUTER|Dégoûtant|Cafard|Beurk|Répugner
+MEN FICHE|Indifférent|Égal|Hausser|Bof
+DONNER RAISON|Accepter|Avoir raison|Dispute|Céder
+GUIDER|Aider|Avis|Sage|Recommander
+CONDOLEANCES|Enterrement|Désolé|Sympathie|Câlin
+REMONTER|Montre|Jouet|Tourner|Ancien
+GUEULER|Crier|Appeler|Fort|Rue
+DONNER COURS|Prof|Élèves|Enseigner|Tableau
+ASSUMER|Courageux|Responsable|Ne pas fuir|Affronter
+FAIRE SON SHOW|Attention|Ridicule|Exagérer|Scène
+OUI JE LE VEUX|Mariage|Accepter|Autel|Promesse
+PRENDRE GARDE|Prudence|Oeil|Danger|Doucement
+AVOIR ENVIE|Désirer|Vouloir|Envie|Avoir le goût
+TOUX GRASSE|Toux|Gorge|Sirop|Rhume
+ATTACHEMENT|Aimer|Affection|Ami|Animal
+PISTONNE|Contacts|Boulot|Faveur|Piston
+CULOT|Effronté|Gonflé|Profiter|Toupet
+BOUTE EN TRAIN|Drôle|Blagues|Sympa|Esprit
+DOUE|Talent|Danser|Don|Style
+AVOIR DU PEPS|Esprit|Joie|Vivacité|Vif
+ETRE ADROIT|Habileté|Mains|Réparer|Dextérité
+AVOIR LOEIL|Viser juste|Goût|Choisir|Regard
+REPU|Manger|Ventre|Rassasié|Plein
+INOCCUPE|Rien|Creux|Frigo|Personne
+CASSE|En panne|Abîmé|Morceaux|Réparer
+LIBRE|Disponible|Sans projet|Célibataire|Ouvert
+OCCUPE|Travail|Sans temps|Agenda|Toilettes
+FIN PRET|Préparé|Déjà|Habillé|Sortir
+DEBOUT|Levé|Jambes|Pas assis|Droit
+ASSIS|Chaise|Fesses|Se reposer|Canapé
+ALLONGE|Lit|Horizontal|Canapé|Repos
+ASSOUPI|Sommeil|Ronfler|Lit|Yeux fermés
+EN AVOIR MARRE|Fatigué|Assez|Ennui|Ras le bol
+ETOURDI|Bateau|Tourner|Nausée|Voiture
+AU REGIME|Salade|Kilos|Régime|Balance
+EN DEUIL|Noir|Enterrement|Peine|Famille
+POUR DE FAUX|Plaisanter|Pas sérieux|Rire|Blague
+EN FORME|Salle de sport|Muscles|Sain|Sport
+A LAISE|Confortable|Bien|Détendu|Cosy
+A JOUR|Infos|Actualisé|Informé|Moderne
+LARGUE|Ne rien savoir|Examen|Perdu|Ignorant
+TOMBER MALADE|Fièvre|Grippe|Lit|Virus
+GUERISON|Soigner|Aller mieux|Récupérer|Santé
+SE DRESSER|Chaise|Respect|Hymne|Debout
+TWEET|Écrire|Réseau social|Oiseau|Publier
+COUP DE GUEULE|Se plaindre|Fâché|Protester|Ciel
+FAIRE LA MOUE|Gestes|Mimiques|Dégoût|Expression
+CHIPOTER|Problèmes|Excuses|Plaintes|Objections
+MEDIRE|Critiquer|Dénigrer|Ragot|Dos
+POSER LE PIED|Marcher|Entrer|Pas|Sol
+MODE SILENCE|Silence|Table|Vibrer|Portable
+MITRAILLER|Appareil|Souvenir|Flash|Voyage
+FANFARONNER|Fierté|Frimer|Se pavaner|Fort
+TAILLER MINE|Crayon|Taille-crayon|Pointu|Copeaux
+FAIRE BRILLER|Nettoyer|Frotter|Chaussures|Reluire
+ENDORMIR|Bâiller|Ennuyeux|Fatigue|Cours
+DEVENIR FOU|Folie|Perdre la tête|Stress|Asile
+CLAQUEMENT|Doigts|Rythme|Main|Clac
+JOUER DU PIANO|Touches|Noir et blanc|Musique|Pianiste
+SALSA|Cuba|Couple|Hanches|Latino
+VALSER|Mariage|Tourner|Vienne|Trois temps
+CHANTER FAUX|Micro|Chanter|Écran|Paroles
+EMBOITER|Pièces|Puzzle|Table|Patience
+GRILLE SUDOKU|Chiffres|Cases|Crayon|Journal
+JOUER AU LOTO|Carton|Numéros|Ligne|Mamies
+JEU DE LOIE|Plateau|Dés|Oie|Cases
+MARRON CHAUD|Automne|Stand|Rue|Cornet
+BANC PUBLIC|Graines|Coques|Parc|Pigeons
+DOUZE RAISINS|Réveillon|Douze|Cloches|Chance
+TOURON|Noël|Amande|Sucré|Décembre
+DECORTIQUER|Fruits de mer|Doigts|Noël|Crevettes
+DECAPSULER|Ouvre-boîte|Conserve|Anneau|Soda
+EAU COURANTE|Eau|Lavabo|Évier|Tourner
+LISTE COURSES|Courses|Papier|Noter|Supermarché
+TOUT DROIT|Direction|Rue|Ne pas tourner|Devant
+TETE BAISSEE|Plonger|Piscine|Saut|Vite
+FAIRE DU THE|Théière|Eau chaude|Sachet|Infusion

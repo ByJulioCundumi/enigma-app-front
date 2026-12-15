@@ -325,7 +325,6 @@ BANJO|Cuerdas|Country|Redondo|Pulsar
 CLARINETE|Viento|Madera|Lengüeta|Negro
 CONTRABAJO|Grave|Cuerdas|Jazz|Enorme
 CORNETA|Militar|Viento|Diana|Metal
-FAGOT|Viento|Grave|Madera|Orquesta
 GAITA|Escocia|Galicia|Fuelle|Viento
 GONG|Golpear|Metal|Redondo|Asia
 MANDOLINA|Cuerdas|Italia|Pequeña|Púa

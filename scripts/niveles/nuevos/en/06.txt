@@ -57,7 +57,6 @@ SOUS CHEF|Kitchen|Second|Restaurant|Assistant
 INTERPRETER|Languages|Translate|Simultaneous|Booth
 CAJETA|Mexico|Caramel|Goat milk|Spread
 GALETTE|France|Thin|Buckwheat|Brittany
-BEIGNET|Fried|Sugar|New Orleans|Dough
 RAMEN|Noodles|Japan|Broth|Chopsticks
 TEMPURA|Battered|Japan|Prawns|Fried
 KIMCHI|Korea|Cabbage|Fermented|Spicy
@@ -67,9 +66,7 @@ MACARONI|Pasta|Tubes|Cheese|Elbow
 CANNELLONI|Pasta|Stuffed|Bechamel|Tubes
 CALZONE|Pizza|Folded|Stuffed|Italy
 FONDUE|Cheese|Switzerland|Dip|Pot
-CHEESEBURGER|Bun|Patty|Cheddar|Fast food
 HOT DOG|Sausage|Bun|Mustard|Ballpark
-CLUB SANDWICH|Sliced bread|Ham|Layers|Toothpick
 BAGUETTE|Bread|Long|French|Stick
 CASSEROLE|Pot|Meat|Oven|Slow cooked
 POTTAGE|Chickpeas|Lent|Spinach|Thick soup
@@ -217,13 +214,11 @@ GILTHEAD|Fish|Bream|Mediterranean|Silver
 SEA BASS|Fish|Sea|Oven|Wolf fish
 MONKFISH|Fish|Ugly|Big head|Angler
 CARP|Fish|Pond|Koi|Golden
-CATFISH|Fish|Whiskers|River|Bottom
 SCALLOP|Shell|Pilgrim|Seafood|Fan shaped
 LANGOUSTINE|Seafood|Grilled|Scampi|Garlic
 GUINEA PIG|Cavy|Pet|Experiments|Rodent
 BABOON|Monkey|Red rump|Africa|Fangs
 EARBUDS|Ears|Music|Wireless|Tiny
-MALWARE|Computer|Infection|Hacker|Antivirus
 DETECTOR|Motion|Light|Alarm|Smoke
 CHIP|Silicon|Card|Electronics|Tiny
 DISC|Music|Hard|Round|Vinyl
@@ -234,7 +229,6 @@ BLOG|Web log|Internet|Posts|Write
 FOLLOWER|Fan|Social media|Follow|Influencer
 SEARCH BAR|Google|Internet|Type|Results
 HYPERLINK|Link|Click|Web|URL
-SET SQUARE|Triangle|Drawing|Ruler|Technical
 NOTEPAD|Notes|Small|Jot|Spiral
 DEGREE|University|Diploma|Angle|Graduate
 CLASSROOM|Class|Desks|Board|Pupils
@@ -281,7 +275,6 @@ TURNTABLE|Vinyl|Needle|Spin|DJ
 GRAMOPHONE|Horn|Antique|Record|Crank
 WALTZ|Dance|Vienna|Three four|Strauss
 POLKA|Dance|Bohemia|Dots|Cheerful
-LIGHT OPERA|Opera|Comic|Gilbert|Theater
 SERENADE|Balcony|Guitar|Night|Lover
 LULLABY|Cradle song|Baby|Sleep|Grandma
 CURTAIN CALL|Theater|Bow|End|Applause
@@ -325,7 +318,6 @@ PARKING METER|Parking|Coins|Ticket|Street
 CYCLIST|Bicycle|Pedal|Helmet|Jersey
 WHEEL|Round|Car|Puncture|Bicycle
 GEARBOX|Change|Car|Stick|Speeds
-GORGON|Medusa|Snakes|Stone|Gaze
 HERA|Goddess|Zeus|Wife|Olympus
 APOLLO|God|Sun|Lyre|Mission
 ARTEMIS|Goddess|Hunt|Moon|Bow
@@ -414,7 +406,6 @@ HOOP EARRING|Ear|Jewel|Hoop|Ring
 DIADEM|Crown|Princess|Diamonds|Head
 CHOKER|Neck|Necklace|Tight|Jewel
 MEDALLION|Pendant|Large|Jewel|Neck
-CAMEO|Relief|Profile|Brooch|Antique
 LOCKET|Photo|Pendant|Keepsake|Open
 ANKLET|Ankle|Jewel|Bracelet|Foot
 ALTARPIECE|Church|Painting|Panels|Triptych
@@ -467,7 +458,6 @@ BIB|Baby|Eat|Neck|Stains
 HIGH CHAIR|Baby|Tall seat|Eat|Tray
 MATCHSTICK|Matchbox|Box|Light|Fire
 PAPER LANTERN|Light|Chinese|Lamp|Festival
-EMBER|Coal|Wood|Glowing|Fire
 STROLLER|Baby|Walk|Pram|Wheels
 NAPLES|Italy|Pizza|Vesuvius|Maradona
 AMSTERDAM|Canals|Bicycles|Holland|Anne Frank

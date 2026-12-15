@@ -250,8 +250,6 @@ POPLAR|Tree|Tall|Riverbank|Leaves
 ELM|Tree|Dutch disease|Leaves|Wood
 CYPRESS|Tree|Cemetery|Column|Conifer
 EUCALYPTUS|Koala|Australia|Aroma|Tree
-CEIBA|Sacred tree|Maya|Kapok|Tropical
-JACARANDA|Lilac flowers|Tree|Purple|Spring
 LICHEN|Fungus|Alga|Rock|Symbiosis
 DAHLIA|Flower|Mexico|Petals|Garden
 VIOLET|Flower|Purple|Colour|Shy
@@ -262,7 +260,6 @@ WISTERIA|Climber|Purple|Wall|Flowers
 LOTUS|Flower|Water|Buddha|India
 WATERLILY|Pond|Pad|Float|Frog
 CURRANT|Red berry|Small|Jam|Sour
-NARANJILLA|Lulo|Fruit|Colombia|Juice
 SOURSOP|Fruit|Spiky|White pulp|Juice
 CHERIMOYA|Fruit|Black seeds|Pulp|Sweet
 LYCHEE|Fruit|China|Red shell|White pulp
@@ -277,22 +274,16 @@ TAMARIND|Pod|Sweet and sour|Drink|Pulp
 PAPRIKA|Red|Powder|Chorizo|Hungary
 TURMERIC|Yellow|Root|Curry|Spice
 ANISE|Liqueur|Star|Seed|Sweet
-CARDAMOM|Spice|Pod|Green|India
 SHALLOT|Vegetable|Small onion|French|Purple
 CHARD|Leaf|Vegetable|Stalk|Swiss
-YAM|Tuber|Root|Soup|Caribbean
-SWEETCORN|Maize|Ear|Kernels|Butter
 KIDNEYBEAN|Legume|Red|Chilli|Pod
 BROADBEAN|Legume|Pod|Green|Fava
-AMARANTH|Grain|Andes|Cereal|Healthy
 BARLEY|Cereal|Beer|Grain|Malt
 RYE|Cereal|Bread|Grain|Whisky
 MILLET|Cereal|Birds|Grain|Small
-GROUNDNUT|Monkey nut|Butter|Shell|Legume
 BRAZILNUT|Nut|Big shell|Amazon|Snack
 PINENUT|Pine|Seed|Pesto|Cone
 SESAME|Seed|Bun|Oil|Open
-FLAXSEED|Linseed|Seed|Fibre|Oil
 CHIA|Seed|Pudding|Water|Omega
 CHIHUAHUA|Dog|Tiny|Mexico|Yappy
 DALMATIAN|Dog|Spots|101|Firefighters
@@ -302,7 +293,6 @@ DOBERMAN|Dog|Guard|Black|Ears
 BEAGLE|Dog|Snoopy|Sniffer|Ears
 GREYHOUND|Dog|Fast|Racing|Slim
 BOXER|Dog|Snout|German|Playful
-DACHSHUND|Sausage dog|Long|Short legs|German
 HUSKY|Dog|Sled|Blue eyes|Snow
 LABRADOR|Dog|Guide|Golden|Swimmer
 MASTIFF|Dog|Huge|Guard|Livestock
@@ -318,11 +308,9 @@ CHOPSTICKS|Chinese food|Sushi|Pair|Wood
 MUG|Cup|Coffee|Handle|Breakfast
 GRINDER|Coffee|Pepper|Grind|Crank
 TONGS|Pincers|Blacksmith|Grab|Barbecue
-RASP|File|Wood|Scrape|Carpenter
 SICKLE|Reap|Curved|Wheat|Hammer
 BILLHOOK|Hooked blade|Hedge|Cut|Farm tool
 MACHETE|Jungle|Cut|Cane|Blade
-GASKET|Seal|Ring|Rubber|Leak
 PUTTY|Cracks|Wall|Fill|Paste
 GLOVES|Hands|Cold|Fingers|Pair
 BEANIE|Wool|Head|Cold|Bobble
@@ -471,7 +459,6 @@ FRISBEE|Disc|Throw|Beach|Dog
 TEETERTOTTER|Park|Up and down|Children|Plank
 BASSDRUM|Drum|Big|Kick|Band
 CYMBALS|Drum kit|Metal|Crash|Clash
-PANPIPES|Flute|Andes|Reeds|Wind
 TIMPANI|Drum|Orchestra|Copper|Kettle
 SCOOTER|Wheels|Handlebar|Electric|Kick
 LONGBOARD|Skate|Board|Wheels|Cruise

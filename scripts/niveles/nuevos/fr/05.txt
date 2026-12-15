@@ -250,8 +250,6 @@ TREMBLE|Arbre|Feuilles|Peuplier|Frémir
 ORME|Arbre|Feuilles|Bois|Graphiose
 CYPRES|Arbre|Cimetière|Colonne|Conifère
 EUCALYPTUS|Koala|Australie|Arôme|Arbre
-FROMAGER|Arbre sacré|Maya|Kapok|Tropical
-JACARANDA|Fleurs lilas|Arbre|Violet|Printemps
 SPHAIGNE|Mousse|Tourbière|Humide|Marais
 DAHLIA|Fleur|Mexique|Pétales|Jardin
 PENSEE|Fleur|Violette|Jardin|Réflexion
@@ -262,7 +260,6 @@ CLEMATITE|Grimpante|Mauve|Pergola|Treillage
 LOTUS|Fleur|Eau|Bouddha|Inde
 NENUPHAR|Étang|Feuille|Flotter|Grenouille
 CASSIS|Baie noire|Petite|Crème de|Kir
-LULO|Naranjilla|Fruit|Colombie|Jus
 COROSSOL|Fruit|Épines|Pulpe blanche|Jus
 CHERIMOLE|Fruit|Graines noires|Pulpe|Sucré
 LONGANE|Fruit|Asie|Œil de dragon|Pulpe blanche
@@ -277,22 +274,16 @@ TAMARIN|Gousse|Aigre-doux|Boisson|Pulpe
 PAPRIKA|Rouge|Poudre|Chorizo|Hongrie
 CURCUMA|Jaune|Racine|Curry|Épice
 ANIS|Pastis|Étoile|Graine|Doux
-CARDAMOME|Épice|Gousse|Verte|Inde
 ECHALOTE|Légume|Petit oignon|Sauce|Violette
 BLETTE|Feuille|Légume|Côte|Verte
-IGNAME|Tubercule|Racine|Soupe|Antilles
-MAISDOUX|Maïs|Grains|Boîte|Salade
 FLAGEOLET|Légume sec|Vert|Gigot|Cosse
 POISCHICHE|Légumineuse|Houmous|Couscous|Rond
-AMARANTE|Grain|Andes|Céréale|Sain
 ORGE|Céréale|Bière|Grain|Malt
 SEIGLE|Céréale|Pain|Grain|Whisky
 MILLET|Céréale|Oiseaux|Grain|Petit
-ARACHIDE|Huile|Beurre|Coque|Apéritif
 NOIXDECAJOU|Fruit sec|Courbée|Apéritif|Anacarde
 PIGNONDEPIN|Graine|Pesto|Pin parasol|Pomme de pin
 SESAME|Graine|Pain|Huile|Ouvre-toi
-GRAINEDELIN|Graine|Fibre|Huile|Oméga
 CHIA|Graine|Pudding|Eau|Oméga
 CHIHUAHUA|Chien|Minuscule|Mexique|Aboyeur
 DALMATIEN|Chien|Taches|101|Pompiers
@@ -302,7 +293,6 @@ DOBERMANN|Chien|Garde|Noir|Oreilles
 BEAGLE|Chien|Snoopy|Flair|Oreilles
 LEVRIER|Chien|Rapide|Courses|Mince
 BOXER|Chien|Museau|Allemand|Joueur
-TECKEL|Chien saucisse|Long|Pattes courtes|Allemand
 HUSKY|Chien|Traîneau|Yeux bleus|Neige
 LABRADOR|Chien|Guide|Doré|Nageur
 MATIN|Chien|Grand|Garde|Troupeau
@@ -318,11 +308,9 @@ BAGUETTES|Chinois|Sushi|Paire|Bois
 BOL|Soupe|Céréales|Petit-déjeuner|Chocolat
 MOULIN|Café|Poivre|Moudre|Manivelle
 TENAILLES|Pince|Forgeron|Saisir|Clous
-RAPE|Lime|Bois|Gratter|Menuisier
 FAUCILLE|Moissonner|Courbe|Blé|Marteau
 FAUX|Mort|Longue lame|Faucher|Herbe
 MACHETTE|Jungle|Couper|Canne|Lame
-RONDELLE|Écrou|Anneau|Métal|Boulon
 MASTIC|Fissures|Mur|Boucher|Pâte
 MITAINES|Mains|Froid|Sans doigts|Laine
 TUQUE|Laine|Tête|Froid|Québec
@@ -471,7 +459,6 @@ FRISBEE|Disque|Lancer|Plage|Chien
 BASCULE|Parc|Monter descendre|Enfants|Planche
 GROSSECAISSE|Tambour|Grand|Pédale|Fanfare
 CYMBALES|Batterie|Métal|Choc|Frapper
-FLUTEDEPAN|Flûte|Andes|Roseaux|Vent
 TIMBALES|Tambour|Orchestre|Cuivre|Chaudron
 TROTTINETTE|Roues|Guidon|Électrique|Pied
 SKATEBOARD|Planche|Roulettes|Figures|Rampe

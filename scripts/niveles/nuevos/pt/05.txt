@@ -250,8 +250,6 @@ LAGUNA|Água|Lago salgado|Mar|Margem
 OLMO|Árvore|Folhas|Madeira|Europa
 CIPRESTE|Árvore|Cemitério|Coluna|Conífera
 EUCALIPTO|Coala|Austrália|Aroma|Árvore
-SUMAÚMA|Árvore sagrada|Maia|Paina|Tropical
-JACARANDÁ|Flores lilás|Árvore|Roxo|Primavera
 BROMÉLIA|Planta|Tropical|Água|Folhas
 DÁLIA|Flor|México|Pétalas|Jardim
 LILÁS|Flor|Roxo|Cor|Arbusto
@@ -262,7 +260,6 @@ BUGANVÍLIA|Trepadeira|Fúcsia|Muro|Flores
 LÓTUS|Flor|Água|Buda|Índia
 NENÚFAR|Lago|Folha|Flutuar|Sapo
 GROSELHA|Fruta vermelha|Pequena|Geleia|Ácida
-LULO|Naranjilla|Fruta|Colômbia|Suco
 GRAVIOLA|Fruta|Espinhos|Polpa branca|Suco
 CHERIMÓIA|Fruta|Sementes pretas|Polpa|Doce
 LICHIA|Fruta|China|Casca vermelha|Polpa branca
@@ -277,22 +274,16 @@ TAMARINDO|Vagem|Agridoce|Suco|Polpa
 PÁPRICA|Vermelha|Pó|Linguiça|Pimentão
 CÚRCUMA|Amarela|Raiz|Curry|Açafrão-da-terra
 ANIS|Licor|Estrela|Semente|Doce
-CARDAMOMO|Especiaria|Vagem|Verde|Índia
 ALHO PORÓ|Verdura|Sopa|Cebola comprida|Verde
 CHICÓRIA|Folha|Verdura|Amarga|Salada
-CARÁ|Tubérculo|Raiz|Sopa|Roxo
-SABUGO|Milho|Grãos|Miolo|Pamonha
 LENTILHA|Grão|Ano novo|Sopa|Leguminosa
 FAVA|Leguminosa|Vagem|Verde|Grão
-AMARANTO|Grão|Andes|Cereal|Saudável
 CEVADA|Cereal|Cerveja|Grão|Malte
 CENTEIO|Cereal|Pão|Grão|Uísque
 PAINÇO|Cereal|Pássaros|Grão|Pequeno
-PÉ DE MOLEQUE|Doce|Festa junina|Rapadura|Crocante
 MACADÂMIA|Noz|Havaí|Redonda|Crocante
 PINHÃO|Araucária|Semente|Festa junina|Cozido
 GERGELIM|Semente|Pão|Óleo|Sésamo
-LINHAÇA|Linho|Semente|Fibra|Óleo
 CHIA|Semente|Pudim|Água|Ômega
 CHIHUAHUA|Cachorro|Pequeno|México|Latidor
 DÁLMATA|Cachorro|Manchas|101|Bombeiros
@@ -302,7 +293,6 @@ DOBERMANN|Cachorro|Guarda|Preto|Orelhas
 BEAGLE|Cachorro|Snoopy|Faro|Orelhas
 GALGO|Cachorro|Rápido|Corridas|Magro
 BOXER|Cachorro|Focinho|Alemão|Brincalhão
-DACHSHUND|Salsicha|Comprido|Patas curtas|Alemão
 HUSKY|Cachorro|Trenó|Olhos azuis|Neve
 LABRADOR|Cachorro|Guia|Dourado|Nadador
 MASTIM|Cachorro|Grande|Guarda|Gado
@@ -318,11 +308,9 @@ HASHI|Comida japonesa|Sushi|Par|Palitos
 CUMBUCA|Bol|Sopa|Cereal|Açaí
 MOEDOR|Café|Pimenta|Moer|Manivela
 TENAZ|Pinça|Ferreiro|Agarrar|Brasas
-GROSA|Lima|Madeira|Raspar|Carpinteiro
 FOICE|Ceifar|Curva|Trigo|Martelo
 GADANHA|Morte|Lâmina longa|Ceifar|Capim
 FACÃO|Mata|Cortar|Cana|Lâmina
-ARRUELA|Porca|Anel|Metal|Parafuso
 MASSA|Rachaduras|Parede|Tapar|Pasta
 MITENES|Mãos|Frio|Sem dedos|Lã
 GORRO|Lã|Cabeça|Frio|Pompom
@@ -471,7 +459,6 @@ FRISBEE|Disco|Lançar|Praia|Cachorro
 SOBE E DESCE|Parque|Crianças|Tábua|Equilíbrio
 BUMBO|Tambor|Grande|Bateria|Escola de samba
 CHIMBAL|Bateria|Metal|Pedal|Baterista
-FLAUTA DE PÃ|Flauta|Andes|Canas|Sopro
 TIMBALES|Tambor|Orquestra|Cobre|Salsa
 PATINETE|Rodas|Guidão|Elétrico|Pé
 SKATISTA|Prancha|Rodinhas|Manobras|Pista

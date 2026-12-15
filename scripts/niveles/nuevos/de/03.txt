@@ -325,7 +325,6 @@ BANJO|Saiten|Country|Rund|Zupfen
 KLARINETTE|Holzblas|Rohrblatt|Schwarz|Jazz
 KONTRABASS|Tief|Saiten|Jazz|Riesig
 KORNETT|Blech|Ventile|Kleine Trompete|Kapelle
-FAGOTT|Holzblas|Tief|Lang|Orchester
 SCHALMEI|Mittelalter|Holzblas|Laut|Markt
 GONG|Schlagen|Metall|Rund|Asien
 MANDOLINE|Saiten|Italien|Klein|Plektrum

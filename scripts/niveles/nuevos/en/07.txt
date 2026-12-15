@@ -1,4 +1,3 @@
-# 3501
 SWEEPER|Broom|Street|Cleaning|Dry leaves
 HAIRDRESSER|Scissors|Haircut|Hairdryer|Hairstyle
 GRAVEDIGGER|Cemetery|Shovel|Tomb|Burial
@@ -11,7 +10,6 @@ TSARINA|Crown|Empire|Russia|Catherine
 TSAR|Russia|Romanov|Crown|Saint Petersburg
 SULTAN|Ottoman|Palace|Harem|Turban
 SHEIKH|Arab|Oil|Desert|Robe
-CALIPH|Baghdad|Islam|Ruler|Umayyad
 MUSKETEER|Sword|Dumas|D'Artagnan|King
 HUNTER|Shotgun|Prey|Forest|Trophy
 ADVENTURER|Map|Jungle|Journey|Compass
@@ -63,10 +61,8 @@ HOOK|Hang|Pirate|Crane|Fishing
 WIRE|Metal|Thin|Fence|Barbed
 BINOCULARS|Far|Lenses|Birds|See
 PERISCOPE|Submarine|Mirrors|Look|Surface
-SEXTANT|Navigation|Stars|Angle|Sailor
 WEATHERVANE|Wind|Roof|Rooster|Direction
 LIGHTNING ROD|Bolt|Storm|Building|Franklin
-ANEMOMETER|Wind|Speed|Measure|Meteorology
 POSTCARD|Mail|Trip|Photo|Stamp
 TELEGRAM|Morse|Message|Urgent|Old
 PARCEL|Box|Shipping|Post|Courier
@@ -99,7 +95,6 @@ SNORKEL|Tube|Diving|Breathe|Mask
 WETSUIT|Suit|Surf|Diving|Cold
 BUOY|Sea|Float|Signal|Anchor
 GARLAND|Party|Decoration|Lights|Hang
-# 3601
 LASSO|Rope|Cowboy|Rodeo|Catch
 MASK|Carnival|Face|Costume|Hide
 SLINGSHOT|Rubber|Stone|Shoot|Mischief
@@ -179,7 +174,6 @@ ISRAEL|Jerusalem|Tel Aviv|Dead Sea|Middle East
 JORDAN|Amman|Petra|Dead Sea|Desert
 QATAR|Doha|World Cup 2022|Gulf|Gas
 KUWAIT|Gulf|Oil|Emirate|Desert
-OMAN|Muscat|Sultanate|Frankincense|Gulf
 YEMEN|Sanaa|Coffee|Mocha|Arabia
 SUDAN|Khartoum|Nile|Africa|Desert
 LIBYA|Tripoli|Sahara|Oil|Mediterranean
@@ -200,7 +194,6 @@ MALAYSIA|Kuala Lumpur|Petronas Towers|Borneo|Asia
 SINGAPORE|City-state|Lion|Marina Bay|Asia
 BAHAMAS|Nassau|Caribbean|Islands|Beaches
 PADEL|Paddle|Wall|Court|Doubles
-# 3701
 BADMINTON|Shuttlecock|Racket|Net|Feather
 ROUNDERS|Bat|England|School|Bases
 KENDO|Japan|Bamboo sword|Armor|Martial art
@@ -210,7 +203,6 @@ HIKING|Mountain|Boots|Trail|Walk
 RAFTING|River|Raft|Rapids|Paddle
 SNOWBOARD|Snow|Board|Slope|Jumps
 PARKOUR|Jump|Walls|City|Stunts
-BIATHLON|Skiing|Rifle|Shooting|Winter
 RELAY|Baton|Race|Team|Four
 CURLING|Ice|Stone|Broom|Slide
 RACQUETBALL|Racket|Wall|Ball|Indoor court
@@ -222,13 +214,9 @@ BALALAIKA|Russia|Triangle|Strings|Folk
 BANDONEON|Tango|Bellows|Argentina|Buttons
 FRENCH HORN|Brass|Orchestra|Coiled|Valves
 GLOCKENSPIEL|Bars|Metal|Mallets|Bells
-VIBRAPHONE|Bars|Metal|Jazz|Vibration
-CARILLON|Bells|Tower|Melody|Church
-HARPSICHORD|Keyboard|Baroque|Strings|Bach
 OCARINA|Clay|Wind|Holes|Zelda
 FIDDLE|Strings|Bow|Folk|Country music
 CONGA|Drum|Cuba|Hands|Percussion
-THEREMIN|Electronic|Antennas|Hands|Science fiction
 WISDOM TOOTH|Tooth|Chew|Back|Dentist
 FANG|Tooth|Vampire|Wolf|Sharp
 PALM|Hand|Lines|Clap|Reading
@@ -255,11 +243,9 @@ PIERCING|Ear|Nose|Ring|Pierce
 FATA MORGANA|Desert|Illusion|Heat|Fake water
 ABYSS|Deep|Void|Fall|Dark
 FJORD|Norway|Glacier|Sea|Mountains
-TAIGA|Forest|Siberia|Conifers|Cold
 PAMPAS|Argentina|Plain|Gaucho|Grass
 SHORE|River|Sea|Edge|Sand
 SLEET|Rain|Snow|Cold|Winter
-PULSAR|Star|Neutrons|Radio|Pulses
 ORION|Hunter|Constellation|Belt|Stars
 URSA MAJOR|Constellation|Plough|Bear|North
 WAVE|Sea|Surf|Foam|Beach
@@ -297,11 +283,7 @@ STEM|Flower|Plant|Leaves|Trunk
 SEPAL|Flower|Green|Bud|Calyx
 PRICKLE|Rose|Prick|Cactus|Point
 SPROUT|Seed|Grow|Green|Spring
-PUFFIN|Bird|Beak|Iceland|Cliff
-IBIS|Bird|Egypt|Curved beak|Swamp
 PEACOCK|Bird|Tail|Feathers|Fan
-CASSOWARY|Bird|Australia|Casque|Runner
-# 3801
 SEA LION|Seal|Whiskers|Flippers|Circus
 EARWIG|Insect|Pincers|Tail|Garden
 DODO|Bird|Extinct|Mauritius|Flightless
@@ -313,7 +295,6 @@ FALLOW DEER|Deer|Spots|Antlers|Park
 PANGOLIN|Scales|Ants|Ball|Africa
 WALLABY|Kangaroo|Small|Australia|Hop
 MANDRILL|Monkey|Face|Colors|Red nose
-GIBBON|Ape|Long arms|Asia|Sing
 BONOBO|Ape|Congo|Chimpanzee|Peaceful
 WARTHOG|Boar|Tusks|Savanna|Pumbaa
 CUCKOO|Bird|Clock|Other nests|Spring
@@ -328,16 +309,13 @@ ORPHEUS|Lyre|Eurydice|Underworld|Music
 CERBERUS|Dog|Three heads|Underworld|Guardian
 SATYR|Goat|Forest|Flute|Dionysus
 MUSE|Inspiration|Art|Nine|Poet
-GOLEM|Clay|Giant|Prague|Creature
 OSIRIS|Egypt|God|Death|Mummy
 ANUBIS|Egypt|Jackal|Mummies|God
 HORUS|Egypt|Falcon|Eye|God
 GANESHA|India|Elephant|God|Wisdom
 LEPRECHAUN|Ireland|Goblin|Gold|Clover
 GALLEON|Ship|Sails|Treasure|Spain
-RICKSHAW|Cart|Pull|Asia|Passenger
 MONORAIL|Train|One rail|Elevated|Airport
-SCHOONER|Sailboat|Masts|Ship|Fishing
 CHAINSAW|Cut|Tree|Lumberjack|Engine
 STERN|Ship|Back|Rudder|Bow
 PROW|Ship|Front|Figurehead|Stern
@@ -346,7 +324,6 @@ PORT SIDE|Ship|Left|Red|Larboard
 STARBOARD|Ship|Right|Green|Port
 DECK|Ship|Floor|Sailors|Scrub
 CABIN|Ship|Sleep|Bunk|Cruise
-KEEL|Ship|Bottom|Hull|Stability
 SHIPWRECK|Ship|Sink|Titanic|Remains
 PAGODA|Tower|China|Temple|Tiers
 MONOLITH|Stone|Single block|Ancient|Stonehenge
@@ -388,8 +365,6 @@ MUSKET|Weapon|Gunpowder|Old|Soldier
 RIFLE|Weapon|Long barrel|Scope|Shot
 TORPEDO|Submarine|Explosive|Water|Ship
 BAYONET|Gun|Blade|Soldier|Point
-QUIVER|Arrows|Archer|Back|Case
-WATCHTOWER|Tower|Lookout|High|Wall
 PLASMA|State|Gas|Blood|Television
 FUSION|Join|Nucleus|Sun|Energy
 VOLT|Electricity|Unit|Voltage|Battery
@@ -402,7 +377,6 @@ FURLONG|Distance|Horse racing|Unit|Eighth
 FATHOM|Depth|Sea|Six feet|Unit
 BOWLINE|Rope|Tie|Loop|Sailor
 TON|Thousand kilos|Weight|Truck|Heavy
-# 3901
 STATISTICS|Data|Charts|Average|Survey
 PROBABILITY|Chance|Dice|Percentage|Likely
 POLYNOMIAL|Mathematics|Unknown|Terms|Degree
@@ -436,7 +410,6 @@ CROSSWORD|Squares|Words|Newspaper|Clues
 SUDOKU|Numbers|Nine|Squares|Japan
 ONYX|Stone|Black|Jewel|Polished
 AGATE|Stone|Bands|Colors|Marble
-TOURMALINE|Gem|Colors|Crystal|Pink
 AQUAMARINE|Gem|Blue|Sea|Beryl
 BASALT|Rock|Volcanic|Black|Lava
 PUMICE|Stone|Floats|Volcano|Feet
@@ -450,7 +423,6 @@ WEEKEND|Saturday|Sunday|Rest|Friday
 MARDI GRAS|Costumes|New Orleans|Beads|February
 VALENTINE|Love|Hearts|February|Roses
 RAMADAN|Fasting|Islam|Moon|Month
-DIWALI|India|Lights|Candles|Festival
 MAGENTA|Color|Pink|Fuchsia|Printer
 BURGUNDY|Color|Wine|Dark red|France
 BANQUET|Food|Party|Table|Guests
