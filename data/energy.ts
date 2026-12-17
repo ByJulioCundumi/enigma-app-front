@@ -18,8 +18,10 @@ export const levelReward = (isVip: boolean) => LEVEL_REWARD * (isVip ? VIP_LEVEL
 /** Energía por ver un anuncio (opcional). */
 export const AD_REWARD = 10;
 /** Regalo de energía de Plus: como no ven anuncios con premio, cada cierto tiempo pueden reclamar esta energía a mano. */
-export const GIFT_REWARD = 30;
-export const GIFT_INTERVAL_MS = 30 * 60 * 1000;
+export const GIFT_REWARD = 20;
+export const GIFT_INTERVAL_MS = 30 * 1000;
+/** Los datos del regalo para el texto «giftPerk». */
+export const GIFT_TEXT = { r: GIFT_REWARD, s: GIFT_INTERVAL_MS / 1000 };
 /** Regalo único para quien compró el VIP cuando incluía energía ilimitada. */
 export const LEGACY_VIP_GIFT = 500;
 /** Cuántas compras acreditadas se recuerdan para no sumar dos veces la misma. */
@@ -51,7 +53,9 @@ export interface EnergyState {
  * Única regla de la espera: si no alcanza para jugar corre el reloj, y al terminar
  * la energía vuelve a MAX_ENERGY. Usa la hora real, así que cuenta con la app cerrada.
  */
-export const settleEnergy = (state: EnergyState, now: number): EnergyState => {
+export const settleEnergy = (saved: EnergyState, now: number): EnergyState => {
+  // Una espera de regalo más larga que el intervalo (guardada cuando era de 30 minutos, o con el reloj atrasado) se acorta.
+  const state = (saved.giftReadyAt ?? 0) > now + GIFT_INTERVAL_MS ? { ...saved, giftReadyAt: now + GIFT_INTERVAL_MS } : saved;
   const energy = Number.isFinite(state.energy) ? Math.max(0, state.energy) : MAX_ENERGY;
   const wait = state.fastRefill ? VIP_COOLDOWN_MS : COOLDOWN_MS;
   if (energy >= ENERGY_COST) return { ...state, energy, cooldownEndsAt: null };

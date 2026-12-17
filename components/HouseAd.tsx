@@ -4,7 +4,7 @@ import { Image, Modal, Pressable, ScrollView, StyleSheet, View } from "react-nat
 import Animated, { FadeIn, ZoomIn } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { AD_REWARD } from "@/data/energy";
+import { AD_REWARD, GIFT_TEXT } from "@/data/energy";
 import { useAppActive } from "@/hooks/useAppActive";
 import type { TextKey } from "@/i18n/texts";
 import { useText } from "@/i18n/useText";
@@ -27,7 +27,7 @@ const PERKS: { icon: IconName; text: TextKey }[] = [
   { icon: "ban", text: "noAds" },
   { icon: "timer", text: "refillTitle" },
   { icon: "bolt", text: "boostTitle" },
-  { icon: "star", text: "giftTitle" },
+  { icon: "star", text: "giftPerk" },
 ];
 
 /**
@@ -109,7 +109,9 @@ function HouseAdScreen({ kind }: { kind: keyof typeof SECONDS }) {
                 <Tile size={40} look="gold">
                   <Icon name={icon} size={20} color={colors.navy} />
                 </Tile>
-                <Txt style={styles.perkText}>{t(text)}</Txt>
+                <Txt style={styles.perkText} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8}>
+                  {t(text, GIFT_TEXT)}
+                </Txt>
                 <Icon name="check" size={20} color={colors.green} />
               </View>
             ))}

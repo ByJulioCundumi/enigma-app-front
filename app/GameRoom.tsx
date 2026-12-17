@@ -20,7 +20,7 @@ import { useShareImage } from "@/hooks/useShareImage";
 import { useLevelTimer } from "@/hooks/useLevelTimer";
 import { useText } from "@/i18n/useText";
 import { GAME_AD_EVERY_MS } from "@/services/ads";
-import { playEffect, setMusicTrack } from "@/services/sound";
+import { playEffect, setMusicTrack, setTicking } from "@/services/sound";
 import { shareWithLink } from "@/services/share";
 import { playInterstitial, spendEnergy } from "@/store/actions";
 import { addEnergy, levelCompleted, openModal } from "@/store/slices";
@@ -29,6 +29,8 @@ import { useAppDispatch, useAppSelector } from "@/store/store";
 const EXTRA_SECONDS = 60;
 /** Tiempo para ver la palabra en verde antes de la pantalla de nivel superado. */
 const CELEBRATE_MS = 900;
+/** Tiempo para ver que se perdió el nivel antes del anuncio. */
+const LOSE_AD_DELAY_MS = 1200;
 
 type Status = "playing" | "solved" | "lost";
 
@@ -71,7 +73,9 @@ export default function GameRoom() {
   /** Tecla que llenó cada casilla (null si está vacía o la puso una pista). */
   const [sources, setSources] = useState<(number | null)[]>(() => level.letters.map(() => null));
   const [locked, setLocked] = useState<boolean[]>(() => level.letters.map(() => false));
-  const [keys, setKeys] = useState<Key[]>(() => buildKeyboard(level.letters, fillers).map((letter) => ({ letter, used: false })));
+  const [keys, setKeys] = useState<Key[]>(
+    () => buildKeyboard(level.letters, fillers).map((letter) => ({ letter, used: false }))
+  );
   const [selected, setSelected] = useState(0);
   const [validation, setValidation] = useState<ValidationState>("idle");
   const [extraTimes, setExtraTimes] = useState(0);
@@ -79,20 +83,27 @@ export default function GameRoom() {
   const [hintsUsed, setHintsUsed] = useState(0);
   /** Segundos que se tardó en acertar; se muestra en la pantalla de nivel superado. */
   const [solvedIn, setSolvedIn] = useState(0);
+  const [adDue, setAdDue] = useState(false);
   const [showWin, setShowWin] = useState(false);
   const [shake] = useState(() => new Animated.Value(0));
   const keyboardRows = useMemo(() => toRows(keys), [keys]);
 
-  const baseTime = levelTime(level.letters.length);
-  // El reloj se detiene con una ventana abierta, un anuncio a la vista, la app en segundo plano o al cambiar de nivel.
-  const running = status === "playing" && !modalOpen && !adShowing && appActive && !changing;
-  const timer = useLevelTimer(baseTime, running, () => {
-    setStatus("lost");
-    setMusicTrack(null);
-    playEffect("fail");
-    Vibration.vibrate(300);
-  });
-  const totalTime = baseTime + extraTimes * EXTRA_SECONDS;
+  const playing = status === "playing";
+  // El reloj no se detiene nunca: solo espera, la primera vez, a que se cierre el tutorial.
+  const timer = useLevelTimer(
+    { endsAt: null, total: levelTime(level.letters.length) },
+    playing,
+    () => {
+      setStatus("lost");
+      if (!isVip) setAdDue(true);
+      // Si el tiempo se acabó mientras estaba en otra app, el golpe lo verá al volver, sin vibrarle fuera del juego.
+      if (!appActive) return;
+      playEffect("fail");
+      Vibration.vibrate(300);
+    }
+  );
+  const started = timer.clock.endsAt !== null;
+  const { endsAt } = timer.clock;
   // El VIP ve los mismos precios que todos, para que la partida se vea igual, pero spendEnergy no le descuenta nada.
   const cost = ENERGY_COST;
   // Cada ayuda duplica su precio con cada uso en el nivel; al pasar o reintentar vuelve a empezar.
@@ -101,15 +112,18 @@ export default function GameRoom() {
 
   /* ---------- Ciclo de vida ---------- */
 
+  // Una sola salida: con dos toques seguidos (o el botón y «atrás» a la vez) se navegaría dos veces.
+  const leaving = useRef(false);
+  // Salir cierra el nivel: el reloj acaba aquí y «Jugar» empieza otra partida.
   const goHome = () => {
-    if (changing) return;
+    if (changing || leaving.current) return;
+    leaving.current = true;
     playEffect("wind");
     router.replace("/");
   };
   const onBack = useEffectEvent(goHome);
 
   useEffect(() => {
-    setMusicTrack("game");
     const subscription = BackHandler.addEventListener("hardwareBackPress", () => {
       onBack();
       return true;
@@ -117,19 +131,47 @@ export default function GameRoom() {
     return () => subscription.remove();
   }, []);
 
-  // Anuncio cada 2 minutos de juego; la cuenta vuelve a empezar con cada ventana, anuncio, pausa o nivel nuevo.
+  // Aquí no hay música: el protagonista es el tic tac.
+  useEffect(() => setMusicTrack(null), []);
+
+  // Tic tac mientras corre el tiempo, cada vez más rápido, también con una ventana abierta; con un anuncio a la vista calla.
   useEffect(() => {
-    if (isVip || !running) return;
-    const interval = setInterval(() => dispatch(playInterstitial()), GAME_AD_EVERY_MS);
+    setTicking(playing && !adShowing ? endsAt : null);
+    return () => setTicking(null);
+  }, [playing, endsAt, adShowing]);
+
+  // Toca anuncio cada 2 minutos desde que empieza el nivel y cada vez que se pierde (ver onExpire).
+  useEffect(() => {
+    if (isVip || !playing) return;
+    const interval = setInterval(() => setAdDue(true), GAME_AD_EVERY_MS);
     return () => clearInterval(interval);
-  }, [isVip, running, dispatch]);
+  }, [isVip, playing, index]);
+
+  // Sale en cuanto no tape otra cosa: una ventana, un anuncio con premio o el menú de compartir. El reloj sigue.
+  const showAd = adDue && !isVip && status !== "solved" && appActive && !modalOpen && !adShowing;
+  useEffect(() => {
+    if (!showAd) return;
+    const timeout = setTimeout(() => {
+      setAdDue(false);
+      dispatch(playInterstitial());
+    }, playing ? 0 : LOSE_AD_DELAY_MS);
+    return () => clearTimeout(timeout);
+  }, [showAd, playing, dispatch]);
 
   useEffect(() => {
     if (!tutorialSeen) dispatch(openModal("tutorial"));
   }, [tutorialSeen, dispatch]);
 
-  /** Deja el nivel `i` listo para jugar desde cero. */
-  const setup = (i: number) => {
+  // Primer nivel: el tiempo empieza al cerrar el tutorial. En los demás, al entrar.
+  const startClock = useEffectEvent(() => {
+    if (!started) timer.start(timer.clock.total);
+  });
+  useEffect(() => {
+    if (tutorialSeen) startClock();
+  }, [tutorialSeen]);
+
+  /** Deja el nivel `i` listo para jugar; con `keepClock`, sin devolver el tiempo ni las ayudas gastadas. */
+  const setup = (i: number, keepClock = false) => {
     const next = getLevel(language, i, order);
     setBoxes(next.letters.map(() => ""));
     setSources(next.letters.map(() => null));
@@ -137,20 +179,21 @@ export default function GameRoom() {
     setKeys(buildKeyboard(next.letters, fillers).map((letter) => ({ letter, used: false })));
     setSelected(0);
     setValidation("idle");
+    if (keepClock) return;
+    setAdDue(false);
     setExtraTimes(0);
     setHintsUsed(0);
     setShowWin(false);
-    timer.reset(levelTime(next.letters.length));
+    timer.start(levelTime(next.letters.length));
     setStatus("playing");
-    setMusicTrack("game");
   };
 
-  // Si cambian el idioma desde un popup, el nivel se rehace en el idioma nuevo.
+  // Si cambian el idioma desde un popup, el nivel se rehace en el idioma nuevo y el reloj sigue.
   const firstLanguage = useRef(language);
   useEffect(() => {
     if (firstLanguage.current === language) return;
     firstLanguage.current = language;
-    setup(index);
+    setup(index, true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [language]);
 
@@ -176,8 +219,7 @@ export default function GameRoom() {
     }
     setValidation("correct");
     setStatus("solved");
-    setSolvedIn(Math.max(0, totalTime - timer.left));
-    setMusicTrack(null);
+    setSolvedIn(Math.max(0, timer.clock.total - timer.left));
     playEffect("win");
     dispatch(levelCompleted(index));
     // Premio por acertar: 1 de energía, 5 con VIP.
@@ -324,10 +366,11 @@ export default function GameRoom() {
     shareWithLink(t("shareLevelMessage", { n: formatLevel(level.number), c: clues }), t("shareLevel"));
   };
 
-  /** La imagen del desafío: pistas, casillas vacías (nunca la respuesta) y el QR de Google Play. */
+  /** La imagen del desafío: el nivel, las pistas, casillas vacías (nunca la respuesta) y el QR de Google Play. */
   const shareLevel = () =>
     share(
       {
+        level: level.number,
         clues: level.clues,
         letters: level.letters.length,
         question: t("whatWord"),
@@ -346,7 +389,8 @@ export default function GameRoom() {
 
   const short = height < 700;
   const { ref: cardAreaRef, area: cardArea, onLayout } = useArea();
-  const card = cardSize(Math.min(width - 28, 500), cardArea.height);
+  // Algo menor que su hueco, para que respire entre el reloj y las casillas.
+  const card = cardSize(Math.min(width - 28, 500) * 0.95, cardArea.height * 0.96);
   /** Ancho útil dentro de los paneles. */
   const inner = Math.min(width - 28, 520) - 2 * (PANEL_PADDING + 2);
 
@@ -371,7 +415,18 @@ export default function GameRoom() {
             />
           )}
           {status === "lost" && (
-            <LoseScreen number={level.number} length={Array.from(level.word).length} cost={cost} onRetry={retry} onHome={goHome} />
+            <LoseScreen
+              number={level.number}
+              clues={level.clues}
+              letters={boxes}
+              locked={locked}
+              seconds={timer.clock.total}
+              hints={hintsUsed}
+              cost={cost}
+              busy={!isVip && (adDue || adShowing)}
+              onRetry={retry}
+              onHome={goHome}
+            />
           )}
         </>
       }
@@ -379,7 +434,7 @@ export default function GameRoom() {
       {shareStage}
       <TopBar onBack={goHome} hideVip center={<Ribbon small label={t("levelLabel")} number={level.number} />} />
       <View style={[styles.body, { gap: short ? 8 : 12, paddingTop: short ? 8 : 12 }]}>
-        <TimeBar timeLeft={timer.left} totalTime={Math.max(totalTime, timer.left)} />
+        <TimeBar timeLeft={timer.left} totalTime={timer.clock.total} />
         <View ref={cardAreaRef} style={styles.cardArea} onLayout={onLayout}>
           {cardArea.height > 0 && (
             <LevelCard number={level.number} clues={level.clues} width={card.width} height={card.height} />
@@ -399,7 +454,6 @@ export default function GameRoom() {
           />
         </View>
         <GameActions
-          narrow={width < 390}
           hintCost={hintPrice}
           timeCost={timePrice}
           disabled={status !== "playing"}
@@ -428,10 +482,10 @@ const PANEL_PADDING = 10;
 const styles = StyleSheet.create({
   body: { flex: 1, width: "100%", maxWidth: 520, alignSelf: "center" },
   cardArea: { flex: 1, minHeight: 160, alignItems: "center", justifyContent: "center" },
-  // Respuesta y teclado, con el mismo marco que el tablero de pistas.
+  // Respuesta y teclado, con el mismo marco que el reloj.
   answer: {
-    paddingVertical: 8, paddingHorizontal: 4, borderRadius: 24, backgroundColor: colors.tray, borderWidth: 2,
-    borderColor: "#ffffff24",
+    paddingVertical: 7, paddingHorizontal: 4, borderRadius: 22, backgroundColor: colors.deck, borderWidth: 1.5,
+    borderColor: colors.deckLine,
   },
-  keys: { padding: PANEL_PADDING, borderRadius: 26, backgroundColor: colors.tray, borderWidth: 2, borderColor: "#ffffff24" },
+  keys: { padding: PANEL_PADDING, borderRadius: 22, backgroundColor: colors.deck, borderWidth: 1.5, borderColor: colors.deckLine },
 });

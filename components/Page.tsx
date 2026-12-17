@@ -5,7 +5,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Animated, {
   cancelAnimation, Easing, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
 } from "react-native-reanimated";
-import Svg, { Circle, Rect } from "react-native-svg";
+import Svg, { Rect } from "react-native-svg";
 
 import { colors, gradients } from "./theme";
 
@@ -36,27 +36,10 @@ export default function Page({ children, overlay, look = "game" }: Props) {
   );
 }
 
-/** Anillos grandes y suaves alrededor del centro, como en Focus: el fondo de las pantallas de resultado. */
-export const Backdrop = memo(function Backdrop() {
-  const { width, height } = useWindowDimensions();
-  const step = Math.hypot(width, height) / 9;
-  return (
-    <View style={styles.backdrop}>
-      <Svg width={width} height={height}>
-        {[1, 2, 3, 4, 5].map((n) => (
-          <Circle
-            key={n} cx={width / 2} cy={height * 0.48} r={step * n} stroke="#fff" strokeOpacity={0.11 - n * 0.015}
-            strokeWidth={step * 0.42} fill="none"
-          />
-        ))}
-      </Svg>
-    </View>
-  );
-});
-
 /**
- * Fondo del inicio y de la partida: una pared de fichas en diagonal, solo el contorno y casi transparente, que se
- * apaga hacia abajo y se desliza muy despacio. Recuerda al teclado de fichas sin competir con el tablero.
+ * Fondo de todas las pantallas (inicio, partida, resultados y anuncio propio): una pared de fichas en diagonal, solo el
+ * contorno y casi transparente, que se apaga hacia abajo y se desliza muy despacio. Recuerda al teclado de fichas sin
+ * competir con el tablero.
  */
 export const TileWall = memo(function TileWall() {
   const { width, height } = useWindowDimensions();

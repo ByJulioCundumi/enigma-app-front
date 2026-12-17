@@ -44,7 +44,7 @@ let lastInterstitialAt = 0;
 
 /**
  * Anuncio de pantalla completa (nunca para VIP); si no hay uno real (sin internet o en Expo Go), el propio de 15 s.
- * Mientras se ve, `ui.adShowing` detiene el reloj del nivel.
+ * Mientras se ve, `ui.adShowing` evita que salga otro encima.
  */
 export const playInterstitial = (): AppThunk<Promise<void>> => async (dispatch, getState) => {
   const { vip, ui } = getState();

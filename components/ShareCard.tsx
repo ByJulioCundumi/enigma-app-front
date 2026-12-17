@@ -6,6 +6,7 @@ import Svg, { G, Rect } from "react-native-svg";
 
 import { STORE_URL } from "@/services/share";
 import { Lens, wordSize } from "./LevelCard";
+import LevelMedal from "./LevelMedal";
 import Tile from "./Tile";
 import Txt from "./Txt";
 import { colors, gradients } from "./theme";
@@ -16,6 +17,8 @@ export const SHARE_HEIGHT = 450;
 const LOGO_RATIO = 300 / 1000;
 
 type Props = {
+  /** El nivel del jugador, que va en la ficha del centro. Sin él (la imagen del juego en general), lleva el «?». */
+  level?: number;
   clues: readonly string[];
   /** Cuántas letras tiene la respuesta: se dibujan las casillas vacías, nunca la palabra. */
   letters: number;
@@ -56,10 +59,10 @@ function Wall() {
 }
 
 /**
- * Imagen del desafío para compartir como publicación: logo, la pregunta, las cuatro pistas, las casillas de la
+ * Imagen del desafío para compartir como publicación: logo, la pregunta, las cuatro pistas con el nivel en el centro, las casillas de la
  * respuesta vacías y un QR a Google Play. Se dibuja fuera de la vista y se captura con react-native-view-shot.
  */
-export default function ShareCard({ clues, letters, question, footer, onReady, ref }: Props) {
+export default function ShareCard({ level, clues, letters, question, footer, onReady, ref }: Props) {
   const board = 324;
   const gap = 8;
   const tileWidth = (board - gap * 3) / 2;
@@ -84,7 +87,7 @@ export default function ShareCard({ clues, letters, question, footer, onReady, r
         {question}
       </Txt>
 
-      {/* Las cuatro pistas con la ficha del «?» en el centro, como en el juego. */}
+      {/* Las cuatro pistas y, en la ficha dorada del centro, el icono de nivel y su número. */}
       <View style={[styles.board, { width: board, padding: gap, gap }]}>
         {[0, 1].map((row) => (
           <View key={row} style={[styles.row, { gap }]}>
@@ -108,7 +111,7 @@ export default function ShareCard({ clues, letters, question, footer, onReady, r
         ))}
         <View style={styles.center} pointerEvents="none">
           <View style={styles.medal}>
-            <Tile size={52} look="gold" letter="?" />
+            <LevelMedal size={52} level={level} />
           </View>
         </View>
       </View>
@@ -139,7 +142,7 @@ const styles = StyleSheet.create({
   },
   logo: { width: 200, height: 200 * LOGO_RATIO },
   question: {
-    marginTop: 6, marginBottom: 10, color: "#fff", fontSize: 25, lineHeight: 32, fontWeight: "900", textAlign: "center", paddingHorizontal: 16,
+    flexShrink: 0, marginTop: 6, marginBottom: 10, color: "#fff", fontSize: 25, lineHeight: 32, fontWeight: "900", textAlign: "center", paddingHorizontal: 16,
     textShadowColor: "#0a1a6a", textShadowOffset: { width: 0, height: 2 }, textShadowRadius: 3,
   },
   board: { borderRadius: 22, backgroundColor: colors.well, borderWidth: 2, borderColor: "#ffffff2e" },

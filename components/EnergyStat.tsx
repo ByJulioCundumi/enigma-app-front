@@ -17,7 +17,7 @@ export default function EnergyStat() {
   const { energy, cooldownEndsAt } = useAppSelector((s) => s.energy);
   const seconds = useCountdown(cooldownEndsAt);
   const isVip = useAppSelector((s) => s.vip.isVip);
-  // Aviso de que el regalo de Plus está listo: se reclama a mano en la ventana de energía.
+  // Punto dorado, discreto: avisa de que el regalo de Plus está listo: se reclama a mano en la ventana de energía.
   const giftSeconds = useGiftCountdown();
   const giftReady = isVip && giftSeconds === 0;
 
@@ -50,8 +50,8 @@ const styles = StyleSheet.create({
   pressed: { opacity: 0.8 },
   value: { color: colors.text, fontSize: 15, fontWeight: "900", fontVariant: ["tabular-nums"] },
   dot: {
-    position: "absolute", top: -3, right: -3, width: 14, height: 14, borderRadius: 7, backgroundColor: colors.red,
-    borderWidth: 2, borderColor: colors.well,
+    position: "absolute", top: 0, right: 2, width: 11, height: 11, borderRadius: 6, backgroundColor: colors.gold,
+    borderWidth: 2, borderColor: colors.navy,
   },
   plus: { width: 22, height: 22, borderRadius: 11, alignItems: "center", justifyContent: "center", backgroundColor: colors.blue },
 });

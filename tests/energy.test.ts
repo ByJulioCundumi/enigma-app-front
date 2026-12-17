@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { claimGift, GIFT_INTERVAL_MS, GIFT_REWARD, giftTime } from "../data/energy.ts";
+import { claimGift, GIFT_INTERVAL_MS, GIFT_REWARD, giftTime, settleEnergy } from "../data/energy.ts";
 
 const base = { energy: 4, cooldownEndsAt: null };
 
@@ -23,4 +23,12 @@ test("si atrasan el reloj, la espera nunca pasa del intervalo", () => {
 test("reclamar el regalo cancela la espera si ya alcanza para jugar", () => {
   const after = claimGift({ energy: 0, cooldownEndsAt: 5000, giftReadyAt: 0 }, 100);
   assert.equal(after.cooldownEndsAt, null);
+});
+
+test("el regalo es de 20 cada 30 segundos, y una espera guardada de 30 minutos se acorta", () => {
+  assert.equal(GIFT_REWARD, 20);
+  assert.equal(GIFT_INTERVAL_MS, 30_000);
+  const old = settleEnergy({ ...base, giftReadyAt: 1000 + 30 * 60_000 }, 1000);
+  assert.equal(old.giftReadyAt, 31_000);
+  assert.equal(claimGift(old, 31_000).energy, 4 + GIFT_REWARD);
 });

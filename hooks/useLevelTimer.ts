@@ -1,46 +1,40 @@
-import { useCallback, useEffect, useEffectEvent, useRef, useState } from "react";
+import { useCallback, useEffect, useEffectEvent, useState } from "react";
+
+import { secondsLeft, type Clock } from "@/data/clock";
 
 /**
- * Reloj del nivel. Se detiene con `running = false` (ventana abierta, anuncio,
- * app en segundo plano) y sigue donde iba.
+ * Reloj del nivel. Guarda la hora a la que se acaba el tiempo, no lo que queda: por eso no se detiene nunca, ni con una
+ * ventana abierta, ni al compartir, ni con la app en segundo plano. `playing = false` es el fin del nivel.
  */
-export const useLevelTimer = (seconds: number, running: boolean, onExpire: () => void) => {
-  const clock = useRef({ ms: seconds * 1000, since: null as number | null });
-  const [left, setLeft] = useState(seconds);
+export const useLevelTimer = (initial: Clock, playing: boolean, onExpire: () => void) => {
+  const [clock, setClock] = useState(initial);
+  const [now, setNow] = useState(() => Date.now());
   const expire = useEffectEvent(onExpire);
+  const { endsAt, total } = clock;
 
   useEffect(() => {
-    if (!running) return;
-    const state = clock.current;
-    const remaining = () => Math.max(0, state.ms - (Date.now() - (state.since ?? Date.now())));
-    state.since = Date.now();
-
-    const interval = setInterval(() => {
-      const ms = remaining();
-      setLeft(Math.ceil(ms / 1000));
-      if (ms === 0) {
-        clearInterval(interval);
-        expire();
-      }
-    }, 200);
-
-    return () => {
+    if (!playing || endsAt === null) return;
+    let interval: ReturnType<typeof setInterval> | undefined;
+    const tick = () => {
+      setNow(Date.now());
+      if (secondsLeft({ endsAt, total }, Date.now()) > 0) return;
       clearInterval(interval);
-      state.ms = remaining();
-      state.since = null;
+      expire();
     };
-  }, [running]);
+    interval = setInterval(tick, 200);
+    tick();
+    return () => clearInterval(interval);
+  }, [playing, endsAt, total]);
 
-  const reset = useCallback((value: number) => {
-    clock.current.ms = value * 1000;
-    if (clock.current.since !== null) clock.current.since = Date.now();
-    setLeft(value);
+  /** Empieza a contar desde `seconds`. */
+  const start = useCallback((seconds: number) => {
+    setNow(Date.now());
+    setClock({ endsAt: Date.now() + seconds * 1000, total: seconds });
   }, []);
 
-  const add = useCallback((value: number) => {
-    clock.current.ms += value * 1000;
-    setLeft((current) => current + value);
+  const add = useCallback((seconds: number) => {
+    setClock((c) => ({ endsAt: (c.endsAt ?? Date.now()) + seconds * 1000, total: c.total + seconds }));
   }, []);
 
-  return { left, reset, add };
+  return { clock, left: secondsLeft(clock, now), start, add };
 };

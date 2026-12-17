@@ -176,7 +176,7 @@ const uiSlice = createSlice({
     storeMessage: null as StoreMessage | null,
     storeBusy: false,
     privacyOptions: false,
-    /** Hay un anuncio de pantalla completa a la vista: el reloj del nivel se detiene. */
+    /** Hay un anuncio de pantalla completa a la vista. */
     adShowing: false,
     houseAd: null as HouseAdKind | null,
   },

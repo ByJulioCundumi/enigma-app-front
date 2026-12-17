@@ -6,7 +6,7 @@ import Animated, {
   cancelAnimation, Easing, interpolate, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
 } from "react-native-reanimated";
 
-import { AD_REWARD, ENERGY_PACKS, GIFT_INTERVAL_MS, GIFT_REWARD, MAX_ENERGY, type EnergyPack } from "@/data/energy";
+import { AD_REWARD, ENERGY_PACKS, GIFT_REWARD, GIFT_TEXT, MAX_ENERGY, type EnergyPack } from "@/data/energy";
 import { LANGUAGES, type LanguageCode } from "@/data/languages";
 import { getLevel } from "@/data/levels";
 import { useCountdown } from "@/hooks/useCountdown";
@@ -101,7 +101,7 @@ function EnergyModal({ onClose }: ModalProps) {
     <Popup
       icon="bolt"
       title={t("getEnergy")}
-      subtitle={isVip ? t("giftPitch", { m: GIFT_INTERVAL_MS / 60000, r: GIFT_REWARD }) : t("adPitch")}
+      subtitle={isVip ? t("giftPerk", GIFT_TEXT) : t("adPitch")}
       closable={!busy && !storeBusy}
       onClose={onClose}
     >
@@ -220,7 +220,7 @@ export function PlusOffer({ disabled, onPress }: { disabled?: boolean; onPress: 
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={`${t("noAds")}. ${t("fastRefill")}. ${price}`}
+      accessibilityLabel={`${t("noAds")}. ${t("refillTitle")}. ${price}`}
       disabled={disabled}
       onPress={() => {
         playEffect("wind");
@@ -245,8 +245,10 @@ export function PlusOffer({ disabled, onPress }: { disabled?: boolean; onPress: 
               {t("noAds")}
             </Txt>
             <View style={styles.offerPerk}>
-              <Icon name="timer" size={14} color="#e6e8ff" />
-              <Txt style={styles.offerText}>{t("fastRefill")}</Txt>
+              <Icon name="timer" size={14} color={colors.gold} />
+              <Txt style={styles.offerText} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.75}>
+                {t("refillTitle")}
+              </Txt>
             </View>
           </View>
           <View style={styles.pricePill}>
@@ -258,12 +260,12 @@ export function PlusOffer({ disabled, onPress }: { disabled?: boolean; onPress: 
   );
 }
 
-/** Lo que da el VIP: ningún anuncio, la espera de 10 segundos al quedarse sin energía, x5 por nivel y un regalo cada 30 minutos. */
+/** Lo que da el VIP: ningún anuncio, la espera de 10 segundos al quedarse sin energía, x5 por nivel y un regalo cada 30 segundos. */
 const BENEFITS: { icon: IconName; title: TextKey; detail: TextKey }[] = [
   { icon: "ban", title: "noAds", detail: "noAdsDesc" },
   { icon: "timer", title: "refillTitle", detail: "refillDesc" },
   { icon: "bolt", title: "boostTitle", detail: "boostDesc" },
-  { icon: "star", title: "giftTitle", detail: "giftDesc" },
+  { icon: "star", title: "giftClaim", detail: "giftPerk" },
 ];
 
 function VipModal({ onClose }: ModalProps) {
@@ -271,7 +273,6 @@ function VipModal({ onClose }: ModalProps) {
   const dispatch = useAppDispatch();
   const isVip = useAppSelector((s) => s.vip.isVip);
   const { vipPrice, storeMessage, storeBusy } = useAppSelector((s) => s.ui);
-  const giftSeconds = useGiftCountdown();
 
   return (
     <Popup
@@ -289,7 +290,7 @@ function VipModal({ onClose }: ModalProps) {
       )}
       <View style={styles.perks}>
         {BENEFITS.map(({ icon, title, detail }) => (
-          <View key={title} style={styles.perk} accessible accessibilityLabel={`${t(title)}. ${t(detail)}`}>
+          <View key={title} style={styles.perk} accessible accessibilityLabel={`${t(title)}. ${t(detail, GIFT_TEXT)}`}>
             <Tile size={44} look="gold">
               <Icon name={icon} size={22} color={colors.navy} />
             </Tile>
@@ -298,25 +299,14 @@ function VipModal({ onClose }: ModalProps) {
                 {t(title)}
               </Txt>
               <Txt style={styles.perkDetail} numberOfLines={2}>
-                {t(detail)}
+                {t(detail, GIFT_TEXT)}
               </Txt>
             </View>
           </View>
         ))}
       </View>
       {storeMessage && <Message text={t(storeMessage.key)} ok={storeMessage.ok} />}
-      {isVip ? (
-        <Button
-          big
-          label={giftSeconds > 0 ? t("nextGift", { t: formatTime(giftSeconds) }) : t("claimGift")}
-          icon="star"
-          disabled={giftSeconds > 0}
-          onPress={() => {
-            playEffect("win");
-            dispatch(claimEnergyGift());
-          }}
-        />
-      ) : (
+      {!isVip && (
         <View>
           <Button big label={t("buy", { p: vipPrice ?? DEFAULT_PRICE })} icon="crown" busy={storeBusy} onPress={() => dispatch(buyVip())} />
           <Txt style={styles.oneTime}>{t("oneTime")}</Txt>
@@ -552,10 +542,13 @@ const styles = StyleSheet.create({
   offerPressed: { transform: [{ translateY: 3 }] },
   dim: { opacity: 0.5 },
   shine: { position: "absolute", top: -30, bottom: -30, left: 0, width: 36, backgroundColor: "#ffffff38" },
-  offerTexts: { flex: 1, gap: 3 },
-  offerTitle: { color: "#fff", fontSize: 16, lineHeight: 20, fontWeight: "900" },
-  offerPerk: { flexDirection: "row", alignItems: "center", gap: 5 },
-  offerText: { flexShrink: 1, color: "#dde3ff", fontSize: 13, fontWeight: "700" },
+  offerTexts: { flex: 1, gap: 5, alignItems: "flex-start" },
+  offerTitle: { color: "#fff", fontSize: 18, lineHeight: 22, fontWeight: "900" },
+  offerPerk: {
+    maxWidth: "100%", flexDirection: "row", alignItems: "center", gap: 5, paddingLeft: 7, paddingRight: 9, paddingVertical: 3,
+    borderRadius: 10, backgroundColor: "#0b1b6399",
+  },
+  offerText: { flexShrink: 1, color: "#fff", fontSize: 13, lineHeight: 17, fontWeight: "800" },
   pricePill: {
     paddingHorizontal: 10, paddingVertical: 6, borderRadius: 12, backgroundColor: colors.gold, borderBottomWidth: 3,
     borderBottomColor: colors.goldEdge,

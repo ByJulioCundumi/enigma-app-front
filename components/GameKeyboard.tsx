@@ -2,7 +2,6 @@ import { Pressable, StyleSheet, View } from "react-native";
 
 import Tile from "./Tile";
 import Txt from "./Txt";
-import { colors } from "./theme";
 
 export type Key = { letter: string; used: boolean };
 
@@ -48,7 +47,7 @@ export default function GameKeyboard({ rows, width, maxKeyHeight = 54, disabled,
                 onPress={() => onPressKey(r, c)}
                 style={({ pressed }) => pressed && styles.pressed}
               >
-                <Tile size={keyWidth} height={keyHeight} letter={key.letter} />
+                <Tile flat size={keyWidth} height={keyHeight} letter={key.letter} />
               </Pressable>
             )
           )}
@@ -61,12 +60,9 @@ export default function GameKeyboard({ rows, width, maxKeyHeight = 54, disabled,
 const styles = StyleSheet.create({
   container: { width: "100%", alignSelf: "center", gap: 8 },
   row: { flexDirection: "row", justifyContent: "center", gap: GAP },
-  // Hueco hundido como las casillas vacías: sombra arriba y la letra apenas visible.
-  hole: {
-    alignItems: "center", justifyContent: "center", backgroundColor: colors.hole, borderWidth: 1,
-    borderColor: "#ffffff1a", borderTopColor: "#00000040", borderTopWidth: 3,
-  },
-  ghost: { color: "#ffffff2e", fontWeight: "900" },
+  // La tecla usada deja solo su contorno, con la letra apenas visible.
+  hole: { alignItems: "center", justifyContent: "center", backgroundColor: "#050d3a59", borderWidth: 1.5, borderColor: "#8fb4ff26" },
+  ghost: { color: "#c3d3ff4d", fontWeight: "900" },
   // Al pulsar, la ficha se hunde sobre su canto.
   pressed: { transform: [{ translateY: 3 }] },
 });

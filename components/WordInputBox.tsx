@@ -59,16 +59,16 @@ export default function WordInputBox({
         accessibilityState={{ selected }}
         disabled={disabled}
         onPress={() => onPressBox(index)}
-        style={[styles.cell, { width: side + 6, height: side + 6, borderRadius: side * 0.3 }, selected && styles.selected]}
+        style={[styles.cell, { width: side + 6, height: side + 6, borderRadius: side * 0.24 + 3 }, selected && letter !== "" && styles.selected]}
       >
         {letter ? (
           // Cada letra entra con un saltito; la clave cambia con la letra para repetirlo.
           <Reanimated.View key={letter} entering={ZoomIn.duration(160)}>
-            <Tile size={side} look={lookOf(index)} letter={letter} />
+            <Tile flat size={side} look={lookOf(index)} letter={letter} />
           </Reanimated.View>
         ) : (
-          <View style={[styles.slot, { width: side, height: side, borderRadius: side * 0.24 }]}>
-            {selected ? <Caret height={side * 0.46} /> : <View style={[styles.dash, { width: side * 0.34 }]} />}
+          <View style={[styles.slot, selected && styles.selectedSlot, { width: side, height: side, borderRadius: side * 0.24 }]}>
+            {selected && <Caret height={side * 0.46} />}
           </View>
         )}
       </Pressable>
@@ -126,12 +126,11 @@ const styles = StyleSheet.create({
     marginHorizontal: 3,
   },
   cell: { alignItems: "center", justifyContent: "center", borderWidth: 2.5, borderColor: "transparent" },
-  selected: { borderColor: colors.gold, backgroundColor: "#ffc92826" },
-  // Hueco hundido: más oscuro arriba (la sombra del borde) y una raya donde va la letra.
+  selected: { borderColor: colors.gold },
+  // Casilla vacía: clara y con contorno, para que se vea de un vistazo cuántas letras faltan. La elegida, en dorado.
   slot: {
-    alignItems: "center", justifyContent: "flex-end", paddingBottom: "18%", backgroundColor: colors.hole,
-    borderWidth: 1.5, borderColor: "#ffffff24", borderTopColor: "#00000040", borderTopWidth: 3,
+    alignItems: "center", justifyContent: "center", backgroundColor: "#a9c4ff24", borderWidth: 2, borderColor: "#a9c4ff73",
   },
-  dash: { height: 3, borderRadius: 2, backgroundColor: "#ffffff38" },
-  caret: { position: "absolute", top: "27%", width: 3, borderRadius: 2, backgroundColor: colors.gold },
+  selectedSlot: { backgroundColor: "#ffc92833", borderColor: colors.gold, borderWidth: 2.5 },
+  caret: { width: 3, borderRadius: 2, backgroundColor: colors.gold },
 });

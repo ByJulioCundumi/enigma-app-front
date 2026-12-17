@@ -1,79 +1,91 @@
 import { LinearGradient } from "expo-linear-gradient";
 import { useEffect } from "react";
 import { StyleSheet, View } from "react-native";
-import Animated, {
-  cancelAnimation, Easing, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
-} from "react-native-reanimated";
+import Animated, { Easing, useAnimatedStyle, useSharedValue, withTiming } from "react-native-reanimated";
 
 import Icon from "./Icon";
-import Tile from "./Tile";
 import Txt from "./Txt";
-import { colors, formatTime } from "./theme";
+import { formatTime } from "./theme";
 
 type Props = { timeLeft: number; totalTime: number };
 
-/** Cada tramo del reloj: cara y canto de la ficha, y el degradado de la barra (claro arriba). */
+/** Cada tramo del reloj: el relleno (claro arriba), su canto y el color del icono. */
 const LOOKS = {
-  calm: { face: colors.green, edge: colors.greenEdge, fill: ["#8af5b8", colors.green] },
-  hurry: { face: colors.gold, edge: colors.goldEdge, fill: ["#ffe58a", colors.gold] },
-  late: { face: colors.red, edge: colors.redEdge, fill: ["#ff9aa5", colors.red] },
+  calm: { fill: ["#6ff0a8", "#25c06b"], edge: "#15854a", icon: "#15854a" },
+  hurry: { fill: ["#ffdf70", "#ffb300"], edge: "#c47a00", icon: "#b36b00" },
+  late: { fill: ["#ff8797", "#ee2f48"], edge: "#a3152b", icon: "#c81f38" },
 } as const;
 
 /**
- * El reloj de la partida, a todo lo ancho: una ficha con el cronómetro y una barra en canal que pasa de verde a
- * dorado y a rojo. En el último cuarto, la cifra late para avisar sin asustar.
+ * El reloj de la partida: una sola cápsula a todo lo ancho que se vacía sin saltos, de verde a dorado y a rojo. El
+ * cronómetro va dentro, a la izquierda, y la cifra grande en el centro, siempre en el mismo sitio.
  */
 export default function TimeBar({ timeLeft, totalTime }: Props) {
   // Con tiempo extra el total crece, así la barra nunca pasa del 100 %.
   const progress = totalTime > 0 ? Math.min(1, Math.max(0, timeLeft / totalTime)) : 0;
   const stage = progress > 0.5 ? "calm" : progress > 0.25 ? "hurry" : "late";
   const look = LOOKS[stage];
-  const late = stage === "late" && timeLeft > 0;
 
-  const beat = useSharedValue(0);
+  // La cifra cambia una vez por segundo; la barra recorre ese segundo poco a poco.
+  const shown = useSharedValue(progress);
   useEffect(() => {
-    if (!late) {
-      cancelAnimation(beat);
-      beat.set(withTiming(0, { duration: 150 }));
-      return;
-    }
-    beat.set(withRepeat(withTiming(1, { duration: 500, easing: Easing.inOut(Easing.sin) }), -1, true));
-    return () => cancelAnimation(beat);
-  }, [late, beat]);
-  const pulse = useAnimatedStyle(() => ({ transform: [{ scale: 1 + beat.get() * 0.12 }] }));
+    shown.set(withTiming(progress, { duration: 1000, easing: Easing.linear }));
+  }, [progress, shown]);
+  const fill = useAnimatedStyle(() => ({ width: `${shown.get() * 100}%` }));
 
   return (
-    <View style={styles.panel} accessible accessibilityRole="timer" accessibilityLabel={formatTime(timeLeft)}>
-      <Tile size={38} look={{ face: look.face, edge: look.edge, ink: colors.navy }}>
-        <Icon name="timer" size={21} color={colors.navy} />
-      </Tile>
-      <View style={styles.track}>
-        {progress > 0 && (
-          <View style={[styles.fill, { width: `${progress * 100}%` }]}>
-            <LinearGradient colors={look.fill} style={StyleSheet.absoluteFill} />
+    <View
+      style={[styles.frame, stage === "late" && styles.lateFrame]}
+      accessible
+      accessibilityRole="timer"
+      accessibilityLabel={formatTime(timeLeft)}
+    >
+      <View style={styles.channel}>
+        {/* El relleno acaba siempre debajo del cronómetro: nunca queda una punta suelta. */}
+        <View style={styles.range}>
+          <Animated.View style={[styles.fill, { backgroundColor: look.edge }, fill]}>
+            <LinearGradient colors={look.fill} style={styles.face} />
             <View style={styles.shine} />
-          </View>
-        )}
+          </Animated.View>
+        </View>
+        <View style={[styles.start, { backgroundColor: look.edge }]}>
+          <LinearGradient colors={look.fill} style={styles.startFace} />
+        </View>
       </View>
-      <Animated.View style={[styles.timeBox, pulse]}>
-        <Txt style={[styles.time, late && styles.lateTime]}>{formatTime(timeLeft)}</Txt>
-      </Animated.View>
+      <View style={styles.clock}>
+        <Icon name="timer" size={22} color={look.icon} />
+      </View>
+      <View style={styles.center}>
+        <Txt allowFontScaling={false} style={styles.time}>
+          {formatTime(timeLeft)}
+        </Txt>
+      </View>
     </View>
   );
 }
 
+const HEIGHT = 44;
+const BORDER = 3;
+const INNER = HEIGHT - BORDER * 2;
+
 const styles = StyleSheet.create({
-  panel: {
-    flexDirection: "row", alignItems: "center", gap: 10, paddingVertical: 7, paddingLeft: 7, paddingRight: 12,
-    borderRadius: 24, backgroundColor: colors.well, borderWidth: 1.5, borderColor: "#ffffff1f",
+  frame: { height: HEIGHT, borderRadius: HEIGHT / 2, borderWidth: BORDER, borderColor: "#ffffff", backgroundColor: "#170a4d" },
+  lateFrame: { borderColor: "#ffc2ca" },
+  channel: { ...StyleSheet.absoluteFill, borderRadius: INNER / 2, overflow: "hidden" },
+  start: { position: "absolute", left: 0, top: 0, bottom: 0, width: INNER / 2 + 2, overflow: "hidden" },
+  startFace: { height: INNER - 4 },
+  range: { position: "absolute", left: INNER / 2, right: 0, top: 0, bottom: 0 },
+  fill: { height: "100%", borderTopRightRadius: INNER / 2, borderBottomRightRadius: INNER / 2, overflow: "hidden" },
+  // El canto oscuro asoma por abajo, como en las fichas y los botones.
+  face: { height: INNER - 4, borderBottomRightRadius: INNER / 2 },
+  shine: { position: "absolute", top: 5, left: INNER / 2 + 2, right: 14, height: 5, borderRadius: 3, backgroundColor: "#ffffff73" },
+  clock: {
+    position: "absolute", left: 3, top: 3, width: INNER - 6, height: INNER - 6, borderRadius: INNER / 2, alignItems: "center",
+    justifyContent: "center", backgroundColor: "#fff",
   },
-  // Canal hundido: fondo oscuro, borde claro y un hueco para que la barra no toque el borde.
-  track: {
-    flex: 1, height: 20, padding: 3, borderRadius: 10, backgroundColor: colors.hole, borderWidth: 1, borderColor: "#ffffff1a",
+  center: { ...StyleSheet.absoluteFill, alignItems: "center", justifyContent: "center" },
+  time: {
+    color: "#fff", fontSize: 23, lineHeight: 29, fontWeight: "900", letterSpacing: 0.5, fontVariant: ["tabular-nums"],
+    textShadowColor: "#170a4dcc", textShadowOffset: { width: 0, height: 2 }, textShadowRadius: 3,
   },
-  fill: { height: "100%", minWidth: 8, borderRadius: 7, overflow: "hidden" },
-  shine: { position: "absolute", top: 2, left: 6, right: 6, height: 4, borderRadius: 2, backgroundColor: "#ffffff80" },
-  timeBox: { minWidth: 52, alignItems: "flex-end" },
-  time: { color: "#fff", fontSize: 21, fontWeight: "900", fontVariant: ["tabular-nums"] },
-  lateTime: { color: "#ffb3bb" },
 });

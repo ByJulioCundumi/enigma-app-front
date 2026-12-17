@@ -1,14 +1,15 @@
-import { StyleSheet, View } from "react-native";
+import { Pressable, StyleSheet, View } from "react-native";
 
 import { useText } from "@/i18n/useText";
-import Button from "./Button";
+import { playEffect } from "@/services/sound";
+import Icon, { type IconName } from "./Icon";
+import Txt from "./Txt";
+import { colors, formatCost } from "./theme";
 
 type Props = {
-  /** En pantallas estrechas la pista muestra solo el icono. */
-  narrow?: boolean;
   /** Precio actual de la pista y del tiempo extra (se duplican con cada uso). */
-  hintCost: number | "free";
-  timeCost: number | "free";
+  hintCost: number;
+  timeCost: number;
   disabled?: boolean;
   hintDisabled: boolean;
   onClear: () => void;
@@ -18,38 +19,86 @@ type Props = {
   onShare: () => void;
 };
 
-/** Borrar, pista, más tiempo y compartir: botones con canto, como en Focus. */
-export default function GameActions({ narrow, hintCost, timeCost, disabled, hintDisabled, onClear, onHint, onAddTime, onShare }: Props) {
+const LOOKS = {
+  soft: { face: colors.soft, edge: colors.softEdge, ink: "#fff" },
+  gold: { face: colors.gold, edge: colors.goldEdge, ink: colors.navy },
+  green: { face: colors.green, edge: colors.greenEdge, ink: colors.navy },
+} as const;
+
+/** Borrar, pista, más tiempo y compartir: cuatro botones iguales, con su nombre y, si cuestan energía, el precio en la esquina. */
+export default function GameActions({ hintCost, timeCost, disabled, hintDisabled, onClear, onHint, onAddTime, onShare }: Props) {
   const t = useText();
   return (
-    <View style={styles.container}>
-      <View style={styles.clear}>
-        <Button iconOnly tight look="soft" icon="clearAll" label={t("clear")} disabled={disabled} onPress={onClear} />
-      </View>
-      <View style={styles.help}>
-        <Button tight look="gold" iconOnly={narrow} icon="hint" label={t("hint")} cost={hintCost} disabled={disabled || hintDisabled} onPress={onHint} />
-      </View>
-      <View style={styles.help}>
-        <Button
-          tight
-          iconOnly
-          look="green"
-          icon="addTime"
-          label={t("moreTime")}
-          cost={timeCost}
-          disabled={disabled}
-          onPress={onAddTime}
-        />
-      </View>
-      <View style={styles.clear}>
-        <Button iconOnly tight look="soft" icon="share" label={t("shareLevel")} disabled={disabled} onPress={onShare} />
-      </View>
+    <View style={styles.row}>
+      <Action look="soft" icon="clearAll" label={t("clear")} disabled={disabled} onPress={onClear} />
+      <Action look="gold" icon="hint" label={t("hint")} cost={hintCost} disabled={disabled || hintDisabled} onPress={onHint} />
+      <Action look="green" icon="addTime" label={t("moreTime")} cost={timeCost} disabled={disabled} onPress={onAddTime} />
+      <Action look="soft" icon="share" label={t("shareShort")} hint={t("shareLevel")} disabled={disabled} onPress={onShare} />
     </View>
   );
 }
 
+type ActionProps = {
+  look: keyof typeof LOOKS;
+  icon: IconName;
+  label: string;
+  /** Nombre completo para lectores de pantalla, si el visible va abreviado. */
+  hint?: string;
+  cost?: number;
+  disabled?: boolean;
+  onPress: () => void;
+};
+
+function Action({ look, icon, label, hint, cost, disabled, onPress }: ActionProps) {
+  const { face, edge, ink } = LOOKS[look];
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={hint ?? label}
+      accessibilityState={{ disabled }}
+      disabled={disabled}
+      onPress={() => {
+        playEffect("wind");
+        onPress();
+      }}
+      style={[styles.edge, { backgroundColor: edge }, disabled && styles.off]}
+    >
+      {({ pressed }) => (
+        <>
+          <View style={[styles.face, { backgroundColor: face }, pressed && styles.pressed]}>
+            <Icon name={icon} size={24} color={ink} />
+            <Txt allowFontScaling={false} style={[styles.label, { color: ink }]} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.75}>
+              {label}
+            </Txt>
+          </View>
+          {cost !== undefined && (
+            <View style={styles.cost}>
+              <Icon name="bolt" size={11} color={colors.gold} />
+              <Txt allowFontScaling={false} style={styles.costText} numberOfLines={1}>
+                {formatCost(cost)}
+              </Txt>
+            </View>
+          )}
+        </>
+      )}
+    </Pressable>
+  );
+}
+
 const styles = StyleSheet.create({
-  container: { flexDirection: "row", gap: 10, width: "100%" },
-  clear: { flex: 0.7 },
-  help: { flex: 1 },
+  // Aire arriba para los precios, que asoman por la esquina.
+  row: { flexDirection: "row", gap: 9, width: "100%", paddingTop: 4 },
+  edge: { flex: 1, borderRadius: 18, paddingBottom: 4 },
+  off: { opacity: 0.5 },
+  face: {
+    height: 52, alignItems: "center", justifyContent: "center", gap: 1, paddingHorizontal: 5, borderRadius: 18, borderWidth: 1.5,
+    borderColor: "#ffffff40",
+  },
+  pressed: { transform: [{ translateY: 3 }] },
+  label: { fontSize: 12, lineHeight: 16, fontWeight: "900", textAlign: "center" },
+  cost: {
+    position: "absolute", top: -9, right: -5, height: 22, flexDirection: "row", alignItems: "center", gap: 2, paddingLeft: 5,
+    paddingRight: 7, borderRadius: 11, backgroundColor: colors.navy, borderWidth: 1.5, borderColor: "#ffffff59", pointerEvents: "none",
+  },
+  costText: { color: "#fff", fontSize: 12, lineHeight: 16, fontWeight: "900", fontVariant: ["tabular-nums"] },
 });

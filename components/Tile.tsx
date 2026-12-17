@@ -20,11 +20,13 @@ type Props = {
   height?: number;
   look?: TileLook | TileColors;
   letter?: string;
+  /** Sin brillo: teclas y letras de la palabra, donde una cara limpia se lee mejor. */
+  flat?: boolean;
   children?: ReactNode;
 };
 
 /** Una ficha con su canto y su brillo. La usan las pistas, las casillas, el teclado, las ventanas y los resultados. */
-export default function Tile({ size, height = size, look = "blank", letter, children }: Props) {
+export default function Tile({ size, height = size, look = "blank", letter, flat, children }: Props) {
   const { face, edge, ink } = typeof look === "string" ? TILE_LOOKS[look] : look;
   const small = Math.min(size, height);
   const depth = Math.max(3, small * 0.08);
@@ -33,7 +35,7 @@ export default function Tile({ size, height = size, look = "blank", letter, chil
     <View style={{ width: size, height, borderRadius: radius, backgroundColor: edge }}>
       <View style={[styles.face, { height: height - depth, borderRadius: radius, backgroundColor: face }]}>
         {/* El brillo de arriba, como en Focus; en las fichas grandes es más fino para no tapar el texto. */}
-        <View style={[styles.shine, { borderRadius: radius * 0.7 }, small > 80 && styles.softShine]} />
+        {!flat && <View style={[styles.shine, { borderRadius: radius * 0.7 }, small > 80 && styles.softShine]} />}
         {letter !== undefined && (
           <Text
             allowFontScaling={false}

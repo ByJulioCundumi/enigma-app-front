@@ -13,6 +13,9 @@ export const colors = {
   tray: "#07124a8c",
   /** Huecos vacíos (casillas, teclas usadas, barra del reloj). */
   hole: "#050d3ab3",
+  /** Los mandos de la partida (reloj, palabra y teclado): un añil oscuro con borde lila, sobre el violeta. */
+  deck: "#1d0a66b3",
+  deckLine: "#cdb8ff59",
   line: "#ffffff24",
   blue: "#3f86ff",
   blueEdge: "#1f4fc9",
@@ -35,10 +38,12 @@ export const shadow = {} as const;
 
 export const gradients = {
   home: ["#4a8dff", "#2560f5", "#1a43cf", "#0f2a92"],
-  game: ["#2a5cf0", "#1c44cc", "#122c96", "#0b1b63"],
+  // Violeta: la partida se distingue del inicio (azul) y del nivel perdido (rojo).
+  game: ["#8a5cff", "#6a35e8", "#4a1fbd", "#2a0f80"],
   popup: ["#2c63f2", "#1b41c4", "#142f98"],
   win: ["#3fb6ff", "#2a6ef0", "#1a43cf"],
-  lose: ["#24357f", "#131f5c", "#0a1138"],
+  lose: ["#a3213f", "#6a1233", "#2b0a26"],
+  loseCard: ["#e8485f", "#bf2c48", "#8f1a38"],
 } as const;
 
 /** Las cuatro pistas son fichas blancas, como las de Focus; el «?» dorado del centro es la ficha especial. */

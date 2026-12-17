@@ -9,7 +9,7 @@ const UNIT_IDS: Record<Kind, string> = {
   interstitial: "ca-app-pub-4432010611800941/8763755918",
 };
 
-/** El intersticial sale cada minuto en el inicio y cada 2 minutos durante la partida, como en Focus y GridAlign. */
+/** El intersticial sale cada minuto en el inicio; en la partida, cada 2 minutos desde que empieza el nivel y al perder. */
 export const HOME_AD_EVERY_MS = 60 * 1000;
 export const GAME_AD_EVERY_MS = 2 * 60 * 1000;
 const LOAD_TIMEOUT_MS = 15_000;

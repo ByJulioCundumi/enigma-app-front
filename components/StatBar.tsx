@@ -8,9 +8,9 @@ import { colors, shadow } from "./theme";
 type Stat = { icon: IconName; color: string; label: string; value: string };
 
 /** Panel con uno o dos datos, uno a cada lado. `children` va debajo, dentro del mismo panel. */
-export default function StatBar({ left, right, compact, children }: { left: Stat; right?: Stat; compact?: boolean; children?: ReactNode }) {
+export default function StatBar({ left, right, compact, background, children }: { left: Stat; right?: Stat; compact?: boolean; background?: string; children?: ReactNode }) {
   return (
-    <View style={[styles.panel, compact && styles.compact]}>
+    <View style={[styles.panel, compact && styles.compact, background !== undefined && { backgroundColor: background }]}>
       <View style={styles.row}>
         <Count {...left} compact={compact} />
         {right && (

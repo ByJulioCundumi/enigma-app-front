@@ -17,20 +17,30 @@ export function useShareImage(): { share: (card: CardProps, title: string, fallb
   const ref = useRef<ComponentRef<typeof View>>(null);
   const [job, setJob] = useState<Job | null>(null);
   const started = useRef(false);
+  // Si el jugador sale de la pantalla a mitad de la captura, no se abre nada: ni la imagen ni el texto de reserva.
+  const mounted = useRef(true);
+  useEffect(() => {
+    mounted.current = true;
+    return () => {
+      mounted.current = false;
+    };
+  }, []);
 
   const send = async () => {
     if (!job || started.current) return;
     started.current = true;
     // Dos fotogramas para que la tarjeta termine de pintarse antes de capturarla.
     await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    if (!mounted.current) return;
     try {
       const uri = await captureRef(ref, { format: "png", width: 1080, height: 1350, result: "tmpfile" });
       if (!(await Sharing.isAvailableAsync())) throw new Error("sharing unavailable");
+      if (!mounted.current) return;
       await Sharing.shareAsync(uri, { mimeType: "image/png", dialogTitle: job.title });
     } catch {
-      job.fallback();
+      if (mounted.current) job.fallback();
     } finally {
-      setJob(null);
+      if (mounted.current) setJob(null);
     }
   };
 

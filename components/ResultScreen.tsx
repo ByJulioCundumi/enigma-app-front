@@ -9,13 +9,14 @@ import Button, { TextButton } from "./Button";
 import Confetti from "./Confetti";
 import EnergyStat from "./EnergyStat";
 import Icon from "./Icon";
-import { Backdrop } from "./Page";
+import { TileWall } from "./Page";
+import Ribbon from "./Ribbon";
 import Star from "./Star";
 import StatBar from "./StatBar";
 import Tile, { type TileLook } from "./Tile";
 import Txt from "./Txt";
 import VipButton from "./VipButton";
-import { colors, formatLevel, formatTime, gradients, shadow } from "./theme";
+import { colors, formatLevel, formatTime, gradients } from "./theme";
 
 type WinProps = {
   number: number;
@@ -88,14 +89,35 @@ export function WinScreen({ number, word, stars, seconds, hints, reward, boosted
   );
 }
 
-type LoseProps = { number: number; length: number; cost: number | "free"; onRetry: () => void; onHome: () => void };
+type LoseProps = {
+  number: number;
+  clues: readonly string[];
+  /** Lo que el jugador había escrito ("" en las casillas vacías). */
+  letters: string[];
+  /** Casillas que puso una pista. */
+  locked: boolean[];
+  /** Todo el tiempo que tuvo, con el extra. */
+  seconds: number;
+  hints: number;
+  cost: number | "free";
+  /** Sale un anuncio: los botones esperan. */
+  busy: boolean;
+  onRetry: () => void;
+  onHome: () => void;
+};
 
 /**
- * Se acabó el tiempo: la palabra sigue tapada (el nivel se repite, así que revelarla lo regalaría) y reintentar.
+ * Se acabó el tiempo. Una tarjeta como la de las ventanas, con el reloj asomando por arriba: las pistas, lo que el
+ * jugador llevaba escrito y sus datos. La palabra no se revela (el nivel se repite, así que sería regalarlo).
  * Arriba, Plus y energía por si falta.
  */
-export function LoseScreen({ number, length, cost, onRetry, onHome }: LoseProps) {
+export function LoseScreen({ number, clues, letters, locked, seconds, hints, cost, busy, onRetry, onHome }: LoseProps) {
   const t = useText();
+  const { width, height } = useWindowDimensions();
+  // En pantallas bajas se aprieta para que los dos botones quepan sin desplazar.
+  const short = height < 700;
+  const inner = Math.min(width - 32, 400) - 36;
+  const side = Math.min(44, Math.floor((inner + 5) / letters.length) - 5);
   return (
     <Screen
       look="lose"
@@ -106,24 +128,53 @@ export function LoseScreen({ number, length, cost, onRetry, onHome }: LoseProps)
         </View>
       }
     >
-      <Animated.View entering={ZoomIn.springify()}>
-        <Tile size={96} look="red">
-          <Txt allowFontScaling={false} style={styles.mark}>
-            ?
-          </Txt>
-        </Tile>
+      <Animated.View entering={FadeInDown.duration(320)} style={styles.lose}>
+        <View style={[styles.loseCard, short && styles.shortCard]}>
+          <LinearGradient colors={gradients.loseCard} style={StyleSheet.absoluteFill} />
+          <Txt style={[styles.title, width < 400 && styles.narrowTitle]}>{t("timeUp")}</Txt>
+          <View style={styles.clues}>
+            {clues.slice(0, 4).map((clue, i) => (
+              <View key={i} style={styles.clue}>
+                <Txt style={styles.clueText} numberOfLines={2} adjustsFontSizeToFit minimumFontScale={0.7}>
+                  {clue}
+                </Txt>
+              </View>
+            ))}
+          </View>
+          <View style={styles.tried} accessible accessibilityLabel={letters.map((l) => l || "?").join(" ")}>
+            {letters.map((letter, i) =>
+              letter ? (
+                <Tile key={i} size={side} look={locked[i] ? "gold" : "blank"} letter={letter} />
+              ) : (
+                <View key={i} style={[styles.hole, { width: side, height: side, borderRadius: side * 0.24 }]}>
+                  <Txt allowFontScaling={false} style={[styles.holeMark, { fontSize: side * 0.46 }]}>
+                    ?
+                  </Txt>
+                </View>
+              )
+            )}
+          </View>
+          <StatBar
+            compact
+            background={LOSE_WELL}
+            left={{ icon: "timer", color: "#ffc2c9", label: t("timeUsed"), value: formatTime(seconds) }}
+            right={{ icon: "hint", color: colors.gold, label: t("hintsUsed"), value: String(hints) }}
+          />
+        </View>
+        <Animated.View entering={ZoomIn.delay(150).springify()} style={styles.medal}>
+          <Tile size={MEDAL} look={{ face: "#fff5f6", edge: "#f0a3ae", ink: colors.red }}>
+            <Icon name="timer" size={MEDAL * 0.56} color={colors.redEdge} />
+          </Tile>
+        </Animated.View>
+        <View style={styles.loseLevel}>
+          <View style={styles.badge}>
+            <Ribbon small label={t("levelLabel")} number={number} />
+          </View>
+        </View>
       </Animated.View>
-      <View style={styles.heading}>
-        <Txt style={styles.title}>{t("timeUp")}</Txt>
-        <Txt style={styles.subtitle}>{t("level", { n: formatLevel(number) })}</Txt>
-      </View>
-      <Animated.View entering={FadeInDown.delay(150)} style={styles.reveal}>
-        <WordTiles word={"?".repeat(length)} look="blank" hidden />
-        <Txt style={styles.note}>{t("soClose")}</Txt>
-      </Animated.View>
-      <View style={styles.actions}>
-        <Button big label={t("retry")} icon="retry" cost={cost} onPress={onRetry} />
-        <TextButton icon="home" label={t("back")} onPress={onHome} />
+      <View style={[styles.actions, short && styles.shortActions]}>
+        <Button big label={t("retry")} icon="retry" cost={cost} busy={busy} onPress={onRetry} />
+        <TextButton icon="home" label={t("back")} disabled={busy} onPress={onHome} />
       </View>
     </Screen>
   );
@@ -134,7 +185,7 @@ function Screen({ look, top, children }: { look: "win" | "lose"; top?: ReactNode
   return (
     <Animated.View entering={FadeIn.duration(200)} style={styles.screen} accessibilityViewIsModal>
       <LinearGradient colors={gradients[look]} style={StyleSheet.absoluteFill} />
-      <Backdrop />
+      <TileWall />
       {top && <View style={[styles.top, { paddingTop: Math.max(insets.top, 14) }]}>{top}</View>}
       <ScrollView
         contentContainerStyle={[
@@ -149,12 +200,11 @@ function Screen({ look, top, children }: { look: "win" | "lose"; top?: ReactNode
 }
 
 /** La palabra en fichas; las largas se encogen para caber en una línea. */
-function WordTiles({ word, look, hidden }: { word: string; look: TileLook; hidden?: boolean }) {
+function WordTiles({ word, look }: { word: string; look: TileLook }) {
   const letters = Array.from(word);
-  const t = useText();
   const side = letters.length > 7 ? Math.max(28, Math.floor(320 / letters.length) - 6) : 44;
   return (
-    <View style={styles.word} accessible accessibilityLabel={hidden ? t("soClose") : word}>
+    <View style={styles.word} accessible accessibilityLabel={word}>
       {letters.map((letter, i) => (
         <Tile key={i} size={side} look={look} letter={letter} />
       ))}
@@ -163,6 +213,10 @@ function WordTiles({ word, look, hidden }: { word: string; look: TileLook; hidde
 }
 
 const STARS_WIDTH = 268;
+/** El reloj que asoma por encima de la tarjeta de nivel perdido. */
+const MEDAL = 84;
+/** Huecos y paneles sobre el rojo de nivel perdido. */
+const LOSE_WELL = "#45081ca6";
 
 const styles = StyleSheet.create({
   screen: {
@@ -186,9 +240,29 @@ const styles = StyleSheet.create({
     backgroundColor: colors.gold,
   },
   boostText: { color: colors.navy, fontSize: 12, fontWeight: "900" },
-  mark: { color: "#fff", fontSize: 58, lineHeight: 66, fontWeight: "900" },
   word: { flexDirection: "row", flexWrap: "wrap", justifyContent: "center", gap: 6 },
-  reveal: { alignItems: "center", gap: 12, padding: 16, borderRadius: 24, backgroundColor: colors.well, ...shadow },
+  lose: { width: "100%", maxWidth: 400, paddingTop: MEDAL / 2, paddingBottom: 22 },
+  loseCard: {
+    paddingTop: MEDAL / 2 + 12, paddingHorizontal: 16, paddingBottom: 36, gap: 14, borderRadius: 34, borderWidth: 2.5,
+    borderColor: "#ffb3bdb3", overflow: "hidden",
+  },
+  shortActions: { marginTop: -10, gap: 0 },
+  shortCard: { paddingTop: MEDAL / 2 + 4, paddingBottom: 30, gap: 10 },
+  narrowTitle: { fontSize: 25 },
+  // La insignia es translúcida: este fondo evita que se vea el borde de la tarjeta por detrás.
+  badge: { borderRadius: 999, backgroundColor: "#7a1532" },
+  medal: { position: "absolute", top: 0, left: 0, right: 0, alignItems: "center" },
+  // La insignia del nivel monta sobre el borde de abajo, como el reloj sobre el de arriba.
+  loseLevel: { position: "absolute", bottom: 0, left: 0, right: 0, alignItems: "center" },
+  clues: { flexDirection: "row", flexWrap: "wrap", gap: 8 },
+  clue: {
+    flexGrow: 1, flexBasis: "45%", minHeight: 44, justifyContent: "center", paddingHorizontal: 10, paddingVertical: 6,
+    borderRadius: 14, backgroundColor: colors.tile, borderBottomWidth: 4, borderBottomColor: "#f0a3ae",
+  },
+  clueText: { color: colors.navy, fontSize: 15, fontWeight: "900", textAlign: "center" },
+  tried: { flexDirection: "row", justifyContent: "center", gap: 5 },
+  hole: { alignItems: "center", justifyContent: "center", backgroundColor: LOSE_WELL, borderWidth: 1.5, borderColor: "#ffffff33" },
+  holeMark: { color: "#ffffff73", fontWeight: "900" },
   note: { color: colors.muted, fontSize: 15, fontWeight: "800", textAlign: "center" },
   card: { width: "100%", maxWidth: 360 },
   actions: { width: "100%", maxWidth: 320, gap: 4, marginTop: 4 },
