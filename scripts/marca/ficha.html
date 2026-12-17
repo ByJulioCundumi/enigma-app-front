@@ -61,7 +61,7 @@ if (q.get("tipo") === "captura") {
   const iconos = [["#22b573", "hint"], ["#f5a623", "star"], ["#ef4668", "language"], ["#8b5cf6", "timer"]];
   const tel = (nombre, x, y, giro) => `<div class="tel" style="left:${x}px;top:${y}px;width:246px;transform:rotate(${giro}deg)"><img src="${q.get("carpeta")}/${idioma}-${nombre}.png"></div>`;
   const sueltas = pista(520, 250, 88, "azul", 8) + pista(470, 400, 76, "amarilla", -7) + pista(555, 455, 70, "verde", 9);
-  document.body.innerHTML = `<div class="hoja grafico">${sueltas}${tel("1-inicio", 590, -14, 5)}${tel("3-nivel", 812, -44, 9)}
+  document.body.innerHTML = `<div class="hoja grafico">${sueltas}${tel("1-inicio", 590, -14, 5)}${tel("2-partida", 812, -44, 9)}
     <img class="logo" src="${q.get("logo")}"><p class="lema">${GRAFICO.lema}</p>
     <ul>${GRAFICO.lista.map((texto, i) => `<li><i style="background:${iconos[i][0]}"><svg viewBox="0 0 480 480"><path d="${ICONOS[iconos[i][1]]}"/></svg></i>${texto}</li>`).join("")}</ul></div>`;
 }
