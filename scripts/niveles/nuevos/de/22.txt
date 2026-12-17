@@ -1,0 +1,500 @@
+SUPPE WÄRMEN|Mikrowelle|Topf|Löffel|Winter
+BUSTICKET|Fahrer|Münzen|Haltestelle|Sitz
+JEDE STUNDE|Uhr|Glocke|Bus|Nachrichten
+KATZE IM BAUM|Feuerwehr|Zweig|Treppe|Angst
+BIN AM ENDE|Müde|Abhang|Magen|Schweiß
+SEHR HEISS|August|Ventilator|Schweiß|Sonne
+NICHT MEINS|Besitzer|Finden|Jacke|Zurückgeben
+STEINHAUS|Dorf|Mauer|Alt|Kälte
+EIER ESSEN|Huhn|Frühstück|Salz|Schale
+WER GEWANN|Spiel|Ziel|Pokal|Ergebnis
+OMAKUSS|Wange|Lippenstift|Zuneigung|Sonntag
+IN GEFAHR|Hilfe|Panda|Rot|Held
+LETZTE WOCHE|Kalender|Sieben Tage|Erinnerung|Montag
+KATZE AUF DACH|Mond|Hoch|Miau|Nacht
+PFÜTZENSPASS|Regen|Stiefel|Schlamm|Kind
+IM WELTALL|Rakete|Astronaut|Sterne|Schwimmen
+ÜBER DIE MAUER|Dieb|Katze|Burg|Garten
+AM HIMMEL|Sterne|Wolken|Engel|Vögel
+EINE BLUME|Blütenblatt|Geschenk|Vase|Biene
+KRIEGSFILM|Panzer|Soldat|Geschichte|Explosion
+FAMILIENMAHL|Großeltern|Tisch|Weihnachten|Sprechen
+DREI FERKEL|Wolf|Stroh|Ziegel|Märchen
+NEUES RAD|Pedale|Helm|Weihnachten|Klingel
+NEUER SCHÜLER|Klasse|Ranzen|Schüchtern|Freunde
+KÜSS MICH|Lippen|Wange|Tschüss|Oma
+SANDBURGEN|Eimer|Schaufel|Strand|Burg
+BRILLENKATER|Schnurrhaare|Gläser|Miau|Seltsam
+AUTOREISE|Straße|Musik|Karte|Benzin
+AUF DEM KOPF|Hut|Läuse|Krone|Helm
+KINDERBETT|Plüsch|Gitter|Märchen|Klein
+MÄUSE FANGEN|Katze|Käse|Falle|Scheune
+APFEL KLAUEN|Baum|Nachbar|Tasche|Zaun
+PAPAS AUTO|Schlüssel|Lenkrad|Garage|Erlaubnis
+WEIT WEG LEBEN|Flugzeug|Familie|Telefon|Kilometer
+IM BETT LESEN|Kissen|Lampe|Roman|Nacht
+LACH NICHT|Ernst|Witz|Klasse|Mund
+PASST NICHT|Koffer|Hose|Kiste|Tür
+KLEINE GRÖSSE|Top|Etikett|Eng|Kind
+GEISTER SEHEN|Angst|Burg|Nacht|Laken
+FAST FERTIG|Ofen|Warten|Minuten|Abendessen
+SEHR LECKER|Teller|Koch|Wiederholen|Oma
+NICHT TRETEN|Gras|Schild|Park|Schuhe
+VÖGEL GUCKEN|Fernglas|Wald|Stille|Käfig
+SCHULFREI|Schnee|Sonntag|Sommer|Fieber
+ZAHNLOS|Baby|Opa|Suppe|Huhn
+TEETRINKEN|Tasse|London|Beutel|Zitrone
+RAUCHGERUCH|Feuer|Tabak|Kamin|Kleidung
+NEUE FRISUR|Friseur|Spiegel|Schere|Überraschung
+IN DER WÜSTE|Kamel|Sand|Durst|Oase
+HEUTE ZU|Schild|Laden|Sonntag|Tür
+SCHREI NICHT|Ohr|Bibliothek|Stille|Wut
+SUPPE ESSEN|Löffel|Teller|Winter|Hitze
+PASSFOTO|Ernst|Reisepass|Automat|Weißer Hintergrund
+PLÄNE MACHEN|Wochenende|Freunde|Reise|Kalender
+FISCH ESSEN|Dornen|Zitrone|Meer|Freitag
+BAUM UMARMEN|Wald|Stamm|Arme|Natur
+KIND WEINT|Tränen|Sturz|Spielzeug|Mutter
+KAFFEE KUCHEN|Spät|Freundinnen|Gabel|Tasse
+WIE SAGT MAN|Sprache|Wörterbuch|Zweifel|Tourist
+DREIZEHN|Nummer|Freitag|Unglück|Zwölf
+BUSSGELD|Polizei|Parken|Tempo|Geld
+OHNE SCHIRM|Regen|Nass|Rennen|Kapuze
+UNTERM BETT|Monster|Staub|Turnschuhe|Katze
+UNTER TAGE|Maulwurf|U Bahn|Wurzeln|Regenwurm
+BRAUTVIDEO|Erinnerung|Tanz|Kamera|Weinen
+ZWEI KATZEN|Miau|Sofa|Sand|Knäuel
+ICH HELF DIR|Hand|Tüten|Freund|Hausaufgaben
+DOPPELT SEHEN|Betrunken|Brille|Schlag|Zwillinge
+DER GRÖSSTE|Giraffe|Turm|Klasse|Basketball
+HORRORFILM|Schrei|Blut|Dunkelheit|Popcorn
+IM DSCHUNGEL|Affe|Tiger|Lianen|Schlange
+SCHUHE BINDEN|Knoten|Hocken|Schleife|Kind
+SIEG IM SPIEL|Tor|Team|Feiern|Stadion
+GANZE NACHT|Tanzen|Lernen|Baby|Mond
+ISS GEMÜSE|Brokkoli|Mutter|Teller|Kind
+MILCH KAUFEN|Supermarkt|Kühlschrank|Frühstück|Kuh
+BLUMENDUFT|Nase|Garten|Frühling|Biene
+AM FEUER|Märchen|Decke|Kamin|Winter
+KEIN ZUTRITT|Tür|Schild|Gefahr|Bruder
+SEI EHRLICH|Lüge|Polizei|Augen|Geheimnis
+OHNE KRAWATTE|Hemd|Freitag|Büro|Bequem
+HONIGBROT|Biene|Frühstück|Süß|Klebrig
+MEIN FEHLER|Radiergummi|Entschuldigung|Prüfung|Nummer
+REZEPT LESEN|Küche|Mehl|Löffelvoll|Brille
+STROHHAUS|Wolf|Pusten|Schwein|Märchen
+FAST VOLL|Glas|Bus|Tank|Kino
+IM STADION|Tor|Fans|Schal|Hymne
+NICHT WEINEN|Tränen|Taschentuch|Umarmung|Baby
+KICKEN|Ball|Tor|Team|Stiefel
+HOLZ HACKEN|Wald|Winter|Kamin|Kraft
+ERSTER ZAHN|Baby|Beißen|Weinen|Zahnfleisch
+VIELE LEUTE|Konzert|U Bahn|Strand|Lärm
+SEHR WEIT|Flugzeug|Stunden|Karte|Sterne
+PIZZA ANANAS|Obst|Debatte|Schinken|Italien
+ETWAS MEHR|Teller|Kaffee|Schlafen|Zucker
+MIES KOCHEN|Verbrennen|Rauch|Salz|Pizza
+HOTELBETT|Kissen|Laken|Reise|Koffer
+SCHNEE SEHEN|Fenster|Winter|Berg|Kälte
+REGENDUFT|Erde|Gewitter|Sommer|Straße
+EIN MÄDCHEN|Rose|Schwangerschaft|Baby|Ballons
+FLUGANGST|Flugzeug|Wolken|Flughafen|Sitz
+ZEHN PUNKTE|Prüfung|Perfekt|Jury|Note
+REIS ESSEN|Stäbchen|China|Weiß|Hähnchen
+ABSATZ WEG|Schuh|Hochzeit|Humpeln|Schuster
+IM FITNESS|Gewichte|Schweiß|Handtuch|Laufband
+SAUSCHWANZ|Kringel|Bauernhof|Kurz|Rose
+SIEBEN TAGE|Montag|Kalender|Sonntag|Kreuzfahrt
+IST FREITAG|Woche|Party|Büro|Freude
+GIB HER|Zeigen|Kind|Spielzeug|Entfernen
+MOND ANSEHEN|Nacht|Teleskop|Himmel|Romantisch
+TISCH ZU ZWEIT|Kerzen|Date|Kellner|Romantisch
+KEIN HUNGER|Teller|Krank|Süßigkeiten|Magen
+SPIEGELRISS|Unglück|Sieben Jahre|Stücke|Aberglaube
+IM AUGUST|Urlaub|Hitze|Strand|Juli
+ZWEIMAL|Wiederholen|Nummer|Klingel|Fehler
+NEUER FREUND|Park|Gruß|Spiel|Schule
+HAUSBOOT|Meer|Matrose|Wellen|Hafen
+PONYREITEN|Bauernhof|Kind|Stuhl|Jahrmarkt
+KUCHEN ESSEN|Geburtstag|Süß|Creme|Gabel
+BIN GEFALLEN|Knie|Boden|Eis|Pflaster
+MUTTER KIND|Ähnlich|Kleidung|Einkauf|Umarmung
+TOMATENSUPPE|Rot|Löffel|Teller|Basilikum
+TÜR STREICHEN|Pinsel|Farbe|Haus|Treppe
+ZEHN FINGER|Hände|Klavier|Erzählen|Handschuhe
+EIERKARTON|Zwölf|Huhn|Pappe|Kühlschrank
+YOGAKURS|Matte|Atmen|Haltung|Lehrerin
+AUTO KAUFEN|Preis|Motor|Bank|Verkäufer
+PIZZARESTE|Kühlschrank|Mikrowelle|Frühstück|Kiste
+DRITTES AUGE|Stirn|Meditation|Sehen|Zukunft
+WER BIN ICH|Augen|Hände|Spiel|Gesicht
+PAPIERHAUS|Schere|Wind|Falten|Basteln
+APFEL ESSEN|Beißen|Arzt|Kerne|Baum
+DOPPELLEBEN|Spion|Geheimnis|Lüge|Superheld
+GOLFBALL|Loch|Klein|Weiß|Gras
+WER WAR DAS|Schuld|Detektiv|Vase|Lehrerin
+BIN MÜDE|Arbeit|Sofa|Schlafen|Gähnen
+BROT ESSEN|Butter|Frühstück|Krümel|Bäckerei
+AUF DEM HOF|Kuh|Huhn|Traktor|Schwein
+NEWS SCHAUEN|TV|Nacht|Politik|Welt
+RENNSIEG|Rennen|Ziel|Medaille|Schnell
+NUDELTELLER|Italien|Gabel|Käse|Tomate
+OLDTIMER|Museum|Sammler|Motor|Ausstellung
+IN DER SCHULE|Tafel|Pause|Ranzen|Lehrerin
+EINER FEHLT|Puzzle|Erzählen|Team|Teil
+WALE GUCKEN|Schiff|Ozean|Schwanz|Kamera
+GANZ NAH|Nachbar|Nebenan|Laufen|Minuten
+WENIG LICHT|Kerze|Nacht|Brille|Höhle
+MEHR BROT|Korb|Kellner|Soße|Butter
+LANDLEBEN|Kühe|Stille|Bauernhof|Gemüsegarten
+PFEIFE PAFFEN|Opa|Rauch|Detektiv|Holz
+ZUR WEIHNACHT|Baum|Geschenke|Schnee|Familie
+HOTELKEY|Karte|Tür|Rezeption|Nummer
+HAUSPARTY|Musik|Nachbarn|Pizza|Freunde
+TAG UND NACHT|Sonne|Mond|Immer|Uhr
+ZAUBERBUCH|Seiten|Hexe|Geheimnis|Alt
+KATZENFOTO|Internet|Handy|Schnurrhaare|Lustig
+SIEBEN FARBEN|Regenbogen|Regen|Himmel|Rot
+KATZENCAFE|Miau|Japan|Kraulen|Tasse
+SONNE MALEN|Gelb|Himmel|Bleistift|Kind
+TANK FAST LEER|Auto|Rote Lampe|Motor|Reise
+SCHWEINENASE|Schlamm|Zwei Löcher|Steckdose|Bauernhof
+NEUES LEVEL|Spiel|Bildschirm|Überwinden|Schwierig
+MEHR ZUCKER|Kaffee|Löffel|Süß|Limonade
+TROMMELN|Lärm|Rhythmus|Stöcke|Parade
+KATZENPFOTE|Nägel|Weich|Kratzen|Vier
+PARTNERLOOK|Zwillinge|Party|Scham|Uniform
+BLUME MALEN|Blütenblätter|Bleistift|Farben|Gänseblümchen
+FLIEGE IM TOPF|Kellner|Eklig|Löffel|Restaurant
+SELBE KLASSE|Schule|Schulbank|Freunde|Lehrerin
+AUSGESPERRT|Schlüsseldienst|Tür|Nachbar|Warten
+EIN KILO|Waage|Mehl|Markt|Gramm
+KUNSTSTUNDE|Farbe|Bleistift|Schule|Farben
+NICHT RENNEN|Pool|Schild|Flur|Schule
+ZWEI KAFFEE|Kellner|Date|Morgen|Tassen
+MOONBOOTS|Winter|Kälte|Füße|Schlitten
+FERNREISE|Flugzeug|Koffer|Stunden|Karte
+BRIEF ÖFFNEN|Umschlag|Überraschung|Rechnung|Zupfen
+KEIN PLATZ|Bus|Parken|Voll|Koffer
+IM KNAST|Gitter|Dieb|Kummer|Besuch
+IM SEE BADEN|Sommer|Ente|Kälte|Ufer
+POKERABEND|Karten|Wette|Kasino|Bluff
+LETZTES STÜCK|Pizza|Teilen|Teller|Hunger
+BACKBANANE|Karibik|Pfanne|Süß|Öl
+BOWLEN|Schuhe|Kugel|Zehn|Tanzfläche
+WELLENKLANG|Strand|Schlafen|Muschel|Wind
+DUMMER DIEB|Stolpern|Alarmanlage|Polizei|Komödie
+VIEL LÄRM|Nachbarn|Baustelle|Schlafen|Ohren
+EIS ESSEN|Sommer|Waffel|Kälte|Schokolade
+TAUCHBRILLE|Pool|Gummi|Augen|Chlor
+HUHN BRATEN|Ofen|Kartoffeln|Flügel|Rezept
+MONDSCHEIN|Nacht|Wolf|Silber|Fenster
+WASSERSCHEU|Pool|Schwimmen|Katze|Kind
+OHNE RÄDER|Schlitten|Auto|Werkstatt|Koffer
+WILL NICHT|Kind|Gemüse|Arme|Kopf
+BIN SCHLÄFRIG|Gähnen|Bett|Augen|Nacht
+HAAR IN SUPPE|Eklig|Kellner|Löffel|Beschwerde
+HANDSCHUH WEG|Winter|Paar|Hand|Schnee
+BABY KÜSSEN|Wangen|Wiege|Lachen|Oma
+KOPF LEER|Prüfung|Gedächtnis|Papier|Nerven
+WANNE FÜLLEN|Schaum|Wasser|Entspannung|Hahn
+BÄRENHÖHLE|Winter|Schlafen|Berg|Honig
+AUTOVERKAUF|Anzeige|Preis|Gebraucht|Garage
+WENIG ZEIT|Uhr|Eile|Prüfung|Kalender
+SOFASCHLÄFER|Decke|TV|Nickerchen|Gäste
+AUTODIEB|Alarmanlage|Polizei|Schlüssel|Dieb
+BUS STEUERN|Haltestelle|Passagiere|Fahrkarte|Lenkrad
+SALZ PFEFFER|Tisch|Niesen|Teller|Küche
+TOR SCHREIEN|Fußball|Stadion|Umarmung|Nachbarn
+KOKOSMILCH|Curry|Palme|Weiß|Thailand
+FÜNFTER STOCK|Aufzug|Aussicht|Treppen|Müde
+HINTER DER TÜR|Verstecken|Schreck|Besen|Garderobe
+WO TUT ES WEH|Arzt|Finger|Bauch|Sturz
+BRAUTTANZ|Musik|Krawatte|Walzer|Gäste
+VIER BEINE|Tisch|Hund|Pferd|Krabbeln
+AUF DEM BODEN|Teppich|Sturz|Sitzen|Baby
+MEERESDUFT|Hafen|Salz|Brise|Sommer
+AUF DER GASSE|Autos|Laterne|Hund|Leute
+HAB VERGESSEN|Gedächtnis|Schlüssel|Hausaufgaben|Name
+MIT STÄBCHEN|Sushi|China|Reis|Finger
+BETTHÜPFEN|Kinder|Matratze|Federn|Hotel
+SCHATTIG|Sonne|Sommer|Baum|Hitze
+RAD MIETEN|Tourist|Uhrzeit|Park|Stadt
+RADSTURZ|Knie|Helm|Blut|Kind
+HUND SINGT|Heulen|Mikrofon|Lied|Ohren
+GRÖSSE L|Top|Etikett|Bequem|Bügel
+SEHE NICHTS|Dunkelheit|Brille|Nebel|Taschenlampe
+RATE MAL|Überraschung|Nachricht|Geheimnis|Frage
+BABY SCHLÄFT|Wiege|Schnuller|Stille|Decke
+WENIGER SALZ|Arzt|Diät|Suppe|Herz
+HUND SCHWIMMT|Pool|Ball|Nass|See
+RUF MICH AN|Nummer|Telefon|Date|Morgen
+LIPPENLESEN|Mund|Gehörlos|Stille|Spion
+IM DUETT|Gitarre|Feuer|Karaoke|Freunde
+SCHNEESPASS|Handschuhe|Schlitten|Kälte|Kinder
+WELTENDE|Meteor|Film|Zombies|Angst
+KOMM DA RUNTER|Baum|Katze|Kind|Tisch
+BABY ERWARTEN|Neun Monate|Bauch|Tritt|Name
+BASTELN|Schere|Schule|Geschenk|Büro
+MEHR WASSER|Durst|Pflanze|Glas|Krug
+FROSCH KÜSSEN|Prinz|Prinzessin|Märchen|Teich
+VOGELFEDER|Fliegen|Kissen|Leicht|Tinte
+HANDKUSS|Prinzessin|Ritter|Gruß|Lippen
+GRATIS WLAN|Kaffee|Flughafen|Passwort|Hotel
+GROSSE EILE|Rennen|Uhr|Spät|Bus
+ERZÄHLEN|Kinder|Schlafen|Drache|Oma
+IST UNFAIR|Bruder|Wut|Falle|Schiedsrichter
+OHNE KLEIDUNG|Dusche|Scham|Baby|Strand
+ZWEI KINDER|Familie|Eltern|Geschwister|Etagenbett
+NAMENLOS|Katze|Baby|Rätsel|Brief
+OHNE DACH|Himmel|Auto|Regen|Haus
+GESICHT MALEN|Tiger|Jahrmarkt|Clown|Kinder
+KÄSE UND WEIN|Frankreich|Glas|Paar|Brett
+STIERHORN|Torero|Gefahr|Spitze|Spanien
+ACHT BEINE|Spinne|Krake|Spinnennetz|Erzählen
+MITSPIELEN|Freunde|Park|Ball|Geschwister
+PROBIER MAL|Löffel|Geschmack|Koch|Käse
+UNTERM TISCH|Hund|Krümel|Verstecken|Füße
+NICHT WAHR|Lüge|Gerücht|Pinocchio|Nachricht
+WIEDER MONTAG|Wecker|Büro|Faulheit|Kaffee
+BALLONFAHRT|Korb|Himmel|Feuer|Höhenangst
+SCHNEEKAMPF|Handschuhe|Winter|Lachen|Kälte
+KURZ DUSCHEN|Eile|Wasser|Sparen|Handtuch
+NUR WASSER|Glas|Diät|Kellner|Fasten
+KUH MELKEN|Eimer|Milch|Bauernhof|Hände
+FENSTERLOS|Dunkelheit|Zimmer|Keller|Luft
+ERSTES HAUS|Hypothek|Schlüssel|Paar|Kartons
+EINE STUNDE|Uhr|Minuten|Warten|Klasse
+VIEL GELD|Reich|Lotto|Bank|Jacht
+WER RUFT AN|Telefon|Klingel|Nummer|Fremder
+FÜNF FINGER|Hand|Handschuh|Erzählen|Armband
+HUNDERTMETER|Rennen|Tanzfläche|Gold|Sekunden
+GEHT NICHT|Knopf|Techniker|Steckdose|Schild
+PECHTAG|Regen|Platten|Weinen|Montag
+AUF ZUG WARTEN|Bahnsteig|Sitzbank|Uhr|Koffer
+FAKE LÄCHELN|Foto|Zähne|Heuchler|Höflichkeit
+TISCH WISCHEN|Tuch|Krümel|Abendessen|Gerichte
+KINDERFILM|Zeichentrick|Popcorn|Lieder|Sonntag
+VOR DEM ESSEN|Hände|Seife|Tisch|Hunger
+MILCH IST LEER|Kühlschrank|Kaffee|Müsli|Supermarkt
+FALSCHER BART|Kostüm|Nikolaus|Kleber|Spion
+KAFFEE RÜHREN|Löffel|Zucker|Tasse|Milch
+TANZBÄR|Zirkus|Musik|Haare|Drehen
+BITTE LÄCHELN|Foto|Zähne|Fotograf|Froh
+REGEN GUCKEN|Fenster|Kaffee|Grau|Decke
+WASSER IM OHR|Pool|Schwimmen|Springen|Kopf
+SUSHI ESSEN|Stäbchen|Reis|Japan|Soja
+OHNE HAARE|Baby|Billardkugel|Kamm|Shampoo
+HUND HOLEN|Schutz|Leine|Familie|Käfig
+GASGERUCH|Gefahr|Küche|Leck|Fenster
+SCHLIPS KNOTE|Hals|Spiegel|Büro|Hemd
+TELEPATHIE|Zauberer|Denken|Geheimnis|Raten
+ROSENDUFT|Garten|Duft|Frühling|Nase
+ESELSOHR|Lang|Bauernhof|Pinocchio|Strafe
+DRITTER STOCK|Aufzug|Treppen|Knopf|Nachbarn
+KINDERSCHUH|Klein|Schnürsenkel|Wachsen|Park
+SONNE REGEN|Schirm|Himmel|Tropfen|Seltsam
+TRITTE HÖREN|Nacht|Angst|Flur|Schuhe
+STAUB IM AUGE|Wimper|Weinen|Reiben|Sand
+KATZENVIDEO|Internet|Lachen|Springen|Handy
+TELLER KAPUTT|Spüle|Lärm|Hochzeit|Besen
+OHNE FREUNDE|Traurig|Pause|Allein|Party
+RAD FLICKEN|Kette|Platten|Fett|Schraubenschlüssel
+JUWELENRAUB|Diamant|Dieb|Museum|Handschuhe
+AUTO FLICKEN|Werkstatt|Fett|Motor|Mechaniker
+BABY WIEGEN|Lied|Nacht|Mutter|Stille
+IN DER LUFT|Ballon|Vogel|Springen|Flugzeug
+VON NULL AN|Anfangen|Neu|Rezept|Lernen
+BLUMENHANDEL|Rose|Markt|Strauß|Straße
+SAFT TRINKEN|Orange|Frühstück|Glas|Vitamine
+BLUTSTROPFEN|Finger|Nadel|Vampir|Rot
+HÖR MAL|Ohr|Lied|Kopfhörer|Nachricht
+ES STINKT|Müll|Socken|Nase|Käse
+NICHT GUCKEN|Augen|Überraschung|Hände|Geheimnis
+BIN GLÜCKLICH|Lächeln|Hochzeit|Sonne|Springen
+IM KOMA|Krankenhaus|Schlafen|Unfall|Aufwachen
+BRAUTGABE|Schleife|Geschirr|Geld|Gäste
+IM BETT ESSEN|Krümel|Frühstück|Laken|Sonntag
+HALBES JAHR|Januar|Juli|Monate|Kalender
+VERSTEH NICHT|Sprache|Frage|Lehrer|Gesicht
+VATER UND SOHN|Ähnlich|Fußball|Nachname|Fischfang
+AUF DEM MOND|Astronaut|Fahne|Springen|Krater
+AUF DER KIRMES|Riesenrad|Zuckerwatte|Lichter|Preis
+VERGISS NICHT|Notizzettel|Schlüssel|Erinnern|Kalender
+GIB DIE HAND|Überqueren|Kind|Hilfe|Straße
+STRANDDINNER|Kerzen|Wellen|Sand|Fisch
+HANDY FUTSCH|Taxi|Tasche|Rufen|Fotos
+KOFFER WEG|Flughafen|Kleidung|Wut|Flug
+IM WALD|Bäume|Pilze|Wolf|Weg
+DURST LÖSCHEN|Sommer|Bad|Flasche|Sport
+ICH HAB ANGST|Dunkelheit|Monster|Zittern|Spinne
+IN DER KÜCHE|Ofen|Topf|Kühlschrank|Schürze
+VERZEIH MIR|Blumen|Schuld|Fehler|Umarmung
+ES IST SPÄT|Uhr|Mond|Schlafen|Eile
+IM SOMMER|Strand|Eis|Hitze|Urlaub
+NAHE ZUHAUSE|Bäckerei|Park|Laufen|Viertel
+NACHTLICHT|Leuchtturm|Glühwürmchen|Laterne|Mond
+TISCHRUNDE|Familie|Sprechen|Sonntag|Freunde
+IM WINTER|Schnee|Mantel|Kamin|Kälte
+SCHNEETOUR|Stiefel|Abdruck|Kälte|Stille
+NUDELN ESSEN|Italien|Gabel|Tomate|Käse
+GUT GEKLEIDET|Krawatte|Anzug|Hochzeit|Elegant
+IN PARIS|Turm|Croissant|Museum|Liebe
+SONNENLICHT|Morgen|Fenster|Hitze|Sommer
+GANZ EINFACH|Prüfung|Eins plus eins|Kind|Schnell
+MIR IST KALT|Decke|Mantel|Zittern|Schnee
+RIECHT GUT|Duft|Blumen|Brot|Nase
+KATZE MALEN|Schnurrhaare|Bleistift|Ohren|Papier
+IST GEHEIM|Flüstern|Ohr|Versprechen|Schweigen
+BIWAKIEREN|Sterne|Laden|Mücken|Sommer
+STRANDHAUS|Sommer|Sand|Wellen|Urlaub
+FLÖTE SPIELEN|Pusten|Löcher|Musik|Schule
+BAUM PFLANZEN|Schaufel|Bahnen|Gießen|Garten
+GRÖSSER|Wachsen|Treppe|Bruder|Basketball
+EIN HINWEIS|Detektiv|Abdruck|Raten|Lupe
+EIN LITER|Milch|Flasche|Wasser|Messen
+JETZT NICHT|Danach|Arbeit|Warten|Telefon
+VIER RÄDER|Auto|Werkstatt|Skateboard|Koffer
+MINZIG|Kaugummi|Zahnpasta|Kühl|Grün
+GLEICH ALT|Zwillinge|Geburtstag|Jahr|Klasse
+AUF DEM SCHIFF|Wellen|Kapitän|Schwindel|Anker
+WASSER BROT|Gefängnis|Strafe|Hunger|Arm
+FOLGE MIR|Soziale Medien|Anführer|Auto|Knopf
+ZWEI KÖPFE|Monster|Drache|Schlange|Denken
+IM GARTEN|Blumen|Rasen|Schaukel|Schmetterling
+ES IST FRÜH|Schiefer Ton|Wecker|Sonne|Kaffee
+LÄRM HÖREN|Nacht|Angst|Nachbarn|Geist
+AN DER DECKE|Lampe|Spinne|Leck|Ventilator
+SCHWITZPERLE|Stirn|Rennen|Hitze|Handtuch
+ZUGREISE|Fenster|Wagen|Koffer|Bahnhof
+BRILLE PUTZEN|Tuch|Abdruck|Scheiben|Beschlagen
+BEIM ZAHNARZT|Karies|Mund|Bohrer|Angst
+IM ZOO|Löwe|Giraffe|Käfig|Affe
+WELCHE GRÖSSE|Umkleide|Etikett|Hemd|Verkäufer
+GRATIS ESSEN|Party|Reihe|Hochzeit|Supermarkt
+AB NACH HAUSE|Spät|Auto|Schlüssel|Müde
+KATZ UND MAUS|Käse|Jagen|Zeichentrick|Loch
+ZWEI HÄNDE|Lenkrad|Klatschen|Klavier|Handschuhe
+GOLF SPIELEN|Gras|Loch|Ball|Sonntag
+ZWÖLF MONATE|Kalender|Januar|Winter|Sommer
+KNEIPENKAMPF|Bier|Flasche|Stühle|Polizei
+GEWONNEN|Spiel|Pokal|Freund|Vergeltung
+MONDREISE|Rakete|Astronaut|Krater|Fahne
+VIEL ZUCKER|Bonbon|Zahnarzt|Limo|Diabetes
+KATZE HOLEN|Schutz|Schnurrhaare|Zuneigung|Käfig
+HAHN ZUDREHEN|Wasser|Tropfen|Sparen|Waschbecken
+LANGE HER|Opa|Geschichte|Erinnerung|Dinosaurier
+WAS IST DAS|Zeigen|Kind|Neugierig|Seltsam
+HUNDEANGST|Bellen|Beißen|Park|Rennen
+BRIEF LESEN|Umschlag|Brille|Liebe|Nachrichten
+EIN GESCHENK|Schleife|Geburtstag|Papier|Überraschung
+IST MEINS|Spielzeug|Bruder|Entfernen|Besitzer
+GANZE DREIMAL|Arzt|Wiederholen|Zahn|Tag
+DEN GANZEN TAG|Morgen|Arbeit|Strand|Müde
+SEHR KALT|Zittern|Decke|Januar|Schnee
+WEISS NICHT|Zweifel|Frage|Schultern|Prüfung
+KÄSE ESSEN|Maus|Wein|Frankreich|Löcher
+UNTERM DACH|Staub|Truhe|Spinnen|Erinnerungen
+FESTE DRÜCKEN|Fest|Arme|Breit|Plüsch
+LIEBESFILM|Kuss|Taschentuch|Paar|Ende
+GUCK MAL|Finger|Handy|Überraschung|Augen
+GUMMI KAUEN|Minze|Blasen|Zähne|Schuh
+EIN JUNGE|Blau|Schwangerschaft|Baby|Ballons
+KATZE IN BOX|Pappe|Schlafen|Klein|Schnurrhaare
+SCHACH SPIEL|Königin|Pferd|Denken|Stille
+FÜNF MINUTEN|Wecker|Warten|Erholung|Spät
+ICH SEH DICH|Augen|Versteckspiel|Kamera|Fenster
+ACTIONFILM|Explosion|Autos|Held|Streit
+HAB ES EILIG|Uhr|Taxi|Spät|Rennen
+ICH BLEIBE|Haus|Gehen|Sofa|Hotel
+FALLE STELLEN|Maus|Käse|Jagd|Wald
+PEACE LOVE|Hippie|Blumen|Finger|Gitarre
+NIEMALS MEHR|Versprechen|Kater|Fehler|Tschüss
+SCHNELLER|Rennen|Auto|Eile|Zug
+FROSCHKÖNIG|Kuss|Märchen|Pfütze|Krone
+IM FLUGZEUG|Stewardess|Wolken|Fenster|Gürtel
+ZWIEBELTRÄNE|Weinen|Messer|Schichten|Küche
+ZAHN ZIEHEN|Zahnarzt|Schmerz|Blut|Narkose
+KATZENSITTER|Urlaub|Essen|Nachbarin|Sand
+ZWEISPRACHIG|Sprechen|Wörterbuch|Eltern|Reise
+SCHWANZ KATZE|Bewegen|Treten|Wut|Flauschig
+ICH GEB AUF|Weiße Fahne|Schlacht|Spiel|Müde
+KEINER DA|Haus|Stille|Tür|Leer
+ZU HEISS|Suppe|Zunge|Pusten|Ofen
+BIN ALLEIN|Haus|Stille|Traurig|Insel
+KATZENOHR|Haarreif|Hören|Kostüm|Dreieck
+AUF DEM TISCH|Glas|Schlüssel|Abendessen|Blumen
+KATZENKAMPF|Nägel|Dach|Nacht|Miau
+REIS KOCHEN|Topf|Wasser|Salz|Japan
+FISCH FANGEN|Angelhaken|Fluss|Angel|Geduld
+IM KINO|Popcorn|Bildschirm|Dunkelheit|Eingang
+SEHR GROSS|Giraffe|Basketball|Turm|Tür
+IM KELLER|Dunkelheit|Treppe|Wein|Gerümpel
+EINE FALLE|Käse|Maus|Gefahr|Täuschung
+IM HERBST|Blätter|Maronen|Wind|Oktober
+OHNE ZWIEBEL|Burger|Bitten|Tortilla|Weinen
+ICH WARS NICHT|Schuld|Vase|Kind|Lüge
+BEIM ARZT|Fieber|Warten|Tablette|Husten
+STEHIMBISS|Eile|Theke|Party|Straße
+SCHLÜSSEL WO|Tasche|Eile|Tür|Auto
+LANGSAMER|Schildkröte|Bremse|Kurve|Kind
+BABYSITTEN|Windel|Wiege|Fläschchen|Nacht
+KABELLOS|Maus|Kopfhörer|Akku|Antenne
+KOMM MIT|Hand|Weg|Freund|Tür
+STILLHALTEN|Foto|Statue|Biene|Polizei
+MIR GEHTS GUT|Gesundheit|Gruß|Lächeln|Telefon
+DER FLOTTESTE|Gepard|Gold|Rennen|Rekord
+SUPPE PUSTEN|Hitze|Löffel|Teller|Zunge
+MONDNACHT|Wolf|Himmel|Spaziergang|Romantisch
+HAB NE IDEE|Glühbirne|Denken|Plan|Kopf
+GLEICHER NAME|Klasse|Wirrwarr|Nachname|Vater
+SEHR SCHWER|Prüfung|Mathe|Denken|Level
+FÜSSE HOCH|Sofa|Erholung|Tisch|Yoga
+BÖSE KÖNIGIN|Apfel|Spiegel|Krone|Märchen
+DER NÄCHSTE|Dran|Arzt|Reihe|Nummer
+RECHTE SEITE|Hand|Links|Lenkrad|Herz
+WENIG ESSEN|Diät|Teller|Magen|Hunger
+WENIG GELD|Münzen|Sparen|Billig|Monatsende
+HEUTE NICHT|Morgen|Müde|Diät|Ausrede
+FREITAGABEND|Freunde|Bar|Frei|Party
+STRANDHEIRAT|Sand|Ring|Barfuß|Wellen
+KLOHÄUSCHEN|Reihe|Papier|Schild|Münze
+GUTE HEXE|Besen|Zauberstab|Märchen|Hilfe
+BIN VERLOREN|Karte|Wald|Straße|Fragen
+SECHS SAITEN|Gitarre|Plektrum|Musik|Akkord
+SCHULTAG|Ranzen|Klingel|Montag|Früh
+HUNDESCHWANZ|Froh|Bewegen|Hinten|Grüßen
+MAMA ANRUFEN|Telefon|Sonntag|Zuneigung|Nachrichten
+AM SEE|Boot|Ente|Schwan|Fischfang
+IM HOTEL|Koffer|Schlüssel|Pool|Frühstück
+ZWEI RÄDER|Fahrrad|Motorrad|Gleichgewicht|Helm
+BALLON BINDEN|Schnur|Knoten|Luft|Party
+HOLZTISCH|Tischler|Stuhl|Küche|Baum
+COMICS LESEN|Superheld|Zeichentrick|Lachen|Seiten
+SCHWESTERN|Familie|Zimmer|Kleidung|Spielen
+IN DER FERNE|Koffer|Sehnsucht|Reise|Telefon
+HAB DURST|Wasser|Wüste|Hitze|Glas
+LEBEN UND TOD|Krankenhaus|Schicksal|Anfang|Ende
+DROHNENFLUG|Propeller|Fernbedienung|Kamera|Himmel
+EIER FÄRBEN|Hase|Korb|Frühling|Kinder
+HUNDEPFOTE|Schlamm|Abdruck|Grüßen|Nägel
+ICH LIEBE DICH|Herz|Kuss|Paar|Sagen
+HUND IM BETT|Haare|Laken|Hitze|Schlafen
+STINKEFÜSSE|Socken|Schuhe|Sport|Käse
+BLAUE ZUNGE|Bonbon|Mund|Eis|Spiegel
+NICHT DRÄNGEN|Tür|Reihe|Schild|U Bahn
+ZITRONIG|Sauer|Gelb|Eis|Bonbon
+IM FRÜHLING|Blumen|Allergie|April|Vögel
+HAUS MALEN|Bleistift|Dach|Fenster|Kind
+HUND IM AUTO|Fenster|Zunge|Wind|Reise
+KAUGUMMI HAAR|Schere|Eis|Weinen|Bruder
+UNTER BRÜCKEN|Fluss|Troll|Schiff|Regen
+ZUNGE RAUS|Arzt|Spott|Kind|Mund
+KARTE MALEN|Schatz|Insel|Pirat|Bleistift
+HUNDERT JAHRE|Kerzen|Alter|Oma|Schildkröte
+DER ÄLTESTE|Opa|Baum|Falten|Museum
+IM SPIEGEL|Gesicht|Bad|Kamm|Vampir
+SCHATZSUCHE|Karte|Pirat|Insel|Schaufel
+GEH NICHT|Tür|Koffer|Tschüss|Arm
+WAS ESSEN WIR|Kühlschrank|Zweifel|Hunger|Menü
+SACKGASSE|Labyrinth|Straße|Wand|Zurück

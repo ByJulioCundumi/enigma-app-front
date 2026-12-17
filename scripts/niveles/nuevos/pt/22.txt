@@ -1,0 +1,500 @@
+AQUECER SOPA|Micro-ondas|Panela|Colher|Inverno
+BILHETE BUS|Motorista|Moedas|Ponto|Assento
+CADA HORA|Relógio|Sino|Ônibus|Notícias
+GATO NA ÁRVORE|Bombeiros|Ramo|Escada|Medo
+NÃO AGUENTO|Cansado|Ladeira|Estômago|Suor
+MUITO CALOR|Agosto|Ventilador|Suor|Sol
+NÃO É MEU|Dono|Encontrar|Jaqueta|Devolver
+CASA DE PEDRA|Aldeia|Muro|Antigo|Frio
+COMER OVOS|Galinha|Café da manhã|Sal|Casca
+QUEM GANHOU|Partida|Meta|Troféu|Resultado
+BEIJO DA AVÓ|Bochecha|Batom|Carinho|Domingo
+EM PERIGO|Ajuda|Panda|Vermelho|Herói
+HÁ SETE DIAS|Calendário|Lembrança|Segunda|Ontem
+GATO NO TETO|Lua|Alto|Miado|Noite
+SALTAR POÇA|Chuva|Botas|Lama|Criança
+NO ESPAÇO|Foguete|Astronauta|Estrelas|Flutuar
+SALTAR MURO|Ladrão|Gato|Castelo|Jardim
+LÁ NO CÉU|Estrelas|Nuvens|Anjo|Pássaros
+UMA FLOR|Pétala|Presente|Jarra|Abelha
+FILME GUERRA|Tanque|Soldado|História|Explosão
+CEIA FAMÍLIA|Avós|Mesa|Natal|Falar
+TRÊS PORCOS|Lobo|Palha|Tijolo|Conto
+BIKE NOVA|Pedais|Capacete|Natal|Campainha
+ALUNO NOVO|Aula|Mochila|Timidez|Carteira
+ME DÁ UM BEIJO|Lábios|Bochecha|Adeus|Avó
+BRINCAR AREIA|Balde|Pá|Praia|Castelo
+GATO DE ÓCULOS|Bigodes|Lentes|Miado|Estranho
+VIAGEM CARRO|Estrada|Música|Mapa|Gasolina
+NA CABEÇA|Chapéu|Piolhos|Coroa|Capacete
+CAMA CRIANÇA|Pelúcia|Grade|Conto|Pequeno
+CAÇAR RATOS|Gato|Queijo|Armadilha|Celeiro
+ROUBAR MAÇÃ|Árvore|Vizinho|Bolso|Cerca
+CARRO DO PAI|Chaves|Volante|Garagem|Permissão
+VIVER LONGE|Avião|Família|Telefone|Quilômetros
+LER NA CAMA|Travesseiro|Candeeiro|Romance|Noite
+NÃO RIAS|Sério|Piada|Aula|Boca
+NÃO CABE|Mala|Calça|Caixa|Porta
+TAMANHO P|Camiseta|Etiqueta|Apertado|Criança
+VER FANTASMAS|Medo|Castelo|Noite|Lençóis
+QUASE PRONTO|Forno|Esperar|Minutos|Jantar
+MUITO BOM|Prato|Cozinheiro|Repetir|Avó
+NÃO PISAR|Relva|Cartaz|Parque|Sapatos
+VER PÁSSAROS|Binóculos|Floresta|Silêncio|Jaula
+SEM AULAS|Neve|Domingo|Verão|Febre
+SEM DENTES|Bebê|Avô|Sopa|Galinha
+BEBER CHÁ|Xícara|Londres|Saquinho|Limão
+CHEIRO A FUMO|Fogo|Tabaco|Lareira|Roupa
+NOVO CORTE|Cabeleireiro|Espelho|Tesoura|Surpresa
+NO DESERTO|Camelo|Areia|Sede|Oásis
+FECHADO HOJE|Cartaz|Loja|Domingo|Porta
+NÃO GRITES|Ouvido|Biblioteca|Silêncio|Raiva
+COMER SOPA|Colher|Prato|Inverno|Calor
+FOTO DE PASSE|Sério|Passaporte|Cabine|Fundo branco
+FAZER PLANOS|Fim de semana|Amigos|Viagem|Agenda
+COMER PEIXE|Espinhos|Limão|Mar|Sexta
+ABRAÇA ÁRVORE|Floresta|Tronco|Braços|Natureza
+CRIANÇA CHORA|Lágrimas|Queda|Brinquedo|Mãe
+CAFÉ E BOLO|Tarde|Amigas|Garfo|Lanche
+COMO SE DIZ|Idioma|Dicionário|Dúvida|Turista
+TREZE|Número|Sexta|Má sorte|Doze
+PAGAR MULTA|Polícia|Estacionar|Velocidade|Dinheiro
+SEM SOMBRINHA|Chuva|Molhado|Correr|Capuz
+SOB A CAMA|Monstro|Poeira|Ténis|Gato
+DEBAIXO TERRA|Toupeira|Metrô|Raízes|Minhoca
+VÍDEO NOIVOS|Noiva|Lembrança|Dança|Câmera
+DOIS GATOS|Miado|Sofá|Areia|Novelo
+EU AJUDO|Mão|Sacos|Amigo|Lição
+VER EM DOBRO|Bêbado|Óculos|Golpe|Gêmeos
+O MAIS ALTO|Girafa|Torre|Aula|Basquete
+FILME TERROR|Grito|Sangue|Escuridão|Pipoca
+NA SELVA|Macaco|Tigre|Cipós|Serpente
+ATAR CADARÇO|Sapato|Nó|Agachar|Laço
+GANHAR JOGO|Gol|Equipe|Celebrar|Estádio
+A NOITE TODA|Dançar|Estudar|Bebê|Lua
+COME LEGUMES|Brócolis|Mãe|Prato|Criança
+COMPRAR LEITE|Supermercado|Geladeira|Café da manhã|Vaca
+CHEIRAR FLOR|Nariz|Jardim|Primavera|Abelha
+JUNTO AO FOGO|Conto|Manta|Lareira|Inverno
+NÃO ENTRAR|Porta|Cartaz|Perigo|Irmão
+DIZ A VERDADE|Mentira|Polícia|Olhos|Segredo
+SEM GRAVATA|Camisa|Sexta|Escritório|Confortável
+PÃO COM MEL|Abelha|Café da manhã|Doce|Pegajoso
+ERREI|Borracha|Perdão|Prova|Número
+LER RECEITA|Cozinha|Farinha|Colherada|Óculos
+CASA DE PALHA|Lobo|Soprar|Porquinho|Conto
+QUASE CHEIO|Copo|Ônibus|Depósito|Cinema
+NO ESTÁDIO|Gol|Torcida|Cachecol|Hino
+NÃO CHORES|Lágrimas|Lenço|Abraço|Bebê
+JOGAR FUTEBOL|Bola|Gol|Equipe|Botas
+CORTAR LENHA|Floresta|Inverno|Lareira|Força
+DENTE DE LEITE|Bebê|Morder|Chorar|Gengiva
+MUITA GENTE|Show|Metrô|Praia|Barulho
+MUITO LONGE|Avião|Horas|Mapa|Estrelas
+PIZZA ABACAXI|Fruta|Debate|Presunto|Itália
+UM POUCO MAIS|Prato|Café|Dormir|Açúcar
+COZINHAR MAL|Queimar|Fumaça|Sal|Pizza
+CAMA DE HOTEL|Travesseiro|Lençóis|Viagem|Mala
+VER NEVE|Janela|Inverno|Montanha|Frio
+CHEIRO CHUVA|Terra|Tempestade|Verão|Rua
+É MENINA|Rosa|Gravidez|Bebê|Balões
+MEDO DE VOAR|Avião|Nuvens|Aeroporto|Assento
+DEZ PONTOS|Prova|Perfeito|Júri|Nota
+COMER ARROZ|Hashi|China|Branco|Frango
+SALTO PARTIDO|Sapato|Casamento|Mancar|Sapateiro
+NO GINÁSIO|Pesos|Suor|Toalha|Esteira
+RABO DE PORCO|Cacho|Fazenda|Curto|Rosa
+SETE DIAS|Segunda|Calendário|Domingo|Cruzeiro
+HOJE É SEXTA|Semana|Festa|Escritório|Alegria
+ME DÁ ISSO|Apontar|Criança|Brinquedo|Tirar
+VER A LUA|Noite|Telescópio|Céu|Romântico
+MESA PARA DOIS|Velas|Encontro|Garçom|Romântico
+SEM FOME|Prato|Doente|Balas|Estômago
+ESPELHO ROTO|Má sorte|Sete anos|Pedaços|Superstição
+EM AGOSTO|Férias|Calor|Praia|Julho
+DUAS VEZES|Repetir|Número|Campainha|Erro
+AMIGO NOVO|Parque|Saudação|Jogo|Escola
+VIVER NO BARCO|Mar|Marinheiro|Ondas|Porto
+PASSEIO PÔNEI|Fazenda|Criança|Cadeira|Feira
+COMER BOLO|Aniversário|Doce|Creme|Garfo
+EU CAÍ|Joelho|Chão|Gelo|Penso
+MÃE E FILHA|Parecidas|Roupa|Compras|Abraço
+SOPA TOMATE|Vermelho|Colher|Prato|Manjericão
+PINTAR PORTA|Pincel|Cor|Casa|Escada
+DEZ DEDOS|Mãos|Piano|Contar|Luvas
+CAIXA DE OVOS|Doze|Galinha|Cartão|Geladeira
+AULA DE IOGA|Tapete|Respirar|Postura|Professora
+COMPRAR CARRO|Preço|Motor|Banco|Vendedor
+PIZZA DE ONTEM|Geladeira|Micro-ondas|Café da manhã|Caixa
+TERCEIRO OLHO|Testa|Meditação|Ver|Futuro
+ADIVINHA QUEM|Olhos|Mãos|Jogo|Rosto
+CASA DE PAPEL|Tesoura|Vento|Dobrar|Trabalhos manuais
+COMER MAÇÃ|Morder|Médico|Sementes|Árvore
+VIDA DUPLA|Espião|Segredo|Mentira|Super-herói
+BOLA DE GOLFE|Buraco|Pequeno|Branco|Relva
+QUEM FOI|Culpa|Detetive|Jarra|Professora
+ESTOU CANSADO|Trabalho|Sofá|Dormir|Bocejo
+COMER PÃO|Manteiga|Café da manhã|Migalhas|Padaria
+NA FAZENDA|Vaca|Galinha|Trator|Porco
+VER NOTÍCIAS|TV|Noite|Política|Mundo
+VENCE CORRIDA|Correr|Meta|Medalha|Rápido
+PRATO DE MASSA|Itália|Garfo|Queijo|Tomate
+CARRO ANTIGO|Museu|Colecionador|Motor|Exposição
+NA ESCOLA|Lousa|Recreio|Mochila|Professora
+FALTA UM|Quebra-cabeça|Contar|Equipe|Peça
+VER BALEIAS|Barco|Oceano|Cauda|Câmera
+MUITO PERTO|Vizinho|Ao lado|Andar|Minutos
+POUCA LUZ|Vela|Noite|Óculos|Caverna
+MAIS PÃO|Cesta|Garçom|Molho|Manteiga
+VIVER NO CAMPO|Vacas|Silêncio|Fazenda|Horta
+CACHIMBO|Avô|Fumaça|Detetive|Madeira
+NO NATAL|Árvore|Presentes|Neve|Família
+CHAVE DE HOTEL|Cartão|Porta|Recepção|Número
+FESTA EM CASA|Música|Vizinhos|Pizza|Amigos
+DIA E NOITE|Sol|Lua|Sempre|Relógio
+LIVRO MAGIA|Mágico|Páginas|Bruxa|Segredo
+FOTO DE GATO|Internet|Celular|Bigodes|Engraçado
+SETE CORES|Arco-íris|Chuva|Céu|Vermelho
+CAFÉ DE GATOS|Miado|Japão|Afagar|Xícara
+DESENHAR SOL|Amarelo|Céu|Lápis|Criança
+NA RESERVA|Carro|Luz vermelha|Motor|Viagem
+NARIZ PORCO|Lama|Dois buracos|Tomada|Fazenda
+NOVO NÍVEL|Jogo|Tela|Superar|Difícil
+MAIS AÇÚCAR|Café|Colher|Doce|Limonada
+TOCAR TAMBOR|Barulho|Ritmo|Baquetas|Desfile
+PATA DE GATO|Unhas|Suave|Arranhar|Quatro
+MESMA ROUPA|Gêmeos|Festa|Vergonha|Uniforme
+DESENHA FLOR|Pétalas|Lápis|Cores|Margarida
+MOSCA NA SOPA|Garçom|Nojo|Colher|Restaurante
+MESMA TURMA|Escola|Carteira|Amigos|Professora
+SEM CHAVES|Porta|Vizinho|Esperar|Fora
+UM QUILO|Balança|Farinha|Mercado|Gramas
+AULA DE ARTE|Tinta|Lápis|Escola|Cores
+NÃO CORRER|Piscina|Cartaz|Escola|Devagar
+DOIS CAFÉS|Garçom|Encontro|Manhã|Xícaras
+BOTAS DE NEVE|Inverno|Frio|Pés|Trenó
+VIAJAR LONGE|Avião|Mala|Horas|Mapa
+ABRIR CARTA|Envelope|Surpresa|Carteiro|Conta
+NÃO HÁ LUGAR|Ônibus|Estacionar|Cheio|Mala
+NA PRISÃO|Grades|Ladrão|Pena|Visita
+NADAR NO LAGO|Verão|Pato|Frio|Margem
+JOGAR PÓQUER|Cartas|Aposta|Cassino|Blefe
+ÚLTIMO PEDAÇO|Pizza|Partilhar|Prato|Fome
+BANANA FRITA|Caribe|Frigideira|Doce|Azeite
+JOGAR BOLICHE|Sapatos|Bola|Dez|Pista
+SOM DAS ONDAS|Praia|Dormir|Concha|Vento
+LADRÃO BURRO|Tropeçar|Alarme|Polícia|Comédia
+MUITO BARULHO|Vizinhos|Obras|Dormir|Orelhas
+COMER GELADO|Verão|Cone|Frio|Chocolate
+ÓCULOS NADAR|Piscina|Borracha|Olhos|Cloro
+COZER FRANGO|Forno|Batatas|Asas|Receita
+LUAR|Noite|Lobo|Prata|Janela
+MEDO DA ÁGUA|Piscina|Nadar|Gato|Criança
+SEM RODAS|Trenó|Carro|Oficina|Mala
+NÃO QUERO|Criança|Legumes|Braços|Cabeça
+TENHO SONO|Bocejo|Cama|Olhos|Noite
+CABELO NA SOPA|Nojo|Garçom|Colher|Queixa
+PERDER LUVA|Inverno|Casal|Mão|Neve
+BEIJAR BEBÉ|Bochechas|Berço|Riso|Avó
+EM BRANCO|Prova|Memória|Papel|Nervos
+PREPARA BANHO|Espuma|Água|Relax|Torneira
+TOCA DO URSO|Inverno|Dormir|Montanha|Mel
+VENDER CARRO|Anúncio|Preço|Usado|Garagem
+POUCO TEMPO|Relógio|Pressa|Prova|Agenda
+DORMIR NO SOFÁ|Manta|TV|Sesta|Convidados
+ROUBAR CARRO|Alarme|Polícia|Chaves|Ladrão
+DIRIGIR BUS|Ponto|Passageiros|Bilhete|Volante
+SAL E PIMENTA|Mesa|Espirro|Prato|Cozinha
+GRITAR GOL|Futebol|Estádio|Abraço|Vizinhos
+LEITE DE COCO|Curry|Palmeira|Branco|Tailândia
+QUINTO ANDAR|Elevador|Vista|Escadas|Cansado
+ATRÁS DA PORTA|Esconder|Susto|Vassoura|Cabide
+ONDE DÓI|Médico|Dedo|Barriga|Queda
+DANÇA DE NOIVA|Música|Gravata|Valsa|Convidados
+QUATRO PATAS|Mesa|Cachorro|Cavalo|Engatinhar
+NO CHÃO|Tapete|Queda|Sentar|Bebê
+CHEIRO A MAR|Porto|Sal|Brisa|Verão
+PELA RUA|Carros|Candeeiro|Cachorro|Gente
+ESQUECI|Memória|Chaves|Lição|Nome
+COM PAUZINHOS|Sushi|China|Arroz|Dedos
+SALTAR NA CAMA|Crianças|Colchão|Molas|Hotel
+BUSCAR SOMBRA|Sol|Verão|Árvore|Calor
+ALUGAR BICI|Turista|Hora|Parque|Cidade
+CAIR DA BICI|Joelho|Capacete|Sangue|Criança
+CÃO CANTOR|Uivo|Microfone|Canção|Orelhas
+TAMANHO G|Camiseta|Etiqueta|Confortável|Cabide
+NÃO VEJO NADA|Escuridão|Óculos|Neblina|Lanterna
+SABES QUE|Surpresa|Notícia|Segredo|Pergunta
+BEBÉ DORMINDO|Berço|Chupeta|Silêncio|Manta
+MENOS SAL|Médico|Dieta|Sopa|Coração
+CÃO NADADOR|Piscina|Bola|Molhado|Lago
+LIGA ME|Número|Telefone|Encontro|Manhã
+LER LÁBIOS|Boca|Surdo|Silêncio|Espião
+CANTAR JUNTOS|Violão|Fogo|Karaokê|Amigos
+BRINCAR NEVE|Luvas|Trenó|Boneco|Frio
+FIM DO MUNDO|Meteoro|Filme|Zumbis|Medo
+DESCE DAÍ|Árvore|Gato|Criança|Mesa
+ESPERAR BEBÉ|Nove meses|Barriga|Chute|Nome
+CORTAR PAPEL|Tesoura|Trabalhos manuais|Escola|Presente
+MAIS ÁGUA|Sede|Planta|Copo|Jarra
+BEIJAR SAPO|Príncipe|Princesa|Conto|Lagoa
+PENA DE AVE|Voar|Travesseiro|Leve|Tinta
+BEIJO NA MÃO|Princesa|Cavaleiro|Saudação|Lábios
+WIFI GRÁTIS|Café|Aeroporto|Senha|Hotel
+MUITA PRESSA|Correr|Relógio|Tarde|Ônibus
+CONTAR CONTO|Crianças|Dormir|Dragão|Avó
+NÃO É JUSTO|Irmão|Raiva|Armadilha|Árbitro
+SEM ROUPA|Duche|Vergonha|Bebê|Praia
+DOIS FILHOS|Família|Pais|Irmãos|Beliche
+SEM NOME|Gato|Bebê|Mistério|Carta
+SEM TETO|Céu|Carro|Chuva|Casa
+PINTAR ROSTO|Tigre|Feira|Palhaço|Crianças
+QUEIJO E VINHO|França|Taça|Casal|Prancha
+CHIFRE TOURO|Toureiro|Perigo|Ponta|Espanha
+OITO PATAS|Aranha|Polvo|Teia|Contar
+BRINCAR JUNTO|Amigos|Parque|Bola|Irmãos
+PROVA ISTO|Colher|Sabor|Cozinheiro|Queijo
+SOB A MESA|Cachorro|Migalhas|Esconder|Pés
+NÃO É VERDADE|Mentira|Boato|Pinóquio|Notícia
+JÁ É SEGUNDA|Despertador|Escritório|Preguiça|Café
+VOO DE BALÃO|Cesta|Céu|Fogo|Vertigem
+GUERRA DE NEVE|Luvas|Inverno|Rir|Frio
+DUCHA RÁPIDA|Pressa|Água|Poupança|Toalha
+SÓ ÁGUA|Copo|Dieta|Garçom|Jejum
+TIRAR LEITE|Balde|Fazenda|Mãos|Estábulo
+SEM JANELAS|Escuridão|Quarto|Porão|Ar
+PRIMEIRA CASA|Hipoteca|Chaves|Casal|Caixas
+UMA HORA|Relógio|Minutos|Esperar|Aula
+MUITA GRANA|Rico|Loteria|Banco|Iate
+QUEM LIGOU|Telefone|Campainha|Número|Desconhecido
+CINCO DEDOS|Mão|Luva|Contar|Pulseira
+CEM METROS|Correr|Pista|Ouro|Segundos
+NÃO FUNCIONA|Botão|Técnico|Tomada|Cartaz
+O PIOR DIA|Chuva|Furo|Chorar|Segunda
+ESPERAR TREM|Plataforma|Banco|Relógio|Mala
+SORRISO FALSO|Foto|Dentes|Hipócrita|Cortesia
+LIMPAR MESA|Pano|Migalhas|Jantar|Pratos
+FILME CRIANÇA|Desenhos|Pipoca|Canções|Domingo
+ANTES DE COMER|Mãos|Sabão|Mesa|Fome
+NÃO HÁ LEITE|Geladeira|Café|Cereais|Supermercado
+BARBA FALSA|Fantasia|Papai Noel|Cola|Espião
+MEXER O CAFÉ|Colher|Açúcar|Xícara|Leite
+URSO DANÇA|Circo|Música|Cabelo|Voltas
+SORRIA|Foto|Dentes|Fotógrafo|Feliz
+VER A CHUVA|Janela|Café|Cinza|Manta
+ÁGUA NO OUVIDO|Piscina|Nadar|Pular|Cabeça
+COMER SUSHI|Hashi|Arroz|Japão|Soja
+SEM CABELO|Bebê|Bola de bilhar|Pente|Xampu
+ADOTAR CÃO|Abrigo|Trela|Família|Jaula
+CHEIRO A GÁS|Perigo|Cozinha|Fuga|Janela
+NÓ DE GRAVATA|Nó|Pescoço|Espelho|Escritório
+LER MENTES|Mágico|Pensar|Segredo|Adivinhar
+CHEIRO FLORES|Jardim|Perfume|Primavera|Nariz
+ORELHA BURRO|Longo|Fazenda|Pinóquio|Castigo
+TERCEIRO PISO|Elevador|Escadas|Botão|Vizinhos
+SAPATINHO|Pequeno|Cadarços|Crescer|Parque
+SOL E CHUVA|Arco-íris|Céu|Gotas|Estranho
+OUVIR PASSOS|Noite|Medo|Corredor|Sapatos
+CISCO NO OLHO|Cílio|Chorar|Esfregar|Areia
+VÍDEO DE GATO|Internet|Riso|Pular|Celular
+PARTIR PRATO|Pia|Barulho|Casamento|Vassoura
+SEM AMIGOS|Triste|Recreio|Sozinho|Festa
+ARRUMAR BIKE|Corrente|Furo|Remendo|Gordura
+ROUBAR JOIAS|Diamante|Ladrão|Museu|Luvas
+ARRUMA CARRO|Oficina|Gordura|Motor|Mecânico
+EMBALAR BEBÉ|Berço|Canção|Noite|Mãe
+NO AR|Balão|Pássaro|Salto|Avião
+DO ZERO|Começar|Novo|Receita|Aprender
+VENDER FLORES|Rosa|Mercado|Buquê|Rua
+BEBER SUMO|Laranja|Café da manhã|Copo|Vitaminas
+GOTA DE SANGUE|Dedo|Agulha|Vampiro|Vermelho
+OUVE ISTO|Ouvido|Canção|Fones|Notícia
+CHEIRA MAL|Lixo|Meias|Nariz|Queijo
+NÃO OLHES|Olhos|Surpresa|Mãos|Segredo
+ESTOU FELIZ|Sorriso|Casamento|Sol|Pular
+EM COMA|Hospital|Dormir|Acidente|Acordar
+PRENDA BODA|Noiva|Laço|Louça|Dinheiro
+COMER NA CAMA|Migalhas|Café da manhã|Lençóis|Domingo
+MEIO ANO|Janeiro|Julho|Meses|Calendário
+NÃO ENTENDO|Idioma|Pergunta|Professor|Rosto
+PAI E FILHO|Parecidos|Futebol|Sobrenome|Pesca
+NA LUA|Astronauta|Bandeira|Pular|Cratera
+NO CARROSSEL|Roda-gigante|Algodão-doce|Luzes|Prêmio
+NÃO ESQUEÇA|Lembrete|Chaves|Lembrar|Agenda
+ME DÁ A MÃO|Atravessar|Criança|Ajuda|Rua
+JANTAR PRAIA|Velas|Ondas|Areia|Peixe
+CELULAR SUMIU|Táxi|Bolso|Chamar|Fotos
+PERDER MALA|Aeroporto|Roupa|Raiva|Voo
+NA FLORESTA|Árvores|Cogumelos|Lobo|Caminho
+BEBER MUITO|Sede|Verão|Banheiro|Garrafa
+TENHO MEDO|Escuridão|Monstro|Tremor|Aranha
+NA COZINHA|Forno|Panela|Geladeira|Avental
+ME PERDOA|Flores|Culpa|Erro|Abraço
+É TARDE|Relógio|Lua|Dormir|Pressa
+NO VERÃO|Praia|Sorvete|Calor|Férias
+PERTO DE CASA|Padaria|Parque|Andar|Bairro
+LUZ NA NOITE|Farol|Vaga-lume|Candeeiro|Lua
+COMER JUNTOS|Mesa|Família|Falar|Domingo
+NO INVERNO|Neve|Casaco|Lareira|Frio
+ANDAR NA NEVE|Botas|Pegada|Frio|Silêncio
+COMER MASSA|Itália|Garfo|Tomate|Queijo
+BEM VESTIDO|Gravata|Terno|Casamento|Elegante
+EM PARIS|Torre|Croissant|Museu|Amor
+LUZ DO SOL|Manhã|Janela|Calor|Verão
+MUITO FÁCIL|Prova|Um mais um|Criança|Rápido
+TENHO FRIO|Manta|Casaco|Tremor|Neve
+CHEIRA BEM|Perfume|Flores|Pão|Nariz
+DESENHA GATO|Bigodes|Lápis|Orelhas|Papel
+É SEGREDO|Sussurro|Ouvido|Promessa|Calar
+DORMIR FORA|Estrelas|Loja|Mosquitos|Verão
+CASA DE PRAIA|Verão|Areia|Ondas|Férias
+TOCAR FLAUTA|Soprar|Furos|Música|Escola
+PLANTA ÁRVORE|Pá|Buraco|Regar|Jardim
+MAIS ALTO|Crescer|Escada|Irmão|Basquete
+UMA DICA|Detetive|Pegada|Adivinhar|Lupa
+UM LITRO|Leite|Garrafa|Água|Medir
+AGORA NÃO|Depois|Trabalho|Esperar|Telefone
+QUATRO RODAS|Carro|Oficina|Patins|Mala
+SABOR MENTA|Chiclete|Pasta de dentes|Fresco|Verde
+MESMA IDADE|Gêmeos|Aniversário|Ano|Aula
+NO BARCO|Ondas|Capitão|Tontura|Âncora
+PÃO E ÁGUA|Cadeia|Castigo|Fome|Pobre
+ME SEGUE|Redes sociais|Guia|Carro|Botão
+DUAS CABEÇAS|Monstro|Dragão|Serpente|Pensar
+NO JARDIM|Flores|Gramado|Baloiço|Borboleta
+É CEDO|Desafinado|Despertador|Sol|Café
+OUVIR RUÍDOS|Noite|Medo|Vizinhos|Fantasma
+NO TETO|Candeeiro|Aranha|Goteira|Ventilador
+GOTA DE SUOR|Testa|Correr|Calor|Toalha
+VIAGEM TREM|Janela|Vagão|Mala|Estação
+LIMPAR ÓCULOS|Pano|Pegada|Vidros|Vapor
+NO DENTISTA|Cárie|Boca|Broca|Medo
+NO ZOO|Leão|Girafa|Jaula|Macaco
+QUE TAMANHO|Provador|Etiqueta|Camisa|Atendente
+COMIDA GRÁTIS|Festa|Fila|Casamento|Supermercado
+JÁ PARA CASA|Tarde|Carro|Chaves|Cansado
+GATO E RATO|Queijo|Perseguir|Desenhos|Buraco
+DUAS MÃOS|Volante|Aplauso|Piano|Luvas
+JOGAR GOLFE|Relva|Buraco|Bola|Domingo
+DOZE MESES|Calendário|Janeiro|Inverno|Verão
+BRIGA NO BAR|Cerveja|Garrafa|Cadeiras|Polícia
+GANHEI DE TI|Jogo|Troféu|Amigo|Revanche
+VIAGEM À LUA|Foguete|Astronauta|Cratera|Bandeira
+MUITO AÇÚCAR|Rebuçado|Dentista|Refrigerante|Diabetes
+ADOTAR GATO|Abrigo|Bigodes|Carinho|Jaula
+FECHAR ÁGUA|Gotas|Poupança|Pia|Mão
+HÁ MUITO|Avô|História|Lembrança|Dinossauro
+O QUE É ISSO|Apontar|Criança|Curioso|Estranho
+MEDO DE CÃES|Latido|Morder|Parque|Correr
+LER CARTA|Envelope|Selo|Óculos|Amor
+É UM PRESENTE|Laço|Aniversário|Papel|Surpresa
+É MEU|Brinquedo|Irmão|Tirar|Dono
+TRÊS VEZES|Médico|Repetir|Dente|Dia
+O DIA TODO|Manhã|Trabalho|Praia|Cansado
+MUITO FRIO|Tremor|Manta|Janeiro|Neve
+NÃO SEI|Dúvida|Pergunta|Ombros|Prova
+COMER QUEIJO|Rato|Vinho|França|Furos
+NO SÓTÃO|Poeira|Baú|Aranhas|Telhado
+ABRAÇO URSO|Forte|Braços|Maior|Pelúcia
+FILME DE AMOR|Beijo|Lenço|Casal|Final
+OLHA ISTO|Dedo|Celular|Surpresa|Olhos
+MASCAR CHICLE|Menta|Bolhas|Dentes|Sapato
+É MENINO|Azul|Gravidez|Bebê|Balões
+GATO NA CAIXA|Cartão|Dormir|Pequeno|Bigodes
+JOGAR XADREZ|Rainha|Cavalo|Pensar|Silêncio
+CINCO MINUTOS|Despertador|Esperar|Descanso|Tarde
+ESTOU TE VENDO|Olhos|Esconde-esconde|Câmera|Janela
+FILME AÇÃO|Explosão|Carros|Herói|Briga
+TENHO PRESSA|Relógio|Táxi|Tarde|Correr
+EU FICO|Casa|Ir|Sofá|Hotel
+ARMAR CILADA|Rato|Queijo|Caça|Floresta
+PAZ E AMOR|Hippie|Flores|Dedos|Violão
+NUNCA MAIS|Promessa|Ressaca|Erro|Adeus
+MAIS RÁPIDO|Correr|Carro|Pressa|Trem
+PRÍNCIPE SAPO|Beijo|Conto|Poça|Coroa
+NO AVIÃO|Aeromoça|Nuvens|Janelinha|Cinto
+CORTAR CEBOLA|Chorar|Faca|Camadas|Cozinha
+TIRAR DENTE|Dentista|Dor|Sangue|Anestesia
+CUIDAR GATO|Férias|Comida|Vizinha|Areia
+BILÍNGUE|Falar|Dicionário|Pais|Viagem
+RABO DE GATO|Mexer|Pisar|Raiva|Peluda
+EU DESISTO|Bandeira branca|Batalha|Jogo|Cansado
+NINGUÉM AQUI|Casa|Silêncio|Porta|Vazio
+ESTÁ QUENTE|Sopa|Língua|Soprar|Forno
+ESTOU SÓ|Casa|Silêncio|Triste|Ilha
+ORELHA GATO|Tiara|Ouvir|Fantasia|Triângulo
+SOBRE A MESA|Toalha|Copo|Chaves|Jantar
+BRIGA DE GATOS|Unhas|Telhado|Noite|Miado
+COZER ARROZ|Panela|Água|Sal|Japão
+PESCAR PEIXE|Anzol|Rio|Vara|Paciência
+NO CINEMA|Pipoca|Tela|Escuridão|Entrada
+MUITO ALTO|Girafa|Basquete|Torre|Porta
+NO PORÃO|Escuridão|Escada|Vinho|Tralha
+É ARMADILHA|Queijo|Rato|Perigo|Engano
+NO OUTONO|Folhas|Castanhas|Vento|Outubro
+SEM CEBOLA|Hambúrguer|Pedir|Tortilha|Chorar
+NÃO FUI EU|Culpa|Jarra|Criança|Mentira
+NO MÉDICO|Febre|Esperar|Comprimido|Tosse
+COMER EM PÉ|Pressa|Balcão|Festa|Rua
+PROCURA CHAVE|Bolsa|Pressa|Porta|Carro
+MAIS DEVAGAR|Tartaruga|Freio|Curva|Criança
+CUIDAR BEBÉ|Fralda|Berço|Mamadeira|Noite
+SEM FIOS|Rato|Fones|Bateria|Antena
+VEM COMIGO|Mão|Caminho|Amigo|Porta
+NÃO TE MEXAS|Foto|Estátua|Abelha|Polícia
+ESTOU BEM|Saúde|Saudação|Sorriso|Telefone
+O MAIS RÁPIDO|Guepardo|Ouro|Corrida|Melhor marca
+SOPRAR SOPA|Calor|Colher|Prato|Língua
+NOITE DE LUAR|Lobo|Céu|Passeio|Romântico
+TIVE UMA IDEIA|Lâmpada|Pensar|Plano|Cabeça
+MESMO NOME|Aula|Rolo|Sobrenome|Pai
+MUITO DIFÍCIL|Prova|Matemática|Pensar|Fase
+PÉS PARA CIMA|Sofá|Descanso|Mesa|Ioga
+RAINHA MÁ|Maçã|Espelho|Coroa|Conto
+O PRÓXIMO|Vez|Médico|Fila|Número
+LADO DIREITO|Mão|Esquerda|Volante|Coração
+COMER POUCO|Dieta|Prato|Estômago|Fome
+POUCA GRANA|Moedas|Poupança|Barato|Fim do mês
+HOJE NÃO|Manhã|Cansado|Dieta|Desculpa
+SEXTA À NOITE|Amigos|Bar|Livre|Festa
+CASAR NA PRAIA|Areia|Anel|Descalço|Ondas
+WC PÚBLICO|Fila|Papel|Cartaz|Moeda
+BRUXA BOA|Vassoura|Varinha|Conto|Ajuda
+ESTOU PERDIDO|Mapa|Floresta|Rua|Perguntar
+SEIS CORDAS|Violão|Palheta|Música|Acorde
+DIA DE AULAS|Mochila|Campainha|Segunda|Madrugar
+RABO DE CÃO|Contente|Mexer|Atrás|Cumprimentar
+LIGAR À MÃE|Telefone|Domingo|Carinho|Notícias
+NO LAGO|Barco|Pato|Cisne|Pesca
+NO HOTEL|Mala|Chave|Piscina|Café da manhã
+DUAS RODAS|Bicicleta|Moto|Equilíbrio|Capacete
+ATAR BALÃO|Cordel|Nó|Ar|Festa
+MESA DE PAU|Carpinteiro|Cadeira|Cozinha|Árvore
+LER BD|Super-herói|Desenhos|Riso|Páginas
+DUAS IRMÃS|Família|Quarto|Roupa|Brincar
+LONGE DE CASA|Mala|Saudade|Viagem|Telefone
+TENHO SEDE|Água|Deserto|Calor|Copo
+VIDA E MORTE|Hospital|Destino|Princípio|Fim
+PILOTAR DRONE|Hélices|Controle|Câmera|Céu
+PINTAR OVOS|Coelho|Cesta|Cores|Primavera
+PATA DE CÃO|Lama|Pegada|Cumprimentar|Unhas
+EU TE AMO|Coração|Beijo|Casal|Dizer
+CÃO NA CAMA|Cabelo|Lençóis|Calor|Dormir
+CHULÉ|Meias|Sapatos|Esporte|Queijo
+LÍNGUA AZUL|Rebuçado|Boca|Sorvete|Espelho
+NÃO EMPURRAR|Porta|Fila|Cartaz|Metrô
+SABOR LIMÃO|Ácido|Amarelo|Sorvete|Rebuçado
+NA PRIMAVERA|Flores|Alergia|Abril|Pássaros
+DESENHA CASA|Lápis|Telhado|Janela|Criança
+CÃO NO CARRO|Janela|Língua|Vento|Viagem
+CHICLE NA COMA|Tesoura|Gelo|Chorar|Irmão
+SOB A PONTE|Rio|Troll|Barco|Chuva
+MOSTRA LÍNGUA|Médico|Zombaria|Criança|Boca
+DESENHAR MAPA|Tesouro|Ilha|Pirata|Lápis
+CEM ANOS|Velas|Velhice|Avó|Tartaruga
+O MAIS VELHO|Avô|Árvore|Rugas|Museu
+NO ESPELHO|Rosto|Reflexo|Banheiro|Pente
+CAÇA TESOURO|Mapa|Pirata|Ilha|Pá
+NÃO VÁS|Porta|Mala|Adeus|Braço
+QUE COMEMOS|Geladeira|Dúvida|Fome|Menu
+SEM SAÍDA|Labirinto|Rua|Parede|Voltar

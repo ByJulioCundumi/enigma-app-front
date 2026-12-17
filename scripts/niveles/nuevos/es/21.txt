@@ -1,0 +1,500 @@
+GOFRERA|Desayuno|Sirope|Masa|Cocina
+PLAYA LLENA|Agosto|Toallas|Sombrillas|Calor
+MESA LLENA|Comida|Fiesta|Platos|Navidad
+SOPA SOSA|Sal|Cuchara|Hospital|Plato
+BUENA MADRE|Abrazo|Hijos|Cariño|Cuento
+FALDA ROJA|Flamenco|Mujer|Baile|Piernas
+BUEN VECINO|Azúcar|Ayuda|Escalera|Saludo
+CASA NUEVA|Mudanza|Llaves|Pintura|Vecinos
+MAR AZUL|Olas|Verano|Horizonte|Barco
+DINERO NEGRO|Impuestos|Maletín|Secreto|Banco
+ULTIMO BAILE|Boda|Música|Adiós|Pareja
+CONEJO BLANCO|Alicia|Reloj|Zanahoria|Orejas
+NARIZ LARGA|Pinocho|Mentira|Cara|Elefante
+BUEN CONSEJO|Abuelo|Escuchar|Amigo|Ayuda
+FUEGO AZUL|Gas|Cocina|Llama|Calor
+DIENTE DE ORO|Dentista|Pirata|Boca|Sonrisa
+PIEL SECA|Crema|Invierno|Picor|Manos
+COCHE ROBADO|Ladrón|Policía|Denuncia|Llaves
+LUNA ROJA|Eclipse|Cielo|Noche|Vampiro
+PELICULA MUDA|Cine|Antiguo|Silencio|Negro
+CABALLO NEGRO|Montar|Establo|Crin|Galope
+ULTIMA PAGINA|Libro|Final|Leer|Cerrar
+LABIOS SECOS|Frío|Crema|Viento|Grietas
+BUENA NOTA|Examen|Padres|Premio|Estudiar
+GRIFO ABIERTO|Agua|Baño|Gastar|Cerrar
+ZAPATOS ROJOS|Pies|Tacones|Baile|Cuento
+CAMA SIN HACER|Sábanas|Desorden|Pereza|Mañana
+HOJA EN BLANCO|Escribir|Examen|Papel|Nada
+BOLSO NEGRO|Cuero|Asa|Hombro|Cremallera
+CALCETIN ROTO|Agujero|Pie|Coser|Zapato
+SILLA ROTA|Caída|Pata|Madera|Pegar
+VESTIDO ROJO|Fiesta|Mujer|Elegancia|Baile
+REIR JUNTOS|Amigos|Chiste|Alegría|Bar
+ULTIMA CENA|Pan|Vino|Jesús|Mesa
+DADO TRUCADO|Trampa|Casino|Suerte|Seis
+ANDAR LENTO|Tortuga|Anciano|Paseo|Bastón
+PIEL SUAVE|Bebé|Crema|Seda|Caricia
+DIA FRIO|Bufanda|Sopa|Invierno|Chimenea
+PELO MOJADO|Ducha|Toalla|Secador|Piscina
+AGUA LIMPIA|Filtro|Beber|Fuente|Cristal
+BUENA CENA|Mesa|Vino|Restaurante|Amigos
+HOJA VERDE|Árbol|Primavera|Planta|Lechuga
+LIBRO CERRADO|Estantería|Páginas|Mesa|Secreto
+NIDO VACIO|Hijos|Padres|Irse|Casa
+BOLSO CARO|Marca|Lujo|Cuero|París
+RADIO VIEJA|Música|Abuelo|Antena|Noticias
+BUEN HIJO|Madre|Cariño|Ayuda|Familia
+FALDA BLANCA|Tenis|Verano|Cintura|Mancha
+HIERBA ALTA|Campo|Serpiente|Cortar|Jardín
+PELOTA ROJA|Niño|Parque|Bote|Goma
+PELI VIEJA|Blanco y negro|Cine|Abuelos|Actor
+COCHE SUCIO|Barro|Lavar|Polvo|Lluvia
+HABLAR RAPIDO|Prisa|Lengua|Nervios|Radio
+MONEDA VIEJA|Museo|Coleccionista|Metal|Tierra
+PLATO ROTO|Boda|Suelo|Grecia|Pedazos
+PLAYA VACIA|Invierno|Silencio|Arena|Olas
+CENAR SOLO|Mesa|Noche|Silencio|Tele
+CUELLO LARGO|Jirafa|Cisne|Bufanda|Collar
+AMOR DE VERANO|Playa|Vacaciones|Agosto|Adiós
+CAJA VACIA|Cartón|Nada|Dentro|Mudanza
+MANTA SUAVE|Sofá|Invierno|Bebé|Siesta
+PAN BLANCO|Harina|Miga|Tostada|Sándwich
+PAPEL ROTO|Tijeras|Pedazos|Basura|Enfado
+ZAPATO ROTO|Suela|Agujero|Pie|Lluvia
+LINEA ROJA|Límite|Peligro|Cruzar|Pintura
+FOTO DE BEBE|Álbum|Cuna|Recuerdo|Abuela
+CANCION NUEVA|Radio|Cantante|Estreno|Letra
+PERRO NEGRO|Mascota|Ladrido|Labrador|Hueso
+PAPEL MOJADO|Lluvia|Tinta|Romper|Agua
+BUEN PERDEDOR|Saludo|Rival|Deporte|Sonrisa
+COCHE NEGRO|Presidente|Ruedas|Motor|Cristales
+SALTAR ALTO|Canguro|Baloncesto|Piernas|Rana
+BUENA PELI|Cine|Palomitas|Sofá|Actor
+PERRO DORMIDO|Alfombra|Ronquido|Sofá|Patas
+COCHE GRANDE|Familia|Maletero|Aparcar|Viaje
+SOFA ROJO|Cojín|Salón|Tele|Sentarse
+ASAR CARNE|Parrilla|Carbón|Domingo|Humo
+ARBOL GRANDE|Sombra|Ramas|Bosque|Raíces
+PARQUE DE AGUA|Tobogán|Bañador|Verano|Piscina
+MOTO ROJA|Casco|Motor|Ruedas|Italia
+ROSA NEGRA|Funeral|Oscuridad|Espinas|Pétalos
+OJOS NEGROS|Cara|Mirada|Pestañas|Noche
+DIENTE ROTO|Dentista|Golpe|Boca|Sonrisa
+OJOS VERDES|Gato|Cara|Mirada|Esmeralda
+ABEJA REINA|Miel|Corona|Insecto|Colmena
+SILLA ROJA|Respaldo|Cuatro patas|Sentarse|Madera
+FOTO BORROSA|Cámara|Mover|Enfoque|Temblor
+TIGRE BLANCO|Rayas|Zoológico|Colmillos|Selva
+FLOR SECA|Libro|Recuerdo|Pétalos|Vaso
+GATO DORMIDO|Sofá|Sol|Ronronear|Siesta
+ARENA BLANCA|Playa|Caribe|Palmera|Pies
+COCHE CARO|Lujo|Rico|Ferrari|Presumir
+CASCO DE MOTO|Cabeza|Seguridad|Visera|Motor
+OJOS PEQUEÑOS|Topo|Cara|Gafas|Ratón
+VENDER LA CASA|Cartel|Mudanza|Precio|Firma
+MAL VECINO|Ruido|Fiesta|Pared|Queja
+BOLSO ROJO|Cuero|Asa|Hombro|Cremallera
+CIUDAD GRANDE|Tráfico|Metro|Ruido|Rascacielos
+SUEÑO RARO|Almohada|Despertar|Volar|Contar
+BICI ROJA|Pedales|Cadena|Casco|Niño
+CARA SUCIA|Niño|Barro|Chocolate|Lavar
+MESA BLANCA|Cocina|Cuatro patas|Comer|Mantel
+PIES SUCIOS|Descalzo|Barro|Jabón|Suelo
+TAZA VACIA|Café|Asa|Fregar|Desayuno
+CORRER RAPIDO|Zapatillas|Liebre|Meta|Viento
+DONAR SANGRE|Hospital|Aguja|Brazo|Ayuda
+MEDIA PIZZA|Mitad|Compartir|Queso|Caja
+NOCHE LARGA|Insomnio|Invierno|Trabajo|Café
+LAGO HELADO|Patinar|Invierno|Hielo|Pescar
+ROPA MOJADA|Lluvia|Lavadora|Tender|Sol
+BUS LLENO|Parada|Calor|Empujar|Asiento
+CIELO ROJO|Atardecer|Sol|Horizonte|Nubes
+VESTIDO ROSA|Princesa|Fiesta|Muñeca|Lazo
+ABRIGO DE PIEL|Invierno|Lujo|Caro|Animal
+PIE DERECHO|Zapato|Empezar|Suerte|Lado
+MUSICA LENTA|Baile|Pareja|Romántico|Piano
+PRIMER TREN|Amanecer|Andén|Sueño|Madrugar
+JOYA FALSA|Imitación|Barato|Brillar|Anillo
+MALA IDEA|Error|Peligro|Consejo|Plan
+LABIOS ROJOS|Beso|Pintar|Boca|Mujer
+AMOR SECRETO|Corazón|Silencio|Carta|Callar
+CASA ROJA|Ladrillo|Tejado|Pintura|Puerta
+CASA VACIA|Mudanza|Eco|Alquiler|Silencio
+PERRO BLANCO|Mascota|Ladrido|Nieve|Hueso
+AGUA SUCIA|Charco|Barro|Río|Fregona
+CIELO AZUL|Sol|Nubes|Verano|Avión
+VESTIDO NEGRO|Fiesta|Mujer|Elegancia|Cóctel
+LLUVIA ACIDA|Contaminación|Bosque|Humo|Nubes
+VER ESTRELLAS|Noche|Telescopio|Cielo|Deseo
+OLOR A PAN|Horno|Panadería|Mañana|Nariz
+CENA LIGERA|Noche|Ensalada|Dieta|Poco
+FLOR AZUL|Jardín|Cielo|Pétalos|Jarrón
+DORMIR MUCHO|Cama|Domingo|Oso|Pereza
+CAMISA AZUL|Botones|Oficina|Planchar|Cielo
+ZAPATO NUEVO|Caja|Ampolla|Tienda|Brillar
+LIBRO NUEVO|Librería|Olor|Autor|Páginas
+AMOR ETERNO|Siempre|Anillo|Promesa|Corazón
+LUZ TENUE|Lámpara|Cena|Vela|Romántico
+VERANO LARGO|Vacaciones|Calor|Playa|Sin colegio
+LAPIZ ROTO|Sacapuntas|Escribir|Punta|Examen
+HELADO CAIDO|Suelo|Niño|Llorar|Cono
+CAJA GRANDE|Cartón|Regalo|Mudanza|Pesada
+CARA ROJA|Vergüenza|Calor|Tomate|Sol
+COMPRAR ROPA|Tienda|Probador|Tarjeta|Talla
+MAL SUEÑO|Noche|Miedo|Gritar|Sudor
+CRUZAR EL RIO|Puente|Barca|Agua|Piedras
+PERRO VIEJO|Sabio|Mascota|Dormir|Lento
+ARBOL CAIDO|Tormenta|Viento|Carretera|Sierra
+COPA VACIA|Vino|Bar|Camarero|Brindis
+CASA VIEJA|Madera|Ruina|Abuelos|Pueblo
+MESA VACIA|Restaurante|Silencio|Sillas|Hambre
+CUADRO FALSO|Museo|Copia|Pintor|Engaño
+RANA VERDE|Estanque|Saltar|Mosca|Príncipe
+PEZ DE COLORES|Pecera|Burbujas|Memoria|Mascota
+BOSQUE OSCURO|Lobo|Árboles|Miedo|Cuento
+VOZ AGUDA|Niño|Silbato|Soprano|Cantar
+MANCHA DE CAFE|Camisa|Taza|Oficina|Jabón
+LECHE DE VACA|Queso|Granja|Vaso|Desayuno
+PLATO GRANDE|Compartir|Mesa|Paella|Porcelana
+BUEN VINO|Copa|Bodega|Cena|Brindis
+COCHE PEQUEÑO|Ciudad|Aparcar|Barato|Dos puertas
+BARCO HUNDIDO|Tesoro|Mar|Bucear|Tormenta
+PERRO MOJADO|Lluvia|Olor|Sacudir|Toalla
+BUENA NOTICIA|Alegría|Llamada|Periódico|Celebrar
+BAÑO CALIENTE|Bañera|Espuma|Vapor|Relax
+FLOR DE PAPEL|Manualidades|Tijeras|Color|Pétalos
+GAFAS ROTAS|Óptica|Cristal|Ver|Golpe
+BARCO GRANDE|Crucero|Puerto|Ancla|Mar
+BUEN AMIGO|Confianza|Ayuda|Secreto|Abrazo
+PUENTE VIEJO|Piedra|Río|Romano|Pueblo
+NADAR EN EL MAR|Olas|Verano|Sal|Bañador
+MUEBLE VIEJO|Madera|Polvo|Abuela|Tirar
+PRIMER SUELDO|Dinero|Regalo|Trabajo|Banco
+VENTANA SUCIA|Polvo|Lluvia|Trapo|Limpiar
+ROSA BLANCA|Pureza|Boda|Espinas|Pétalos
+CUARTO LIMPIO|Escoba|Orden|Cama|Madre
+TINTA NEGRA|Pulpo|Impresora|Bolígrafo|Tatuaje
+COMIDA FRIA|Plato|Esperar|Microondas|Tarde
+TREN RAPIDO|Velocidad|Vía|Japón|Viaje
+VASO ROTO|Agua|Escoba|Pedazos|Suelo
+BUS NOCTURNO|Fiesta|Parada|Noche|Sueño
+PELO RIZADO|Peluquería|Champú|Ondas|Cepillo
+NADAR DESNUDO|Playa|Noche|Ropa|Verano
+CARA REDONDA|Luna|Mejillas|Bebé|Pelota
+AUTOBUS ROJO|Londres|Ruedas|Parada|Conductor
+PEZ MUERTO|Río|Olor|Contaminación|Acuario
+CAMISA NUEVA|Etiqueta|Tienda|Botones|Regalo
+PEZ VOLADOR|Mar|Alas|Saltar|Olas
+PELO DE PERRO|Sofá|Mascota|Alergia|Limpiar
+AVION GRANDE|Alas|Pasajeros|Dos pisos|Aeropuerto
+UVA NEGRA|Racimo|Vino|Fruta|Semillas
+PERRO GRANDE|Mascota|Correa|Fuerza|Guardián
+CAMA VACIA|Dormir|Soledad|Almohada|Hotel
+MONEDA FALSA|Engaño|Metal|Banco|Policía
+GATO GORDO|Garfield|Comer|Sofá|Mascota
+UÑAS LARGAS|Esmalte|Dedos|Arañar|Bruja
+MALETA ROTA|Aeropuerto|Ruedas|Asa|Cremallera
+ELEFANTE ROSA|Alcohol|Circo|Sueño|Imagen
+MANOS LIMPIAS|Jabón|Agua|Antes de comer|Higiene
+METRO LLENO|Prisa|Empujar|Calor|Andén
+HOJA AMARILLA|Otoño|Árbol|Viento|Parque
+LECHE DE CABRA|Queso|Granja|Vaso|Monte
+POCION DE AMOR|Bruja|Beber|Corazón|Hechizo
+HUESO DE PERRO|Morder|Enterrar|Mascota|Juguete
+PAJARO AZUL|Alas|Cielo|Rama|Canto
+CALLE VACIA|Domingo|Silencio|Noche|Agosto
+CAFE CARGADO|Taza|Despertar|Negro|Amargo
+NUBE BLANCA|Cielo|Algodón|Verano|Avión
+BOLSILLO ROTO|Agujero|Monedas|Pantalón|Perder
+SOPA CALIENTE|Cuchara|Invierno|Plato|Soplar
+MAR ROJO|Egipto|Moisés|Coral|Bucear
+CASA LIMPIA|Escoba|Jabón|Sábado|Orden
+LUZ VERDE|Semáforo|Pasar|Permiso|Coche
+DORMIR MAL|Insomnio|Ruido|Cama|Ojeras
+VOZ GRAVE|Hombre|Canto|Bajo|Garganta
+PUERTA ROTA|Bisagra|Golpe|Ladrón|Arreglar
+ABRIR UN BAR|Negocio|Cerveza|Socio|Cartel
+BAILAR SOLO|Casa|Música|Espejo|Pista
+ROPA NUEVA|Tienda|Etiqueta|Armario|Compras
+ROSA ROJA|Amor|Espinas|Pétalos|Flor
+VERANO CORTO|Vacaciones|Playa|Septiembre|Rápido
+BUEN JEFE|Oficina|Escuchar|Equipo|Respeto
+CANTAR BIEN|Coro|Voz|Micrófono|Aplausos
+NUBE ROSA|Atardecer|Cielo|Algodón de azúcar|Amanecer
+VIEJO AMIGO|Infancia|Recuerdos|Abrazo|Colegio
+PELO NEGRO|Cabeza|Noche|Peine|Cuervo
+RIO SECO|Piedras|Sequía|Verano|Puente
+OJOS TRISTES|Lágrimas|Mirada|Perro|Pena
+PRIMER VUELO|Avión|Nervios|Ventanilla|Pájaro
+DISCO DE ORO|Cantante|Ventas|Premio|Éxito
+MANOS SUCIAS|Jabón|Tierra|Lavar|Barro
+PIEL BLANCA|Sol|Crema|Nieve|Invierno
+EXAMEN FACIL|Aprobar|Nota|Sonrisa|Minutos
+RATON BLANCO|Laboratorio|Queso|Jaula|Cola
+PASTA PASADA|Agua|Olla|Minutos|Italia
+ARENA DE GATO|Caja|Pala|Mascota|Olor
+BAILAR JUNTOS|Pareja|Música|Boda|Pista
+CUADRO ROBADO|Museo|Ladrón|Pintor|Noche
+MANCHA DE VINO|Mantel|Copa|Camisa|Sal
+BOLSO GRANDE|Playa|Asa|Hombro|Pesado
+DIENTE FLOJO|Niño|Mover|Manzana|Sangre
+BOTON ROJO|Emergencia|Pulsar|Peligro|Alarma
+FINAL ABIERTO|Película|Libro|Imaginar|Duda
+COCHE RAPIDO|Carrera|Motor|Multa|Velocidad
+COCHE BLANCO|Taxi|Ruedas|Motor|Garaje
+BUEN LIBRO|Leer|Páginas|Sofá|Autor
+OIR VOCES|Miedo|Fantasma|Noche|Cabeza
+BUEN PADRE|Hijos|Cariño|Familia|Ejemplo
+BOTELLA VACIA|Vidrio|Reciclar|Cristal|Beber
+GATO PERDIDO|Cartel|Buscar|Tejado|Recompensa
+JUGAR SOLO|Niño|Juguetes|Aburrido|Solitario
+BEBER AGUA|Sed|Vaso|Botella|Grifo
+LAPIZ ROJO|Corregir|Dibujar|Estuche|Punta
+TELE ROTA|Mando|Salón|Pantalla|Arreglar
+BAILAR MAL|Pies|Vergüenza|Boda|Ritmo
+DIA TRISTE|Lágrimas|Lluvia|Adiós|Pañuelo
+PIANO VIEJO|Teclas|Desafinado|Salón|Abuela
+BOTAS ALTAS|Invierno|Caballo|Cuero|Tacones
+TRAJE BLANCO|Verano|Elegancia|Hombre|Boda
+CAMA GRANDE|Dormir|Pareja|Hotel|Almohada
+FALDA NEGRA|Mujer|Oficina|Piernas|Armario
+HIERBA SECA|Verano|Fuego|Campo|Vaca
+CORTINA ROJA|Teatro|Ventana|Escenario|Tela
+SILLA VACIA|Sentarse|Esperar|Mesa|Sitio
+TORRE ALTA|Castillo|Escaleras|Vistas|Princesa
+HUEVO DE ORO|Gallina|Cuento|Rico|Tesoro
+BILLETE FALSO|Policía|Tinta|Banco|Papel
+OLLA VACIA|Hambre|Tapa|Cocina|Fuego
+CALLE OSCURA|Farola|Noche|Miedo|Ladrón
+ROPA LIMPIA|Lavadora|Armario|Planchar|Jabón
+VIDA NUEVA|Mudanza|Maleta|Empezar|Cambio
+FLOR AMARILLA|Girasol|Pétalos|Jardín|Primavera
+UVA BLANCA|Racimo|Vino|Fruta|Nochevieja
+NEVERA VACIA|Hambre|Cocina|Compra|Frío
+NARIZ FRIA|Perro|Invierno|Bufanda|Nieve
+COCHE AZUL|Cielo|Motor|Pintura|Ruedas
+PELO ROJO|Pecas|Irlanda|Cabeza|Zanahoria
+UÑA ROTA|Esmalte|Lima|Dedo|Manicura
+PLATO SUCIO|Fregadero|Lavar|Cocina|Comida
+NOCHE OSCURA|Luna|Miedo|Linterna|Estrellas
+PATO BLANCO|Lago|Plumas|Granja|Nadar
+GATO VIEJO|Sofá|Dormir|Abuela|Siete vidas
+PERRO PEQUEÑO|Bolso|Ladrido|Correa|Chihuahua
+CALLE ANCHA|Avenida|Coches|Árboles|Paseo
+ARROCERA|Japón|Vapor|Cocina|Grano
+BANDA SONORA|Canciones|Orquesta|Escena|Concierto
+BOCA GRANDE|Cocodrilo|Dentista|Rana|Reír
+CAMISA NEGRA|Botones|Camarero|Planchar|Noche
+BALLENA AZUL|Océano|Gigante|Agua|Animal
+MUELA PICADA|Dentista|Dolor|Caramelo|Agujero
+JUGUETE NUEVO|Cumpleaños|Caja|Pilas|Niño
+ROPA VIEJA|Armario|Agujeros|Regalar|Trapo
+LIBRO VIEJO|Polvo|Páginas|Biblioteca|Abuelo
+HUEVO ROTO|Cáscara|Yema|Suelo|Gallina
+TREN LLENO|Andén|Asiento|Maletas|Gente
+BEBER VINO|Copa|Uva|Cena|Brindis
+OSO BLANCO|Hielo|Norte|Nieve|Foca
+ROPA CARA|Marca|Lujo|Tienda|Tarjeta
+CADENA DE ORO|Cuello|Joya|Rapero|Regalo
+BOLSA VACIA|Compra|Plástico|Nada|Supermercado
+CENA FRIA|Noche|Ensalada|Embutido|Verano
+FINAL FELIZ|Cuento|Beso|Película|Boda
+PIEDRA GRANDE|Montaña|Pesada|Camino|Dura
+FLOR BLANCA|Margarita|Pétalos|Jardín|Novia
+ABRIGO VIEJO|Armario|Agujeros|Frío|Botones
+DORMIR SOLO|Cama|Miedo|Niño|Soledad
+PELO SUCIO|Ducha|Grasa|Champú|Gorra
+COCHE ROJO|Ferrari|Velocidad|Ruedas|Motor
+COCHE NUEVO|Olor|Llaves|Estrenar|Garaje
+HUMO NEGRO|Incendio|Fábrica|Chimenea|Coche
+HUMO BLANCO|Papa|Vaticano|Chimenea|Elegido
+PELI LARGA|Tres horas|Palomitas|Cine|Dormirse
+LAZO ROJO|Regalo|Pelo|Navidad|Nudo
+MANZANA ROJA|Fruta|Árbol|Bruja|Veneno
+LLUVIA FUERTE|Paraguas|Charcos|Tormenta|Tejado
+ROPA NEGRA|Luto|Gótico|Funeral|Armario
+NIÑO PERDIDO|Madre|Playa|Llorar|Policía
+PARED BLANCA|Pintura|Cuadro|Casa|Manchas
+NOCHE FRIA|Manta|Invierno|Estrellas|Viento
+GATO BLANCO|Mascota|Maullar|Bigotes|Leche
+PELO LARGO|Trenza|Peluquería|Champú|Cepillo
+RELOJ CARO|Lujo|Suiza|Joya|Presumir
+MANOS GRANDES|Guantes|Piano|Gigante|Portero
+PIEL MORENA|Playa|Sol|Verano|Crema
+ROPA DE VERANO|Playa|Corto|Fresco|Calor
+INVIERNO FRIO|Nieve|Abrigo|Chimenea|Enero
+TREN VIEJO|Vapor|Museo|Vagón|Vías
+MUÑECA ROTA|Niña|Llorar|Brazo|Coser
+BICI ROTA|Cadena|Rueda|Taller|Pedal
+JEFE NUEVO|Oficina|Presentación|Cambios|Nervios
+PUENTE ROTO|Río|Cruzar|Peligro|Piedras
+TAZA ROTA|Café|Asa|Pegar|Suelo
+LUZ BLANCA|Lámpara|Hospital|Nieve|Luna
+MANO DERECHA|Escribir|Guante|Saludar|Lado
+PAJARO ROJO|Plumas|Rama|Jaula|Canto
+TREN LENTO|Paradas|Vía|Paciencia|Pueblo
+CASA PEQUEÑA|Una habitación|Barato|Estrecho|Muñeca
+VECINO NUEVO|Mudanza|Timbre|Saludar|Presentarse
+LANA ROJA|Tejer|Ovillo|Agujas|Gato
+FINAL TRISTE|Llorar|Película|Drama|Pañuelo
+PAGAR TARDE|Factura|Multa|Banco|Olvidar
+ROSA AMARILLA|Amistad|Espinas|Pétalos|Flor
+CARTA MARCADA|Trampa|Mago|Póquer|Baraja
+CORONA DE ORO|Rey|Cabeza|Joyas|Trono
+NOCHE CORTA|Verano|Dormir|Despertador|Fiesta
+COCHE ROTO|Grúa|Taller|Motor|Humo
+ESPADA LASER|Luz|Película|Galaxia|Espacio
+MONEDA DE ORO|Tesoro|Pirata|Cofre|Rico
+JERSEY DE LANA|Invierno|Oveja|Picor|Tejer
+PLATO LIMPIO|Lavavajillas|Comer|Jabón|Migas
+MANZANA ASADA|Horno|Canela|Azúcar|Postre
+ESPALDA RECTA|Postura|Silla|Yoga|Dolor
+NOMBRE FALSO|Espía|Pasaporte|Detective|Secreto
+CARTA PERDIDA|Buzón|Cartero|Sello|Buscar
+CAMINO LARGO|Mochila|Pies|Cansado|Mapa
+VIAJE LARGO|Maleta|Avión|Cansado|Mapa
+OJOS AZULES|Cielo|Cara|Mirada|Rubio
+GLOBO ROJO|Feria|Niño|Aire|Cuerda
+HIELO PICADO|Cóctel|Frío|Vaso|Bebida
+PLATO VACIO|Hambre|Comer|Cena|Migas
+OLOR A CAFE|Mañana|Cocina|Taza|Despertar
+FLOR ROSA|Cerezo|Primavera|Jardín|Pétalos
+BARBA BLANCA|Abuelo|Navidad|Mago|Edad
+MALA NOTA|Examen|Padres|Suspenso|Castigo
+ROPA PRESTADA|Amiga|Devolver|Armario|Hermana
+MANOS FRIAS|Invierno|Guantes|Hielo|Nieve
+LAMPARA ROTA|Luz|Pelota|Suelo|Pedazos
+VESTIDO LARGO|Gala|Fiesta|Mujer|Elegancia
+GATO GRIS|Ratón|Ceniza|Tejado|Maullido
+TINTA ROJA|Profesor|Corregir|Bolígrafo|Errores
+DINERO FACIL|Lotería|Engaño|Suerte|Rápido
+DIBUJAR MAL|Lápiz|Papel|Risa|Niño
+PIEDRA BLANCA|Mármol|Playa|Camino|Duro
+COMER FRUTA|Salud|Vitaminas|Manzana|Postre
+MAL ALUMNO|Castigo|Profesor|Suspenso|Pereza
+BOTAS SUCIAS|Barro|Campo|Lluvia|Limpiar
+PIES PEQUEÑOS|Zapatos|Talla|Bebé|Cenicienta
+SALA VIP|Aeropuerto|Lujo|Famoso|Esperar
+TECHO ROTO|Lluvia|Cubo|Agua|Agujero
+CAMA NUEVA|Colchón|Tienda|Montar|Dormir
+BAILAR TANGO|Argentina|Pareja|Rosa|Pasión
+VENTANA ROTA|Cristal|Pelota|Piedra|Vecinos
+MAL AMIGO|Traición|Mentira|Secreto|Enfado
+SOFA VIEJO|Salón|Manchas|Gato|Tirar
+VIENTO CALIDO|Desierto|Verano|Sur|Arena
+VOZ BAJA|Secreto|Biblioteca|Susurro|Silencio
+LEER EL DIARIO|Café|Noticias|Mañana|Papel
+TRABAJO NUEVO|Entrevista|Nervios|Contrato|Oficina
+CANTAR MAL|Gallo|Oído|Ducha|Karaoke
+PELI TRISTE|Pañuelo|Llorar|Cine|Sofá
+MALA NOTICIA|Triste|Llamada|Periódico|Lágrimas
+PLATANO VERDE|Fruta|Duro|Esperar|Mono
+VIAJAR SOLO|Mochila|Mapa|Libertad|Avión
+ARBOL VIEJO|Tronco|Raíces|Bosque|Siglos
+CAMA DE AGUA|Dormir|Colchón|Olas|Dormitorio
+FRUTA MADURA|Dulce|Árbol|Blando|Verano
+PERDER DINERO|Casino|Cartera|Apuesta|Agujero
+CISNE NEGRO|Lago|Ballet|Plumas|Ave
+CIELO NEGRO|Noche|Tormenta|Estrellas|Espacio
+LOBO BLANCO|Nieve|Luna|Aullar|Bosque
+CALCETIN ROJO|Navidad|Pie|Cajón|Pareja
+COMER SOLO|Mesa|Silencio|Plato|Soledad
+VIVIR SOLO|Piso|Soledad|Silencio|Llaves
+COMER DEPRISA|Prisa|Hambre|Digestión|Tarde
+VESTIDO VERDE|Fiesta|Hierba|Percha|Tacones
+TRONCO HUECO|Búho|Árbol|Ardilla|Bosque
+PIES GRANDES|Zapatos|Talla|Payaso|Gigante
+MAR NEGRO|Turquía|Rusia|Barcos|Playa
+MOVIL VIEJO|Cajón|Batería|Antena|Lento
+RISA DE BEBE|Cuna|Cosquillas|Alegría|Dientes
+VIVIR JUNTOS|Pareja|Piso|Llaves|Amor
+MEDIO LIMON|Mitad|Ácido|Nevera|Exprimir
+OJOS GRANDES|Búho|Lobo|Cara|Pestañas
+CARNE ROJA|Hierro|Vaca|Parrilla|Proteína
+FRUTA PODRIDA|Moho|Olor|Moscas|Basura
+DEDO ROTO|Yeso|Hospital|Golpe|Mano
+COCHE LIMPIO|Esponja|Lavar|Espuma|Manguera
+MESA GRANDE|Familia|Comida|Invitados|Salón
+CENAR TARDE|Noche|Hambre|Trabajo|Digestión
+VIENTO FRIO|Bufanda|Norte|Invierno|Cara
+COLA LARGA|Esperar|Gente|Paciencia|Concierto
+CEBOLLA ROJA|Ensalada|Capas|Llorar|Hamburguesa
+ANGEL DE NIEVE|Invierno|Brazos|Suelo|Frío
+BARBA CORTA|Afeitar|Cara|Hombre|Tijeras
+PIE IZQUIERDO|Zapato|Levantarse|Suerte|Lado
+ROPA USADA|Mercado|Barato|Reciclar|Tienda
+PAN TIERNO|Horno|Panadería|Corteza|Desayuno
+PAPEL BLANCO|Escribir|Impresora|Cuaderno|Nieve
+BESO ROBADO|Labios|Sorpresa|Amor|Rápido
+PIEDRA NEGRA|Volcán|Carbón|Camino|Duro
+LIBRO ABIERTO|Páginas|Leer|Mesa|Estudiar
+TIZA BLANCA|Pizarra|Profesor|Polvo|Escribir
+NIEVE SUCIA|Barro|Calle|Botas|Gris
+EXAMEN ORAL|Hablar|Nervios|Profesor|Voz
+PRIMERA NIEVE|Invierno|Muñeco|Niños|Diciembre
+NARIZ PEQUEÑA|Botón|Cara|Muñeca|Bebé
+FALSA ALARMA|Bomberos|Susto|Sirena|Error
+CANCION VIEJA|Radio|Abuelos|Recuerdo|Letra
+COMER PIZZA|Italia|Queso|Manos|Amigos
+FLOR ROJA|Amapola|Jardín|Pétalos|Primavera
+HORMIGA ROJA|Picadura|Insecto|Picor|Suelo
+OJOS ROJOS|Llorar|Alergia|Sueño|Conejo
+LADRON DE ARTE|Museo|Noche|Cuadro|Policía
+BOCA SECA|Sed|Agua|Lengua|Nervios
+BOLSO ROBADO|Ladrón|Denuncia|Policía|Cartera
+BOTON PERDIDO|Camisa|Coser|Buscar|Aguja
+CAMISA ROJA|Botones|Armario|Toro|Planchar
+ARBOL PEQUEÑO|Maceta|Plantar|Regar|Bonsái
+HOJA SECA|Otoño|Árbol|Suelo|Marrón
+NARIZ ROJA|Payaso|Frío|Resfriado|Reno
+CUARTO OSCURO|Fotos|Miedo|Luz|Revelar
+VELA ROJA|Cera|Navidad|Llama|Cena
+COMER CARNE|Parrilla|Tenedor|Dientes|Cuchillo
+ARAÑA NEGRA|Tela|Veneno|Miedo|Patas
+BICI VIEJA|Óxido|Cadena|Pedales|Garaje
+PERLA NEGRA|Collar|Concha|Pirata|Mar
+CAMA BLANDA|Dormir|Almohada|Hotel|Descanso
+BOLSA DE PAPEL|Compra|Marrón|Pan|Asa
+HABLAR MUCHO|Loro|Boca|Teléfono|Vecina
+MANZANA VERDE|Fruta|Ácido|Árbol|Cesta
+TE CALIENTE|Taza|Vapor|Bolsita|Limón
+GAFAS NUEVAS|Óptica|Ver|Nariz|Cara
+ARROZ PASADO|Agua|Olla|Pegado|Cocina
+COCINA SUCIA|Platos|Grasa|Fregar|Horno
+PESCADO CRUDO|Sushi|Arroz|Japón|Limón
+BUFANDA ROJA|Cuello|Invierno|Lana|Nieve
+BARCO BLANCO|Puerto|Olas|Crucero|Capitán
+MUSICA ALTA|Vecinos|Fiesta|Altavoz|Oído
+RELOJ DE SOL|Sombra|Hora|Antiguo|Jardín
+ROPA DE BEBE|Pequeño|Algodón|Cuna|Regalo
+MALA COMIDA|Restaurante|Queja|Estómago|Asco
+TRAJE AZUL|Corbata|Oficina|Hombre|Boda
+VESTIDO AZUL|Cenicienta|Baile|Princesa|Mujer
+ROSA AZUL|Imposible|Espinas|Tinte|Florista
+DIENTE DE AJO|Cocina|Olor|Vampiro|Picar
+JARRON ROTO|Flores|Gato|Pedazos|Suelo
+BEBER LECHE|Vaso|Vaca|Desayuno|Huesos
+BUEN ALUMNO|Notas|Colegio|Estudiar|Profesor
+TAXI LIBRE|Calle|Mano|Luz|Aeropuerto
+VIAJE CORTO|Maleta|Fin de semana|Tren|Mapa
+COCHE VIEJO|Óxido|Taller|Humo|Ruido
+FOTO ANTIGUA|Álbum|Recuerdo|Abuelos|Nostalgia
+TUBERIA ROTA|Fontanero|Agua|Inundación|Cocina
+VOZ RONCA|Garganta|Resfriado|Gritar|Tos
+VIDA LARGA|Cien años|Abuelo|Salud|Tortuga
+TRAJE NEGRO|Corbata|Funeral|Elegancia|Hombre
+AS EN LA MANGA|Trampa|Cartas|Secreto|Póquer
+VAQUERO ROTO|Rodilla|Moda|Agujeros|Pantalón
+ARBOL SECO|Sin hojas|Sequía|Leña|Desierto
+CARTA ANONIMA|Secreto|Sobre|Firma|Misterio
+PIZZA FRIA|Nevera|Desayuno|Caja|Sobras
+CASA GRANDE|Jardín|Habitaciones|Familia|Lujo
+PLUMA BLANCA|Ave|Paloma|Ángel|Almohada
+GRAN SECRETO|Nadie|Susurro|Prometer|Esconder
+GANAR LA COPA|Equipo|Final|Trofeo|Fútbol
+COMIDA SANA|Verduras|Dieta|Ensalada|Fruta
+PUERTA ROJA|Casa|Pintura|Timbre|Entrada
+GATO PEQUEÑO|Leche|Ovillo|Maullido|Jugar
+PERRO PERDIDO|Cartel|Buscar|Parque|Recompensa
+CASA DEL ARBOL|Madera|Niños|Jardín|Escalera

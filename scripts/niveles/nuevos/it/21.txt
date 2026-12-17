@@ -1,0 +1,500 @@
+CIALDIERA|Colazione|Sciroppo|Impasto|Cucina
+LIDO PIENO|Agosto|Asciugamani|Ombrelloni|Caldo
+TAVOLO PIENO|Cibo|Festa|Piatti|Natale
+ZUPPA SCIAPA|Sale|Cucchiaio|Ospedale|Piatto
+BUONA MADRE|Abbraccio|Figli|Affetto|Fiaba
+GONNA ROSSA|Flamenco|Donna|Ballo|Gambe
+BUON VICINO|Zucchero|Aiuto|Scala|Saluto
+CASA NUOVA|Trasloco|Chiavi|Vernice|Vicini
+MARE BLU|Onde|Estate|Orizzonte|Nave
+SOLDI SPORCHI|Tasse|Valigetta|Segreto|Banca
+ULTIMO BALLO|Matrimonio|Musica|Ciao|Coppia
+BIANCONIGLIO|Alice|Orologio|Carota|Orecchie
+NASO LUNGO|Pinocchio|Bugia|Viso|Elefante
+BUON PARERE|Nonno|Ascoltare|Amico|Aiuto
+FUOCO BLU|Gas|Cucina|Fiamma|Caldo
+DENTE DORO|Dentista|Pirata|Bocca|Sorriso
+PELLE SECCA|Crema|Inverno|Prurito|Mani
+AUTO RUBATA|Ladro|Polizia|Denuncia|Chiavi
+LUNA ROSSA|Eclissi|Cielo|Notte|Vampiro
+FILM MUTO|Cinema|Antico|Silenzio|Nero
+CAVALLO NERO|Stalla|Criniera|Galoppo|Volpe
+ULTIMA PAGINA|Libro|Finale|Leggere|Chiudere
+LABBRA SECCHE|Freddo|Crema|Vento|Crepe
+BEL VOTO|Esame|Genitori|Premio|Studiare
+ACQUA APERTA|Bagno|Sprecare|Chiudere|Lavandino
+SCARPE ROSSE|Piedi|Tacchi|Ballo|Fiaba
+LETTO SFATTO|Lenzuola|Disordine|Pigrizia|Mattina
+PAGINA BIANCA|Scrivere|Esame|Carta|Niente
+BORSA NERA|Pelle|Manico|Spalla|Cerniera
+CALZINO ROTTO|Buco|Piede|Cucire|Scarpa
+SEDIA ROTTA|Caduta|Gamba|Legno|Attaccare
+VESTITO ROSSO|Festa|Donna|Eleganza|Ballo
+RIDERE UNITI|Amici|Battuta|Gioia|Bar
+ULTIMA CENA|Pane|Vino|Gesù|Tavola
+DADO TRUCCATO|Trappola|Casinò|Fortuna|Sei
+ANDARE PIANO|Tartaruga|Anziano|Passeggiata|Bastone
+PELLE LISCIA|Neonato|Crema|Seta|Carezza
+GIORNO FREDDO|Sciarpa|Zuppa|Inverno|Camino
+CAPELLI UMIDI|Doccia|Asciugamano|Phon|Piscina
+ACQUA PULITA|Filtro|Bere|Fontana|Vetro
+BUONA CENA|Tavola|Vino|Ristorante|Amici
+FOGLIA VERDE|Albero|Primavera|Pianta|Lattuga
+LIBRO CHIUSO|Mensola|Pagine|Tavola|Segreto
+NIDO VUOTO|Figli|Genitori|Andarsene|Casa
+BORSA FIRMATA|Marchio|Lusso|Pelle|Parigi
+VECCHIA RADIO|Musica|Nonno|Antenna|Notizie
+BRAVO FIGLIO|Madre|Affetto|Aiuto|Famiglia
+GONNA BIANCA|Tennis|Estate|Vita|Macchia
+ERBA ALTA|Campo|Serpente|Tagliare|Giardino
+PALLA ROSSA|Bambino|Parco|Rimbalzo|Gomma
+VECCHIO FILM|Bianco e nero|Cinema|Nonni|Attore
+AUTO SPORCA|Fango|Lavare|Polvere|Pioggia
+PARLA VELOCE|Fretta|Lingua|Nervi|Radio
+MONETA ANTICA|Museo|Collezionista|Metallo|Terra
+PIATTO ROTTO|Matrimonio|Pavimento|Grecia|Pezzi
+LIDO DESERTO|Inverno|Silenzio|Sabbia|Onde
+CENARE SOLI|Tavola|Notte|Silenzio|TV
+COLLO LUNGO|Giraffa|Cigno|Sciarpa|Collana
+AMORE ESTIVO|Spiaggia|Vacanze|Agosto|Ciao
+SCATOLA VUOTA|Cartone|Niente|Dentro|Trasloco
+PLAID MORBIDO|Divano|Inverno|Neonato|Pisolino
+PANE BIANCO|Farina|Mollica|Fetta|Panino
+CARTA ROTTA|Forbici|Pezzi|Spazzatura|Rabbia
+SCARPA ROTTA|Suola|Buco|Piede|Calzolaio
+LINEA ROSSA|Limite|Pericolo|Attraversare|Vernice
+FOTO DA BIMBO|Album|Culla|Ricordo|Nonna
+NUOVO BRANO|Radio|Cantante|Debutto|Testo
+CANE NERO|Animale|Abbaio|Labrador|Osso
+CARTA BAGNATA|Pioggia|Inchiostro|Rompere|Acqua
+SA PERDERE|Saluto|Rivale|Sport|Sorriso
+AUTO NERA|Presidente|Ruote|Motore|Vetri
+SALTARE ALTO|Canguro|Basket|Gambe|Rana
+BEL FILM|Cinema|Popcorn|Divano|Attore
+CANE DORME|Tappeto|Russare|Divano|Zampe
+AUTO GRANDE|Famiglia|Bagagliaio|Parcheggiare|Viaggio
+DIVANO ROSSO|Cuscino|Salotto|TV|Sedersi
+ARROSTIRE|Griglia|Carbone|Domenica|Fumo
+ALBERO GRANDE|Ombra|Rami|Bosco|Radici
+ACQUAPARK|Scivolo|Costume|Estate|Piscina
+MOTO ROSSA|Casco|Motore|Ruote|Italia
+ROSA NERA|Funerale|Oscurità|Spine|Petali
+OCCHI NERI|Viso|Sguardo|Ciglia|Notte
+DENTE ROTTO|Dentista|Colpo|Bocca|Sorriso
+OCCHI VERDI|Gatto|Viso|Sguardo|Smeraldo
+APE REGINA|Miele|Corona|Insetto|Alveare
+SEDIA ROSSA|Schienale|Quattro gambe|Sedersi|Legno
+FOTO SFOCATA|Fotocamera|Muovere|Fuoco|Tremore
+TIGRE BIANCA|Strisce|Zoo|Zanne|Giungla
+FIORE SECCO|Libro|Ricordo|Petali|Bicchiere
+GATTO DORME|Divano|Sole|Fusa|Pisolino
+SABBIA BIANCA|Spiaggia|Caraibi|Palma|Piedi
+AUTO COSTOSA|Lusso|Ricco|Ferrari|Vantarsi
+CASCO MOTO|Testa|Sicurezza|Visiera|Motore
+OCCHIETTI|Talpa|Viso|Topo|Guardare
+VENDERE CASA|Cartello|Trasloco|Prezzo|Firma
+VICINO ODIOSO|Rumore|Festa|Parete|Lamentela
+BORSA ROSSA|Pelle|Manico|Spalla|Cerniera
+GRANDE CITTA|Traffico|Metro|Rumore|Grattacieli
+SOGNO STRANO|Cuscino|Svegliarsi|Volare|Raccontare
+BICI ROSSA|Pedali|Catena|Casco|Bambino
+VISO SPORCO|Bambino|Fango|Cioccolato|Lavare
+TAVOLO BIANCO|Cucina|Quattro gambe|Mangiare|Tovaglia
+PIEDI SPORCHI|Scalzo|Fango|Sapone|Pavimento
+TAZZA VUOTA|Caffè|Manico|Lavare i piatti|Colazione
+CORRI VELOCE|Scarpe|Lepre|Traguardo|Vento
+DONARE SANGUE|Ospedale|Ago|Braccio|Aiuto
+MEZZA PIZZA|Metà|Condividere|Formaggio|Scatola
+NOTTE LUNGA|Insonnia|Inverno|Lavoro|Caffè
+LAGO GELATO|Pattinare|Inverno|Ghiaccio|Pescare
+ABITI BAGNATI|Pioggia|Lavatrice|Stendere|Sole
+BUS PIENO|Fermata|Caldo|Spingere|Sedile
+CIELO ROSSO|Tramonto|Sole|Orizzonte|Nuvole
+VESTITO ROSA|Principessa|Festa|Bambola|Fiocco
+PELLICCIA|Inverno|Lusso|Caro|Animale
+PIEDE DESTRO|Scarpa|Iniziare|Fortuna|Lato
+MUSICA LENTA|Ballo|Coppia|Romantico|Pianoforte
+PRIMO TRENO|Alba|Binario|Sonno|Presto
+BIGIOTTERIA|Imitazione|Economico|Brillare|Anello
+PESSIMA IDEA|Errore|Pericolo|Consiglio|Piano
+LABBRA ROSSE|Bacio|Dipingere|Bocca|Donna
+AMORE SEGRETO|Cuore|Silenzio|Lettera|Tacere
+CASA ROSSA|Mattone|Tetto|Vernice|Porta
+CASA VUOTA|Trasloco|Eco|Affitto|Silenzio
+CANE BIANCO|Animale|Abbaio|Neve|Osso
+ACQUA SPORCA|Pozzanghera|Fango|Fiume|Mocio
+CIELO AZZURRO|Sole|Nuvole|Estate|Aereo
+ABITO NERO|Festa|Donna|Eleganza|Cocktail
+PIOGGIA ACIDA|Inquinamento|Bosco|Fumo|Nuvole
+GUARDA STELLE|Notte|Telescopio|Cielo|Desiderio
+PROFUMO PANE|Forno|Panetteria|Mattina|Naso
+CENA LEGGERA|Notte|Insalata|Dieta|Poco
+FIORE BLU|Giardino|Cielo|Petali|Vaso
+DORMIRE TANTO|Letto|Domenica|Orso|Pigrizia
+CAMICIA BLU|Bottoni|Ufficio|Stirare|Cielo
+SCARPE NUOVE|Scatola|Vescica|Negozio|Brillare
+LIBRO NUOVO|Libreria|Odore|Autore|Pagine
+AMORE ETERNO|Sempre|Anello|Promessa|Cuore
+LUCE SOFFUSA|Lampada|Cena|Candela|Romantico
+LUNGA ESTATE|Vacanze|Caldo|Spiaggia|Senza scuola
+MATITA ROTTA|Temperino|Scrivere|Punta|Esame
+GELATO A TERRA|Pavimento|Bambino|Piangere|Cono
+SCATOLA MAXI|Cartone|Regalo|Trasloco|Pesante
+VISO ROSSO|Vergogna|Caldo|Pomodoro|Sole
+COMPRA ABITI|Negozio|Camerino|Carta|Taglia
+BRUTTO SOGNO|Notte|Paura|Gridare|Sudore
+GUADARE|Ponte|Barca|Acqua|Pietre
+VECCHIO CANE|Saggio|Animale|Dormire|Lento
+ALBERO CADUTO|Temporale|Vento|Strada|Sega
+CALICE VUOTO|Vino|Bar|Cameriere|Brindisi
+CASA VECCHIA|Legno|Rovina|Nonni|Paese
+TAVOLO VUOTO|Ristorante|Silenzio|Sedie|Fame
+QUADRO FALSO|Museo|Copia|Pittore|Inganno
+RANA VERDE|Stagno|Saltare|Mosca|Principe
+PESCE ROSSO|Boccia|Bollicine|Memoria|Animale
+BOSCO BUIO|Lupo|Alberi|Paura|Fiaba
+VOCE ACUTA|Bambino|Fischietto|Soprano|Cantare
+MACCHIA CAFFE|Camicia|Tazzina|Ufficio|Sapone
+LATTE VACCINO|Formaggio|Fattoria|Bicchiere|Colazione
+PIATTO GRANDE|Condividere|Tavola|Paella|Porcellana
+BUON VINO|Calice|Cantina|Cena|Brindisi
+UTILITARIA|Città|Parcheggiare|Economico|Due porte
+RELITTO|Tesoro|Mare|Immergersi|Temporale
+CANE BAGNATO|Pioggia|Odore|Scuotere|Asciugamano
+BUONA NUOVA|Gioia|Chiamata|Giornale|Festeggiare
+BAGNO CALDO|Vasca|Schiuma|Vapore|Relax
+FIORE DI CARTA|Lavoretti|Forbici|Colore|Petali
+LENTI ROTTE|Ottico|Vetro|Vedere|Colpo
+GRANDE NAVE|Crociera|Porto|Ancora|Mare
+BUON AMICO|Fiducia|Aiuto|Segreto|Abbraccio
+PONTE VECCHIO|Pietra|Fiume|Romano|Paese
+NUOTO IN MARE|Onde|Estate|Sale|Costume
+MOBILE ANTICO|Legno|Polvere|Nonna|Buttare
+PRIMA PAGA|Soldi|Regalo|Lavoro|Banca
+VETRO SPORCO|Polvere|Pioggia|Straccio|Pulire
+ROSA BIANCA|Purezza|Matrimonio|Spine|Petali
+STANZA PULITA|Scopa|Ordine|Letto|Madre
+PENNA NERA|Polpo|Stampante|Tatuaggio|Scrivere
+CIBO FREDDO|Piatto|Aspettare|Microonde|Tardi
+TRENO VELOCE|Binario|Giappone|Viaggio|Stazione
+VETRI A TERRA|Acqua|Scopa|Pezzi|Pavimento
+BUS NOTTURNO|Festa|Fermata|Notte|Sonno
+CAPELLI RICCI|Parrucchiere|Shampoo|Onde|Spazzola
+NUOTARE NUDI|Spiaggia|Notte|Vestiti|Estate
+VISO TONDO|Luna|Guance|Neonato|Palla
+BUS ROSSO|Londra|Ruote|Fermata|Autista
+PESCE MORTO|Fiume|Odore|Inquinamento|Acquario
+CAMICIA NUOVA|Etichetta|Negozio|Bottoni|Regalo
+PESCE VOLANTE|Mare|Ali|Saltare|Onde
+PELO DI CANE|Divano|Animale|Allergia|Pulire
+AEREO GRANDE|Ali|Passeggeri|Due piani|Aeroporto
+UVA NERA|Grappolo|Vino|Frutta|Semi
+CANE GRANDE|Animale|Guinzaglio|Forza|Guardia
+LETTO VUOTO|Dormire|Solitudine|Cuscino|Hotel
+MONETA FALSA|Inganno|Metallo|Banca|Polizia
+GATTO GRASSO|Garfield|Mangiare|Divano|Animale
+UNGHIE LUNGHE|Smalto|Dita|Graffiare|Strega
+VALIGIA ROTTA|Aeroporto|Ruote|Manico|Cerniera
+ELEFANTE ROSA|Alcol|Circo|Sonno|Immagine
+MANI PULITE|Sapone|Acqua|Prima di mangiare|Igiene
+METRO PIENA|Fretta|Spingere|Caldo|Binario
+FOGLIA GIALLA|Autunno|Albero|Vento|Parco
+LATTE CAPRINO|Formaggio|Fattoria|Bicchiere|Monte
+FILTRO AMORE|Strega|Bere|Cuore|Incantesimo
+OSSO PER CANI|Mordere|Seppellire|Animale|Giocattolo
+UCCELLO BLU|Ali|Cielo|Ramo|Canto
+STRADA VUOTA|Domenica|Silenzio|Notte|Agosto
+CAFFE FORTE|Tazzina|Svegliarsi|Nero|Amaro
+NUVOLA BIANCA|Cielo|Cotone|Estate|Aereo
+TASCA BUCATA|Buco|Monete|Pantaloni|Perdere
+ZUPPA CALDA|Cucchiaio|Inverno|Piatto|Soffiare
+MAR ROSSO|Egitto|Mose|Corallo|Immergersi
+CASA PULITA|Scopa|Sapone|Sabato|Ordine
+VIA LIBERA|Semaforo|Passare|Permesso|Auto
+DORMIRE MALE|Insonnia|Rumore|Letto|Occhiaie
+VOCE PROFONDA|Uomo|Canto|Basso|Gola
+PORTA ROTTA|Cerniera|Colpo|Ladro|Riparare
+APRIRE UN BAR|Affari|Birra|Socio|Cartello
+BALLARE SOLI|Casa|Musica|Specchio|Pista
+VESTITI NUOVI|Negozio|Etichetta|Armadio|Shopping
+ROSA ROSSA|Amore|Spine|Petali|Fiore
+ESTATE BREVE|Vacanze|Spiaggia|Settembre|Veloce
+BUON CAPO|Ufficio|Ascoltare|Squadra|Rispetto
+CANTARE BENE|Coro|Voce|Microfono|Applausi
+NUVOLA ROSA|Tramonto|Cielo|Zucchero filato|Alba
+VECCHIO AMICO|Infanzia|Ricordi|Abbraccio|Scuola
+CAPELLI NERI|Testa|Notte|Pettine|Corvo
+FIUME SECCO|Pietre|Siccità|Estate|Ponte
+OCCHI TRISTI|Lacrime|Sguardo|Cane|Pena
+PRIMO VOLO|Aereo|Nervi|Sportello|Uccello
+DISCO DORO|Cantante|Vendite|Premio|Successo
+MANI SPORCHE|Sapone|Terra|Lavare|Fango
+PELLE CHIARA|Sole|Crema|Neve|Inverno
+ESAME FACILE|Promosso|Voto|Sorriso|Minuti
+TOPO BIANCO|Laboratorio|Formaggio|Gabbia|Coda
+PASTA SCOTTA|Acqua|Pentola|Minuti|Italia
+LETTIERA|Scatola|Pala|Animale|Odore
+BALLO IN DUE|Coppia|Musica|Matrimonio|Pista
+QUADRO RUBATO|Museo|Ladro|Pittore|Notte
+MACCHIA VINO|Tovaglia|Calice|Camicia|Sale
+BORSA GRANDE|Spiaggia|Manico|Spalla|Pesante
+DENTE MOBILE|Bambino|Muovere|Mela|Sangue
+TASTO ROSSO|Emergenza|Premere|Pericolo|Allarme
+FINALE APERTO|Film|Libro|Immaginare|Dubbio
+AUTO VELOCE|Gara|Motore|Multa|Autostrada
+AUTO BIANCA|Taxi|Ruote|Motore|Garage
+BEL LIBRO|Leggere|Pagine|Divano|Autore
+SENTIRE VOCI|Paura|Fantasma|Notte|Testa
+BUON PADRE|Figli|Affetto|Famiglia|Esempio
+FIASCO VUOTO|Vetro|Riciclare|Bere|Sete
+GATTO PERSO|Cartello|Cercare|Tetto|Ricompensa
+GIOCARE SOLI|Bambino|Noioso|Solitario|Computer
+BERE ACQUA|Sete|Bicchiere|Bottiglia|Rubinetto
+MATITA ROSSA|Correggere|Disegnare|Astuccio|Punta
+TV GUASTA|Telecomando|Salotto|Schermo|Riparare
+BALLARE MALE|Piedi|Vergogna|Matrimonio|Ritmo
+GIORNO TRISTE|Lacrime|Pioggia|Ciao|Fazzoletto
+VECCHIO PIANO|Tasti|Stonato|Salotto|Nonna
+STIVALI ALTI|Inverno|Cavallo|Pelle|Tacchi
+ABITO BIANCO|Estate|Eleganza|Uomo|Matrimonio
+LETTO GRANDE|Dormire|Coppia|Hotel|Cuscino
+GONNA NERA|Donna|Ufficio|Gambe|Armadio
+ERBA SECCA|Estate|Fuoco|Campo|Mucca
+TENDA ROSSA|Teatro|Finestra|Palco|Tessuto
+SEDIA VUOTA|Sedersi|Aspettare|Tavola|Posto
+TORRE ALTA|Castello|Scale|Vista|Principessa
+UOVO DORO|Gallina|Fiaba|Ricco|Tesoro
+SOLDI FALSI|Polizia|Inchiostro|Banca|Carta
+PENTOLA VUOTA|Fame|Coperchio|Cucina|Fuoco
+STRADA BUIA|Lampione|Notte|Paura|Ladro
+PANNI PULITI|Lavatrice|Armadio|Stirare|Sapone
+VITA NUOVA|Trasloco|Valigia|Iniziare|Cambiamento
+FIORE GIALLO|Girasole|Petali|Giardino|Primavera
+UVA BIANCA|Grappolo|Vino|Frutta|Capodanno
+FRIGO VUOTO|Fame|Cucina|Spesa|Freddo
+NASO FREDDO|Cane|Inverno|Sciarpa|Neve
+AUTO BLU|Cielo|Motore|Vernice|Ruote
+CAPELLI ROSSI|Lentiggini|Irlanda|Testa|Carota
+UNGHIA ROTTA|Smalto|Lime|Dito|Manicure
+PIATTO SPORCO|Lavello|Lavare|Cucina|Cibo
+NOTTE BUIA|Luna|Paura|Torcia|Stelle
+ANATRA BIANCA|Lago|Piume|Fattoria|Nuotare
+VECCHIO GATTO|Divano|Dormire|Nonna|Sette vite
+CANE PICCOLO|Borsa|Abbaio|Guinzaglio|Chihuahua
+STRADA LARGA|Viale|Auto|Alberi|Passeggiata
+CUOCIRISO|Giappone|Vapore|Cucina|Chicco
+MUSICA DA FILM|Canzoni|Orchestra|Scena|Concerto
+BOCCA LARGA|Coccodrillo|Dentista|Rana|Ridere
+CAMICIA NERA|Bottoni|Cameriere|Stirare|Notte
+BALENA BLU|Oceano|Gigante|Acqua|Animale
+DENTE GUASTO|Dentista|Dolore|Caramella|Buco
+GIOCO NUOVO|Compleanno|Scatola|Pile|Bambino
+VECCHI ABITI|Armadio|Buchi|Regalare|Straccio
+VECCHIO LIBRO|Polvere|Pagine|Biblioteca|Nonno
+UOVO ROTTO|Guscio|Tuorlo|Pavimento|Gallina
+TRENO PIENO|Binario|Sedile|Valigie|Gente
+BERE VINO|Calice|Uva|Cena|Brindisi
+ORSO BIANCO|Ghiaccio|Nord|Neve|Foca
+ABITI COSTOSI|Marchio|Lusso|Negozio|Carta
+CATENA DORO|Collo|Gioiello|Rapper|Regalo
+BORSA VUOTA|Spesa|Plastica|Niente|Supermercato
+CENA FREDDA|Notte|Insalata|Salsiccia|Estate
+LIETO FINE|Fiaba|Bacio|Film|Matrimonio
+MACIGNO|Montagna|Pesante|Strada|Dura
+FIORE BIANCO|Margherita|Petali|Giardino|Sposa
+VECCHIO PALTO|Armadio|Buchi|Freddo|Bottoni
+DORMIRE SOLI|Letto|Paura|Bambino|Solitudine
+CAPELLI UNTI|Doccia|Grasso|Shampoo|Cappellino
+AUTO ROSSA|Ferrari|Velocità|Ruote|Motore
+AUTO NUOVA|Odore|Chiavi|Prima volta|Garage
+FUMO NERO|Incendio|Fabbrica|Camino|Auto
+FUMATA BIANCA|Papa|Vaticano|Camino|Eletto
+FILM LUNGO|Tre ore|Popcorn|Cinema|Addormentarsi
+FIOCCO ROSSO|Regalo|Capelli|Natale|Nodo
+MELA ROSSA|Frutta|Albero|Strega|Veleno
+PIOGGIA FORTE|Ombrello|Pozzanghere|Temporale|Tetto
+ABITI NERI|Lutto|Gotico|Funerale|Armadio
+BIMBO PERSO|Madre|Spiaggia|Piangere|Polizia
+MURO BIANCO|Vernice|Quadro|Casa|Macchie
+NOTTE FREDDA|Coperta|Inverno|Stelle|Vento
+GATTO BIANCO|Animale|Miagolare|Baffi|Latte
+CAPELLI LUNGI|Treccia|Parrucchiere|Shampoo|Spazzola
+OROLOGIO CARO|Lusso|Svizzera|Gioiello|Vantarsi
+MANI GRANDI|Guanti|Pianoforte|Gigante|Portiere
+PELLE SCURA|Spiaggia|Sole|Estate|Crema
+ABITI ESTIVI|Spiaggia|Corto|Fresco|Caldo
+INVERNO DURO|Neve|Cappotto|Camino|Gennaio
+VECCHIO TRENO|Vapore|Museo|Vagone|Binari
+BAMBOLA ROTTA|Bambina|Piangere|Braccio|Cucire
+BICI ROTTA|Catena|Ruota|Officina|Pedale
+NUOVO CAPO|Ufficio|Presentazione|Cambiamenti|Nervi
+PONTE ROTTO|Fiume|Attraversare|Pericolo|Pietre
+TAZZA ROTTA|Caffè|Manico|Attaccare|Pavimento
+LUCE BIANCA|Lampada|Ospedale|Neve|Luna
+MANO DESTRA|Scrivere|Guanto|Salutare|Lato
+UCCELLO ROSSO|Piume|Ramo|Gabbia|Canto
+TRENO LENTO|Fermate|Binario|Pazienza|Paese
+CASETTA|Una stanza|Economico|Stretto|Bambola
+NUOVO VICINO|Trasloco|Campanello|Salutare|Presentarsi
+LANA ROSSA|Lavorare a maglia|Gomitolo|Ferri|Gatto
+FINALE TRISTE|Piangere|Film|Dramma|Fazzoletto
+PAGARE TARDI|Bolletta|Multa|Banca|Dimenticare
+ROSA GIALLA|Amicizia|Spine|Petali|Fiore
+CARTA SEGNATA|Trappola|Mago|Poker|Mazzo
+CORONA DORO|Re|Testa|Gioielli|Trono
+NOTTE BREVE|Estate|Dormire|Sveglia|Festa
+AUTO IN PANNE|Gru|Officina|Motore|Fumo
+SPADA LASER|Luce|Film|Galassia|Spazio
+MONETA DORO|Tesoro|Pirata|Forziere|Ricco
+MAGLIONE LANA|Inverno|Pecora|Prurito|Freddo
+PIATTO PULITO|Lavastoviglie|Mangiare|Sapone|Briciole
+MELA AL FORNO|Cannella|Zucchero|Dolce|Autunno
+STAI DRITTO|Postura|Sedia|Yoga|Dolore
+NOME FALSO|Spia|Passaporto|Detective|Segreto
+LETTERA PERSA|Buca postale|Postino|Francobollo|Cercare
+STRADA LUNGA|Zaino|Piedi|Stanco|Mappa
+VIAGGIO LUNGO|Valigia|Aereo|Stanco|Mappa
+OCCHI AZZURRI|Cielo|Viso|Sguardo|Biondo
+PALLONE ROSSO|Fiera|Bambino|Aria|Corda
+GHIACCIO FINE|Cocktail|Freddo|Bicchiere|Bevanda
+PIATTO VUOTO|Fame|Mangiare|Cena|Briciole
+ODORE CAFFE|Mattina|Cucina|Tazzina|Svegliarsi
+FIORE ROSA|Ciliegio|Primavera|Giardino|Petali
+BARBA BIANCA|Nonno|Natale|Mago|Età
+BRUTTO VOTO|Esame|Genitori|Insufficienza|Punizione
+ABITI ALTRUI|Amica|Restituire|Armadio|Sorella
+MANI FREDDE|Inverno|Guanti|Ghiaccio|Neve
+LUME ROTTO|Luce|Palla|Pavimento|Pezzi
+ABITO LUNGO|Gala|Festa|Donna|Eleganza
+GATTO GRIGIO|Topo|Cenere|Tetto|Miao
+PENNA ROSSA|Professore|Correggere|Errori|Esame
+SOLDI FACILI|Lotteria|Inganno|Fortuna|Veloce
+DISEGNA MALE|Matita|Carta|Risata|Bambino
+PIETRA BIANCA|Marmo|Spiaggia|Strada|Duro
+MANGIA FRUTTA|Salute|Vitamine|Mela|Dolce
+ALUNNO PIGRO|Punizione|Professore|Insufficienza|Pigrizia
+STIVALI LERCI|Fango|Campo|Pioggia|Pulire
+PIEDI PICCOLI|Scarpe|Taglia|Neonato|Cenerentola
+SALA VIP|Aeroporto|Lusso|Famoso|Aspettare
+TETTO BUCATO|Pioggia|Secchio|Acqua|Buco
+LETTO NUOVO|Materasso|Negozio|Cavalcare|Dormire
+BALLO TANGO|Argentina|Coppia|Rosa|Passione
+VETRO ROTTO|Palla|Pietra|Vicini|Freddo
+FALSO AMICO|Tradimento|Bugia|Segreto|Rabbia
+VECCHIO SOFA|Salotto|Macchie|Gatto|Buttare
+VENTO CALDO|Deserto|Estate|Sud|Sabbia
+VOCE BASSA|Segreto|Biblioteca|Sussurro|Silenzio
+LEGGI NOTIZIE|Caffè|Mattina|Carta|Occhiali
+NUOVO LAVORO|Colloquio|Nervi|Contratto|Ufficio
+CANTARE MALE|Stecca|Orecchio|Doccia|Karaoke
+FILM TRISTE|Fazzoletto|Piangere|Cinema|Divano
+BRUTTA NUOVA|Triste|Chiamata|Giornale|Lacrime
+BANANA ACERBA|Frutta|Duro|Aspettare|Scimmia
+VIAGGIO SOLO|Zaino|Mappa|Libertà|Aereo
+VECCHIO OLMO|Tronco|Radici|Bosco|Secoli
+LETTO AD ACQUA|Dormire|Materasso|Onde|Camera
+FRUTTA MATURA|Dolce|Albero|Morbido|Estate
+PERDERE SOLDI|Casinò|Portafoglio|Scommessa|Buco
+CIGNO NERO|Lago|Balletto|Piume|Uccello
+CIELO NERO|Notte|Temporale|Stelle|Spazio
+LUPO BIANCO|Neve|Luna|Ululare|Bosco
+CALZINO ROSSO|Natale|Piede|Cassetto|Coppia
+MANGIARE SOLI|Tavola|Silenzio|Piatto|Solitudine
+VIVERE SOLI|Appartamento|Solitudine|Silenzio|Chiavi
+MANGIA VELOCE|Fretta|Fame|Digestione|Tardi
+VESTITO VERDE|Festa|Erba|Gruccia|Tacchi
+TRONCO CAVO|Gufo|Albero|Scoiattolo|Bosco
+PIEDONI|Scarpe|Taglia|Pagliaccio|Gigante
+MAR NERO|Turchia|Russia|Navi|Spiaggia
+VECCHIO CELL|Cassetto|Batteria|Antenna|Lento
+RISATA BIMBO|Culla|Solletico|Gioia|Denti
+CONVIVERE|Coppia|Appartamento|Chiavi|Amore
+MEZZO LIMONE|Metà|Acido|Frigo|Spremere
+OCCHIONI|Gufo|Lupo|Viso|Ciglia
+CARNE ROSSA|Ferro|Mucca|Griglia|Proteine
+FRUTTA MARCIA|Muffa|Odore|Mosche|Spazzatura
+DITO ROTTO|Gesso|Ospedale|Colpo|Mano
+AUTO PULITA|Spugna|Lavare|Schiuma|Tubo
+TAVOLONE|Famiglia|Cibo|Invitati|Salotto
+CENARE TARDI|Notte|Fame|Lavoro|Digestione
+VENTO FREDDO|Sciarpa|Nord|Inverno|Viso
+FILA LUNGA|Aspettare|Gente|Pazienza|Concerto
+CIPOLLA ROSSA|Insalata|Strati|Piangere|Hamburger
+ANGELO DI NEVE|Inverno|Braccia|Pavimento|Freddo
+BARBA CORTA|Radersi|Viso|Uomo|Forbici
+PIEDE MANCINO|Scarpa|Alzarsi|Fortuna|Lato
+ABITI USATI|Mercato|Economico|Riciclare|Negozio
+PANE FRESCO|Forno|Panetteria|Corteccia|Colazione
+CARTA BIANCA|Scrivere|Stampante|Quaderno|Neve
+BACIO RUBATO|Labbra|Sorpresa|Amore|Veloce
+PIETRA NERA|Vulcano|Carbone|Strada|Duro
+LIBRO APERTO|Pagine|Leggere|Tavola|Studiare
+GESSO BIANCO|Lavagna|Professore|Polvere|Scrivere
+NEVE SPORCA|Fango|Strada|Stivali|Grigio
+ESAME ORALE|Parlare|Nervi|Professore|Voce
+PRIMA NEVE|Inverno|Pupazzo|Bambini|Dicembre
+NASINO|Pulsante|Viso|Bambola|Neonato
+FALSO ALLARME|Pompieri|Spavento|Sirena|Errore
+VECCHIO HIT|Radio|Nonni|Ricordo|Testo
+MANGIA PIZZA|Italia|Formaggio|Mani|Amici
+FIORE ROSSO|Papavero|Giardino|Petali|Primavera
+FORMICA ROSSA|Puntura|Insetto|Prurito|Pavimento
+OCCHI ROSSI|Piangere|Allergia|Sonno|Coniglio
+LADRO D ARTE|Museo|Notte|Quadro|Polizia
+BOCCA SECCA|Sete|Acqua|Lingua|Nervi
+BORSA RUBATA|Ladro|Denuncia|Polizia|Portafoglio
+BOTTONE PERSO|Camicia|Cucire|Cercare|Ago
+CAMICIA ROSSA|Bottoni|Armadio|Toro|Stirare
+ALBERELLO|Vaso|Piantare|Annaffiare|Bonsai
+FOGLIA SECCA|Autunno|Albero|Pavimento|Marrone
+NASO ROSSO|Pagliaccio|Freddo|Raffreddore|Renna
+CAMERA OSCURA|Foto|Paura|Luce|Sviluppare
+CANDELA ROSSA|Cera|Natale|Fiamma|Cena
+MANGIA CARNE|Griglia|Forchetta|Denti|Coltello
+RAGNO NERO|Tessuto|Veleno|Paura|Zampe
+BICI VECCHIA|Ruggine|Catena|Pedali|Garage
+PERLA NERA|Collana|Conchiglia|Pirata|Mare
+LETTO MORBIDO|Dormire|Cuscino|Hotel|Riposo
+BUSTA DI CARTA|Spesa|Marrone|Pane|Manico
+PARLARE TANTO|Pappagallo|Bocca|Telefono|Vicina
+MELA VERDE|Frutta|Acido|Albero|Cestino
+TE CALDO|Tazzina|Vapore|Bustina|Limone
+LENTI NUOVE|Ottico|Vedere|Naso|Viso
+RISO SCOTTO|Acqua|Pentola|Appiccicato|Cucina
+CUCINA SPORCA|Piatti|Grasso|Lavare i piatti|Forno
+PESCE CRUDO|Sushi|Riso|Giappone|Limone
+SCIARPA ROSSA|Collo|Inverno|Lana|Neve
+NAVE BIANCA|Porto|Onde|Crociera|Capitano
+MUSICA ALTA|Vicini|Festa|Cassa|Orecchio
+MERIDIANA|Ombra|Ora|Antico|Giardino
+CORREDINO|Piccolo|Cotone|Culla|Regalo
+CIBO CATTIVO|Ristorante|Lamentela|Stomaco|Schifo
+COMPLETO BLU|Cravatta|Ufficio|Uomo|Matrimonio
+ABITO BLU|Cenerentola|Ballo|Principessa|Donna
+ROSA BLU|Impossibile|Spine|Tintura|Fioraio
+UNO SPICCHIO|Cucina|Odore|Vampiro|Tritare
+VASO ROTTO|Fiori|Gatto|Pezzi|Pavimento
+BERE LATTE|Bicchiere|Mucca|Colazione|Ossa
+BRAVO ALUNNO|Voti|Scuola|Studiare|Professore
+TAXI LIBERO|Strada|Mano|Luce|Aeroporto
+VIAGGIO BREVE|Valigia|Weekend|Treno|Mappa
+AUTO VECCHIA|Ruggine|Officina|Fumo|Rumore
+VECCHIA FOTO|Album|Ricordo|Nonni|Nostalgia
+TUBO ROTTO|Idraulico|Acqua|Allagamento|Cucina
+VOCE ROCA|Gola|Raffreddore|Gridare|Tosse
+LUNGA VITA|Cento anni|Nonno|Salute|Tartaruga
+COMPLETO NERO|Cravatta|Funerale|Eleganza|Uomo
+ASSO NASCOSTO|Trappola|Carte|Segreto|Poker
+JEANS ROTTI|Ginocchio|Moda|Buchi|Pantaloni
+ALBERO SECCO|Senza foglie|Siccità|Legna|Deserto
+SENZA FIRMA|Segreto|Busta|Mistero|Buca postale
+PIZZA FREDDA|Frigo|Colazione|Scatola|Avanzi
+CASA GRANDE|Giardino|Stanze|Famiglia|Lusso
+PIUMA BIANCA|Uccello|Colomba|Angelo|Cuscino
+GRAN SEGRETO|Nessuno|Sussurro|Promettere|Nascondere
+VINCERE COPPA|Squadra|Finale|Trofeo|Calcio
+CIBO SANO|Verdure|Dieta|Insalata|Frutta
+PORTA ROSSA|Casa|Vernice|Campanello|Ingresso
+GATTO PICCOLO|Latte|Gomitolo|Miao|Giocare
+CANE PERSO|Cartello|Cercare|Parco|Ricompensa
+CASA SU ALBERO|Legno|Bambini|Giardino|Scala

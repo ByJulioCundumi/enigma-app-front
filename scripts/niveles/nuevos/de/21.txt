@@ -1,0 +1,500 @@
+WAFFELEISEN|Frühstück|Sirup|Teig|Küche
+VOLLER STRAND|August|Handtücher|Sonnenschirme|Hitze
+VOLLER TISCH|Essen|Party|Gerichte|Weihnachten
+FADE SUPPE|Salz|Löffel|Krankenhaus|Teller
+GUTE MUTTER|Umarmung|Kinder|Zuneigung|Märchen
+ROTER ROCK|Flamenco|Frau|Tanz|Beine
+GUTER NACHBAR|Zucker|Hilfe|Treppe|Gruß
+NEUES HAUS|Umzug|Schlüssel|Farbe|Nachbarn
+BLAUES MEER|Wellen|Sommer|Horizont|Schiff
+SCHWARZGELD|Steuern|Aktenkoffer|Geheimnis|Bank
+LETZTER TANZ|Hochzeit|Musik|Tschüss|Paar
+WEISSER HASE|Alice|Uhr|Karotte|Ohren
+LANGE NASE|Pinocchio|Lüge|Gesicht|Elefant
+GUTER RAT|Opa|Zuhören|Freund|Hilfe
+BLAUES FEUER|Gas|Küche|Flamme|Hitze
+GOLDZAHN|Zahnarzt|Pirat|Mund|Lächeln
+TROCKENHAUT|Creme|Winter|Juckreiz|Hände
+AUTO GEKLAUT|Dieb|Polizei|Anzeige|Schlüssel
+BLUTMOND|Finsternis|Himmel|Nacht|Vampir
+STUMMFILM|Kino|Alt|Stille|Schwarz
+RAPPE|Reiten|Stall|Mähne|Galopp
+LETZTE SEITE|Buch|Ende|Lesen|Schließen
+RAUE LIPPEN|Kalt|Creme|Wind|Risse
+GUTE NOTE|Prüfung|Eltern|Preis|Lernen
+WASSER LÄUFT|Bad|Verschwenden|Schließen|Waschbecken
+ROTE SCHUHE|Füße|Absätze|Tanz|Märchen
+BETTCHAOS|Laken|Unordnung|Faulheit|Morgen
+LEERES BLATT|Schreiben|Prüfung|Papier|Nichts
+DUNKLE TASCHE|Leder|Henkel|Schulter|Reißverschluss
+LOCH IM SOCKEN|Fuß|Nähen|Schuh|Finger
+STUHL KAPUTT|Sturz|Bein|Holz|Kleben
+ROTES KLEID|Party|Frau|Eleganz|Tanz
+MITLACHEN|Freunde|Witz|Freude|Bar
+ABENDMAHL|Brot|Wein|Jesus|Tisch
+GEZINKT|Falle|Kasino|Glück|Sechs
+LANGSAM GEHEN|Schildkröte|Senior|Spaziergang|Gehstock
+ZARTE HAUT|Baby|Creme|Seide|Streicheln
+KALTER TAG|Schal|Suppe|Winter|Kamin
+NASSES HAAR|Dusche|Handtuch|Föhn|Pool
+KLARES WASSER|Filter|Trinken|Quelle|Glas
+GUTES ESSEN|Tisch|Wein|Restaurant|Freunde
+GRÜNES BLATT|Baum|Frühling|Pflanze|Salat
+BUCH ZU|Regal|Seiten|Tisch|Geheimnis
+LEERES NEST|Kinder|Eltern|Gehen|Haus
+LUXUSTASCHE|Marke|Leder|Paris|Geschenk
+ALTES RADIO|Musik|Opa|Antenne|Nachrichten
+GUTER SOHN|Mutter|Zuneigung|Hilfe|Familie
+WEISSER ROCK|Tennis|Sommer|Taille|Fleck
+HOHES GRAS|Feld|Schlange|Schneiden|Garten
+ROTER BALL|Kind|Park|Prellen|Gummi
+ALTER FILM|Schwarz-weiß|Kino|Großeltern|Schauspieler
+AUTO DRECKIG|Schlamm|Waschen|Staub|Regen
+SCHNELLREDEN|Eile|Zunge|Nerven|Radio
+ALTE MÜNZE|Museum|Sammler|Metall|Erde
+SCHERBEN|Hochzeit|Boden|Griechenland|Wut
+LEERER STRAND|Winter|Stille|Sand|Wellen
+SOLO DINNER|Tisch|Nacht|Stille|TV
+LANGER HALS|Giraffe|Schwan|Schal|Halskette
+SOMMERLIEBE|Strand|Urlaub|August|Tschüss
+LEERE KISTE|Pappe|Nichts|Drinnen|Umzug
+WEICHE DECKE|Sofa|Winter|Baby|Nickerchen
+WEISSBROT|Mehl|Krume|Toast|Sandwich
+RISS IM PAPIER|Schere|Scherben|Müll|Wut
+LOCH IM SCHUH|Sohle|Fuß|Schuster|Regen
+ROTE LINIE|Grenze|Gefahr|Überqueren|Farbe
+BABYFOTO|Album|Wiege|Erinnerung|Oma
+NEUES LIED|Radio|Sänger|Eröffnung|Text
+HUND SCHWARZ|Haustier|Bellen|Labrador|Knochen
+NASSES PAPIER|Regen|Tinte|Zerreißen|Wasser
+FAIRPLAYER|Gruß|Rivale|Sport|Lächeln
+DUNKLES AUTO|Präsident|Räder|Motor|Scheiben
+HOHER SPRUNG|Känguru|Basketball|Beine|Frosch
+GUTER FILM|Kino|Popcorn|Sofa|Schauspieler
+HUND SCHLÄFT|Teppich|Schnarchen|Sofa|Beine
+GROSSES AUTO|Familie|Kofferraum|Parken|Reise
+ROTES SOFA|Kissen|Wohnzimmer|TV|Sitzen
+BRATEN MACHEN|Grill|Kohle|Sonntag|Rauch
+GROSSER BAUM|Schatten|Äste|Wald|Wurzeln
+SPASSBAD|Rutsche|Badehose|Sommer|Pool
+ROTES MOPED|Helm|Motor|Räder|Italien
+SCHWARZE ROSE|Beerdigung|Dunkelheit|Dornen|Blütenblätter
+DUNKLE AUGEN|Gesicht|Blick|Wimpern|Nacht
+ZAHN KAPUTT|Zahnarzt|Schlag|Mund|Lächeln
+GRÜNE AUGEN|Katze|Gesicht|Blick|Smaragd
+KÖNIGSBIENE|Honig|Krone|Insekt|Bienenstock
+ROTER STUHL|Lehne|Vier Beine|Sitzen|Holz
+FOTO UNSCHARF|Kamera|Bewegen|Fokus|Zittern
+WEISSER TIGER|Streifen|Zoo|Hauer|Dschungel
+TROCKENBLUME|Buch|Erinnerung|Blütenblätter|Glas
+KATZE SCHLÄFT|Sofa|Sonne|Schnurren|Nickerchen
+WEISSER SAND|Strand|Karibik|Palme|Füße
+TEURES AUTO|Luxus|Reich|Ferrari|Angeben
+MOTORRADHELM|Kopf|Sicherheit|Visier|Straße
+KLEINE AUGEN|Maulwurf|Gesicht|Brille|Maus
+HAUSVERKAUF|Schild|Umzug|Preis|Unterschrift
+BÖSER NACHBAR|Lärm|Party|Wand|Beschwerde
+ROTE TASCHE|Leder|Henkel|Schulter|Reißverschluss
+GROSSSTADT|Verkehr|U Bahn|Lärm|Wolkenkratzer
+WIRRER TRAUM|Kissen|Aufwachen|Fliegen|Erzählen
+ROTES RAD|Pedale|Kette|Helm|Kind
+SCHMUTZNASE|Kind|Schlamm|Schokolade|Waschen
+WEISSER TISCH|Küche|Vier Beine|Essen|Farbe
+DRECKFÜSSE|Barfuß|Schlamm|Seife|Boden
+LEERE TASSE|Kaffee|Henkel|Abwaschen|Frühstück
+SCHNELLLAUF|Turnschuhe|Hase|Ziel|Wind
+BLUT SPENDEN|Krankenhaus|Nadel|Arm|Hilfe
+HALBE PIZZA|Hälfte|Teilen|Käse|Kiste
+LANGE NACHT|Schlaflos|Winter|Arbeit|Kaffee
+EISSEE|Eislaufen|Winter|Eis|Angeln
+NASSE WÄSCHE|Regen|Maschine|Aufhängen|Sonne
+VOLLER BUS|Haltestelle|Hitze|Schieben|Sitz
+ROTER HIMMEL|Abend|Sonne|Horizont|Wolken
+ROSA KLEID|Prinzessin|Party|Puppe|Schleife
+PELZMANTEL|Winter|Luxus|Teuer|Tier
+RECHTER FUSS|Schuh|Anfangen|Glück|Seite
+KUSCHELROCK|Tanz|Paar|Romantisch|Klavier
+ERSTER ZUG|Dämmerung|Bahnsteig|Schlaf|Früh
+MODESCHMUCK|Imitation|Billig|Glänzen|Ring
+DUMME IDEE|Fehler|Gefahr|Rat|Plan
+ROTE LIPPEN|Kuss|Malen|Mund|Frau
+GEHEIME LIEBE|Herz|Stille|Brief|Schweigen
+ROTES HAUS|Ziegel|Dach|Farbe|Tür
+LEERES HAUS|Umzug|Echo|Miete|Stille
+WEISSER HUND|Haustier|Bellen|Schnee|Knochen
+DRECKBRÜHE|Pfütze|Schlamm|Fluss|Mopp
+BLAUER HIMMEL|Sonne|Wolken|Sommer|Flugzeug
+KLEID SCHWARZ|Party|Frau|Eleganz|Cocktail
+SAURER REGEN|Verschmutzung|Wald|Rauch|Wolken
+STERNE GUCKEN|Nacht|Teleskop|Himmel|Wunsch
+BROTDUFT|Ofen|Bäckerei|Morgen|Nase
+LEICHTE KOST|Nacht|Salat|Diät|Wenig
+BLAUE BLUME|Garten|Himmel|Blütenblätter|Vase
+VIEL SCHLAFEN|Bett|Sonntag|Bär|Faulheit
+BLAUES HEMD|Knöpfe|Büro|Bügeln|Himmel
+NEUE SCHUHE|Kiste|Blase|Laden|Glänzen
+NEUES BUCH|Buchladen|Geruch|Autor|Seiten
+EWIGE LIEBE|Immer|Ring|Versprechen|Herz
+GEDIMMT|Lampe|Abendessen|Kerze|Romantisch
+LANGER SOMMER|Urlaub|Hitze|Strand|Keine Schule
+STIFT KAPUTT|Spitzer|Schreiben|Spitze|Prüfung
+EIS GEFALLEN|Boden|Kind|Weinen|Waffel
+GROSSE KISTE|Pappe|Geschenk|Umzug|Schwer
+ROTER KOPF|Scham|Hitze|Tomate|Sonne
+KLEIDERKAUF|Laden|Umkleide|Karte|Größe
+BÖSER TRAUM|Nacht|Angst|Schreien|Schweiß
+FLUSSQUEREN|Brücke|Boot|Wasser|Steine
+ALTER HUND|Weise|Haustier|Schlafen|Langsam
+BAUM GEFALLEN|Gewitter|Wind|Straße|Säge
+LEERER KELCH|Wein|Bar|Kellner|Anstoßen
+ALTES HAUS|Holz|Ruine|Großeltern|Dorf
+LEERER TISCH|Restaurant|Stille|Stühle|Hunger
+FÄLSCHUNG|Museum|Kopie|Maler|Täuschung
+GRÜNER FROSCH|Teich|Springen|Fliege|Prinz
+GOLDFISCH|Aquarium|Blasen|Gedächtnis|Haustier
+DUNKLER WALD|Wolf|Bäume|Angst|Märchen
+HOHE STIMME|Kind|Pfeife|Sopran|Singen
+KAFFEEFLECK|Hemd|Tasse|Büro|Seife
+KUHMILCH|Käse|Bauernhof|Glas|Frühstück
+GROSSE PLATTE|Teilen|Tisch|Paella|Porzellan
+GUTER WEIN|Glas|Keller|Abendessen|Anstoßen
+KLEINWAGEN|Stadt|Parken|Billig|Zwei Türen
+SCHIFFSWRACK|Schatz|Meer|Tauchen|Gewitter
+NASSER HUND|Regen|Geruch|Schütteln|Handtuch
+GUTE KUNDE|Freude|Anruf|Zeitung|Feiern
+HEISSES BAD|Wanne|Schaum|Dampf|Entspannung
+PAPIERBLUME|Basteln|Schere|Farbe|Blütenblätter
+BRILLE KAPUTT|Optiker|Glas|Sehen|Schlag
+GROSSES BOOT|Kreuzfahrt|Hafen|Anker|Meer
+GUTER FREUND|Vertrauen|Hilfe|Geheimnis|Umarmung
+ALTE BRÜCKE|Stein|Fluss|Römisch|Dorf
+IM MEER BADEN|Wellen|Sommer|Salz|Badehose
+ALTES MÖBEL|Holz|Staub|Oma|Wegwerfen
+ERSTES GEHALT|Geld|Geschenk|Arbeit|Bank
+FENSTER TRÜB|Staub|Regen|Tuch|Putzen
+WEISSE ROSE|Reinheit|Hochzeit|Dornen|Blütenblätter
+ZIMMER SAUBER|Besen|Ordnung|Bett|Mutter
+SCHWARZTINTE|Krake|Drucker|Stift|Tattoo
+KALTES ESSEN|Teller|Warten|Mikrowelle|Spät
+SCHNELLZUG|Tempo|Gleis|Japan|Reise
+BECHER KAPUTT|Wasser|Besen|Scherben|Boden
+NACHTBUS|Party|Haltestelle|Schlaf|Spät
+LOCKENKOPF|Friseur|Shampoo|Wellen|Bürste
+NACKTBADEN|Strand|Nacht|Kleidung|Sommer
+MONDGESICHT|Mond|Wangen|Baby|Ball
+ROTER BUS|London|Räder|Haltestelle|Fahrer
+TOTER FISCH|Fluss|Geruch|Verschmutzung|Aquarium
+NEUES HEMD|Etikett|Laden|Knöpfe|Geschenk
+FLUGFISCH|Meer|Flügel|Springen|Wellen
+HUNDEHAAR|Sofa|Haustier|Allergie|Putzen
+JUMBOJET|Flügel|Passagiere|Zwei Etagen|Flughafen
+BLAUE TRAUBE|Bündel|Wein|Obst|Kerne
+GROSSER HUND|Haustier|Leine|Kraft|Wache
+LEERES BETT|Schlafen|Einsamkeit|Kissen|Hotel
+FALSCHMÜNZE|Täuschung|Metall|Bank|Polizei
+DICKE KATZE|Garfield|Essen|Sofa|Haustier
+LANGE NÄGEL|Lack|Finger|Kratzen|Hexe
+KOFFER KAPUTT|Flughafen|Räder|Henkel|Reißverschluss
+ROSA ELEFANT|Alkohol|Zirkus|Schlaf|Bild
+SAUBERE HAND|Seife|Wasser|Vor dem Essen|Hygiene
+VOLLE BAHN|Eile|Schieben|Hitze|Bahnsteig
+GELBES BLATT|Herbst|Baum|Wind|Park
+ZIEGENMILCH|Käse|Bauernhof|Glas|Berg
+LIEBESTRANK|Hexe|Trinken|Herz|Zauber
+HUNDEKNOCHEN|Beißen|Vergraben|Haustier|Spielzeug
+BLAUER VOGEL|Flügel|Himmel|Zweig|Gesang
+LEERE STRASSE|Sonntag|Stille|Nacht|August
+KAFFEE STARK|Tasse|Aufwachen|Schwarz|Bitter
+WEISSE WOLKE|Himmel|Baumwolle|Sommer|Flugzeug
+LOCH IN TASCHE|Münzen|Hose|Verlieren|Nähen
+HEISSE SUPPE|Löffel|Winter|Teller|Pusten
+ROTES MEER|Ägypten|Mose|Koralle|Tauchen
+SAUBERES HAUS|Besen|Seife|Samstag|Ordnung
+GRÜNES LICHT|Ampel|Fahren|Erlaubnis|Auto
+MIES SCHLAFEN|Lärm|Bett|Augenringe|Hitze
+TIEFE STIMME|Mann|Gesang|Bass|Hals
+TÜR KAPUTT|Scharnier|Schlag|Dieb|Reparieren
+BAR ERÖFFNEN|Geschäft|Bier|Partner|Schild
+ALLEIN TANZEN|Haus|Musik|Spiegel|Tanzfläche
+NEUE KLEIDER|Laden|Etikett|Schrank|Einkauf
+ROTE ROSE|Liebe|Dornen|Blütenblätter|Blume
+KURZER SOMMER|Urlaub|Strand|September|Schnell
+GUTER CHEF|Büro|Zuhören|Team|Respekt
+GUT SINGEN|Chor|Stimme|Mikrofon|Applaus
+ROSA WOLKE|Abend|Himmel|Zuckerwatte|Dämmerung
+ALTER FREUND|Kindheit|Erinnerungen|Umarmung|Schule
+DUNKLES HAAR|Kopf|Nacht|Kamm|Rabe
+FLUSS TROCKEN|Steine|Dürre|Sommer|Brücke
+TRAUERBLICK|Tränen|Blick|Hund|Kummer
+ERSTER FLUG|Flugzeug|Nerven|Schalter|Vogel
+GOLDPLATTE|Sänger|Verkauf|Preis|Erfolg
+DRECKIGE HAND|Seife|Erde|Waschen|Schlamm
+HELLE HAUT|Sonne|Creme|Schnee|Winter
+LEICHTER TEST|Bestehen|Note|Lächeln|Minuten
+WEISSE MAUS|Labor|Käse|Käfig|Schwanz
+NUDELMATSCH|Wasser|Topf|Minuten|Italien
+KATZENSTREU|Kiste|Schaufel|Haustier|Geruch
+PAARTANZ|Paar|Musik|Hochzeit|Tanzfläche
+KUNSTRAUB|Museum|Dieb|Maler|Nacht
+WEINFLECK|Tischdecke|Glas|Hemd|Salz
+GROSSE TASCHE|Strand|Henkel|Schulter|Schwer
+WACKELZAHN|Kind|Bewegen|Apfel|Blut
+ROTER KNOPF|Notfall|Drücken|Gefahr|Alarm
+OFFENES ENDE|Film|Buch|Vorstellen|Zweifel
+FLITZER|Rennen|Motor|Strafe|Tempo
+WEISSES AUTO|Taxi|Räder|Motor|Garage
+GUTES BUCH|Lesen|Seiten|Sofa|Autor
+STIMMEN HÖREN|Angst|Geist|Nacht|Kopf
+GUTER VATER|Kinder|Zuneigung|Familie|Vorbild
+LEERE FLASCHE|Glas|Recyceln|Trinken|Durst
+KATZE WEG|Schild|Suchen|Dach|Finderlohn
+SOLO SPIELEN|Kind|Langweilig|Einsam|Computer
+VIEL TRINKEN|Durst|Glas|Flasche|Hahn
+ROTSTIFT|Korrigieren|Malen|Mäppchen|Spitze
+GLOTZE KAPUTT|Fernbedienung|Wohnzimmer|Bildschirm|Reparieren
+MIES TANZEN|Füße|Scham|Hochzeit|Rhythmus
+TRAURIGER TAG|Tränen|Regen|Tschüss|Taschentuch
+ALTES KLAVIER|Tasten|Verstimmt|Wohnzimmer|Oma
+HOHE STIEFEL|Winter|Pferd|Leder|Absätze
+WEISSER ANZUG|Sommer|Eleganz|Mann|Hochzeit
+GROSSES BETT|Schlafen|Paar|Hotel|Kissen
+DUNKLER ROCK|Frau|Büro|Beine|Schrank
+TROCKENGRAS|Sommer|Feuer|Feld|Kuh
+ROTER VORHANG|Theater|Fenster|Bühne|Stoff
+LEERER STUHL|Sitzen|Warten|Tisch|Platz
+HOHER TURM|Burg|Treppen|Aussicht|Prinzessin
+GOLDENES EI|Huhn|Märchen|Reich|Schatz
+FALSCHGELD|Polizei|Tinte|Bank|Papier
+LEERER TOPF|Hunger|Deckel|Küche|Feuer
+DUNKLE GASSE|Laterne|Nacht|Angst|Dieb
+REINE WÄSCHE|Maschine|Schrank|Bügeln|Seife
+NEUES LEBEN|Umzug|Koffer|Anfangen|Veränderung
+GELBE BLUME|Sonnenblume|Blütenblätter|Garten|Frühling
+WEISSE TRAUBE|Bündel|Wein|Obst|Silvester
+NICHTS IM HAUS|Hunger|Küche|Einkauf|Kalt
+KALTE NASE|Hund|Winter|Schal|Schnee
+BLAUES AUTO|Himmel|Motor|Farbe|Räder
+ROTES HAAR|Sommersprossen|Irland|Kopf|Karotte
+NAGEL KAPUTT|Lack|Limette|Finger|Maniküre
+ABWASCH|Spüle|Waschen|Küche|Essen
+DUNKLE NACHT|Mond|Angst|Taschenlampe|Sterne
+WEISSE ENTE|See|Federn|Bauernhof|Schwimmen
+ALTE KATZE|Sofa|Schlafen|Oma|Sieben Leben
+KLEINER HUND|Tasche|Bellen|Leine|Chihuahua
+BREITE ALLEE|Chaussee|Autos|Bäume|Spaziergang
+REISKOCHER|Japan|Dampf|Küche|Korn
+FILMMUSIK|Lieder|Orchester|Szene|Konzert
+GROSSER MUND|Krokodil|Zahnarzt|Frosch|Lachen
+DUNKLES HEMD|Knöpfe|Kellner|Bügeln|Nacht
+BLAUWAL|Ozean|Riese|Wasser|Tier
+FAULER ZAHN|Zahnarzt|Schmerz|Bonbon|Loch
+NEUES SPIEL|Geburtstag|Kiste|Batterien|Kind
+ALTE KLEIDUNG|Schrank|Löcher|Verschenken|Tuch
+ALTES BUCH|Staub|Seiten|Bibliothek|Opa
+EI KAPUTT|Schale|Eigelb|Boden|Huhn
+VOLLER ZUG|Bahnsteig|Sitz|Koffer|Leute
+WEIN TRINKEN|Glas|Traube|Abendessen|Anstoßen
+WEISSER BÄR|Eis|Norden|Schnee|Robbe
+TEURE KLEIDER|Marke|Luxus|Laden|Karte
+GOLDKETTE|Hals|Schmuck|Rapper|Geschenk
+LEERE TÜTE|Einkauf|Plastik|Nichts|Supermarkt
+KALTE PLATTE|Nacht|Salat|Wurst|Sommer
+HAPPY END|Märchen|Kuss|Film|Hochzeit
+GROSSER STEIN|Berg|Schwer|Weg|Hart
+WEISSE BLUME|Gänseblümchen|Blütenblätter|Garten|Braut
+ALTER MANTEL|Schrank|Löcher|Kalt|Knöpfe
+SOLO SCHLAFEN|Bett|Angst|Kind|Einsamkeit
+FETTIGES HAAR|Dusche|Fett|Shampoo|Kappe
+ROTES AUTO|Ferrari|Tempo|Räder|Motor
+NEUWAGEN|Geruch|Schlüssel|Zum ersten Mal|Garage
+DUNKLER RAUCH|Brand|Fabrik|Kamin|Auto
+WEISSER RAUCH|Papst|Vatikan|Kamin|Gewählt
+LANGER FILM|Drei Stunden|Popcorn|Kino|Einschlafen
+ROTE SCHLEIFE|Geschenk|Haare|Weihnachten|Knoten
+ROTER APFEL|Obst|Baum|Hexe|Gift
+STARKREGEN|Schirm|Pfützen|Gewitter|Dach
+ALLES SCHWARZ|Trauer|Gothic|Beerdigung|Schrank
+KIND VERIRRT|Mutter|Strand|Weinen|Polizei
+WEISSE WAND|Farbe|Bild|Haus|Flecken
+KALTE NACHT|Decke|Winter|Sterne|Wind
+WEISSE KATZE|Haustier|Miauen|Schnurrhaare|Milch
+LANGES HAAR|Zopf|Friseur|Shampoo|Bürste
+LUXUSUHR|Schweiz|Schmuck|Angeben|Dieb
+GROSSE HÄNDE|Handschuhe|Klavier|Riese|Torwart
+BRAUNE HAUT|Strand|Sonne|Sommer|Creme
+SOMMERMODE|Strand|Kurz|Kühl|Hitze
+KALTER WINTER|Schnee|Mantel|Kamin|Januar
+ALTER ZUG|Dampf|Museum|Wagen|Gleise
+PUPPE KAPUTT|Mädchen|Weinen|Arm|Nähen
+RAD KAPUTT|Kette|Werkstatt|Pedal|Platten
+NEUER CHEF|Büro|Vorstellung|Änderungen|Nerven
+BRÜCKE KAPUTT|Fluss|Überqueren|Gefahr|Steine
+TASSE KAPUTT|Kaffee|Henkel|Kleben|Boden
+WEISSES LICHT|Lampe|Krankenhaus|Schnee|Mond
+HAND RECHTS|Schreiben|Handschuh|Grüßen|Seite
+ROTER VOGEL|Federn|Zweig|Käfig|Gesang
+BUMMELZUG|Halte|Gleis|Geduld|Dorf
+KLEINES HAUS|Ein Zimmer|Billig|Eng|Puppe
+NEUER MIETER|Umzug|Klingel|Grüßen|Vorstellen
+ROTE WOLLE|Stricken|Knäuel|Nadeln|Katze
+SAD END|Weinen|Film|Drama|Taschentuch
+SPÄT ZAHLEN|Rechnung|Strafe|Bank|Vergessen
+GELBE ROSE|Freundschaft|Dornen|Blütenblätter|Blume
+ZINKKARTE|Falle|Zauberer|Poker|Kartendeck
+GOLDKRONE|König|Kopf|Juwelen|Thron
+KURZE NACHT|Sommer|Schlafen|Wecker|Party
+AUTO KAPUTT|Kran|Werkstatt|Motor|Rauch
+LICHTSCHWERT|Film|Galaxie|Weltall|Duell
+GOLDMÜNZE|Schatz|Pirat|Truhe|Reich
+WOLLPULLOVER|Winter|Schaf|Juckreiz|Stricken
+LEERGEGESSEN|Spülmaschine|Essen|Seife|Krümel
+BRATAPFEL|Ofen|Zimt|Zucker|Nachtisch
+GERADE SITZEN|Haltung|Stuhl|Yoga|Schmerz
+DECKNAME|Spion|Reisepass|Detektiv|Geheimnis
+POST VERLOREN|Briefkasten|Briefträger|Briefmarke|Suchen
+LANGER WEG|Ranzen|Füße|Müde|Karte
+LANGE REISE|Koffer|Flugzeug|Müde|Karte
+BLAUE AUGEN|Himmel|Gesicht|Blick|Blond
+ROTER BALLON|Jahrmarkt|Kind|Luft|Schnur
+CRUSHED ICE|Cocktail|Kalt|Glas|Getränk
+LEERER TELLER|Hunger|Essen|Abendessen|Krümel
+KAFFEEDUFT|Morgen|Küche|Tasse|Aufwachen
+ROSA BLUME|Kirschbaum|Frühling|Garten|Blütenblätter
+WEISSER BART|Opa|Weihnachten|Zauberer|Alter
+MIESE NOTE|Prüfung|Eltern|Durchgefallen|Strafe
+LEIHKLEIDUNG|Freundin|Zurückgeben|Schrank|Schwester
+KALTE HÄNDE|Winter|Handschuhe|Eis|Schnee
+LAMPE KAPUTT|Licht|Ball|Boden|Scherben
+LANGES KLEID|Gala|Party|Frau|Eleganz
+GRAUE KATZE|Maus|Asche|Dach|Miau
+ROTE TINTE|Lehrer|Korrigieren|Stift|Fehler
+LEICHTES GELD|Lotto|Täuschung|Glück|Schnell
+MIES ZEICHNEN|Bleistift|Papier|Lachen|Kind
+WEISSER KIES|Marmor|Strand|Weg|Hart
+OBST ESSEN|Gesundheit|Vitamine|Apfel|Nachtisch
+LERNMUFFEL|Strafe|Lehrer|Durchgefallen|Faulheit
+DRECKSTIEFEL|Schlamm|Feld|Regen|Putzen
+KLEINE FÜSSE|Schuhe|Größe|Baby|Aschenputtel
+VIP LOUNGE|Flughafen|Luxus|Berühmt|Warten
+DACH KAPUTT|Regen|Eimer|Wasser|Loch
+NEUES BETT|Matratze|Laden|Reiten|Schlafen
+TANGO TANZEN|Argentinien|Paar|Rose|Leidenschaft
+FENSTERBRUCH|Glas|Ball|Stein|Nachbarn
+MIESER FREUND|Verrat|Lüge|Geheimnis|Wut
+ALTES SOFA|Wohnzimmer|Flecken|Katze|Wegwerfen
+WARMER WIND|Wüste|Sommer|Süden|Sand
+LEISE STIMME|Geheimnis|Bibliothek|Flüstern|Stille
+ZEITUNGLESEN|Kaffee|Nachrichten|Morgen|Papier
+NEUER JOB|Vorstellung|Nerven|Vertrag|Büro
+SCHIEF SINGEN|Ohr|Dusche|Karaoke|Scham
+TRAUERSPIEL|Taschentuch|Weinen|Kino|Sofa
+ÜBLE KUNDE|Traurig|Anruf|Zeitung|Tränen
+GRÜNE BANANE|Obst|Hart|Warten|Affe
+ALLEIN REISEN|Ranzen|Karte|Freiheit|Flugzeug
+ALTER BAUM|Stamm|Wurzeln|Wald|Jahrhunderte
+WASSERBETT|Schlafen|Matratze|Wellen|Schlafzimmer
+REIFE FRUCHT|Süß|Baum|Weich|Sommer
+GELDVERLUST|Kasino|Geldbörse|Wette|Loch
+BLACK SWAN|See|Ballett|Federn|Vogel
+NACHTHIMMEL|Gewitter|Sterne|Weltall|Angst
+WEISSER WOLF|Schnee|Mond|Heulen|Wald
+ROTE SOCKE|Weihnachten|Fuß|Schublade|Paar
+ALLEIN ESSEN|Tisch|Stille|Teller|Einsamkeit
+ALLEIN LEBEN|Wohnung|Einsamkeit|Stille|Schlüssel
+SCHLINGEN|Eile|Hunger|Verdauung|Spät
+GRÜNES KLEID|Party|Gras|Bügel|Absätze
+HOHLER STAMM|Eule|Baum|Eichhörnchen|Wald
+GROSSE FÜSSE|Schuhe|Clown|Riese|Finger
+SCHWARZMEER|Türkei|Russland|Schiffe|Strand
+ALTES HANDY|Schublade|Akku|Antenne|Langsam
+BABYLACHEN|Wiege|Kitzeln|Freude|Zähne
+ZUSAMMENZUG|Paar|Wohnung|Schlüssel|Liebe
+HALBE ZITRONE|Hälfte|Sauer|Kühlschrank|Pressen
+GROSSE AUGEN|Eule|Wolf|Gesicht|Wimpern
+ROTES FLEISCH|Eisen|Kuh|Grill|Eiweiß
+FAULES OBST|Schimmel|Geruch|Fliegen|Müll
+FINGERBRUCH|Gips|Krankenhaus|Schlag|Hand
+SAUBERES AUTO|Schwamm|Waschen|Schaum|Schlauch
+GROSSER TISCH|Familie|Essen|Gäste|Wohnzimmer
+SPÄT ESSEN|Nacht|Hunger|Arbeit|Verdauung
+KALTER WIND|Schal|Norden|Winter|Gesicht
+LANGE REIHE|Warten|Leute|Geduld|Konzert
+ROTE ZWIEBEL|Salat|Schichten|Weinen|Burger
+SCHNEEENGEL|Winter|Arme|Boden|Kalt
+KURZER BART|Rasieren|Gesicht|Mann|Schere
+LINKER FUSS|Schuh|Aufstehen|Glück|Seite
+AUS ZWEITHAND|Markt|Billig|Recyceln|Laden
+FRISCHES BROT|Ofen|Bäckerei|Rinde|Frühstück
+WEISSPAPIER|Schreiben|Drucker|Heft|Schnee
+KUSS GEKLAUT|Lippen|Überraschung|Liebe|Schnell
+DUNKLER STEIN|Vulkan|Kohle|Weg|Hart
+OFFENES BUCH|Seiten|Lesen|Tisch|Lernen
+WEISSE KREIDE|Tafel|Lehrer|Staub|Schreiben
+SCHNEEMATSCH|Schlamm|Straße|Stiefel|Grau
+MÜNDLICHES|Sprechen|Nerven|Lehrer|Stimme
+ERSTER SCHNEE|Winter|Puppe|Kinder|Dezember
+KLEINE NASE|Knopf|Gesicht|Puppe|Baby
+FEHLALARM|Feuerwehr|Schreck|Sirene|Fehler
+OLDIE|Radio|Großeltern|Erinnerung|Text
+PIZZA ESSEN|Italien|Käse|Hände|Freunde
+ROTE BLUME|Mohn|Garten|Blütenblätter|Frühling
+ROTE AMEISE|Stich|Insekt|Juckreiz|Boden
+ROTE AUGEN|Weinen|Allergie|Schlaf|Hase
+KUNSTDIEB|Museum|Nacht|Bild|Polizei
+MUNDTROCKEN|Durst|Wasser|Zunge|Nerven
+TASCHENRAUB|Dieb|Anzeige|Polizei|Geldbörse
+KNOPF WEG|Hemd|Nähen|Suchen|Nadel
+ROTES HEMD|Knöpfe|Schrank|Stier|Bügeln
+KLEINER BAUM|Topf|Pflanzen|Gießen|Bonsai
+WELKES BLATT|Herbst|Baum|Boden|Braun
+ROTE NASE|Clown|Kalt|Erkältung|Rentier
+DUNKELKAMMER|Fotos|Angst|Licht|Entwickeln
+ROTE KERZE|Wachs|Weihnachten|Flamme|Abendessen
+FLEISCH ESSEN|Grill|Gabel|Zähne|Messer
+DUNKLE SPINNE|Stoff|Gift|Angst|Beine
+ALTES RAD|Rost|Kette|Pedale|Garage
+SCHWARZPERLE|Halskette|Muschel|Pirat|Meer
+WEICHES BETT|Schlafen|Kissen|Hotel|Erholung
+PAPIERTÜTE|Einkauf|Braun|Brot|Henkel
+VIEL REDEN|Papagei|Mund|Telefon|Nachbarin
+GRÜNER APFEL|Obst|Sauer|Baum|Korb
+HEISSER TEE|Tasse|Dampf|Beutel|Zitrone
+NEUE BRILLE|Optiker|Sehen|Nase|Gesicht
+REISPAMPE|Wasser|Topf|Klebrig|Küche
+KÜCHENCHAOS|Gerichte|Fett|Abwaschen|Ofen
+ROHER FISCH|Sushi|Reis|Japan|Zitrone
+ROTER SCHAL|Hals|Winter|Wolle|Schnee
+WEISSES BOOT|Hafen|Wellen|Kreuzfahrt|Kapitän
+LAUTE MUSIK|Nachbarn|Party|Lautsprecher|Ohr
+SONNENUHR|Schatten|Uhrzeit|Alt|Garten
+BABYKLEIDUNG|Klein|Baumwolle|Wiege|Geschenk
+MIESES ESSEN|Restaurant|Beschwerde|Magen|Eklig
+BLAUER ANZUG|Krawatte|Büro|Mann|Hochzeit
+BLAUES KLEID|Aschenputtel|Tanz|Prinzessin|Frau
+BLAUE ROSE|Unmöglich|Dornen|Farbstoff|Florist
+KNOBIZEHE|Küche|Geruch|Vampir|Hacken
+VASE KAPUTT|Blumen|Katze|Scherben|Boden
+MILCH TRINKEN|Glas|Kuh|Frühstück|Knochen
+GUTER SCHÜLER|Noten|Lernen|Lehrer|Hausaufgaben
+FREIES TAXI|Straße|Hand|Licht|Flughafen
+KURZREISE|Koffer|Wochenende|Zug|Karte
+ALTES AUTO|Rost|Werkstatt|Rauch|Lärm
+ALTES FOTO|Album|Erinnerung|Großeltern|Sehnsucht
+ROHRBRUCH|Klempner|Wasser|Überschwemmung|Küche
+HEISER SEIN|Hals|Erkältung|Schreien|Husten
+LANGES LEBEN|Hundert Jahre|Opa|Gesundheit|Schildkröte
+DUNKLER ANZUG|Krawatte|Beerdigung|Eleganz|Mann
+ASS IM ÄRMEL|Falle|Karten|Geheimnis|Poker
+LÖCHERJEANS|Knie|Mode|Hose|Blau
+TOTER BAUM|Ohne Laub|Dürre|Brennholz|Wüste
+OHNE ABSENDER|Geheimnis|Umschlag|Unterschrift|Rätsel
+KALTE PIZZA|Kühlschrank|Frühstück|Kiste|Reste
+GROSSES HAUS|Garten|Zimmer|Familie|Luxus
+WEISSE FEDER|Vogel|Taube|Engel|Kissen
+STRENG GEHEIM|Niemand|Flüstern|Versprechen|Verstecken
+POKALSIEG|Team|Ende|Fußball|Feiern
+GESUNDE KOST|Gemüse|Diät|Salat|Obst
+ROTE TÜR|Haus|Farbe|Klingel|Eingang
+KLEINE KATZE|Milch|Knäuel|Miau|Spielen
+HUND WEG|Schild|Suchen|Park|Finderlohn
+BAUMHAUS|Holz|Kinder|Garten|Treppe

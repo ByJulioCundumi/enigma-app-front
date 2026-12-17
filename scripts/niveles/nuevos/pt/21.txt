@@ -1,0 +1,500 @@
+WAFFLEIRA|Café da manhã|Calda|Massa|Cozinha
+PRAIA CHEIA|Agosto|Toalhas|Guarda-sóis|Calor
+MESA CHEIA|Comida|Festa|Pratos|Natal
+SOPA SEM SAL|Colher|Hospital|Prato|Chato
+BOA MÃE|Abraço|Filhos|Carinho|Conto
+SAIA VERMELHA|Flamenco|Mulher|Dança|Pernas
+BOM VIZINHO|Açúcar|Ajuda|Escada|Saudação
+CASA NOVA|Mudança|Chaves|Tinta|Vizinhos
+MAR AZUL|Ondas|Verão|Horizonte|Barco
+DINHEIRO SUJO|Impostos|Pasta|Segredo|Banco
+ÚLTIMA DANÇA|Casamento|Música|Adeus|Casal
+COELHO BRANCO|Alice|Relógio|Cenoura|Orelhas
+NARIZ LONGO|Pinóquio|Mentira|Rosto|Elefante
+BOM CONSELHO|Avô|Escutar|Amigo|Ajuda
+FOGO AZUL|Gás|Cozinha|Chama|Calor
+DENTE DE OURO|Dentista|Pirata|Boca|Sorriso
+PELE SECA|Creme|Inverno|Coceira|Mãos
+CARRO ROUBADO|Ladrão|Polícia|Queixa|Chaves
+LUA VERMELHA|Eclipse|Céu|Noite|Vampiro
+FILME MUDO|Cinema|Antigo|Silêncio|Preto
+CAVALO PRETO|Montar|Estábulo|Crina|Galope
+ÚLTIMA PÁGINA|Livro|Final|Ler|Fechar
+LÁBIOS SECOS|Frio|Creme|Vento|Rachaduras
+NOTA ALTA|Prova|Pais|Prêmio|Estudar
+ÁGUA A CORRER|Banheiro|Gastar|Fechar|Pia
+SAPATO RUBRO|Pés|Salto|Dança|Conto
+CAMA POR FAZER|Lençóis|Bagunça|Preguiça|Manhã
+FOLHA BRANCA|Escrever|Prova|Papel|Nada
+MALA PRETA|Couro|Alça|Ombro|Zíper
+MEIA FURADA|Buraco|Pé|Costurar|Sapato
+CADEIRA ROTA|Queda|Perna|Madeira|Colar
+VESTIDO RUBRO|Festa|Mulher|Elegância|Dança
+RIR JUNTOS|Amigos|Piada|Alegria|Bar
+ÚLTIMA CEIA|Pão|Vinho|Jesus|Mesa
+DADO VICIADO|Armadilha|Cassino|Sorte|Seis
+ANDAR DEVAGAR|Tartaruga|Idoso|Passeio|Bengala
+PELE MACIA|Bebê|Creme|Seda|Carícia
+DIA FRIO|Cachecol|Sopa|Inverno|Lareira
+CABELO HÚMIDO|Duche|Toalha|Secador|Piscina
+ÁGUA LIMPA|Filtro|Beber|Fonte|Vidro
+BOM JANTAR|Mesa|Vinho|Restaurante|Amigos
+FOLHA VERDE|Árvore|Primavera|Planta|Alface
+LIVRO FECHADO|Estante|Páginas|Mesa|Segredo
+NINHO VAZIO|Filhos|Pais|Ir|Casa
+MALA DE LUXO|Marca|Couro|Paris|Presente
+RÁDIO VELHO|Música|Avô|Antena|Notícias
+BOM FILHO|Mãe|Carinho|Ajuda|Família
+SAIA BRANCA|Tênis|Verão|Cintura|Mancha
+RELVA ALTA|Campo|Serpente|Cortar|Jardim
+BOLA VERMELHA|Criança|Parque|Quique|Borracha
+FILME ANTIGO|Preto e branco|Cinema|Avós|Ator
+CARRO SUJO|Lama|Lavar|Poeira|Chuva
+FALAR RÁPIDO|Pressa|Língua|Nervos|Rádio
+MOEDA ANTIGA|Museu|Colecionador|Metal|Terra
+PRATO PARTIDO|Casamento|Chão|Grécia|Pedaços
+PRAIA VAZIA|Inverno|Silêncio|Areia|Ondas
+JANTAR A SÓS|Mesa|Noite|Silêncio|TV
+PESCOÇO ALTO|Girafa|Cisne|Cachecol|Colar
+AMOR DE VERÃO|Praia|Férias|Agosto|Adeus
+CAIXA VAZIA|Cartão|Nada|Dentro|Mudança
+MANTA MACIA|Sofá|Inverno|Bebê|Sesta
+PÃO BRANCO|Farinha|Miolo|Torrada|Sanduíche
+PAPEL RASGADO|Tesoura|Pedaços|Lixo|Raiva
+SAPATO ROTO|Sola|Buraco|Pé|Chuva
+LINHA RUBRA|Limite|Perigo|Atravessar|Tinta
+FOTO DE BEBÉ|Álbum|Berço|Lembrança|Avó
+CANÇÃO NOVA|Rádio|Cantor|Estreia|Letra
+CÃO PRETO|Animal|Latido|Labrador|Osso
+PAPEL MOLHADO|Chuva|Tinta|Rasgar|Água
+BOM PERDEDOR|Saudação|Rival|Esporte|Sorriso
+CARRO PRETO|Presidente|Rodas|Motor|Vidros
+SALTAR ALTO|Canguru|Basquete|Pernas|Sapo
+BOM FILME|Cinema|Pipoca|Sofá|Ator
+CÃO A DORMIR|Tapete|Ronco|Sofá|Patas
+CARRO GRANDE|Família|Porta-malas|Estacionar|Viagem
+SOFÁ VERMELHO|Almofada|Sala|TV|Sentar
+ASSAR CARNE|Grelha|Carvão|Domingo|Fumaça
+ÁRVORE ALTA|Sombra|Ramos|Floresta|Raízes
+PARQUE DE ÁGUA|Escorregador|Fato de banho|Verão|Piscina
+MOTA VERMELHA|Capacete|Motor|Rodas|Itália
+ROSA NEGRA|Funeral|Escuridão|Espinhos|Pétalas
+OLHOS PRETOS|Rosto|Olhar|Pestanas|Noite
+DENTE PARTIDO|Dentista|Golpe|Boca|Sorriso
+OLHOS VERDES|Gato|Rosto|Olhar|Esmeralda
+ABELHA RAINHA|Mel|Coroa|Inseto|Colmeia
+CADEIRA RUBRA|Encosto|Quatro pernas|Sentar|Madeira
+FOTO TREMIDA|Câmera|Mexer|Foco|Tremor
+TIGRE BRANCO|Riscas|Jardim zoológico|Presas|Selva
+FLOR SECA|Livro|Lembrança|Pétalas|Copo
+GATO A DORMIR|Sofá|Sol|Ronronar|Sesta
+AREIA BRANCA|Praia|Caribe|Palmeira|Pés
+CARRO CARO|Luxo|Rico|Ferrari|Exibir
+CAPACETE MOTO|Cabeça|Segurança|Viseira|Motor
+OLHOS MIÚDOS|Toupeira|Rosto|Óculos|Rato
+VENDER A CASA|Cartaz|Mudança|Preço|Assinatura
+MAU VIZINHO|Barulho|Festa|Parede|Queixa
+MALA VERMELHA|Couro|Alça|Ombro|Zíper
+CIDADE GRANDE|Trânsito|Metrô|Barulho|Arranha-céus
+SONHO BIZARRO|Travesseiro|Acordar|Voar|Contar
+BICI VERMELHA|Pedais|Corrente|Capacete|Criança
+CARA SUJA|Criança|Lama|Chocolate|Lavar
+MESA BRANCA|Cozinha|Quatro pernas|Comer|Toalha
+PÉS SUJOS|Descalço|Lama|Sabão|Chão
+XÍCARA VAZIA|Café|Alça|Lavar louça|Café da manhã
+CORRER MUITO|Ténis|Lebre|Meta|Vento
+DOAR SANGUE|Hospital|Agulha|Braço|Ajuda
+MEIA PIZZA|Metade|Partilhar|Queijo|Caixa
+NOITE LONGA|Insônia|Inverno|Trabalho|Café
+LAGO GELADO|Patinar|Inverno|Gelo|Pescar
+ROUPA MOLHADA|Chuva|Máquina|Estender|Sol
+BUS CHEIO|Ponto|Calor|Empurrar|Assento
+CÉU VERMELHO|Pôr do sol|Sol|Horizonte|Nuvens
+VESTIDO ROSA|Princesa|Festa|Boneca|Laço
+CASACO DE PELE|Inverno|Luxo|Caro|Animal
+PÉ DIREITO|Sapato|Começar|Sorte|Lado
+MÚSICA LENTA|Dança|Casal|Romântico|Piano
+PRIMEIRO TREM|Aurora|Plataforma|Sono|Madrugar
+JOIA FALSA|Imitação|Barato|Brilhar|Anel
+MÁ IDEIA|Erro|Perigo|Conselho|Plano
+LÁBIOS RUBROS|Beijo|Pintar|Boca|Mulher
+AMOR SECRETO|Coração|Silêncio|Carta|Calar
+CASA VERMELHA|Tijolo|Telhado|Tinta|Porta
+CASA VAZIA|Mudança|Eco|Aluguel|Silêncio
+CÃO BRANCO|Animal|Latido|Neve|Osso
+ÁGUA SUJA|Poça|Lama|Rio|Esfregona
+CÉU AZUL|Sol|Nuvens|Verão|Avião
+VESTIDO PRETO|Festa|Mulher|Elegância|Coquetel
+CHUVA ÁCIDA|Poluição|Floresta|Fumaça|Nuvens
+VER ESTRELAS|Noite|Telescópio|Céu|Desejo
+CHEIRO A PÃO|Forno|Padaria|Manhã|Nariz
+JANTAR LEVE|Noite|Salada|Dieta|Pouco
+FLOR AZUL|Jardim|Céu|Pétalas|Jarra
+DORMIR MUITO|Cama|Domingo|Urso|Preguiça
+CAMISA AZUL|Botões|Escritório|Passar roupa|Céu
+SAPATO NOVO|Caixa|Bolha|Loja|Brilhar
+LIVRO NOVO|Livraria|Cheiro|Autor|Páginas
+AMOR ETERNO|Sempre|Anel|Promessa|Coração
+LUZ FRACA|Candeeiro|Jantar|Vela|Romântico
+VERÃO LONGO|Férias|Calor|Praia|Sem escola
+LÁPIS PARTIDO|Apontador|Escrever|Ponta|Prova
+GELADO CAÍDO|Chão|Criança|Chorar|Cone
+CAIXA GRANDE|Cartão|Presente|Mudança|Pesada
+CARA VERMELHA|Vergonha|Calor|Tomate|Sol
+COMPRAR ROUPA|Loja|Provador|Cartão|Tamanho
+SONHO MAU|Noite|Medo|Gritar|Suor
+CRUZAR O RIO|Ponte|Barco|Água|Pedras
+CÃO VELHO|Sábio|Animal|Dormir|Lento
+ÁRVORE CAÍDA|Tempestade|Vento|Estrada|Serra
+TAÇA VAZIA|Vinho|Bar|Garçom|Brinde
+CASA VELHA|Madeira|Ruína|Avós|Aldeia
+MESA VAZIA|Restaurante|Silêncio|Cadeiras|Fome
+QUADRO FALSO|Museu|Cópia|Pintor|Engano
+SAPO VERDE|Lagoa|Pular|Mosca|Príncipe
+PEIXE DOURADO|Aquário|Bolhas|Memória|Animal
+MATA ESCURA|Lobo|Árvores|Medo|Conto
+VOZ AGUDA|Criança|Apito|Soprano|Cantar
+NÓDOA DE CAFÉ|Camisa|Xícara|Escritório|Sabão
+LEITE DE VACA|Queijo|Fazenda|Copo|Café da manhã
+PRATO GRANDE|Partilhar|Mesa|Paella|Porcelana
+BOM VINHO|Taça|Adega|Jantar|Brinde
+CARRO PEQUENO|Cidade|Estacionar|Barato|Duas portas
+BARCO NO FUNDO|Tesouro|Mar|Mergulhar|Tempestade
+CÃO MOLHADO|Chuva|Cheiro|Sacudir|Toalha
+BOA NOTÍCIA|Alegria|Chamada|Jornal|Celebrar
+BANHO QUENTE|Banheira|Espuma|Vapor|Relax
+FLOR DE PAPEL|Trabalhos manuais|Tesoura|Cor|Pétalas
+ÓCULOS ROTOS|Oculista|Vidro|Ver|Golpe
+BARCO GRANDE|Cruzeiro|Porto|Âncora|Mar
+BOM AMIGO|Confiança|Ajuda|Segredo|Abraço
+PONTE VELHA|Pedra|Rio|Romano|Aldeia
+NADAR NO MAR|Ondas|Verão|Sal|Fato de banho
+MÓVEL VELHO|Madeira|Poeira|Avó|Deitar fora
+PRIMEIRA PAGA|Dinheiro|Presente|Trabalho|Banco
+JANELA SUJA|Poeira|Chuva|Pano|Limpar
+ROSA BRANCA|Pureza|Casamento|Espinhos|Pétalas
+QUARTO LIMPO|Vassoura|Arrumação|Cama|Mãe
+TINTA PRETA|Polvo|Impressora|Caneta|Tatuagem
+COMIDA FRIA|Prato|Esperar|Micro-ondas|Tarde
+COMBOIO VELOZ|Velocidade|Trilho|Japão|Viagem
+COPO PARTIDO|Água|Vassoura|Pedaços|Chão
+BUS NOTURNO|Festa|Ponto|Noite|Sono
+CABELO CRESPO|Xampu|Ondas|Escova|Volume
+NADAR NU|Praia|Noite|Roupa|Verão
+CARA REDONDA|Lua|Bochechas|Bebê|Bola
+ÔNIBUS RUBRO|Londres|Rodas|Ponto|Motorista
+PEIXE MORTO|Rio|Cheiro|Poluição|Aquário
+CAMISA NOVA|Etiqueta|Loja|Botões|Presente
+PEIXE VOADOR|Mar|Asas|Pular|Ondas
+PELO DE CÃO|Sofá|Animal|Alergia|Limpar
+AVIÃO GRANDE|Asas|Passageiros|Dois andares|Aeroporto
+UVA PRETA|Cacho|Vinho|Fruta|Sementes
+CÃO GRANDE|Animal|Trela|Força|Guarda
+CAMA VAZIA|Dormir|Solidão|Travesseiro|Hotel
+MOEDA FALSA|Engano|Metal|Banco|Polícia
+GATO GORDO|Garfield|Comer|Sofá|Animal
+UNHAS LONGAS|Esmalte|Dedos|Arranhar|Bruxa
+MALA PARTIDA|Aeroporto|Rodas|Alça|Zíper
+ELEFANTE ROSA|Álcool|Circo|Sono|Imagem
+MÃOS LIMPAS|Sabão|Água|Antes de comer|Higiene
+METRO CHEIO|Pressa|Empurrar|Calor|Plataforma
+FOLHA AMARELA|Outono|Árvore|Vento|Parque
+LEITE DE CABRA|Queijo|Fazenda|Copo|Monte
+POÇÃO DE AMOR|Bruxa|Beber|Coração|Feitiço
+OSSO DE CÃO|Morder|Enterrar|Animal|Brinquedo
+PÁSSARO AZUL|Asas|Céu|Ramo|Canto
+RUA VAZIA|Domingo|Silêncio|Noite|Agosto
+CAFÉ FORTE|Xícara|Acordar|Preto|Amargo
+NUVEM BRANCA|Céu|Algodão|Verão|Avião
+BOLSO FURADO|Buraco|Moedas|Calça|Perder
+SOPA QUENTE|Colher|Inverno|Prato|Soprar
+MAR VERMELHO|Egito|Moisés|Coral|Mergulhar
+CASA LIMPA|Vassoura|Sabão|Sábado|Arrumação
+LUZ VERDE|Semáforo|Passar|Permissão|Carro
+DORMIR MAL|Insônia|Barulho|Cama|Olheiras
+VOZ GRAVE|Homem|Canto|Baixo|Garganta
+PORTA PARTIDA|Dobradiça|Golpe|Ladrão|Consertar
+ABRIR UM BAR|Negócio|Cerveja|Sócio|Cartaz
+DANÇAR SÓ|Casa|Música|Espelho|Pista
+ROUPA NOVA|Loja|Etiqueta|Armário|Compras
+ROSA VERMELHA|Amor|Espinhos|Pétalas|Flor
+VERÃO CURTO|Férias|Praia|Setembro|Rápido
+BOM CHEFE|Escritório|Escutar|Equipe|Respeito
+CANTAR BEM|Coral|Voz|Microfone|Aplausos
+NUVEM ROSA|Pôr do sol|Céu|Algodão-doce|Aurora
+VELHO AMIGO|Infância|Lembranças|Abraço|Escola
+CABELO PRETO|Cabeça|Noite|Pente|Corvo
+RIO SECO|Pedras|Seca|Verão|Ponte
+OLHOS TRISTES|Lágrimas|Olhar|Cachorro|Pena
+PRIMEIRO VOO|Avião|Nervos|Guichê|Pássaro
+DISCO DE OURO|Cantor|Vendas|Prêmio|Sucesso
+MÃOS SUJAS|Sabão|Terra|Lavar|Lama
+PELE BRANCA|Sol|Creme|Neve|Inverno
+TESTE FÁCIL|Passar|Nota|Sorriso|Minutos
+RATO BRANCO|Laboratório|Queijo|Jaula|Cauda
+MASSA MOLE|Água|Panela|Minutos|Itália
+AREIA DE GATO|Caixa|Pá|Animal|Cheiro
+DANÇAR JUNTOS|Casal|Música|Casamento|Pista
+ROUBO DE ARTE|Museu|Ladrão|Pintor|Noite
+NÓDOA DE VINHO|Toalha|Taça|Camisa|Sal
+MALA GRANDE|Praia|Alça|Ombro|Pesado
+DENTE MOLE|Criança|Mexer|Maçã|Sangue
+BOTÃO RUBRO|Emergência|Carregar|Perigo|Alarme
+FINAL ABERTO|Filme|Livro|Imaginar|Dúvida
+CARRO VELOZ|Corrida|Motor|Multa|Velocidade
+CARRO BRANCO|Táxi|Rodas|Motor|Garagem
+BOM LIVRO|Ler|Páginas|Sofá|Autor
+OUVIR VOZES|Medo|Fantasma|Noite|Cabeça
+BOM PAI|Filhos|Carinho|Família|Exemplo
+GARRAFA VAZIA|Vidro|Reciclar|Beber|Sede
+GATO PERDIDO|Cartaz|Procurar|Telhado|Recompensa
+BRINCAR SÓ|Criança|Brinquedos|Chato|Solitário
+BEBER ÁGUA|Sede|Copo|Garrafa|Torneira
+LÁPIS RUBRO|Corrigir|Desenhar|Estojo|Ponta
+TV AVARIADA|Controle|Sala|Tela|Consertar
+DANÇAR MAL|Pés|Vergonha|Casamento|Ritmo
+DIA TRISTE|Lágrimas|Chuva|Adeus|Lenço
+PIANO VELHO|Teclas|Desafinado|Sala|Avó
+BOTAS ALTAS|Inverno|Cavalo|Couro|Salto
+FATO BRANCO|Verão|Elegância|Homem|Casamento
+CAMA GRANDE|Dormir|Casal|Hotel|Travesseiro
+SAIA PRETA|Mulher|Escritório|Pernas|Armário
+ERVA SECA|Verão|Fogo|Campo|Vaca
+CORTINA RUBRA|Teatro|Janela|Palco|Tecido
+CADEIRA VAZIA|Sentar|Esperar|Mesa|Lugar
+TORRE ALTA|Castelo|Escadas|Vista|Princesa
+OVO DE OURO|Galinha|Conto|Rico|Tesouro
+NOTA FALSA|Polícia|Tinta|Banco|Papel
+PANELA VAZIA|Fome|Tampa|Cozinha|Fogo
+RUA ESCURA|Candeeiro|Noite|Medo|Ladrão
+ROUPA LAVADA|Máquina|Armário|Sabão|Cheiro
+VIDA NOVA|Mudança|Mala|Começar|Adeus
+FLOR AMARELA|Girassol|Pétalas|Jardim|Primavera
+UVA BRANCA|Cacho|Vinho|Fruta|Réveillon
+FRIGO VAZIO|Fome|Cozinha|Compras|Frio
+NARIZ FRIO|Cachorro|Inverno|Cachecol|Neve
+CARRO AZUL|Céu|Motor|Tinta|Rodas
+CABELO RUIVO|Sardas|Irlanda|Cabeça|Cenoura
+UNHA PARTIDA|Esmalte|Limão|Dedo|Manicure
+PRATO SUJO|Pia|Lavar|Cozinha|Comida
+NOITE ESCURA|Lua|Medo|Lanterna|Estrelas
+PATO BRANCO|Lago|Penas|Fazenda|Nadar
+GATO VELHO|Sofá|Dormir|Avó|Sete vidas
+CÃO PEQUENO|Bolsa|Latido|Trela|Chihuahua
+RUA LARGA|Avenida|Carros|Árvores|Passeio
+PANELA ARROZ|Japão|Vapor|Cozinha|Grão
+BANDA SONORA|Canções|Orquestra|Cena|Show
+BOCA GRANDE|Crocodilo|Dentista|Sapo|Rir
+CAMISA PRETA|Botões|Garçom|Passar roupa|Noite
+BALEIA AZUL|Oceano|Gigante|Água|Animal
+DENTE CARIADO|Dentista|Dor|Rebuçado|Buraco
+BONECO NOVO|Aniversário|Caixa|Pilhas|Criança
+ROUPA VELHA|Armário|Furos|Dar|Pano
+LIVRO VELHO|Poeira|Páginas|Biblioteca|Avô
+OVO PARTIDO|Casca|Gema|Chão|Galinha
+TREM CHEIO|Plataforma|Assento|Malas|Gente
+BEBER VINHO|Taça|Uva|Jantar|Brinde
+URSO BRANCO|Gelo|Norte|Neve|Foca
+ROUPA CARA|Marca|Luxo|Loja|Cartão
+FIO DE OURO|Pescoço|Joia|Rapper|Presente
+SACO VAZIO|Compras|Plástico|Nada|Supermercado
+JANTAR FRIO|Noite|Salada|Enchido|Verão
+FINAL FELIZ|Conto|Beijo|Filme|Casamento
+PEDRA GRANDE|Montanha|Pesada|Caminho|Dura
+FLOR BRANCA|Margarida|Pétalas|Jardim|Noiva
+CASACO VELHO|Armário|Furos|Frio|Botões
+DORMIR SÓ|Cama|Medo|Criança|Solidão
+CABELO SUJO|Duche|Gordura|Xampu|Boné
+CARRO RUBRO|Ferrari|Velocidade|Rodas|Motor
+CARRO NOVO|Cheiro|Chaves|Estrear|Garagem
+FUMO PRETO|Incêndio|Fábrica|Lareira|Carro
+FUMO BRANCO|Papa|Vaticano|Lareira|Eleito
+FILME LONGO|Três horas|Pipoca|Cinema|Adormecer
+LAÇO VERMELHO|Presente|Cabelo|Natal|Nó
+MAÇÃ VERMELHA|Fruta|Árvore|Bruxa|Veneno
+CHUVA FORTE|Poças|Tempestade|Telhado|Botas
+ROUPA PRETA|Luto|Gótico|Funeral|Armário
+MIÚDO PERDIDO|Mãe|Praia|Chorar|Polícia
+PAREDE BRANCA|Tinta|Quadro|Casa|Manchas
+NOITE FRIA|Manta|Inverno|Estrelas|Vento
+GATO BRANCO|Animal|Miar|Bigodes|Leite
+CABELO LONGO|Trança|Xampu|Escova|Sirene
+RELÓGIO CARO|Luxo|Suíça|Joia|Exibir
+MÃOS GRANDES|Luvas|Piano|Gigante|Guarda-redes
+PELE MORENA|Praia|Sol|Verão|Creme
+ROUPA DE VERÃO|Praia|Curto|Fresco|Calor
+INVERNO FRIO|Neve|Casaco|Lareira|Janeiro
+COMBOIO VELHO|Vapor|Museu|Vagão|Trilhos
+BONECA ROTA|Menina|Chorar|Braço|Costurar
+BICI PARTIDA|Corrente|Roda|Oficina|Pedal
+CHEFE NOVO|Escritório|Apresentação|Mudanças|Nervos
+PONTE PARTIDA|Rio|Atravessar|Perigo|Pedras
+XÍCARA ROTA|Café|Alça|Colar|Chão
+LUZ BRANCA|Candeeiro|Hospital|Neve|Lua
+MÃO DIREITA|Escrever|Luva|Cumprimentar|Lado
+PÁSSARO RUBRO|Penas|Ramo|Jaula|Canto
+TREM LENTO|Paragens|Trilho|Paciência|Aldeia
+CASA PEQUENA|Um quarto|Barato|Estreito|Boneca
+VIZINHO NOVO|Mudança|Campainha|Cumprimentar|Apresentar
+LÃ VERMELHA|Tricotar|Novelo|Agulhas|Gato
+FINAL TRISTE|Chorar|Filme|Drama|Lenço
+PAGAR TARDE|Conta|Multa|Banco|Esquecer
+ROSA AMARELA|Amizade|Espinhos|Pétalas|Flor
+CARTA MARCADA|Armadilha|Mágico|Póquer|Baralho
+COROA DE OURO|Rei|Cabeça|Joias|Trono
+NOITE CURTA|Verão|Dormir|Despertador|Festa
+CARRO PARADO|Guindaste|Oficina|Motor|Fumaça
+SABRE DE LUZ|Filme|Galáxia|Espaço|Duelo
+MOEDA DE OURO|Tesouro|Pirata|Baú|Rico
+CAMISOLA DE LÃ|Inverno|Ovelha|Coceira|Tricotar
+PRATO LIMPO|Detergente|Comer|Sabão|Migalhas
+MAÇÃ ASSADA|Forno|Canela|Açúcar|Sobremesa
+COSTAS RETAS|Postura|Cadeira|Ioga|Dor
+NOME FALSO|Espião|Passaporte|Detetive|Segredo
+CARTA PERDIDA|Correio|Carteiro|Selo|Procurar
+CAMINHO LONGO|Mochila|Pés|Cansado|Mapa
+VIAGEM LONGA|Mala|Avião|Cansado|Mapa
+OLHOS AZUIS|Céu|Rosto|Olhar|Loiro
+BALÃO RUBRO|Feira|Criança|Ar|Cordel
+GELO PICADO|Coquetel|Frio|Copo|Bebida
+PRATO VAZIO|Fome|Comer|Jantar|Migalhas
+CHEIRO A CAFÉ|Manhã|Cozinha|Xícara|Acordar
+FLOR ROSA|Cerejeira|Primavera|Jardim|Pétalas
+BARBA BRANCA|Avô|Natal|Mágico|Idade
+NOTA BAIXA|Prova|Pais|Castigo|Escola
+ROUPA ALHEIA|Amiga|Devolver|Armário|Irmã
+MÃOS FRIAS|Inverno|Luvas|Gelo|Neve
+LÂMPADA ROTA|Luz|Bola|Chão|Pedaços
+VESTIDO LONGO|Gala|Festa|Mulher|Elegância
+GATO CINZENTO|Rato|Cinza|Telhado|Miado
+TINTA RUBRA|Professor|Corrigir|Caneta|Erros
+GRANA FÁCIL|Loteria|Engano|Sorte|Rápido
+DESENHAR MAL|Lápis|Papel|Riso|Criança
+PEDRA BRANCA|Mármore|Praia|Caminho|Duro
+COMER FRUTA|Saúde|Vitaminas|Maçã|Sobremesa
+MAU ALUNO|Castigo|Professor|Nota baixa|Preguiça
+BOTAS SUJAS|Lama|Campo|Chuva|Limpar
+PÉS PEQUENOS|Sapatos|Tamanho|Bebê|Cinderela
+SALA VIP|Aeroporto|Luxo|Famoso|Esperar
+TELHADO ROTO|Chuva|Balde|Água|Buraco
+CAMA NOVA|Colchão|Loja|Montar|Dormir
+DANÇAR TANGO|Argentina|Casal|Rosa|Paixão
+VIDRO PARTIDO|Bola|Pedra|Vizinhos|Frio
+MAU AMIGO|Traição|Mentira|Segredo|Raiva
+SOFÁ VELHO|Sala|Manchas|Gato|Deitar fora
+VENTO QUENTE|Deserto|Verão|Sul|Areia
+VOZ BAIXA|Segredo|Biblioteca|Sussurro|Silêncio
+LER O JORNAL|Café|Notícias|Manhã|Papel
+TRABALHO NOVO|Entrevista|Nervos|Contrato|Escritório
+CANTAR MAL|Desafinado|Ouvido|Duche|Karaokê
+FILME TRISTE|Lenço|Chorar|Cinema|Sofá
+MÁ NOTÍCIA|Triste|Chamada|Jornal|Lágrimas
+BANANA VERDE|Fruta|Duro|Esperar|Macaco
+VIAJAR SÓ|Mochila|Mapa|Liberdade|Avião
+ÁRVORE VELHA|Tronco|Raízes|Floresta|Séculos
+CAMA DE ÁGUA|Dormir|Colchão|Ondas|Quarto
+FRUTA MADURA|Doce|Árvore|Mole|Verão
+PERDER GRANA|Cassino|Carteira|Aposta|Buraco
+CISNE NEGRO|Lago|Balé|Penas|Ave
+CÉU NEGRO|Noite|Tempestade|Estrelas|Espaço
+LOBO BRANCO|Neve|Lua|Uivar|Floresta
+MEIA VERMELHA|Natal|Pé|Gaveta|Casal
+COMER SOZINHO|Mesa|Silêncio|Prato|Solidão
+VIVER SOZINHO|Apartamento|Solidão|Silêncio|Chaves
+COMER RÁPIDO|Pressa|Fome|Digestão|Tarde
+VESTIDO VERDE|Festa|Relva|Cabide|Salto
+TRONCO OCO|Coruja|Árvore|Esquilo|Floresta
+PÉS GRANDES|Sapatos|Tamanho|Palhaço|Gigante
+MAR NEGRO|Turquia|Rússia|Navios|Praia
+CELULAR VELHO|Gaveta|Bateria|Antena|Lento
+RISO DE BEBÉ|Berço|Cócegas|Alegria|Dentes
+MORAR JUNTOS|Casal|Apartamento|Chaves|Amor
+MEIO LIMÃO|Metade|Ácido|Geladeira|Espremer
+OLHOS GRANDES|Coruja|Lobo|Rosto|Pestanas
+CARNE DE BOI|Ferro|Vaca|Grelha|Proteína
+FRUTA PODRE|Mofo|Cheiro|Moscas|Lixo
+DEDO PARTIDO|Gesso|Hospital|Golpe|Mão
+CARRO LIMPO|Esponja|Lavar|Espuma|Mangueira
+MESA GRANDE|Família|Comida|Convidados|Sala
+JANTAR TARDE|Noite|Fome|Trabalho|Digestão
+VENTO FRIO|Cachecol|Norte|Inverno|Rosto
+FILA COMPRIDA|Esperar|Gente|Paciência|Show
+CEBOLA ROXA|Salada|Camadas|Chorar|Hambúrguer
+ANJO DE NEVE|Inverno|Braços|Chão|Frio
+BARBA CURTA|Barbear|Rosto|Homem|Tesoura
+PÉ ESQUERDO|Sapato|Levantar|Sorte|Lado
+ROUPA USADA|Mercado|Barato|Reciclar|Loja
+PÃO FRESCO|Forno|Padaria|Casca|Café da manhã
+PAPEL BRANCO|Escrever|Impressora|Caderno|Neve
+BEIJO ROUBADO|Lábios|Surpresa|Amor|Rápido
+PEDRA PRETA|Vulcão|Carvão|Caminho|Duro
+LIVRO ABERTO|Páginas|Ler|Mesa|Estudar
+GIZ BRANCO|Lousa|Professor|Poeira|Escrever
+NEVE SUJA|Lama|Rua|Botas|Cinza
+PROVA ORAL|Falar|Nervos|Professor|Voz
+PRIMEIRA NEVE|Inverno|Boneco|Crianças|Dezembro
+NARIZ PEQUENO|Botão|Rosto|Boneca|Bebê
+FALSO ALARME|Bombeiros|Susto|Sirene|Erro
+CANÇÃO VELHA|Rádio|Avós|Lembrança|Letra
+COMER PIZZA|Itália|Queijo|Mãos|Amigos
+FLOR VERMELHA|Papoila|Jardim|Pétalas|Primavera
+FORMIGA RUIVA|Picada|Inseto|Coceira|Chão
+OLHO VERMELHO|Chorar|Alergia|Sono|Coelho
+LADRÃO DE ARTE|Museu|Noite|Quadro|Polícia
+BOCA SECA|Sede|Água|Língua|Nervos
+MALA ROUBADA|Ladrão|Queixa|Polícia|Carteira
+BOTÃO PERDIDO|Camisa|Costurar|Procurar|Agulha
+CAMISA RUBRA|Botões|Armário|Touro|Passar roupa
+ARVOREZINHA|Vaso|Plantar|Regar|Bonsai
+FOLHA SECA|Outono|Árvore|Chão|Marrom
+NARIZ RUBRO|Palhaço|Frio|Resfriado|Rena
+QUARTO ESCURO|Fotos|Medo|Luz|Revelar
+VELA VERMELHA|Cera|Natal|Chama|Jantar
+COMER CARNE|Grelha|Garfo|Dentes|Faca
+ARANHA PRETA|Tecido|Veneno|Medo|Patas
+BICI VELHA|Ferrugem|Corrente|Pedais|Garagem
+PÉROLA NEGRA|Colar|Concha|Pirata|Mar
+CAMA MOLE|Dormir|Travesseiro|Hotel|Descanso
+SACO DE PAPEL|Compras|Marrom|Pão|Alça
+FALAR MUITO|Papagaio|Boca|Telefone|Vizinha
+MAÇÃ VERDE|Fruta|Ácido|Árvore|Cesta
+CHÁ QUENTE|Xícara|Vapor|Saquinho|Limão
+ÓCULOS NOVOS|Oculista|Ver|Nariz|Rosto
+ARROZ PAPA|Água|Panela|Colado|Cozinha
+COZINHA SUJA|Pratos|Gordura|Lavar louça|Forno
+PEIXE CRU|Sushi|Arroz|Japão|Limão
+LENÇO RUBRO|Pescoço|Inverno|Lã|Neve
+BARCO BRANCO|Porto|Ondas|Cruzeiro|Capitão
+MÚSICA ALTA|Vizinhos|Festa|Caixa de som|Ouvido
+RELÓGIO DE SOL|Sombra|Hora|Antigo|Jardim
+ROUPA DE BEBÉ|Pequeno|Algodão|Berço|Presente
+COMIDA MÁ|Restaurante|Queixa|Estômago|Nojo
+FATO AZUL|Gravata|Escritório|Homem|Casamento
+VESTIDO AZUL|Cinderela|Dança|Princesa|Mulher
+ROSA AZUL|Impossível|Espinhos|Corante|Florista
+DENTE DE ALHO|Cozinha|Cheiro|Vampiro|Picar
+VASO PARTIDO|Flores|Gato|Pedaços|Chão
+BEBER LEITE|Copo|Vaca|Café da manhã|Ossos
+BOM ALUNO|Notas|Escola|Estudar|Professor
+TÁXI LIVRE|Rua|Mão|Luz|Aeroporto
+VIAGEM CURTA|Mala|Fim de semana|Trem|Mapa
+CARRO VELHO|Ferrugem|Oficina|Fumaça|Barulho
+FOTO ANTIGA|Álbum|Lembrança|Avós|Saudade
+CANO ROTO|Encanador|Água|Inundação|Cozinha
+VOZ ROUCA|Garganta|Resfriado|Gritar|Tosse
+VIDA LONGA|Cem anos|Avô|Saúde|Tartaruga
+FATO PRETO|Gravata|Funeral|Elegância|Homem
+ÁS NA MANGA|Armadilha|Cartas|Segredo|Póquer
+JEANS ROTOS|Joelho|Moda|Furos|Calça
+ÁRVORE SECA|Sem folhas|Lenha|Deserto|Corvo
+CARTA ANÓNIMA|Segredo|Envelope|Assinatura|Mistério
+PIZZA FRIA|Geladeira|Café da manhã|Caixa|Sobras
+CASA GRANDE|Jardim|Quartos|Família|Luxo
+PENA BRANCA|Ave|Pomba|Anjo|Travesseiro
+GRANDE SIGILO|Ninguém|Sussurro|Prometer|Esconder
+GANHAR A TAÇA|Equipe|Final|Troféu|Futebol
+COMIDA SADIA|Legumes|Dieta|Salada|Fruta
+PORTA RUBRA|Casa|Tinta|Campainha|Entrada
+GATO PEQUENO|Leite|Novelo|Miado|Brincar
+CÃO PERDIDO|Cartaz|Procurar|Parque|Recompensa
+CASA NA ÁRVORE|Madeira|Crianças|Jardim|Escada
