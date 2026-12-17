@@ -38,14 +38,14 @@ li svg{width:21px;height:21px;fill:#fff}
 const ICONOS = /*ICONOS*/{};
 const q = new URLSearchParams(location.search), idioma = q.get("idioma"), n = +q.get("n");
 const TITULOS = {
-  es: ["4 pistas,<br><em>1 palabra secreta</em>", "Escríbela<br><em>antes del tiempo</em>", "Supera<br><em>1500 niveles</em>",
-    "VIP sin anuncios<br><em>con un solo pago</em>", "Juega en<br><em>10 idiomas</em>"],
-  en: ["4 clues,<br><em>1 secret word</em>", "Type it<br><em>before time runs out</em>", "Beat<br><em>1,500 levels</em>",
-    "VIP with no ads,<br><em>one single payment</em>", "Play in<br><em>10 languages</em>"],
+  es: ["4 pistas,<br><em>1 palabra secreta</em>", "Escríbela<br><em>antes del tiempo</em>", "Supera<br><em>10 000 niveles</em>",
+    "Plus sin anuncios<br><em>con un solo pago</em>", "Juega en<br><em>10 idiomas</em>"],
+  en: ["4 clues,<br><em>1 secret word</em>", "Type it<br><em>before time runs out</em>", "Beat<br><em>10,000 levels</em>",
+    "Plus with no ads,<br><em>one single payment</em>", "Play in<br><em>10 languages</em>"],
 }[idioma];
 const GRAFICO = {
-  es: { lema: "4 pistas. 1 palabra.<br><em>¿Puedes adivinarla?</em>", lista: ["Entrena tu mente", "1500 niveles", "10 idiomas", "Pistas y tiempo extra"] },
-  en: { lema: "4 clues. 1 word.<br><em>Can you guess it?</em>", lista: ["Train your brain", "1,500 levels", "10 languages", "Hints and extra time"] },
+  es: { lema: "4 pistas. 1 palabra.<br><em>¿Puedes adivinarla?</em>", lista: ["Entrena tu mente", "10 000 niveles", "10 idiomas", "Pistas y tiempo extra"] },
+  en: { lema: "4 clues. 1 word.<br><em>Can you guess it?</em>", lista: ["Train your brain", "10,000 levels", "10 languages", "Hints and extra time"] },
 }[idioma];
 // La misma lupa que llevan las pistas en el juego (components/LevelCard.tsx).
 const LUPA = `<svg viewBox="0 0 100 100"><circle cx="42" cy="42" r="30" fill="#fff" fill-opacity=".35" stroke-width="9"/><path d="M25 41A17 17 0 0 1 41 25" stroke-width="5"/><path d="M68 68L88 88" stroke-width="14"/></svg>`;

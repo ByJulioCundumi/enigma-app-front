@@ -1,4 +1,8 @@
+import { useEffect } from "react";
 import { Pressable, StyleSheet, View } from "react-native";
+import Animated, {
+  cancelAnimation, Easing, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
+} from "react-native-reanimated";
 
 import { useText } from "@/i18n/useText";
 import { playEffect } from "@/services/sound";
@@ -19,6 +23,8 @@ type Props = {
   onShare: () => void;
 };
 
+const AnimatedPressable = Animated.createAnimatedComponent(Pressable);
+
 const LOOKS = {
   soft: { face: colors.soft, edge: colors.softEdge, ink: "#fff" },
   gold: { face: colors.gold, edge: colors.goldEdge, ink: colors.navy },
@@ -33,7 +39,7 @@ export default function GameActions({ hintCost, timeCost, disabled, hintDisabled
       <Action look="soft" icon="clearAll" label={t("clear")} disabled={disabled} onPress={onClear} />
       <Action look="gold" icon="hint" label={t("hint")} cost={hintCost} disabled={disabled || hintDisabled} onPress={onHint} />
       <Action look="green" icon="addTime" label={t("moreTime")} cost={timeCost} disabled={disabled} onPress={onAddTime} />
-      <Action look="soft" icon="share" label={t("shareShort")} hint={t("shareLevel")} disabled={disabled} onPress={onShare} />
+      <Action alive look="soft" icon="share" label={t("shareShort")} hint={t("shareLevel")} disabled={disabled} onPress={onShare} />
     </View>
   );
 }
@@ -46,13 +52,33 @@ type ActionProps = {
   hint?: string;
   cost?: number;
   disabled?: boolean;
+  /** Late despacio y balancea el icono para llamar la atención. */
+  alive?: boolean;
   onPress: () => void;
 };
 
-function Action({ look, icon, label, hint, cost, disabled, onPress }: ActionProps) {
+function Action({ look, icon, label, hint, cost, disabled, alive, onPress }: ActionProps) {
   const { face, edge, ink } = LOOKS[look];
+  const moving = !!alive && !disabled;
+  const beat = useSharedValue(0);
+
+  // De ida y vuelta, para que no salte al repetirse; al desactivarse vuelve despacio a su sitio.
+  useEffect(() => {
+    if (!moving) return;
+    beat.set(withRepeat(withTiming(1, { duration: 1400, easing: Easing.inOut(Easing.sin) }), -1, true));
+    return () => {
+      cancelAnimation(beat);
+      beat.set(withTiming(0, { duration: 250 }));
+    };
+  }, [moving, beat]);
+
+  const beatStyle = useAnimatedStyle(() => ({ transform: [{ scale: 1 + beat.get() * 0.045 }] }));
+  const iconStyle = useAnimatedStyle(() => ({
+    transform: [{ translateY: beat.get() * -1.5 }, { rotate: `${beat.get() * -8}deg` }],
+  }));
+
   return (
-    <Pressable
+    <AnimatedPressable
       accessibilityRole="button"
       accessibilityLabel={hint ?? label}
       accessibilityState={{ disabled }}
@@ -61,12 +87,14 @@ function Action({ look, icon, label, hint, cost, disabled, onPress }: ActionProp
         playEffect("wind");
         onPress();
       }}
-      style={[styles.edge, { backgroundColor: edge }, disabled && styles.off]}
+      style={[styles.edge, { backgroundColor: edge }, disabled && styles.off, beatStyle]}
     >
       {({ pressed }) => (
         <>
           <View style={[styles.face, { backgroundColor: face }, pressed && styles.pressed]}>
-            <Icon name={icon} size={24} color={ink} />
+            <Animated.View style={iconStyle}>
+              <Icon name={icon} size={24} color={ink} />
+            </Animated.View>
             <Txt allowFontScaling={false} style={[styles.label, { color: ink }]} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.75}>
               {label}
             </Txt>
@@ -81,7 +109,7 @@ function Action({ look, icon, label, hint, cost, disabled, onPress }: ActionProp
           )}
         </>
       )}
-    </Pressable>
+    </AnimatedPressable>
   );
 }
 

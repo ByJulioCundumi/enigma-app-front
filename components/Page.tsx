@@ -7,6 +7,7 @@ import Animated, {
 } from "react-native-reanimated";
 import Svg, { Rect } from "react-native-svg";
 
+import { useBottomSpace } from "@/hooks/useBottomSpace";
 import { colors, gradients } from "./theme";
 
 type Props = { children: ReactNode; overlay?: ReactNode; look?: "home" | "game" };
@@ -14,6 +15,7 @@ type Props = { children: ReactNode; overlay?: ReactNode; look?: "home" | "game" 
 /** Fondo azul con la pared de fichas y márgenes seguros. `overlay` cubre la pantalla entera. */
 export default function Page({ children, overlay, look = "game" }: Props) {
   const insets = useSafeAreaInsets();
+  const bottomSpace = useBottomSpace();
   return (
     <View style={styles.root}>
       <LinearGradient colors={gradients[look]} locations={[0, 0.35, 0.7, 1]} style={StyleSheet.absoluteFill} />
@@ -23,7 +25,7 @@ export default function Page({ children, overlay, look = "game" }: Props) {
           styles.content,
           {
             paddingTop: Math.max(insets.top, 14),
-            paddingBottom: Math.max(insets.bottom, 14),
+            paddingBottom: bottomSpace,
             paddingLeft: Math.max(insets.left, 14),
             paddingRight: Math.max(insets.right, 14),
           },

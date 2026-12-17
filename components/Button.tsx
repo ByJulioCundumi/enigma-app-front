@@ -53,7 +53,11 @@ export default function Button({ label, onPress, look = "gold", icon, cost, big,
             <>
               {icon && <Icon name={icon} size={big || iconOnly ? 24 : 20} color={text} />}
               {!iconOnly && (
-                <Txt style={[styles.label, big && styles.bigLabel, { color: text }]} numberOfLines={1} adjustsFontSizeToFit>
+                <Txt
+                  style={[styles.label, big && styles.bigLabel, big && label.length > 16 && styles.longLabel, { color: text }]}
+                  numberOfLines={1}
+                  adjustsFontSizeToFit
+                >
                   {label}
                 </Txt>
               )}
@@ -116,6 +120,8 @@ const styles = StyleSheet.create({
   pressed: { transform: [{ translateY: 4 }] },
   label: { fontSize: 16, fontWeight: "900", textAlign: "center", flexShrink: 1 },
   bigLabel: { fontSize: 21, letterSpacing: 0.3 },
+  // "Comprar por US$4.99" y parecidos: en la web no se encogen solos y quedaban cortados.
+  longLabel: { fontSize: 18, letterSpacing: 0 },
   cost: {
     flexShrink: 1, flexDirection: "row", alignItems: "center", gap: 4, paddingHorizontal: 9, paddingVertical: 4, borderRadius: 12,
     backgroundColor: colors.navy,

@@ -4,6 +4,7 @@ import { ScrollView, StyleSheet, useWindowDimensions, View } from "react-native"
 import Animated, { FadeIn, FadeInDown, ZoomIn } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
+import { useBottomSpace } from "@/hooks/useBottomSpace";
 import { useText } from "@/i18n/useText";
 import Button, { TextButton } from "./Button";
 import Confetti from "./Confetti";
@@ -182,6 +183,7 @@ export function LoseScreen({ number, clues, letters, locked, seconds, hints, cos
 
 function Screen({ look, top, children }: { look: "win" | "lose"; top?: ReactNode; children: ReactNode }) {
   const insets = useSafeAreaInsets();
+  const bottomSpace = useBottomSpace();
   return (
     <Animated.View entering={FadeIn.duration(200)} style={styles.screen} accessibilityViewIsModal>
       <LinearGradient colors={gradients[look]} style={StyleSheet.absoluteFill} />
@@ -190,7 +192,7 @@ function Screen({ look, top, children }: { look: "win" | "lose"; top?: ReactNode
       <ScrollView
         contentContainerStyle={[
           styles.content,
-          { paddingTop: top ? 8 : Math.max(insets.top, 14), paddingBottom: Math.max(insets.bottom, 14) },
+          { paddingTop: top ? 8 : Math.max(insets.top, 14), paddingBottom: bottomSpace },
         ]}
       >
         {children}

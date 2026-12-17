@@ -5,6 +5,7 @@ import Animated, { FadeIn, ZoomIn } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { AD_REWARD, GIFT_TEXT } from "@/data/energy";
+import { useBottomSpace } from "@/hooks/useBottomSpace";
 import { useAppActive } from "@/hooks/useAppActive";
 import type { TextKey } from "@/i18n/texts";
 import { useText } from "@/i18n/useText";
@@ -44,6 +45,7 @@ function HouseAdScreen({ kind }: { kind: keyof typeof SECONDS }) {
   const t = useText();
   const dispatch = useAppDispatch();
   const insets = useSafeAreaInsets();
+  const bottomSpace = useBottomSpace();
   const active = useAppActive();
   const total = SECONDS[kind];
   const [left, setLeft] = useState<number>(total);
@@ -90,7 +92,7 @@ function HouseAdScreen({ kind }: { kind: keyof typeof SECONDS }) {
           </Pressable>
         </View>
 
-        <ScrollView contentContainerStyle={[styles.content, { paddingBottom: Math.max(insets.bottom, 14) + 8 }]}>
+        <ScrollView contentContainerStyle={[styles.content, { paddingBottom: bottomSpace + 8 }]}>
           <Animated.View entering={ZoomIn.delay(80).springify()}>
             <Image
               source={require("@/assets/images/logo.webp")}

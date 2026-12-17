@@ -11,8 +11,8 @@ const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
 // Nivel 31: GATO / CAT. En la partida se ven las dos primeras letras escritas; luego se completa para el nivel superado.
 const LEVEL = 30;
 const SHOTS = {
-  es: { play: "Jugar", word: ["G", "A", "T", "O"], vip: "Jugador VIP", language: "Idioma" },
-  en: { play: "Play", word: ["C", "A", "T"], vip: "VIP Player", language: "Language" },
+  es: { play: "Jugar", word: ["G", "A", "T", "O"], vip: "Jugador Plus", language: "Idioma" },
+  en: { play: "Play", word: ["C", "A", "T"], vip: "Plus Player", language: "Language" },
 };
 const wait = (ms) => new Promise((done) => setTimeout(done, ms));
 
@@ -46,8 +46,10 @@ try {
     console.log(name);
   };
   const open = async (language) => {
-    const save = { energy: { energy: 10, cooldownEndsAt: null }, language: { language }, music: { enabled: false },
-      progress: { level: LEVEL }, tutorial: { seen: true }, vip: { isVip: false }, _persist: { version: 1, rehydrated: true } };
+    // Formato 2 de store/migrate.ts. Con base por encima del nivel, el 31 sale en el orden fijo: GATO / CAT.
+    const save = { energy: { energy: 10, cooldownEndsAt: null, fastRefill: false, credited: [], giftReadyAt: null }, language: { language },
+      music: { enabled: false }, progress: { level: LEVEL, seed: 1, base: LEVEL + 1 }, tutorial: { seen: true }, vip: { isVip: false },
+      _persist: { version: 2, rehydrated: true } };
     const packed = JSON.stringify(Object.fromEntries(Object.entries(save).map(([k, v]) => [k, JSON.stringify(v)])));
     await send("Page.navigate", { url: APP + "favicon.ico" });
     await wait(800);
@@ -79,10 +81,12 @@ try {
     }
     await press(play);
     await wait(2500);
-    await type(word.slice(0, 2));
+    // Deja al menos dos casillas vacías: con una sola, la pista sale desactivada.
+    const typed = Math.min(2, word.length - 2);
+    await type(word.slice(0, typed));
     await wait(500);
     await shot(`${language}-2-partida`);
-    await type(word.slice(2));
+    await type(word.slice(typed));
     await wait(2600);
     await shot(`${language}-3-nivel`);
   }
