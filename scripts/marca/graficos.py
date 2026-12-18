@@ -13,7 +13,7 @@ from PIL import Image
 from generar import ROOT, STORE, chrome
 
 HERE = Path(__file__).resolve().parent
-SCENES = ["1-inicio", "2-partida", "3-nivel", "4-plus", "5-idiomas"]
+SCENES = ["1-inicio", "2-partida", "3-nivel", "4-plus", "5-idiomas", "6-energia"]
 
 
 def icon_paths():

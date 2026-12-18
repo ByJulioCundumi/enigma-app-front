@@ -6,13 +6,13 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 
 // Con "web" como segundo argumento: el mismo teléfono a 2x (720x1600), el formato de las capturas de jctoolsdev.com.
-const OUT = process.argv[2], WEB = process.argv[3] === "web", APP = "http://localhost:8081/";
+const OUT = process.argv[2], WEB = process.argv[3] === "web", APP = process.env.APP_URL ?? "http://localhost:8081/";
 const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
 // Nivel 31: GATO / CAT. En la partida se ven las dos primeras letras escritas; luego se completa para el nivel superado.
 const LEVEL = 30;
 const SHOTS = {
-  es: { play: "Jugar", word: ["G", "A", "T", "O"], vip: "Jugador Plus", language: "Idioma" },
-  en: { play: "Play", word: ["C", "A", "T"], vip: "Plus Player", language: "Language" },
+  es: { play: "Jugar", word: ["G", "A", "T", "O"], vip: "Jugador Plus", language: "Idioma", energy: "Energía: 10" },
+  en: { play: "Play", word: ["C", "A", "T"], vip: "Plus Player", language: "Language", energy: "Energy: 10" },
 };
 const wait = (ms) => new Promise((done) => setTimeout(done, ms));
 
@@ -51,9 +51,17 @@ try {
       music: { enabled: false }, progress: { level: LEVEL, seed: 1, base: LEVEL + 1 }, tutorial: { seen: true }, vip: { isVip: false },
       _persist: { version: 2, rehydrated: true } };
     const packed = JSON.stringify(Object.fromEntries(Object.entries(save).map(([k, v]) => [k, JSON.stringify(v)])));
-    await send("Page.navigate", { url: APP + "favicon.ico" });
-    await wait(800);
-    await js(`localStorage.setItem("persist:root", ${JSON.stringify(packed)})`);
+    // A veces la página aún no está lista para guardar: se reintenta.
+    for (let i = 0; ; i++) {
+      await send("Page.navigate", { url: APP + "favicon.ico" });
+      await wait(800 + i * 700);
+      try {
+        await js(`localStorage.setItem("persist:root", ${JSON.stringify(packed)})`);
+        break;
+      } catch (e) {
+        if (i >= 4) throw e;
+      }
+    }
     await send("Page.navigate", { url: APP });
     await wait(6000);
   };
@@ -66,7 +74,7 @@ try {
       await wait(300);
     }
   };
-  for (const [language, { play, word, vip, language: languageLabel }] of Object.entries(SHOTS)) {
+  for (const [language, { play, word, vip, language: languageLabel, energy }] of Object.entries(SHOTS)) {
     await open(language);
     await shot(`${language}-1-inicio`);
     if (!WEB) {
@@ -77,6 +85,14 @@ try {
       await press(languageLabel);
       await wait(1200);
       await shot(`${language}-5-idiomas`);
+      await open(language);
+      // La tienda de energía, con los paquetes.
+      await press(energy);
+      await wait(1200);
+      // La ventana no cabe entera: se baja hasta el final para que se vean los cuatro paquetes.
+      await send("Input.dispatchMouseEvent", { type: "mouseWheel", x: 180, y: 500, deltaX: 0, deltaY: 600 });
+      await wait(600);
+      await shot(`${language}-6-energia`);
       await open(language);
     }
     await press(play);
