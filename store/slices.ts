@@ -151,7 +151,7 @@ const vipSlice = createSlice({
 
 /* ---------- Interfaz (no se guarda) ---------- */
 
-export type ModalName = "energy" | "vip" | "settings" | "language" | "tutorial";
+export type ModalName = "energy" | "vip" | "settings" | "language" | "tutorial" | "games";
 export type StoreMessage = { key: TextKey; ok: boolean };
 /** Estado de Google Play Juegos: sin servicio (Expo Go, web o sin configurar), sin sesión, o conectado. */
 export type CloudStatus = "unavailable" | "signedOut" | "ready";

@@ -104,6 +104,15 @@ const es = {
   syncSaving: "Guardando…",
   syncSaved: "Progreso guardado en la nube",
   syncError: "No se pudo guardar · toca para reintentar",
+  moreGames: "Otros juegos",
+  freeOnPlay: "Gratis en Play\u00a0Store",
+  download: "Descargar",
+  catBrain: "Reto mental",
+  catPuzzle: "Puzle",
+  houseGamesTitle: "¿Te gusta Enigma?",
+  houseGamesPitch: "Prueba nuestros otros juegos, gratis en Play\u00a0Store",
+  gameFocus: "Pon a prueba tu concentración",
+  gameWordAlign: "Alinea las letras y forma la palabra",
 };
 
 export type TextKey = keyof typeof es;
@@ -212,6 +221,15 @@ const en: Texts = {
   syncSaving: "Saving…",
   syncSaved: "Progress saved to the cloud",
   syncError: "Couldn't save · tap to retry",
+  moreGames: "More games",
+  freeOnPlay: "Free on the Play\u00a0Store",
+  download: "Get",
+  catBrain: "Brain game",
+  catPuzzle: "Puzzle",
+  houseGamesTitle: "Enjoying Enigma?",
+  houseGamesPitch: "Try our other games, free on the Play\u00a0Store",
+  gameFocus: "Put your focus to the test",
+  gameWordAlign: "Line up the letters to spell the word",
 };
 
 const pt: Texts = {
@@ -317,6 +335,15 @@ const pt: Texts = {
   syncSaving: "Salvando…",
   syncSaved: "Progresso salvo na nuvem",
   syncError: "Não foi possível salvar · toque para tentar de novo",
+  moreGames: "Outros jogos",
+  freeOnPlay: "Grátis no Play\u00a0Store",
+  download: "Baixar",
+  catBrain: "Desafio mental",
+  catPuzzle: "Quebra-cabeça",
+  houseGamesTitle: "Está gostando do Enigma?",
+  houseGamesPitch: "Experimente nossos outros jogos, grátis no Play\u00a0Store",
+  gameFocus: "Teste sua concentração",
+  gameWordAlign: "Alinhe as letras e forme a palavra",
 };
 
 const fr: Texts = {
@@ -422,6 +449,15 @@ const fr: Texts = {
   syncSaving: "Enregistrement…",
   syncSaved: "Progression enregistrée dans le cloud",
   syncError: "Échec de l’enregistrement · touche pour réessayer",
+  moreGames: "Autres jeux",
+  freeOnPlay: "Gratuit sur le Play\u00a0Store",
+  download: "Installer",
+  catBrain: "Défi cérébral",
+  catPuzzle: "Casse-tête",
+  houseGamesTitle: "Tu aimes Enigma ?",
+  houseGamesPitch: "Essaie nos autres jeux, gratuits sur le Play\u00a0Store",
+  gameFocus: "Teste ta concentration",
+  gameWordAlign: "Aligne les lettres pour former le mot",
 };
 
 const it: Texts = {
@@ -527,6 +563,15 @@ const it: Texts = {
   syncSaving: "Salvataggio…",
   syncSaved: "Progressi salvati nel cloud",
   syncError: "Salvataggio non riuscito · tocca per riprovare",
+  moreGames: "Altri giochi",
+  freeOnPlay: "Gratis sul Play\u00a0Store",
+  download: "Scarica",
+  catBrain: "Sfida mentale",
+  catPuzzle: "Rompicapo",
+  houseGamesTitle: "Ti piace Enigma?",
+  houseGamesPitch: "Prova i nostri altri giochi, gratis sul Play\u00a0Store",
+  gameFocus: "Metti alla prova la tua concentrazione",
+  gameWordAlign: "Allinea le lettere e forma la parola",
 };
 
 const de: Texts = {
@@ -632,6 +677,15 @@ const de: Texts = {
   syncSaving: "Wird gespeichert…",
   syncSaved: "Fortschritt in der Cloud gespeichert",
   syncError: "Speichern fehlgeschlagen · Tippen zum Wiederholen",
+  moreGames: "Weitere Spiele",
+  freeOnPlay: "Kostenlos im Play\u00a0Store",
+  download: "Laden",
+  catBrain: "Denkspiel",
+  catPuzzle: "Rätsel",
+  houseGamesTitle: "Gefällt dir Enigma?",
+  houseGamesPitch: "Probiere unsere anderen Spiele, kostenlos im Play\u00a0Store",
+  gameFocus: "Teste deine Konzentration",
+  gameWordAlign: "Richte die Buchstaben zum Wort aus",
 };
 
 const ru: Texts = {
@@ -737,6 +791,15 @@ const ru: Texts = {
   syncSaving: "Сохранение…",
   syncSaved: "Прогресс сохранён в облаке",
   syncError: "Не удалось сохранить · нажми, чтобы повторить",
+  moreGames: "Другие игры",
+  freeOnPlay: "Бесплатно в Play\u00a0Store",
+  download: "Скачать",
+  catBrain: "Головоломка",
+  catPuzzle: "Головоломка",
+  houseGamesTitle: "Нравится Enigma?",
+  houseGamesPitch: "Попробуй другие наши игры — бесплатно в Play\u00a0Store",
+  gameFocus: "Проверь свою концентрацию",
+  gameWordAlign: "Выстрой буквы в слово",
 };
 
 const ja: Texts = {
@@ -842,6 +905,15 @@ const ja: Texts = {
   syncSaving: "保存中…",
   syncSaved: "クラウドに保存済み",
   syncError: "保存できませんでした・タップして再試行",
+  moreGames: "ほかのゲーム",
+  freeOnPlay: "Play\u00a0Store で無料",
+  download: "入手",
+  catBrain: "脳トレ",
+  catPuzzle: "パズル",
+  houseGamesTitle: "Enigma、楽しんでる？",
+  houseGamesPitch: "ほかのゲームも Play\u00a0Store で無料で遊べるよ",
+  gameFocus: "集中力をためそう",
+  gameWordAlign: "文字を一列にそろえて単語を作ろう",
 };
 
 const zh: Texts = {
@@ -947,6 +1019,15 @@ const zh: Texts = {
   syncSaving: "正在保存…",
   syncSaved: "进度已保存到云端",
   syncError: "保存失败 · 点按重试",
+  moreGames: "更多游戏",
+  freeOnPlay: "在 Play\u00a0Store 免费下载",
+  download: "下载",
+  catBrain: "益智挑战",
+  catPuzzle: "益智",
+  houseGamesTitle: "喜欢 Enigma 吗？",
+  houseGamesPitch: "试试我们的其他游戏，在 Play\u00a0Store 免费下载",
+  gameFocus: "考验你的专注力",
+  gameWordAlign: "移动字母，连成单词",
 };
 
 const ko: Texts = {
@@ -1052,6 +1133,15 @@ const ko: Texts = {
   syncSaving: "저장 중…",
   syncSaved: "클라우드에 저장됨",
   syncError: "저장하지 못했어요 · 눌러서 다시 시도",
+  moreGames: "다른 게임",
+  freeOnPlay: "Play\u00a0Store에서 무료",
+  download: "받기",
+  catBrain: "두뇌 게임",
+  catPuzzle: "퍼즐",
+  houseGamesTitle: "Enigma이 마음에 드세요?",
+  houseGamesPitch: "다른 게임도 Play\u00a0Store에서 무료로 즐겨 보세요",
+  gameFocus: "집중력을 시험해 보세요",
+  gameWordAlign: "글자를 한 줄로 맞춰 단어를 만드세요",
 };
 
 export const TEXTS: Record<LanguageCode, Texts> = { es, en, pt, fr, it, de, ru, ja, zh, ko };

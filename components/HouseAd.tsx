@@ -14,7 +14,7 @@ import { closeHouseAd } from "@/store/actions";
 import { openModal } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 import Icon, { type IconName } from "./Icon";
-import { PlusOffer } from "./Modals";
+import { GameList, PlusOffer } from "./Modals";
 import { TileWall } from "./Page";
 import Tile from "./Tile";
 import Txt from "./Txt";
@@ -31,9 +31,12 @@ const PERKS: { icon: IconName; text: TextKey }[] = [
   { icon: "star", text: "giftPerk" },
 ];
 
+/** Cuántos anuncios propios han salido: se turnan la oferta de Plus y los otros juegos. */
+let shown = 0;
+
 /**
- * Anuncio propio a pantalla completa, como el de GridAlign, para cuando no hay uno real (sin internet o en Expo Go):
- * invita a comprar Plus. Se puede cerrar al acabar la cuenta atrás; el de energía da el premio entonces.
+ * Anuncio propio a pantalla completa, como el de WordAlign, para cuando no hay uno real (sin internet o en Expo Go): uno
+ * invita a comprar Plus y el siguiente enseña los otros juegos. Se puede cerrar al acabar la cuenta atrás; el de energía da el premio entonces.
  */
 export default function HouseAd() {
   const kind = useAppSelector((s) => s.ui.houseAd);
@@ -51,6 +54,7 @@ function HouseAdScreen({ kind }: { kind: keyof typeof SECONDS }) {
   const [left, setLeft] = useState<number>(total);
   const done = left === 0;
   const rewarded = kind === "rewarded";
+  const [promo] = useState(() => (shown++ % 2 === 0 ? "plus" : "games"));
 
   // La cuenta atrás se detiene con la app en segundo plano.
   useEffect(() => {
@@ -101,26 +105,40 @@ function HouseAdScreen({ kind }: { kind: keyof typeof SECONDS }) {
               fadeDuration={0}
             />
           </Animated.View>
-          <View style={styles.heading}>
-            <Txt style={styles.title}>{t("houseTitle")}</Txt>
-            <Txt style={styles.pitch}>{t("housePitch")}</Txt>
-          </View>
-          <View style={styles.perks}>
-            {PERKS.map(({ icon, text }) => (
-              <View key={text} style={styles.perk}>
-                <Tile size={40} look="gold">
-                  <Icon name={icon} size={20} color={colors.navy} />
-                </Tile>
-                <Txt style={styles.perkText} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8}>
-                  {t(text, GIFT_TEXT)}
-                </Txt>
-                <Icon name="check" size={20} color={colors.green} />
+          {promo === "plus" ? (
+            <>
+              <View style={styles.heading}>
+                <Txt style={styles.title}>{t("houseTitle")}</Txt>
+                <Txt style={styles.pitch}>{t("housePitch")}</Txt>
               </View>
-            ))}
-          </View>
-          <View style={styles.offer}>
-            <PlusOffer onPress={buy} />
-          </View>
+              <View style={styles.perks}>
+                {PERKS.map(({ icon, text }) => (
+                  <View key={text} style={styles.perk}>
+                    <Tile size={40} look="gold">
+                      <Icon name={icon} size={20} color={colors.navy} />
+                    </Tile>
+                    <Txt style={styles.perkText} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8}>
+                      {t(text, GIFT_TEXT)}
+                    </Txt>
+                    <Icon name="check" size={20} color={colors.green} />
+                  </View>
+                ))}
+              </View>
+              <View style={styles.offer}>
+                <PlusOffer onPress={buy} />
+              </View>
+            </>
+          ) : (
+            <>
+              <View style={styles.heading}>
+                <Txt style={styles.title}>{t("houseGamesTitle")}</Txt>
+                <Txt style={styles.pitch}>{t("houseGamesPitch")}</Txt>
+              </View>
+              <View style={styles.games}>
+                <GameList />
+              </View>
+            </>
+          )}
 
           <View style={styles.progressBox}>
             <View style={styles.progress}>
@@ -164,6 +182,7 @@ const styles = StyleSheet.create({
   perk: { flexDirection: "row", alignItems: "center", gap: 12 },
   perkText: { flex: 1, color: "#fff", fontSize: 16, fontWeight: "800" },
   offer: { width: "100%", maxWidth: 360 },
+  games: { width: "100%", maxWidth: 360, gap: 12 },
   progressBox: { width: "100%", maxWidth: 360, gap: 8, alignItems: "center" },
   progress: { width: "100%", height: 8, borderRadius: 8, overflow: "hidden", backgroundColor: "#ffffff24" },
   fill: { height: "100%", borderRadius: 8, backgroundColor: colors.gold },

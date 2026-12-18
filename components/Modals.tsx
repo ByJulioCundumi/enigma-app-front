@@ -1,7 +1,7 @@
 import { LinearGradient } from "expo-linear-gradient";
 import { useRouter } from "expo-router";
 import { useEffect, useState } from "react";
-import { ActivityIndicator, Image, Pressable, StyleSheet, Switch, View } from "react-native";
+import { ActivityIndicator, Image, Linking, Pressable, StyleSheet, Switch, View } from "react-native";
 import Animated, {
   cancelAnimation, Easing, interpolate, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
 } from "react-native-reanimated";
@@ -31,7 +31,9 @@ import Tutorial from "./Tutorial";
 import Txt from "./Txt";
 import { colors, formatNumber, formatTime } from "./theme";
 
-const MODALS = { energy: EnergyModal, vip: VipModal, settings: SettingsModal, language: LanguageModal, tutorial: TutorialModal };
+const MODALS = {
+  energy: EnergyModal, vip: VipModal, settings: SettingsModal, language: LanguageModal, tutorial: TutorialModal, games: GamesModal,
+};
 
 /** Una sola ventana a la vez, montada únicamente mientras está abierta. */
 export default function Modals() {
@@ -358,6 +360,7 @@ function SettingsModal({ onClose }: ModalProps) {
       <CloudSection />
       <Option icon="help" text={t("howToPlay")} onPress={() => dispatch(openModal("tutorial"))} />
       <Option icon="share" text={t("share")} onPress={shareGame} />
+      <Option icon="grid" text={t("moreGames")} onPress={() => dispatch(openModal("games"))} />
       <Option
         icon="shield"
         text={t("privacyPolicy")}
@@ -494,7 +497,96 @@ function Message({ text, ok }: { text: string; ok: boolean }) {
   );
 }
 
+/** Los otros juegos del estudio, con su ficha de Google Play. */
+const GAMES = [
+  {
+    name: "WordAlign", about: "gameWordAlign", kind: "catPuzzle", icon: require("@/assets/images/games/wordalign.webp"),
+    id: "com.wordalign.brain.puzzle",
+  },
+  {
+    name: "Focus", about: "gameFocus", kind: "catBrain", icon: require("@/assets/images/games/focus.webp"),
+    id: "com.focus.brain.challenge",
+  },
+] as const;
+
+function GamesModal({ onClose }: ModalProps) {
+  const t = useText();
+  return (
+    <Popup icon="grid" title={t("moreGames")} subtitle={t("freeOnPlay")} onClose={onClose}>
+      <GameList />
+    </Popup>
+  );
+}
+
+/** Las tarjetas de los otros juegos: en «Otros juegos» de ajustes y en el anuncio propio, como en WordAlign. */
+export function GameList() {
+  const t = useText();
+  const open = (id: string) => {
+    playEffect("wind");
+    // El enlace de la web abre la app de Play Store en Android y la ficha en el navegador en los demás.
+    Linking.openURL(`https://play.google.com/store/apps/details?id=${id}`).catch(() => {});
+  };
+  return (
+    <>
+      {GAMES.map((game) => (
+        <Pressable
+          key={game.id}
+          accessibilityRole="link"
+          accessibilityLabel={`${game.name}. ${t(game.about)}. ${t("download")}`}
+          onPress={() => open(game.id)}
+          style={({ pressed }) => [styles.game, pressed && styles.pressed]}
+        >
+          {/* Un brillo arriba: la tarjeta tiene relieve, como las fichas. */}
+          <LinearGradient colors={["#ffffff26", "#ffffff00"]} style={styles.gameShine} pointerEvents="none" />
+          <View style={styles.gameTop}>
+            <View style={styles.gameIconFrame}>
+              <Image source={game.icon} style={styles.gameIcon} fadeDuration={0} />
+            </View>
+            <View style={styles.gameTexts}>
+              <Txt style={styles.gameName}>{game.name}</Txt>
+              <Txt style={styles.gameAbout}>{t(game.about)}</Txt>
+              <View style={styles.chip}>
+                <Txt style={styles.chipText}>{t(game.kind)}</Txt>
+              </View>
+            </View>
+          </View>
+          <View style={styles.download}>
+            <Icon name="play" size={18} color={colors.navy} />
+            <Txt style={styles.downloadText} numberOfLines={1} adjustsFontSizeToFit>
+              {t("download")}
+            </Txt>
+          </View>
+        </Pressable>
+      ))}
+    </>
+  );
+}
+
 const styles = StyleSheet.create({
+  game: {
+    gap: 12, padding: 14, borderRadius: 24, backgroundColor: "#0a1f66b3", overflow: "hidden",
+    borderWidth: 1.5, borderColor: "#ffffff2e", borderBottomWidth: 4, borderBottomColor: "#06143f",
+  },
+  gameShine: { position: "absolute", left: 0, right: 0, top: 0, height: 60 },
+  gameTop: { flexDirection: "row", alignItems: "center", gap: 14 },
+  chip: {
+    alignSelf: "flex-start", marginTop: 6, paddingHorizontal: 9, paddingVertical: 3, borderRadius: 8, backgroundColor: "#ffffff1f",
+  },
+  chipText: { color: "#dbe6ff", fontSize: 12, fontWeight: "900" },
+  // Marco blanco y sombra: el icono se ve como una ficha del juego.
+  gameIconFrame: {
+    borderRadius: 22, borderWidth: 3, borderColor: "#ffffffe6", boxShadow: "0 6px 12px #04103399",
+    backgroundColor: colors.navy, overflow: "hidden",
+  },
+  gameIcon: { width: 72, height: 72 },
+  gameTexts: { flex: 1, gap: 2 },
+  gameName: { color: "#fff", fontSize: 20, fontWeight: "900" },
+  gameAbout: { color: colors.muted, fontSize: 13, lineHeight: 18, fontWeight: "700" },
+  download: {
+    flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 8, paddingHorizontal: 14, paddingVertical: 11,
+    borderRadius: 14, backgroundColor: colors.gold, borderBottomWidth: 4, borderBottomColor: colors.goldEdge,
+  },
+  downloadText: { color: colors.navy, fontSize: 16, fontWeight: "900" },
   perks: { gap: 8 },
   perk: {
     flexDirection: "row", alignItems: "center", gap: 12, padding: 10, paddingRight: 12, borderRadius: 18,
