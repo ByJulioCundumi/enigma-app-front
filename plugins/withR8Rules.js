@@ -15,6 +15,12 @@ const RULES = `
 -keep class * extends androidx.work.InputMerger { <init>(); }
 -keep class * extends androidx.work.ListenableWorker { <init>(android.content.Context, androidx.work.WorkerParameters); }
 -keep class * implements androidx.startup.Initializer { <init>(); }
+# Compras (expo-iap / OpenIAP) y Play Juegos: se usan desde JS y desde los SDK de Google; no se recortan.
+-keep class dev.hyo.openiap.** { *; }
+-keep class expo.modules.iap.** { *; }
+-keep class expo.modules.playgames.** { *; }
+-keep class com.android.billingclient.** { *; }
+-dontwarn dev.hyo.openiap.**
 `;
 
 module.exports = (config) =>

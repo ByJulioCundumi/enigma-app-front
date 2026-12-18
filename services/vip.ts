@@ -3,7 +3,7 @@ import type { Purchase } from "expo-iap";
 import { ENERGY_PACKS, findPack } from "@/data/energy";
 import type { TextKey } from "@/i18n/texts";
 import { creditPack, setPackPrices, setStoreBusy, setStoreMessage, setVipPrice, unlockVip } from "@/store/slices";
-import type { AppThunk } from "@/store/store";
+import { persistor, type AppThunk } from "@/store/store";
 import { saveToCloud } from "./cloud";
 import { loadIapSdk } from "./iapNative";
 import { isTestMode } from "./runtime";
@@ -20,6 +20,15 @@ let connecting: Promise<boolean> | null = null;
 
 const message = (key: TextKey, ok = false) => setStoreMessage({ key, ok });
 
+/** Clave única de cada compra: el token de Google Play (el id puede repetirse o faltar según la versión de la tienda). */
+const purchaseKey = (purchase: Purchase) => purchase.purchaseToken || purchase.id;
+
+/**
+ * Escribe la partida en el teléfono antes de cerrar la compra con Google: si la app se cierra justo después,
+ * lo comprado ya está guardado. Sin esto, redux-persist podía tardar un momento y la compra quedaba consumida sin sumar.
+ */
+const saveNow = () => persistor.flush().catch((e) => console.warn("persist flush", e));
+
 /**
  * Entrega lo comprado y confirma la compra (sin confirmar, Google la devuelve a los 3 días).
  * La energía se suma antes de consumir la compra y cada compra se suma una sola vez: si la app se cierra
@@ -31,13 +40,18 @@ const deliver =
     if (purchase.purchaseState !== "purchased") return false;
     if (purchase.productId === PRODUCT_ID) {
       dispatch(unlockVip());
-      await sdk?.finishTransaction({ purchase, isConsumable: false }).catch((e) => console.warn("finishTransaction", e));
+      await saveNow();
+      // Confirmarla una sola vez: las ya confirmadas vuelven en cada «Restaurar» y no hace falta tocarlas.
+      if (!("isAcknowledgedAndroid" in purchase && purchase.isAcknowledgedAndroid)) {
+        await sdk?.finishTransaction({ purchase, isConsumable: false }).catch((e) => console.warn("finishTransaction", e));
+      }
       dispatch(saveToCloud());
       return true;
     }
     const pack = findPack(purchase.productId);
     if (!pack) return false;
-    dispatch(creditPack(purchase.id, pack.energy * Math.max(1, purchase.quantity || 1)));
+    dispatch(creditPack(purchaseKey(purchase), pack.energy * Math.max(1, purchase.quantity || 1)));
+    await saveNow();
     // Se guarda en la nube enseguida: la energía comprada no se pierde aunque desinstale la app.
     dispatch(saveToCloud());
     await sdk?.finishTransaction({ purchase, isConsumable: true }).catch((e) => console.warn("finishTransaction", e));

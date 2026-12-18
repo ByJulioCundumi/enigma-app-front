@@ -45,6 +45,15 @@ const parse = (text: string | null): CloudSave | null => {
   }
 };
 
+/**
+ * La partida de la nube, sin perder la energía comprada en este teléfono que aún no había subido:
+ * si aquí hay compras que la nube no conoce, se suma la energía de aquí (mejor de más que quitar algo pagado).
+ */
+const withLocalPurchases = (local: CloudSave, cloud: CloudSave): CloudSave => {
+  const boughtHere = local.energy.credited.some((id) => !cloud.energy.credited.includes(id));
+  return boughtHere ? { ...cloud, energy: { ...cloud.energy, energy: cloud.energy.energy + local.energy.energy } } : cloud;
+};
+
 /** ¿La nube va por delante? También si este teléfono acaba de empezar. */
 const cloudIsAhead = (local: CloudSave, cloud: CloudSave) =>
   cloud.progress.level > local.progress.level || (local.progress.level === 0 && !local.vip.isVip);
@@ -54,6 +63,9 @@ const run = <T,>(task: () => Promise<T>) => {
   writing = next.catch(() => {});
   return next;
 };
+
+/** Lee la ranura en la misma cola que las escrituras: nunca se abre la partida dos veces a la vez. */
+const loadCloud = () => run(async () => parse(await PlayGames!.load(SLOT)));
 
 /** Guarda la partida en Play Juegos (en orden, una escritura detrás de otra). */
 export const saveToCloud = (): AppThunk<Promise<boolean>> => (dispatch, getState) => {
@@ -81,14 +93,12 @@ export const markCloudDirty = (): AppThunk => (dispatch, getState) => {
  * que aún no había subido) y después sube la partida resultante.
  */
 const sync = (): AppThunk<Promise<"restored" | "kept">> => async (dispatch, getState) => {
-  const cloud = parse(await PlayGames!.load(SLOT));
+  const cloud = await loadCloud();
   synced = true;
   const local = pick(getState());
   let result: "restored" | "kept" = "kept";
   if (cloud && cloudIsAhead(local, cloud)) {
-    const boughtHere = local.energy.credited.some((id) => !cloud.energy.credited.includes(id));
-    const energy = cloud.energy.energy + (boughtHere ? local.energy.energy : 0);
-    dispatch(restoreSave({ ...cloud, energy: { ...cloud.energy, energy } }));
+    dispatch(restoreSave(withLocalPurchases(local, cloud)));
     result = "restored";
   }
   await dispatch(saveToCloud());
@@ -135,14 +145,14 @@ export const saveCloudNow = (): AppThunk<Promise<void>> => async (dispatch) => {
 };
 
 /** Botón «Recuperar»: trae la partida de la nube aunque vaya por detrás. Nunca quita el VIP ni compras. */
-export const restoreCloudNow = (): AppThunk<Promise<void>> => async (dispatch) => {
+export const restoreCloudNow = (): AppThunk<Promise<void>> => async (dispatch, getState) => {
   if (!PlayGames) return void dispatch(message("cloudUnavailable", false));
   dispatch(setCloudBusy(true));
   try {
-    const cloud = parse(await PlayGames.load(SLOT));
+    const cloud = await loadCloud();
     synced = true;
     if (!cloud) return void dispatch(message("cloudNone", false));
-    dispatch(restoreSave(cloud));
+    dispatch(restoreSave(withLocalPurchases(pick(getState()), cloud)));
     dispatch(message("cloudRestored", true));
   } catch {
     dispatch(message("cloudError", false));
