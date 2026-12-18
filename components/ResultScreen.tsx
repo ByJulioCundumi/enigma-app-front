@@ -158,12 +158,12 @@ export function LoseScreen({ number, clues, letters, locked, seconds, hints, cos
           <StatBar
             compact
             background={LOSE_WELL}
-            left={{ icon: "timer", color: "#ffc2c9", label: t("timeUsed"), value: formatTime(seconds) }}
+            left={{ icon: "timer", color: LOSE_RED, label: t("timeUsed"), value: formatTime(seconds) }}
             right={{ icon: "hint", color: colors.gold, label: t("hintsUsed"), value: String(hints) }}
           />
         </View>
         <Animated.View entering={ZoomIn.delay(150).springify()} style={styles.medal}>
-          <Tile size={MEDAL} look={{ face: "#fff5f6", edge: "#f0a3ae", ink: colors.red }}>
+          <Tile size={MEDAL} look={{ face: "#fff", edge: "#ffb0bd", ink: colors.red }}>
             <Icon name="timer" size={MEDAL * 0.56} color={colors.redEdge} />
           </Tile>
         </Animated.View>
@@ -218,7 +218,9 @@ const STARS_WIDTH = 268;
 /** El reloj que asoma por encima de la tarjeta de nivel perdido. */
 const MEDAL = 84;
 /** Huecos y paneles sobre el rojo de nivel perdido. */
-const LOSE_WELL = "#45081ca6";
+/** Tarjeta de nivel perdido: violeta como la partida; el rojo queda en el reloj, para decir «fallaste» sin gritar. */
+const LOSE_WELL = "#160850b3";
+const LOSE_RED = "#ff6f86";
 
 const styles = StyleSheet.create({
   screen: {
@@ -246,25 +248,25 @@ const styles = StyleSheet.create({
   lose: { width: "100%", maxWidth: 400, paddingTop: MEDAL / 2, paddingBottom: 22 },
   loseCard: {
     paddingTop: MEDAL / 2 + 12, paddingHorizontal: 16, paddingBottom: 36, gap: 14, borderRadius: 34, borderWidth: 2.5,
-    borderColor: "#ffb3bdb3", overflow: "hidden",
+    borderColor: "#c9b8ff66", overflow: "hidden",
   },
   shortActions: { marginTop: -10, gap: 0 },
   shortCard: { paddingTop: MEDAL / 2 + 4, paddingBottom: 30, gap: 10 },
   narrowTitle: { fontSize: 25 },
   // La insignia es translúcida: este fondo evita que se vea el borde de la tarjeta por detrás.
-  badge: { borderRadius: 999, backgroundColor: "#7a1532" },
+  badge: { borderRadius: 999, backgroundColor: "#24106b" },
   medal: { position: "absolute", top: 0, left: 0, right: 0, alignItems: "center" },
   // La insignia del nivel monta sobre el borde de abajo, como el reloj sobre el de arriba.
   loseLevel: { position: "absolute", bottom: 0, left: 0, right: 0, alignItems: "center" },
   clues: { flexDirection: "row", flexWrap: "wrap", gap: 8 },
   clue: {
     flexGrow: 1, flexBasis: "45%", minHeight: 44, justifyContent: "center", paddingHorizontal: 10, paddingVertical: 6,
-    borderRadius: 14, backgroundColor: colors.tile, borderBottomWidth: 4, borderBottomColor: "#f0a3ae",
+    borderRadius: 14, backgroundColor: colors.tile, borderBottomWidth: 4, borderBottomColor: "#b9a6f5",
   },
   clueText: { color: colors.navy, fontSize: 15, fontWeight: "900", textAlign: "center" },
   tried: { flexDirection: "row", justifyContent: "center", gap: 5 },
-  hole: { alignItems: "center", justifyContent: "center", backgroundColor: LOSE_WELL, borderWidth: 1.5, borderColor: "#ffffff33" },
-  holeMark: { color: "#ffffff73", fontWeight: "900" },
+  hole: { alignItems: "center", justifyContent: "center", backgroundColor: LOSE_WELL, borderWidth: 1.5, borderColor: "#c4b2ff40" },
+  holeMark: { color: "#c9b8ff99", fontWeight: "900" },
   note: { color: colors.muted, fontSize: 15, fontWeight: "800", textAlign: "center" },
   card: { width: "100%", maxWidth: 360 },
   actions: { width: "100%", maxWidth: 320, gap: 4, marginTop: 4 },

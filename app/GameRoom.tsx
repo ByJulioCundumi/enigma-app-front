@@ -3,7 +3,7 @@ import { useEffect, useEffectEvent, useMemo, useRef, useState } from "react";
 import { Animated, BackHandler, StyleSheet, useWindowDimensions, Vibration, View } from "react-native";
 
 import GameActions from "@/components/GameActions";
-import GameKeyboard, { type Key } from "@/components/GameKeyboard";
+import GameKeyboard, { KeyTray, TRAY_BORDER, TRAY_PADDING, type Key } from "@/components/GameKeyboard";
 import LevelCard, { cardSize } from "@/components/LevelCard";
 import Page from "@/components/Page";
 import Ribbon from "@/components/Ribbon";
@@ -392,11 +392,12 @@ export default function GameRoom() {
   // Algo menor que su hueco, para que respire entre el reloj y las casillas.
   const card = cardSize(Math.min(width - 28, 500) * 0.95, cardArea.height * 0.96);
   /** Ancho útil dentro de los paneles. */
-  const inner = Math.min(width - 28, 520) - 2 * (PANEL_PADDING + 2);
+  const inner = Math.min(width - 28, 520) - 2 * (TRAY_PADDING + TRAY_BORDER);
 
   return (
     <Page
-      look="game"
+      symbols
+      look="home"
       overlay={
         <>
           {status === "solved" && showWin && (
@@ -463,7 +464,7 @@ export default function GameRoom() {
           onAddTime={addTime}
           onShare={shareLevel}
         />
-        <View style={styles.keys}>
+        <KeyTray>
           <GameKeyboard
             rows={keyboardRows}
             width={inner}
@@ -471,21 +472,18 @@ export default function GameRoom() {
             disabled={status !== "playing"}
             onPressKey={pressKey}
           />
-        </View>
+        </KeyTray>
       </View>
     </Page>
   );
 }
 
-const PANEL_PADDING = 10;
-
 const styles = StyleSheet.create({
   body: { flex: 1, width: "100%", maxWidth: 520, alignSelf: "center" },
   cardArea: { flex: 1, minHeight: 160, alignItems: "center", justifyContent: "center" },
-  // Respuesta y teclado, con el mismo marco que el reloj.
+  // La respuesta, con el mismo marco que el reloj.
   answer: {
     paddingVertical: 7, paddingHorizontal: 4, borderRadius: 22, backgroundColor: colors.deck, borderWidth: 1.5,
     borderColor: colors.deckLine,
   },
-  keys: { padding: PANEL_PADDING, borderRadius: 22, backgroundColor: colors.deck, borderWidth: 1.5, borderColor: colors.deckLine },
 });

@@ -26,6 +26,7 @@ type Props = {
 const AnimatedPressable = Animated.createAnimatedComponent(Pressable);
 
 const LOOKS = {
+  // Azul, como la bandeja de letras y el fondo: los de energía (dorado y verde) siguen destacando.
   soft: { face: colors.soft, edge: colors.softEdge, ink: "#fff" },
   gold: { face: colors.gold, edge: colors.goldEdge, ink: colors.navy },
   green: { face: colors.green, edge: colors.greenEdge, ink: colors.navy },

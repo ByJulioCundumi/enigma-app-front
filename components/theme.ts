@@ -42,8 +42,9 @@ export const gradients = {
   game: ["#8a5cff", "#6a35e8", "#4a1fbd", "#2a0f80"],
   popup: ["#2c63f2", "#1b41c4", "#142f98"],
   win: ["#3fb6ff", "#2a6ef0", "#1a43cf"],
-  lose: ["#a3213f", "#6a1233", "#2b0a26"],
-  loseCard: ["#e8485f", "#bf2c48", "#8f1a38"],
+  // Nivel perdido: fondo morado oscuro; el rojo, más suave, queda solo en la tarjeta.
+  lose: ["#4a2a8c", "#2e1666", "#180b40"],
+  loseCard: ["#5b36cc", "#4122a6", "#2d157c"],
 } as const;
 
 /** Las cuatro pistas son fichas blancas, como las de Focus; el «?» dorado del centro es la ficha especial. */
