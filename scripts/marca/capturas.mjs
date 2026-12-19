@@ -11,8 +11,8 @@ const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
 // Nivel 31: GATO / CAT. En la partida se ven las dos primeras letras escritas; luego se completa para el nivel superado.
 const LEVEL = 30;
 const SHOTS = {
-  es: { play: "Jugar", word: ["G", "A", "T", "O"], vip: "Jugador Plus", language: "Idioma", energy: "Energía: 10" },
-  en: { play: "Play", word: ["C", "A", "T"], vip: "Plus Player", language: "Language", energy: "Energy: 10" },
+  es: { play: "Jugar", word: ["G", "A", "T", "O"], vip: "Jugador Plus", language: "Idioma", energy: "Energía: 10", close: "Cerrar" },
+  en: { play: "Play", word: ["C", "A", "T"], vip: "Plus Player", language: "Language", energy: "Energy: 10", close: "Close" },
 };
 const wait = (ms) => new Promise((done) => setTimeout(done, ms));
 
@@ -63,7 +63,12 @@ try {
       }
     }
     await send("Page.navigate", { url: APP });
-    await wait(6000);
+    // Espera a que la app pinte su botón de jugar (la primera carga, con la caché de Expo vacía, tarda más).
+    for (let i = 0; i < 90; i++) {
+      if (await js(`!!document.querySelector('[aria-label="${SHOTS[language].play}"]')`).catch(() => false)) break;
+      await wait(1000);
+    }
+    await wait(3000);
   };
 
   await send("Page.enable");
@@ -74,7 +79,19 @@ try {
       await wait(300);
     }
   };
-  for (const [language, { play, word, vip, language: languageLabel, energy }] of Object.entries(SHOTS)) {
+  /** Al entrar en la partida sale un anuncio (en la web, el propio de 15 s): se espera a poder cerrarlo. */
+  const closeAd = async (label) => {
+    for (let i = 0; i < 25; i++) {
+      const found = await js(`[...document.querySelectorAll('button,[role=button]')].some(b=>b.getAttribute('aria-label')===${JSON.stringify(label)}&&b.offsetWidth)`);
+      if (found) {
+        await press(label);
+        await wait(1200);
+        return;
+      }
+      await wait(1000);
+    }
+  };
+  for (const [language, { play, word, vip, language: languageLabel, energy, close }] of Object.entries(SHOTS)) {
     await open(language);
     await shot(`${language}-1-inicio`);
     if (!WEB) {
@@ -97,6 +114,7 @@ try {
     }
     await press(play);
     await wait(2500);
+    await closeAd(close);
     // Deja al menos dos casillas vacías: con una sola, la pista sale desactivada.
     const typed = Math.min(2, word.length - 2);
     await type(word.slice(0, typed));
