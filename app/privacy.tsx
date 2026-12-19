@@ -29,10 +29,20 @@ export default function Privacy() {
       </View>
       <ScrollView contentContainerStyle={styles.body}>
         <Text style={styles.text}>{policy.updated}</Text>
-        {policy.sections.map(({ title, text }) => (
-          <View key={title} style={styles.section}>
-            <Text style={styles.heading}>{title}</Text>
-            <Text style={styles.text}>{text}</Text>
+        {policy.sections.map(({ h, p, list }) => (
+          <View key={h} style={styles.section}>
+            <Text style={styles.heading}>{h}</Text>
+            {list?.map((item) => (
+              <View key={item} style={styles.item}>
+                <Text style={styles.text}>•</Text>
+                <Text style={[styles.text, styles.itemText]}>{item}</Text>
+              </View>
+            ))}
+            {p?.map((paragraph) => (
+              <Text key={paragraph} style={styles.text} selectable>
+                {paragraph}
+              </Text>
+            ))}
           </View>
         ))}
       </ScrollView>
@@ -51,4 +61,6 @@ const styles = StyleSheet.create({
   section: { gap: 6 },
   heading: { color: colors.text, fontSize: 17, fontWeight: "800" },
   text: { color: colors.muted, fontSize: 15, lineHeight: 22 },
+  item: { flexDirection: "row", gap: 8 },
+  itemText: { flex: 1 },
 });
