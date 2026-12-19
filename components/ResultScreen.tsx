@@ -51,8 +51,12 @@ export function WinScreen({ number, word, stars, seconds, hints, reward, boosted
         ))}
       </View>
       <View style={styles.heading}>
-        <Txt style={styles.title}>{t(last ? "congrats" : "levelDone")}</Txt>
-        <Txt style={styles.subtitle}>{t("level", { n: formatLevel(number) })}</Txt>
+        <Txt style={styles.title} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.5}>
+          {t(last ? "congrats" : "levelDone")}
+        </Txt>
+        <Txt style={styles.subtitle} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.6}>
+          {t("level", { n: formatLevel(number) })}
+        </Txt>
       </View>
       <Animated.View
         entering={ZoomIn.delay(420).springify()}
@@ -201,12 +205,16 @@ function Screen({ look, top, children }: { look: "win" | "lose"; top?: ReactNode
   );
 }
 
-/** La palabra en fichas; las largas se encogen para caber en una línea. */
+/** La palabra en fichas, siempre en una línea: las largas se encogen hasta caber en el ancho de la pantalla. */
 function WordTiles({ word, look }: { word: string; look: TileLook }) {
+  const { width } = useWindowDimensions();
   const letters = Array.from(word);
-  const side = letters.length > 7 ? Math.max(28, Math.floor(320 / letters.length) - 6) : 44;
+  const n = Math.max(1, letters.length);
+  const gap = n > 9 ? 4 : 6;
+  const room = Math.min(width - 40, 420);
+  const side = Math.min(44, Math.floor((room - gap * (n - 1)) / n));
   return (
-    <View style={styles.word} accessible accessibilityLabel={word}>
+    <View style={[styles.word, { gap }]} accessible accessibilityLabel={word}>
       {letters.map((letter, i) => (
         <Tile key={i} size={side} look={look} letter={letter} />
       ))}
@@ -231,7 +239,7 @@ const styles = StyleSheet.create({
   status: { flexDirection: "row", alignItems: "center", gap: 8 },
   stars: { width: STARS_WIDTH, flexDirection: "row", alignItems: "flex-end", justifyContent: "center", gap: 2 },
   middleStar: { marginBottom: 20 },
-  heading: { alignItems: "center", gap: 2 },
+  heading: { alignSelf: "stretch", alignItems: "center", gap: 2 },
   title: { color: colors.text, fontSize: 29, fontWeight: "900", textAlign: "center" },
   subtitle: { color: colors.muted, fontSize: 17, fontWeight: "800" },
   reward: {
@@ -244,7 +252,7 @@ const styles = StyleSheet.create({
     backgroundColor: colors.gold,
   },
   boostText: { color: colors.navy, fontSize: 12, fontWeight: "900" },
-  word: { flexDirection: "row", flexWrap: "wrap", justifyContent: "center", gap: 6 },
+  word: { flexDirection: "row", flexWrap: "nowrap", justifyContent: "center" },
   lose: { width: "100%", maxWidth: 400, paddingTop: MEDAL / 2, paddingBottom: 22 },
   loseCard: {
     paddingTop: MEDAL / 2 + 12, paddingHorizontal: 16, paddingBottom: 36, gap: 14, borderRadius: 34, borderWidth: 2.5,

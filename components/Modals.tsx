@@ -93,6 +93,7 @@ function EnergyModal({ onClose }: ModalProps) {
     setError(null);
     const result = await dispatch(playRewarded());
     setBusy(false);
+    if (result === "unavailable") return setError("adFailed");
     if (result !== "earned") return setError("adClosed");
     playEffect("win");
     dispatch(addEnergy(AD_REWARD));

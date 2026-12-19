@@ -7,6 +7,7 @@ import GameKeyboard, { KeyTray, TRAY_BORDER, TRAY_PADDING, type Key } from "@/co
 import LevelCard, { cardSize } from "@/components/LevelCard";
 import Page from "@/components/Page";
 import Ribbon from "@/components/Ribbon";
+import ConfettiRain from "@/components/ConfettiRain";
 import { LoseScreen, WinScreen } from "@/components/ResultScreen";
 import TimeBar from "@/components/TimeBar";
 import TopBar from "@/components/TopBar";
@@ -27,8 +28,8 @@ import { addEnergy, helpBought, helpsAfterSolve, levelCompleted, openModal } fro
 import { useAppDispatch, useAppSelector } from "@/store/store";
 
 const EXTRA_SECONDS = 60;
-/** Tiempo para ver la palabra en verde antes de la pantalla de nivel superado. */
-const CELEBRATE_MS = 900;
+/** Tiempo para ver la palabra en verde y el confeti antes de la pantalla de nivel superado. */
+const CELEBRATE_MS = 1500;
 /** Tiempo para ver que se perdió el nivel antes del anuncio. */
 const LOSE_AD_DELAY_MS = 1200;
 /** Tras la celebración, un momento para ver el nivel superado antes del anuncio. */
@@ -417,6 +418,8 @@ export default function GameRoom() {
               onHome={goHome}
             />
           )}
+          {/* Al formar la palabra: confeti, que termina de caer sobre la pantalla de nivel superado. */}
+          {status === "solved" && <ConfettiRain key={level.number} />}
           {status === "lost" && (
             <LoseScreen
               number={level.number}

@@ -101,7 +101,9 @@ export function TextButton({ label, icon, disabled, onPress }: Pick<Props, "labe
       style={({ pressed }) => [styles.plain, (pressed || disabled) && styles.dim]}
     >
       {icon && <Icon name={icon} size={18} color={colors.muted} />}
-      <Txt style={styles.plainLabel}>{label}</Txt>
+      <Txt style={styles.plainLabel} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.7}>
+        {label}
+      </Txt>
     </Pressable>
   );
 }

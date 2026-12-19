@@ -1,5 +1,5 @@
 import { ENERGY_COST } from "@/data/energy";
-import { showInterstitial, showRewarded } from "@/services/ads";
+import { isOnline, showInterstitial, showRewarded } from "@/services/ads";
 import { consumeEnergy, openModal, refreshEnergy, restartAdClock, setAdShowing, setHouseAd, type HouseAdKind } from "./slices";
 import type { AppThunk } from "./store";
 
@@ -43,7 +43,7 @@ const INTERSTITIAL_GAP_MS = 30 * 1000;
 let lastInterstitialAt = 0;
 
 /**
- * Anuncio de pantalla completa (nunca para VIP); si no hay uno real (sin internet o en Expo Go), el propio de 15 s.
+ * Anuncio de pantalla completa (nunca para VIP); sin internet (o en Expo Go), el propio de 10 s.
  * Mientras se ve, `ui.adShowing` evita que salga otro encima.
  */
 export const playInterstitial = (): AppThunk<Promise<void>> => async (dispatch, getState) => {
@@ -57,7 +57,8 @@ export const playInterstitial = (): AppThunk<Promise<void>> => async (dispatch, 
   lastInterstitialAt = Date.now();
   dispatch(setAdShowing(true));
   try {
-    if (!(await showInterstitial())) await dispatch(showHouseAd("interstitial"));
+    // El propio (Plus y otros juegos) solo cuando no hay internet para el real.
+    if ((await showInterstitial()) === "offline") await dispatch(showHouseAd("interstitial"));
   } finally {
     dispatch(setAdShowing(false));
     lastInterstitialAt = Date.now();
@@ -65,13 +66,15 @@ export const playInterstitial = (): AppThunk<Promise<void>> => async (dispatch, 
   }
 };
 
-export type RewardResult = "earned" | "closed";
+/** `unavailable`: hay internet pero Google no tiene un anuncio que dar ahora mismo. */
+export type RewardResult = "earned" | "closed" | "unavailable";
 
-/** Anuncio con premio; si no hay uno real (sin internet o en Expo Go), el propio de 20 s. */
+/** Anuncio con premio; sin internet (o en Expo Go), el propio de 20 s. Con internet nunca sale el propio. */
 export const playRewarded = (): AppThunk<Promise<RewardResult>> => async (dispatch) => {
   try {
     const result = await showRewarded();
     if (result !== "failed") return result;
+    if (await isOnline()) return "unavailable";
     return (await dispatch(showHouseAd("rewarded"))) ? "earned" : "closed";
   } finally {
     // Acaba de ver un anuncio: el minuto para el próximo intersticial empieza ahora.

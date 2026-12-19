@@ -1,3 +1,5 @@
+import * as Network from "expo-network";
+
 import { loadAdsSdk } from "./adsNative";
 import { isTestMode } from "./runtime";
 
@@ -85,10 +87,11 @@ const createSlot = (kind: Kind) => {
         reject(new Error("Tiempo agotado"));
       }, LOAD_TIMEOUT_MS);
 
-      const end = () => {
+      // Con premio devuelve si se ganó; el intersticial, si llegó a verse.
+      const end = (seen: boolean) => {
         show = null;
         ad.removeAllListeners();
-        finish?.(earned);
+        finish?.(isRewarded ? earned : seen);
       };
 
       const on = ad.addAdEventListener.bind(ad) as (type: string, listener: () => void) => () => void;
@@ -97,17 +100,17 @@ const createSlot = (kind: Kind) => {
         show = () =>
           new Promise<boolean>((done) => {
             finish = done;
-            ad.show().catch(end);
+            ad.show().catch(() => end(false));
           });
         resolve();
       });
       if (isRewarded) on(RewardedAdEventType.EARNED_REWARD, () => (earned = true));
       on(AdEventType.CLOSED, () => {
-        end();
+        end(true);
       });
       on(AdEventType.ERROR, () => {
         clearTimeout(timeout);
-        end();
+        end(false);
         reject(new Error("Sin anuncio"));
       });
       ad.load();
@@ -146,21 +149,54 @@ export const showRewarded = async (): Promise<RewardResult> => {
   }
 };
 
-/**
- * Anuncio de pantalla completa. Nunca hace esperar a que cargue: si no hay uno listo, devuelve false
- * y deja otro cargando para la próxima vez.
- */
-export const showInterstitial = async (): Promise<boolean> => {
-  if (isTestMode || showing) return false;
-  if (!ready) {
-    startAds().catch(() => {});
+/** Pregunta a la dirección de comprobación de Google, con una espera corta. */
+const ping = async (): Promise<boolean> => {
+  const abort = new AbortController();
+  const timer = setTimeout(() => abort.abort(), 3000);
+  try {
+    const res = await fetch("https://clients3.google.com/generate_204", { method: "HEAD", signal: abort.signal, cache: "no-store" });
+    return res.status === 204 || res.ok;
+  } catch {
     return false;
+  } finally {
+    clearTimeout(timer);
   }
-  let shown = false;
-  if (interstitial.isReady()) {
+};
+
+/**
+ * ¿Hay internet? Lo dice el sistema al instante; solo si aún no lo sabe se hace la comprobación corta.
+ * En Expo Go y la web no hay AdMob, así que cuentan como sin internet y sale el anuncio propio.
+ */
+export const isOnline = async (): Promise<boolean> => {
+  if (isTestMode) return false;
+  try {
+    const state = await Network.getNetworkStateAsync();
+    if (state.isConnected === false || state.isInternetReachable === false) return false;
+    if (state.isInternetReachable === true) return true;
+  } catch {}
+  return ping();
+};
+
+/**
+ * - `shown`: salió el anuncio real.
+ * - `offline`: no hay internet (o es Expo Go), así que toca el anuncio propio.
+ * - `skip`: hay internet pero el real aún no está listo; esta vez no sale nada y queda cargando para la próxima.
+ */
+export type InterstitialResult = "shown" | "offline" | "skip";
+
+/** Anuncio de pantalla completa. Nunca hace esperar a que cargue el real. */
+export const showInterstitial = async (): Promise<InterstitialResult> => {
+  if (isTestMode) return "offline";
+  if (showing) return "skip";
+  if (ready && interstitial.isReady()) {
     showing = true;
-    shown = await interstitial.present().finally(() => (showing = false));
+    const shown = await interstitial.present().finally(() => (showing = false));
+    interstitial.load().catch(() => {});
+    if (shown) return "shown";
+  } else if (ready) {
+    interstitial.load().catch(() => {});
+  } else {
+    startAds().catch(() => {});
   }
-  interstitial.load().catch(() => {});
-  return shown;
+  return (await isOnline()) ? "skip" : "offline";
 };
