@@ -152,7 +152,7 @@ export const extraLevelsEn = [
   { id: 1151, word: "LANGUAGE", words: ["Spoken system", "English or Spanish", "Words and grammar", "Communication tool"] },
   { id: 1152, word: "GRAMMAR", words: ["Syntax rules", "English class topic", "Sentence structure", "Verb conjugation"] },
   { id: 1153, word: "VOCABULARY", words: ["Word stock", "Dictionary content", "Lexicon", "Spelling test list"] },
-  { id: 1154, word: "ALPHABET", words: ["A to Z", "Letter set", "ABC", "Kindergarten song"] },
+  { id: 1154, word: "ALPHABET", words: ["A to Z", "Letter set", "Spelling", "Kindergarten song"] },
   { id: 1155, word: "SENTENCE", words: ["Prison term", "Words with period", "Judge's ruling", "Grammatical unit"] },
   { id: 1156, word: "SPELLING", words: ["Bee contest", "Word letters", "Orthography", "Magic casting"] },
   { id: 1157, word: "DICTIONARY", words: ["Word book", "Definitions source", "Webster's", "Lexicon"] },

@@ -21,7 +21,7 @@ import Txt from "./Txt";
 import { colors, gradients } from "./theme";
 
 /** Lo que dura cada anuncio propio antes de poder cerrarlo. */
-const SECONDS = { interstitial: 15, rewarded: 20 } as const;
+const SECONDS = { interstitial: 10, rewarded: 20 } as const;
 const LOGO_RATIO = 300 / 1000;
 
 const PERKS: { icon: IconName; text: TextKey }[] = [

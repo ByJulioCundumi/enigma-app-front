@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Pressable, StyleSheet, View } from "react-native";
 
-import { AD_REWARD, ENERGY_COST, HELP_COST, MAX_ENERGY } from "@/data/energy";
+import { AD_REWARD, ENERGY_COST, HELP_COST, MAX_ENERGY, MAX_HELP_COST } from "@/data/energy";
 import { getLevel } from "@/data/levels";
 import { useText } from "@/i18n/useText";
 import { useAppSelector } from "@/store/store";
@@ -39,7 +39,7 @@ export default function Tutorial({ onClose }: { onClose: () => void }) {
         )}
       </View>
       <Txt style={styles.text}>
-        {t(STEPS[step], { c: ENERGY_COST, h: HELP_COST, n: MAX_ENERGY, a: AD_REWARD, hint: t("hint"), time: t("moreTime") })}
+        {t(STEPS[step], { c: ENERGY_COST, h: HELP_COST, m: MAX_HELP_COST, n: MAX_ENERGY, a: AD_REWARD, hint: t("hint"), time: t("moreTime") })}
       </Txt>
       <View style={styles.dots}>
         {STEPS.map((name, i) => (

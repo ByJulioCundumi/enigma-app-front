@@ -1277,7 +1277,7 @@ export const randomLevelsFr = [
   { id: 1276, word: "AGENDA", words: ["Rendez-vous","Notes","Semaine","Programme"] },
   { id: 1277, word: "ANNUAIRE", words: ["Numéros","Noms","Pages","Téléphone"] },
   { id: 1278, word: "LEXIQUE", words: ["Mots","Définitions","Liste","Langue"] },
-  { id: 1279, word: "ALPHABET", words: ["Lettres","Vingt-six","ABC","Écrire"] },
+  { id: 1279, word: "ALPHABET", words: ["Lettres", "Vingt-six", "Épeler", "Écrire"] },
   { id: 1280, word: "SYLLABE", words: ["Mot","Voyelle","Lecture","Prononcer"] },
   { id: 1281, word: "VOYELLE", words: ["Lettre","Son","Alphabet","A E I"] },
   { id: 1282, word: "CONSONNE", words: ["Lettre","Alphabet","Son","B C D"] },

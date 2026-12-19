@@ -4,8 +4,8 @@ export const ENERGY_COST = 2;
 /** Lo que cuesta una pista o un tiempo extra de partida (antes de duplicarse). */
 export const HELP_COST = 5;
 /** Tope del precio de una ayuda: por mucho que se use, nunca cuesta más que esto. */
-export const MAX_HELP_COST = 150;
-/** Precio de una ayuda según cuántas veces se usó ya en el nivel: se duplica con cada uso hasta el tope (5, 10, 20, 40, 80, 150…). */
+export const MAX_HELP_COST = 100;
+/** Precio de una ayuda según cuántas veces se usó ya en el nivel: se duplica con cada uso hasta el tope (5, 10, 20, 40, 80, 100…). */
 export const helpPrice = (uses: number) => Math.min(MAX_HELP_COST, HELP_COST * 2 ** Math.min(uses, 30));
 
 /**
