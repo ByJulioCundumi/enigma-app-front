@@ -28,7 +28,8 @@ def main(shots: Path):
                         encoding="utf8")
         logo = Path(tmp) / "logo.png"
         Image.open(ROOT / "assets" / "images" / "logo.webp").save(logo)
-        for lang in ("es", "en"):
+        # Los idiomas de los que hay capturas en la carpeta (es, en, pt, fr…).
+        for lang in sorted({f.name.split("-")[0] for f in shots.glob("*-1-inicio.png")}):
             out = STORE / lang
             out.mkdir(parents=True, exist_ok=True)
             for n, scene in enumerate(SCENES):

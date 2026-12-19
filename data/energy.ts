@@ -51,11 +51,12 @@ export const LEGACY_VIP_GIFT = 500;
 const CREDITED_LIMIT = 100;
 
 /** Paquetes de energía: compras consumibles de Google Play, que se pueden repetir. */
+// Los ID de Google Play conservan las cantidades antiguas (150, 500…): un ID no se puede cambiar, solo lo que da.
 export const ENERGY_PACKS = [
-  { id: "enigma_energy_150", energy: 150, price: "US$0.99" },
-  { id: "enigma_energy_500", energy: 500, price: "US$2.99", tag: "popular" },
-  { id: "enigma_energy_1200", energy: 1200, price: "US$5.99" },
-  { id: "enigma_energy_3000", energy: 3000, price: "US$11.99", tag: "bestValue" },
+  { id: "enigma_energy_150", energy: 250, price: "US$0.99" },
+  { id: "enigma_energy_500", energy: 800, price: "US$2.99", tag: "popular" },
+  { id: "enigma_energy_1200", energy: 2000, price: "US$5.99" },
+  { id: "enigma_energy_3000", energy: 5000, price: "US$11.99", tag: "bestValue" },
 ] as const;
 export type EnergyPack = (typeof ENERGY_PACKS)[number];
 export const findPack = (id: string) => ENERGY_PACKS.find((p) => p.id === id);

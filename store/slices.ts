@@ -206,6 +206,8 @@ const uiSlice = createSlice({
     /** Hay un anuncio de pantalla completa a la vista. */
     adShowing: false,
     houseAd: null as HouseAdKind | null,
+    /** Desde cuándo cuenta el minuto para el próximo anuncio de pantalla completa (al abrir el juego, o el último). */
+    adClockAt: Date.now(),
   },
   reducers: {
     openModal: (state, { payload }: PayloadAction<ModalName>) => {
@@ -250,6 +252,9 @@ const uiSlice = createSlice({
     setAdShowing: (state, { payload }: PayloadAction<boolean>) => {
       state.adShowing = payload;
     },
+    restartAdClock: (state) => {
+      state.adClockAt = Date.now();
+    },
     setPrivacyOptions: (state, { payload }: PayloadAction<boolean>) => {
       state.privacyOptions = payload;
     },
@@ -264,7 +269,7 @@ export const { finishTutorial } = tutorialSlice.actions;
 export const { setLanguage } = languageSlice.actions;
 export const { toggleMusic } = musicSlice.actions;
 export const { unlockVip, revokeVip } = vipSlice.actions;
-export const { openModal, closeModal, setVipPrice, setStoreMessage, setStoreBusy, setPrivacyOptions, setAdShowing, setHouseAd, setPackPrices, setCloud,
+export const { openModal, closeModal, setVipPrice, setStoreMessage, setStoreBusy, setPrivacyOptions, setAdShowing, restartAdClock, setHouseAd, setPackPrices, setCloud,
   setCloudBusy, setCloudSync, setCloudMessage } =
   uiSlice.actions;
 

@@ -1,5 +1,5 @@
 import { useRouter } from "expo-router";
-import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { Linking, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 
 import Page from "@/components/Page";
 import { colors, shadow } from "@/components/theme";
@@ -45,6 +45,21 @@ export default function Privacy() {
             ))}
           </View>
         ))}
+        {/* Las políticas completas (privacidad, términos y ayuda) en jctoolsdev.com. */}
+        <View style={styles.section}>
+          <Text style={styles.heading}>{policy.more}</Text>
+          {policy.links.map(({ label, url }) => (
+            <Pressable
+              key={url}
+              accessibilityRole="link"
+              onPress={() => Linking.openURL(url).catch(() => {})}
+              style={({ pressed }) => [styles.link, pressed && { opacity: 0.7 }]}
+            >
+              <Text style={styles.linkLabel}>{label}</Text>
+              <Text style={styles.linkUrl}>{url.replace("https://", "")}</Text>
+            </Pressable>
+          ))}
+        </View>
       </ScrollView>
     </Page>
   );
@@ -63,4 +78,7 @@ const styles = StyleSheet.create({
   text: { color: colors.muted, fontSize: 15, lineHeight: 22 },
   item: { flexDirection: "row", gap: 8 },
   itemText: { flex: 1 },
+  link: { paddingVertical: 8, paddingHorizontal: 12, borderRadius: 14, backgroundColor: colors.well, borderWidth: 1, borderColor: colors.line },
+  linkLabel: { color: colors.text, fontSize: 15, fontWeight: "800" },
+  linkUrl: { color: colors.muted, fontSize: 13, textDecorationLine: "underline" },
 });

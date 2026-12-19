@@ -8,11 +8,19 @@ import { join } from "node:path";
 // Con "web" como segundo argumento: el mismo teléfono a 2x (720x1600), el formato de las capturas de jctoolsdev.com.
 const OUT = process.argv[2], WEB = process.argv[3] === "web", APP = process.env.APP_URL ?? "http://localhost:8081/";
 const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
-// Nivel 31: GATO / CAT. En la partida se ven las dos primeras letras escritas; luego se completa para el nivel superado.
+// Nivel 31: el gato en cada idioma (GATO, CAT, CHAT, KATZE, КОШКА, ねこ, 小猫, 고양이…). En la partida se ven las dos primeras letras escritas; luego se completa para el nivel superado.
 const LEVEL = 30;
 const SHOTS = {
   es: { play: "Jugar", word: ["G", "A", "T", "O"], vip: "Jugador Plus", language: "Idioma", energy: "Energía: 10", close: "Cerrar" },
   en: { play: "Play", word: ["C", "A", "T"], vip: "Plus Player", language: "Language", energy: "Energy: 10", close: "Close" },
+  pt: { play: "Jogar", word: ["G", "A", "T", "O"], vip: "Jogador Plus", language: "Idioma", energy: "Energia: 10", close: "Fechar" },
+  fr: { play: "Jouer", word: ["C", "H", "A", "T"], vip: "Joueur Plus", language: "Langue", energy: "Énergie: 10", close: "Fermer" },
+  it: { play: "Gioca", word: ["G", "A", "T", "T", "O"], vip: "Giocatore Plus", language: "Lingua", energy: "Energia: 10", close: "Chiudi" },
+  de: { play: "Spielen", word: ["K", "A", "T", "Z", "E"], vip: "Plus-Spieler", language: "Sprache", energy: "Energie: 10", close: "Schließen" },
+  ru: { play: "Играть", word: ["К", "О", "Ш", "К", "А"], vip: "Plus-игрок", language: "Язык", energy: "Энергия: 10", close: "Закрыть" },
+  ja: { play: "プレイ", word: ["ね", "こ"], vip: "Plusプレイヤー", language: "言語", energy: "エネルギー: 10", close: "閉じる" },
+  zh: { play: "开始", word: ["小", "猫"], vip: "Plus 玩家", language: "语言", energy: "能量: 10", close: "关闭" },
+  ko: { play: "플레이", word: ["고", "양", "이"], vip: "Plus 플레이어", language: "언어", energy: "에너지: 10", close: "닫기" },
 };
 const wait = (ms) => new Promise((done) => setTimeout(done, ms));
 
@@ -36,8 +44,10 @@ try {
   const click = async (x, y) => {
     for (const type of ["mousePressed", "mouseReleased"]) await send("Input.dispatchMouseEvent", { type, x, y, button: "left", clickCount: 1 });
   };
-  const press = async (label) => {
-    const p = await js(`(()=>{const b=[...document.querySelectorAll('button,[role=button]')].find(b=>(b.getAttribute('aria-label')||b.innerText).trim()===${JSON.stringify(label)}&&b.offsetWidth&&!b.getAttribute('aria-disabled'));const r=b.getBoundingClientRect();return[r.x+r.width/2,r.y+r.height/2]})()`);
+  // Con last, el último botón con esa etiqueta: las teclas van después de las casillas, que también llevan su letra
+  // (con letras repetidas, como GATTO, se pulsaría la casilla ya escrita).
+  const press = async (label, last = false) => {
+    const p = await js(`(()=>{const b=[...document.querySelectorAll('button,[role=button]')]${last ? ".reverse()" : ""}.find(b=>(b.getAttribute('aria-label')||b.innerText).trim()===${JSON.stringify(label)}&&b.offsetWidth&&!b.getAttribute('aria-disabled'));const r=b.getBoundingClientRect();return[r.x+r.width/2,r.y+r.height/2]})()`);
     await click(...p);
   };
   const shot = async (name) => {
@@ -75,7 +85,7 @@ try {
   await send("Emulation.setDeviceMetricsOverride", { width: 360, height: 800, deviceScaleFactor: WEB ? 2 : 3, mobile: true });
   const type = async (letters) => {
     for (const letter of letters) {
-      await press(letter);
+      await press(letter, true);
       await wait(300);
     }
   };
@@ -91,7 +101,10 @@ try {
       await wait(1000);
     }
   };
+  // Con LANGS=pt,fr… solo esos idiomas; sin LANGS, todos.
+  const only = process.env.LANGS?.split(",");
   for (const [language, { play, word, vip, language: languageLabel, energy, close }] of Object.entries(SHOTS)) {
+    if (only && !only.includes(language)) continue;
     await open(language);
     await shot(`${language}-1-inicio`);
     if (!WEB) {

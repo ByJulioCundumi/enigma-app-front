@@ -20,12 +20,14 @@ import { useArea } from "@/hooks/useArea";
 import { useText } from "@/i18n/useText";
 import { playEffect, setMusicTrack } from "@/services/sound";
 import { useAppActive } from "@/hooks/useAppActive";
-import { HOME_AD_EVERY_MS } from "@/services/ads";
+import { useAdDue } from "@/hooks/useAdDue";
 import { playInterstitial, spendEnergy } from "@/store/actions";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 
 /** Proporción del logo (alto / ancho). */
 const LOGO_RATIO = 300 / 1000;
+/** El anuncio que toca sale tras este rato en el inicio, no nada más llegar ni al volver de otra app. */
+const HOME_AD_DELAY_MS = 2000;
 
 export default function Home() {
   const t = useText();
@@ -49,16 +51,18 @@ export default function Home() {
 
   useEffect(() => setMusicTrack("home"), []);
 
-  // Anuncio de pantalla completa cada minuto en el inicio; la cuenta se reinicia con cada ventana, anuncio o salida de la app.
+  // El inicio es una pausa: si ya toca anuncio (pasó un minuto desde el último), sale tras un momento en esta pantalla,
+  // sin ventanas abiertas y con la app a la vista (al volver de otra app tampoco salta de golpe).
   const active = useAppActive();
+  const adDue = useAdDue();
   const busy = useAppSelector((s) => s.ui.modal !== null || s.ui.adShowing || s.ui.houseAd !== null);
   useEffect(() => {
-    if (isVip || !active || busy) return;
+    if (isVip || !active || busy || !adDue) return;
     const timer = setTimeout(() => {
       if (!leaving.current) dispatch(playInterstitial());
-    }, HOME_AD_EVERY_MS);
+    }, HOME_AD_DELAY_MS);
     return () => clearTimeout(timer);
-  }, [isVip, active, busy, dispatch]);
+  }, [isVip, active, busy, adDue, dispatch]);
 
   const play = () => {
     if (leaving.current || completed) return;

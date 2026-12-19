@@ -1,6 +1,6 @@
 const fs = require("fs");
 const path = require("path");
-const { withAppBuildGradle, withDangerousMod } = require("expo/config-plugins");
+const { withAndroidStyles, withAppBuildGradle, withDangerousMod } = require("expo/config-plugins");
 
 /**
  * Google Play avisa de "APIs obsoletas para la vista de extremo a extremo" (Android 15) porque React Native, Expo y
@@ -9,7 +9,9 @@ const { withAppBuildGradle, withDangerousMod } = require("expo/config-plugins");
  *
  * Este plugin añade al compilar un paso que reescribe esas llamadas en el bytecode:
  *  - setStatusBarColor / setNavigationBarColor: se quitan (el juego oculta las barras y dibuja de borde a borde).
- *  - layoutInDisplayCutoutMode: pasa por CutoutCompat, que usa ALWAYS en Android 11+ y no toca nada en los demás.
+ *  - layoutInDisplayCutoutMode: pasa por CutoutCompat, que no escribe nada. Play marcaba como SHORT_EDGES cualquier
+ *    escritura de ese campo, incluso la de CutoutCompat con ALWAYS (D8 la movía a una clase sintética). El modo ALWAYS
+ *    lo fija ahora el tema (android:windowLayoutInDisplayCutoutMode, solo Android 11+), sin código.
  * No se tocan los SDK propietarios de Google (anuncios, consentimiento y facturación): sus avisos no dependen de la app.
  */
 const HELPER = "CutoutCompat";
@@ -82,17 +84,16 @@ androidComponents {
 const helperJava = (pkg) => `// Generado por plugins/withEdgeToEdgeFix.js.
 package ${pkg};
 
-import android.os.Build;
 import android.view.WindowManager;
 
-/** Sustituye a "layoutInDisplayCutoutMode = ..." en las librerías: de borde a borde siempre, sin valores obsoletos. */
+/**
+ * Sustituye a "layoutInDisplayCutoutMode = ..." en las librerías y no escribe nada: el modo lo pone el tema
+ * (ALWAYS en Android 11+). Así ningún código de la app toca ese campo y Play no ve valores obsoletos.
+ */
 public final class ${HELPER} {
   private ${HELPER}() {}
 
-  public static void set(WindowManager.LayoutParams params, int requested) {
-    // 3 = LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS (Android 11+). En versiones anteriores se deja el del tema.
-    if (Build.VERSION.SDK_INT >= 30) params.layoutInDisplayCutoutMode = 3;
-  }
+  public static void set(WindowManager.LayoutParams params, int requested) {}
 }
 `;
 
@@ -110,6 +111,17 @@ module.exports = (config) => {
       return mod;
     },
   ]);
+
+  // De borde a borde también en la zona de la cámara, desde el tema (el valor "always" existe desde Android 11).
+  config = withAndroidStyles(config, (mod) => {
+    const theme = mod.modResults.resources.style?.find((s) => s.$.name === "AppTheme");
+    if (theme) {
+      const name = "android:windowLayoutInDisplayCutoutMode";
+      theme.item = (theme.item ?? []).filter((i) => i.$.name !== name);
+      theme.item.push({ _: "always", $: { name, "tools:targetApi": "30" } });
+    }
+    return mod;
+  });
 
   return withAppBuildGradle(config, (mod) => {
     if (!mod.modResults.contents.includes(MARKER)) mod.modResults.contents += gradleCode(helperClass);

@@ -1,6 +1,6 @@
 import { ENERGY_COST } from "@/data/energy";
 import { showInterstitial, showRewarded } from "@/services/ads";
-import { consumeEnergy, openModal, refreshEnergy, setAdShowing, setHouseAd, type HouseAdKind } from "./slices";
+import { consumeEnergy, openModal, refreshEnergy, restartAdClock, setAdShowing, setHouseAd, type HouseAdKind } from "./slices";
 import type { AppThunk } from "./store";
 
 /** Cobra energía (por defecto, lo que cuesta jugar). Si no alcanza, abre la ventana de energía y devuelve false. */
@@ -48,7 +48,12 @@ let lastInterstitialAt = 0;
  */
 export const playInterstitial = (): AppThunk<Promise<void>> => async (dispatch, getState) => {
   const { vip, ui } = getState();
-  if (vip.isVip || ui.adShowing || ui.houseAd || Date.now() - lastInterstitialAt < INTERSTITIAL_GAP_MS) return;
+  if (vip.isVip) return;
+  if (ui.adShowing || ui.houseAd || Date.now() - lastInterstitialAt < INTERSTITIAL_GAP_MS) {
+    // No sale ahora: el minuto empieza otra vez, así la partida no se queda esperando un anuncio que no llega.
+    dispatch(restartAdClock());
+    return;
+  }
   lastInterstitialAt = Date.now();
   dispatch(setAdShowing(true));
   try {
@@ -56,6 +61,7 @@ export const playInterstitial = (): AppThunk<Promise<void>> => async (dispatch, 
   } finally {
     dispatch(setAdShowing(false));
     lastInterstitialAt = Date.now();
+    dispatch(restartAdClock());
   }
 };
 
@@ -63,7 +69,12 @@ export type RewardResult = "earned" | "closed";
 
 /** Anuncio con premio; si no hay uno real (sin internet o en Expo Go), el propio de 20 s. */
 export const playRewarded = (): AppThunk<Promise<RewardResult>> => async (dispatch) => {
-  const result = await showRewarded();
-  if (result !== "failed") return result;
-  return (await dispatch(showHouseAd("rewarded"))) ? "earned" : "closed";
+  try {
+    const result = await showRewarded();
+    if (result !== "failed") return result;
+    return (await dispatch(showHouseAd("rewarded"))) ? "earned" : "closed";
+  } finally {
+    // Acaba de ver un anuncio: el minuto para el próximo intersticial empieza ahora.
+    dispatch(restartAdClock());
+  }
 };

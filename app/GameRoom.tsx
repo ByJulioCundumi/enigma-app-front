@@ -19,7 +19,7 @@ import { useArea } from "@/hooks/useArea";
 import { useShareImage } from "@/hooks/useShareImage";
 import { useLevelTimer } from "@/hooks/useLevelTimer";
 import { useText } from "@/i18n/useText";
-import { GAME_AD_EVERY_MS } from "@/services/ads";
+import { useAdDue } from "@/hooks/useAdDue";
 import { playEffect, setMusicTrack, setTicking } from "@/services/sound";
 import { shareWithLink } from "@/services/share";
 import { playInterstitial, spendEnergy } from "@/store/actions";
@@ -85,14 +85,8 @@ export default function GameRoom() {
   const [hintsUsed, setHintsUsed] = useState(0);
   /** Segundos que se tardó en acertar; se muestra en la pantalla de nivel superado. */
   const [solvedIn, setSolvedIn] = useState(0);
-  // Al entrar en la partida toca anuncio (sale en cuanto no tape el tutorial ni otra ventana).
-  const [adDue, setAdDue] = useState(true);
-  /** Desde el último anuncio de la partida (o desde que entró): a los 2 minutos toca otro. */
-  const [adSince, setAdSince] = useState(() => Date.now());
-  /** Ya pasaron los 2 minutos: el anuncio espera a una pausa del juego. */
-  const [timedDue, setTimedDue] = useState(false);
-  /** Desde cuándo está en este nivel, contando los reintentos. */
-  const [levelSince, setLevelSince] = useState(() => Date.now());
+  /** Pasó un minuto desde el último anuncio: sale en la próxima pausa (nivel superado o perdido). */
+  const adDue = useAdDue();
   const [showWin, setShowWin] = useState(false);
   const [shake] = useState(() => new Animated.Value(0));
   const keyboardRows = useMemo(() => toRows(keys), [keys]);
@@ -104,7 +98,6 @@ export default function GameRoom() {
     playing,
     () => {
       setStatus("lost");
-      if (!isVip) setAdDue(true);
       // Si el tiempo se acabó mientras estaba en otra app, el golpe lo verá al volver, sin vibrarle fuera del juego.
       if (!appActive) return;
       playEffect("fail");
@@ -153,35 +146,15 @@ export default function GameRoom() {
     return () => setTicking(null);
   }, [playing, endsAt, adShowing]);
 
-  // Cada 2 minutos en la partida toca anuncio, aunque siga pasando niveles.
-  useEffect(() => {
-    if (isVip) return;
-    const timeout = setTimeout(() => setTimedDue(true), Math.max(0, adSince + GAME_AD_EVERY_MS - Date.now()));
-    return () => clearTimeout(timeout);
-  }, [isVip, adSince]);
-
-  // Ese anuncio espera a una pausa natural: la pantalla de nivel superado (o la de perdido). Si sigue jugando,
-  // solo sale cuando lleva 2 minutos en el mismo nivel, para no esperar sin fin a que lo resuelva.
-  useEffect(() => {
-    if (isVip || !timedDue) return;
-    const wait = playing ? Math.max(0, levelSince + GAME_AD_EVERY_MS - Date.now()) : 0;
-    const timeout = setTimeout(() => setAdDue(true), wait);
-    return () => clearTimeout(timeout);
-  }, [isVip, timedDue, playing, levelSince]);
-
-  // Sale en cuanto no tape otra cosa: una ventana, un anuncio con premio o el menú de compartir. El reloj sigue.
-  // Al perder o acertar espera a que se vea el resultado.
-  const showAd = adDue && !isVip && tutorialSeen && appActive && !modalOpen && !adShowing;
-  const adDelay = status === "lost" ? LOSE_AD_DELAY_MS : status === "solved" ? CELEBRATE_MS + WIN_AD_DELAY_MS : 0;
+  // El anuncio que toca solo sale en una pausa: la pantalla de nivel superado o la de perdido, nunca con el reloj en
+  // marcha. Espera a que se vea el resultado y a que no haya una ventana, otro anuncio o el menú de compartir encima.
+  const adWaiting = !isVip && adDue && !playing;
+  const showAd = adWaiting && tutorialSeen && appActive && !modalOpen && !adShowing;
+  const adDelay = status === "lost" ? LOSE_AD_DELAY_MS : CELEBRATE_MS + WIN_AD_DELAY_MS;
   useEffect(() => {
     if (!showAd) return;
-    const timeout = setTimeout(() => {
-      setAdDue(false);
-      // Cualquier anuncio de la partida (al entrar, al perder o por tiempo) reinicia la cuenta de 2 minutos.
-      setTimedDue(false);
-      setAdSince(Date.now());
-      dispatch(playInterstitial());
-    }, adDelay);
+    // playInterstitial reinicia el minuto para el siguiente.
+    const timeout = setTimeout(() => dispatch(playInterstitial()), adDelay);
     return () => clearTimeout(timeout);
   }, [showAd, adDelay, dispatch]);
 
@@ -373,8 +346,6 @@ export default function GameRoom() {
       return;
     }
     setIndex(index + 1);
-    // Nivel nuevo: empieza de cero la cuenta de «atascado en el mismo nivel».
-    setLevelSince(Date.now());
     setup(index + 1);
     setChanging(false);
   };
@@ -441,7 +412,7 @@ export default function GameRoom() {
               reward={levelReward(isVip)}
               boosted={isVip}
               last={isGameCompleted(language, index + 1)}
-              busy={changing}
+              busy={changing || adWaiting || adShowing}
               onNext={next}
               onHome={goHome}
             />
@@ -455,7 +426,7 @@ export default function GameRoom() {
               seconds={timer.clock.total}
               hints={hintsUsed}
               cost={cost}
-              busy={!isVip && (adDue || adShowing)}
+              busy={adWaiting || adShowing}
               onRetry={retry}
               onHome={goHome}
             />

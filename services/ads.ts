@@ -10,12 +10,12 @@ const UNIT_IDS: Record<Kind, string> = {
 };
 
 /**
- * Intersticial: cada minuto en el inicio. En la partida, al entrar, cada vez que se pierde y cada 2 minutos aunque
- * siga pasando niveles; ese se guarda para una pausa (nivel superado o perdido) y solo sale jugando si lleva
- * 2 minutos atascado en el mismo nivel. El anuncio con premio solo sale cuando lo pide para conseguir energía.
+ * Intersticial: cada minuto toca uno (en toda la app, cuenta desde el último anuncio de pantalla completa), pero no
+ * sale en ese momento: espera a una pausa, es decir, la pantalla de inicio, la de nivel perdido o la de nivel
+ * superado. Nunca mientras corre el reloj de un nivel. El anuncio con premio solo sale cuando lo pide para
+ * conseguir energía (y también reinicia la cuenta).
  */
-export const HOME_AD_EVERY_MS = 60 * 1000;
-export const GAME_AD_EVERY_MS = 2 * 60 * 1000;
+export const AD_EVERY_MS = 60 * 1000;
 const LOAD_TIMEOUT_MS = 15_000;
 
 let sdk: AdsSdk | null = null;

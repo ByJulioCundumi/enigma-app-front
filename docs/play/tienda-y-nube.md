@@ -7,10 +7,10 @@ Lo que hay que configurar en Google Play Console para que funcionen las compras 
 | ID del producto       | Qué da                                    | Precio sugerido |
 | --------------------- | ----------------------------------------- | --------------- |
 | `enigma_vip_unlock`   | Sin anuncios y energía de vuelta en 10 s, para siempre | US$4.99 |
-| `enigma_energy_150`   | +150 de energía                           | US$0.99         |
-| `enigma_energy_500`   | +500 de energía (etiqueta «Popular»)      | US$2.99         |
-| `enigma_energy_1200`  | +1200 de energía                          | US$5.99         |
-| `enigma_energy_3000`  | +3000 de energía (etiqueta «Mejor valor») | US$11.99        |
+| `enigma_energy_150`   | +250 de energía                           | US$0.99         |
+| `enigma_energy_500`   | +800 de energía (etiqueta «Popular»)      | US$2.99         |
+| `enigma_energy_1200`  | +2000 de energía                          | US$5.99         |
+| `enigma_energy_3000`  | +5000 de energía (etiqueta «Mejor valor») | US$11.99        |
 
 - El VIP ya existe; solo cambia su descripción en la ficha.
 - Los paquetes de energía son productos normales (la app los consume al sumarlos, así se pueden volver a comprar).

@@ -19,3 +19,7 @@ Thumbs.db
 __tests__/
 *.spec.ts
 *.spec.js
+
+# carpetas nativas generadas: EAS las crea con prebuild
+/android
+/ios
