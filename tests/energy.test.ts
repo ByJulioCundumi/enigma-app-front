@@ -32,3 +32,22 @@ test("el regalo es de 20 cada 30 segundos, y una espera guardada de 30 minutos s
   assert.equal(old.giftReadyAt, 31_000);
   assert.equal(claimGift(old, 31_000).energy, 4 + GIFT_REWARD);
 });
+
+test("el precio de una ayuda se queda en el último pagado y vuelve a 5 tras 3 niveles sin usarla", async () => {
+  const { FRESH_HELP, helpAfterSolve, helpPrice, helpStep } = await import("../data/energy.ts");
+  // Nivel 1: dos pistas, a 5 y a 10.
+  let track = FRESH_HELP;
+  assert.equal(helpPrice(helpStep(track, 0)), 5);
+  track = { last: helpStep(track, 0), clean: 0 };
+  assert.equal(helpPrice(helpStep(track, 1)), 10);
+  track = { last: helpStep(track, 1), clean: 0 };
+  track = helpAfterSolve(track, true);
+  // Nivel siguiente: sigue costando 10, lo último que pagó.
+  assert.equal(helpPrice(helpStep(track, 0)), 10);
+  // Dos niveles sin usarla: aún 10. Al tercero vuelve a 5.
+  track = helpAfterSolve(track, false);
+  track = helpAfterSolve(track, false);
+  assert.equal(helpPrice(helpStep(track, 0)), 10);
+  track = helpAfterSolve(track, false);
+  assert.equal(helpPrice(helpStep(track, 0)), 5);
+});

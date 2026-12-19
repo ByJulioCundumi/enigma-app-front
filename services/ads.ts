@@ -9,7 +9,11 @@ const UNIT_IDS: Record<Kind, string> = {
   interstitial: "ca-app-pub-4432010611800941/8763755918",
 };
 
-/** El intersticial sale cada minuto en el inicio; en la partida, cada 2 minutos desde que empieza el nivel y al perder. */
+/**
+ * Intersticial: cada minuto en el inicio. En la partida, al entrar, cada vez que se pierde y cada 2 minutos aunque
+ * siga pasando niveles; ese se guarda para una pausa (nivel superado o perdido) y solo sale jugando si lleva
+ * 2 minutos atascado en el mismo nivel. El anuncio con premio solo sale cuando lo pide para conseguir energía.
+ */
 export const HOME_AD_EVERY_MS = 60 * 1000;
 export const GAME_AD_EVERY_MS = 2 * 60 * 1000;
 const LOAD_TIMEOUT_MS = 15_000;

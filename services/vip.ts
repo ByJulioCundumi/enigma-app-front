@@ -2,7 +2,7 @@ import type { Purchase } from "expo-iap";
 
 import { ENERGY_PACKS, findPack } from "@/data/energy";
 import type { TextKey } from "@/i18n/texts";
-import { creditPack, setPackPrices, setStoreBusy, setStoreMessage, setVipPrice, unlockVip } from "@/store/slices";
+import { creditPack, revokeVip, setPackPrices, setStoreBusy, setStoreMessage, setVipPrice, unlockVip } from "@/store/slices";
 import { persistor, type AppThunk } from "@/store/store";
 import { saveToCloud } from "./cloud";
 import { loadIapSdk } from "./iapNative";
@@ -58,11 +58,22 @@ const deliver =
     return true;
   };
 
-/** Entrega todo lo pendiente: el VIP comprado y los paquetes que no llegaron a consumirse. */
-const findOwned = (): AppThunk<Promise<boolean>> => async (dispatch) => {
-  const purchases = (await sdk?.getAvailablePurchases()) ?? [];
+/**
+ * Entrega todo lo pendiente: el VIP comprado y los paquetes que no llegaron a consumirse.
+ * Si Google Play responde y el VIP ya no está entre las compras (reembolso o anulación), se le quita al jugador.
+ */
+const findOwned = (): AppThunk<Promise<boolean>> => async (dispatch, getState) => {
+  if (!sdk) return false;
+  // Si falla (sin conexión con la tienda), lanza y no se toca nada: solo se quita el VIP con una respuesta de Google.
+  const purchases = await sdk.getAvailablePurchases();
   let vip = false;
   for (const purchase of purchases) if ((await dispatch(deliver(purchase))) && purchase.productId === PRODUCT_ID) vip = true;
+  const pendingVip = purchases.some((p) => p.productId === PRODUCT_ID && p.purchaseState === "pending");
+  if (!vip && !pendingVip && getState().vip.isVip) {
+    dispatch(revokeVip());
+    await saveNow();
+    dispatch(saveToCloud());
+  }
   return vip;
 };
 

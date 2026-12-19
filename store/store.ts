@@ -4,10 +4,11 @@ import { useDispatch, useSelector } from "react-redux";
 import { persistReducer, persistStore } from "redux-persist";
 
 import { migrateSavedGame, SAVE_VERSION } from "./migrate";
-import { energyReducer, languageReducer, musicReducer, progressReducer, tutorialReducer, uiReducer, vipReducer } from "./slices";
+import { energyReducer, helpsReducer, languageReducer, musicReducer, progressReducer, tutorialReducer, uiReducer, vipReducer } from "./slices";
 
 const rootReducer = combineReducers({
   energy: energyReducer,
+  helps: helpsReducer,
   language: languageReducer,
   music: musicReducer,
   progress: progressReducer,
@@ -24,7 +25,7 @@ const persistedReducer = persistReducer<RootState>(
     version: SAVE_VERSION,
     storage: AsyncStorage,
     // "ui" queda fuera: ninguna ventana debe reaparecer al abrir la app.
-    whitelist: ["energy", "language", "music", "progress", "tutorial", "vip"],
+    whitelist: ["energy", "helps", "language", "music", "progress", "tutorial", "vip"],
     migrate: async (saved) => migrateSavedGame(saved) as any,
   },
   rootReducer as any

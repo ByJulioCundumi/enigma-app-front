@@ -1,12 +1,35 @@
 export const MAX_ENERGY = 10;
 /** Costo de jugar o reintentar. */
 export const ENERGY_COST = 2;
-/** Lo que cuesta la primera pista o el primer tiempo extra de cada nivel. */
+/** Lo que cuesta una pista o un tiempo extra de partida (antes de duplicarse). */
 export const HELP_COST = 5;
 /** Tope del precio de una ayuda: por mucho que se use, nunca cuesta más que esto. */
 export const MAX_HELP_COST = 150;
 /** Precio de una ayuda según cuántas veces se usó ya en el nivel: se duplica con cada uso hasta el tope (5, 10, 20, 40, 80, 150…). */
 export const helpPrice = (uses: number) => Math.min(MAX_HELP_COST, HELP_COST * 2 ** Math.min(uses, 30));
+
+/**
+ * Precio guardado de una ayuda: `last` es el escalón del último precio pagado (-1 si está en el inicial) y `clean`,
+ * cuántos niveles seguidos se superaron sin usarla.
+ */
+export type HelpTrack = { last: number; clean: number };
+export const FRESH_HELP: HelpTrack = { last: -1, clean: 0 };
+/** Niveles superados seguidos sin usar una ayuda para que su precio vuelva a 5. */
+export const HELP_RESET_LEVELS = 3;
+
+/**
+ * Escalón del precio de la próxima ayuda: dentro del nivel se duplica con cada uso; al empezar otro nivel
+ * (o reintentar) se queda en el último precio pagado.
+ */
+export const helpStep = (track: HelpTrack, usedThisLevel: number) =>
+  usedThisLevel > 0 ? track.last + 1 : Math.max(track.last, 0);
+
+/** Al superar un nivel: si no usó la ayuda, suma un nivel limpio; con 3 seguidos vuelve al precio inicial. */
+export const helpAfterSolve = (track: HelpTrack, used: boolean): HelpTrack => {
+  if (used) return { last: track.last, clean: 0 };
+  const clean = track.clean + 1;
+  return clean >= HELP_RESET_LEVELS ? FRESH_HELP : { last: track.last, clean };
+};
 /** Espera al quedarse sin energía. */
 export const COOLDOWN_MS = 10 * 60 * 1000;
 /** Espera con VIP (Sin anuncios): 10 segundos, casi nada, pero sin volver la energía infinita (así los paquetes siguen teniendo sentido). */

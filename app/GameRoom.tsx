@@ -12,7 +12,7 @@ import TimeBar from "@/components/TimeBar";
 import TopBar from "@/components/TopBar";
 import { colors, formatLevel } from "@/components/theme";
 import WordInputBox, { type ValidationState } from "@/components/WordInputBox";
-import { ENERGY_COST, helpPrice, levelReward } from "@/data/energy";
+import { ENERGY_COST, helpPrice, helpStep, levelReward } from "@/data/energy";
 import { buildKeyboard, getFillers, getLevel, isGameCompleted, KEYBOARD_ROWS, levelTime } from "@/data/levels";
 import { useAppActive } from "@/hooks/useAppActive";
 import { useArea } from "@/hooks/useArea";
@@ -23,7 +23,7 @@ import { GAME_AD_EVERY_MS } from "@/services/ads";
 import { playEffect, setMusicTrack, setTicking } from "@/services/sound";
 import { shareWithLink } from "@/services/share";
 import { playInterstitial, spendEnergy } from "@/store/actions";
-import { addEnergy, levelCompleted, openModal } from "@/store/slices";
+import { addEnergy, helpBought, helpsAfterSolve, levelCompleted, openModal } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 
 const EXTRA_SECONDS = 60;
@@ -31,6 +31,8 @@ const EXTRA_SECONDS = 60;
 const CELEBRATE_MS = 900;
 /** Tiempo para ver que se perdió el nivel antes del anuncio. */
 const LOSE_AD_DELAY_MS = 1200;
+/** Tras la celebración, un momento para ver el nivel superado antes del anuncio. */
+const WIN_AD_DELAY_MS = 600;
 
 type Status = "playing" | "solved" | "lost";
 
@@ -83,7 +85,14 @@ export default function GameRoom() {
   const [hintsUsed, setHintsUsed] = useState(0);
   /** Segundos que se tardó en acertar; se muestra en la pantalla de nivel superado. */
   const [solvedIn, setSolvedIn] = useState(0);
-  const [adDue, setAdDue] = useState(false);
+  // Al entrar en la partida toca anuncio (sale en cuanto no tape el tutorial ni otra ventana).
+  const [adDue, setAdDue] = useState(true);
+  /** Desde el último anuncio de la partida (o desde que entró): a los 2 minutos toca otro. */
+  const [adSince, setAdSince] = useState(() => Date.now());
+  /** Ya pasaron los 2 minutos: el anuncio espera a una pausa del juego. */
+  const [timedDue, setTimedDue] = useState(false);
+  /** Desde cuándo está en este nivel, contando los reintentos. */
+  const [levelSince, setLevelSince] = useState(() => Date.now());
   const [showWin, setShowWin] = useState(false);
   const [shake] = useState(() => new Animated.Value(0));
   const keyboardRows = useMemo(() => toRows(keys), [keys]);
@@ -106,9 +115,13 @@ export default function GameRoom() {
   const { endsAt } = timer.clock;
   // El VIP ve los mismos precios que todos, para que la partida se vea igual, pero spendEnergy no le descuenta nada.
   const cost = ENERGY_COST;
-  // Cada ayuda duplica su precio con cada uso en el nivel; al pasar o reintentar vuelve a empezar.
-  const hintPrice = helpPrice(hintsUsed);
-  const timePrice = helpPrice(extraTimes);
+  // Cada ayuda duplica su precio con cada uso; en el nivel siguiente se queda en el último precio pagado y solo
+  // vuelve a 5 tras superar 3 niveles seguidos sin usarla.
+  const helps = useAppSelector((s) => s.helps);
+  const hintStep = helpStep(helps.hint, hintsUsed);
+  const timeStep = helpStep(helps.time, extraTimes);
+  const hintPrice = helpPrice(hintStep);
+  const timePrice = helpPrice(timeStep);
 
   /* ---------- Ciclo de vida ---------- */
 
@@ -140,23 +153,37 @@ export default function GameRoom() {
     return () => setTicking(null);
   }, [playing, endsAt, adShowing]);
 
-  // Toca anuncio cada 2 minutos desde que empieza el nivel y cada vez que se pierde (ver onExpire).
+  // Cada 2 minutos en la partida toca anuncio, aunque siga pasando niveles.
   useEffect(() => {
-    if (isVip || !playing) return;
-    const interval = setInterval(() => setAdDue(true), GAME_AD_EVERY_MS);
-    return () => clearInterval(interval);
-  }, [isVip, playing, index]);
+    if (isVip) return;
+    const timeout = setTimeout(() => setTimedDue(true), Math.max(0, adSince + GAME_AD_EVERY_MS - Date.now()));
+    return () => clearTimeout(timeout);
+  }, [isVip, adSince]);
+
+  // Ese anuncio espera a una pausa natural: la pantalla de nivel superado (o la de perdido). Si sigue jugando,
+  // solo sale cuando lleva 2 minutos en el mismo nivel, para no esperar sin fin a que lo resuelva.
+  useEffect(() => {
+    if (isVip || !timedDue) return;
+    const wait = playing ? Math.max(0, levelSince + GAME_AD_EVERY_MS - Date.now()) : 0;
+    const timeout = setTimeout(() => setAdDue(true), wait);
+    return () => clearTimeout(timeout);
+  }, [isVip, timedDue, playing, levelSince]);
 
   // Sale en cuanto no tape otra cosa: una ventana, un anuncio con premio o el menú de compartir. El reloj sigue.
-  const showAd = adDue && !isVip && status !== "solved" && appActive && !modalOpen && !adShowing;
+  // Al perder o acertar espera a que se vea el resultado.
+  const showAd = adDue && !isVip && tutorialSeen && appActive && !modalOpen && !adShowing;
+  const adDelay = status === "lost" ? LOSE_AD_DELAY_MS : status === "solved" ? CELEBRATE_MS + WIN_AD_DELAY_MS : 0;
   useEffect(() => {
     if (!showAd) return;
     const timeout = setTimeout(() => {
       setAdDue(false);
+      // Cualquier anuncio de la partida (al entrar, al perder o por tiempo) reinicia la cuenta de 2 minutos.
+      setTimedDue(false);
+      setAdSince(Date.now());
       dispatch(playInterstitial());
-    }, playing ? 0 : LOSE_AD_DELAY_MS);
+    }, adDelay);
     return () => clearTimeout(timeout);
-  }, [showAd, playing, dispatch]);
+  }, [showAd, adDelay, dispatch]);
 
   useEffect(() => {
     if (!tutorialSeen) dispatch(openModal("tutorial"));
@@ -180,7 +207,6 @@ export default function GameRoom() {
     setSelected(0);
     setValidation("idle");
     if (keepClock) return;
-    setAdDue(false);
     setExtraTimes(0);
     setHintsUsed(0);
     setShowWin(false);
@@ -207,7 +233,8 @@ export default function GameRoom() {
     return from;
   };
 
-  const check = (current: string[]) => {
+  /** Comprueba la palabra; `byHint` si la última letra la puso una pista (hintsUsed aún no se ha actualizado). */
+  const check = (current: string[], byHint = false) => {
     if (current.some((l) => l === "")) return setValidation("idle");
     if (current.join("") !== level.word) {
       playEffect("error");
@@ -222,6 +249,7 @@ export default function GameRoom() {
     setSolvedIn(Math.max(0, timer.clock.total - timer.left));
     playEffect("win");
     dispatch(levelCompleted(index));
+    dispatch(helpsAfterSolve({ hint: byHint || hintsUsed > 0, time: extraTimes > 0 }));
     // Premio por acertar: 1 de energía, 5 con VIP.
     dispatch(addEnergy(levelReward(isVip)));
   };
@@ -289,6 +317,7 @@ export default function GameRoom() {
 
   const hint = () => {
     if (status !== "playing" || hintDisabled || !dispatch(spendEnergy(hintPrice))) return;
+    dispatch(helpBought({ kind: "hint", step: hintStep }));
     playEffect("action");
     const box = wrongBoxes[Math.floor(Math.random() * wrongBoxes.length)];
     const letter = level.letters[box];
@@ -322,12 +351,13 @@ export default function GameRoom() {
     setSources(workingSources);
     setKeys(workingKeys);
     setSelected(nextEmpty(box, workingBoxes));
-    check(workingBoxes);
+    check(workingBoxes, true);
   };
 
   const addTime = () => {
     // El tiempo extra no tiene límite: solo hace falta energía para pagarlo.
     if (status !== "playing" || !dispatch(spendEnergy(timePrice))) return;
+    dispatch(helpBought({ kind: "time", step: timeStep }));
     playEffect("action");
     setExtraTimes(extraTimes + 1);
     timer.add(EXTRA_SECONDS);
@@ -343,6 +373,8 @@ export default function GameRoom() {
       return;
     }
     setIndex(index + 1);
+    // Nivel nuevo: empieza de cero la cuenta de «atascado en el mismo nivel».
+    setLevelSince(Date.now());
     setup(index + 1);
     setChanging(false);
   };
@@ -396,7 +428,6 @@ export default function GameRoom() {
 
   return (
     <Page
-      symbols
       look="home"
       overlay={
         <>

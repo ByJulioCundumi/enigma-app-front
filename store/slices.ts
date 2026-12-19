@@ -1,7 +1,10 @@
 import { createAction, createSlice, type PayloadAction } from "@reduxjs/toolkit";
 import { getLocales } from "expo-localization";
 
-import { claimGift, creditPurchase, ENERGY_COST, MAX_ENERGY, settleEnergy, type EnergyState } from "@/data/energy";
+import {
+  claimGift, creditPurchase, ENERGY_COST, FRESH_HELP, helpAfterSolve, MAX_ENERGY, settleEnergy, type EnergyState,
+  type HelpTrack,
+} from "@/data/energy";
 import { isLanguage, type LanguageCode } from "@/data/languages";
 import { randomSeed } from "@/data/levels";
 import type { TextKey } from "@/i18n/texts";
@@ -64,11 +67,13 @@ const energySlice = createSlice({
     builder
       // Con VIP la espera baja a 10 segundos, también la que ya estaba corriendo.
       .addCase("vip/unlockVip", (state) => settleEnergy({ ...state, fastRefill: true }, Date.now()))
+      // Sin VIP vuelve la espera normal. La energía que tiene se queda: puede venir de paquetes pagados aparte.
+      .addCase("vip/revokeVip", (state) => settleEnergy({ ...state, fastRefill: false }, Date.now()))
       .addCase(restoreSave, (state, { payload, meta }) => {
         const credited = [...new Set([...(state.credited ?? []), ...payload.energy.credited])].slice(-100);
         return settleEnergy(
           {
-            energy: payload.energy.energy, cooldownEndsAt: null, fastRefill: state.fastRefill || payload.vip.isVip, credited,
+            energy: payload.energy.energy, cooldownEndsAt: null, fastRefill: state.fastRefill, credited,
             giftReadyAt: state.giftReadyAt ?? null,
           },
           meta.now
@@ -132,8 +137,31 @@ const musicSlice = createSlice({
   },
 });
 
+/* ---------- Precio de las ayudas ---------- */
+
+export type HelpKind = "hint" | "time";
+
+/** El precio de pistas y tiempo sigue entre niveles (y al cerrar la app) hasta pasar 3 niveles sin usarlas. */
+const helpsSlice = createSlice({
+  name: "helps",
+  initialState: { hint: FRESH_HELP, time: FRESH_HELP } as Record<HelpKind, HelpTrack>,
+  reducers: {
+    /** Pagó una ayuda al precio del escalón `step`. */
+    helpBought: (state, { payload }: PayloadAction<{ kind: HelpKind; step: number }>) => {
+      state[payload.kind] = { last: payload.step, clean: 0 };
+    },
+    /** Superó un nivel; `used` dice qué ayudas usó en él. */
+    helpsAfterSolve: (state, { payload }: PayloadAction<Record<HelpKind, boolean>>) => {
+      state.hint = helpAfterSolve(state.hint, payload.hint);
+      state.time = helpAfterSolve(state.time, payload.time);
+    },
+  },
+});
+
 /* ---------- VIP ---------- */
 
+// El VIP no se toma de la nube: lo da Google Play al abrir la app (ver findOwned en services/vip.ts), así una
+// partida guardada antes de un reembolso no lo devuelve.
 const vipSlice = createSlice({
   name: "vip",
   initialState: { isVip: false },
@@ -141,11 +169,10 @@ const vipSlice = createSlice({
     unlockVip: (state) => {
       state.isVip = true;
     },
-  },
-  extraReducers: (builder) => {
-    builder.addCase(restoreSave, (state, { payload }) => {
-      state.isVip = state.isVip || payload.vip.isVip;
-    });
+    /** Google Play ya no tiene la compra (reembolsada o anulada): se pierden las ventajas. */
+    revokeVip: (state) => {
+      state.isVip = false;
+    },
   },
 });
 
@@ -231,10 +258,12 @@ const uiSlice = createSlice({
 
 export const { addEnergy, claimEnergyGift, consumeEnergy, creditPack, refreshEnergy } = energySlice.actions;
 export const { levelCompleted } = progressSlice.actions;
+export const { helpBought, helpsAfterSolve } = helpsSlice.actions;
+export const helpsReducer = helpsSlice.reducer;
 export const { finishTutorial } = tutorialSlice.actions;
 export const { setLanguage } = languageSlice.actions;
 export const { toggleMusic } = musicSlice.actions;
-export const { unlockVip } = vipSlice.actions;
+export const { unlockVip, revokeVip } = vipSlice.actions;
 export const { openModal, closeModal, setVipPrice, setStoreMessage, setStoreBusy, setPrivacyOptions, setAdShowing, setHouseAd, setPackPrices, setCloud,
   setCloudBusy, setCloudSync, setCloudMessage } =
   uiSlice.actions;
