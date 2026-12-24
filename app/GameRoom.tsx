@@ -11,7 +11,7 @@ import ConfettiRain from "@/components/ConfettiRain";
 import { LoseScreen, WinScreen } from "@/components/ResultScreen";
 import TimeBar from "@/components/TimeBar";
 import TopBar from "@/components/TopBar";
-import { colors, formatLevel } from "@/components/theme";
+import { colors, formatLevel, formatTime } from "@/components/theme";
 import WordInputBox, { type ValidationState } from "@/components/WordInputBox";
 import { ENERGY_COST, helpPrice, helpStep, levelReward } from "@/data/energy";
 import { BLIND_BONUS } from "@/data/hidden";
@@ -431,6 +431,18 @@ export default function GameRoom() {
       shareAsText
     );
 
+  /** Presumir el nivel superado: la imagen lleva la palabra descubierta, las estrellas y el tiempo. */
+  const shareWin = () =>
+    share(
+      { kind: "won", level: level.number, clues: level.clues, word: level.word, stars, seconds: solvedIn },
+      t("shareLevel"),
+      () =>
+        shareWithLink(
+          t("wonMessage", { n: formatLevel(level.number), w: level.word, s: formatTime(solvedIn) }),
+          t("shareLevel")
+        )
+    );
+
   const retry = () => {
     if (!dispatch(spendEnergy())) return;
     setup(index);
@@ -454,6 +466,7 @@ export default function GameRoom() {
             <WinScreen
               number={level.number}
               word={level.word}
+              clues={level.clues}
               stars={stars}
               seconds={solvedIn}
               hints={hintsUsed}
@@ -462,6 +475,7 @@ export default function GameRoom() {
               last={isGameCompleted(language, index + 1)}
               busy={changing || adWaiting || adShowing}
               onNext={next}
+              onShare={shareWin}
               onHome={goHome}
             />
           )}

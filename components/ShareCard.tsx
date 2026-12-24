@@ -9,15 +9,17 @@ import { LANGUAGES, type LanguageCode } from "@/data/languages";
 import { useAchievementTitle } from "@/hooks/useAchievementTitle";
 import { useText } from "@/i18n/useText";
 import { STORE_URL } from "@/services/share";
+import BigStar from "./BigStar";
 import ClueBack from "./ClueBack";
 import { FLAGS } from "./flags";
+import Icon from "./Icon";
 import { Lens } from "./LevelCard";
 import LevelMedal from "./LevelMedal";
 import Medal, { TIERS } from "./Medal";
 import { questionAt } from "./Page";
 import Tile from "./Tile";
 import Txt from "./Txt";
-import { colors } from "./theme";
+import { colors, formatTime } from "./theme";
 
 /** Tamaño de la tarjeta en puntos; se guarda a 1080 × 1350 (4:5, el formato de una publicación). */
 export const SHARE_WIDTH = 360;
@@ -34,6 +36,15 @@ export type ShareContent =
       /** Cuántas letras tiene la respuesta: se dibujan las casillas vacías, nunca la palabra. */
       letters: number;
     }
+  | {
+      /** El nivel superado, para presumirlo: la palabra descubierta, las estrellas y el tiempo. */
+      kind: "won";
+      level: number;
+      clues: readonly string[];
+      word: string;
+      stars: number;
+      seconds: number;
+    }
   | { kind: "achievement"; achievement: Achievement; language: LanguageCode };
 
 type Props = { content: ShareContent; onReady: () => void; ref?: Ref<ComponentRef<typeof View>> };
@@ -41,6 +52,7 @@ type Props = { content: ShareContent; onReady: () => void; ref?: Ref<ComponentRe
 const SKIES = {
   level: ["#57a0ff", "#2b68fa", "#1a43cf", "#0d2589"],
   game: ["#a06bff", "#6d3bf0", "#3f2bd0", "#141f86"],
+  won: ["#3fb6ff", "#2a6ef0", "#1a43cf", "#0d2589"],
   achievement: ["#3fb6ff", "#2a6ef0", "#1a43cf", "#0d2589"],
 } as const;
 
@@ -115,8 +127,11 @@ function Callout({ text }: { text: string }) {
   );
 }
 
-/** Tablero cuadrado con las cuatro pistas, como en la partida, y las casillas vacías de la respuesta. */
-function Riddle({ level, clues, letters }: { level?: number; clues: readonly string[]; letters: number }) {
+/**
+ * Tablero cuadrado con las cuatro pistas, como en la partida, y debajo la respuesta: casillas vacías o, con `word`, la
+ * palabra en fichas verdes.
+ */
+function Riddle({ level, clues, letters, word }: { level?: number; clues: readonly string[]; letters: number; word?: string }) {
   const board = 222;
   const gap = 8;
   const tile = (board - 4 - gap * 3) / 2;
@@ -163,11 +178,30 @@ function Riddle({ level, clues, letters }: { level?: number; clues: readonly str
         </View>
       </View>
       <View style={[styles.slots, { gap: space }]}>
-        {Array.from({ length: count }, (_, i) => (
-          <View key={i} style={[styles.slot, { width: slot, height: slot, borderRadius: slot * 0.26 }]} />
-        ))}
+        {word
+          ? Array.from(word).map((letter, i) => <Tile key={i} size={slot} look="green" letter={letter} />)
+          : Array.from({ length: count }, (_, i) => (
+              <View key={i} style={[styles.slot, { width: slot, height: slot, borderRadius: slot * 0.26 }]} />
+            ))}
       </View>
     </>
+  );
+}
+
+/** Lo conseguido: las estrellas y el tiempo, en una fila. */
+function Score({ stars, seconds }: { stars: number; seconds: number }) {
+  return (
+    <View style={styles.score}>
+      {[1, 2, 3].map((n) => (
+        <BigStar key={n} size={30} won={n <= stars} tilt={(n - 2) * 10} />
+      ))}
+      <View style={styles.time}>
+        <Icon name="timer" size={17} color={colors.sky} />
+        <Txt allowFontScaling={false} style={styles.timeText}>
+          {formatTime(seconds)}
+        </Txt>
+      </View>
+    </View>
   );
 }
 
@@ -197,7 +231,8 @@ function Footer({ onReady }: { onReady: () => void }) {
 
 /**
  * Imagen para compartir como publicación. Está pensada para que quien la vea quiera responder: un gancho arriba, el
- * reto (o la medalla) en el centro, la llamada a contestar y, abajo, cómo conseguir el juego. Nunca enseña la palabra.
+ * reto (o la medalla) en el centro, la llamada a contestar y, abajo, cómo conseguir el juego. La palabra solo se enseña al
+ * presumir un nivel ya superado.
  * Se dibuja fuera de la vista y se captura con react-native-view-shot.
  */
 export default function ShareCard({ content, onReady, ref }: Props) {
@@ -223,6 +258,15 @@ export default function ShareCard({ content, onReady, ref }: Props) {
           {title(achievement)}
         </Txt>
         <Callout text={t("achChallenge")} />
+      </>
+    );
+  } else if (content.kind === "won") {
+    body = (
+      <>
+        <Headline text={t("wonHook")} />
+        <Score stars={content.stars} seconds={content.seconds} />
+        <Riddle level={content.level} clues={content.clues} letters={Array.from(content.word).length} word={content.word} />
+        <Callout text={t("wonChallenge")} />
       </>
     );
   } else {
@@ -256,6 +300,12 @@ const styles = StyleSheet.create({
     textShadowColor: "#0a1a6acc", textShadowOffset: { width: 0, height: 2.5 }, textShadowRadius: 1,
   },
   sub: { color: "#ffe07a", fontSize: 15, lineHeight: 19, fontWeight: "900", textAlign: "center", marginTop: -3 },
+  score: { flexDirection: "row", alignItems: "center", gap: 3, marginTop: -4 },
+  time: {
+    flexDirection: "row", alignItems: "center", gap: 5, marginLeft: 8, paddingLeft: 8, paddingRight: 11, paddingVertical: 3,
+    borderRadius: 999, backgroundColor: "#07124a99",
+  },
+  timeText: { color: "#fff", fontSize: 16, lineHeight: 20, fontWeight: "900", fontVariant: ["tabular-nums"] },
   board: { borderRadius: 26, backgroundColor: "#07124ab8", borderWidth: 2, borderColor: "#ffffff40" },
   leftTile: { position: "absolute", left: -50, top: 26, transform: [{ rotate: "-16deg" }] },
   rightTile: { position: "absolute", right: -46, bottom: 22, transform: [{ rotate: "15deg" }] },
