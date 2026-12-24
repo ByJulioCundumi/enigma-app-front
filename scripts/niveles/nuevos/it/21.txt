@@ -94,7 +94,7 @@ CASCO MOTO|Testa|Sicurezza|Visiera|Motore
 OCCHIETTI|Talpa|Viso|Topo|Guardare
 VENDERE CASA|Cartello|Trasloco|Prezzo|Firma
 VICINO ODIOSO|Rumore|Festa|Parete|Lamentela
-BORSA ROSSA|Pelle|Manico|Spalla|Cerniera
+BORSA ROSSA|Pelle|Manico|Spalla|Fragola
 GRANDE CITTA|Traffico|Metro|Rumore|Grattacieli
 SOGNO STRANO|Cuscino|Svegliarsi|Volare|Raccontare
 BICI ROSSA|Pedali|Catena|Casco|Bambino

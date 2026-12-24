@@ -26,7 +26,7 @@ OTTICO|Occhiali|Lenti|Vista|Negozio
 CARDIOLOGO|Cuore|Medico|Elettro|Battiti
 CONGRESSO|Deputati|Leggi|Emiciclo|Votare
 DEPUTATO|Camera|Eletto|Seggio|Partito
-SENATO|Palazzo Madama|Senatori|Camera alta|Leggi
+SENATO|Palazzo Madama|Parlamento|Camera alta|Leggi
 MINISTRO|Governo|Dicastero|Presidente|Ministero
 GOVERNATORE|Stato|Provincia|Governo|Eletto
 COSTITUZIONE|Carta|Leggi|Diritti|Nazione
@@ -73,7 +73,7 @@ COMPLEANNO|Candeline|Torta|Regali|Anni
 ANNIVERSARIO|Data speciale|Anni|Celebrazione|Coppia
 MATRIMONIO|Sposi|Fedi|Chiesa|Banchetto
 BATTESIMO|Bebè|Acqua|Padrino|Chiesa
-VEGLIA|Defunto|Vegliare|Bara|Lutto
+VEGLIA|Defunto|Notte|Bara|Lutto
 PENTOLACCIA|Bastone|Dolci|Rompere|Carnevale
 SERPENTINA|Carta|Carnevale|Lanciare|Colori
 CORIANDOLI|Pezzetti|Festa|Colori|Lanciare
@@ -93,7 +93,7 @@ MADRINA|Battesimo|Fata|Cenerentola|Matrimonio
 PRONIPOTE|Bisnonni|Discendente|Famiglia|Piccolo
 FIGLIO|Genitori|Famiglia|Discendente|Ragazzo
 VEDOVA|Marito morto|Nero|Lutto|Sola
-ORFANO|Senza genitori|Orfanotrofio|Oliver Twist|Bambino
+ORFANO|Senza genitori|Annie|Oliver Twist|Bambino
 FIDANZATO|Coppia|Anello|Amore|Promesso
 MOGLIE|Donna|Matrimonio|Fede|Sposata
 GEMELLA|Sorella|Stesso parto|Uguale|Doppia
@@ -103,7 +103,7 @@ GIOVEDI|Giorno|Quarto|Settimana|Gnocchi
 VENERDI|Weekend|Giorno|Quinto|Pesce
 GIUGNO|Estate|Mese|Sesto|Repubblica
 LUGLIO|Estate|Mese|Cesare|Vacanze
-AGOSTO|Estate|Mese|Ferragosto|Ottavo
+AGOSTO|Estate|Mese|Vacanze|Ottavo
 SETTEMBRE|Mese|Autunno|Scuola|Nono
 OTTOBRE|Mese|Autunno|Halloween|Decimo
 NOVEMBRE|Mese|Autunno|Piogge|Undicesimo
@@ -207,7 +207,7 @@ CROAZIA|Zagabria|Dalmazia|Adriatico|Scacchi
 MALTA|Isola|La Valletta|Mediterraneo|Cavalieri
 CIPRO|Isola|Nicosia|Afrodite|Mediterraneo
 TURCHIA|Istanbul|Kebab|Bosforo|Ankara
-TUNISIA|Tunisi|Cartagine|Medina|Magreb
+TUNISIA|Deserto|Cartagine|Medina|Magreb
 MAROCCO|Rabat|Cuscus|Marrakech|Suk
 NIGERIA|Lagos|Abuja|Nollywood|Africa
 KENYA|Nairobi|Safari|Maratoneti|Savana

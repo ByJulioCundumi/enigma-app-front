@@ -36,7 +36,7 @@ KASERNE|Soldaten|Militär|Stube|Wache
 WACHE|Polizei|Revier|Posten|Schicht
 AMTSGERICHT|Richter|Prozess|Urteil|Anwälte
 ALLEE|Bäume|Breit|Spazieren|Reihe
-GASSE|Eng|Altstadt|Sackgasse|Schmal
+GASSE|Eng|Altstadt|Kopfsteinpflaster|Schmal
 BOULEVARD|Prachtstraße|Bäume|Paris|Flanieren
 PAVILLON|Park|Musik|Dach|Garten
 BÜRGERSTEIG|Fußgänger|Straße|Bordstein|Gehen
@@ -95,7 +95,7 @@ DIKTAT|Schreiben|Rechtschreibung|Lehrer|Zuhören
 TIPPFEHLER|Fehler|Tastatur|Vertippt|Korrektur
 GRAMMATIK|Verben|Regeln|Sprache|Satzbau
 WORTSCHATZ|Wörter|Sprache|Lernen|Vokabeln
-ALPHABET|Buchstaben|ABC|Reihenfolge|Lernen
+ALPHABET|Buchstaben|Buchstabieren|Reihenfolge|Lernen
 DUDEN|Rechtschreibung|Wörter|Nachschlagen|Gelb
 ENZYKLOPÄDIE|Bände|Wissen|Artikel|Brockhaus
 LANDKARTE|Straßen|Maßstab|Wandern|Falten
@@ -203,7 +203,7 @@ RACHE|Vergeltung|Auge um Auge|Kalt serviert|Strafe
 TAPFERKEIT|Mut|Held|Furchtlos|Wagen
 SCHEU|Ängstlich|Reh|Zurückhaltend|Erröten
 HASS|Verabscheuen|Groll|Gegenteil von Liebe|Zorn
-LIEBE|Herz|Paar|Valentinstag|Lieben
+LIEBE|Herz|Paar|Valentinstag|Kuss
 LEIDENSCHAFT|Feuer|Intensiv|Romantik|Glut
 WUNSCH|Sternschnuppe|Fee|Lampe|Geburtstag
 PEIN|Qual|Leiden|Peinlich|Schmerz
@@ -228,7 +228,7 @@ OLYMP|Götter|Berg|Griechenland|Gipfel
 APOLLON|Sonne|Lyra|Gott|Delphi
 POSEIDON|Dreizack|Meer|Gott|Pferde
 HADES|Unterwelt|Gott|Kerberos|Tote
-ATHENE|Weisheit|Eule|Göttin|Athen
+ATHENE|Weisheit|Eule|Göttin|Speer
 PERSEUS|Medusa|Held|Andromeda|Pegasus
 ACHILLES|Ferse|Troja|Held|Krieger
 ODYSSEUS|Irrfahrt|Ithaka|Trojanisches Pferd|List
@@ -359,7 +359,7 @@ KNOBELEI|Rätsel|Tüfteln|Schwierig|Denken
 HÜPFKÄSTCHEN|Kästchen|Kreide|Hüpfen|Stein
 VERSTECKEN|Zählen|Suchen|Kinderspiel|Gefunden
 HÄNGEMATTE|Schaukeln|Netz|Bäume|Faulenzen
-RUTSCHE|Spielplatz|Rutschen|Leiter|Wasserpark
+RUTSCHE|Spielplatz|Kinder|Leiter|Wasserpark
 WIPPE|Spielplatz|Zwei Kinder|Auf und ab|Balance
 AUTOSCOOTER|Kirmes|Rammen|Wagen|Strom
 RIESENRAD|Riesig|Kirmes|Gondeln|Prater

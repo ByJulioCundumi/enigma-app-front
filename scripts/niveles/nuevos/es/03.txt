@@ -357,7 +357,7 @@ ESQUELETO|Huesos|Halloween|Cuerpo|Calavera
 FRENTE|Cara|Arriba|Arrugas|Cejas
 GARGANTA|Cuello|Tragar|Dolor|Voz
 HUESO|Esqueleto|Perro|Calcio|Duro
-LABIO|Boca|Beso|Pintalabios|Rojo
+LABIO|Boca|Beso|Sonrisa|Rojo
 MANDIBULA|Masticar|Hueso|Boca|Dientes
 MEJILLA|Cara|Rubor|Beso|Moflete
 NUCA|Cuello|Detrás|Cabeza|Pelo
@@ -365,7 +365,7 @@ PALADAR|Boca|Gusto|Techo|Sabor
 PANTORRILLA|Pierna|Músculo|Detrás|Gemelo
 PECHO|Torso|Corazón|Respirar|Pulmón
 PULMON|Respirar|Aire|Pecho|Dos
-RODILLA|Pierna|Doblar|Rótula|Arrodillarse
+RODILLA|Pierna|Doblar|Rótula|Menisco
 TOBILLO|Pie|Esguince|Articulación|Hueso
 NUDILLO|Dedos|Puño|Golpear|Articulación
 TRAQUEA|Aire|Garganta|Tubo|Pulmones

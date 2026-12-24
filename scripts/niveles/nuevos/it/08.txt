@@ -16,7 +16,7 @@ BRUGOLA|Vite|Esagonale|Ikea|Attrezzo
 PENTOLINO|Pentola|Cucina|Stufato|Manico
 FORNELLO|Cucina|Fuoco|Fiamma|Gas
 SPAZZOLONE|Pavimento|Secchio|Bagnato|Pulire
-ADDOLCENTE|Bucato|Lavatrice|Morbido|Profumo
+ADDOLCENTE|Bucato|Lavatrice|Morbido|Lana
 SOROBAN|Contare|Palline|Antico|Calcolare
 SELCIATO|Strada|Pietra|Sanpietrini|Centro storico
 DISTILLATORE|Distillare|Grappa|Rame|Gocce
@@ -61,7 +61,7 @@ ZANZARIERA|Rete|Letto|Punture|Malaria
 BANCONE|Negozio|Commesso|Bar|Servire
 COLTELLINO|Tasca|Svizzero|Lama|Pieghevole
 CATINO|Acqua|Lavare|Bacinella|Piedi
-PARASOLE|Sole|Spiaggia|Ombra|Sabbia
+PARASOLE|Sole|Spiaggia|Ombra|Bagnino
 FERMACAPELLI|Capelli|Fermaglio|Nero|Sottile
 PETTINESSA|Capelli|Flamenco|Mantiglia|Ornamento
 TORCHIO|Schiacciare|Uva|Olio|Pressa
@@ -110,12 +110,12 @@ KITESURF|Aquilone|Tavola|Vento|Salti
 SOFTBALL|Mazza|Palla|Baseball|Lanciare
 MOTOCROSS|Moto|Fango|Salti|Circuito
 RALLY|Auto|Copilota|Sterrato|Dakar
-KART|Circuito|Piccolo|Gara|Kartodromo
+KART|Circuito|Piccolo|Gara|Volante
 ARRAMPICATA|Roccia|Corda|Parete|Appigli
 SPELEOLOGIA|Grotte|Torcia|Casco|Esplorare
 LANCIO|Aereo|Saltare|Caduta libera|Paracadute
 BUNGEE|Corda|Saltare|Ponte|Elastico
-GUARDALINEE|Bandierina|Calcio|Linea|Arbitro
+GUARDALINEE|Bandierina|Calcio|Linea|Assistente
 PANCHINARO|Panchina|Cambio|Sostituto|Squadra
 SUPPORTER|Fan|Curva|Fede|Stadio
 OFFSIDE|Calcio|Attaccante|Bandierina|Regola
@@ -147,7 +147,7 @@ GLUTEO|Sedere|Sedersi|Muscolo|Natica
 LARINGE|Gola|Voce|Corde vocali|Pomo d'Adamo
 CISTIFELLEA|Bile|Calcoli|Fegato|Organo
 CORNEA|Occhio|Trasparente|Lente|Trapianto
-UGOLA|Gola|Pendente|Palato|Campanella
+UGOLA|Tonsille|Pendente|Palato|Campanella
 LEGAMENTO|Ginocchio|Rottura|Crociato|Articolazione
 PACEMAKER|Cuore|Battito|Elettrico|Impianto
 INALATORE|Asma|Respirare|Spray|Polmoni
@@ -169,15 +169,15 @@ ELLISSE|Ovale|Orbita|Curva|Pianeta
 SPIRA|Lumaca|Girare|Vortice|Molla
 PARABOLA|Curva|Lancio|Gesù|Antenna
 DIAGONALE|Linea|Inclinata|Angolo|Quadrato
-ANGOLO RETTO|Novanta gradi|Squadra|Angolo|Perpendicolare
+ANGOLO RETTO|Novanta gradi|Squadra|Quadrato|Perpendicolare
 FLUORO|Denti|Dentifricio|Gas|Elemento
 ARGON|Gas nobile|Elemento|Lampadina|Inerte
-KALIUM|Banana|Elemento|K|Minerale
+KALIUM|Banana|Elemento|Elettrolita|Minerale
 SILICIO|Chip|Valle|Sabbia|Elemento
 CALCESTRUZZO|Cemento|Costruzione|Armato|Grigio
 BITUME|Strada|Nero|Catrame|Via
 CRISTALLO|Finestra|Trasparente|Rompere|Murano
-SATIN|Tessuto|Lucido|Satinato|Liscio
+SATIN|Tessuto|Lucido|Seta|Liscio
 BLU COBALTO|Blu|Metallo|Elemento|Batteria
 MAGNESIO|Minerale|Elemento|Crampi|Metallo
 TALCO|Polvere|Neonato|Morbido|Minerale
@@ -213,7 +213,7 @@ CIPOLLINA|Verde|Cipolla|Erba|Sottile
 FAGIOLINO|Verde|Fagiolo|Legume|Sottile
 PASTA SFOGLIA|Pasta|Strati|Burro|Croissant
 MOUSSE|Cioccolato|Spuma|Dessert|Soffice
-PANNA COTTA|Dessert|Stampo|Caramello|Panna
+PANNA COTTA|Dessert|Stampo|Caramello|Vaniglia
 SASHIMI|Pesce|Crudo|Giappone|Soia
 SOUFFLE|Uovo|Forno|Gonfia|Francese
 GULASCH|Ungheria|Stufato|Paprika|Carne

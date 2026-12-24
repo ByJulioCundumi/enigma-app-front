@@ -38,13 +38,13 @@ MATRIZ|Tabela|Linhas|Colunas|Álgebra
 VETOR|Seta|Direção|Módulo|Sentido
 PARCELA|Soma|Termo|Número|Adição
 ÍMPAR|Número|Não divisível|Um|Três
-ARTIGO|Gramática|O|A|Determinante
+ARTIGO|Gramática|Definido|Feminino|Determinante
 SUJEITO|Gramática|Oração|Verbo|Predicado
 SIGLA|Letras|ONU|Iniciais|Abreviar
 ABREVIATURA|Encurtar|Ponto|Etc|Palavra
 ANGLICISMO|Palavra|Inglês|Empréstimo|Estrangeira
 GERÚNDIO|Verbo|Ando|Endo|Forma
-INFINITIVO|Verbo|Ar|Er|Ir
+INFINITIVO|Verbo|Cantar|Comer|Partir
 IMPERATIVO|Modo|Verbo|Ordem|Mandato
 PRETÉRITO|Tempo|Verbo|Passado|Perfeito
 CONDICIONAL|Tempo|Verbo|Ria|Hipótese

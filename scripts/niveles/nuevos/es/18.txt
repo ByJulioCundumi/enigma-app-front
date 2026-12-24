@@ -75,10 +75,10 @@ LLEVAR A CENAR|Invitar|Restaurante|Cita|Noche
 QUEDAR EN NADA|Fracasar|Olvidarse|Humo|Nada
 QUEDAR ULTIMO|Carrera|Perder|Farolillo|Cola
 SUBIR UNA FOTO|Redes|Publicar|Móvil|Instagram
-SUBIR DE PESO|Engordar|Kilos|Báscula|Comer
+SUBIR DE PESO|Engordar|Kilos|Báscula|Dulces
 SUBIR A BORDO|Barco|Avión|Embarcar|Pasajero
 SUBIR EL ANIMO|Alegrar|Animar|Consolar|Moral
-BAJAR DE PESO|Adelgazar|Dieta|Kilos|Báscula
+BAJAR DE PESO|Adelgazar|Dieta|Kilos|Gimnasio
 BAJAR AL BAR|Café|Vecino|Caña|Esquina
 COGER UN AVION|Volar|Aeropuerto|Viaje|Embarcar
 COGER EL RITMO|Adaptarse|Música|Compás|Acostumbrarse
@@ -127,7 +127,7 @@ A NADO|Nadar|Cruzar|Agua|Brazadas
 A REMO|Barca|Lago|Remar|Brazos
 A VELA|Barco|Viento|Mar|Navegar
 A PILAS|Juguete|Linterna|Batería|Mando
-A CUERDA|Reloj|Juguete|Girar|Antiguo
+A CUERDA|Reloj|Juguete|Girar|Sin pilas
 A DISTANCIA|Lejos|Online|Mando|Remoto
 A CREDITO|Préstamo|Pagar|Deuda|Banco
 A TIENTAS|Oscuras|Tocar|Buscar|Ciegas
@@ -153,7 +153,7 @@ DE CHAQUETA|Traje|Formal|Americana|Elegante
 DE TACON|Zapatos|Alto|Fiesta|Mujer
 DE TIRANTES|Vestido|Hombros|Verano|Camiseta
 DE MANGA CORTA|Camisa|Verano|Brazos|Calor
-DE CUELLO ALTO|Jersey|Invierno|Cuello|Abrigo
+DE CUELLO ALTO|Jersey|Invierno|Cisne|Abrigo
 DE PUNTO|Lana|Tejer|Jersey|Agujas
 DE PANA|Pantalón|Tela|Rayas|Gruesa
 DE LINO|Tela|Fresco|Verano|Arrugas
@@ -171,7 +171,7 @@ DE BARRIO|Tienda|Cercano|Bar|Vecinos
 DE TODA LA VIDA|Siempre|Antiguo|Amigo|Tradicional
 DE PRONTO|De repente|Súbito|Sin aviso|Inesperado
 DE SOPETON|Repente|Golpe|Inesperado|Sorpresa
-DE UN TIRON|Seguido|Sin parar|Del tirón|Todo
+DE UN TIRON|Seguido|Sin parar|De golpe|Todo
 DE UNA SENTADA|Seguido|Libro|Serie|Sin levantarse
 DE UN TRAGO|Beber|Rápido|Vaso|Golpe
 DE UN SALTO|Brincar|Rápido|Levantarse|Bote
@@ -179,7 +179,7 @@ DE UN PLUMAZO|Rápido|Eliminar|Firma|Golpe
 DE LADO|Perfil|Dormir|Costado|Torcido
 DE PERFIL|Foto|Cara|Lado|Silueta
 DE OIDAS|Rumor|Escuchar|Saber|Contar
-DE MAS|Sobrar|Exceso|Extra|Demasiado
+DE MAS|Sobrar|Exceso|Extra|Sobrante
 DE MENOS|Faltar|Echar|Carencia|Poco
 DE CUENTO|Precioso|Hadas|Bonito|Fantasía
 DE RISA|Gracioso|Ridículo|Reír|Chiste
@@ -237,7 +237,7 @@ EN RUINAS|Destruido|Castillo|Viejo|Arruinado
 EN EL BOLSILLO|Pantalón|Llaves|Monedas|Guardar
 EN EL BOLSO|Cartera|Llevar|Dentro|Mujer
 EN LA MOCHILA|Libros|Espalda|Cole|Dentro
-EN EL MALETERO|Coche|Maletas|Atrás|Equipaje
+EN EL MALETERO|Coche|Maletas|Atrás|Rueda de repuesto
 EN EL ARMARIO|Ropa|Perchas|Guardar|Dormitorio
 EN EL CAJON|Guardar|Mueble|Dentro|Calcetines
 EN LA NEVERA|Frío|Comida|Guardar|Leche
@@ -247,7 +247,7 @@ CON SUEÑO|Bostezar|Cansado|Dormir|Ojos
 CON CALOR|Sudar|Verano|Abanico|Sol
 CON FIEBRE|Enfermo|Termómetro|Cama|Caliente
 CON MOCOS|Nariz|Pañuelo|Resfriado|Niño
-CON TOS|Garganta|Jarabe|Toser|Resfriado
+CON TOS|Garganta|Jarabe|Toser|Miel
 CON RESACA|Mañana|Beber|Cabeza|Agua
 CON AGUJETAS|Gimnasio|Músculos|Dolor|Ejercicio
 CON VELAS|Tarta|Cumpleaños|Romántico|Luz
@@ -295,7 +295,7 @@ SIN MUEBLES|Vacío|Piso|Alquiler|Desnudo
 SIN PAPEL|Baño|Rollo|Impresora|Faltar
 SIN CAMBIO|Billete|Monedas|Suelto|Pagar
 SIN FIN|Eterno|Interminable|Infinito|Siempre
-SIN MAS|Sin más|De repente|Simplemente|Nada
+SIN MAS|Ya está|De repente|Simplemente|Nada
 SIN RESPIRO|Sin parar|Agobio|Seguido|Intenso
 SIN FALTA|Seguro|Prometer|Sin excusa|Fijo
 SIN FRENO|Desbocado|Control|Velocidad|Sin parar
@@ -375,14 +375,14 @@ QUE PASA|Saludo|Problema|Ocurrir|Qué tal
 QUE MAS DA|Igual|Indiferente|Da igual|Lo mismo
 QUE DESCANSES|Dormir|Noche|Despedida|Cama
 QUE CUMPLAS|Cumpleaños|Años|Muchos más|Felicitar
-FELIZ FINDE|Viernes|Despedida|Sábado|Descanso
+FELIZ FINDE|Viernes|Despedida|Sábado|Por fin
 FELIZ CUMPLE|Tarta|Velas|Años|Felicitar
-MUCHO ANIMO|Fuerza|Apoyo|Ánimo|Vamos
+MUCHO ANIMO|Fuerza|Apoyo|Tú puedes|Vamos
 MUCHA SUERTE|Desear|Examen|Dedos cruzados|Éxito
-HASTA NUNCA|Adiós|Enfado|Nunca más|Portazo
+HASTA NUNCA|Adiós|Enfado|Ruptura|Portazo
 CHAO|Adiós|Italiano|Despedida|Hasta luego
 ADIOS|Despedida|Mano|Irse|Hasta luego
-HOLA|Saludo|Llegar|Mano|Buenas
+HOLA|Saludo|Llegar|Mano|Teléfono
 BUENAS|Saludo|Entrar|Hola|Tienda
 UN SALUDO|Correo|Despedida|Cordial|Atentamente
 UN ABRAZO|Brazos|Cariño|Apretar|Despedida
@@ -395,7 +395,7 @@ ESPERA|Aguardar|Parar|Momento|Quieto
 UN SEGUNDO|Momento|Instante|Espera|Rápido
 YA VALE|Basta|Suficiente|Parar|Hartazgo
 BASTA|Parar|Suficiente|Stop|Se acabó
-CALLA|Silencio|Boca|Cállate|Chis
+CALLA|Silencio|Boca|Shh|Chis
 OIGA|Llamar|Atención|Usted|Perdone
 PERDONE|Usted|Disculpe|Educado|Atención
 DIGAME|Teléfono|Contestar|Escuchar|Usted
@@ -435,7 +435,7 @@ COLGADOR|Llaves|Pared|Gancho|Ropa
 INSECTICIDA|Spray|Mosquitos|Bichos|Veneno
 MATAMOSCAS|Moscas|Golpe|Pala|Verano
 RATONERA|Ratón|Queso|Trampa|Cepo
-BOLI|Escribir|Tinta|Bolígrafo|Azul
+BOLI|Escribir|Tinta|Bic|Azul
 PUNTO LIMPIO|Reciclar|Muebles|Residuos|Llevar
 TIESTO|Planta|Maceta|Barro|Balcón
 DAR UN BOCADO|Morder|Probar|Comer|Diente
@@ -452,7 +452,7 @@ PONER LA BASE|Fundamento|Empezar|Pilar|Cimiento
 PONER LA ROPA|Vestir|Lavadora|Colgar|Armario
 PONER TIRITAS|Herida|Corte|Rodilla|Botiquín
 TENER CARA|Jeta|Descaro|Morro|Fresco
-TENER PINTA|Parecer|Aspecto|Buena pinta|Apariencia
+TENER PINTA|Parecer|Aspecto|Prometer|Apariencia
 ESTAR A TOPE|Lleno|Máximo|Ocupado|Energía
 ESTAR DE PASO|Breve|Viaje|Temporal|Visita
 ESTAR FLOJO|Débil|Cansado|Sin fuerzas|Pocos ánimos
@@ -460,15 +460,15 @@ ESTAR FINO|Acertado|Lúcido|Bien|Agudo
 ESTAR GORDO|Peso|Kilos|Dieta|Barriga
 ESTAR DELGADO|Flaco|Peso|Fino|Esbelto
 LLEVAR A CASA|Acompañar|Coche|Volver|Hogar
-BAJAR A POR PAN|Panadería|Barra|Mañana|Recado
+BAJAR A POR PAN|Panadería|Barra|Mañana|Barra caliente
 AL DERECHO|Correcto|Del revés|Bien puesto|Ropa
 AL PRINCIPIO|Inicio|Comienzo|Primero|Empezar
 AL ANOCHECER|Noche|Oscurecer|Tarde|Atardecer
-AL AÑO|Anual|Cumplir|Cada año|Por año
-AL MES|Mensual|Sueldo|Cada mes|Cuota
+AL AÑO|Anual|Cumplir|Doce meses|Enero
+AL MES|Mensual|Sueldo|Treinta días|Cuota
 AL PASO|Lento|Caminar|Caballo|Sin prisa
 AL GALOPE|Caballo|Rápido|Correr|Carrera
-AL DESNUDO|Desnudo|Sin ropa|Sincero|Verdad
+AL DESNUDO|Playa nudista|Sin ropa|Sincero|Verdad
 A LA CERVEZA|Pollo|Guiso|Cocinar|Rubia
 A MANO ALZADA|Votar|Dibujo|Levantar|Brazo
 A MOTOR|Barca|Máquina|Gasolina|Motorizado
@@ -480,7 +480,7 @@ A TRAGOS|Beber|Sorbos|Garganta|Vaso
 A PELLIZCOS|Pellizcar|Dedos|Piel|Comer
 A TROZOS|Pedazos|Cortar|Partir|Piezas
 DE TARDE|Siesta|Hora|Café|Merienda
-DE LUNES|Semana|Inicio|Pereza|Lunes
+DE LUNES|Semana|Inicio|Pereza|Tras el domingo
 DE LUTO|Negro|Muerte|Duelo|Pena
 DE CALLE|Ropa|Salir|Arreglado|Diario
 DE TECHO|Lámpara|Ventilador|Colgar|Arriba

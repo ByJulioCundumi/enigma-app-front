@@ -22,7 +22,7 @@ LAMPEDUSA|Insel|Italien|Der Leopard|Pelagische
 LESBOS|Insel|Griechenland|Sappho|Mytilini
 ITHAKA|Insel|Griechenland|Odysseus|Penelope
 CRUX|Sternbild|Südlich|Flagge|Kreuz des Südens
-KLEINER BÄR|Sternbild|Polarstern|Kleiner Wagen|Norden
+KLEINER BÄR|Sternbild|Polarstern|Sterne|Norden
 APOGÄUM|Umlaufbahn|Erdfern|Mond|Höchster Punkt
 PERSEIDEN|Sternschnuppen|August|Tränen|Laurentius
 HELIX|Spirale|Schraube|DNA|Wendel
@@ -44,7 +44,7 @@ KURZWORT|Buchstaben|UNO|Initialen|Abkürzen
 ABKÜRZUNG|Kürzen|Punkt|Usw|Wort
 ANGLIZISMUS|Wort|Englisch|Lehnwort|Fremd
 GERUNDIUM|Verb|Ing-Form|Nomen|Form
-INFINITIV|Verb|Grundform|En|Form
+INFINITIV|Verb|Grundform|Laufen|Form
 IMPERATIV|Modus|Verb|Befehl|Aufforderung
 PRÄTERITUM|Zeitform|Verb|Vergangenheit|Imperfekt
 KONDITIONAL|Modus|Verb|Würde|Hypothese
@@ -105,7 +105,7 @@ QUICHE|Kuchen|Herzhaft|Lothringen|Ei
 STROGANOFF|Gericht|Russisch|Sahne|Rind
 BORSCHTSCH|Suppe|Rote Bete|Ukraine|Rot
 PIEROGI|Teigtaschen|Polen|Gekocht|Kartoffel
-MOUSSAKA|Gericht|Griechenland|Aubergine|Bechamel
+MOUSSAKA|Gericht|Griechenland|Aubergine|Béchamel
 TABOULEH|Salat|Bulgur|Petersilie|Libanon
 SCHAWARMA|Fleisch|Spieß|Brot|Nahost
 SAMOSA|Teigtasche|Indien|Dreieckig|Frittiert

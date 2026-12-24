@@ -38,7 +38,7 @@ MATRIX|Table|Rows|Columns|Algebra
 VECTOR|Arrow|Direction|Magnitude|Sense
 ADDEND|Addition|Term|Number|Sum
 ODD NUMBER|Integer|Not divisible|One|Three
-ARTICLE|Grammar|The|A|Determiner
+ARTICLE|Grammar|The|Indefinite|Determiner
 NOMINATIVE|Grammar|Subject case|Verb|Predicate
 INITIALISM|Letters|UN|Initials|Shorten
 ABBREVIATION|Shorten|Period|Etc|Word

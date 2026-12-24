@@ -42,9 +42,9 @@ BAREIN|Golfo|Isla|Manama|Fórmula 1
 BIELORRUSIA|Minsk|Europa|Bosques|Lukashenko
 BOSNIA|Sarajevo|Balcanes|Mostar|Puente
 CABO VERDE|Islas|Atlántico|Morna|Praia
-CHAD|Yamena|Lago|Sahel|Africa
+CHAD|Yamena|Lago|Sahel|África
 ESLOVENIA|Liubliana|Bled|Alpes|Europa
-GUINEA|Conakry|Africa|Oeste|Bauxita
+GUINEA|Conakry|África|Oeste|Bauxita
 KAZAJISTAN|Astaná|Estepa|Baikonur|Asia
 KOSOVO|Pristina|Balcanes|Joven|Europa
 LUXEMBURGO|Gran ducado|Europa|Bancos|Pequeño
@@ -55,7 +55,7 @@ MOLDAVIA|Chisinau|Vino|Rumanía|Europa
 MONTENEGRO|Podgorica|Kotor|Adriático|Balcanes
 SAN MARINO|Titano|Microestado|Italia|República
 SEYCHELLES|Islas|Índico|Playas|Victoria
-SIERRA LEONA|Freetown|Diamantes|Africa|Oeste
+SIERRA LEONA|Freetown|Diamantes|África|Oeste
 SRI LANKA|Colombo|Té|Isla|Ceilán
 UZBEKISTAN|Taskent|Samarcanda|Ruta de la seda|Asia
 MINSK|Bielorrusia|Capital|Avenidas|Europa
@@ -63,7 +63,7 @@ SARAJEVO|Bosnia|Capital|Asedio|Olimpiadas 84
 SOFIA|Bulgaria|Capital|Vitosha|Catedral
 KINGSTON|Jamaica|Capital|Reggae|Bob Marley
 BEIRUT|Líbano|Capital|Mediterráneo|Cedros
-TRIPOLI|Libia|Capital|Mediterráneo|Africa
+TRIPOLI|Libia|Capital|Mediterráneo|África
 RIGA|Letonia|Capital|Art nouveau|Báltico
 MANAGUA|Nicaragua|Capital|Lago|Volcán
 ASUNCION|Paraguay|Capital|Río|Guaraní
@@ -79,7 +79,7 @@ ANKARA|Turquía|Capital|Atatürk|Anatolia
 TEHERAN|Irán|Capital|Elburz|Bazar
 BAGDAD|Irak|Capital|Tigris|Mil y una noches
 RIAD|Arabia Saudí|Capital|Desierto|Rascacielos
-KABUL|Afganistán|Capital|Montañas|Hindu Kush
+KABUL|Afganistán|Capital|Montañas|Hindú Kush
 ISLAMABAD|Pakistán|Capital|Mezquita|Planificada
 CANBERRA|Australia|Capital|Planificada|Lago
 WELLINGTON|Nueva Zelanda|Capital|Viento|Puerto
@@ -184,7 +184,7 @@ ULTRAVIOLETA|Sol|Rayos|Quemadura|Morado
 RAYOS X|Radiografía|Huesos|Röntgen|Médico
 MECHERO|Bunsen|Llama|Gas|Encendedor
 TUBO DE ENSAYO|Vidrio|Laboratorio|Química|Gradilla
-VITAMINA|Naranja|Salud|C|Nutriente
+VITAMINA|Naranja|Salud|Cítricos|Nutriente
 CERUMEN|Oído|Cera|Bastoncillo|Amarillo
 ERUCTO|Gases|Boca|Bebé|Ruido
 HORMIGUEO|Dormido|Pierna|Cosquilleo|Pinchazos

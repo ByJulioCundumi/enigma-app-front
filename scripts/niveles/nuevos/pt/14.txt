@@ -13,7 +13,7 @@ SOPRAR VELAS|Bolo|Aniversário|Desejo|Fogo
 FAZER PEDIDO|Estrela cadente|Velas|Soprar|Gênio
 CHEESECAKE|Sobremesa|Cremoso|Forno|Biscoito
 PANQUEQUINHA|Xarope|Café da manhã|Frigideira|Pilha
-SUCO BATIDO|Batido|Fruta|Liquidificador|Saudável
+SUCO BATIDO|Gelado|Fruta|Liquidificador|Saudável
 CAFÉ PURO|Xícara|Preto|Sem leite|Expresso
 CAFÉ PINGADO|Café|Leite|Pouco|Xícara
 CHÁ VERDE|Infusão|Japão|Folhas|Xícara
@@ -57,7 +57,7 @@ FERVER ÁGUA|Bolhas|Cem graus|Chaleira|Massa
 PELAR BATATA|Faca|Casca|Cozinha|Purê
 BATER OVOS|Garfo|Omelete|Tigela|Gemas
 FRITAR OVO|Frigideira|Óleo|Gema|Chiar
-UNTAR O PÃO|Manteiga|Faca|Torrada|Geleia
+UNTAR O PÃO|Manteiga|Faca|Torrada|Fatia
 ESPREMER|Laranja|Suco|Apertar|Limão
 RALAR QUEIJO|Ralador|Massa|Pizza|Gratinar
 PROVAR SOPA|Colher|Sabor|Quente|Soprar
@@ -80,7 +80,7 @@ CONTAR NOTAS|Dinheiro|Moedas|Caixa|Reais
 GASTAR GRANA|Compras|Cartão|Caro|Esbanjar
 BARBADA|Barato|Oferta|Sorte|Ocasião
 NOTINHA|Compra|Caixa|Papel|Preço
-CÓDIGO PIN|Cartão|Código|Número|Segredo
+CÓDIGO PIN|Cartão|Quatro dígitos|Número|Segredo
 RECLAMAÇÃO|Queixa|Protestar|Livro|Cliente
 FAZER A CAMA|Lençóis|Travesseiro|Manhã|Arrumar
 PÔR NO VARAL|Prendedores|Roupa|Máquina|Secar
@@ -94,8 +94,8 @@ FECHAR PORTA|Chave|Sair|Maçaneta|Trinco
 ABRIR JANELA|Ar|Ventilar|Calor|Vidro
 DIM DOM|Campainha|Porta|Visita|Botão
 CÓPIA DA CHAVE|Chaveiro|Duplicado|Argola|Porta
-JANELÃO|Janela|Grande|Luz|Vidro
-TELA DE JANELA|Mosquitos|Janela|Rede|Verão
+JANELÃO|Vista|Grande|Luz|Vidro
+TELA DE JANELA|Mosquitos|Insetos|Rede|Verão
 CARPETE|Chão|Tapete|Hotel|Fiapos
 BENJAMIM|Tomada|Cabo|Longe|Extensão
 SOLVENTE|Tinta|Químico|Cheiro|Limpar
@@ -119,7 +119,7 @@ PENTEAR|Pente|Cabelo|Espelho|Risca
 MAQUIAR|Espelho|Rímel|Batom|Rosto
 DESPIR|Roupa|Tirar|Chuveiro|Pele
 LAQUÊ|Cabelo|Spray|Penteado|Fixar
-GEL DE CABELO|Cabelo|Gel|Brilho|Penteado
+GEL DE CABELO|Fixar|Gel|Brilho|Penteado
 BLUSH|Bochechas|Maquiagem|Rosa|Pincel
 SOMBRA DE OLHO|Pálpebra|Maquiagem|Cor|Pincel
 FILTRO SOLAR|Praia|Proteção|Queimadura|Sol
@@ -143,7 +143,7 @@ ORTODONTIA|Dentes|Ferros|Tortos|Dentista
 APARELHO|Dentes|Fios|Adolescente|Sorriso
 OLHO ROXO|Golpe|Soco|Inchado|Violeta
 NARIZ TORTO|Golpe|Sangue|Osso|Bolada
-DOR DE BARRIGA|Barriga|Comer muito|Cólica|Chá
+DOR DE BARRIGA|Banheiro|Comer muito|Cólica|Chá
 ESTAR DOENTE|Febre|Cama|Médico|Gripe
 ATESTADO|Médico|Trabalho|Doente|Faltar
 PEGAR FRIO|Resfriado|Inverno|Casaco|Espirro
@@ -250,7 +250,7 @@ PÔR MÚSICA|Canção|Caixa de som|Dançar|Playlist
 FAZER COMPRAS|Lojas|Sacolas|Roupa|Shopping
 IR AO BOTECO|Bar|Chope|Amigos|Petiscos
 PEGAR ESTRADA|Mala|Férias|Carro|Destino
-PIQUENICAR|Campo|Toalha|Cesta|Sanduíches
+PIQUENICAR|Campo|Toalha|Cesta|Comer na relva
 IR À PRAIA|Areia|Mar|Toalha|Verão
 IR À ACADEMIA|Pesos|Exercício|Suar|Mensalidade
 IR À ESCOLA|Mochila|Crianças|Aula|Manhã
@@ -275,7 +275,7 @@ CHEGAR TARDE|Atraso|Relógio|Desculpa|Pontual
 CHEGAR CEDO|Antes|Esperar|Pontual|Adiantado
 PERDER CHAVES|Procurar|Bolso|Chaveiro|Porta
 FREAR BRUSCO|Pedal|Chiado|Parar|Carro
-BUZINAR|Buzina|Carro|Trânsito|Bi bi
+BUZINAR|Barulho|Carro|Trânsito|Bi bi
 LAVAR O CARRO|Esponja|Sabão|Mangueira|Brilho
 FURAR PNEU|Prego|Pneu|Ar|Bicicleta
 TROCAR PNEU|Macaco|Estepe|Furo|Chave
@@ -336,7 +336,7 @@ TIRAR FOTOS|Câmera|Lembranças|Flash|Viagem
 TIRAR SELFIE|Celular|Foto|Rosto|Sorriso
 FOTO DE GRUPO|Todos|Sorrir|Turma|Xis
 FAZER LIGAÇÃO|Telefone|Discar|Número|Falar
-PÔR NA TOMADA|Bateria|Tomada|Cabo|Carregador
+PÔR NA TOMADA|Bateria|Celular|Cabo|Carregador
 POSTAR FOTO|Redes|Instagram|Publicar|Curtidas
 APAGAR FOTO|Lixeira|Galeria|Feia|Eliminar
 CURTIR|Coração|Foto|Redes|Joinha
@@ -375,7 +375,7 @@ AFILHADO|Padrinho|Batizado|Madrinha|Criança
 COMUNHÃO|Igreja|Criança|Terno|Primeira
 BODAS DE OURO|Cinquenta|Anos|Casados|Aniversário
 SOBRENOME|Nome|Família|Silva|Último
-PRIMEIRO NOME|Batismo|Chamar|Pessoa|Primeiro
+PRIMEIRO NOME|Batismo|Chamar|Pessoa|Apelido
 ALCUNHA|Apelido|Brincadeira|Chamar|Amigos
 DAR UM ABRAÇO|Braços|Carinho|Apertar|Amigo
 DAR UM BEIJO|Lábios|Bochecha|Carinho|Smack
@@ -432,7 +432,7 @@ DAR OUVIDOS|Escutar|Atender|Conselho|Ouvir
 FAZER AMIGOS|Conhecer|Escola|Simpatia|Novos
 FAZER BARULHO|Vizinhos|Incomodar|Alto|Golpes
 TRAPACEAR|Jogo|Mentir|Copiar|Cola
-CONTAR PIADAS|Engraçado|Rir|Humor|Contar
+CONTAR PIADAS|Engraçado|Rir|Humor|Plateia
 FAZER CARETAS|Cara|Língua|Palhaço|Crianças
 FAZER XIXI|Banheiro|Urinar|Criança|Vontade
 FAZER DEVER|Casa|Caderno|Professor|Tarde
@@ -470,15 +470,15 @@ PRESÉPIO|Manjedoura|Natal|Figuras|Menino Jesus
 DAR UMA MÃO|Ajudar|Favor|Colaborar|Amigo
 ANOTAR|Aula|Caderno|Escrever|Professor
 TOMAR AR|Respirar|Janela|Pulmões|Calma
-LIGAR A TV|Controle|Sofá|Ligar|Programa
+LIGAR A TV|Controle|Sofá|Botão|Programa
 LIGAR O RÁDIO|Emissora|Carro|Escutar|Notícias
 AFIVELAR|Cinto|Botões|Casaco|Carro
-PINTAR CABELO|Tinta|Cabelo|Cor|Brancos
+PINTAR CABELO|Tinta|Salão|Cor|Brancos
 DEIXAR BARBA|Homem|Pelo|Rosto|Sem barbear
 ASSOAR|Nariz|Lenço|Meleca|Resfriado
-TER SOLUÇO|Hic|Susto|Água|Diafragma
+TER SOLUÇO|Hic|Susto|Água|Prender a respiração
 TER FEBRE|Termômetro|Calor|Doente|Graus
-DE RESSACA|Dor de cabeça|Festa|Manhã|Álcool
+DE RESSACA|Dor de cabeça|Festa|Manhã|Dia seguinte
 CIÚMES|Inveja|Casal|Insegurança|Verde
 FAZER ANOS|Bolo|Festa|Velas|Idade
 ENCHER BALÕES|Festa|Ar|Soprar|Cores
@@ -493,7 +493,7 @@ NO ESCURO|Sem luz|Apagão|Noite|Lanterna
 PONTA DOS PÉS|Dedos|Silêncio|Bailarina|Sem barulho
 SEM QUERER|Acidente|Desculpa|Sem culpa|Desastrado
 ZOEIRA|Piada|Rir|Não é sério|Brincadeira
-É CLARO|Claro|Sim|Óbvio|Com certeza
+É CLARO|Evidente|Sim|Óbvio|Com certeza
 NEM PENSAR|Não|Nunca|Jamais|Recusar
 AINDA BEM|Alívio|Ufa|Sorte|Tranquilo
 QUE NOJO|Eca|Nojento|Comida|Careta

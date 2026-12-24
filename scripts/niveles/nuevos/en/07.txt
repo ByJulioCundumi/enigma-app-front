@@ -222,7 +222,7 @@ FANG|Tooth|Vampire|Wolf|Sharp
 PALM|Hand|Lines|Clap|Reading
 BELLY|Navel|Tummy|Eat|Paunch
 SCALP|Head|Hair|Skin|Itchy
-GRAY HAIR|Hair|White|Age|Silver
+GRAY HAIR|Grandpa|White|Age|Silver
 SIDEBURN|Hair|Cheek|Ear|Beard
 BLISTER|Skin|Shoe|Rubbing|Fluid
 BRUISE|Bump|Purple|Skin|Black and blue
@@ -272,8 +272,8 @@ BUTTERCUP|Flower|Yellow|Meadow|Chin
 ALOE|Plant|Gel|Burns|Skin
 AGAVE|Plant|Tequila|Mexico|Leaves
 ASPEN|Tree|Bark|White|Quaking
-BEECH|Tree|Forest|Beechnut|Wood
-ASH TREE|Tree|Wood|Bat|Leaves
+BEECH|Tree|Forest|Smooth bark|Wood
+ASH TREE|Baseball bat wood|Wood|Bat|Leaves
 HOLLY|Christmas|Berries|Red|Prickly
 YEW|Tree|Poison|Bow|Churchyard
 MAPLE|Tree|Canada|Syrup|Leaf
@@ -290,7 +290,7 @@ DODO|Bird|Extinct|Mauritius|Flightless
 JINGLE BELL|Bell|Cat|Christmas|Tinkle
 MAMBA|Snake|Black|Venom|Africa
 NEWT|Amphibian|Pond|Tail|Salamander
-ROE DEER|Deer|Small|Forest|Antlers
+ROE DEER|Bambi|Small|Forest|Antlers
 FALLOW DEER|Deer|Spots|Antlers|Park
 PANGOLIN|Scales|Ants|Ball|Africa
 WALLABY|Kangaroo|Small|Australia|Hop
@@ -367,7 +367,7 @@ TORPEDO|Submarine|Explosive|Water|Ship
 BAYONET|Gun|Blade|Soldier|Point
 PLASMA|State|Gas|Blood|Television
 FUSION|Join|Nucleus|Sun|Energy
-VOLT|Electricity|Unit|Voltage|Battery
+VOLT|Electricity|Unit|Watt|Battery
 WATT|Power|Unit|Light bulb|Electricity
 CALORIE|Energy|Food|Diet|Unit
 GRAM|Weight|Unit|Kilo|Scale
@@ -394,7 +394,7 @@ CHAPTER|Book|Part|Number|Title
 BOOKMARK|Book|Page|Read|Ribbon
 LETTERPRESS|Gutenberg|Books|Ink|Type
 VOWEL|A E I O U|Letter|Sound|Alphabet
-CONSONANT|Letter|B|Sound|Vowel
+CONSONANT|Letter|Syllable|Sound|Vowel
 SYLLABLE|Word|Sound|Divide|Stress
 PARENTHESIS|Sign|Aside|Open|Close
 QUOTATION|Cite|Sign|Text|Marks

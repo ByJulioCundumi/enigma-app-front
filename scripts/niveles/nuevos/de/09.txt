@@ -8,7 +8,7 @@ MÜLLER|Mühle|Mehl|Weizen|Mahlsteine
 AUSRUFER|Platz|Ankündigung|Stimme|Glocke
 HUTMACHER|Hüte|Verrückt|Alice|Laden
 SCHLEIFER|Messer|Schärfen|Pfeife|Rad
-KUTSCHER|Kutsche|Pferde|Zügel|Lenken
+KUTSCHER|Peitsche|Pferde|Zügel|Lenken
 KAPERFAHRER|Kaperbrief|Schiff|König|Beute
 BUKANIER|Pirat|Karibik|Tortuga|Räucherfleisch
 FECHTER|Degen|Duell|Geschickt|Fechten
@@ -89,7 +89,7 @@ KASTANIE|Baum|Stachelig|Herbst|Maronen
 BANANENBAUM|Baum|Bananen|Kanaren|Staude
 LINDE|Baum|Tee|Blüten|Beruhigend
 MANDELBAUM|Baum|Weiße Blüte|Februar|Mandeln
-HASEL|Baum|Nuss|Haselnüsse|Strauch
+HASEL|Baum|Nuss|Nutella|Strauch
 MAHAGONI|Holz|Rötlich|Möbel|Tropisch
 EBENHOLZ|Holz|Schwarz|Hart|Tasten
 WALNUSSBAUM|Baum|Nüsse|Holz|Möbel
@@ -103,14 +103,14 @@ CLOWNFISCH|Anemone|Orange|Nemo|Riff
 SPINNENTIER|Stachel|Gift|Wüste|Scheren
 KELLERASSEL|Rollt sich ein|Feucht|Karmin|Assel
 CHURRASCO|Fleisch|Glut|Argentinien|Grill
-SALMOREJO|Cordoba|Tomate|Brot|Kalt
+SALMOREJO|Córdoba|Tomate|Brot|Kalt
 KUTTELN|Madrid|Innereien|Kichererbsen|Scharf
 PANNA COTTA|Italien|Sahne|Nachtisch|Gelatine
 BAKLAVA|Türkei|Honig|Pistazie|Blätterteig
 DICKMILCH|Milch|Lab|Honig|Nachtisch
 TIAN|Frankreich|Gemüse|Provence|Auflauf
 BAGUETTE|Brot|Frankreich|Lang|Knusprig
-LAUGENBREZEL|Knoten|Salz|Bayern|Gebäck
+LAUGENBREZEL|Knoten|Salz|Bayern|Lauge
 BAGEL|Brot|Loch|New York|Ring
 KICHERPÜREE|Hummus|Tahini|Aufstrich|Libanon
 MISO|Japan|Soja|Suppe|Fermentiert
@@ -162,7 +162,7 @@ TUTE|Karten|Spanisches Blatt|Ansagen|Kneipe
 BRISCOLA|Karten|Trumpf|Blatt|Spiel
 BLACKJACK|Einundzwanzig|Karten|Kasino|Croupier
 TOTO|Wette|Fußball|Schein|Unentschieden
-BAHNENGOLF|Bahnen|Ball|Hindernisse|Schläger
+BAHNENGOLF|Bahnen|Ball|Hindernisse|Loch
 TISCHKICKER|Tisch|Stangen|Figuren|Kneipe
 FLIPPER|Automat|Kugel|Hebel|Punkte
 SPIELAUTOMAT|Automat|Münzen|Kasino|Drei Kirschen
@@ -181,10 +181,10 @@ STARTNUMMER|Nummer|Trikot|Rücken|Athlet
 ULTRAS|Fans|Radikal|Kurve|Pyrotechnik
 INFRAROT|Wärme|Fernbedienung|Unsichtbar|Licht
 ULTRAVIOLETT|Sonne|Strahlen|Sonnenbrand|Violett
-RÖNTGEN|Röntgenbild|Knochen|Strahlen|Arzt
+RÖNTGEN|Durchleuchten|Knochen|Strahlen|Arzt
 BUNSEN|Brenner|Flamme|Gas|Labor
 PROBENRÖHRE|Glas|Labor|Chemie|Ständer
-VITAMIN|Orange|Gesundheit|C|Nährstoff
+VITAMIN|Orange|Gesundheit|Zitrusfrucht|Nährstoff
 OHRENSCHMALZ|Ohr|Wachs|Wattestäbchen|Gelb
 RÜLPSER|Gas|Mund|Baby|Geräusch
 KRIBBELN|Eingeschlafen|Bein|Kitzeln|Nadeln

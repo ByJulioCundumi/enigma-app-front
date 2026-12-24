@@ -2,7 +2,7 @@ MOOSE|Wide antlers|Canada|Northern forest|Huge deer
 ANTELOPE|Savanna|Long horns|Runs fast|Herd
 BISON|Prairie|Hump|American buffalo|Woolly
 BUFFALO|Curved horns|Waterhole|Herd|Wild bovine
-SPERM WHALE|Toothed whale|Moby Dick|Huge head|Deep ocean
+SPERM WHALE|Largest hunter|Moby Dick|Huge head|Deep ocean
 CHAMELEON|Changes color|Long tongue|Reptile|Camouflage
 CAPYBARA|Giant rodent|River|South America|Calm
 JACKAL|Scavenger|Desert|Howls|Dog-like
@@ -20,7 +20,7 @@ FINCH|Small bird|Seeds|Sings|Darwin
 GERBIL|Small rodent|Pet|Desert|Cage
 HYENA|Laugh|Scavenger|Savanna|Spots
 FERRET|Pet|Long body|Playful|Burrow
-WILD BOAR|Tusks|Forest|Wild pig|Snout
+WILD BOAR|Tusks|Forest|Tusked hog|Snout
 JAGUAR|Feline|Spots|Amazon|Roar
 FIREFLY|Glows|Night|Insect|Green light
 MANATEE|Sea cow|Slow|Herbivore|Warm river
@@ -138,7 +138,7 @@ LICORICE|Black|Sweet|Root|Strip
 GUMMY|Candy|Gelatin|Bear|Colors
 ROSEMARY|Herb|Aromatic|Chicken|Shrub
 THYME|Herb|Aromatic|Small|Kitchen
-BAY LEAF|Leaf|Wreath|Stew|Victory
+BAY LEAF|Laurel|Wreath|Stew|Victory
 SAFFRON|Paella|Yellow|Pricey|Spice
 CUMIN|Spice|Seed|Chili|Curry
 CURRY|India|Yellow|Spices|Hot
@@ -147,14 +147,14 @@ SALAMI|Cold cut|Slices|Italy|Pizza
 KEBAB|Turkey|Meat|Pita bread|Spit
 BROTH|Soup|Hen|Hot|Bone
 STEW|Slow|Meat|Pot|Hearty
-MASH|Potato|Smooth|Mashed|Baby food
+MASH|Potato|Smooth|Puree|Baby food
 CHOP|Pork|Bone|Grill|Meat
 SIRLOIN|Tender meat|Beef|Steak|Pricey
 BREAST|Chicken|White meat|Grilled|Boneless
 THIGH|Chicken|Leg|Meat|Fried
 PANTRY|Kitchen|Cupboard|Food|Shelves
 VACUUM|Dust|Carpet|Noise|Clean
-ALARM CLOCK|Alarm|Morning|Clock|Rings
+ALARM CLOCK|Snooze|Morning|Bedside|Rings
 DUVET|Bed|Feathers|Warm|Covers
 DISH RACK|Plates|Dry|Kitchen|Sink
 DOORMAT|Entrance|Feet|Welcome|Door
@@ -170,7 +170,7 @@ SPATULA|Flip|Kitchen|Flat|Egg
 LADLE|Soup|Serve|Big|Long handle
 STRAINER|Holes|Pasta|Drain|Tea
 FUNNEL|Pour|Cone|Bottle|Liquid
-GRATER|Cheese|Grate|Holes|Carrot
+GRATER|Cheese|Shred|Holes|Carrot
 CAN OPENER|Can|Kitchen|Turn|Tool
 CORKSCREW|Wine|Cork|Spiral|Bottle
 MORTAR|Crush|Garlic|Stone|Pestle
@@ -252,7 +252,7 @@ JEWELER|Rings|Gold|Jewels|Workshop
 LUMBERJACK|Axe|Trees|Forest|Plaid shirt
 ANNOUNCER|Radio|Voice|Microphone|News
 DECKHAND|Ship|Sea|Knots|Crew
-MINER|Mine|Helmet|Coal|Pickaxe
+MINER|Pit|Helmet|Coal|Pickaxe
 MODEL|Runway|Fashion|Photos|Pose
 MUSICIAN|Instrument|Concert|Notes|Band
 NANNY|Babysit|Home|Parents|Mary Poppins
@@ -345,7 +345,7 @@ CHARANGO|Andes|Strings|Small|Bolivia
 QUENA|Andean flute|Cane|Wind|Peru
 SITAR|India|Strings|Ravi Shankar|Long neck
 METRONOME|Rhythm|Tick tock|Tempo|Musician
-SHEET MUSIC|Notes|Staff|Music|Read
+SHEET MUSIC|Notes|Staff|Pianist|Read
 BATON|Conductor|Orchestra|Little stick|Lead
 ARMPIT|Arm|Sweat|Deodorant|Tickles
 CHIN|Jaw|Face|Below|Dimple
@@ -357,7 +357,7 @@ RIBCAGE|Ribs|Chest|Bones|Protects
 FOREHEAD|Face|Top|Wrinkles|Eyebrows
 LARYNX|Voice box|Throat|Adam's apple|Vocal cords
 BONE|Skeleton|Dog|Calcium|Hard
-LIP|Mouth|Kiss|Lipstick|Red
+LIP|Mouth|Kiss|Smile|Red
 JAW|Chew|Bone|Mouth|Teeth
 CHEEK|Face|Blush|Kiss|Chubby
 NAPE|Neck|Behind|Head|Hair
@@ -477,7 +477,7 @@ GONDOLIER|Venice|Oar|Canal|Boat
 KAYAK|Paddle|River|Double blade|Narrow
 LIMO|Long|Luxury|Chauffeur|Celebrities
 TANK|Military|Cannon|Tracks|Armored
-CABLE CAR|Cabin|Cable|Mountain|Ascend
+CABLE CAR|Cabin|Ski resort|Mountain|Ascend
 TRAM|Rails|City|Electric|Wires
 SLEIGH|Snow|Reindeer|Santa|Bells
 SAILBOAT|Wind|Mast|Sea|Sail
@@ -487,7 +487,7 @@ CARRIAGE|Horses|Cinderella|Wheels|Old
 STAGECOACH|Wild West|Horses|Travelers|Bandits
 GURNEY|Hospital|Patient|Wheels|Carry
 EXCAVATOR|Building site|Bucket|Earth|Machine
-ROAD ROLLER|Asphalt|Roller|Roadwork|Flatten
+ROAD ROLLER|Asphalt|Heavy|Roadwork|Flatten
 CEMENT MIXER|Concrete|Spins|Building site|Truck
 PIN|Sewing|Prick|Round head|Thin metal
 THIMBLE|Sewing|Finger|Needle|Protect

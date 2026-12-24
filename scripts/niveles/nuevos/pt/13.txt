@@ -53,7 +53,7 @@ FLEXÕES|Braços|Chão|Exercício|Peito
 AGACHAMENTOS|Pernas|Agachar|Exercício|Glúteos
 ALONGAMENTO|Músculos|Antes|Flexibilidade|Ioga
 AGASALHO|Roupa|Esporte|Calça|Confortável
-MASSAGISTA|Costas|Mãos|Relaxar|Óleo
+MASSAGISTA|Costas|Mãos|Relaxar|Terapeuta
 DIETA|Comer|Peso|Emagrecer|Verdura
 DOR MUSCULAR|Dor|Músculos|Dia seguinte|Exercício
 RESSACA|Álcool|Dor de cabeça|Manhã|Festa
@@ -66,10 +66,10 @@ FACE SHIELD|Rosto|Vírus|Cobrir|Médico
 FIO DENTAL|Dentes|Entre|Limpar|Dentista
 OLHEIRAS|Olhos|Sono|Escuras|Cansaço
 COVINHAS|Bochechas|Sorriso|Buraco|Rosto
-CABEÇA LISA|Cabeça|Sem cabelo|Brilho|Lâmina
+CABEÇA LISA|Raspada|Sem cabelo|Brilho|Lâmina
 PRENDEDOR|Cabelo|Borracha|Rabo de cavalo|Prender
 VERNIZ DE UNHA|Unhas|Cor|Dedos|Manicure
-CORTA UNHAS|Unhas|Cortar|Pequeno|Higiene
+CORTA UNHAS|Manicure|Cortar|Pequeno|Higiene
 TOALHEIRO|Banheiro|Pendurar|Parede|Secar-se
 MOUSEPAD|Mouse|Mesa|Baixo|Pequeno
 SOLA DO PÉ|Cócegas|Chão|Caminhar|Embaixo
@@ -111,14 +111,14 @@ PAINEL SOLAR|Telhado|Sol|Energia|Placa
 REPRESA|Rio|Água|Reservatório|Muro
 POSTE DE LUZ|Rua|Cabos|Madeira|Alto
 BUEIRO|Cano|Ratos|Subterrâneo|Água suja
-PERNA DE PAU|Pirata|Perna|Madeira|Manco
+PERNA DE PAU|Pirata|Capitão|Madeira|Manco
 CAVEIRA|Crânio|Pirata|Osso|Halloween
 ESTACA|Vampiro|Madeira|Cravar|Ponta
 POÇÃO|Bruxa|Mágica|Caldeirão|Beber
 FEITIÇO|Magia|Bruxa|Varinha|Encanto
-CARETA|Rosto|Fantasia|Esconder|Carnaval
+CARETA|Rosto|Fantasia|Esconder|Feia
 MASCARILHA|Olhos|Máscara|Zorro|Carnaval
-TAPA OLHO|Olho|Pirata|Tapar|Costurar
+TAPA OLHO|Remendo preto|Pirata|Tapar|Costurar
 FAMÍLIA|Pais|Filhos|Irmãos|Casa
 PARENTE|Família|Tio|Primo|Sangue
 GÊMEAS|Iguais|Irmãs|Nascer|Mesmo dia
@@ -157,7 +157,7 @@ EMBALAGEM|Proteger|Pacote|Fita|Envio
 ENDEREÇO|Rua|Número|Envelope|Casa
 CEP|Número|Carta|Cidade|Envelope
 ENCOMENDA|Loja online|Comprar|Pacote|Esperar
-ENTREGA|Entregador|Pacote|Receber|Domicílio
+ENTREGA|Correio|Pacote|Receber|Domicílio
 COMPOTA|Maçã|Cozida|Purê|Sobremesa
 LARANJADA|Laranja|Espremer|Copo|Café da manhã
 XAROPE|Árvore|Doce|Panquecas|Líquido
@@ -196,7 +196,7 @@ CORANTE|Cor|Comida|Gotas|Artificial
 AMIDO DE MILHO|Farinha|Maizena|Engrossar|Molho
 POTINHO|Vasilha|Cereais|Redondo|Sopa
 TAMPA|Panela|Cobrir|Cozinha|Vapor
-POTE PLÁSTICO|Plástico|Comida|Guardar|Marmita
+POTE PLÁSTICO|Tampa|Comida|Guardar|Marmita
 PAPEL PRATA|Alumínio|Embrulhar|Sanduíche|Brilhante
 PVC FILME|Plástico|Transparente|Embrulhar|Cozinha
 PALITO|Dentes|Restaurante|Madeira|Fino
@@ -231,7 +231,7 @@ CAIXA POSTAL|Mensagem|Ligação|Secretária|Gravar
 TOQUE|Ligação|Som|Celular|Melodia
 VIBRAÇÃO|Celular|Tremor|Silêncio|Zumbido
 MODO AVIÃO|Celular|Desconectar|Voo|Ajustes
-PRINT DE TELA|Tela|Imagem|Salvar|Capturar
+PRINT DE TELA|Tela|Imagem|Salvar|Botões
 ÁLBUM|Fotos|Lembranças|Disco|Páginas
 FILTRO|Foto|Efeito|Redes|Café
 ZOOM|Aproximar|Câmera|Ampliar|Lente
@@ -246,7 +246,7 @@ FOLHA SULFITE|Papel|Branco|Impressora|Página
 ANTIVÍRUS|Computador|Proteger|Programa|Ameaça
 ASSUNTO|E-mail|Título|Tema|Mensagem
 DESTINATÁRIO|E-mail|Carta|Recebe|Pessoa
-ANEXAR|E-mail|Arquivo|Clipe|Enviar
+ANEXAR|E-mail|Arquivo|Clipe|Juntar arquivo
 ENVIAR|Mandar|E-mail|Botão|Mensagem
 ENCAMINHAR|E-mail|De novo|Mensagem|Passar
 DELETAR|Eliminar|Borracha|Lixeira|Tecla

@@ -11,7 +11,7 @@ HALLO|Telefon|Abheben|Anruf|Grüß
 WER IST DA|Klingel|Tür|Anruf|Frage
 HÖRE NICHTS|Telefon|Lärm|Netz|Lauter
 FUNKLOCH|Anruf|Netz|Abbrechen|Handy
-WIE SPÄT|Uhr|Frage|Zeit|Spät
+WIE SPÄT|Uhr|Frage|Zeit|Zeiger
 WIE GEHTS|Gruß|Befinden|Frage|Freund
 WIE VIEL|Preis|Laden|Geld|Frage
 WO WOHNST DU|Haus|Adresse|Frage|Viertel
@@ -24,7 +24,7 @@ NA KLAR|Sicher|Annehmen|Logisch|Ja
 SCHON FERTIG|Beendet|Bereit|Ende|Erledigt
 NOCHMAL|Wiederholen|Erneut|Zugabe|Zurück
 EIN ANDERMAL|Später|Verschieben|Morgen|Ausrede
-BIS BALD|Abschied|Wiederkommen|Tschüss|Bald
+BIS BALD|Abschied|Wiederkommen|Tschüss|Wir sehen uns
 GUTE GENESUNG|Krank|Gesundheit|Wunsch|Grippe
 SCHLAF GUT|Nacht|Bett|Gute Nacht|Wunsch
 SCHÖNES WE|Freitag|Abschied|Samstag|Ruhe
@@ -37,7 +37,7 @@ KOMM HER|Rufen|Näher|Hund|Kind
 SCHAU MAL|Augen|Sehen|Guck|Zeigen
 HÖR ZU|Ohr|Achtung|Hören|Still
 DU|Rufen|Achtung|Entschuldigung|Hey
-BEEIL DICH|Schnell|Spät|Rennen|Los
+BEEIL DICH|Schnell|Spät|Rennen|Zack zack
 HALT DEN MUND|Ruhe|Mund|Psst|Lärm
 ESSEN KOMMEN|Tisch|Essen|Rufen|Teller
 AB IN DUSCHE|Wasser|Seife|Kinder|Schmutzig
@@ -79,7 +79,7 @@ ES IST FRISCH|Brise|Jacke|Herbst|Kühl
 MIESES WETTER|Regen|Grau|Wolken|Schirm
 TOLLES WETTER|Sonne|Spaziergang|Angenehm|Blauer Himmel
 ES REGNET|Wasser|Schirm|Wolken|Tropfen
-ES DONNERT|Gewitter|Lärm|Blitz|Himmel
+ES DONNERT|Gewitter|Lärm|Blitz|Hund hat Angst
 ES HAGELT|Eis|Körner|Gewitter|Auto
 ES WIRD DUNKEL|Abend|Finster|Laternen|Sonne
 SONNE GEHT AUF|Morgen|Dämmerung|Licht|Osten
@@ -157,7 +157,7 @@ BADEN GEHEN|Becken|Badeanzug|Kappe|Wasser
 TANZEN GEHEN|Musik|Disco|Partner|Nacht
 ZUM ITALIENER|Restaurant|Abend|Reservierung|Pizza
 ZUM BÄCKER|Brötchen|Semmel|Morgen|Besorgung
-SPÜLEN|Spüle|Seife|Schwamm|Geschirr
+SPÜLEN|Teller|Seife|Schwamm|Geschirr
 WÄSCHE HÄNGEN|Klammern|Leine|Sonne|Trocknen
 TISCH LEEREN|Teller|Aufräumen|Nach dem Essen|Tischdecke
 WISCHEN|Mopp|Eimer|Nass|Sauber
@@ -165,7 +165,7 @@ NEUE BIRNE|Licht|Lampe|Leiter|Durchgebrannt
 KÜHLSCHRANK|Kalt|Putzen|Essen|Abgelaufen
 WÄSCHEKORB|Schmutzig|Waschmaschine|Weide|Bad
 LICHT AN|Schalter|Dunkel|Lampe|Klick
-LICHTER AUS|Schalter|Schlafen|Dunkel|Sparen
+LICHTER AUS|Schalter|Schlafen|Dunkel|Gute Nacht
 MÜLL RUNTER|Tüte|Tonne|Abend|Treppe
 TÜR AUFMACHEN|Schlüssel|Klingel|Klinke|Eintreten
 BRILLE SUCHEN|Verlieren|Sehen|Kopf|Nachttisch
@@ -192,7 +192,7 @@ HUPKONZERT|Hupe|Auto|Tut|Stau
 KEIN SPRIT|Tank|Auto|Stehen|Tankstelle
 FÜHRERSCHEIN|Fahrschule|Prüfung|Fahren|Praxis
 NACH RECHTS|Richtung|Abbiegen|Seite|Hand
-NACH LINKS|Richtung|Abbiegen|Seite|Hand
+NACH LINKS|Richtung|Abbiegen|Seite|Herzseite
 HINTEN|Flur|Ende|Dahinter|Toilette
 EINE EINS|Note|Prüfung|Perfekt|Sehr gut
 SPICKEN|Spickzettel|Mogeln|Lehrer|Erwischt
@@ -232,7 +232,7 @@ PFIFF|Mund|Lippen|Rufen|Hund
 JACKE ABGEBEN|Mantel|Disco|Marke|Aufhängen
 AUFFORDERN|Partner|Tanzfläche|Einladen|Hand
 KUSSHAND|Hand|Pusten|Zuneigung|Abschied
-KOFFER WIEGEN|Koffer|Flughafen|Schalter|Gewicht
+KOFFER WIEGEN|Waage|Flughafen|Schalter|Gewicht
 FLUG VERPASST|Flugzeug|Spät|Flughafen|Gate
 TICKET KAUFEN|Schalter|Zug|Reise|Automat
 KARTE LESEN|Verloren|Straße|Richtung|Plan
@@ -250,7 +250,7 @@ SPIEL DREHEN|Spiel|Verlieren|Gewinnen|Finale
 EINWURF|Fußball|Linie|Hände|Ball
 PAUSENPFIFF|Fußball|Pause|Kabine|Viertelstunde
 FOUL PFEIFEN|Schiri|Pfeife|Fußball|Karte
-BALL WERFEN|Werfen|Ball|Hof|Spielen
+BALL WERFEN|Fangen|Ball|Hof|Spielen
 KIESELSTEINE|Steine|Fenster|Kinder|Klein
 IM TAKT|Parade|Rhythmus|Marschieren|Tanzen
 HUNDERUNDE|Hund|Leine|Straße|Haustier
@@ -279,10 +279,10 @@ VORGESTERN|Vergangenheit|Zwei Tage|Gestern|Vorher
 AM MONTAG|Woche|Erster|Arbeit|Anfang
 MANCHMAL|Ab und zu|Gelegentlich|Hin und wieder|Selten
 IMMER|Ständig|Jedes Mal|Ewig|Dauernd
-NIE|Niemals|Kein Mal|Leugnen|Null
+NIE|Nimmer|Kein Mal|Leugnen|Null
 TAGSÜBER|Licht|Sonne|Morgen|Hell
 AUF DIE MINUTE|Uhrzeit|Genau|Uhr|Pünktlich
-IN DER STADT|Stadt|Mitte|Platz|Straßen
+IN DER STADT|Hochhäuser|Mitte|Platz|Straßen
 DANEBEN|Nah|Bei|Nachbar|Dicht
 GEGENÜBER|Vorne|Straße|Gegenseite|Gesicht
 DRINNEN|Innen|Kiste|Haus|Rein
@@ -296,7 +296,7 @@ DAS DOPPELTE|Zweimal|Multiplizieren|Mehr|Paar
 EIN DUTZEND|Zwölf|Eier|Schachtel|Zahl
 EIN PAAR|Zwei|Schuhe|Socken|Pärchen
 EINE HANDVOLL|Hand|Wenig|Schließen|Menge
-ZU VIEL|Übermaß|Viel|Übertreiben|Übrig
+ZU VIEL|Übermaß|Überfüllt|Übertreiben|Übrig
 ZIEMLICH|Ausreichend|Viel|Recht|Ganz
 NICHTS|Null|Leer|Kein Ding|Nichtig
 ALLES|Komplett|Ganz|Total|Absolut
@@ -304,7 +304,7 @@ ETWAS|Ding|Bisschen|Frage|Unbestimmt
 NIEMAND|Keiner|Leer|Allein|Kein Einziger
 ALLE LEUTE|Jeder|Menschen|Personen|Welt
 JEDER|Pro Kopf|Verteilen|Einer|Einzeln
-BEIDE|Zwei|Paar|Zusammen|Beides
+BEIDE|Zwei|Paar|Zusammen|Doppelt
 ERSTER|Eins|Sieger|Vorher|Anfang
 ALS VORSPEISE|Menü|Gericht|Suppe|Salat
 HAUPTGANG|Menü|Fleisch|Fisch|Gericht
@@ -335,7 +335,7 @@ SCHMECKT GUT|Schmackhaft|Essen|Köstlich|Mmh
 OHNE WÜRZE|Ohne Salz|Essen|Geschmacklos|Fad
 VERSALZEN|Salz|Essen|Wasser|Durst
 NOCH ROH|Ungekocht|Fleisch|Rot|Hart
-WIRD KALT|Essen|Kalt|Tisch|Beeilen
+WIRD KALT|Essen|Suppe|Tisch|Beeilen
 BRENNT AN|Ofen|Rauch|Schwarz|Vergessen
 SCHMILZT|Eis|Hitze|Sonne|Schnee
 KOCHT|Wasser|Blasen|Topf|Hundert Grad
@@ -350,7 +350,7 @@ VERSCHREIBEN|Arzt|Medizin|Rezept|Apotheke
 ABHÖREN|Arzt|Stethoskop|Brust|Atmen
 BLUT ABNEHMEN|Analyse|Nadel|Arm|Nüchtern
 HOHER DRUCK|Arzt|Salz|Herz|Messen
-FRÜH RAUS|Früh|Wecker|Müde|Fünf
+FRÜH RAUS|Hahn|Wecker|Müde|Fünf
 GANZ KNAPP|Fast|Haaresbreite|Glück|Millimeter
 WIE DURCH EIN|Glück|Unglaublich|Gerettet|Wunder
 GERADE NOCH|Pünktlich|Knapp|Ankommen|Uhrzeit
@@ -393,7 +393,7 @@ KEIN GUTHABEN|Handy|Aufladen|Karte|Geld
 APP LADEN|Handy|Store|Installieren|Anwendung
 HANDY AUS|Taste|Akku|Kino|Schwarzer Bildschirm
 PIN VERGESSEN|Code|Erinnern|Anmelden|Passwort
-TACKERN|Tacker|Papiere|Verbinden|Büro
+TACKERN|Klammern|Papiere|Verbinden|Büro
 INS REINE|Entwurf|Kopieren|Heft|Schönschrift
 EINPAUKEN|Lernen|Merken|Auswendig|Gedächtnis
 WIEDERHOLEN|Lernen|Prüfung|Vorher|Durchgehen
@@ -414,7 +414,7 @@ MORGENROT|Sonne|Früh|Horizont|Morgen
 AM ENDE|Letzter|Schluss|Beenden|Fertig
 IN DER MITTE|Zentrum|Zwischen|Hälfte|Sandwich
 OHNE BLITZ|Foto|Museum|Kamera|Licht
-TRÄNEN LACHEN|Lachanfall|Tränen|Witz|Lachen
+TRÄNEN LACHEN|Lachanfall|Bauchweh|Witz|Komisch
 FLENNEN|Tränen|Traurig|Taschentuch|Viel
 WUTANFALL|Kind|Wut|Weinen|Boden
 LAUNE|Wunsch|Wollen|Verwöhnt|Spielzeug
@@ -428,7 +428,7 @@ SCHLAFLIED|Baby|Schlafen|Wiege|Lied
 MILCHFLASCHE|Baby|Milch|Sauger|Fläschchen
 BATTERIEN|Fernbedienung|Spielzeug|Akku|Uhr
 REIFEN PUMPEN|Fahrrad|Pumpe|Luft|Rad
-BALLON PUSTEN|Ballon|Luft|Party|Gummi
+BALLON PUSTEN|Aufblasen|Luft|Party|Gummi
 BALLON PLATZT|Knallen|Nadel|Peng|Schreck
 CHRISTBAUM|Weihnachten|Kugeln|Lichter|Stern
 KRIPPE BAUEN|Weihnachten|Figuren|Stall|Hirten
@@ -459,7 +459,7 @@ SICH KRATZEN|Jucken|Nägel|Rücken|Mücke
 BESTÄUBEN|Zucker|Zimt|Oben drauf|Kuchen
 PELLEN|Schale|Orange|Nägel|Spalten
 KOPFLOS|Ohne Denken|Wahnsinn|Schnell|Chaos
-GROSS FEIERN|Fest|Luxus|Mit allem|Feiern
+GROSS FEIERN|Fest|Luxus|Mit allem|Party
 LUXUS|Teuer|Elegant|Hotel|Prächtig
 GESTREIFT|Shirt|Linien|Zebra|Matrose
 KARIERT|Hemd|Holzfäller|Stoff|Schottisch
@@ -480,7 +480,7 @@ VON WEITEM|Entfernung|Sehen|Fern|Fernglas
 AM UFER|Meer|Fluss|Sand|Wellen
 HEIL|Gut|Rettung|Unverletzt|Zurück
 FIX UND FERTIG|Müde|Erschöpft|Kaputt|Platt
-WIE NEU|Repariert|Sauber|Glänzend|Neu
+WIE NEU|Repariert|Sauber|Glänzend|Restauriert
 TOPFIT|Frisch|Gut|Aufwachen|Gesund
 BERGAB|Runter|Hang|Rollen|Fahrrad
 AUS DER NÄHE|Nah|Anschauen|Lupe|Daneben
@@ -495,6 +495,6 @@ AUF SEE|Boot|Weit|Wellen|Hochsee
 FESTLAND|Hafen|Betreten|Aussteigen|Boden
 KERNGESUND|Stark|Gesund|Eiche|Opa
 VERWIRRT|Konfus|Verheddert|Nicht kapieren|Verloren
-HEUTE ABEND|Heute|Nach dem Essen|Plan|Später
+HEUTE ABEND|Dämmerung|Nach dem Essen|Plan|Später
 IN DER NACHT|Dunkel|Mond|Laternen|Spät
 IN FARBE|Foto|Fernsehen|Schwarzweiß|Bild

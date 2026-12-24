@@ -58,7 +58,7 @@ GESTRANDETER|Insel|Schiff|Robinson|Floß
 FLÜCHTLING|Krieg|Grenze|Lager|Asyl
 NIETE|Metall|Verbindung|Hammer|Jeans
 HAKEN|Aufhängen|Pirat|Kran|Angeln
-DRAHT|Metall|Dünn|Zaun|Stacheldraht
+DRAHT|Metall|Dünn|Zaun|Kabel
 FELDSTECHER|Weit|Linsen|Vögel|Sehen
 PERISKOP|U-Boot|Spiegel|Schauen|Oberfläche
 WETTERFAHNE|Wind|Dach|Hahn|Richtung
@@ -110,7 +110,7 @@ SICHERUNG|Strom|Kasten|Durchbrennen|Kurzschluss
 FALLTÜR|Boden|Geheim|Keller|Luke
 FOTOAPPARAT|Foto|Objektiv|Blitz|Knipsen
 BLITZLICHT|Licht|Foto|Hell|Kamera
-DREIBEIN|Drei Beine|Kamera|Stabil|Foto
+DREIBEIN|Stativ|Kamera|Stabil|Foto
 PIKTOGRAMM|Bildschirm|Bild|Zeichen|Schild
 KLAMMERAFFE|E-Mail|At|Zeichen|Adresse
 TRANSISTOR|Elektronik|Radio|Silizium|Chip
@@ -238,7 +238,7 @@ GEBISS|Zähne|Falsch|Opa|Glas
 MASSAGE|Rücken|Entspannen|Öl|Hände
 AKUPUNKTUR|Nadeln|China|Medizin|Punkte
 MANIKÜRE|Nägel|Lack|Feile|Hände
-TÄTOWIERUNG|Tinte|Haut|Nadel|Motiv
+TÄTOWIERUNG|Tinte|Haut|Nadel|Seemann
 PIERCING|Ohr|Nase|Ring|Stechen
 FATA MORGANA|Wüste|Illusion|Hitze|Trugbild
 ABGRUND|Tief|Leere|Sturz|Dunkel
@@ -272,7 +272,7 @@ LÖWENZAHN|Blume|Gelb|Pusteblume|Samen
 ALOE|Pflanze|Gel|Sonnenbrand|Haut
 AGAVE|Pflanze|Tequila|Mexiko|Blätter
 BIRKE|Baum|Rinde|Weiß|Wald
-BUCHE|Baum|Wald|Bucheckern|Holz
+BUCHE|Baum|Wald|Laubbaum|Holz
 ESCHE|Baum|Holz|Baseballschläger|Blätter
 STECHPALME|Weihnachten|Beeren|Rot|Stachelig
 EIBE|Baum|Giftig|Bogen|Friedhof
@@ -383,7 +383,7 @@ ALGEBRA|Mathematik|Gleichung|Unbekannte|Buchstaben
 GEOMETRIE|Figuren|Winkel|Euklid|Dreieck
 ARITHMETIK|Addieren|Subtrahieren|Zahlen|Rechnen
 PARADOXON|Widerspruch|Logik|Absurd|Henne und Ei
-LYRIK|Verse|Reim|Dichter|Strophe
+LYRIK|Verse|Reim|Dichter|Goethe
 PROSA|Text|Roman|Erzählen|Ohne Reim
 SONETT|Vierzehn Verse|Gedicht|Shakespeare|Reim
 HAIKU|Japan|Gedicht|Kurz|Drei Verse
@@ -394,7 +394,7 @@ KAPITEL|Buch|Teil|Nummer|Titel
 LESEZEICHEN|Buch|Seite|Lesen|Band
 BUCHDRUCK|Gutenberg|Bücher|Tinte|Lettern
 VOKAL|A E I O U|Buchstabe|Laut|Alphabet
-KONSONANT|Buchstabe|B|Laut|Vokal
+KONSONANT|Buchstabe|Silbe|Laut|Vokal
 SILBE|Wort|Laut|Trennen|Betonung
 SCHRÄGSTRICH|Zeichen|Slash|Trennen|Tastatur
 ZITATZEICHEN|Zitat|Zeichen|Text|Oben unten

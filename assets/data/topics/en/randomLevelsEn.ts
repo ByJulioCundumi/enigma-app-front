@@ -62,7 +62,7 @@ export const randomLevelsEn = [
 { id: 56, word: "BOOK", words: ["Read", "Pages", "Story", "Text"] },
 { id: 57, word: "INVOICE", words: ["Payment", "Purchase", "Bill", "Money"] },
 { id: 58, word: "PEN", words: ["Ink", "Write", "Plastic", "Tip"] },
-{ id: 59, word: "ERASER", words: ["Erase", "Mistake", "Pencil", "School"] },
+  { id: 59, word: "ERASER", words: ["Rubber","Mistake","Pencil","School"] },
 { id: 60, word: "RULER", words: ["Measure", "Straight", "Centimeters", "School"] },
 
 { id: 61, word: "FRIEND", words: ["Trust", "Help", "Company", "Person"] },
@@ -294,7 +294,7 @@ export const randomLevelsEn = [
 { id: 267, word: "KAZOO", words: ["Hum", "Toy", "Buzzing", "Party"] },
 { id: 268, word: "PINWHEEL", words: ["Spin", "Wind", "Toy", "Stick"] },
 { id: 269, word: "CLIMB", words: ["Up", "Ladder", "Increase", "Move"] },
-{ id: 270, word: "GO DOWN", words: ["Down", "Descend", "Reduce", "Move"] },
+  { id: 270, word: "GO DOWN", words: ["Basement","Descend","Reduce","Move"] },
 
 { id: 271, word: "ENTER", words: ["Go in", "Inside", "Door", "Pass"] },
 { id: 272, word: "EXIT", words: ["Outside", "Leave", "Door", "Pass"] },
@@ -302,7 +302,7 @@ export const randomLevelsEn = [
 { id: 274, word: "CLOSE", words: ["Door", "End", "Cover", "Block"] },
 { id: 275, word: "HAPPINESS", words: ["Joy", "Smile", "Happy", "Emotion"] },
 { id: 276, word: "SENSES", words: ["See", "Hear", "Smell", "Touch"] },
-{ id: 277, word: "HEAR", words: ["Listen", "Sound", "Ear", "Audio"] },
+  { id: 277, word: "HEAR", words: ["Listen","Sound","Hearing aid","Audio"] },
 { id: 278, word: "TOUCH", words: ["Hand", "Feel", "Contact", "Skin"] },
 { id: 279, word: "PEA", words: ["Green", "Small", "Food", "Seed"] },
 { id: 280, word: "BALD", words: ["No hair", "Head", "Hairless", "Person"] },
@@ -374,7 +374,7 @@ export const randomLevelsEn = [
 { id: 340, word: "TEXTURE", words: ["Touch", "Surface", "Rough", "Soft"] },
 
 { id: 341, word: "FAT", words: ["Weight", "Big", "Body", "Thick"] },
-{ id: 342, word: "CAP", words: ["Head", "Sun", "Cover", "Clothes"] },
+  { id: 342, word: "CAP", words: ["Head","Sun","Cover","Baseball"] },
 { id: 343, word: "REFLECTION", words: ["Mirror", "Image", "Light", "Repeat"] },
 { id: 344, word: "BIRDHOUSE", words: ["Nest", "Tree", "Wood", "Hole"] },
 { id: 345, word: "METAL", words: ["Hard", "Shiny", "Material", "Cold"] },
@@ -462,7 +462,7 @@ export const randomLevelsEn = [
 { id: 420, word: "FLASH", words: ["Light", "Shine", "Quick", "Burst"] },
 
 { id: 421, word: "SPARK", words: ["Fire", "Small", "Light", "Electricity"] },
-{ id: 422, word: "SHOW OFF", words: ["Display", "Pride", "Show", "Boast"] },
+  { id: 422, word: "SHOW OFF", words: ["Display","Pride","Bragging","Boast"] },
 { id: 423, word: "ASH", words: ["Fire", "Gray", "Dust", "Burned"] },
 { id: 424, word: "COAL", words: ["Black", "Burn", "Fire", "Mineral"] },
 { id: 425, word: "GAS", words: ["Air", "Invisible", "Kitchen", "Fuel"] },
@@ -522,7 +522,7 @@ export const randomLevelsEn = [
 { id: 474, word: "COOK", words: ["Food", "Fire", "Prepare", "Kitchen"] },
 { id: 475, word: "PILOT", words: ["Plane", "Fly", "Control", "Air"] },
 { id: 476, word: "SOLDIER", words: ["War", "Weapon", "Defend", "Army"] },
-{ id: 477, word: "WRITER", words: ["Book", "Write", "Author", "Text"] },
+  { id: 477, word: "WRITER", words: ["Book","Novelist","Author","Text"] },
 { id: 478, word: "LAWYER", words: ["Law", "Defend", "Case", "Judge"] },
 { id: 479, word: "LIZARD", words: ["Reptile", "Small", "Tail", "Sun"] },
 { id: 480, word: "DIAPER", words: ["Baby", "Change", "Urine", "Hygiene"] },
@@ -729,7 +729,7 @@ export const randomLevelsEn = [
 { id: 662, word: "TRAILER", words: ["Carry", "Pull", "Vehicle", "Big"] },
 { id: 663, word: "WAGON", words: ["Train", "Transport", "Cargo", "Rail"] },
 { id: 664, word: "AIRPORT", words: ["Plane", "Travel", "Departure", "Arrival"] },
-{ id: 665, word: "SMALL PLANE", words: ["Plane", "Small", "Fly", "Air"] },
+  { id: 665, word: "SMALL PLANE", words: ["Pilot","Private","Fly","Air"] },
 { id: 666, word: "SARDINE", words: ["Fish", "Small", "Common", "Canned"] },
 { id: 667, word: "TUNA", words: ["Fish", "Food", "Can", "Sea"] },
 { id: 668, word: "EARTHQUAKE", words: ["Ground", "Shake", "Movement", "Disaster"] },
@@ -819,7 +819,7 @@ export const randomLevelsEn = [
 { id: 744, word: "SQUIRREL", words: ["Tree", "Small", "Tail", "Nut"] },
 { id: 745, word: "RACCOON", words: ["Mask", "Animal", "Forest", "Hands"] },
 { id: 746, word: "OTTER", words: ["Water", "Animal", "Play", "River"] },
-{ id: 747, word: "SEAL", words: ["Sea", "Animal", "Fins", "Cold"] },
+  { id: 747, word: "SEAL", words: ["Flippers","Animal","Fins","Cold"] },
 { id: 748, word: "PENGUIN", words: ["Cold", "Bird", "No fly", "White"] },
 { id: 749, word: "FLAMINGO", words: ["Bird", "Pink", "Long", "Legs"] },
 
@@ -845,7 +845,7 @@ export const randomLevelsEn = [
 { id: 768, word: "MARCH", words: ["Month", "Women", "Calendar", "Time"] },
 { id: 769, word: "APRIL", words: ["Month", "Rain", "Year", "Calendar"] },
 
-{ id: 770, word: "TRAFFIC LIGHT", words: ["Light", "Red", "Green", "Traffic"] },
+  { id: 770, word: "TRAFFIC LIGHT", words: ["Light","Red","Green","Crossing"] },
 { id: 771, word: "PEDESTRIAN", words: ["Walk", "Person", "Street", "Cross"] },
 { id: 772, word: "EDUCATION", words: ["Learn", "School", "Study", "Teach"] },
 { id: 773, word: "SIDEWALK", words: ["Walk", "Street", "Edge", "Stop"] },
@@ -909,7 +909,7 @@ export const randomLevelsEn = [
 { id: 826, word: "ANGEL", words: ["Good", "Wings", "Heaven", "Light"] },
 { id: 827, word: "GHOST", words: ["Spirit", "Invisible", "Fear", "House"] },
 { id: 828, word: "REWARD", words: ["Prize", "Win", "Achievement", "Give"] },
-{ id: 829, word: "DARKNESS", words: ["Black", "Night", "No light", "Shadow"] },
+  { id: 829, word: "DARKNESS", words: ["Black","Night","No light","Blackout"] },
 
 { id: 830, word: "BASEMENT", words: ["Below", "House", "Dark", "Underground"] },
 { id: 831, word: "BARGAIN", words: ["Price", "Negotiate", "Buy", "Lower"] },
@@ -935,7 +935,7 @@ export const randomLevelsEn = [
 
 { id: 850, word: "PEACE", words: ["Calm", "No war", "Quiet", "Silence"] },
 { id: 851, word: "CATASTROPHE", words: ["Disaster", "Damage", "Tragedy", "Big"] },
-{ id: 852, word: "SPIDER WEB", words: ["Spider", "Thread", "Catch", "Net"] },
+  { id: 852, word: "SPIDER WEB", words: ["Dew","Thread","Catch","Net"] },
 { id: 853, word: "ROUTINE", words: ["Repeat", "Daily", "Habit", "Custom"] },
 { id: 854, word: "KIND", words: ["Good", "Polite", "Treat", "Person"] },
 { id: 855, word: "RUDE", words: ["Bad manners", "Offend", "Rough", "Person"] },
@@ -1011,7 +1011,7 @@ export const randomLevelsEn = [
 { id: 919, word: "PAINTER", words: ["Paint", "Color", "Art", "Person"] },
 
 { id: 920, word: "PAW", words: ["Animal", "Walk", "Limb", "Foot"] },
-{ id: 921, word: "DRIVER", words: ["Drive", "Car", "Person", "Steering wheel"] },
+  { id: 921, word: "DRIVER", words: ["Taxi","Car","Person","Steering wheel"] },
 { id: 922, word: "PASSENGER", words: ["Travel", "Vehicle", "Person", "Seat"] },
 { id: 923, word: "VEHICLE", words: ["Move", "Transport", "Wheels", "Travel"] },
 { id: 924, word: "BRAKE", words: ["Stop", "Car", "Halt", "Pedal"] },

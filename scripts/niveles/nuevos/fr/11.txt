@@ -143,7 +143,7 @@ COTTE|Pantalon|Bretelles|Bavette|Jean
 BERMUDA|Pantalon|Court|Genou|Été
 FUSEAU|Collant|Moulant|Sport|Élastique
 MINIJUPE|Jupe|Courte|Années 60|Cuisse
-PHILIBEG|Jupe|Écosse|Tartan|Cornemuse
+PHILIBEG|Jupe|Écosse|Tartan|Highlander
 GUAYABERA|Chemise|Caraïbes|Plis|Poches
 SOUTANE|Prêtre|Noire|Longue|Boutons
 CAPELINE|Chapeau|Large bord|Mariage|Dame
@@ -155,8 +155,8 @@ BOTTILLON|Botte|Caoutchouc|Pluie|Flaques
 BALLERINES|Chaussures|Plates|Ballet|Femme
 FOUET A OEUFS|Cuisine|Battre|Fil|Crème
 MOULINETTE|Cuisine|Manivelle|Purée|Passer
-MOULE A FLAN|Cuisine|Moule|Flan|Caramel
-CUIT VAPEUR|Cuisine|Vapeur|Panier|Légumes
+MOULE A FLAN|Cuisine|Pâtissier|Flan|Caramel
+CUIT VAPEUR|Cuisine|Sans huile|Panier|Légumes
 HACHOIR|Cuisine|Hacher|Viande|Électrique
 DECAPSULEUR|Cuisine|Capsules|Bière|Ouvrir
 VINAIGRIER|Table|Vinaigre|Assaisonner|Salade
@@ -182,6 +182,6 @@ LIEUE MARINE|Mesure|Ancienne|Distance|Vingt mille
 ONCE|Mesure|Poids|Or|Chocolat
 GALLON|Mesure|Liquide|Essence|États-Unis
 PINTE|Mesure|Bière|Pub|Chope
-CHROME|Élément|Brillant|Métal|Cr
-ARSENIC|Élément|Poison|Métalloïde|As
+CHROME|Élément|Brillant|Métal|Pare-chocs
+ARSENIC|Élément|Poison|Métalloïde|Mort-aux-rats
 SANTAL|Arbre|Parfum|Inde|Encens

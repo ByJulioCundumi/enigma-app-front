@@ -42,12 +42,14 @@ export const cardSize = (maxWidth: number, maxHeight: number) => {
 /** Tablero de las cuatro pistas: fichas de colores con su canto y el medallón de la lupa en el centro. */
 /**
  * Tamaño de letra de una pista: la palabra más larga debe caber entera en una línea, para que nunca
- * se parta por la mitad («Calendari-o»). 0.62 es el ancho medio de una letra gruesa respecto a su tamaño.
+ * se parta por la mitad («Calendari-o»).
  */
 export const wordSize = (clue: string, size: number, width: number) => {
-  const longest = Math.max(1, ...clue.split(/\s+/).map((w) => Array.from(w).length));
-  return Math.max(10, Math.min(size, width / (longest * 0.62)));
+  const longest = Math.max(1, ...clue.split(/\s+/).map((w) => Array.from(w).reduce((sum, c) => sum + letterWidth(c), 0)));
+  return Math.max(10, Math.min(size, width / longest));
 };
+/** Ancho medio de una letra gruesa respecto a su tamaño: las cirílicas son más anchas y las japonesas, chinas y coreanas ocupan el cuadro entero. */
+const letterWidth = (c: string) => (c >= "\u1100" ? 1.02 : c >= "\u0400" && c <= "\u04ff" ? 0.7 : 0.62);
 
 export default memo(function LevelCard({ number, clues, completed, hidden, onReveal, revealPrice, glow, tilt, inset = 0, width, height }: Props) {
   const t = useText();

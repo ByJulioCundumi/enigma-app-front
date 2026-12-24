@@ -12,7 +12,7 @@ CHI E|Campanello|Porta|Chiamata|Domanda
 NON TI SENTO|Telefono|Rumore|Campo|Più forte
 CADE LA LINEA|Chiamata|Campo|Interrompere|Cellulare
 CHE ORE SONO|Orologio|Domanda|Tempo|Tardi
-COME VA|Saluto|Come stai|Domanda|Amico
+COME VA|Saluto|Tutto bene|Domanda|Amico
 QUANTO COSTA|Prezzo|Negozio|Soldi|Domanda
 DOVE ABITI|Casa|Indirizzo|Domanda|Quartiere
 COME TI CHIAMI|Nome|Conoscere|Domanda|Presentarsi
@@ -24,7 +24,7 @@ CERTO CHE SI|Sicuro|Accettare|Ovvio|Affermare
 FATTO|Finito|Pronto|Fine|Terminato
 DI NUOVO|Ripetere|Ancora|Bis|Tornare
 ALTRA VOLTA|Più tardi|Rimandare|Domani|Scusa
-A PRESTO|Addio|Tornare|Ciao|Presto
+A PRESTO|Addio|Tornare|Ciao|Ci vediamo
 GUARISCI|Malato|Salute|Augurio|Influenza
 DORMI BENE|Notte|Letto|Buonanotte|Augurio
 BUON WEEKEND|Venerdì|Saluto|Sabato|Riposo
@@ -37,7 +37,7 @@ VIENI QUI|Chiamare|Avvicinarsi|Cane|Bambino
 GUARDA|Occhi|Vedere|Osserva|Indicare
 ASCOLTA|Orecchio|Attenzione|Sentire|Zitto
 SENTI|Chiamare|Attenzione|Scusa|Ehi
-MUOVITI|Veloce|Tardi|Correre|Dai
+MUOVITI|Veloce|Tardi|Correre|Svelto
 STAI ZITTO|Silenzio|Bocca|Shh|Rumore
 SI MANGIA|Tavola|Cibo|Chiamare|Piatto
 A FARE BAGNO|Acqua|Sapone|Bambini|Sporco
@@ -54,7 +54,7 @@ PRUDE|Prurito|Grattare|Zanzara|Pelle
 CHE PAURA|Spavento|Terrore|Buio|Tremare
 CHE BELLEZZA|Fantastico|Gioia|Bravo|Contento
 CHE BRUTTO|Terribile|Dispiacere|Problema|Peccato
-CHE STRANO|Strano|Sospetto|Curioso|Raro
+CHE STRANO|Insolito|Sospetto|Curioso|Raro
 CHE RIDERE|Risata|Divertente|Battuta|Ah ah
 CHE FURBO|Intelligente|Cervello|Sveglio|Astuto
 CHE SCEMO|Stupido|Distratto|Goffo|Errore
@@ -119,7 +119,7 @@ AVERE UN GATTO|Animale|Miagolare|Lettiera|Baffi
 AVERE AUTO|Guidare|Garage|Chiavi|Patente
 AVERE LAVORO|Impiego|Stipendio|Ufficio|Contratto
 NASO CHE COLA|Naso|Fazzoletto|Raffreddore|Soffiare
-FAR PIACERE|Piacere|Gradevole|Vedere|Delizia
+FAR PIACERE|Regalo|Gradevole|Vedere|Delizia
 FARE INVIDIA|Gelosia|Volere|Altrui|Verde
 INCORAGGIARE|Sostenere|Ce la fai|Abbraccio|Forza
 DARE PERMESSO|Lasciare|Permettere|Sì|Autorizzare
@@ -135,12 +135,12 @@ DARE DA BERE|Sete|Acqua|Piante|Animale
 ZAMPATA|Gatto|Unghie|Graffiare|Artiglio
 FARE PILATES|Tappetino|Esercizio|Postura|Palestra
 FARE BRODO|Pentola|Minestra|Pastina|Inverno
-FARE UN FAVORE|Aiutare|Amico|Per favore|Debito
+FARE UN FAVORE|Aiutare|Amico|Mano|Debito
 FARE TURISMO|Viaggio|Monumenti|Mappa|Macchina foto
 FARE CAPRIOLE|Ginnastica|Mani|Girare|Rotolare
 ECCO LAEREO|Braccia|Cucchiaio|Bebè|Bambino
 POLTRIRE|Divano|Pigrizia|Non fare nulla|Sdraiarsi
-BATTERE MANI|Mani|Ritmo|Flamenco|Applaudire
+BATTERE MANI|Mani|Ritmo|Flamenco|Concerto
 FARE CENNI|Gesti|Mani|Chiamare|Salutare
 FARE LA OLA|Stadio|Pubblico|Alzarsi|Braccia
 FARE BRINDISI|Bicchieri|Cin cin|Salute|Festeggiare
@@ -148,7 +148,7 @@ FARE SELFIE|Cellulare|Foto|Sorriso|Braccio
 FARE SCALO|Aereo|Aeroporto|Sosta|Coincidenza
 IN CLASSE|Lezione|Maestro|Zaino|Aula
 PRENDO METRO|Sotterraneo|Banchina|Tunnel|Città
-IN AUTOBUS|Fermata|Biglietto|Autista|Linea
+IN AUTOBUS|Fermata|Biglietto|Autista|Obliterare
 ANDARE IN MOTO|Casco|Due ruote|Moto|Velocità
 AL MERCATO|Bancarelle|Frutta|Pesce|Cesto
 IN BANCA|Soldi|Bancomat|Conto|Fila
@@ -162,10 +162,10 @@ PANNI STESI|Mollette|Filo|Sole|Asciugare
 VIA I PIATTI|Tavola|Riordinare|Dopo mangiato|Tovaglia
 LAVARE TERRA|Mocio|Secchio|Bagnato|Pulito
 LAMPADA ROTTA|Luce|Lampadina|Scala|Fulminata
-PULIRE FRIGO|Freddo|Pulire|Cibo|Scaduto
+PULIRE FRIGO|Freddo|Ripiani|Cibo|Scaduto
 CESTA PANNI|Sporchi|Lavatrice|Vimini|Bagno
 LUCE ACCESA|Interruttore|Buio|Lampada|Clic
-LUCI SPENTE|Interruttore|Dormire|Buio|Risparmiare
+LUCI SPENTE|Interruttore|Dormire|Buio|Buonanotte
 LA SPAZZATURA|Sacchetto|Bidone|Sera|Scale
 APRIRE PORTA|Chiave|Campanello|Maniglia|Entrare
 GLI OCCHIALI|Perdere|Vedere|Testa|Comodino
@@ -192,7 +192,7 @@ BIP BIP|Clacson|Auto|Suonare|Traffico
 SENZA BENZINA|Serbatoio|Auto|Ferma|Distributore
 LA PATENTE|Scuola guida|Esame|Guidare|Pratica
 A DESTRA|Direzione|Girare|Lato|Mano
-A SINISTRA|Direzione|Girare|Lato|Mano
+A SINISTRA|Direzione|Girare|Lato|Cuore
 IN FONDO|Corridoio|Fine|Dietro|Bagno
 UN DIECI|Voto|Esame|Perfetto|Ottimo
 FARE IL FURBO|Copiare|Trucco|Prof|Beccato
@@ -308,7 +308,7 @@ TUTTI E DUE|Entrambi|Coppia|Insieme|Due
 PRIMO|Uno|Vincitore|Prima|Inizio
 DI PRIMO|Menu|Piatto|Pasta|Minestra
 DI SECONDO|Menu|Carne|Pesce|Piatto
-DI DOLCE|Menu|Dolce|Budino|Frutta
+DI DOLCE|Menu|Tiramisù|Budino|Frutta
 DA BERE|Cameriere|Acqua|Vino|Ordinare
 SENZA CUBETTI|Bibita|Bicchiere|Liscio|Ghiaccio
 CON GHIACCIO|Cubetti|Bicchiere|Bibita|Freddo
@@ -331,7 +331,7 @@ METTERE OLIO|Padella|Insalata|Filo|Oliva
 PROVARE SUGO|Cucchiaio|Caldo|Sale|Sapore
 INZUPPARE|Sugo|Piatto|Uovo|Pane
 SCARPETTA|Pane|Piatto|Pulito|Sugo
-E BUONO|Saporito|Cibo|Delizioso|Gnam
+E BUONO|Saporito|Cibo|Delizioso|Bis
 E SCIAPO|Senza sale|Cibo|Insipido|Sapore
 E SALATO|Sale|Cibo|Acqua|Sete
 E CRUDO|Non cotto|Carne|Rosso|Duro
@@ -340,7 +340,7 @@ SI BRUCIA|Forno|Fumo|Nero|Dimenticare
 SI SCIOGLIE|Gelato|Caldo|Sole|Ghiaccio
 BOLLE|Acqua|Bollicine|Pentola|Cento gradi
 GOCCIOLA|Rubinetto|Acqua|Tetto|Goccia
-BRUCIA|Ferita|Pizzicare|Alcol|Bruciare
+BRUCIA|Ferita|Pizzicare|Alcol|Fuoco
 SANGUINA|Ferita|Rosso|Naso|Cerotto
 SI GONFIA|Colpo|Ghiaccio|Caviglia|Bernoccolo
 CICATRIZZA|Ferita|Pelle|Guarire|Crosta
@@ -379,7 +379,7 @@ ABBINATO|Combinare|Colori|Vestiti|Coppia
 IN TIRO|Elegante|Pettinato|Vestiti|Festa
 IN NERO|Colore|Vestiti|Lutto|Scuro
 IN BIANCO|Sposa|Vestiti|Colore|Pulito
-A PIEDI NUDI|Piedi|Senza scarpe|Spiaggia|Sabbia
+A PIEDI NUDI|Dita|Senza scarpe|Spiaggia|Sabbia
 ANDARE DA SOLO|Nessuno|Solitario|Viaggio|Uno
 TUTTI INSIEME|Accompagnati|Gruppo|Con amici|Uniti
 PER MANO|Coppia|Bambino|Passeggiare|Dita
@@ -411,7 +411,7 @@ IN VETTA|Montagna|Cima|Alpinista|Foto
 BAGNARE PIEDI|Acqua|Fiume|Fresco|Spiaggia
 IL TRAMONTO|Sole|Arancione|Spiaggia|Sera
 VEDERE ALBA|Sole|Presto|Orizzonte|Mattina
-ALLA FINE|Ultimo|Fine|Terminare|Finire
+ALLA FINE|Ultimo|Titoli di coda|Terminare|Finire
 IN MEZZO|Centro|Tra|Metà|Panino
 SENZA FLASH|Foto|Museo|Macchina|Luce
 RIDERE TANTO|Risata|Lacrime|Battuta|Piangere
@@ -457,9 +457,9 @@ DORMICCHIARE|Sonno|Divano|Pisolino|Classe
 CULATA|Scivolare|Pavimento|Botta|Ghiaccio
 GRATTATINA|Prurito|Unghie|Schiena|Zanzara
 SPOLVERATA|Zucchero|Cannella|Sopra|Torta
-LA BUCCIA|Buccia|Arancia|Unghie|Spicchi
+LA BUCCIA|Banana|Arancia|Unghie|Spicchi
 ALLA RINFUSA|Senza pensare|Follia|Veloce|Disordine
-IN GRANDE|Festa|Lusso|Alla grande|Festeggiare
+IN GRANDE|Festa|Lusso|Senza badare a spese|Festeggiare
 DI LUSSO|Caro|Elegante|Hotel|Stupendo
 A RIGHE|Maglietta|Linee|Zebra|Marinaio
 A QUADRI|Camicia|Boscaiolo|Tessuto|Scozzese
@@ -476,14 +476,14 @@ APPOSTA|Volendo|Intenzione|Deliberato|Non per caso
 DI BOTTO|Improvviso|Veloce|Tutto insieme|Bum
 INSIEME|Contemporaneo|Simultaneo|Sincronia|Coro
 IN SALITA|Salire|Pendenza|Bici|Stanco
-DA LONTANO|Distanza|Vedere|Lontano|Binocolo
+DA LONTANO|Distanza|Vedere|Orizzonte|Binocolo
 IN RIVA|Mare|Fiume|Sabbia|Onde
 SANO E SALVO|Bene|Soccorso|Illeso|Tornare
 DISTRUTTO|Stanco|Esausto|Rotto|Sfinito
-COME NUOVO|Riparato|Pulito|Brillante|Nuovo
-FRESCO COME|Fresco|Bene|Svegliarsi|Rosa
+COME NUOVO|Riparato|Pulito|Brillante|Restaurato
+FRESCO COME|In piena forma|Bene|Svegliarsi|Rosa
 IN DISCESA|Scendere|Pendenza|Rotolare|Bici
-DA VICINO|Vicino|Guardare|Lente|Accanto
+DA VICINO|Miope|Guardare|Lente|Accanto
 IN GRUPPO|Vari|Squadra|Insieme|Gita
 TRA AMICI|Compagni|Fiducia|Cena|Comitiva
 DA FILM|Stupendo|Cinema|Geniale|Incredibile

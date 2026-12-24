@@ -11,11 +11,11 @@ HELLO|Phone|Answer|Call|Hi
 WHO IS IT|Doorbell|Door|Call|Question
 CANT HEAR YOU|Phone|Noise|Signal|Louder
 BREAKING UP|Call|Signal|Cut off|Mobile
-WHAT TIME|Clock|Question|Time|Late
+WHAT TIME|Clock|Question|Wrist|Late
 HOWS IT GOING|Greeting|How are you|Question|Friend
 HOW MUCH|Price|Shop|Money|Question
 WHERE TO LIVE|Home|Address|Question|Neighbourhood
-YOUR NAME|Name|Meet|Question|Introduce
+YOUR NAME|How do you do|Meet|Question|Introduce
 HOW OLD|Age|Birthday|Question|Candles
 WHERE FROM|Country|Origin|Question|City
 WHATS UP|Question|Now|Plans|Busy
@@ -28,7 +28,7 @@ SEE YOU SOON|Goodbye|Return|Bye|Soon
 FEEL BETTER|Sick|Health|Wish|Flu
 SLEEP TIGHT|Night|Bed|Good night|Wish
 NICE WEEKEND|Friday|Goodbye|Saturday|Rest
-I PROMISE|Word|Promise|Keep|Swear
+I PROMISE|Word|Oath|Keep|Swear
 I SWEAR|Truth|Promise|Believe me|Hand
 SERIOUSLY|Really|No jokes|Grave|Sincere
 WHERE IS IT|Search|Lose|Question|Place
@@ -37,7 +37,7 @@ COME HERE|Call|Approach|Dog|Child
 LOOK HERE|Eyes|See|Watch|Point
 LISTEN UP|Ear|Attention|Hear|Hush
 HEY|Call|Attention|Excuse me|Oi
-GET A MOVE ON|Fast|Late|Run|Come on
+GET A MOVE ON|Fast|Late|Run|Slowpoke
 SHUT UP|Silence|Mouth|Shh|Noise
 DINNERS READY|Table|Food|Call|Plate
 SHOWER TIME|Water|Soap|Kids|Dirty
@@ -47,7 +47,7 @@ HERE I AM|Arrive|Present|Call|Register
 ALMOST THERE|Way|Nearly|Wait|Message
 IM BACK|Return|Home|Arrive|Trip
 IT HURTS|Pain|Wound|Doctor|Ouch
-I LOVE IT|Like|Love|Favourite|Great
+I LOVE IT|Like|Heart|Favourite|Great
 I DONT LIKE IT|Reject|Yuck|Food|Prefer
 I FANCY|Want|Craving|Feel like|Whim
 IT ITCHES|Itch|Scratch|Mosquito|Skin
@@ -68,7 +68,7 @@ SO NERVOUS|Exam|Tremble|Stress|Wait
 SO TIRED|Exhausted|Sleep|Sofa|Yawn
 HOW MOVING|Heart|Surprise|Tears|Joy
 SO LATE|Clock|Hurry|Night|Delay
-SO EARLY|Clock|Dawn|Get up early|Before
+SO EARLY|Clock|Dawn|Rooster|Before
 SO FAR AWAY|Distance|Miles|Trip|Walk
 SO CLOSE|Next door|Distance|Step|Near
 PACKED|People|Bar|Full|Crowded
@@ -85,7 +85,7 @@ DUSK FALLS|Evening|Dark|Streetlights|Sun
 SUN COMES UP|Morning|Dawn|Light|East
 SUN GOES DOWN|Evening|West|Orange|Late
 GREY SKY|Clouds|Sad|Winter|Rain
-AUTUMN STORM|Rain|Autumn|Flood|Spain
+AUTUMN STORM|Rain|Leaves|Flood|Spain
 HIGH WINDS|Gusts|Trees|Umbrella|Blow
 POURING|Rain|Storm|Lots|Buckets
 GET SOAKED|Rain|Wet|Water|Puddle
@@ -120,7 +120,7 @@ OWN A CAR|Drive|Garage|Keys|Licence
 HAVE A JOB|Work|Salary|Office|Contract
 RUNNY NOSE|Nose|Tissue|Cold|Blow
 A PLEASURE|Delight|Nice|See|Joy
-MAKE JEALOUS|Jealous|Want|Others|Green
+MAKE JEALOUS|Envy|Want|Others|Green
 CHEER ON|Support|You can|Hug|Strength
 GIVE LEAVE|Let|Allow|Yes|Authorise
 GIVE NOTICE|Alert|Caution|Message|Warning
@@ -138,9 +138,9 @@ MAKE SOUP|Pot|Broth|Noodles|Winter
 DO A FAVOUR|Help|Friend|Please|Owe
 SIGHTSEEING|Trip|Monuments|Map|Camera
 DO CARTWHEEL|Gymnastics|Hands|Spin|Tumble
-SPOON PLANE|Arms|Spoon|Baby|Child
+SPOON PLANE|Arms|Mush|Baby|Child
 LAZE AROUND|Sofa|Lazy|Do nothing|Lie down
-CLAP ALONG|Hands|Rhythm|Flamenco|Applaud
+CLAP ALONG|Hands|Rhythm|Flamenco|Song
 GESTURE|Signs|Hands|Call|Wave
 MEXICAN WAVE|Stadium|Crowd|Stand up|Arms
 MAKE A TOAST|Glasses|Clink|Cheers|Celebrate
@@ -164,8 +164,8 @@ MOP THE FLOOR|Mop|Bucket|Wet|Clean
 CHANGE BULB|Light|Lamp|Ladder|Blown
 EMPTY FRIDGE|Cold|Clean|Food|Expired
 WASH BASKET|Dirty|Washer|Wicker|Bathroom
-SWITCH ON|Switch|Dark|Lamp|Click
-LIGHTS OFF|Switch|Sleep|Dark|Save
+SWITCH ON|Turn on|Dark|Lamp|Click
+LIGHTS OFF|Switch|Sleep|Dark|Bedtime
 TAKE OUT BIN|Bag|Container|Night|Stairs
 OPEN THE DOOR|Key|Doorbell|Knob|Enter
 FIND GLASSES|Lose|See|Head|Bedside
@@ -175,7 +175,7 @@ FILL GLASS|Water|Jug|Drink|Pour
 EMPTY GLASS|Drink|Sink|Pour out|Last sip
 BREAK A GLASS|Crystal|Floor|Pieces|Broom
 SLICE BREAD|Loaf|Knife|Table|Share
-ENTRANCE HALL|Building|Entrance|Neighbours|Mailboxes
+ENTRANCE HALL|Building|Doormat|Neighbours|Mailboxes
 PUT ON CREAM|Skin|Sun|Hands|Moisturise
 CLIP NAILS|Scissors|Hands|Feet|Clippers
 WASH HANDS|Soap|Sink|Eat|Hygiene
@@ -192,7 +192,7 @@ BEEP THE HORN|Horn|Car|Beep|Traffic jam
 OUT OF PETROL|Tank|Car|Stopped|Station
 PASS TEST|Driving school|Exam|Drive|Practical
 TO THE RIGHT|Direction|Turn|Side|Hand
-TO THE LEFT|Direction|Turn|Side|Hand
+TO THE LEFT|Direction|Turn|Side|Heart side
 AT THE BACK|Corridor|End|Behind|Toilet
 GET A TEN|Mark|Exam|Perfect|Top grade
 COPY ANSWERS|Crib sheet|Trick|Teacher|Caught
@@ -205,7 +205,7 @@ SET MENU|Restaurant|Starter|Main|Dessert
 TAKEAWAY|Food|Bag|Home|Order
 HOME DELIVERY|Rider|Home|Order|Scooter
 PAY AT TILL|Cashier|Receipt|Supermarket|Queue
-BY CARD|Pay|Card reader|Bank|PIN
+BY CARD|Pay|Contactless|Bank|PIN
 IN CASH|Notes|Coins|Pay|Wallet
 GET RECEIPT|Shopping|Ticket|Till|Return
 GIVE BACK|Shop|Receipt|Money|Exchange
@@ -249,8 +249,8 @@ AWAY GAME|Visitors|Stadium|Travel|Match
 TURN IT ROUND|Match|Losing|Win|Final
 THROW IN|Football|Line|Hands|Ball
 THE BREAK|Football|Rest|Dressing room|Fifteen
-WHISTLE FOUL|Referee|Whistle|Football|Card
-THROW BALL|Throw|Ball|Playground|Play
+WHISTLE FOUL|Referee|Offside|Football|Card
+THROW BALL|Catch|Ball|Playground|Play
 PEBBLES|Stones|Window|Kids|Small
 KEEP IN STEP|Parade|Rhythm|March|Dance
 TAKE OUT DOG|Dog|Lead|Street|Pet
@@ -261,8 +261,8 @@ CLAW AT|Cat|Claws|Sofa|Paw
 DIG A HOLE|Dog|Earth|Paws|Bone
 SNIFF|Dog|Nose|Smell|Trail
 CURL UP|Cold|Blanket|Cat|Ball
-BIG STRETCH|Stretch|Morning|Cat|Yawn
-TAKE FRIGHT|Fear|Fright|Jump|Scream
+BIG STRETCH|Arms up|Morning|Cat|Yawn
+TAKE FRIGHT|Fear|Boo|Jump|Scream
 CALM DOWN|Quiet|Breathe|Relax|Nerves
 INTRODUCE|Name|Meet|Hand|Hello
 GET TO KNOW|First time|People|Friends|Meeting
@@ -274,9 +274,9 @@ AT NOON|Twelve|Eat|Sun|Hour
 IN THE MORNING|Early|Breakfast|Wake up|Sun
 AFTER LUNCH|Snack|Afternoon|Nap|Sun
 AT NIGHT|Moon|Dark|Dinner|Sleep
-DAY AFTER|Future|Two days|Calendar|After
-DAY BEFORE|Past|Two days|Yesterday|Before
-ON MONDAY|Week|First|Work|Monday
+DAY AFTER|Future|Two days|Calendar|Tomorrow
+DAY BEFORE|Past|Two days|Yesterday|Eve
+ON MONDAY|Week|First|Work|After Sunday
 SOMETIMES|Now and then|Occasional|Once|Little
 ALWAYS|All the time|Every time|Eternal|Forever
 NEVER|Not ever|No time|Deny|Zero
@@ -298,7 +298,7 @@ A PAIR|Two|Shoes|Socks|Couple
 A HANDFUL|Hand|Few|Close|Amount
 TOO MUCH|Excess|Lots|Overdo|Spare
 QUITE|Enough|Much|Fine|Fairly
-NOTHING|Zero|Empty|No thing|Null
+NOTHING|Zero|Empty|Zilch|Null
 EVERYTHING|Complete|Whole|Total|Absolute
 SOMETHING|Thing|A bit|Question|Vague
 NOBODY|No one|Empty|Alone|Not one
@@ -322,7 +322,7 @@ FRESHLY MADE|Hot|Bread|Oven|Fresh
 JARRED|Preserve|Jar|Tomato|Lentils
 IN BATTER|Squid|Coated|Fried|Flour
 PIL PIL|Cod|Garlic|Oil|Bilbao
-GALICIAN|Octopus|Paprika|Galicia|Potatoes
+GALICIAN|Octopus|Paprika|Santiago|Potatoes
 FRIED|Oil|Pan|Egg|Chips
 EXPIRED|Date|Yoghurt|Fridge|Bin
 ICE COLD|Fridge|Beer|Soda|Ice
@@ -350,7 +350,7 @@ PRESCRIBE|Doctor|Medicine|Paper|Pharmacy
 LISTEN TO|Doctor|Stethoscope|Chest|Breathe
 TAKE BLOOD|Analysis|Needle|Arm|Fasting
 HIGH PRESSURE|Doctor|Salt|Heart|Measure
-EARLY START|Early|Alarm|Sleepy|Five
+EARLY START|Before sunrise|Alarm|Sleepy|Five
 BY A HAIR|Almost|Just|Luck|Millimetre
 BY A MIRACLE|Luck|Incredible|Saved|Almost
 IN TIME|Punctual|Just|Arrive|Hour
@@ -367,9 +367,9 @@ TO LET|Sign|Flat|Rent|Window
 CLOSED|Shop|Sign|Door|Sunday
 WERE OPEN|Shop|Sign|Door|Hours
 NO VACANCIES|Full|Hotel|No room|Sign
-SOLD OUT|Tickets|Sold|Shop|Tired
+SOLD OUT|Tickets|No more left|Shop|Tired
 PRIVATE|Forbidden|Sign|Staff|Door
-FIRE EXIT|Exit|Ambulance|Urgent|Red
+FIRE EXIT|Emergency|Ambulance|Urgent|Red
 DO NOT TOUCH|Sign|Museum|Hands|Forbidden
 NO SMOKING|Sign|Tobacco|Forbidden|Cigarette
 WET FLOOR|Sign|Slip|Mop|Yellow
@@ -399,7 +399,7 @@ MEMORISE|Study|Remember|By heart|Repeat
 REVISION|Study|Exam|Before|Review
 SKIP CLASS|Truant|Absent|School|Note
 NO BREAK|Punishment|Class|Playground|Teacher
-CLASS REP|Class|Vote|Representative|Pupil
+CLASS REP|Elected|Vote|Representative|Pupil
 CUT OUT|Scissors|Paper|Shape|Line
 TRACE OVER|Paper|Copy|Drawing|Transparent
 SCRIBBLE|Drawing|Lines|Child|Pen
@@ -412,7 +412,7 @@ DIP YOUR FEET|Water|River|Cool|Beach
 WATCH SUNSET|Sun|Orange|Beach|Evening
 WATCH SUNRISE|Sun|Early|Horizon|Morning
 IN THE END|Last|End|Finish|Finally
-IN BETWEEN|Centre|Between|Middle|Sandwich
+IN BETWEEN|Centre|Two sides|Middle|Sandwich
 NO FLASH|Photo|Museum|Camera|Light
 CRY LAUGHING|Guffaw|Tears|Joke|Laugh
 CRY BUCKETS|Tears|Sad|Tissue|Lots
@@ -420,7 +420,7 @@ TANTRUM|Child|Anger|Cry|Floor
 WHIM|Craving|Want|Spoilt|Toy
 PAMPER|Love|Spoil|Granny|Grandchild
 PUNISH|Grounded|Bedroom|No TV|Parents
-GIVE A PRIZE|Prize|Bonus|Medal|Win
+GIVE A PRIZE|Ceremony|Bonus|Medal|Win
 CONGRATULATE|Well done|Birthday|Applaud|Success
 COMFORT|Hug|Cry|Cheer|Sad
 TUCK IN|Blanket|Bed|Child|Night
@@ -439,7 +439,7 @@ UNCORK|Bottle|Cork|Wine|Open
 SAVE A SPOT|Seat|Towel|Cinema|Wait
 CHECK MAIL|Letters|Key|Lobby|Post
 GET A LETTER|Postman|Envelope|Stamp|Mailbox
-FRUIT BOWL|Fruit|Bowl|Table|Apples
+FRUIT BOWL|Still life|Bowl|Table|Apples
 SHOPKEEPER|Shop|Local|Counter|Sell
 COLD FEET|Bed|Winter|Socks|Frozen
 SAY CHEESE|Photo|Smile|Camera|Grin

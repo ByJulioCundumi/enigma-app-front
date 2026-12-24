@@ -1,6 +1,6 @@
 <!doctype html><meta charset="utf-8">
-<!-- Imágenes de la ficha de Play. Las genera scripts/marca/graficos.py, que rellena ICONOS y pasa los parámetros:
-     ?tipo=captura&n=0..4&idioma=es|en|pt|fr|it|de|ru|ja|zh|ko&pantalla=url (1080x1920)  |  ?tipo=grafico&idioma=es|en|pt|fr|it|de|ru|ja|zh|ko&carpeta=url&logo=url (1024x500) -->
+<!-- Imágenes de la ficha de Play. Las genera scripts/marca/ficha.mjs, que rellena ICONOS y pasa los parámetros:
+     ?tipo=captura&n=0..7&idioma=es|en|pt|fr|it|de|ru|ja|zh|ko&pantalla=url (1080x1920)  |  ?tipo=grafico&idioma=es|en|pt|fr|it|de|ru|ja|zh|ko&carpeta=url&logo=url (1024x500) -->
 <style>
 *{margin:0;box-sizing:border-box}
 body{overflow:hidden;color:#fff;font-family:"Segoe UI Black","Segoe UI",sans-serif;font-weight:900}
@@ -20,12 +20,11 @@ html:lang(zh) body{font-family:"Segoe UI Black","Microsoft YaHei UI","Microsoft 
 html:lang(ko) body{font-family:"Segoe UI Black","Malgun Gothic",sans-serif}
 html:lang(ja) ul,html:lang(zh) ul,html:lang(ko) ul{font-family:inherit}
 h1 em,.lema em{font-style:normal;color:#ffd44d}
-/* Teléfono actual (pantalla 20:9) con la cámara frontal arriba, en el centro. */
+/* Teléfono actual (pantalla 20:9) con la cámara frontal en el marco: dentro de la pantalla taparía los botones. */
 .movil{position:absolute;left:50%;top:350px;width:664px;transform:translateX(-50%);padding:15px;border-radius:92px;
   background:linear-gradient(150deg,#42506f,#0b1226 22%,#0b1226 78%,#36435f);box-shadow:0 50px 90px #020a2a99,0 0 0 3px #7f9cd455}
 .movil img{display:block;width:100%;border-radius:78px}
-.movil::after{content:"";position:absolute;left:50%;top:40px;width:30px;height:30px;margin-left:-15px;border-radius:50%;
-  background:radial-gradient(circle at 40% 38%,#3a4a78,#05070f 60%);box-shadow:0 0 0 4px #05070fcc}
+.movil::after{content:"";position:absolute;left:50%;top:3px;width:9px;height:9px;margin-left:-4px;border-radius:50%;background:#2b3a63}
 .grafico{width:1024px;height:500px}
 .grafico .logo{position:absolute;left:40px;top:34px;width:430px;filter:drop-shadow(0 10px 18px #06214f88)}
 .lema{position:absolute;left:46px;top:192px;font-size:33px;line-height:1.25;letter-spacing:-.3px;text-shadow:0 3px 0 #06214f66}
@@ -43,31 +42,30 @@ const ICONOS = /*ICONOS*/{};
 const q = new URLSearchParams(location.search), idioma = q.get("idioma"), n = +q.get("n");
 // Con el idioma en <html>, japonés, chino y coreano toman su propia fuente.
 document.documentElement.lang = idioma;
+/** Un título por captura, en el orden de SCENES (ficha.mjs); tras «|», la segunda línea, en dorado. */
 const TITULOS = {
-  es: ["4 pistas,<br><em>1 palabra secreta</em>", "Escríbela<br><em>antes del tiempo</em>", "Supera<br><em>10 000 niveles</em>",
-    "Plus sin anuncios<br><em>y regalos de energía</em>", "Juega en<br><em>10 idiomas</em>", "Recarga energía<br><em>y guarda en la nube</em>"],
-  en: ["4 clues,<br><em>1 secret word</em>", "Type it<br><em>before time runs out</em>", "Beat<br><em>10,000 levels</em>",
-    "Plus with no ads<br><em>and energy gifts</em>", "Play in<br><em>10 languages</em>", "Refill energy,<br><em>save to the cloud</em>"],
-  pt: ["4 pistas,<br><em>1 palavra secreta</em>", "Escreva<br><em>antes do tempo</em>", "Supere<br><em>10.000 níveis</em>", "Plus sem anúncios<br><em>e presentes de energia</em>", "Jogue em<br><em>10 idiomas</em>", "Recarregue energia<br><em>e salve na nuvem</em>"],
-  fr: ["4 indices,<br><em>1 mot secret</em>", "Écris-le<br><em>avant la fin du temps</em>", "Relève<br><em>10 000 niveaux</em>", "Plus sans pubs<br><em>et cadeaux d’énergie</em>", "Joue en<br><em>10 langues</em>", "Recharge ton énergie<br><em>et sauvegarde en ligne</em>"],
-  it: ["4 indizi,<br><em>1 parola segreta</em>", "Scrivila<br><em>prima del tempo</em>", "Supera<br><em>10.000 livelli</em>", "Plus senza pubblicità<br><em>e regali di energia</em>", "Gioca in<br><em>10 lingue</em>", "Ricarica l’energia<br><em>e salva nel cloud</em>"],
-  de: ["4 Hinweise,<br><em>1 geheimes Wort</em>", "Schreib es,<br><em>bevor die Zeit abläuft</em>", "Meistere<br><em>10.000 Level</em>", "Plus ohne Werbung<br><em>+ Energiegeschenke</em>", "Spiel in<br><em>10 Sprachen</em>", "Energie aufladen,<br><em>in der Cloud sichern</em>"],
-  ru: ["4 подсказки,<br><em>1 тайное слово</em>", "Впиши его,<br><em>пока идёт время</em>", "Пройди<br><em>10 000 уровней</em>", "Plus без рекламы<br><em>и подарки энергии</em>", "Играй<br><em>на 10 языках</em>", "Пополняй энергию,<br><em>сохраняй в облаке</em>"],
-  ja: ["4つのヒントで<br><em>ひみつの言葉</em>", "時間内に<br><em>答えを入力</em>", "10,000の<br><em>レベルに挑戦</em>", "Plusで広告なし<br><em>エネルギーも贈呈</em>", "<em>10言語</em>で<br>遊べる", "エネルギー補充<br><em>クラウド保存</em>"],
-  zh: ["4 条提示，<br><em>1 个秘密词语</em>", "在时间结束前<br><em>写出答案</em>", "挑战<br><em>10,000 个关卡</em>", "Plus 无广告<br><em>还送能量礼物</em>", "支持<br><em>10 种语言</em>", "补充能量，<br><em>云端存档</em>"],
-  ko: ["힌트 4개,<br><em>비밀 단어 1개</em>", "시간 안에<br><em>정답을 입력</em>", "<em>10,000개</em><br>레벨 도전", "Plus로 광고 없이<br><em>에너지 선물까지</em>", "<em>10개 언어</em>로<br>플레이", "에너지 충전,<br><em>클라우드 저장</em>"],
+  es: ["4 pistas,|1 palabra secreta", "Juego clásico:|4 pistas a la vista", "Más difícil:|1 pista oculta", "¿Te atreves?|2 pistas ocultas", "Reto máximo:|3 pistas ocultas", "Consigue|22 logros", "Supera|10 000 niveles", "Juega en|10 idiomas"],
+  en: ["4 clues,|1 secret word", "Classic game:|all 4 clues in sight", "Trickier:|1 hidden clue", "Do you dare?|2 hidden clues", "Top challenge:|3 hidden clues", "Earn|22 achievements", "Beat|10,000 levels", "Play in|10 languages"],
+  pt: ["4 pistas,|1 palavra secreta", "Jogo clássico:|4 pistas à vista", "Mais difícil:|1 pista oculta", "Você encara?|2 pistas ocultas", "Desafio máximo:|3 pistas ocultas", "Ganhe|22 conquistas", "Supere|10.000 níveis", "Jogue em|10 idiomas"],
+  fr: ["4 indices,|1 mot secret", "Jeu classique :|4 indices visibles", "Plus difficile :|1 indice caché", "Tu oses ?|2 indices cachés", "Défi ultime :|3 indices cachés", "Débloque|22 succès", "Relève|10 000 niveaux", "Joue en|10 langues"],
+  it: ["4 indizi,|1 parola segreta", "Gioco classico:|4 indizi in vista", "Più difficile:|1 indizio nascosto", "Te la senti?|2 indizi nascosti", "Sfida massima:|3 indizi nascosti", "Ottieni|22 traguardi", "Supera|10.000 livelli", "Gioca in|10 lingue"],
+  de: ["4 Hinweise,|1 geheimes Wort", "Klassisch:|4 offene Hinweise", "Schwieriger:|1 Hinweis verdeckt", "Traust du dich?|2 Hinweise verdeckt", "Für Profis:|3 Hinweise verdeckt", "Sammle|22 Erfolge", "Meistere|10.000 Level", "Spiel in|10 Sprachen"],
+  ru: ["4 подсказки,|1 тайное слово", "Классика:|все 4 подсказки", "Сложнее:|1 подсказка скрыта", "Рискнёшь?|2 подсказки скрыты", "Для мастеров:|3 подсказки скрыты", "Открой|22 достижения", "Пройди|10 000 уровней", "Играй|на 10 языках"],
+  ja: ["4つのヒントで|ひみつの言葉", "基本ルール|ヒント4つで推理", "少し難しい|ヒント1つが裏向き", "挑戦する？|ヒント2つが裏向き", "最高難度|ヒント3つが裏向き", "集めよう|22の実績", "10,000の|レベルに挑戦", "遊べる言語|10言語"],
+  zh: ["4 条线索，|1 个秘密词语", "经典玩法：|4 条线索全公开", "更难一点：|1 条线索隐藏", "敢挑战吗？|2 条线索隐藏", "终极挑战：|3 条线索隐藏", "解锁|22 项成就", "挑战|10,000 个关卡", "支持|10 种语言"],
+  ko: ["단서 4개,|비밀 단어 1개", "기본 게임:|단서 4개 공개", "더 어렵게:|단서 1개 숨김", "도전해 볼까요?|단서 2개 숨김", "최고 난도:|단서 3개 숨김", "모아 보세요|업적 22개", "도전하세요|10,000개 레벨", "플레이 언어|10개 언어"],
 }[idioma];
 const GRAFICO = {
-  es: { lema: "4 pistas. 1 palabra.<br><em>¿Puedes adivinarla?</em>", lista: ["10 000 niveles", "10 idiomas", "Pistas y tiempo extra", "Guardado en la nube"] },
-  en: { lema: "4 clues. 1 word.<br><em>Can you guess it?</em>", lista: ["10,000 levels", "10 languages", "Hints and extra time", "Cloud save"] },
-  pt: { lema: "4 pistas. 1 palavra.<br><em>Consegue adivinhar?</em>", lista: ["10.000 níveis", "10 idiomas", "Dicas e tempo extra", "Salvo na nuvem"] },
-  fr: { lema: "4 indices. 1 mot.<br><em>Sauras-tu le deviner ?</em>", lista: ["10 000 niveaux", "10 langues", "Indices et temps bonus", "Sauvegarde en ligne"] },
-  it: { lema: "4 indizi. 1 parola.<br><em>Riesci a indovinarla?</em>", lista: ["10.000 livelli", "10 lingue", "Aiuti e tempo extra", "Salvataggio nel cloud"] },
-  de: { lema: "4 Hinweise. 1 Wort.<br><em>Errätst du es?</em>", lista: ["10.000 Level", "10 Sprachen", "Tipps und Extrazeit", "Cloud-Speicher"] },
-  ru: { lema: "4 подсказки. 1 слово.<br><em>Угадаешь?</em>", lista: ["10 000 уровней", "10 языков", "Подсказки и доп. время", "Сохранение в облаке"] },
-  ja: { lema: "ヒント4つ、答えは1つ。<br><em>わかるかな？</em>", lista: ["10,000レベル", "10言語", "ヒントと延長時間", "クラウド保存"] },
-  zh: { lema: "4 条提示，1 个词。<br><em>你能猜出来吗？</em>", lista: ["10,000 个关卡", "10 种语言", "提示和额外时间", "云端存档"] },
-  ko: { lema: "힌트 4개, 단어 1개.<br><em>맞힐 수 있나요?</em>", lista: ["10,000개 레벨", "10개 언어", "힌트와 추가 시간", "클라우드 저장"] },
+  es: { lema: "4 pistas. 1 palabra.<br><em>¿Puedes adivinarla?</em>", lista: ["10 000 niveles", "10 idiomas", "Pistas ocultas", "22 logros"] },
+  en: { lema: "4 clues. 1 word.<br><em>Can you guess it?</em>", lista: ["10,000 levels", "10 languages", "Hidden clues", "22 achievements"] },
+  pt: { lema: "4 pistas. 1 palavra.<br><em>Consegue adivinhar?</em>", lista: ["10.000 níveis", "10 idiomas", "Pistas ocultas", "22 conquistas"] },
+  fr: { lema: "4 indices. 1 mot.<br><em>Sauras-tu le deviner ?</em>", lista: ["10 000 niveaux", "10 langues", "Indices cachés", "22 succès"] },
+  it: { lema: "4 indizi. 1 parola.<br><em>Riesci a indovinarla?</em>", lista: ["10.000 livelli", "10 lingue", "Indizi nascosti", "22 traguardi"] },
+  de: { lema: "4 Hinweise. 1 Wort.<br><em>Errätst du es?</em>", lista: ["10.000 Level", "10 Sprachen", "Verdeckte Hinweise", "22 Erfolge"] },
+  ru: { lema: "4 подсказки. 1 слово.<br><em>Угадаешь?</em>", lista: ["10 000 уровней", "10 языков", "Скрытые подсказки", "22 достижения"] },
+  ja: { lema: "ヒント4つ、答えは1つ。<br><em>わかるかな？</em>", lista: ["10,000レベル", "10言語", "裏向きのヒント", "22の実績"] },
+  zh: { lema: "4 条线索，1 个词。<br><em>你能猜出来吗？</em>", lista: ["10,000 个关卡", "10 种语言", "隐藏线索", "22 项成就"] },
+  ko: { lema: "단서 4개, 단어 1개.<br><em>맞힐 수 있나요?</em>", lista: ["10,000개 레벨", "10개 언어", "숨겨진 단서", "업적 22개"] },
 }[idioma];
 // La misma lupa que llevan las pistas en el juego (components/LevelCard.tsx).
 const LUPA = `<svg viewBox="0 0 100 100"><circle cx="42" cy="42" r="30" fill="#fff" fill-opacity=".35" stroke-width="9"/><path d="M25 41A17 17 0 0 1 41 25" stroke-width="5"/><path d="M68 68L88 88" stroke-width="14"/></svg>`;
@@ -78,12 +76,12 @@ if (q.get("tipo") === "captura") {
   const par = n % 2, x = (v) => (par ? 1080 - v : v), g = par ? -1 : 1;
   const sueltas = pista(x(60), 640, 190, "azul", -14 * g) + pista(x(1040), 1010, 170, "amarilla", 12 * g) +
     pista(x(50), 1420, 160, "verde", 10 * g) + pista(x(1030), 1720, 190, "morada", -10 * g);
-  document.body.innerHTML = `<div class="hoja" style="width:1080px;height:1920px">${sueltas}<h1>${TITULOS[n]}</h1><div class="movil"><img src="${q.get("pantalla")}"></div></div>`;
+  document.body.innerHTML = `<div class="hoja" style="width:1080px;height:1920px">${sueltas}<h1>${TITULOS[n].replace(/(.*)\|(.*)/, "$1<br><em>$2</em>")}</h1><div class="movil"><img src="${q.get("pantalla")}"></div></div>`;
 } else {
-  const iconos = [["#f5a623", "star"], ["#ef4668", "language"], ["#22b573", "hint"], ["#2f8cff", "cloud"]];
+  const iconos = [["#f5a623", "star"], ["#ef4668", "language"], ["#22b573", "hint"], ["#2f8cff", "trophy"]];
   const tel = (nombre, x, y, giro) => `<div class="tel" style="left:${x}px;top:${y}px;width:246px;transform:rotate(${giro}deg)"><img src="${q.get("carpeta")}/${idioma}-${nombre}.png"></div>`;
   const sueltas = pista(520, 250, 88, "azul", 8) + pista(470, 400, 76, "amarilla", -7) + pista(555, 455, 70, "verde", 9);
-  document.body.innerHTML = `<div class="hoja grafico">${sueltas}${tel("1-inicio", 590, -14, 5)}${tel("2-partida", 812, -44, 9)}
+  document.body.innerHTML = `<div class="hoja grafico">${sueltas}${tel("1-inicio", 590, -14, 5)}${tel("4-dos-ocultas", 812, -44, 9)}
     <img class="logo" src="${q.get("logo")}"><p class="lema">${GRAFICO.lema}</p>
     <ul>${GRAFICO.lista.map((texto, i) => `<li><i style="background:${iconos[i][0]}"><svg viewBox="0 0 480 480"><path d="${ICONOS[iconos[i][1]]}"/></svg></i>${texto}</li>`).join("")}</ul></div>`;
 }

@@ -26,7 +26,7 @@ LANZAROTE|Isola|Canarie|Vulcani|Manrique
 RODI|Isola|Grecia|Colosso|Dodecaneso
 MADERA|Isola|Portogallo|Funchal|Vino
 AZZORRE|Isole|Portogallo|Atlantico|Anticiclone
-GIAVA|Isola|Indonesia|Giacarta|Caffe
+GIAVA|Isola|Indonesia|Giacarta|Caffè
 SUMATRA|Isola|Indonesia|Orango|Tigre
 BORNEO|Isola|Malesia|Giungla|Oranghi
 TAHITI|Isola|Polinesia|Gauguin|Papeete
@@ -45,8 +45,8 @@ VESEVO|Vulcano|Napoli|Pompei|Leopardi
 ARARAT|Monte|Turchia|Arca di Noe|Armenia
 SINAI|Monte|Mose|Tavole|Egitto
 POPOCATEPETL|Vulcano|Messico|Popo|Fuma
-CASSIOPE|Costellazione|W|Regina|Nord
-GALLINELLE|Ammasso|Sette sorelle|Toro|Stelle
+CASSIOPE|Costellazione|Astri|Regina|Nord
+GALLINELLE|Ammasso|Sette sorelle|Toro|Nido
 MESSIER|Galassia|Vicina|Spirale|Andromeda
 STELLA CANINA|Sirio|Luminosa|Cane Maggiore|Cane
 POLARE|Stella|Nord|Orsa Minore|Guida
@@ -60,11 +60,11 @@ COCKER|Cane|Spaniel|Orecchie|Dorato
 VERZA|Ortaggio|Foglie|Bollito|Cavolo
 SONCINO|Insalata|Foglie|Piccole|Verde
 SCAROLA|Insalata|Riccia|Amara|Foglie
-CAVOLO ROSSO|Cavolo|Viola|Natale|Rosso
+CAVOLO ROSSO|Insalata|Viola|Natale|Rosso
 KALE|Foglie|Verde|Supercibo|Riccio
 FINOCCHIETTO|Ortaggio|Anice|Selvatico|Aromatico
 ORIGANO DOLCE|Erba|Aromatica|Maggiorana|Cucina
-CIPOLLETTA|Erba|Sottile|Cipolla|Verde
+CIPOLLETTA|Erba|Sottile|Cipolla|Bulbo
 CAIENNA|Pepe|Piccante|Rosso|Polvere
 MANCHEGO|Formaggio|Pecora|La Mancha|Stagionato
 ROQUEFORT|Formaggio|Erborinato|Francia|Pecora
@@ -121,7 +121,7 @@ RESPIRATORE|Terapia intensiva|Aria|Macchina|Polmoni
 FLEBO|Siero|Vena|Ospedale|Goccia a goccia
 FISIOLOGICA|Flebo|Sale|Ospedale|Idratare
 SUTURA|Punti|Ferita|Ago|Cucire
-NASTRO MEDICO|Nastro|Adesivo|Benda|Kit
+NASTRO MEDICO|Cerotto|Adesivo|Benda|Kit
 SCIMITARRA|Sciabola|Curva|Araba|Lama
 MISERICORDIA|Coltello|Arma|Corto|Daga
 FROMBOLA|Pietra|Davide|Golia|Lanciare
@@ -129,7 +129,7 @@ MAZZA FERRATA|Arma|Colpo|Clava|Pesante
 TOMAHAWK|Ascia|Nativi americani|Lanciare|Guerra
 USBERGO|Armatura|Anelli|Cavaliere|Ferro
 CIUFFO|Acconciatura|Elvis|Frangia alta|Rockabilly
-RASTA|Acconciatura|Bob Marley|Rastafari|Ciocche
+RASTA|Acconciatura|Bob Marley|Giamaica|Ciocche
 CRESTA|Acconciatura|Punk|Gallo|Moicano
 CRINIERA|Capelli|Lunghi|Leone|Sciolti
 PIZZETTO|Barba|Mento|Capra|Piccola
@@ -144,9 +144,9 @@ MEZCAL|Distillato|Messico|Agave|Verme
 KOMBUCHA|Te|Fermentato|Bollicine|Fungo
 GRANITA|Ghiaccio|Limone|Estate|Sicilia
 DECOTTO|Infuso|Erbe|Camomilla|Calda
-MACCHIATO|Caffe|Latte|Tazzina|Espresso
-MOKA|Caffe|Caffettiera|Bialetti|Italiana
-CORRETTO|Caffe|Grappa|Liquore|Bar
+MACCHIATO|Caffè|Latte|Tazzina|Espresso
+MOKA|Caffè|Caffettiera|Bialetti|Italiana
+CORRETTO|Caffè|Grappa|Liquore|Bar
 CALIMOCHO|Vino|Cola|Festa|Bevanda
 RADLER|Birra|Gassosa|Limone|Bevanda
 DERMATOLOGO|Medico|Pelle|Nei|Acne
@@ -207,9 +207,9 @@ AGGETTIVO|Grammatica|Qualita|Qualifica|Bello
 AVVERBIO|Grammatica|Modo|Mente|Velocemente
 PRONOME|Grammatica|Lui|Lei|Noi
 PREPOSIZIONE|Grammatica|Di|Verso|Legame
-TILDE|Accento|Ondina|N|Scritto
-DIERESI|Puntini|U|Pinguino|Due
-PUNTO VIRGOLA|Segno|Pausa|Virgola|Interpunzione
+TILDE|Accento|Ondina|Spagnolo|Scritto
+DIERESI|Puntini|Diacritico|Pinguino|Due
+PUNTO VIRGOLA|Segno|Pausa|Frase|Interpunzione
 CANCELLETTO|Segno|Hashtag|Tastiera|Numero
 DIMINUTIVO|Ino|Piccolo|Suffisso|Affetto
 ACCRESCITIVO|One|Grande|Suffisso|Testone

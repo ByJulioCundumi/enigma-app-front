@@ -80,7 +80,7 @@ PATEAMODELER|Modeler|Couleurs|Molle|Enfants
 PASTEL|Couleur douce|Craie|Dessin|Bâtonnet
 FEUTRE|Encre|Couleurs|Capuchon|Chapeau
 SURLIGNEUR|Fluo|Souligner|Jaune|Réviser
-AGRAFE|Agrafeuse|Papiers|Métal|Bureau
+AGRAFE|Attacher|Papiers|Métal|Bureau
 PUNAISE|Liège|Tableau|Planter|Insecte
 PERFORATRICE|Trous|Feuilles|Bureau|Classeur
 POCHETTE|Plastique|Feuilles|Disque|Ranger
@@ -262,7 +262,7 @@ NINJA|Japon|Discrétion|Noir|Étoiles
 CONQUISTADOR|Cortés|Amérique|Épée|Navires
 AZTEQUE|Mexique|Tenochtitlan|Pyramides|Moctezuma
 INCA|Pérou|Machu Picchu|Empire|Cuzco
-MAYA|Calendrier|Yucatan|Pyramides|Civilisation
+MAYA|Calendrier|Yucatán|Pyramides|Civilisation
 ANEMONE|Tentacules|Mer|Poisson-clown|Rocher
 CONQUE|Coquillage|Mer|Souffler|Spirale
 BARRACUDA|Dents|Poisson|Rapide|Prédateur
@@ -335,8 +335,8 @@ ORGEAT|Sirop|Amande|Blanc|Mauresque
 CHICHA|Maïs|Fermentée|Andes|Boisson
 MATE|Paille|Yerba|Argentine|Calebasse
 CAFE|Tasse|Grain|Matin|Expresso
-THE|Feuilles|Infusion|Anglais|Théière
-MILKSHAKE|Glace|Paille|Lait|Diner
+THE|Feuilles|Infusion|Anglais|Tasse
+MILKSHAKE|Glace|Paille|Lait|Dîner
 SMOOTHIE|Mixeur|Fruits|Épais|Sain
 COLA|Gazeux|Canette|Brun|Sucré
 CIDRE|Pomme|Bretagne|Bolée|Crêperie

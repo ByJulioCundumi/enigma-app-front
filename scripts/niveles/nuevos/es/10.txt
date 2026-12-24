@@ -35,7 +35,7 @@ CAPRI|Isla|Nápoles|Gruta Azul|Faraglioni
 MYKONOS|Isla|Grecia|Molinos|Cícladas
 FORMENTERA|Isla|Baleares|Playas|Pitiusas
 ACONCAGUA|Monte|Andes|Mendoza|Más alto de América
-KILIMANJARO|Monte|Tanzania|Nieves|Africa
+KILIMANJARO|Monte|Tanzania|Nieves|África
 EVEREST|Monte|Himalaya|Ocho mil|Hillary
 MONT BLANC|Monte|Alpes|Chamonix|Francia
 TEIDE|Volcán|Tenerife|España|Parque nacional
@@ -45,7 +45,7 @@ VESUBIO|Volcán|Nápoles|Pompeya|Erupción
 ARARAT|Monte|Turquía|Arca de Noé|Armenia
 SINAI|Monte|Moisés|Tablas|Egipto
 POPOCATEPETL|Volcán|México|Popo|Humea
-CASIOPEA|Constelación|W|Reina|Norte
+CASIOPEA|Constelación|Estrellas|Reina|Norte
 PLEYADES|Cúmulo|Siete hermanas|Tauro|Estrellas
 ANDROMEDA|Galaxia|Vecina|Espiral|Princesa
 SIRIO|Estrella|Brillante|Can Mayor|Perro
@@ -207,12 +207,12 @@ ADJETIVO|Gramática|Cualidad|Califica|Bonito
 ADVERBIO|Gramática|Modo|Mente|Rápidamente
 PRONOMBRE|Gramática|Él|Ella|Nosotros
 PREPOSICION|Gramática|De|Hacia|Enlace
-TILDE|Acento|Raya|Ñ|Escrito
-DIERESIS|Puntos|Ü|Pingüino|Dos
+TILDE|Acento|Raya|Eñe|Escrito
+DIERESIS|Puntos|Diacrítico|Pingüino|Dos
 PUNTO Y COMA|Signo|Pausa|Coma|Puntuación
 ALMOHADILLA|Signo|Hashtag|Teclado|Numeral
 DIMINUTIVO|Ito|Pequeño|Sufijo|Cariño
-AUMENTATIVO|Ón|Grande|Sufijo|Cabezón
+AUMENTATIVO|Casona|Grande|Sufijo|Cabezón
 RAIZ CUADRADA|Símbolo|Matemáticas|Cuadrado|Inversa
 NUMERO PRIMO|Divisible|Siete|Once|Matemáticas
 DENOMINADOR|Fracción|Abajo|Partes|Dividir

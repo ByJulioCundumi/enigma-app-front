@@ -1,5 +1,5 @@
 BOA TARDE|Saudação|Meio-dia|Depois do almoço|Olá
-ATÉ AMANHÃ|Despedida|Amanhã|Tchau|Dia seguinte
+ATÉ AMANHÃ|Despedida|Até logo|Tchau|Dia seguinte
 A GENTE SE VÊ|Despedida|Logo|Tchau|Encontrar
 SE CUIDA|Despedida|Saúde|Carinho|Casaco
 BOA VIAGEM|Despedida|Mala|Aeroporto|Férias
@@ -17,7 +17,7 @@ ATÉ QUE ENFIM|Finalmente|Esperar|Alívio|Chegou
 POR PRECAUÇÃO|Prevenir|Guarda-chuva|Segurança|Dúvida
 DE REPENTE|Surpresa|Rápido|Sem aviso|Pum
 SEM DÚVIDA|Certo|Claro|Certeza|Sim
-QUE SORTE|Loteria|Trevo|Sortudo|Ganhar
+QUE SORTE|Loteria|Trevo|Sortudo|Por pouco
 QUE RAIVA|Irritação|Chatice|Soco|Grrr
 QUE PENA|Tristeza|Lástima|Ai|Lamentar
 QUE LINDO|Precioso|Flores|Paisagem|Admirar
@@ -94,7 +94,7 @@ POCHÊ|Ovo|Água|Sem casca|Ferver
 REMEXER|Colher|Panela|Dar voltas|Misturar
 ESFRIAR|Geladeira|Frio|Baixar temperatura|Soprar
 EMPRATAR|Prato|Apresentar|Chef|Restaurante
-PROVAR VINHO|Provar|Sabor|Menu|Vinho
+PROVAR VINHO|Taça|Sabor|Menu|Vinho
 PETISCAR|Passarinho|Comer pouco|Petisco|Bicar
 REPETIR|De novo|Prato|Mais|Bis
 EMPANZINAR|Comer muito|Barriga|Exagero|Pança
@@ -108,7 +108,7 @@ ALHO E ÓLEO|Camarão|Alho|Azeite|Panela
 AO MOLHO|Prato|Molhar pão|Tomate|Ensopado
 EM CALDA|Pêssego|Doce|Lata|Xarope
 MAL PASSADO|Carne|Vermelho|Bife|Sangue
-BEM PASSADO|Carne|Passado|Seco|Cozido
+BEM PASSADO|Carne|Sem sangue|Seco|Cozido
 AO PONTO|Carne|Perfeito|Suculento|Bife
 ABANAR O RABO|Cachorro|Feliz|Rabo|Cumprimentar
 DAR A PATA|Cachorro|Truque|Mão|Petisco
@@ -144,7 +144,7 @@ DERRAPAR|Carro|Curva|Roda|Deslizar
 ABASTECER|Posto|Tanque|Gasolina|Encher
 DEU EMPATE|Partida|Igualados|Sem ganhar|Placar
 JOGO LIMPO|Esportividade|Regras|Honesto|Fair play
-JOGO SUJO|Trapaça|Falta|Jogo feio|Chute
+JOGO SUJO|Trapaça|Falta|Falta feia|Chute
 FAZER UM GOL|Trave|Comemorar|Bola|Atacante
 BATER RECORDE|Marca|Superar|Atleta|Primeiro
 GANHAR TEMPO|Atrasar|Esperar|Relógio|Prorrogação
@@ -207,7 +207,7 @@ SAIR PRA BEBER|Noite|Bar|Amigos|Festa
 CAIR NA BALADA|Boate|Noite|Dançar|Sábado
 IR NA FESTA|Dançar|Amigos|Noite|Música
 IR AO MERCADO|Compras|Carrinho|Lista|Leite
-ARMAR BARRACA|Barraca|Saco de dormir|Natureza|Trailer
+ARMAR BARRACA|Acampar|Saco de dormir|Natureza|Trailer
 IR AO ZOO|Animais|Jaula|Elefante|Crianças
 IR AO MUSEU|Quadros|Arte|Ingresso|Guia
 IR AO PARQUE|Balanço|Árvores|Crianças|Passear
@@ -227,7 +227,7 @@ PARAR DE FUMAR|Tabaco|Saúde|Adesivos|Pulmões
 PROCURAR CASA|Aluguel|Mudança|Imobiliária|Lar
 PROCURAR PAR|Amor|Solteiro|Aplicativo|Encontro
 VER TV|Sofá|Controle|Programa|Tela
-VER UM FILME|Cinema|Pipoca|Sofá|Filme
+VER UM FILME|Cinema|Pipoca|Sofá|Pausa
 VER FUTEBOL|Partida|Bar|Gol|Sofá
 VER O MAR|Praia|Ondas|Azul|Horizonte
 OUVIR RÁDIO|Emissora|Carro|Notícias|Locutor
@@ -237,11 +237,11 @@ DIZER ADEUS|Despedida|Mão|Ir embora|Tchau
 DIZER OI|Saudação|Mão|Chegar|Olá
 DIZER SIM|Aceitar|Assentir|Cabeça|Ok
 DIZER NÃO|Negar|Recusar|Cabeça|Nunca
-FICAR NA FILA|Esperar|Fila|Vez|Paciência
+FICAR NA FILA|Esperar|Fila|Vez|Senha
 SABER NADAR|Piscina|Braçadas|Água|Aprender
 COZINHAR BEM|Cozinha|Receitas|Chef|Panela
 CABRA CEGA|Cega|Jogo|Olhos vendados|Pegar
-PULAR CASA|Giz|Pular|Casas|Pedra
+PULAR CASA|Giz|Calçada|Casas|Pedra
 JOKENPÔ|Tesoura|Mãos|Jogo|Decidir
 TELEFONE MUDO|Jogo|Sussurrar|Orelha|Mensagem
 MÍMICA|Gestos|Sem falar|Adivinhar|Filme
@@ -257,9 +257,9 @@ AVIÃOZINHO|Dobrar|Voar|Aula|Lançar
 LEGO|Peças|Construir|Cores|Brinquedo
 DE BRUÇOS|Deitado|Barriga|Dormir|Virado
 BARRIGA PRO AR|Deitado|Costas|Céu|Teto
-BAGUNÇA TOTAL|Bagunça|Quarto|Revirado|Caos
+BAGUNÇA TOTAL|Quarto adolescente|Quarto|Revirado|Caos
 DO AVESSO|Contrário|Virado|Blusa|Espelho
-NAS COSTAS|Costas|Carregar|Mochila|Peso
+NAS COSTAS|Atrás|Carregar|Mochila|Peso
 NA GARUPA|Costas|Criança|Papai|Ombros
 NO COLO|Bebê|Carregar|Carinho|Noiva
 DE JOELHOS|Chão|Rezar|Pedir|Anel
@@ -278,7 +278,7 @@ EM SEGREDO|Ninguém sabe|Escondido|Calar|Confidência
 TRANSMISSÃO|Televisão|Agora|Show|Direto
 NO TALO|Máximo|Volume|Cheio|Forte
 A FUNDO|Limpeza|Total|Acelerador|Profundo
-PELA METADE|Metade|Sem terminar|Dividir|Incompleto
+PELA METADE|Meio a meio|Sem terminar|Dividir|Incompleto
 NO OLHO|Calcular|Sem medir|Cozinha|Mais ou menos
 À MÃO|Escrever|Lavar|Sem máquina|Artesanal
 NA CORRERIA|Rápido|Estresse|Tarde|Correndo
@@ -294,7 +294,7 @@ FAZER CONTAS|Calcular|Números|Dinheiro|Somar
 QUEDA DE BRAÇO|Braço|Força|Mesa|Ganhar
 FICAR DE OLHO|Vigiar|Olhar|Cuidar|Momento
 USAR ÓCULOS|Miopia|Olhos|Enxergar|Lentes
-APRESSADO|Correr|Tarde|Rápido|Relógio
+APRESSADO|Correr|Tarde|Rápido|Atrasado
 SE DAR BEM|Amigos|Combinar|Simpatia|Paz
 SE DAR MAL|Discutir|Inimigos|Brigar|Atrito
 PEGAR O TREM|Estação|Plataforma|Passagem|Vagão
@@ -302,7 +302,7 @@ SURFAR ONDA|Surfe|Prancha|Mar|Onda
 PEGAR AMOR|Afeto|Gostar|Bichinho|Apego
 COLHER FLORES|Campo|Buquê|Primavera|Margarida
 CATAR FUNGOS|Mato|Outono|Cesta|Cogumelos
-PEGAR GRIPE|Febre|Vírus|Inverno|Cama
+PEGAR GRIPE|Febre|Vírus|Inverno|Contágio
 ATENDER|Chamada|Responder|Mão|Tocar
 TOMAR FÔLEGO|Respirar|Pulmões|Mergulhar|Fundo
 RECARREGAR|Descansar|Energia|Recuperar|Comer
@@ -327,7 +327,7 @@ SUFOCO|Problemas|Dinheiro|Aperto|Apuro
 GENTE BOA|Simpático|Agradável|Amizade|Gostar
 CHATO|Antipático|Não gostar|Pesado|Implicância
 CAIR DURO|Esgotado|Dormir|Sofá|Cansado
-MATAR MOSCAS|Mata-moscas|Inseto|Entediado|Jornal
+MATAR MOSCAS|Zumbido|Inseto|Entediado|Jornal
 PEDIR A MÃO|Anel|Casamento|Joelho|Noiva
 DESEJAR|Estrela cadente|Velas|Gênio|Poço
 PEGAR SENHA|Último|Fila|Número|Açougue
@@ -376,7 +376,7 @@ TOUCA DE BANHO|Cabelo|Plástico|Água|Hotel
 LAVA MÃOS|Pia|Espuma|Higiene|Sabonete
 LENCINHO|Bebê|Úmido|Limpar|Pacote
 ROLO DE PAPEL|Privada|Higiênico|Banheiro|Papelão
-FILME PVC|Plástico|Embrulhar|Cozinha|Transparente
+FILME PVC|Plástico|Embrulhar|Cozinha|Rolo
 RASPADOR|Batatas|Casca|Cozinha|Utensílio
 CAIXOTE|Mudança|Pacote|Fita|Gato
 BLOQUINHO|Nota|Amarelo|Colar|Lembrar
@@ -404,17 +404,17 @@ PASSAR CAFÉ|Cafeteira|Manhã|Aroma|Xícara
 FAZER SUCO|Laranjas|Espremedor|Copo|Manhã
 FAZER GELO|Congelador|Cubos|Água|Frio
 FAZER FALTA|Precisar|Faltar|Imprescindível|Necessário
-FAZER PIADAS|Rir|Engraçado|Piadas|Zoar
+FAZER PIADAS|Rir|Engraçado|Humorista|Zoar
 BANCAR O BOBO|Palhaço|Rir|Bobagens|Bobear
 FAZER MÁGICA|Mágico|Truque|Varinha|Cartola
 DESCER O RIO|Rio|Bote|Remos|Corredeiras
 SKI|Neve|Montanha|Esquis|Pista
-PEDIR CARONA|Estrada|Polegar|Carro|Viajar
+PEDIR CARONA|Estrada|Polegar|Carro|Mochileiro
 PARAR NO HOTEL|Dormir|Hotel|Parar|Viagem
 SOMAR|Números|Calculadora|Dinheiro|Subtrair
 FAZER AS PAZES|Abraço|Fim da briga|Perdão|Amigos
-FECHAR ACORDO|Acordo|Mão|Negócio|Pacto
-ABRIR ESPAÇO|Lugar|Espaço|Afastar|Agenda
+FECHAR ACORDO|Assinar|Mão|Negócio|Pacto
+ABRIR ESPAÇO|Lugar|Caber|Afastar|Agenda
 FAZER LUGAR|Mexer|Espaço|Sofá|Apertar
 SE ENTENDER|Amigos|Combinar|Conectar|Química
 DAR UM SOCO|Bater|Punho|Mesa|Forte
@@ -423,7 +423,7 @@ DAR RISADA|Graça|Piada|Gargalhada|Rir
 DAR MEDO|Susto|Escuro|Filme|Monstro
 DAR NOJO|Nojento|Barata|Eca|Repugnar
 TANTO FAZ|Indiferente|Dá na mesma|Ombros|Sei lá
-DAR RAZÃO|Aceitar|Ter razão|Discussão|Ceder
+DAR RAZÃO|Aceitar|Concordar|Discussão|Ceder
 ACONSELHAR|Ajudar|Opinião|Sábio|Recomendar
 PÊSAMES|Enterro|Sinto muito|Condolências|Abraço
 DAR CORDA|Relógio|Brinquedo|Girar|Antigo
@@ -431,7 +431,7 @@ BERREIRO|Berrar|Chamar|Forte|Rua
 DAR AULA|Professor|Alunos|Ensinar|Lousa
 DAR A CARA|Corajoso|Responsável|Não fugir|Enfrentar
 DAR SHOW|Chamar atenção|Ridículo|Exagerar|Cena
-SIM NO ALTAR|Casamento|Aceitar|Altar|Aceito
+SIM NO ALTAR|Casamento|Aceitar|Noivos|Aceito
 TER CUIDADO|Precaução|Olho|Perigo|Devagar
 TER VONTADE|Desejar|Querer|Ânimo|Afim
 TOSSINDO|Tossir|Garganta|Xarope|Resfriado
@@ -439,19 +439,19 @@ TER CARINHO|Gostar|Afeto|Amigo|Bichinho
 TER PADRINHO|Contatos|Emprego|Favor|Indicado
 CARA DE PAU|Folgado|Abusado|Aproveitar|Sem vergonha
 TER GRAÇA|Engraçado|Piadas|Simpático|Charme
-TER TALENTO|Talento|Dançar|Dom|Estilo
+TER TALENTO|Habilidade|Dançar|Dom|Estilo
 TER BRILHO|Engenho|Alegria|Graça|Vivo
 TER JEITO|Habilidade|Mãos|Consertar|Destreza
 BOM OLHO|Acertar|Gosto|Escolher|Olhar
 ESTAR CHEIO|Comer|Barriga|Satisfeito|Não caber
-SEM NADA|Nada|Oco|Geladeira|Sem gente
+SEM NADA|Vazio|Oco|Geladeira|Sem gente
 QUEBRADO|Pifado|Estragado|Pedaços|Consertar
 LIVRE|Desocupado|Sem planos|Solteiro|Disponível
 OCUPADO|Trabalho|Sem tempo|Agenda|Banheiro
 PRONTO|Preparado|Já|Vestido|Sair
 DE PÉ|Levantado|Pernas|Sem sentar|Ereto
 SENTADO|Cadeira|Bumbum|Descansar|Sofá
-DEITADO|Cama|Horizontal|Sofá|Descansar
+DEITADO|Cama|Horizontal|Sofá|Rede
 DORMINDO|Sono|Roncar|Cama|Olhos fechados
 DE SACO CHEIO|Cansado|Basta|Entediado|Não aguento
 TONTO|Barco|Voltas|Enjoo|Carro
@@ -482,7 +482,7 @@ ESTALAR DEDOS|Estalo|Ritmo|Mão|Clac
 TOCAR PIANO|Teclas|Pretas e brancas|Música|Pianista
 DANÇAR SALSA|Cuba|Par|Quadris|Ritmo latino
 VALSAR|Casamento|Voltas|Viena|Três por quatro
-SOLTAR A VOZ|Microfone|Cantar|Tela|Letra
+SOLTAR A VOZ|Microfone|Cantar|Tela|Cantar alto
 MONTAR PEÇAS|Peças|Encaixar|Mesa|Paciência
 FAZER SUDOKU|Números|Casas|Lápis|Jornal
 JOGAR BINGO|Cartela|Números|Linha|Vovós

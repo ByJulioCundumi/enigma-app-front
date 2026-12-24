@@ -15,9 +15,9 @@ NITPICK|Objections|Complaints|Fault|Drawbacks
 LIGHT A CANDLE|Church|Saint|Pray|Promise
 PUT AN END|Finish|Stop|Cut off|Full stop
 RESTORE ORDER|Tidy|Organise|Chaos|Authority
-CAST DOUBT|Doubt|Distrust|Suspect|Challenge
+CAST DOUBT|Not so sure|Distrust|Suspect|Challenge
 SLAG OFF|Criticise|Trash talk|Bad mouth|Rip apart
-HAVE THE FLU|Fever|Virus|Winter|Bed
+HAVE THE FLU|Fever|Virus|Winter|Tissues
 HAVE CHARM|Attractive|Appeal|Flirt|Charisma
 CROWD PULLER|Success|Pull|Popular|Draw
 TRICKY|Complicated|Depth|Interesting|More than it seems
@@ -27,7 +27,7 @@ GROW A TASH|Hair|Lip|Man|Whiskers
 BE TAKEN|Boyfriend|Girlfriend|Committed|Relationship
 ON CALL DUTY|Doctor|Night|Shift|Hospital
 IN DEBT|Owe|Loan|Bank|In the red
-HEAD LICE|Head|Itch|Nit comb|School
+HEAD LICE|Shampoo|Itch|Nit comb|School
 GEL BOTTLE|Shower|Soap|Foam|Bathroom
 SHAMPOO PUMP|Hair|Wash|Lather|Bottle
 PASTE TUBE|Teeth|Brush|Squeeze|Tube
@@ -63,7 +63,7 @@ LABOUR|Workers|Cost|Building|Staff
 WORKS WONDERS|Remedy|Effective|Miracle|Does the trick
 IRON FIST|Harsh|Rule|Strict|Authority
 POINT OF SALE|Shop|Buy|Place|Till
-PAGE MARKER|Page|Read|Ribbon|Marker
+PAGE MARKER|Page|Read|Ribbon|Dog ear
 PINCH OF SALT|Season|Dash|Taste|Cooking
 STIFF PEAKS|Egg whites|Whisk|Meringue|Eggs
 IN THE SIGHTS|Target|Aim|Crosshairs|Focus
@@ -77,7 +77,7 @@ PEDAL STROKE|Bicycle|Cyclist|Pedal|Push
 AT A GLANCE|Look|Quick|Intuition|Eye
 MAKEOVER|Hairdresser|Image|New style|Hair
 MINDSET SHIFT|Mentality|Attitude|Think different|Change
-SLEEP DEBT|Dark circles|Tiredness|Little sleep|Yawns
+SLEEP DEBT|Dark circles|Tiredness|Insomnia|Yawns
 BREATHLESS|Gasp|Breathe|Choke|Suffocate
 NO DRIVE|Listless|Laziness|Apathy|Unmotivated
 BACK TO SCHOOL|September|Backpack|Books|Uniform
@@ -85,9 +85,9 @@ HOMECOMING|Return|Home|Trip|Go back
 KITCHEN TABLE|Breakfast|Stove|Family|Oilcloth
 DRAWING DESK|Sloped|Architect|Plans|Pencil
 SWEET TABLE|Wedding|Candy|Cakes|Party
-TOP TABLE|Wedding|Banquet|Bride|Head table
-BABY SEAT|Baby|Eat|Mush|Tray
-CAR SEAT|Child|Seat|Safety|Belt
+TOP TABLE|Wedding|Banquet|Bride|Speeches
+BABY SEAT|High legs|Eat|Mush|Tray
+CAR SEAT|Child|Buckle|Safety|Belt
 FRONT DOOR|Key|Entrance|Bell|Doormat
 COUNTRY BUS|Bus|Village|Intercity|Travel
 BUGGY|Pram|Walk|Wheels|Hood
@@ -107,11 +107,11 @@ GAMMY LEG|Limp|Leg|Injury|Bad
 CHICKEN BROTH|Ill|Broth|Noodles|Grandma
 LEMON TART|Meringue|Sour|Dessert|Yellow
 TUNA SARNIE|Bread|Tin|Snack|Trip
-CHOCO SPREAD|Spread|Bread|Chocolate|Hazelnuts
+CHOCO SPREAD|Knife|Bread|Chocolate|Hazelnuts
 HAND CREAM|Moisturise|Dry|Winter|Tube
 SUN CREAM|Protection|Beach|Burn|Factor
 NIGHT CREAM|Sleep|Face|Wrinkles|Moisturiser
-CREAM LIQUEUR|Liqueur|Galicia|Shot|After dinner
+CREAM LIQUEUR|Whiskey|Galicia|Shot|After dinner
 FRUIT PUREE|Baby|Spoon|Blended|Banana
 COFFEE ICE|Dessert|Mocha|Cold|Scoop
 GREEK YOGURT|Thick|Creamy|Plain|Greece
@@ -129,13 +129,13 @@ CUBAN RICE|Egg|Plantain|Tomato|White
 BAKED RICE|Valencia|Black pudding|Chickpeas|Clay pot
 BASMATI|India|Fragrant|Long grain|Curry
 BREAD AND OIL|Toast|Olive|Breakfast|Salt
-GARLIC TOAST|Toasted|Butter|Pizzeria|Starter
+GARLIC TOAST|Toasted|Butter|Pizzeria|Vampire
 IRISH COFFEE|Whisky|Cream|Glass|Ireland
-VIENNA COFFEE|Whipped cream|Vienna|Chocolate|Glass
-COFFEE POWDER|Granules|Powder|Hot water|Quick
+VIENNA COFFEE|Whipped cream|Austria|Chocolate|Glass
+COFFEE POWDER|Granules|Jar|Hot water|Quick
 GRAPE JUICE|Purple|Must|Sweet|Harvest
 LEMON JUICE|Sour|Squeeze|Dressing|Yellow
-CITRUS JUICE|Bitter|Pink|Citrus|Breakfast
+CITRUS JUICE|Bitter|Pink|Squeezed|Breakfast
 HOME PIZZA|Dough|Oven|Toppings|Made at home
 RISSOLE|Patty|Mince|Breaded|Dish
 LOSE IT|Get angry|Temper|Bad mood|Shout
@@ -155,11 +155,11 @@ LOSE AIR|Tyre|Puncture|Wheel|Deflate
 GET THE KNACK|Learn|Pick up|Practice|Master
 CATCH SOME SUN|Tanned|Sun|Bronze|Beach
 PILE ON KILOS|Gain|Kilos|Scales|Grow
-TWIG IT|Understand|Twig|Grasp|Hint
+TWIG IT|Understand|Realise|Grasp|Hint
 TAKE SIDES|Pick a side|Stance|Support|Commit
 TAKE CHARGE|Lead|Direct|Control|Captain
 SNAP A PHOTO|Camera|Snap|Memory|Phone
-TWELVE GRAPES|New Year|Twelve|Chimes|Luck
+TWELVE GRAPES|New Year|Swallow|Chimes|Luck
 TAKE ITS TOLL|Consequences|Notice|Age|Weariness
 INSPECT|Review|Check|Go over|Soldiers
 GET THROUGH|Overcome|Bad moment|Endure|Hard
@@ -184,7 +184,7 @@ SHORTSIGHTED|Glasses|Far|Blurry|Eyes
 ALLERGIC|Sneezing|Pollen|Reaction|Antihistamine
 BE VEGAN|No meat|Plants|No dairy|Tofu
 COELIAC|Gluten|Wheat|Intolerance|Special bread
-NO SIBLINGS|No siblings|Spoilt|Alone|Family
+NO SIBLINGS|Only child|Spoilt|Alone|Family
 BE A TWIN|Identical|Brother|Birth|Same
 A LOVE|Lovely|Affectionate|Sweet|Adorable
 A SAINT|Good|Patient|Kindness|Put up with
@@ -198,7 +198,7 @@ A NERD|Comics|Video games|Odd|Fanatic
 A SNITCH|Telltale|Grass|Tell|Betray
 A SKINFLINT|Stingy|Tight|Won't pay|Money
 HOMEBODY|Homely|House|Sofa|Stay in
-BOSSY|Order about|Command|Authoritarian|Boss
+BOSSY|Order about|Command|Authoritarian|Orders
 BIG BABY|Cry|Tears|Whinge|Weak
 WHINGER|Complain|Protest|Moan|Annoying
 NOSY PARKER|Gossip|Curious|Rumours|Find out
@@ -212,7 +212,7 @@ USELESS|Hopeless|Bad|Disaster|Inept
 A ROCK|Steady|Strong|Unflappable|Tough
 A TANK|Strong|Big|Tough|Muscly
 LITTLE MONKEY|Naughty|Restless|Kid|Rowdy
-NIGHT BIRD|Night|Stay up|Awake|Nocturnal
+NIGHT BIRD|Owl|Stay up|Awake|Nocturnal
 COCKY|Brash|Fight|Show off|Defiant
 SLY FOX|Cunning|Clever|Crafty|Wily
 SLOWCOACH|Slow|Dawdle|Take ages|Sluggish
@@ -231,9 +231,9 @@ LIGHTLY|Without thinking|Shallow|Frivolous|Quick
 IN TANDEM|Together|At once|Equal|Simultaneous
 MELODRAMATIC|Dramatic|Exaggerate|Drama|Serious
 ON ONE LEG|Jump|One foot|Hopscotch|Game
-RED HOT|Hot|Iron|Tension|Burning
+RED HOT|Glowing|Iron|Tension|Burning
 INSTANTLY|Immediate|Now|Fast|Straight away
-THE OPPOSITE|Opposite|Reverse|Different|Inverse
+THE OPPOSITE|Opposed|Reverse|Different|Inverse
 MICROWAVED|Heat up|Minute|Plate|Beep
 AU NATUREL|No makeup|Tuna|Tin|Simple
 TO THE LIMIT|Extreme|Max|Exhausted|Edge
@@ -242,17 +242,17 @@ CHARGRILLED|Embers|Chicken|Grill|Smoke
 CURRIED|India|Chicken|Spices|Yellow
 STIR FRIED|Wok|China|Vegetables|Fire
 WITH PESTO|Basil|Pasta|Green|Pine nuts
-BY MOTORBIKE|Helmet|Two wheels|Motorbike|Travel
+BY MOTORBIKE|Helmet|Two wheels|Leather jacket|Travel
 BY CAR|Drive|Road|Steering wheel|Go
 BY TRAIN|Rails|Station|Carriage|Travel
 BY PLANE|Fly|Airport|Take off|Travel
 BY BOAT|Sail|Port|Sea|Travel
 PRIVATELY|Alone|Confidential|No witnesses|Discreet
-IN PUBLIC|In front of all|People|Open|Public
+IN PUBLIC|In front of all|People|Open|No secrets
 IN STOCK|Available|Warehouse|Supplies|Shop
-ON FINANCE|Payments|Pay|Monthly|Finance
+ON FINANCE|Payments|Pay|Monthly|Instalments
 CASH IN HAND|No contract|Money|Illegal|No invoice
-ON STRIKE|Walkout|Protest|Union|Workers
+ON STRIKE|Walkout|Protest|Union|Picket
 SOAKING|Chickpeas|Water|Overnight|Soften
 CANNED|Tin|Tuna|Jar|Keep
 PICKLED|Vinegar|Tuna|Preserve|Bay leaf
@@ -280,7 +280,7 @@ GLITTER GLUE|Sparkle|Crafts|Shiny|Carnival
 EXPULSION|School|Punishment|Kick out|Red card
 END OF DEGREE|University|Trip|Graduate|Party
 MASTERS|Postgrad|University|Study more|Degree
-CIVIL EXAMS|Civil servant|Post|Study|Exam
+CIVIL EXAMS|Government|Post|Study|Exam
 SYLLABUS|Topics|Study|Exam|Notes
 ON AND ON|Continuous|In a row|Without stopping|Endless
 UNLIMITED|Infinite|Limitless|Cap|Open bar
@@ -297,13 +297,13 @@ EAGERLY|Desire|Excitement|Enthusiasm|Want
 GRACEFULLY|Charm|Flair|Fun|Style
 STYLISHLY|Elegant|Fashion|Class|Personality
 CLASSY|Distinction|Elegance|Manners|Refined
-WITH LOVE|Affection|Love|Care|Tenderness
+WITH LOVE|Affection|Letter ending|Care|Tenderness
 WITH CAUTION|Care|Distrust|Precaution|Doubt
 SHOEHORNED|Forced|Squeeze in|Tight|Made to fit
-WITH LUCK|Hopefully|Fortune|Chance|With a bit
-FOR NOW|At the moment|First|For the time|Initially
+WITH LUCK|Hopefully|Fortune|Chance|Fingers crossed
+FOR NOW|At the moment|First|Temporarily|Initially
 SEPARATELY|Apart|Individual|Each one|Split
-IN EPISODES|Series|Episodes|Novel|In parts
+IN EPISODES|Series|Chapters|Novel|In parts
 BY THE KILO|Weight|Fruit|Scales|Loose
 BY THE DOZEN|Eggs|Twelve|Many|Loads
 FOR PLEASURE|Enjoy|For fun|Like|Leisure
@@ -312,14 +312,14 @@ OUT OF FEAR|Fright|Cowardice|Scared|Reason
 OUT OF SLOTH|Laziness|Can't be bothered|Reason|Listless
 SCOT FREE|Gratis|Cheek|Nerve|Without paying
 ROCK BOTTOM|Very low|Sunk|Mood|Self esteem
-SKY HIGH|Very dear|Prices|High|Soaring
+SKY HIGH|Very dear|Prices|Clouds|Soaring
 TO FINISH|Finally|Lastly|End|Conclusion
 TEARJERKER|Sad|Pitiful|Woeful|Tears
 TO DIE FOR|Amazing|Delicious|Extreme|Yummy
 MEMORABLE|Unforgettable|Perfect|Frame|Remember
 TO RENT|Sign|Flat|Tenant|Available
 TOWN FESTIVAL|Village|Patron|Summer|Band
-WHITE PARTY|White clothes|Ibiza|Summer|Club
+WHITE PARTY|Dress code|Ibiza|Summer|Club
 BLACK BOX|Plane|Crash|Recording|Investigate
 GOGGLEBOX|Television|Telly|Watch|Set
 PIZZA BOX|Cardboard|Delivery|Grease|Square
@@ -327,7 +327,7 @@ SURPRISE BOX|Gift|Mystery|Open|Spring
 SIM CARD|Phone|Chip|Network|Number
 CLEAN SLATE|Fresh start|Begin|Forget|Page
 FAKE ACCOUNT|Profile|Social media|Pretend|Bot
-STEP BACK|Retreat|Regret|Go back|Give in
+STEP BACK|Retreat|Regret|Reverse|Give in
 STEP FORWARD|Advance|Progress|Decide|Improve
 FALSE STEP|Mistake|Trip|Blunder|Slip
 BRISK PACE|Fast|Hurry|Walk|March
@@ -337,11 +337,11 @@ FINAL PRICE|Total|Pay|Taxes|Receipt
 DEAL OF DAY|Today|Discount|Window|Bargain
 FLASH SALE|Fast|Hours|Discount|Online
 CRAZY HOUR|Wedding|Party|Costumes|Dance
-MIDNIGHT HOUR|Midnight|Witches|Ghosts|Fear
-AFTERNOON TEA|Five|England|Biscuits|Afternoon
+MIDNIGHT HOUR|Cinderella|Witches|Ghosts|Fear
+AFTERNOON TEA|Five|England|Biscuits|Scones
 PEAK HOUR|Traffic jam|Crowds|Tube|Packed
 ROSE WATER|Toner|Face|Perfume|Petals
-TONIC WATER|Gin|Bubbles|Bitter|Mixer
+TONIC WATER|Gin|Bubbles|Bitter|Quinine
 HOT WATER|Shower|Boiler|Tap|Bath
 ICY WATER|Cold|Ice cubes|Fridge|Frozen
 SAFE WATER|Drink|Tap|Clean|Safe
@@ -358,18 +358,18 @@ SUNNY MORNING|Light|Warm|Good weather|Breakfast
 HALF TERM|February|Holidays|Skiing|School
 LEAP YEAR|February|Twenty nine|Four years|Calendar
 GAP YEAR|Break|Travel|No work|Pause
-SCHOOL YEAR|Term|September|June|School
+SCHOOL YEAR|Term|September|June|Classes
 LAST YEAR|Before|Previous|Memory|Past
 NEXT YEAR|Coming|Future|Following|Plans
 SNAPBACK|Peak|Rapper|Fashion|Flat
-FIRST LEG|Knockout|First|Return|Cup
+FIRST LEG|Knockout|Home match|Return|Cup
 OUT OF BED|Wake up|Get up|Rush|Jump
 CASCADE|Spray|River|Drop|Mountain
 LEAP OF FAITH|Trust|Risk|Believe|Dive in
 LINE BREAK|Text|Key|Paragraph|Type
 CLAY PIGEON|Shotgun|Shot|Sport|Air
 COUP DE GRACE|End|Finish off|Last|Blow
-WARNING SHOT|Shot|Warning|Upwards|Scare
+WARNING SHOT|Shot|Fire in the air|Upwards|Scare
 SHOT ON GOAL|Kick|Goalie|Goal|Football
 WATER DOG|Curly|Breed|Spanish|Swim
 BLOODHOUND|Smell|Trail|Hunt|Ears
@@ -379,7 +379,7 @@ SPHYNX CAT|Sphinx|Bald|Breed|Wrinkles
 BIRD IN HAND|Saying|Two in bush|Safe|Better
 WOODY|Cartoon|Woodpecker|Laugh|Red
 SUPERMARKET Q|Till|Trolley|Wait|Shopping
-ONE SIZE|Clothes|For all|Label|Size
+ONE SIZE|Clothes|For all|Label|Fits everyone
 YOUTH CARD|Discounts|Young|Travel|Card
 REGISTER|Town hall|Census|Address|Sign up
 SEVERANCE|Dismissal|Payment|End of contract|Settlement
@@ -387,10 +387,10 @@ PERMANENT JOB|Indefinite|Stability|Work|Sign
 BRIDGE DAY|Bank holiday|Getaway|Days off|Holidays
 CAMP STOVE|Camping|Gas|Cook|Flame
 SWISS KNIFE|Multitool|Tools|Pocket|Red
-STATE HOTEL|Hotel|Castle|Historic|Tourism
+STATE HOTEL|Government run|Castle|Historic|Tourism
 HOLIDAY HOME|Village|Countryside|Weekend|Fireplace
 ROOM SERVICE|Hotel|Room|Breakfast|Tray
-DUTY FREE|Airport|Tax free|Perfumes|Shop
+DUTY FREE|Airport|Before boarding|Perfumes|Shop
 DIRECT FLIGHT|Non stop|Plane|Fast|Destination
 OVERBOOKING|Oversold|Seats|Plane|No seat
 FOLDING TABLE|Camping|Fold|Portable|Beach
@@ -407,9 +407,9 @@ STITCH|Running|Side|Sharp pain|Ache
 LUMBAGO|Back|Lumbar|Pain|Bend
 HEARTBURN|Burning|Stomach|Antacid|Acid
 OVEREATING|Eat too much|Indigestion|Belly|Stuffed
-HEAD COLD|Cold|Snot|Cough|Tissues
+HEAD COLD|Blocked nose|Snot|Cough|Tissues
 CROUP|Hoarse|Kids|Laryngitis|Bark
-EAR INFECTION|Ear|Infection|Pain|Drops
+EAR INFECTION|Ear|Swimmers|Pain|Drops
 TONSILLITIS|Throat|Swelling|Swallow|Fever
 SLIGHT FEVER|Low grade|Thermometer|Thirty seven|Temperature
 ARM SLING|Arm|Scarf|Hang|Injury
@@ -423,9 +423,9 @@ TIG|Catch|Run|Playtime|Game
 TOY KITCHEN|Toy|Little pans|Play|Kids
 HARD NOUGAT|Almonds|Christmas|Alicante|Break
 SOFT NOUGAT|Jijona|Christmas|Almond|Paste
-SUGAR COAL|Three kings|Naughty|Sugar|Black
+SUGAR COAL|Three kings|Naughty|Sweet|Black
 TINSEL|Tree|Shiny|Christmas|Garland
-PARTY PACK|New Year|Confetti|Party blowers|Party
+PARTY PACK|New Year|Confetti|Balloons|Hats
 RESOLUTIONS|New Year|Gym|Quit smoking|Goals
 EASTER CAKE|Sponge|Egg|Godfather|Holy Week
 PENITENT|Procession|Pointed hood|Robe|Holy Week
@@ -434,7 +434,7 @@ BULL RUN|Bulls|Run|Pamplona|San Fermin
 TOMATO FIGHT|Tomatoes|Bunol|Battle|August
 CHESTNUT CART|Chestnuts|Autumn|Street|Stall
 DROP ANCHOR|Boat|Moor|Port|Stop
-WAX ON|Wax|Car|Karate|Shine
+WAX ON|Polish|Car|Karate|Shine
 RIP OFF|Expensive|Price|Shock|Blow
 PREACH|Sermonise|Teach|Know it all|Moralise
 GET YOUR GOAT|Irritate|Bother|Rage|Get to
@@ -445,9 +445,9 @@ GIVE THE BOOT|Kick out|Fire|Out|Expel
 STEP ON IT|Hurry|Push|Party|Go for it
 DRESS CASUAL|Informal|Comfy|Trainers|Clothes
 IN A TRACKSUIT|Sport|Comfy|Sunday|Trainers
-GO TO THE POOL|Swimsuit|Summer|Dip|Towel
+GO TO THE POOL|Swimsuit|Summer|Dip|Sunscreen
 DRIVE MAD|Exasperate|Stress|Madden|Madness
-HALF SMILE|Smile|Discreet|Smirk|Slight
+HALF SMILE|Mona Lisa|Discreet|Smirk|Slight
 HALF A LITRE|Bottle|Water|Amount|Five hundred
 HALF MARATHON|Run|Twenty one|Race|Kilometres
 TWO FACED|False|Hypocrite|Treacherous|Sneaky
@@ -482,19 +482,19 @@ GLASSWARE|Wine glasses|Tumblers|Glass|Table
 HEATER TABLE|Brazier|Skirt|Winter|Round
 SWEET DREAMS|Good night|Sleep|Bed|Dream
 NICE TO MEET|Introduction|Meet|Greet|Delighted
-SO HOT|Sweat|Summer|Fan|August
+SO HOT|Sweat|Summer|Fan|Melting
 SO COLD|Shiver|Winter|Coat|Frozen
 STARVING|Eat|Tummy|Rumble|Appetite
-SWEET RELIEF|Relief|At last|Relax|Peace
+SWEET RELIEF|Phew|At last|Relax|Peace
 FUNNY OLD LIFE|Well well|Curious|Surprise|Life
 OLD TOWN|Streets|Historic|Centre|Cathedral
 HABERDASHERY|Threads|Buttons|Needles|Shop
 HARDWARE SHOP|Cleaning|Detergent|Shop|Products
 CHURRO STALL|Churros|Fritters|Chocolate|Breakfast
-AGENCY OFFICE|Paperwork|Procedures|Taxes|Office
-CALL SHOP|Calls|Internet|Booths|Shop
-JET WASH|Car|Rollers|Foam|Wash
-SPEED BUMP|Hump|Brake|Street|Speed
+AGENCY OFFICE|Paperwork|Procedures|Taxes|Queue
+CALL SHOP|Calls|Internet|Booths|Abroad
+JET WASH|Car|Rollers|Foam|Hose
+SPEED BUMP|Hump|Brake|Street|Slow down
 BUS CANOPY|Stop|Bus|Roof|Wait
 LAST STOP|End|Line|Get off|Terminus
 BAZAAR|Shop|Everything|Cheap|Market

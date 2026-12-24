@@ -26,7 +26,7 @@ OCULISTA|Olhos|Óculos|Vista|Letras
 CARDIOLOGIA|Coração|Especialidade|Eletro|Batimentos
 CONGRESSO|Deputados|Leis|Plenário|Votar
 DEPUTADO|Congresso|Eleito|Cadeira|Partido
-SENADOR|Senado|Político|Eleito|Câmara alta
+SENADOR|Lei|Político|Eleito|Câmara alta
 MINISTRO|Governo|Pasta|Presidente|Ministério
 GOVERNADOR|Estado|Província|Governo|Eleito
 CONSTITUIÇÃO|Carta magna|Leis|Direitos|Nação
@@ -44,7 +44,7 @@ INVESTIMENTO|Dinheiro|Lucro|Bolsa|Risco
 HIPOTECA|Casa|Banco|Empréstimo|Parcelas
 TAXA|Banco|Porcentagem|Empréstimo|Cobrança
 BANQUEIRO|Banco|Dinheiro|Terno|Empréstimos
-PORTA MOEDAS|Moedas|Bolsa|Zíper|Pequeno
+PORTA MOEDAS|Troco|Bolsa|Zíper|Pequeno
 COFRINHO|Porquinho|Moedas|Poupar|Fenda
 RECIBO|Comprovante|Pagamento|Papel|Loja
 DESCONTO|Abatimento|Porcentagem|Preço|Oferta
@@ -96,7 +96,7 @@ VIÚVA|Marido falecido|Negra|Luto|Sozinha
 ÓRFÃO|Sem pais|Orfanato|Oliver Twist|Criança
 NAMORADO|Par|Encontro|Amor|Noivo
 ESPOSA|Mulher|Matrimônio|Aliança|Casada
-IRMÃO GÊMEO|Irmão|Mesmo parto|Igual|Duplo
+IRMÃO GÊMEO|Dois iguais|Mesmo parto|Igual|Duplo
 SEGUNDA|Semana|Primeiro dia útil|Trabalho|Preguiça
 QUARTA|Meio da semana|Dia|Cinzas|Futebol
 QUINTA|Dia|Semana|Antes da sexta|Chácara
@@ -142,7 +142,7 @@ MINDINHO|Dedo|Pequeno|Promessa|Mão
 INDICADOR|Dedo|Apontar|Índice|Mão
 ANELAR|Dedo|Anel|Quarto|Mão
 ESTERNO|Osso|Peito|Costelas|Centro
-PÉLVIS|Quadril|Osso|Dançar|Elvis
+PÉLVIS|Quadril|Osso|Dançar|Bacia
 VÉRTEBRA|Coluna|Osso|Costas|Disco
 ANTEBRAÇO|Braço|Cotovelo|Pulso|Entre
 PEITO DO PÉ|Pé|Em cima|Sapato|Chutar
@@ -176,7 +176,7 @@ ROMANCISTA|Romances|Escrever|Autor|Livros
 DRAMATURGO|Peças|Teatro|Escrever|Shakespeare
 CINEASTA|Filmes|Diretor|Câmera|Cinema
 ROTEIRISTA|Roteiro|Diálogos|Filme|Escrever
-EDITOR|Livros|Corrigir|Editora|Revisar
+EDITOR|Livros|Corrigir|Manuscrito|Revisar
 ILUSTRADOR|Desenhos|Livros|Contos|Lápis
 INVENTOR|Invenções|Edison|Patente|Oficina
 MATEMÁTICO|Números|Equações|Teoremas|Quadro
@@ -329,10 +329,10 @@ DESENHAR|Lápis|Papel|Traço|Esboço
 PINTAR|Pincel|Parede|Cor|Tela
 LAVAR|Água|Sabão|Roupa|Limpar
 PASSAR|Roupa|Rugas|Vapor|Ferro
-COSTURAR|Agulha|Linha|Botão|Costura
+COSTURAR|Agulha|Linha|Botão|Remendo
 TRICOTAR|Lã|Agulhas|Cachecol|Ponto
 BORDAR|Linha|Agulha|Tecido|Enfeite
-CAVAR|Pá|Buraco|Terra|Escavar
+CAVAR|Pá|Buraco|Terra|Enxada
 SEMEAR|Sementes|Terra|Campo|Plantar
 REGAR|Água|Plantas|Mangueira|Jardim
 CEIFAR|Recolher|Campo|Trigo|Foice
@@ -355,7 +355,7 @@ ABRAÇAR|Braços|Carinho|Apertar|Amigos
 BEIJAR|Lábios|Amor|Bochecha|Beijo
 CUMPRIMENTAR|Olá|Mão|Cortesia|Saudação
 MENTIR|Enganar|Pinóquio|Falso|Nariz
-PROMETER|Palavra|Jurar|Cumprir|Compromisso
+PROMETER|Palavra|Jurar|Cumprir|Garantir
 RESPONDER|Pergunta|Resposta|Contestar|Carta
 NEGOCIAR|Acordo|Trato|Pechinchar|Preço
 EMPRESTAR|Devolver|Livro|Dinheiro|Empréstimo
@@ -381,7 +381,7 @@ LAMBER|Língua|Sorvete|Gato|Saborear
 SUSPIRAR|Ar|Amor|Ai|Saudade
 TREMER|Frio|Medo|Terremoto|Tiritar
 MADRUGAR|Cedo|Despertador|Alvorada|Galo
-VIRAR NOITE|Insônia|Noite|Festa|Olheiras
+VIRAR NOITE|Insônia|Madrugada|Festa|Olheiras
 VIAJAR|Mala|Turismo|Avião|Destino
 EMIGRAR|País|Emigrante|Partir|Fronteira
 MUDANÇA|Caixas|Casa nova|Caminhão|Endereço
@@ -436,7 +436,7 @@ CARO|Preço|Luxo|Custoso|Dinheiro
 BARATO|Econômico|Oferta|Liquidação|Preço
 PERFEITO|Impecável|Sem falhas|Ideal|Dez
 TRAIÇÃO|Judas|Punhalada|Traidor|Deslealdade
-CULPA|Culpado|Erro|Remorso|Responsável
+CULPA|Perdão|Erro|Remorso|Responsável
 FÉ|Crer|Religião|Confiança|Igreja
 RAIVA|Ira|Zanga|Cachorro|Vacina
 PRESSA|Rápido|Urgência|Correria|Afobação

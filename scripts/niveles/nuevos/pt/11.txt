@@ -89,8 +89,8 @@ ROQUE|Xadrez|Rei|Torre|Curto
 EM XEQUE|Xadrez|Rei|Ameaça|Mate
 AFOGADO|Xadrez|Empate|Sem lances|Tabuleiro
 ALFIL|Xadrez|Diagonal|Peça|Bispo
-MEGABYTE|Memória|Mil kilobytes|MB|Dados
-GIGABYTE|Memória|Mil megas|GB|Dados
+MEGABYTE|Memória|Mil kilobytes|Arquivo|Dados
+GIGABYTE|Memória|Mil megas|Disco rígido|Dados
 PLACA MÃE|Computador|Circuito|Componentes|Principal
 ANEXO|E-mail|Arquivo|Clipe|Enviar
 TROJAN|Vírus|Cavalo|Engano|Malicioso
@@ -171,7 +171,7 @@ EPICENTRO|Terremoto|Superfície|Centro|Foco
 CALCÁRIO|Rocha|Cal|Caverna|Cimento
 GEODO|Rocha|Oca|Cristais|Ametista
 PULGÃO|Inseto|Praga|Roseiras|Formigas
-VESPÃO|Inseto|Grande|Picada|Vespa
+VESPÃO|Inseto|Grande|Picada|Ferrão
 EMBUÁ|Animal|Patas|Enrolar|Centopeia
 DRACMA|Moeda|Grécia|Antiga|Euro
 PESETA|Moeda|Espanha|Antiga|Duro
@@ -182,6 +182,6 @@ LÉGUA|Medida|Antiga|Distância|Vinte mil
 ONÇA TROY|Medida|Peso|Ouro|Lingote
 GALÃO EUA|Medida|Líquido|Gasolina|América
 QUARTILHO|Medida|Cerveja|Pub|Inglesa
-CROMO|Elemento|Brilho|Metal|Cr
-ARSÊNIO|Elemento|Veneno|Semimetal|As
+CROMO|Elemento|Brilho|Metal|Para-choque
+ARSÊNIO|Elemento|Veneno|Semimetal|Raticida
 SÂNDALO|Árvore|Aroma|Índia|Incenso

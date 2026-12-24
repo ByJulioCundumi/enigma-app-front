@@ -31,7 +31,7 @@ KABINETT|Regierung|Minister|Sitzung|Kanzler
 GOUVERNEUR|Staat|Provinz|Regierung|Gewählt
 GRUNDGESETZ|Verfassung|Artikel|Rechte|Würde
 REFERENDUM|Abstimmen|Befragung|Ja oder Nein|Volk
-WAHLZETTEL|Urne|Wahlen|Kreuz|Wählen
+WAHLZETTEL|Urne|Wahlen|Kreuz|Kabine
 WAHLURNE|Stimmen|Kasten|Wahlen|Schlitz
 WAHLKAMPF|Plakate|Werbung|Kandidat|Kundgebung
 FRAKTION|Parlament|Mitglieder|Vorsitz|Abgeordnete
@@ -105,7 +105,7 @@ JUNI|Sommer|Monat|Sechster|Sonnenwende
 JULI|Sommer|Monat|Cäsar|Ferien
 AUGUST|Sommer|Monat|Hitze|Achter
 SEPTEMBER|Monat|Herbst|Schule|Neunter
-OKTOBER|Monat|Herbst|Oktoberfest|Zehnter
+OKTOBER|Monat|Herbst|Laub|Zehnter
 NOVEMBER|Monat|Herbst|Nebel|Elfter
 DEZEMBER|Monat|Weihnachten|Letzter|Kalt
 MORGENGRAUEN|Sehr früh|Nacht|Dunkel|Aufwachen
@@ -162,7 +162,7 @@ KREUZBAND|Knie|Riss|Fußballer|Operation
 KNOCHENMARK|Knochen|Spender|Innen|Blut
 HORMON|Drüse|Pubertät|Insulin|Chemie
 SCHWITZEN|Hitze|Tropfen|Sport|Sauna
-SPUCKE|Mund|Spucken|Sabber|Drüse
+SPUCKE|Mund|Speichel|Sabber|Drüse
 ROTZ|Nase|Taschentuch|Erkältung|Grün
 STEWARDESS|Flugzeug|Uniform|Passagiere|Sicherheit
 BARKEEPER|Bar|Cocktails|Theke|Mixen
@@ -236,12 +236,12 @@ ROM|Kolosseum|Vatikan|Tiber|Ewige Stadt
 LISSABON|Straßenbahn|Fado|Tejo|Hauptstadt
 BERLIN|Mauer|Tor|Brandenburger|Hauptstadt
 TOKIO|Shibuya|Hauptstadt|Metropole|Japan
-PEKING|Verbotene Stadt|Hauptstadt|Pekingente|China
+PEKING|Verbotene Stadt|Hauptstadt|Mauer|China
 MOSKAU|Roter Platz|Kreml|Hauptstadt|Russland
 ATHEN|Akropolis|Parthenon|Hauptstadt|Griechenland
 PUSZTA|Ebene|Ungarn|Gras|Pferde
 MÜNDUNG|Flussende|Fluss|Meer|Gezeiten
-HANG|Abhang|Berg|Gefälle|Seite
+HANG|Schräg|Berg|Gefälle|Seite
 BERGSPITZE|Gipfel|Berg|Kreuz|Hoch
 INSELCHEN|Kleine Insel|Fels|Meer|Winzig
 ATOLL|Koralle|Insel|Ring|Lagune
@@ -287,7 +287,7 @@ SESAM|Samen|Brötchen|Öl|Öffne dich
 CHIA|Samen|Pudding|Wasser|Omega
 CHIHUAHUA|Hund|Winzig|Mexiko|Kläffer
 DALMATINER|Hund|Flecken|101|Feuerwehr
-PUDEL|Hund|Lockig|Frisör|Des Pudels Kern
+PUDEL|Hund|Lockig|Frisör|Faust
 BULLDOGGE|Hund|Falten|Platte Nase|Englisch
 DOBERMANN|Hund|Wache|Schwarz|Ohren
 BEAGLE|Hund|Snoopy|Spürnase|Ohren
@@ -302,7 +302,7 @@ WEGSCHNECKE|Ohne Haus|Schleim|Salat|Langsam
 KAULQUAPPE|Frosch|Schwanz|Teich|Larve
 AXOLOTL|Mexiko|Rosa|Regeneriert|Lurch
 GECKO|Echse|Wände|Haftfüße|Klein
-BOA|Schlange|Würgeschlange|Erdrückt|Federboa
+BOA|Schlange|Würgeschlange|Erdrückt|Amazonas
 PYTHON|Schlange|Riesig|Erstickt|Programmieren
 ESSSTÄBCHEN|Chinesisch|Sushi|Paar|Holz
 MÜSLISCHALE|Schale|Suppe|Müsli|Frühstück
@@ -327,7 +327,7 @@ HALS|Kopf|Giraffe|Körper|Kragen
 SCHLAFEN|Bett|Traum|Kissen|Nacht
 ZEICHNEN|Bleistift|Papier|Strich|Skizze
 STREICHEN|Pinsel|Wand|Farbe|Rolle
-WASCHEN|Wasser|Seife|Wäsche|Sauber
+WASCHEN|Wasser|Seife|Maschine|Sauber
 BÜGELN|Wäsche|Falten|Dampf|Eisen
 NÄHEN|Nadel|Faden|Knopf|Naht
 STRICKEN|Wolle|Nadeln|Schal|Masche
@@ -336,7 +336,7 @@ GRABEN|Schaufel|Loch|Erde|Ausheben
 SÄEN|Samen|Erde|Feld|Pflanzen
 GIESSEN|Wasser|Pflanzen|Kanne|Garten
 ERNTEN|Sammeln|Feld|Früchte|Herbst
-FISCHEN|Netz|Boot|Fluss|Fische
+FISCHEN|Netz|Boot|Fluss|Angel
 JAGEN|Beute|Gewehr|Tiere|Falle
 SKIFAHREN|Schnee|Berg|Piste|Stöcke
 EISLAUFEN|Kufen|Eis|Bahn|Gleiten
@@ -350,7 +350,7 @@ SCHMUNZELN|Lippen|Freude|Amüsiert|Heimlich
 SCHLÄFRIG|Müde|Gähnen|Bett|Augen zu
 HATSCHI|Nase|Niesen|Pfeffer|Gesundheit
 SÄGEN|Schlafen|Lärm|Holz|Nacht
-PFEIFEN|Lippen|Melodie|Pfeife|Blasen
+PFEIFEN|Lippen|Melodie|Schiedsrichter|Blasen
 UMARMEN|Arme|Zuneigung|Drücken|Freunde
 KÜSSEN|Lippen|Liebe|Wange|Kuss
 GRÜSSEN|Hallo|Hand|Höflichkeit|Winken
@@ -358,14 +358,14 @@ LÜGEN|Täuschen|Pinocchio|Falsch|Nase
 VERSPRECHEN|Wort|Schwören|Halten|Zusage
 ANTWORTEN|Frage|Antwort|Erwidern|Brief
 VERHANDELN|Deal|Einigung|Feilschen|Preis
-LEIHEN|Zurückgeben|Buch|Geld|Ausleihen
+LEIHEN|Zurückgeben|Buch|Geld|Bibliothek
 STEHLEN|Dieb|Diebstahl|Beute|Verbrechen
 VERBERGEN|Verstecken|Zudecken|Geheimnis|Heimlich
 FINDEN|Entdecken|Suchen|Aufspüren|Schatz
 GEWINNEN|Sieg|Preis|Pokal|Gewinner
 VERLIEREN|Niederlage|Verlegen|Verlierer|Spiel
 GLEICHSTAND|Unentschieden|Remis|Spielstand|Punkteteilung
-ZÄHLEN|Zahlen|Eins zwei|Addieren|Rechnen
+ZÄHLEN|Ziffern|Eins zwei|Addieren|Rechnen
 MESSEN|Lineal|Meter|Höhe|Länge
 KLEBEN|Kleber|Verbinden|Tesa|Klebstoff
 ZERBRECHEN|Kaputt|Scherben|Brechen|Glas
@@ -373,10 +373,10 @@ FLICKEN|Werkzeug|Reifen|Defekt|Loch
 BAUEN|Errichten|Ziegel|Baustelle|Hochziehen
 ABREISSEN|Abriss|Bagger|Mauer|Einstürzen
 SCHLEPPEN|Ziehen|Boden|Last|Schwer
-HEBEN|Hochheben|Hoch|Gewichte|Anheben
+HEBEN|Kran|Hoch|Gewichte|Muskeln
 SCHLAGEN|Hieb|Faust|Hammer|Trommel
 BEISSEN|Zähne|Hund|Biss|Kiefer
-SCHLUCKEN|Kehle|Runterschlucken|Pille|Hinunter
+SCHLUCKEN|Kehle|Speiseröhre|Pille|Hinunter
 LECKEN|Zunge|Eis|Katze|Schmecken
 SEUFZEN|Luft|Liebe|Ach|Sehnsucht
 ZITTERN|Kälte|Angst|Erdbeben|Bibbern
@@ -385,7 +385,7 @@ NACHTEULE|Spät|Nacht|Party|Augenringe
 REISEN|Koffer|Tourismus|Flugzeug|Ziel
 AUSWANDERN|Land|Auswanderer|Weggehen|Grenze
 UMZUG|Kartons|Neues Zuhause|Transporter|Adresse
-MIETEN|Miete|Wohnung|Mieter|Vertrag
+MIETEN|Vermieter|Wohnung|Mieter|Vertrag
 AUSGEBEN|Geld|Kaufen|Verschwenden|Ausgabe
 SPENDEN|Geben|Blut|Wohltätigkeit|Organe
 ERBEN|Testament|Erbschaft|Opa|Nachlass
@@ -405,22 +405,22 @@ HUNGRIG|Essen|Magen|Appetit|Knurren
 DURSTIG|Wasser|Trinken|Wüste|Durst
 REICH|Geld|Millionär|Vermögen|Wohlhabend
 MITTELLOS|Kein Geld|Armut|Bedürftig|Pleite
-JUNG|Jugend|Junge|Teenager|Alter
+JUNG|Jugend|Kind|Teenager|Alter
 BETAGT|Alt|Opa|Graue Haare|Senior
 RAU|Grob|Falten|Rinde|Textur
 GLATT|Eben|Weich|Haare|Rutschig
 SALZIG|Salz|Meer|Chips|Geschmack
 REINLICH|Rein|Seife|Glänzend|Blitzblank
 SCHMUTZIG|Dreck|Flecken|Schlamm|Dreckig
-NEU|Brandneu|Frisch|Neuheit|Unbenutzt
+NEU|Originalverpackt|Frisch|Modern|Unbenutzt
 ALT|Antik|Abgenutzt|Gebraucht|Betagt
-VOLL|Komplett|Randvoll|Tank|Satt
+VOLL|Komplett|Überfüllt|Tank|Satt
 LEER|Hohl|Nichts|Unbesetzt|Öde
 STRAHLEND|Licht|Leuchtend|Sonnig|Glanz
 DURCHSICHTIG|Glas|Wasser|Durchschauen|Klar
 UNSICHTBAR|Geist|Umhang|Nicht sichtbar|Mann
 RUND|Kreis|Ball|Kugel|Rad
-SPITZ|Scharf|Spitze|Nadel|Bleistift
+SPITZ|Scharf|Dolch|Nadel|Bleistift
 RIESIG|Gigantisch|Gewaltig|Kolossal|Groß
 WINZIG|Klitzeklein|Minimal|Ameise|Mini
 BERÜHMT|Promi|Ruhm|Star|Bekannt
@@ -435,9 +435,9 @@ GRATIS|Kostenlos|Umsonst|Geschenk|Frei
 TEUER|Preis|Luxus|Kostspielig|Geld
 BILLIG|Günstig|Angebot|Schnäppchen|Preis
 PERFEKT|Makellos|Fehlerlos|Ideal|Zehn
-VERRAT|Judas|Dolchstoß|Verräter|Untreue
-SCHULD|Schuldig|Fehler|Reue|Verantwortung
-GLAUBE|Glauben|Religion|Vertrauen|Kirche
+VERRAT|Judas|Dolchstoß|Spion|Untreue
+SCHULD|Gewissen|Fehler|Reue|Verantwortung
+GLAUBE|Gebet|Religion|Vertrauen|Kirche
 ZORN|Ärger|Rage|Kochen|Wütend
 EILE|Schnell|Dringend|Rennen|Hast
 RISIKO|Gefahr|Riskieren|Versicherung|Zufall
@@ -449,7 +449,7 @@ MACHT|Kraft|Befehl|König|Herrschaft
 RECHT|Waage|Richter|Gesetz|Gericht
 UNABHÄNGIG|Frei|Selbstständig|Ketten|Souverän
 KRIEG|Soldaten|Schlacht|Konflikt|Frieden
-ZIEL|Absicht|Ankunft|Zielscheibe|Ende
+ZIEL|Absicht|Ankunft|Pfeil|Ende
 FÄHRTE|Fußabdruck|Hinweis|Jäger|Wild
 VÖLKERBALL|Schule|Ball|Werfen|Abwerfen
 POLO|Pferd|Schläger|Hemd|Nord

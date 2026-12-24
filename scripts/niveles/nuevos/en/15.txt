@@ -1,10 +1,10 @@
 GOOD DAY|Greeting|Midday|After lunch|Hello
-TILL TOMORROW|Goodbye|Tomorrow|Bye|Next day
+TILL TOMORROW|Goodbye|See you soon|Bye|Next day
 CATCH YOU|Goodbye|Soon|Bye|Meet up
 TAKE CARE|Goodbye|Health|Love|Coat
 SAFE TRIP|Goodbye|Suitcase|Airport|Holidays
-MERRY XMAS|December|Tree|Presents|Santa
-HAPPY NEW YEAR|Grapes|Midnight|January|Toast
+MERRY XMAS|December|Tree|Presents|Greeting card
+HAPPY NEW YEAR|Grapes|Midnight|January|Fireworks
 ENJOY|Food|Table|Plate|Have fun
 EXCUSE ME|Pass|Manners|Door|Pardon
 CHEER UP|Support|You can|Strength|Come on
@@ -17,7 +17,7 @@ AT LAST|Finally|Wait|Relief|Arrived
 JUST IN CASE|Prevent|Umbrella|Safety|Doubt
 SUDDENLY|Surprise|Fast|No warning|Bang
 NO DOUBT|Sure|Of course|Certain|Yes
-SO LUCKY|Lottery|Clover|Fortunate|Win
+SO LUCKY|Lottery|Clover|Fortunate|Phew
 SO ANNOYING|Angry|Bother|Punch|Grrr
 WHAT A PITY|Sadness|Shame|Oh|Regret
 SO PRETTY|Lovely|Flowers|Landscape|Admire
@@ -56,7 +56,7 @@ CUP OF TEA|Brew|English|Teabag|Five
 CUP OF COFFEE|Morning|Breakfast|Caffeine|Wake up
 BOWL OF SOUP|Spoon|Hot|Broth|Winter
 GLASS OF WINE|Red|Dinner|Grape|Toast
-WATER JUG|Table|Restaurant|Glasses|Water
+WATER JUG|Table|Restaurant|Glasses|Pour
 LOAF|Bakery|Baguette|Crunchy|Cut
 HONEY JAR|Bee|Sweet|Bear|Spoon
 CAN OF TUNA|Fish|Can opener|Oil|Salad
@@ -67,11 +67,11 @@ GARLIC SOUP|Castile|Bread|Egg|Winter
 MASHED SPUDS|Smooth|Butter|Kids|Fork
 LEMON TEA|Brew|Citrus|Cold|Cup
 SPARKLING|Bubbles|Bottle|Restaurant|Fizz
-COCOA DRINK|Cocoa|Milk|Breakfast|Lumps
+COCOA DRINK|Marshmallows|Milk|Breakfast|Lumps
 SUB|Bread|Trip|Hunger|Sandwich
-MONKEY NUTS|Bar|Salt|Monkey|Shell
+MONKEY NUTS|Bar|Salt|Zoo|Shell
 KERNEL|Brain|Shell|Walnut|Christmas
-SHOT GLASS|Small glass|Party|Gulp|Liquor
+SHOT GLASS|Tequila|Party|Gulp|Liquor
 SIP|Drink|A little|Straw|Taste
 MOUTHFUL|Eat|Bite|Hunger|Small
 NIBBLE|Teeth|Apple|Dog|Bite
@@ -82,10 +82,10 @@ BATTER|Flour|Egg|Fry|Squid
 CHOP UP|Knife|Pieces|Board|Cut
 MINCE|Onion|Knife|Fine|Cry
 BEAT UP|Eggs|Fork|Meringue|Whisk
-DRESS SALAD|Salad|Oil|Vinegar|Salt
+DRESS SALAD|Lettuce|Oil|Vinegar|Salt
 SPICE UP|Spices|Salt|Pepper|Flavour
-TOAST BREAD|Bread|Toaster|Golden|Crunchy
-SLOW COOK|Pot|Slow fire|Grandma|Casserole
+TOAST BREAD|Slices|Toaster|Golden|Crunchy
+SLOW COOK|Pot|All day|Grandma|Casserole
 BRAISE|Meat|Casserole|Hours|Sauce
 GRATIN|Cheese|Oven|Golden|Macaroni
 SET ALIGHT|Fire|Liquor|Pan|Flame
@@ -93,7 +93,7 @@ SAUTE|Onion|Garlic|Oil|Base
 POACH|Egg|Water|No shell|Simmer
 STIR|Spoon|Pot|Round and round|Mix
 COOL DOWN|Fridge|Cold|Lower heat|Blow
-PLATE UP|Plate|Present|Chef|Restaurant
+PLATE UP|Garnish|Present|Chef|Restaurant
 SAVOUR|Taste|Flavour|Menu|Wine
 NIBBLE AT|Bird|Eat little|Snack|Beak
 MORE PLEASE|Again|Plate|More|Encore
@@ -103,7 +103,7 @@ BAKED|Roast|Tray|Chicken|Degrees
 GRILLED|Steak|No oil|Healthy|Heat
 STEAMED|Water|Vegetables|Healthy|Pot
 BARBECUED|Charcoal|Grill|Smoke|Embers
-GARLIC PRAWNS|Prawns|Garlic|Oil|Clay pot
+GARLIC PRAWNS|Seafood|Tapas|Oil|Clay pot
 BREADED|Breadcrumbs|Fillet|Fry|Crunchy
 IN SAUCE|Dish|Dip bread|Tomato|Stew
 IN SYRUP|Peach|Sweet|Tin|Sugar
@@ -135,22 +135,22 @@ SKIP|Jump|Joy|Child|Bounce
 GRAB|Take|Hard|Hand|Hold
 SQUISH|Press|Juice|Paper|Ball
 JIGGLE|Move|Bottle|Before use|Flag
-FINISH OFF|Goal|Head|Finish|Ball
+FINISH OFF|Goal|Head|Complete|Ball
 DRIBBLE PAST|Dodge|Ball|Player|Swerve
 SHOOT HOOPS|Basket|Basketball|Point|Hoop
-NET IT|Goal|Point|Net|Celebrate
+NET IT|Goal|Point|Goalie beaten|Celebrate
 THRASH|Many goals|Beating|Team|Match
 SKID|Car|Bend|Wheel|Slide
 FILL UP|Petrol station|Tank|Fuel|Full
 ALL SQUARE|Match|Level|No winner|Tie
-PLAY FAIR|Sportsmanship|Rules|Honest|Fair play
+PLAY FAIR|Sportsmanship|Rules|Honest|No cheating
 PLAY DIRTY|Cheat|Foul|Ugly game|Kick
 SCORE A GOAL|Net|Celebrate|Ball|Striker
 BREAK RECORD|Mark|Beat|Athlete|First
-BUY TIME|Delay|Wait|Clock|Extra time
+BUY TIME|Delay|Wait|Clock|Stall
 TYPE|Keyboard|Fingers|Write|Computer
 COPY PASTE|Mouse|Text|Computer|Duplicate
-SAVE FILE|File|Floppy|Don't lose|Button
+SAVE FILE|Computer|Floppy|Don't lose|Button
 LEFT CLICK|Mouse|Button|Link|Press
 DOUBLE CLICK|Mouse|Twice|Open|Folder
 TEXTING|Messages|Phone|Type|Friends
@@ -166,7 +166,7 @@ GET PAID|Salary|Month end|Money|Payslip
 OWE MONEY|Loan|Pay back|Friend|Debt
 INSTALMENTS|Pay|Fees|Months|Bit by bit
 GIVE CHANGE|Coins|Pay|Note|Give back
-LOOSE CHANGE|Coins|Till|Change|Pocket
+LOOSE CHANGE|Coins|Till|Pennies|Pocket
 PENNIES|Coins|Cents|Pocket|Piggy bank
 FACTORY SHOP|Shop|Cheap|Brands|Sales
 ON OFFER|Discount|Cheap|Sign|Price
@@ -175,7 +175,7 @@ SECONDHAND|Used|Car|Cheap|Old
 TRY ON|Fitting room|Size|Mirror|Shop
 BRAND NEW|New|Clothes|First time|Cinema
 BLACK TIE|Elegant|Suit|Party|Long dress
-FORMAL WEAR|Tuxedo|Formal|Wedding|Bow tie
+FORMAL WEAR|Tuxedo|Black tie|Wedding|Bow tie
 JOGGERS|Sport|Comfy|Hoodie|Sunday
 IN UNIFORM|School|Police|Same|Work
 IN PYJAMAS|Bed|Home|Night|Sunday
@@ -186,7 +186,7 @@ LIE AWAKE|No sleep|Night|Wake|Insomnia
 STEAL SHEETS|Partner|Bed|Cold|Night
 BEDSIDE GLASS|Nightstand|Water|Thirst|Bed
 SNOOZE|Alarm|Five minutes|Delay|Button
-SLEEP DUST|Eyes|Morning|Sleep|Wipe
+SLEEP DUST|Eyes|Morning|Sandman|Wipe
 DROOL|Mouth|Pillow|Baby|Sleep
 MESSY HAIR|Hair|Wind|Morning|Tousled
 BED HEAD|Messy|Morning|Curls|Untidy
@@ -207,7 +207,7 @@ GO DRINKING|Night|Bar|Friends|Party
 GO CLUBBING|Disco|Night|Dance|Saturday
 GO PARTYING|Dance|Friends|Night|Music
 FOOD SHOP|Supermarket|Trolley|List|Milk
-PITCH A TENT|Tent|Sleeping bag|Nature|Caravan
+PITCH A TENT|Tent|Sleeping bag|Nature|Pegs
 GO TO THE ZOO|Animals|Cage|Elephant|Kids
 GO TO MUSEUM|Paintings|Art|Ticket|Guide
 GO TO THE PARK|Swings|Trees|Kids|Stroll
@@ -227,7 +227,7 @@ QUIT SMOKING|Tobacco|Health|Patches|Lungs
 FLAT HUNT|Rent|Moving|Agency|Home
 FIND A DATE|Love|Single|App|Date
 WATCH TV|Sofa|Remote|Show|Screen
-MOVIE NIGHT|Cinema|Popcorn|Sofa|Movie
+MOVIE NIGHT|Cinema|Popcorn|Sofa|Projector
 WATCH FOOTIE|Match|Pub|Goal|Sofa
 SEE THE SEA|Beach|Waves|Blue|Horizon
 LISTEN RADIO|Station|Car|News|Host
@@ -240,7 +240,7 @@ SAY NO|Deny|Refuse|Head|Never
 STAND IN LINE|Wait|Queue|Turn|Patience
 DO LENGTHS|Pool|Strokes|Water|Swim
 COOK WELL|Kitchen|Recipes|Chef|Pot
-BLIND MAN|Blind|Game|Eyes covered|Catch
+BLIND MAN|Blindfold|Game|Eyes covered|Catch
 HOP|Chalk|Jump|Squares|Stone
 ROCK PAPER|Scissors|Hands|Game|Decide
 TELEPHONE|Game|Whisper|Ear|Message
@@ -288,22 +288,22 @@ BLAME|Point|Accuse|He did it|Excuse
 FUME|Angry|Furious|Fire|Rage
 PUT DOWN ROOTS|Plant|Stay|Home|Settle
 BLOW SMOKE|Chimney|Angry|Car|Fire
-HELP OUT|Help|Hand|Favour|Friend
+HELP OUT|Volunteer|Hand|Favour|Friend
 LOCK THE DOOR|Close|Door|Key|Safety
 DO SUMS|Calculate|Numbers|Money|Add
 ARM WRESTLE|Arm|Strength|Table|Win
 KEEP AN EYE|Watch|Look|Mind|While
 WEAR GLASSES|Short sight|Eyes|See|Lenses
-BE QUICK|Run|Late|Fast|Watch
-GET ALONG|Friends|Along|Liking|Peace
+BE QUICK|Run|Late|Fast|Hurry
+GET ALONG|Friends|Harmony|Liking|Peace
 CLASH|Argue|Enemies|Fight|Friction
 CATCH TRAIN|Station|Platform|Ticket|Carriage
 CATCH WAVES|Surf|Board|Sea|Wave
 GROW FOND|Affection|Love|Pet|Attached
 PICK FLOWERS|Field|Bunch|Spring|Daisy
 FORAGE|Woods|Autumn|Basket|Mushrooms
-CATCH THE FLU|Fever|Virus|Winter|Bed
-ANSWER PHONE|Call|Answer|Hand|Ring
+CATCH THE FLU|Fever|Virus|Winter|Contagious
+ANSWER PHONE|Call|Hello|Hand|Ring
 DEEP BREATH|Breathe|Lungs|Dive|Deep
 RECHARGE|Rest|Energy|Recover|Eat
 TAKE A DISLIKE|Grudge|Hate|Anger|Person
@@ -311,11 +311,11 @@ MISS THE TRAIN|Station|Late|Platform|Run
 SHED POUNDS|Slim|Diet|Kilos|Scales
 LOSE VOICE|Hoarse|Throat|Shout|Croaky
 LOSE THREAD|Forget|Talk|Distracted|What was I
-IMPRESS|Impression|Polite|Gift|Elegant
+IMPRESS|Wow|Polite|Gift|Elegant
 LOOK BAD|Ridiculous|Shame|No show|Ugly
 BE LEFT ALONE|Lonely|All leave|Empty|Abandon
 CYCLE|Pedal|Helmet|Wheels|Park
-TAKE ORDER|Note|Waiter|Notepad|Order
+TAKE ORDER|Note|Waiter|Notepad|Diners
 MEASURE UP|Tape|Tailor|Ruler|Size
 TAKE PULSE|Wrist|Heart|Doctor|Beats
 FEEL COLD|Shiver|Winter|No coat|Frozen
@@ -326,11 +326,11 @@ SPEND NIGHT|Sleep|Hotel|House|Until morning
 HARD TIMES|Problems|Money|Stress|Tight spot
 LIKEABLE|Nice|Pleasant|Friendship|Like
 UNLIKEABLE|Unfriendly|Dislike|Annoying|Grudge
-DEAD TIRED|Exhausted|Fall asleep|Sofa|Tired
+DEAD TIRED|Exhausted|Fall asleep|Sofa|Long day
 SWAT FLIES|Swatter|Insect|Bored|Newspaper
 PROPOSE|Ring|Wedding|Knee|Bride
 WISH UPON|Shooting star|Candles|Genie|Well
-TAKE A NUMBER|Last|Queue|Number|Butcher
+TAKE A NUMBER|Last|Queue|Deli counter|Butcher
 BOOK SLOT|Doctor|Phone|Time|Hairdresser
 OPEN EYES|Wake|Look|Lids|Realise
 OPEN WIDE|Dentist|Yawn|Eat|Aaah
@@ -345,10 +345,10 @@ DO LAUNDRY|Washer|Detergent|Dirty|Hang
 BLOW DRY|Dryer|Towel|Shower|Air
 HAIRCUT|Salon|Scissors|Fringe|Short
 SHAVE LEGS|Wax|Legs|Hair|Razor
-PUT SHOES ON|Shoes|Feet|Laces|Go out
+PUT SHOES ON|Tie|Feet|Laces|Go out
 LEAN OUT|Window|Balcony|Look|Head
 DUCK DOWN|Hide and seek|Wardrobe|Conceal|Unseen
-GET LOST|Map|Street|Lost|Forest
+GET LOST|Map|Street|No signal|Forest
 NOD OFF|Sleep|Eyes|Sofa|Late
 GET BORED|Yawn|Nothing to do|Dull|Sunday
 LET LOOSE|Good time|Laugh|Party|Play
@@ -359,18 +359,18 @@ PULL LEG|Trick|Joke|Tease|Kid
 SEW BUTTON|Needle|Thread|Shirt|Hole
 HANG PICTURE|Nail|Hammer|Wall|Frame
 FLATPACK|Instructions|Screwdriver|Screws|Pieces
-PAINT WALL|Brush|Roller|Colour|Paint
+PAINT WALL|Brush|Roller|Colour|Ladder
 MOW LAWN|Mower|Garden|Grass|Green
 PRUNE|Shears|Tree|Branches|Garden
 RAKE LEAVES|Autumn|Rake|Tree|Ground
-SHOVEL SNOW|Shovel|Winter|Door|White
+SHOVEL SNOW|Driveway|Winter|Door|White
 SNOWMAN|Snow|Carrot|Scarf|Balls
 GLIDE|Slide|Ice|Slip|Down
 SPITTING|Light rain|Drops|Clouds|Drizzle
 BROKEN BROLLY|Wind|Spokes|Rain|Inside out
 DRY OFF|Towel|Shower|Water|Sun
 FAN ONESELF|Fan|Heat|Air|Summer
-AIRCON|Air conditioning|Heat|Cool|Remote
+AIRCON|Summer|Heat|Cool|Remote
 HOTTIE|Hot|Bed|Winter|Tummy
 SHOWER CAP|Hair|Plastic|Water|Hotel
 HAND SOAP|Sink|Foam|Hygiene|Pump
@@ -381,36 +381,36 @@ SKIN PEELER|Potatoes|Skin|Kitchen|Utensil
 CARDBOARD BOX|Move|Parcel|Tape|Cat
 POSTIT|Note|Yellow|Stick|Remember
 SET SQUARE|Ruler|Triangle|Drawing|Angle
-SCHOOL PLAY|Theatre|School|Act|Parents
-CLASS PHOTO|Graduation|Photos|Class|Memory
+SCHOOL PLAY|Theatre|Costumes|Act|Parents
+CLASS PHOTO|Graduation|Photos|Smile|Memory
 MORTARBOARD|Graduation|Throw|Head|University
 REPEAT YEAR|Fail|School|Again|Year
 PORTER|Caretaker|University|Keys|Corridor
-STAFF MEETING|Teachers|Meeting|School|Head
+STAFF MEETING|Teachers|Agenda|School|Head
 SCREAMER|Goal|Amazing|Top corner|Shout
 HIT THE POST|Net|Post|Nearly|Ball
 YOUTH TEAM|Youngsters|Club|Future|Football
-NEW SIGNING|Signing|Club|Millions|Player
+NEW SIGNING|Contract|Club|Millions|Player
 FOOTY BOOTS|Football|Grass|Feet|Studs
 GRANDSTAND|Stadium|Seats|Crowd|Terraces
 PACK A BAG|Trip|Clothes|Fold|Luggage
 HOOVER|Vacuum|Dust|Rug|Clean
-PATCH UP|Sew|Hole|Patch|Trousers
+PATCH UP|Sew|Hole|Elbow|Trousers
 DARN|Sock|Needle|Hole|Thread
 KNITTING|Needles|Wool|Scarf|Grandma
 BAKE BREAD|Flour|Yeast|Oven|Knead
 MAKE PIZZA|Dough|Tomato|Cheese|Oven
-MAKE COFFEE|Coffee maker|Morning|Aroma|Cup
+MAKE COFFEE|Beans|Morning|Aroma|Cup
 SQUEEZE OJ|Oranges|Squeezer|Glass|Morning
-ICE CUBES|Freezer|Cubes|Water|Cold
+ICE CUBES|Freezer|Cocktail|Water|Cold
 BE NEEDED|Need|Missing|Essential|Required
-PLAY JOKES|Laugh|Funny|Jokes|Tease
+PLAY JOKES|Laugh|Funny|Prank|Tease
 ACT THE FOOL|Clown|Laugh|Silly|Goof
 DO MAGIC|Magician|Trick|Wand|Top hat
 WHITEWATER|River|Raft|Paddles|Rapids
 SKI TRIP|Snow|Mountain|Skis|Slope
-HITCHHIKE|Road|Thumb|Car|Travel
-STOP OVER|Sleep|Hotel|Stop|Trip
+HITCHHIKE|Road|Thumb|Car|Backpacker
+STOP OVER|Sleep|Hotel|Layover|Trip
 DO THE MATHS|Numbers|Calculator|Money|Subtract
 MAKE PEACE|Hug|End fight|Sorry|Friends
 STRIKE A DEAL|Agreement|Hand|Business|Pact
@@ -419,7 +419,7 @@ MAKE ROOM|Move|Space|Sofa|Squeeze
 HIT IT OFF|Friends|Get along|Connect|Chemistry
 WHACK|Strike|Fist|Table|Hard
 FEEL SORRY|Sadness|Pity|Puppy|Poor
-BE FUNNY|Funny|Joke|Laugh|Giggle
+BE FUNNY|Comedian|Joke|Laugh|Giggle
 BE SCARY|Fright|Dark|Film|Monster
 GROSS|Disgusting|Cockroach|Yuck|Repel
 WHATEVER|Indifferent|Same to me|Shrug|Meh
@@ -451,7 +451,7 @@ BUSY|Work|No time|Diary|Bathroom
 READY|Prepared|Now|Dressed|Leave
 STANDING|Up|Legs|Not sitting|Upright
 SEATED|Chair|Bottom|Rest|Sofa
-LYING DOWN|Bed|Flat|Sofa|Rest
+LYING DOWN|Bed|Flat|Sofa|Hospital bed
 DOZING|Sleep|Snore|Bed|Eyes shut
 FED UP|Tired|Enough|Bored|Had it
 DIZZY|Boat|Spinning|Nausea|Car
@@ -468,7 +468,7 @@ GET TO FEET|Rise|Chair|Respect|Anthem
 POST A TWEET|Write|Social network|Bird|Publish
 KICK UP A FUSS|Complain|Angry|Protest|Sky
 MAKE FACES|Gestures|Grimace|Dislike|Expression
-OBJECT|Problems|Excuses|Complaints|Objections
+OBJECT|Problems|Excuses|Complaints|Protest
 BADMOUTH|Criticise|Speak ill|Gossip|Slag off
 SET FOOT|Step|Enter|Pace|Ground
 PHONE DOWN|Silent|Table|Vibrate|Charge
@@ -486,7 +486,7 @@ SINGALONG|Mic|Sing|Screen|Lyrics
 DO A PUZZLE|Pieces|Fit|Table|Patience
 NUMBER GRID|Numbers|Squares|Pencil|Newspaper
 HOUSEY|Card|Numbers|Line|Grannies
-GOOSE GAME|Board|Dice|Goose|Squares
+GOOSE GAME|Board|Dice|Bridge|Squares
 HOT CHESTNUT|Autumn|Stall|Street|Cone
 EAT SEEDS|Bench|Shells|Park|Salt
 EAT GRAPES|New Year|Twelve|Bells|Luck

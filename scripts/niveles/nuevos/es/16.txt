@@ -24,7 +24,7 @@ CLARO QUE SI|Por supuesto|Aceptar|Seguro|Afirmar
 YA ESTA|Terminado|Listo|Fin|Hecho
 OTRA VEZ|Repetir|De nuevo|Bis|Volver
 OTRO DIA|Más tarde|Aplazar|Mañana|Excusa
-HASTA PRONTO|Despedida|Volver|Adiós|Pronto
+HASTA PRONTO|Despedida|Volver|Adiós|Nos vemos
 QUE TE MEJORES|Enfermo|Salud|Deseo|Gripe
 QUE DUERMAS|Noche|Cama|Buenas noches|Deseo
 BUEN FINDE|Viernes|Despedida|Sábado|Descanso
@@ -52,7 +52,7 @@ NO ME GUSTA|Rechazar|Asco|Comida|Preferir
 ME APETECE|Ganas|Antojo|Querer|Capricho
 ME PICA|Picor|Rascarse|Mosquito|Piel
 QUE MIEDO|Susto|Terror|Oscuridad|Temblar
-QUE BIEN|Genial|Alegría|Bien hecho|Contento
+QUE BIEN|Genial|Alegría|Estupendo|Contento
 QUE MAL|Fatal|Disgusto|Problema|Lástima
 QUE RARO|Extraño|Sospecha|Curioso|Inusual
 QUE GRACIA|Risa|Gracioso|Chiste|Ja
@@ -71,7 +71,7 @@ QUE TARDE|Reloj|Prisa|Noche|Retraso
 QUE PRONTO|Temprano|Reloj|Madrugar|Antes
 QUE LEJOS|Distancia|Kilómetros|Viaje|Caminar
 QUE CERCA|Al lado|Distancia|Paso|Junto
-QUE LLENO|Gente|Bar|Completo|Lleno a tope
+QUE LLENO|Gente|Bar|Completo|No cabe nadie
 QUE RAPIDO|Velocidad|Correr|Ya|Coche
 QUE LENTO|Tortuga|Esperar|Caracol|Despacio
 HACE BOCHORNO|Calor|Húmedo|Agosto|Pegajoso
@@ -98,7 +98,7 @@ SER UN PESADO|Plasta|Aburrir|Insistir|Mosca
 SER UN LISTO|Pillo|Aprovechar|Avispado|Jeta
 SER UN BUENAZO|Bondad|Noble|Persona|Corazón
 SER UN AS|Experto|Campeón|Genio|Carta
-SER PUNTUAL|Hora|Reloj|A tiempo|Británico
+SER PUNTUAL|Hora|Reloj|A tiempo|Suizo
 QUEDAR CON|Amigos|Cita|Plan|Hora
 QUEDAR A COMER|Restaurante|Amigos|Mediodía|Plan
 QUEDAR EN CASA|Sofá|Plan|Película|Amigos
@@ -140,16 +140,16 @@ HACER TURISMO|Viaje|Monumentos|Mapa|Cámara
 HACER LA RUEDA|Gimnasia|Manos|Girar|Voltereta
 HACER EL AVION|Brazos|Cuchara|Bebé|Niño
 HACER EL VAGO|Sofá|Pereza|No hacer nada|Tumbarse
-HACER PALMAS|Manos|Ritmo|Flamenco|Aplaudir
+HACER PALMAS|Manos|Ritmo|Flamenco|Concierto
 HACER SEÑAS|Gestos|Manos|Llamar|Saludar
 HACER LA OLA|Estadio|Público|Levantarse|Brazos
-HACER BRINDIS|Copas|Chocar|Salud|Celebrar
+HACER BRINDIS|Copas|Chocar|Salud|Discurso
 HACER UN SELFI|Móvil|Foto|Sonrisa|Brazo
 HACER ESCALA|Avión|Aeropuerto|Parada|Conexión
 IR A CLASE|Colegio|Profesor|Mochila|Aula
 IR EN METRO|Subterráneo|Andén|Túnel|Ciudad
 IR EN BUS|Parada|Billete|Conductor|Autobús
-IR EN MOTO|Casco|Dos ruedas|Moto|Velocidad
+IR EN MOTO|Casco|Dos ruedas|Manillar|Velocidad
 IR AL MERCADO|Puestos|Fruta|Pescado|Cesta
 IR AL BANCO|Dinero|Cajero|Cuenta|Cola
 IR A CORREOS|Carta|Paquete|Sello|Envío
@@ -165,7 +165,7 @@ CAMBIAR FOCO|Luz|Bombilla|Escalera|Fundido
 VACIAR NEVERA|Frío|Limpiar|Comida|Caducado
 CESTO DE ROPA|Sucia|Lavadora|Mimbre|Baño
 ENCENDER LUZ|Interruptor|Oscuro|Lámpara|Clic
-APAGAR LUZ|Interruptor|Dormir|Oscuro|Ahorrar
+APAGAR LUZ|Interruptor|Dormir|Oscuro|Buenas noches
 BAJAR BASURA|Bolsa|Contenedor|Noche|Escalera
 ABRIR PUERTA|Llave|Timbre|Pomo|Entrar
 BUSCAR GAFAS|Perder|Ver|Cabeza|Mesilla
@@ -192,7 +192,7 @@ TOCAR CLAXON|Bocina|Coche|Pitar|Atasco
 SIN GASOLINA|Depósito|Coche|Parado|Gasolinera
 SACARSE CARNE|Autoescuela|Examen|Conducir|Práctico
 A LA DERECHA|Dirección|Girar|Lado|Mano
-A LA IZQUIERDA|Dirección|Girar|Lado|Mano
+A LA IZQUIERDA|Dirección|Girar|Lado|Corazón
 AL FONDO|Pasillo|Final|Detrás|Baño
 SACAR UN DIEZ|Nota|Examen|Perfecto|Sobresaliente
 COPIAR EXAMEN|Chuleta|Trampa|Profesor|Pillado
@@ -276,7 +276,7 @@ POR LA TARDE|Merienda|Después de comer|Siesta|Sol
 POR LA NOCHE|Luna|Oscuro|Cena|Dormir
 PASADO MAÑANA|Futuro|Dos días|Calendario|Después
 ANTEAYER|Pasado|Dos días|Ayer|Antes
-EL LUNES|Semana|Primero|Trabajo|Lunes
+EL LUNES|Semana|Primero|Trabajo|Tras el domingo
 A VECES|De vez en cuando|Ocasional|Alguna vez|Poco
 SIEMPRE|Todo el tiempo|Cada vez|Eterno|Jamás no
 NUNCA|Jamás|Ninguna vez|Negar|Cero
@@ -304,7 +304,7 @@ ALGO|Cosa|Un poco|Pregunta|Indefinido
 NADIE|Ninguna persona|Vacío|Solo|Ni uno
 TODO EL MUNDO|Todos|Gente|Personas|Mundial
 CADA UNO|Por persona|Repartir|Uno|Individual
-LOS DOS|Ambos|Pareja|Juntos|Dos
+LOS DOS|Ambos|Pareja|Juntos|Uno y otro
 PRIMERO|Uno|Ganador|Antes|Inicio
 DE PRIMERO|Menú|Plato|Sopa|Ensalada
 DE SEGUNDO|Menú|Carne|Pescado|Plato
@@ -331,7 +331,7 @@ ECHAR ACEITE|Sartén|Ensalada|Chorro|Oliva
 PROBAR LA SOPA|Cuchara|Caliente|Sal|Sabor
 MOJAR PAN|Salsa|Plato|Huevo|Rebañar
 REBAÑAR|Pan|Plato|Limpio|Salsa
-ESTAR RICO|Sabroso|Comida|Delicioso|Ñam
+ESTAR RICO|Sabroso|Comida|Delicioso|Repetir plato
 ESTAR SOSO|Sin sal|Comida|Insípido|Sabor
 ESTAR SALADO|Sal|Comida|Agua|Sed
 ESTAR CRUDO|Sin cocinar|Carne|Rojo|Duro
@@ -344,7 +344,7 @@ ESCUECE|Herida|Picar|Alcohol|Arder
 SANGRA|Herida|Rojo|Nariz|Tirita
 SE HINCHA|Golpe|Hielo|Tobillo|Bulto
 CICATRIZA|Herida|Piel|Curar|Costra
-VENDAR|Venda|Herida|Tobillo|Médico
+VENDAR|Esguince|Herida|Tobillo|Médico
 OPERAR|Cirujano|Quirófano|Hospital|Anestesia
 RECETAR|Médico|Medicina|Papel|Farmacia
 AUSCULTAR|Médico|Estetoscopio|Pecho|Respirar
@@ -425,7 +425,7 @@ FELICITAR|Enhorabuena|Cumpleaños|Aplaudir|Éxito
 CONSOLAR|Abrazo|Llorar|Ánimo|Triste
 ARROPAR|Manta|Cama|Niño|Noche
 CANTAR NANA|Bebé|Dormir|Cuna|Canción
-DAR EL BIBERON|Bebé|Leche|Tetina|Botella
+DAR EL BIBERON|Bebé|Leche|Tetina|Eructar
 CAMBIAR PILAS|Mando|Juguete|Batería|Reloj
 HINCHAR RUEDA|Bici|Bomba|Aire|Neumático
 HINCHAR GLOBO|Soplar|Aire|Fiesta|Goma

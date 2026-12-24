@@ -70,7 +70,7 @@ PRANZARE|Mezzogiorno|Cibo|Panino|Pausa
 SPILUZZICARE|Fame|Stuzzichini|Veloce|Spuntino
 PIZZA A CASA|Telefono|Consegna|Fattorino|Cena
 UN CAFFE|Bancone|Barista|Tazzina|Mattina
-BERE BIRRA|Birra|Bar|Amici|Terrazza
+BERE BIRRA|Schiuma|Bar|Amici|Terrazza
 CIN CIN|Brindisi|Salute|Bicchieri|Festa
 PRENOTARE|Ristorante|Telefono|Tavolo|Persone
 PAGARE CONTO|Ristorante|Cameriere|Carta|Fine
@@ -95,7 +95,7 @@ ARIEGGIARE|Aria|Finestra|Caldo|Vetro
 SUONARE|Din don|Porta|Visita|Campanello
 COPIA CHIAVE|Fabbro|Duplicato|Portachiavi|Porta
 FINESTRONE|Finestra|Grande|Luce|Vetro
-RETE ZANZARE|Zanzare|Finestra|Rete|Estate
+RETE ZANZARE|Insetti|Finestra|Rete|Estate
 MOQUETTE|Pavimento|Tappeto|Hotel|Peluria
 PROLUNGA|Presa|Cavo|Lontano|Ciabatta
 SOLVENTE|Vernice|Chimico|Odore|Pulire
@@ -106,7 +106,7 @@ COMODINO|Letto|Lampada|Cassetto|Sveglia
 SPECCHIERA|Guardarsi|Corpo intero|Camera|Camerino
 SCOPINO|Water|Pulire|Spazzola|Bagno
 PROFUMATORE|Odore|Spray|Bagno|Auto
-GEL DOCCIA|Doccia|Schiuma|Profumo|Flacone
+GEL DOCCIA|Sapone|Schiuma|Profumo|Flacone
 PAPERELLA|Vasca|Gialla|Giocattolo|Galleggiare
 CUFFIETTA|Piscina|Testa|Gomma|Nuoto
 DOCCIA FREDDA|Acqua|Gelata|Svegliarsi|Estate
@@ -143,7 +143,7 @@ ORTODONZIA|Denti|Fili|Storti|Dentista
 APPARECCHIO|Denti|Fili|Ragazzo|Sorriso
 OCCHIO NERO|Colpo|Pugno|Gonfio|Viola
 NASO ROTTO|Colpo|Sangue|Osso|Pallonata
-MAL DI PANCIA|Pancia|Troppo cibo|Crampi|Tisana
+MAL DI PANCIA|Bagno|Troppo cibo|Crampi|Tisana
 ESSERE MALATO|Febbre|Letto|Medico|Influenza
 MALATTIA|Medico|Lavoro|Malato|Certificato
 INFREDDARSI|Raffreddore|Inverno|Cappotto|Starnuto
@@ -170,7 +170,7 @@ PENE DAMORE|Delusione|Piangere|Rottura|Cuore
 ESSERE TRISTE|Piangere|Giù di morale|Lacrime|Abbattuto
 SFINITO|Stanco|Senza forze|Dormire|Esausto
 ESSERE PERSO|Mappa|Disorientato|Strada|GPS
-TRA LE NUVOLE|Distratto|Svagato|Nuvole|Sognare
+TRA LE NUVOLE|Distratto|Svagato|Testa altrove|Sognare
 SENZA LAVORO|Disoccupato|Disoccupazione|Cercare|Curriculum
 DI MODA|Tendenza|Moderno|Vestiti|Tutti
 DIVERTIRSI|Godersi|Festa|Ridere|Spasso
@@ -209,12 +209,12 @@ SEGNO ASTRALE|Segno|Stelle|Nascita|Oroscopo
 TAROCCHI|Carte|Futuro|Veggente|Indovinare
 VEGGENTE|Sfera di cristallo|Futuro|Indovina|Mano
 SCHERZETTO|Halloween|Caramelle|Costumi|Porta
-SUPERUOMO|Mantello|Poteri|Salvare|Fumetto
+SUPERUOMO|Mantello|Poteri|Salvare|Kryptonite
 SUPERPOTERE|Volare|Invisibile|Forza|Eroe
 ARCINEMICO|Cattivo|Eroe|Rivale|Odio
 RAGGIO LASER|Luce|Rosso|Fantascienza|Pistola
 ASTRONAVE|Spazio|Astronauta|Razzo|Galassia
-OTTO PIANETI|Pianeti|Sole|Orbita|Terra
+OTTO PIANETI|Sistema solare|Sole|Orbita|Terra
 COUNTDOWN|Dieci|Zero|Decollo|Capodanno
 INVENZIONE|Inventore|Idea|Brevetto|Nuovo
 ESPERIMENTO|Laboratorio|Provare|Scienziato|Provetta
@@ -225,9 +225,9 @@ ANATROCCOLO|Fiaba|Cigno|Brutto|Andersen
 RUGHETTE|Rughe|Occhi|Età|Sorriso
 TRUCCO MAGICO|Mago|Carta|Sparire|Cilindro
 EQUILIBRISTA|Fune|Circo|Cadere|Asta
-UOMO CANNONE|Circo|Cannone|Volare|Rete
+UOMO CANNONE|Circo|Miccia|Volare|Rete
 GIOSTRINA|Cavallini|Luna park|Giri|Bambini
-FUCILE A TAPPI|Bersaglio|Fiera|Fucile|Premio
+FUCILE A TAPPI|Bersaglio|Fiera|Luna park|Premio
 VORTICARE|Vertigine|Ruotare|Trottola|Cerchio
 PISTA DA BALLO|Discoteca|Ballare|Luci|Musica
 DJ|Musica|Discoteca|Piatti|Mixare
@@ -321,14 +321,14 @@ BRACCIOLINI|Braccia|Piscina|Galleggiare|Bambino
 MASCHERA SUB|Acqua|Occhi|Immergersi|Boccaglio
 SECCHIELLO|Spiaggia|Sabbia|Bambino|Castello
 PRENDERE SOLE|Spiaggia|Telo|Abbronzato|Crema
-BAGNETTO|Vasca|Mare|Piscina|Acqua
+BAGNETTO|Vasca|Mare|Piscina|Paperella
 CAMPEGGIARE|Tenda|Sacco a pelo|Monte|Falò
 FARE IL FUOCO|Legna|Accendino|Campo|Scintilla
 STIVALI GOMMA|Pioggia|Pozzanghere|Gomma|Piedi
 BERRETTO LANA|Inverno|Testa|Freddo|Pompon
 PARAORECCHIE|Freddo|Orecchie|Inverno|Pelosi
 OCCHIALONI|Estate|Occhi|Scuri|Spiaggia
-SCARPE SPORT|Scarpe|Correre|Lacci|Palestra
+SCARPE SPORT|Suola|Correre|Lacci|Palestra
 MUTANDE|Intimo|Uomo|Slip|Boxer
 MUTANDINE|Intimo|Donna|Cotone|Pizzo
 REGGISENO|Intimo|Seno|Donna|Coppa
@@ -351,7 +351,7 @@ BATTERIA ZERO|Cellulare|Spento|Caricatore|Scarica
 SENZA CAMPO|Cellulare|Tacche|Montagna|Chiamare
 SENZA WIFI|Internet|Connessione|Disconnesso|Router
 SCHERMO ROTTO|Cellulare|Caduta|Crepe|Vetro
-NUOVO CELL|Nuovo|Scatola|Negozio|Ultimo modello
+NUOVO CELL|Smartphone|Scatola|Negozio|Ultimo modello
 TEMA SCURO|Schermo|Nero|Occhi|Notte
 SILENZIOSO|Cellulare|Senza suono|Cinema|Vibrazione
 NON RISPONDE|Chiamata|Squillo|Segreteria|Occupato
@@ -432,7 +432,7 @@ DARE RETTA|Ascoltare|Obbedire|Badare|Consiglio
 FARE AMICIZIA|Conoscere|Scuola|Simpatia|Nuovi
 FARE RUMORE|Vicini|Disturbare|Forte|Colpi
 IMBROGLIARE|Gioco|Mentire|Copiare|Barare
-BARZELLETTE|Divertente|Ridere|Umorismo|Raccontare
+BARZELLETTE|Divertente|Ridere|Umorismo|Colmo
 FARE SMORFIE|Faccia|Lingua|Pagliaccio|Bambini
 FARE PIPI|Bagno|Urinare|Bambino|Scappare
 FARE COMPITI|Casa|Quaderno|Professore|Pomeriggio
@@ -444,7 +444,7 @@ FARE APPELLO|Professore|Nomi|Presente|Classe
 CASTIGATO|Senza uscire|Comportarsi male|Genitori|Camera
 DUBITARE|Indeciso|Pensare|Forse|Insicuro
 ERASMUS|Studente|Estero|Borsa|Europa
-IN TENDA|Tenda|Roulotte|Natura|Sacco a pelo
+IN TENDA|Campeggio|Roulotte|Natura|Sacco a pelo
 FARE PONTE|Festivo|Lunedì|Venerdì|Vacanze
 SCIOPERARE|Lavoratori|Protesta|Sindacato|Fermarsi
 FARE TURNI|Lavoro|Notte|Orario|Ruotare
@@ -470,7 +470,7 @@ PRESEPE|Mangiatoia|Natale|Statuine|Gesù Bambino
 DARE UNA MANO|Aiutare|Favore|Collaborare|Amico
 APPUNTI|Lezione|Quaderno|Scrivere|Professore
 PRENDERE ARIA|Respirare|Finestra|Polmoni|Calma
-ACCENDERE TV|Telecomando|Divano|Accendere|Programma
+ACCENDERE TV|Telecomando|Divano|Pulsante|Programma
 METTERE RADIO|Stazione|Auto|Ascoltare|Notiziario
 ALLACCIARSI|Cintura|Bottoni|Cappotto|Auto
 TINGERSI|Tinta|Capelli|Colore|Capelli bianchi
@@ -478,7 +478,7 @@ BARBA LUNGA|Uomo|Peli|Viso|Senza radersi
 SOFFIARE NASO|Naso|Fazzoletto|Muco|Raffreddore
 SINGULTO|Hic|Spavento|Acqua|Diaframma
 AVERE FEBBRE|Termometro|Caldo|Malato|Gradi
-DOPOSBORNIA|Mal di testa|Festa|Mattina|Alcol
+DOPOSBORNIA|Mal di testa|Festa|Mattina|Aspirina
 GELOSO|Invidia|Coppia|Insicurezza|Verde
 COMPIERE ANNI|Torta|Festa|Candeline|Età
 PALLONCINI|Festa|Aria|Soffiare|Colori

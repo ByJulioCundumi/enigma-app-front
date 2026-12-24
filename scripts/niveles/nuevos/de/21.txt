@@ -94,7 +94,7 @@ MOTORRADHELM|Kopf|Sicherheit|Visier|Straße
 KLEINE AUGEN|Maulwurf|Gesicht|Brille|Maus
 HAUSVERKAUF|Schild|Umzug|Preis|Unterschrift
 BÖSER NACHBAR|Lärm|Party|Wand|Beschwerde
-ROTE TASCHE|Leder|Henkel|Schulter|Reißverschluss
+ROTE TASCHE|Leder|Henkel|Schulter|Erdbeere
 GROSSSTADT|Verkehr|U Bahn|Lärm|Wolkenkratzer
 WIRRER TRAUM|Kissen|Aufwachen|Fliegen|Erzählen
 ROTES RAD|Pedale|Kette|Helm|Kind

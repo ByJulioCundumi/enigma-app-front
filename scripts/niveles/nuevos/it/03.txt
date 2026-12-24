@@ -240,9 +240,9 @@ CONTABILE|Numeri|Tasse|Conti|Azienda
 STILISTA|Moda|Bozzetti|Creativo|Sfilata
 EBANISTA|Legno|Mobili|Intagliare|Mestiere
 ELETTRICISTA|Cavi|Luce|Impianto|Prese
-MISTER|Calcio|Panchina|Squadra|Tattica
+MISTER|Calcio|Panchina|Squadra|Panchina d'oro
 CERAMISTA|Argilla|Forno|Vasi|Smalto
-FARMACISTA|Medicine|Ricetta|Croce verde|Banco
+FARMACISTA|Medicine|Ricetta|Croce verde|Camice bianco
 FIORAIO|Fiori|Mazzi|Negozio|Composizioni
 FOTOGRAFO|Macchina|Foto|Flash|Ritratto
 GUARDIA|Sorvegliare|Uniforme|Sicurezza|Turno
@@ -364,7 +364,7 @@ NUCA|Collo|Dietro|Testa|Capelli
 PALATO|Bocca|Gusto|Volta|Sapore
 POLPACCIO|Gamba|Muscolo|Dietro|Ciclisti
 TORACE|Petto|Costole|Respirare|Cuore
-BRONCHI|Polmoni|Aria|Tubi|Bronchite
+BRONCHI|Polmoni|Aria|Tubi|Tosse
 GINOCCHIO|Gamba|Piegare|Rotula|Inginocchiarsi
 CAVIGLIA|Piede|Storta|Articolazione|Gamba
 NOCCA|Dito|Bussare|Pugno|Articolazione
@@ -403,7 +403,7 @@ MUSCHIO|Verde|Umido|Pietra|Presepe
 FELCE|Pianta|Fronde|Ombra|Bosco
 AGAVE|Pianta grassa|Tequila|Messico|Spinosa
 CANNA|Pianta|Fiume|Flessibile|Pesca
-FAGGIO|Albero|Bosco|Faggiola|Legno
+FAGGIO|Albero|Bosco|Corteccia|Legno
 CIPRESSO|Albero|Toscana|Cimitero|Alto
 BANANO|Albero|Tropicale|Caschi|Foglie grandi
 PIOPPO|Albero|Alto|Fiume|Cotone

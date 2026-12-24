@@ -1,6 +1,6 @@
-GOOD MORNING|Morning|Greeting|Wake up|Hello
+GOOD MORNING|Coffee|Greeting|Wake up|Hello
 GOOD NIGHT|Sleep|Farewell|Bed|Moon
-ENJOY MEAL|Food|Table|Enjoy|Plate
+ENJOY MEAL|Food|Table|Bon appetit|Plate
 WELL DONE|Praise|Success|Prize|Applause
 WELCOME|Arrive|Greeting|Door|Home
 SEE YOU|Bye|Farewell|Soon|Later
@@ -13,20 +13,20 @@ BLOW CANDLES|Cake|Birthday|Wish|Flame
 MAKE A WISH|Shooting star|Candles|Blow|Genie
 CHEESECAKE|Dessert|Creamy|Oven|Biscuit
 PANCAKES|Syrup|Breakfast|Pan|Stack
-FRUIT SHAKE|Shake|Fruit|Blender|Healthy
+FRUIT SHAKE|Milk|Straw|Blender|Healthy
 BLACK COFFEE|Cup|Dark|No milk|Bitter
 MACCHIATO|Coffee|Milk|Little|Cup
 GREEN TEA|Infusion|Japan|Leaves|Cup
-MINT TEA|Mint|Infusion|Digestion|Herb
+MINT TEA|Morocco|Infusion|Digestion|Herb
 FLAKY PASTRY|Breakfast|Croissant|French|Butter
-BREAD ROLL|Bread|Small|Round|Breakfast
+BREAD ROLL|Butter|Small|Round|Breakfast
 SOURDOUGH|Bread|Ferment|Flour|Baker
 TOASTED BREAD|Toaster|Crunchy|Breakfast|Golden
 BOILED EGG|Hard|Salad|Shell|Ten minutes
 SCRAMBLED|Egg|Pan|Mushrooms|Mix
 BACON|Strips|Breakfast|Pork|Crispy
-POTATO SALAD|Potato|Mayonnaise|Russian|Tapa
-SPRING ROLL|Spring|Chinese|Fried|Vegetables
+POTATO SALAD|Cold|Mayonnaise|Russian|Tapa
+SPRING ROLL|Crispy|Chinese|Fried|Vegetables
 CHICKEN CURRY|India|Rice|Yellow|Spices
 NOODLE SOUP|Hot|Spoon|Broth|Pasta
 CONSOMME|Broth|Cup|Hot|Chicken
@@ -38,7 +38,7 @@ BREADCRUMBS|Coat|Croquettes|Batter|Crumbs
 CHILLI|Spicy|Red|Small|Hot
 WILD MUSHROOM|Forest|Fungus|Autumn|Cap
 STRING BEANS|Vegetable|Pods|Boil|Long
-CEREAL BAR|Cereal|Energy|Chocolate|Snack
+CEREAL BAR|Hiker|Energy|Chocolate|Snack
 GREEN JUICE|Spinach|Blender|Healthy|Detox
 HOME DESSERT|Grandma|Flan|Sweet|Homemade
 HOME COOKING|Mum|Stew|Traditional|Family
@@ -57,14 +57,14 @@ BOIL WATER|Bubbles|Hundred|Pan|Pasta
 PEEL POTATO|Knife|Skin|Kitchen|Chips
 BEAT EGGS|Fork|Omelette|Bowl|Yolks
 FRY AN EGG|Pan|Oil|Yolk|Sizzle
-BUTTER BREAD|Butter knife|Knife|Toast|Jam
+BUTTER BREAD|Spread|Knife|Toast|Jam
 SQUEEZE JUICE|Orange|Juice|Press|Lemon
 GRATE CHEESE|Grater|Pasta|Pizza|Gratin
 TASTE SOUP|Spoon|Flavour|Hot|Blow
-ADD SALT|Salt shaker|Food|Flavour|Pinch
+ADD SALT|Bland|Food|Flavour|Pinch
 BURN FOOD|Smoke|Pan|Black|Smell
 MAKE DINNER|Evening|Cook|Family|Kitchen
-EAT OUT|Restaurant|Sunday|Go out|Menu
+EAT OUT|Restaurant|Sunday|Waiter|Menu
 DINE|Evening|Table|Food|Last
 HAVE LUNCH|Midday|Food|Sandwich|Break
 GRAB A BITE|Hungry|Snack|Quick|Nibble
@@ -80,7 +80,7 @@ COUNT MONEY|Notes|Coins|Till|Pounds
 SPEND MONEY|Shopping|Card|Expensive|Splurge
 GREAT DEAL|Bargain|Cheap|Offer|Lucky
 TILL RECEIPT|Purchase|Till|Paper|Price
-PIN CODE|Card|Code|Number|Secret
+PIN CODE|Card|Four digits|Number|Secret
 COMPLAINT|Claim|Protest|Book|Customer
 MAKE THE BED|Sheets|Pillow|Morning|Tidy
 HANG WASHING|Pegs|Line|Washer|Dry
@@ -94,7 +94,7 @@ SHUT DOOR|Key|Leave|Knob|Bolt
 OPEN WINDOW|Air|Ventilate|Hot|Glass
 RING BELL|Ding dong|Door|Visit|Button
 SPARE KEY|Locksmith|Copy|Keyring|Door
-BIG WINDOW|Window|Large|Light|Glass
+BIG WINDOW|View|Large|Light|Glass
 FLY SCREEN|Mosquitoes|Window|Net|Summer
 CARPETING|Floor|Rug|Hotel|Fluff
 EXTENSION|Plug|Cable|Far|Socket
@@ -104,7 +104,7 @@ BEANBAG|Seat|Soft|Beads|Lounge
 RECLINER|Armchair|Back|Lie back|Plane
 NIGHTSTAND|Bed|Lamp|Drawer|Alarm clock
 FULL MIRROR|Look|Whole body|Bedroom|Fitting room
-TOILET BRUSH|Toilet|Clean|Brush|Bathroom
+TOILET BRUSH|Under the rim|Clean|Brush|Bathroom
 AIR FRESHENER|Smell|Spray|Bathroom|Car
 BODY WASH|Shower|Foam|Smell|Bottle
 RUBBER DUCK|Bath|Yellow|Toy|Float
@@ -114,12 +114,12 @@ GET UP|Bed|Alarm|Morning|Stand
 RISE AND SHINE|Alarm|Eyes|Morning|Sleep
 STRETCH OUT|Arms|Wake|Yawn|Muscles
 WASH UP|Water|Soap|Hands|Face
-BRUSH TEETH|Teeth|Paste|Night|Foam
-COMB HAIR|Comb|Hair|Mirror|Parting
+BRUSH TEETH|Dentist|Paste|Night|Foam
+COMB HAIR|Untangle|Barber|Mirror|Parting
 PUT ON MAKEUP|Mirror|Mascara|Lipstick|Face
 UNDRESS|Clothes|Take off|Shower|Skin
 HAIRSPRAY|Hair|Spray|Style|Hold
-HAIR GEL|Hair|Gel|Shine|Style
+HAIR GEL|Sticky|Gel|Shine|Style
 BLUSHER|Cheeks|Makeup|Pink|Brush
 EYESHADOW|Eyelid|Makeup|Colour|Brush
 SUNSCREEN|Beach|Protection|Sunburn|Sun
@@ -127,11 +127,11 @@ AFTERSUN|Cream|After|Sunburn|Beach
 MOISTURISER|Cream|Skin|Dry|Face
 EXFOLIATOR|Skin|Spots|Rub|Smooth
 SPA DAY|Relax|Water|Massage|Hotel
-STEAM ROOM|Steam|Heat|Sweat|Spa
+STEAM ROOM|Turkish bath|Heat|Sweat|Spa
 PEDICURE|Feet|Nails|Polish|Salon
 WAXING|Wax|Legs|Hair|Pain
 NAIL FILE|Nails|Rasp|Manicure|Bag
-COTTON BUD|Ears|Cotton|Stick|Clean
+COTTON BUD|Ears|White tips|Stick|Clean
 WASHBAG|Suitcase|Toiletries|Toothbrush|Travel
 WAITING ROOM|Doctor|Chairs|Magazines|Turn
 CHECKUP|Doctor|Time|Surgery|Book
@@ -178,7 +178,7 @@ ROUGH TIME|Suffer|Stress|Fear|Awful
 DRESS UP|Smarten|Clothes|Mirror|Party
 BLUSH|Shame|Cheeks|Shy|Red
 BITE NAILS|Nerves|Fingers|Habit|Teeth
-BE HUNGRY|Stomach|Rumble|Eat|Appetite
+BE HUNGRY|Stomach|Rumble|Eat|Lunchtime
 BE THIRSTY|Water|Drink|Dry mouth|Heat
 BE COLD|Shiver|Coat|Winter|Blanket
 BE HOT|Sweat|Summer|Fan|Heat
@@ -205,7 +205,7 @@ POT OF GOLD|Rainbow|Leprechaun|Treasure|Coins
 FAIRY GODMA|Cinderella|Wand|Wishes|Pumpkin
 MAGIC WAND|Fairy|Wizard|Star|Spell
 THREE WISHES|Genie|Lamp|Ask|Aladdin
-BIRTH CHART|Sign|Stars|Birth|Horoscope
+BIRTH CHART|Sign|Stars|Planets|Horoscope
 TAROT|Cards|Future|Psychic|Guess
 PSYCHIC|Crystal ball|Future|Fortune|Palm
 TRICK TREAT|Halloween|Sweets|Costumes|Door
@@ -229,7 +229,7 @@ HUMAN BULLET|Circus|Cannon|Fly|Net
 MERRY GO ROUND|Horses|Fair|Spin|Children
 SHOOTING GAME|Target|Fair|Rifle|Prize
 SPIN AROUND|Dizzy|Turn|Top|Circle
-DANCE FLOOR|Club|Dance|Lights|Music
+DANCE FLOOR|Club|Disco|Lights|Music
 DJ|Music|Club|Decks|Mix
 RADIO STATION|Radio|Frequency|Presenter|Show
 BACKSTAGE|Theatre|Behind|Stage|Actors
@@ -237,7 +237,7 @@ INTERVAL|Break|Theatre|Middle|Ads
 BOOING|Whistles|Crowd|Bad|Off
 ENCORE|Again|Concert|Repeat|Applause
 MASTERPIECE|Art|Genius|Best|Museum
-FRONT ROW|Front|Cinema|Concert|See
+FRONT ROW|Closest|Cinema|Concert|See
 BACK ROW|Behind|Class|Bus|Rear
 GO TO MOVIES|Film|Popcorn|Ticket|Screen
 WATCH A FILM|Sofa|Popcorn|Screen|Blanket
@@ -277,7 +277,7 @@ LOSE KEYS|Search|Pocket|Locksmith|Door
 SLAM BRAKES|Pedal|Screech|Stop|Car
 HONK|Horn|Car|Traffic|Beep
 CAR WASH|Sponge|Soap|Hose|Shine
-FLAT TYRE|Nail|Tyre|Air|Bike
+FLAT TYRE|Nail|Pump|Air|Bike
 CHANGE TYRE|Jack|Spare|Puncture|Wrench
 GIVE A FINE|Police|Parking|Ticket|Pay
 HEARSE|Funeral|Black|Coffin|Cemetery
@@ -296,12 +296,12 @@ HALF TIME|Break|Match|Changing room|Middle
 COMEBACK|Losing|Win|Final|Epic
 DERBY|Rivals|City|Match|Classic
 HEADER|Head|Ball|Goal|Jump
-KICK BALL|Ball|Foot|Goal|Kick
+KICK BALL|Pitch|Foot|Goal|Shoot
 BOUNCE BALL|Ball|Floor|Basketball|Dribble
 BOUNCE BACK|Wall|Ball|Return|Rubber
 GOLD MEDAL|Olympics|Champion|First|Podium
 FINISH LINE|Race|Arrival|Winner|Cross
-START|Starting gun|Race|Begin|Gate
+START|Whistle|Race|Begin|Gate
 LAUNCH|Rocket|Throw|Javelin|Discus
 SOMERSAULT|Roll|Floor|Gymnastics|Head
 CARTWHEEL|Gymnastics|Hands|Turn|Legs
@@ -311,7 +311,7 @@ FRENCH SKIP|Jump|Playground|Girls|Elastic
 I SPY|Game|Guess|Letter|Trip
 HEADS OR TAILS|Coin|Toss|Luck|Choose
 PLACE A BET|Money|Win|Casino|Risk
-PRIZE DRAW|Draw|Prize|Tickets|Chance
+PRIZE DRAW|Draw|Lucky number|Tickets|Chance
 TEDDY|Plush|Bear|Sleep|Child
 WATER BALLOON|Summer|Throw|Wet|Burst
 SPLATTER|Water|Puddle|Drops|Wet
@@ -321,7 +321,7 @@ ARMBANDS|Arms|Pool|Float|Child
 DIVING MASK|Water|Eyes|Dive|Snorkel
 BUCKET SPADE|Beach|Sand|Child|Castle
 SUNBATHE|Beach|Towel|Tan|Cream
-TAKE A BATH|Bathtub|Sea|Pool|Water
+TAKE A BATH|Bathtub|Sea|Pool|Rubber duck
 CAMP|Tent|Sleeping bag|Mountain|Bonfire
 MAKE A FIRE|Wood|Lighter|Camp|Spark
 RAIN BOOTS|Rain|Puddles|Rubber|Feet
@@ -340,7 +340,7 @@ CHARGE PHONE|Battery|Plug|Cable|Charger
 POST A PHOTO|Social media|Instagram|Publish|Likes
 DELETE PHOTO|Bin|Gallery|Ugly|Remove
 LIKE IT|Heart|Photo|Social|Thumb
-GO LIVE|Social|Camera|Followers|Live
+GO LIVE|Social|Camera|Followers|Streaming
 UPLOAD VIDEO|YouTube|Publish|Record|Social
 GO VIRAL|Millions|Share|Famous|Internet
 SIGN UP|Register|User|Email|Password
@@ -383,10 +383,10 @@ SHAKE HANDS|Greeting|Grip|Meet|Deal
 GIVE A WINK|Eye|Accomplice|Flirt|Signal
 CHANGE NAPPY|Baby|Bottom|Wipes|Changing mat
 BOTTLE FEED|Baby|Milk|Teat|Hungry
-ROCK BABY|Baby|Sway|Cradle|Sleep
+ROCK BABY|Lullaby|Sway|Cradle|Sleep
 LULL|Baby|Song|Sleep|Whisper
 CRAWLING|Baby|Knees|Floor|Before walking
-FEED BABY|Animals|Baby|Food|Plate
+FEED BABY|Animals|High chair|Food|Plate
 CHICK|Yellow|Cheep|Hen|Egg
 FLOCK|Sheep|Shepherd|Group|Field
 CATTLE BELL|Cow|Bell|Neck|Sound
@@ -395,9 +395,9 @@ HAY|Cows|Dry|Farm|Bale
 HAY BALE|Dry|Stable|Hat|Farm
 FISHBOWL|Fish|Glass|Water|Round
 DOG LEAD|Dog|Walk|Collar|Leather
-DOG FOOD|Dog|Food|Kibble|Sack
-SCRATCH POST|Cat|Claws|Post|Scratch
-WASPS NEST|Wasps|Nest|Sting|Danger
+DOG FOOD|Dog|Bowl|Kibble|Sack
+SCRATCH POST|Cat|Claws|Post|Carpet
+WASPS NEST|Buzzing|Nest|Sting|Danger
 ID CARD|Identity|Document|Photo|Number
 CERTIFICATE|Paper|Official|Signature|Diploma
 FORM|Fill in|Boxes|Details|Paper
@@ -405,9 +405,9 @@ CIVIL SERVANT|Exam|Counter|State|Office
 RUBBER STAMP|Document|Ink|Stamp|Office
 PAPERWORK|Forms|Bureaucracy|Signatures|Slow
 RED TAPE|Procedure|Papers|Office|Slow
-POLICE REPORT|Police|Theft|Station|Statement
+POLICE REPORT|Officer|Theft|Station|Statement
 ROBBERY|Thief|Police|Heist|Wallet
-COURT CASE|Judge|Court|Lawyer|Sentence
+COURT CASE|Judge|Jury|Lawyer|Sentence
 HINT|Detective|Print|Clue|Mystery
 CAR CHASE|Police|Cars|Sirens|Escape
 LOCKPICK|Thief|Lock|Open|Wire
@@ -420,7 +420,7 @@ ASK FOR HELP|Help|Aid|Need|Favour
 GET SCARED|Horror film|Tremble|Fright|Scream
 JUMP SCARE|Boo|Fear|Hide|Surprise
 YELL|Voice|Loud|Call|Scare
-SLAM DOOR|Door|Anger|Bang|Noise
+SLAM DOOR|Furious|Anger|Bang|Noise
 LEAP|Jump|High|Fright|Legs
 CLAP|Hands|Rhythm|Flamenco|Applaud
 TURN AROUND|Turn|Go back|Behind|Flip
@@ -438,7 +438,7 @@ WEE|Toilet|Pee|Child|Need
 DO HOMEWORK|Home|Notebook|Teacher|Afternoon
 SIT AN EXAM|Questions|Mark|Study|Classroom
 GET A GRADE|Exam|Study|Ten|Good
-PASS EXAM|Exam|Mark|Five|Get through
+PASS EXAM|Results|Mark|Five|Get through
 FLUNK|Exam|Mark|September|Retake
 TAKE REGISTER|Teacher|Names|Present|Class
 GROUNDED|No going out|Naughty|Parents|Room
@@ -473,9 +473,9 @@ GET SOME AIR|Breathe|Window|Lungs|Calm
 TURN ON TV|Remote|Sofa|Switch on|Show
 PUT RADIO ON|Station|Car|Listen|News
 BUCKLE UP|Seatbelt|Buttons|Coat|Car
-DYE HAIR|Dye|Hair|Colour|Grey
+DYE HAIR|Dye|Roots|Colour|Grey
 GROW A BEARD|Man|Hair|Face|No shaving
-BLOW NOSE|Nose|Tissue|Snot|Cold
+BLOW NOSE|Handkerchief|Tissue|Snot|Cold
 HICCUPS|Hic|Fright|Water|Diaphragm
 HAVE A FEVER|Thermometer|Heat|Ill|Degrees
 MORNING AFTER|Headache|Party|Sore head|Alcohol
@@ -489,9 +489,9 @@ BIT BY BIT|Slowly|Patience|Slow|Gradual
 STEP BY STEP|Slow|Instructions|Follow|Order
 BY HEART|Remember|Learn|Without looking|Repeat
 IN THE DARK|No light|Blackout|Night|Torch
-IN SECRET|Secret|Unseen|Hide|Sneaky
+IN SECRET|Whisper|Unseen|Hide|Sneaky
 ON TIPTOE|Toes|Silence|Ballerina|Quiet
-BY ACCIDENT|Accident|Sorry|Not my fault|Clumsy
+BY ACCIDENT|Oops|Sorry|Not my fault|Clumsy
 JOKINGLY|Joke|Laugh|Not serious|Kidding
 OF COURSE|Sure|Yes|Obviously|Certainly
 NO WAY|No|Never|Not ever|Refuse

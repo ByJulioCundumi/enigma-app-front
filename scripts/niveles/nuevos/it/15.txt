@@ -1,11 +1,11 @@
 SALVE|Saluto|Mezzogiorno|Dopo pranzo|Ciao
-A DOMANI|Congedo|Domani|Ciao|Giorno dopo
+A DOMANI|Congedo|Ci vediamo|Ciao|Giorno dopo
 CI VEDIAMO|Congedo|Presto|Ciao|Incontrarsi
 STAMMI BENE|Congedo|Salute|Affetto|Cappotto
 BUON VIAGGIO|Congedo|Valigia|Aeroporto|Vacanze
-BUON NATALE|Dicembre|Albero|Regali|Babbo
+BUON NATALE|Dicembre|Albero|Regali|Auguri
 BUON ANNO|Uva|Mezzanotte|Gennaio|Brindisi
-A TAVOLA|Cibo|Tavola|Piatto|Gustare
+A TAVOLA|Cibo|Tovaglia|Piatto|Gustare
 SCUSI|Passare|Educazione|Porta|Permesso
 DAI DAI|Sostegno|Ce la fai|Coraggio|Forza
 ANDIAMO|Andare|Su|Via|Adesso
@@ -17,9 +17,9 @@ FINALMENTE|Alla fine|Aspettare|Sollievo|Arrivato
 NON SI SA MAI|Prevenire|Ombrello|Sicurezza|Dubbio
 DI COLPO|Sorpresa|Veloce|Senza avviso|Bum
 SENZA DUBBIO|Sicuro|Certo|Certezza|Sì
-CHE FORTUNA|Lotteria|Quadrifoglio|Fortunato|Vincere
+CHE FORTUNA|Lotteria|Quadrifoglio|Fortunato|Per un pelo
 CHE RABBIA|Ira|Fastidio|Pugno|Grrr
-CHE PECCATO|Tristezza|Peccato|Ahi|Rimpiangere
+CHE PECCATO|Tristezza|Dispiacere|Ahi|Rimpiangere
 CHE BELLO|Prezioso|Fiori|Paesaggio|Ammirare
 CHE BUONO|Saporito|Cibo|Delizioso|Gnam
 CHE VERGOGNA|Rosso|Imbarazzo|Nascondersi|Ridicolo
@@ -33,7 +33,7 @@ CE IL SOLE|Cielo azzurro|Occhiali|Caldo|Bel tempo
 TIRA VENTO|Aria|Ombrello|Aquilone|Soffiare
 FA FREDDO|Inverno|Cappotto|Sciarpa|Ghiaccio
 FA CALDO|Estate|Sudore|Ventaglio|Agosto
-CIELO GRIGIO|Grigio|Nuvole|Senza sole|Pioggia
+CIELO GRIGIO|Nuvoloso|Nuvole|Senza sole|Pioggia
 NEVICA|Bianco|Fiocchi|Inverno|Pupazzo
 MEZZORA|Trenta|Minuti|Orologio|Tempo
 UN QUARTO DORA|Quindici|Minuti|Orologio|Momento
@@ -103,12 +103,12 @@ AL FORNO|Arrosto|Teglia|Pollo|Gradi
 ALLA PIASTRA|Bistecca|Senza olio|Sano|Calore
 AL VAPORE|Acqua|Verdure|Sano|Pentola
 ALLA BRACE|Carbone|Grigliata|Fumo|Griglia
-AGLIO E OLIO|Gamberi|Aglio|Olio|Spaghetti
+AGLIO E OLIO|Gamberi|Peperoncino|Olio|Spaghetti
 ALLA MILANESE|Pangrattato|Cotoletta|Friggere|Croccante
 IN UMIDO|Piatto|Scarpetta|Pomodoro|Stufato
 SCIROPPATO|Pesca|Dolce|Barattolo|Sciroppo
-AL SANGUE|Carne|Rosso|Bistecca|Sangue
-BEN COTTO|Carne|Troppo cotto|Secco|Cotto
+AL SANGUE|Carne|Rosso|Bistecca|Poco cotta
+BEN COTTO|Carne|Bistecca|Secco|Senza sangue
 COTTURA MEDIA|Carne|Perfetto|Succoso|Bistecca
 SCODINZOLARE|Cane|Felice|Coda|Salutare
 DARE LA ZAMPA|Cane|Trucco|Mano|Premio
@@ -137,11 +137,11 @@ STRIZZATA|Stringere|Succo|Carta|Palla
 AGITARE|Muovere|Bottiglia|Prima delluso|Bandiera
 RIBATTERE|Gol|Testa|Finale|Palla
 DRIBBLARE|Dribbling|Palla|Giocatore|Schivare
-FARE CANESTRO|Canestro|Basket|Punto|Anello
+FARE CANESTRO|Tiro|Basket|Punto|Anello
 SEGNARE|Gol|Punto|Porta|Festeggiare
 BATOSTA|Tanti gol|Goleada|Squadra|Partita
 SBANDARE|Auto|Curva|Ruota|Scivolare
-FARE BENZINA|Distributore|Serbatoio|Benzina|Riempire
+FARE BENZINA|Distributore|Serbatoio|Auto|Riempire
 FINIRE PARI|Partita|Pareggio|Senza vincere|Risultato
 GIOCO PULITO|Sportività|Regole|Onesto|Fair play
 GIOCO SPORCO|Trucco|Fallo|Brutto|Calcio
@@ -164,7 +164,7 @@ BONIFICO|Cellulare|Pagare|Amico|Inviare
 FARE FRUTTARE|Soldi|Borsa|Investire|Rischio
 IL VENTISETTE|Stipendio|Fine mese|Soldi|Busta paga
 AVERE DEBITI|Prestito|Restituire|Amico|Debito
-A RATE|Pagare|Rate|Mesi|Poco a poco
+A RATE|Pagare|Prestito|Mesi|Poco a poco
 DARE IL RESTO|Monete|Pagare|Banconota|Restituire
 SPICCIOLI|Monete|Cassa|Resto|Tasca
 MONETINE|Monete|Centesimi|Tasca|Salvadanaio
@@ -175,7 +175,7 @@ USATO|Seconda mano|Auto|Economico|Vecchio
 PROVARE|Camerino|Taglia|Specchio|Negozio
 NUOVO DI ZECCA|Nuovo|Vestiti|Prima volta|Cinema
 DI GALA|Elegante|Abito|Festa|Vestito lungo
-IN SMOKING|Smoking|Formale|Matrimonio|Papillon
+IN SMOKING|Elegante|Formale|Matrimonio|Papillon
 IN TUTA|Sport|Comodo|Felpa|Domenica
 IN DIVISA|Scuola|Polizia|Uguale|Lavoro
 IN PIGIAMA|Letto|Casa|Notte|Domenica
@@ -240,7 +240,7 @@ DIRE DI NO|Negare|Rifiutare|Testa|Mai
 IN CODA|Aspettare|Fila|Turno|Pazienza
 SAPER NUOTARE|Piscina|Bracciate|Acqua|Imparare
 BRAVO CUOCO|Cucina|Ricette|Chef|Pentola
-MOSCA CIECA|Cieca|Gioco|Occhi bendati|Prendere
+MOSCA CIECA|Benda|Gioco|Occhi bendati|Prendere
 IL MONDO|Gesso|Saltare|Caselle|Sasso
 MORRA CINESE|Forbici|Mani|Gioco|Decidere
 PASSAPAROLA|Gioco|Sussurrare|Orecchio|Messaggio
@@ -251,11 +251,11 @@ PESCE DAPRILE|Aprile|Burla|Schiena|Pesce
 CANDID CAMERA|Scherzo|Televisione|Registrare|Sorpresa
 GAVETTONI|Estate|Pistole|Bagnarsi|Palloncini
 TIRO ALLA FUNE|Corda|Tirare|Squadre|Forza
-BOLLE SAPONE|Sapone|Soffiare|Palline|Bambini
+BOLLE SAPONE|Schiuma|Soffiare|Palline|Bambini
 BARCHETTA|Piegare|Pozzanghera|Galleggiare|Origami
 AEROPLANINO|Piegare|Volare|Classe|Lanciare
 LEGO|Mattoncini|Costruire|Colori|Giocattolo
-A PANCIA IN GIU|Sdraiato|Pancia|Dormire|Prono
+A PANCIA IN GIU|Sdraiato|Tartaruga|Dormire|Prono
 A PANCIA IN SU|Sdraiato|Schiena|Cielo|Soffitto
 SOTTOSOPRA|Disordine|Stanza|Rovesciato|Caos
 AL ROVESCIO|Contrario|Girato|Maglione|Specchio
@@ -276,13 +276,13 @@ AD ALTA VOCE|Leggere|Classe|Gridare|Tutti sentono
 SOTTOVOCE|Sussurro|Segreto|Neonato|Orecchio
 IN SEGRETO|Nessuno sa|Nascosto|Tacere|Confidenza
 IN ONDA|Televisione|Adesso|Concerto|Live
-A TUTTO VOLUME|Massimo|Volume|Pieno|Forte
+A TUTTO VOLUME|Massimo|Assordante|Pieno|Forte
 A FONDO|Pulizia|Totale|Acceleratore|Profondo
-A META|Metà|Non finito|Dividere|Incompleto
+A META|A mezzo|Non finito|Dividere|Incompleto
 A OCCHIO|Calcolare|Senza misurare|Cucina|Più o meno
 A MANO|Scrivere|Lavare|Senza macchina|Artigianale
 DI CORSA|Veloce|Stress|Tardi|Correndo
-CON CALMA|Tranquillo|Piano|Calma|Relax
+CON CALMA|Tranquillo|Piano|Senza fretta|Relax
 ZUCCHERARE|Caffè|Cucchiaino|Dolce|Bustina
 DARE LA COLPA|Indicare|Accusare|È stato lui|Scusa
 SPUTARE FUOCO|Arrabbiato|Furioso|Fuoco|Rabbia
@@ -291,18 +291,18 @@ FARE FUMO|Camino|Arrabbiato|Auto|Fuoco
 DARE AIUTO|Aiutare|Mano|Favore|Amico
 A CHIAVE|Chiudere|Porta|Serratura|Sicurezza
 FARE I CONTI|Calcolare|Numeri|Soldi|Sommare
-BRACCIO FERRO|Braccio|Forza|Tavolo|Vincere
+BRACCIO FERRO|Gomito|Forza|Tavolo|Vincere
 SORVEGLIARE|Guardare|Occhio|Badare|Momento
 OCCHIALUTO|Miopia|Occhi|Vedere|Lenti
-DI FRETTA|Correre|Tardi|Veloce|Orologio
+DI FRETTA|Correre|Tardi|Veloce|Correndo
 AFFIATATI|Amici|Intesa|Simpatia|Pace
 CANE E GATTO|Litigare|Nemici|Scontrarsi|Attrito
-SUL TRENO|Stazione|Binario|Biglietto|Vagone
+SUL TRENO|Stazione|Binario|Biglietto|Finestrino
 CAVALCARE|Surf|Tavola|Mare|Onda
 AFFEZIONARSI|Affetto|Volere bene|Animale|Legame
 MAZZO DI FIORI|Campo|Raccogliere|Primavera|Margherita
 PER FUNGHI|Bosco|Autunno|Cestino|Porcini
-INFLUENZATO|Febbre|Virus|Inverno|Letto
+INFLUENZATO|Febbre|Virus|Inverno|Contagio
 RISPONDO IO|Chiamata|Cornetta|Mano|Squillare
 RESPIRONE|Respirare|Polmoni|Immergersi|Profondo
 RICARICARSI|Riposare|Energia|Recuperare|Mangiare
@@ -316,7 +316,7 @@ FIGURACCIA|Ridicolo|Vergogna|Gaffe|Brutto
 RESTARE SOLO|Solitudine|Tutti vanno|Vuoto|Abbandono
 PEDALARE|Bici|Casco|Ruote|Parco
 PRENDERE NOTA|Annotare|Cameriere|Taccuino|Ordine
-METRO A NASTRO|Misure|Sarto|Nastro|Taglia
+METRO A NASTRO|Misure|Sarto|Centimetri|Taglia
 BATTITI|Polso|Cuore|Medico|Battito
 BATTERE DENTI|Tremare|Inverno|Senza cappotto|Gelato
 AFOSO|Sudare|Estate|Afa|Sole
@@ -354,7 +354,7 @@ ANNOIARSI|Sbadiglio|Niente da fare|Noioso|Domenica
 SPASSARSELA|Divertirsi|Ridere|Festa|Giocare
 INNAMORARSI|Cuore|Farfalle|Colpo di fulmine|Amore
 DIVORZIARE|Separarsi|Avvocato|Matrimonio|Fine
-IN PENSIONE|Pensione|Anziano|Smettere|Nonno
+IN PENSIONE|Riposo|Anziano|Smettere|Nonno
 SFOTTERE|Ingannare|Scherzo|Burlarsi|Prendere in giro
 RICUCIRE|Ago|Filo|Camicia|Bottone
 APPENDERE|Chiodo|Martello|Parete|Cornice
@@ -381,12 +381,12 @@ PELARE|Patate|Buccia|Cucina|Utensile
 CASSETTA|Trasloco|Pacco|Nastro|Gatto
 FOGLIETTO|Nota|Giallo|Attaccare|Ricordare
 GONIOMETRO|Righello|Gradi|Disegno|Angolo
-RECITA|Teatro|Scuola|Recitare|Genitori
-FOTO DI CLASSE|Diploma|Foto|Classe|Ricordo
+RECITA|Teatro|Scuola|Copione|Genitori
+FOTO DI CLASSE|Diploma|Foto|Sorriso|Ricordo
 TOCCO|Laurea|Lanciare|Testa|Università
 RIPETENTE|Ripetere|Scuola|Di nuovo|Anno
 BIDELLO|Custode|Scuola|Chiavi|Corridoio
-RIUNIONE PROF|Professori|Riunione|Scuola|Preside
+RIUNIONE PROF|Professori|Ordine del giorno|Scuola|Preside
 GOLAZO|Gol|Incredibile|Incrocio|Urlo
 SUL PALO|Porta|Montante|Quasi|Palla
 GIOVANILI|Giovani|Club|Futuro|Calcio
@@ -409,21 +409,21 @@ PAGLIACCIATA|Pagliaccio|Ridere|Sciocchezze|Scemo
 FARE MAGIE|Mago|Trucco|Bacchetta|Cilindro
 DISCESA FIUME|Fiume|Gommone|Pagaie|Rapide
 SULLA NEVE|Neve|Montagna|Sci|Pista
-PASSAGGIO|Strada|Pollice|Auto|Viaggiare
+PASSAGGIO|Strada|Pollice|Auto|Pollice alzato
 FARE TAPPA|Dormire|Hotel|Fermarsi|Viaggio
 FARE CALCOLI|Numeri|Calcolatrice|Soldi|Sottrarre
 FARE PACE|Abbraccio|Fine lite|Perdono|Amici
-AFFARE FATTO|Accordo|Mano|Affare|Patto
-FARE SPAZIO|Posto|Spazio|Spostare|Agenda
+AFFARE FATTO|Accordo|Mano|Stretta di mano|Patto
+FARE SPAZIO|Posto|Fare posto|Spostare|Agenda
 STRINGERSI|Muoversi|Spazio|Divano|Stretti
 INTENDERSI|Amici|Andare daccordo|Connessione|Feeling
 DARE UN PUGNO|Colpire|Pugno|Tavolo|Forte
 FARE PENA|Tristezza|Poverino|Cagnolino|Pietà
-FAR RIDERE|Divertente|Barzelletta|Risata|Ridere
+FAR RIDERE|Divertente|Barzelletta|Risata|Comico
 FAR PAURA|Spavento|Buio|Film|Mostro
 FAR SCHIFO|Schifoso|Scarafaggio|Bleah|Ribrezzo
 CHI SE NE FREGA|Indifferente|Uguale|Spalle|Boh
-DARE RAGIONE|Accettare|Avere ragione|Discussione|Cedere
+DARE RAGIONE|Accettare|Essere d'accordo|Discussione|Cedere
 CONSIGLIARE|Aiutare|Parere|Saggio|Raccomandare
 CONDOGLIANZE|Funerale|Mi dispiace|Lutto|Abbraccio
 DARE LA CARICA|Orologio|Giocattolo|Girare|Antico
@@ -434,12 +434,12 @@ FARE SCENATE|Attenzione|Ridicolo|Esagerare|Spettacolo
 LO VOGLIO|Matrimonio|Accettare|Altare|Sposi
 STARE ATTENTO|Prudenza|Occhio|Pericolo|Piano
 AVERE VOGLIA|Desiderare|Volere|Ganas|Andare
-AVERE LA TOSSE|Tossire|Gola|Sciroppo|Raffreddore
+AVERE LA TOSSE|Tossire|Gola|Sciroppo|Non dormire
 VOLERE BENE|Amare|Affetto|Amico|Animale
 RACCOMANDATO|Contatti|Lavoro|Favore|Spintarella
 FACCIA TOSTA|Sfacciato|Sfrontato|Approfittare|Coraggio
 AVERE SPIRITO|Divertente|Battute|Simpatico|Ironia
-AVERE TALENTO|Talento|Ballare|Dono|Stile
+AVERE TALENTO|Bravura|Ballare|Dono|Stile
 AVERE GRINTA|Energia|Gioia|Carattere|Vivo
 ESSERE ABILE|Abilità|Mani|Riparare|Destrezza
 AVERE OCCHIO|Azzeccare|Gusto|Scegliere|Sguardo
@@ -451,7 +451,7 @@ OCCUPATO|Lavoro|Senza tempo|Agenda|Bagno
 PRONTO|Preparato|Già|Vestito|Uscire
 IN PIEDI|Alzato|Gambe|Senza sedersi|Dritto
 SEDUTO|Sedia|Sedere|Riposare|Divano
-SDRAIATO|Letto|Orizzontale|Divano|Riposare
+SDRAIATO|Letto|Orizzontale|Divano|Amaca
 ASSOPITO|Sonno|Russare|Letto|Occhi chiusi
 STUFO|Stanco|Basta|Annoiato|Non ne posso più
 STORDITO|Barca|Giri|Nausea|Auto
@@ -478,7 +478,7 @@ TEMPERARE|Matita|Temperino|Punta|Trucioli
 FAR BRILLARE|Pulire|Strofinare|Scarpe|Lucido
 SOPORIFERO|Sbadigliare|Noioso|Stanchezza|Lezione
 IMPAZZIRE|Pazzia|Perdere la testa|Stress|Manicomio
-SCHIOCCO DITA|Schiocco|Ritmo|Mano|Clic
+SCHIOCCO DITA|Pollice|Ritmo|Mano|Clic
 AL PIANOFORTE|Tasti|Bianco e nero|Musica|Pianista
 BALLARE SALSA|Cuba|Coppia|Fianchi|Latino
 BALLO LISCIO|Matrimonio|Giri|Vienna|Valzer

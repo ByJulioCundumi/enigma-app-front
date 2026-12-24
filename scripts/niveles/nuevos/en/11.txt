@@ -89,15 +89,15 @@ CASTLING|Chess|King|Rook|Short
 IN CHECK|Chess|King|Threat|Mate
 STALEMATE|Chess|Draw|No moves|Tie
 ALFIL|Chess|Diagonal|Piece|Bishop
-MEGABYTE|Memory|Thousand kilobytes|MB|Data
-GIGABYTE|Memory|Thousand megs|GB|Data
+MEGABYTE|Memory|Thousand kilobytes|File size|Data
+GIGABYTE|Memory|Thousand megs|Hard drive|Data
 MAINBOARD|Computer|Circuit|Components|Motherboard
 ATTACHMENT|Email|File|Paperclip|Send
 TROJAN HORSE|Virus|Wooden|Deceit|Malicious
 BADWARE|Software|Malicious|Virus|Antivirus
 FORUM|Internet|Debate|Posts|Thread
 DESTROYER|Ship|War|Fast|Navy
-OPEN BOAT|Boat|Migrants|Strait|Small
+OPEN BOAT|No roof|Migrants|Strait|Small
 SPEEDBOAT|Launch|Motor|Fast|Water
 PORTICO|Entrance|Columns|Glory|Gallery
 MENHIR|Stone|Megalith|Standing|Obelix
@@ -109,7 +109,7 @@ CIGAR SELLER|Trade|Tobacco|Stamps|Shop
 TICKET SELLER|Trade|Lottery|Tickets|Luck
 AUCTIONEER|Trade|Gavel|Bids|Sold
 SOMMELIER|Trade|Wines|Restaurant|Tasting
-KITCHEN HAND|Kitchen|Helper|Apprentice|Peeling
+KITCHEN HAND|Dishes|Helper|Apprentice|Peeling
 PASTRY CHEF|Trade|Cakes|Sweets|Oven
 BARISTA|Trade|Coffee|Foam|Cafe
 MIXOLOGIST|Trade|Cocktails|Bar|Mixing
@@ -152,17 +152,17 @@ BALACLAVA|Cap|Face|Cold|Eyes
 NECKERCHIEF|Scarf|Neck|Silk|Light
 MITTS|Gloves|Fingerless|Wool|Hands
 WELLIES|Boots|Rubber|Rain|Puddles
-BALLET FLATS|Shoes|Flat|Ballet|Women
+BALLET FLATS|Shoes|Flat|Dancer|Women
 BEATER|Kitchen|Whisk|Wire|Cream
 FOOD MILL|Kitchen|Crank|Puree|Strain
-FLAN MOULD|Kitchen|Mould|Flan|Caramel
+FLAN MOULD|Kitchen|Baking|Flan|Caramel
 STEAMER|Kitchen|Steam|Basket|Vegetables
 CHOPPER|Kitchen|Mince|Meat|Electric
 OPENER|Kitchen|Caps|Beer|Open
 CRUET|Table|Vinegar|Dressing|Salad
 OIL CRUET|Table|Oil|Dressing|Container
 PORRON|Wine|Drink|Stream|Catalonia
-ICE TRAY|Ice|Cubes|Freezer|Tray
+ICE TRAY|Ice|Cubes|Freezer|Fill with water
 DISHCLOTH|Cleaning|Cloth|Absorbent|Kitchen
 FLASH FLOOD|River|Surge|Flooding|Water
 SEISM|Earthquake|Tremor|Scale|Ground
@@ -182,6 +182,6 @@ LEGUA|Measure|Old|Distance|Twenty thousand
 TROY OUNCE|Measure|Weight|Gold|Bullion
 US GALLON|Measure|Liquid|Petrol|America
 PINT|Measure|Beer|Pub|Half
-CHROMIUM|Element|Shine|Metal|Cr
-ARSENIC|Element|Poison|Metalloid|As
+CHROMIUM|Element|Shine|Metal|Bumper
+ARSENIC|Element|Poison|Metalloid|Rat poison
 SANDALWOOD|Tree|Scent|India|Incense

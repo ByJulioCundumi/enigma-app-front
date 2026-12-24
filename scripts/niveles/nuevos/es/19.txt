@@ -259,7 +259,7 @@ CARRIL BUS|Autobús|Taxi|Línea|Prohibido coches
 ZONA VERDE|Parque|Árboles|Césped|Aparcamiento
 CALLE CORTADA|Obras|Valla|Desvío|Policía
 HORA DEL PATIO|Recreo|Bocadillo|Jugar|Colegio
-NOTA MEDIA|Expediente|Promedio|Media|Curso
+NOTA MEDIA|Expediente|Promedio|Boletín|Curso
 NOTA DE CORTE|Universidad|Selectividad|Carrera|Mínimo
 DIA FESTIVO|Fiesta|No laborable|Puente|Calendario
 BAJA LABORAL|Enfermedad|Médico|No trabajar|Parte
@@ -287,7 +287,7 @@ BUEN FONDO|Resistencia|Corredor|Maratón|Aguante
 BUEN DIA|Saludo|Mañana|Sol|Hola
 MAL TRAGO|Disgusto|Momento duro|Pasar|Apuro
 MAL TIEMPO|Lluvia|Tormenta|Frío|Gris
-MAL OLOR|Peste|Tufo|Basura|Nariz
+MAL OLOR|Peste|Tufo|Basura|Huevo podrido
 MAL SABOR|Boca|Amargo|Regusto|Desagradable
 MAL DE AMORES|Desamor|Corazón roto|Llorar|Ruptura
 MAL AGÜERO|Gato negro|Presagio|Superstición|Mala suerte
@@ -308,7 +308,7 @@ BUENA FORMA|Atleta|Deporte|Fuerte|Sano
 BUENA IDEA|Acierto|Bombilla|Ocurrencia|Genial
 MALA LECHE|Mal humor|Genio|Enfado|Rabia
 MALA CARA|Pálido|Enfermo|Ojeras|Mal aspecto
-MALA PATA|Mala suerte|Gafe|Desgracia|Qué pena
+MALA PATA|Trece|Gafe|Desgracia|Qué pena
 MALA FAMA|Reputación|Rumores|Habladurías|Nombre
 MALA HIERBA|Nunca muere|Jardín|Arrancar|Plaga
 MALA NOCHE|Insomnio|Pesadillas|Sin dormir|Desvelo
@@ -331,7 +331,7 @@ PAN COMIDO|Fácil|Chupado|Sencillo|Tirado
 AGUA PASADA|Olvidado|Pasado|Perdonar|Ya está
 CAMA LITERA|Dos pisos|Escalera|Hermanos|Arriba y abajo
 DICHO Y HECHO|Rápido|Al momento|Cumplir|Enseguida
-ALTO Y CLARO|Fuerte|Claro|Directo|Mensaje
+ALTO Y CLARO|Fuerte|Sin rodeos|Directo|Mensaje
 PAGAR EL PATO|Culpa|Inocente|Cargar|Castigo
 SABER A POCO|Corto|Más|Insuficiente|Quedarse con ganas
 SABER A GLORIA|Delicioso|Riquísimo|Sabor|Manjar
@@ -410,7 +410,7 @@ SER UN LORO|Hablador|Charlatán|Repetir|Parlanchín
 LAPIZ DEL DOS|Examen|Grafito|Escribir|Goma
 SER UN BICHO|Travieso|Malo|Diablillo|Pillo
 SER UN MUERMO|Soso|Aburrido|Apagado|Sin chispa
-SER UN CHOLLO|Ganga|Barato|Oferta|Suerte
+SER UN CHOLLO|Ganga|Barato|Oferta|Rebajas
 SER UN LUJO|Privilegio|Maravilla|Excepcional|Caro
 BARRA DE BAR|Camarero|Taburete|Mostrador|Apoyarse
 SER UN ASCO|Horrible|Asqueroso|Fatal|Malo
@@ -437,7 +437,7 @@ COMO UNA CUBA|Borracho|Ebrio|Vino|Barril
 SOBRE DE SOPA|Instantánea|Deshidratada|Fideos|Rápida
 COMO UNA LAPA|Pegado|Agarrado|Pesado|Roca
 COMO UNA PASA|Arrugado|Viejo|Seco|Uva
-ULTIMO CURSO|Graduación|Final|Bachillerato|Último año
+ULTIMO CURSO|Graduación|Final|Bachillerato|Orla
 COMO UN TOMATE|Rojo|Vergüenza|Sonrojarse|Colorado
 COMO UN FLAN|Nervioso|Temblar|Gelatina|Postre
 COMO UN TRONCO|Dormir|Profundo|Madera|Roncar
@@ -461,7 +461,7 @@ COMO SI NADA|Tan tranquilo|Ignorar|Normal|Pasotismo
 COMO SARDINAS|Apretados|Metro|Lata|Hacinados
 COMO CHINCHES|Muchos|Plaga|Abundante|Bichos
 HASTA EL MOÑO|Harto|Cansado|Pelo|Aguantar
-HASTA SIEMPRE|Despedida|Adiós|Para siempre|Recordar
+HASTA SIEMPRE|Despedida|Adiós|Final|Recordar
 HASTA LA VISTA|Adiós|Terminator|Chao|Luego
 EN LAS NUBES|Distraído|Soñar|Despistado|Cielo
 EN LAS ULTIMAS|Agotado|Final|Acabado|Muriendo
@@ -488,8 +488,8 @@ A MENUDO|Frecuente|Muchas veces|Habitual|Seguido
 A RATOS|A veces|Intermitente|De vez en cuando|Momentos
 A CAMBIO|Trueque|Intercambio|Pago|Compensación
 A FAVOR|Apoyar|Sí|Votar|Pro
-A POSTA|Aposta|Intención|Queriendo|Adrede
-MAL PERDER|Rabieta|Perder|Enfadarse|Juego
+A POSTA|Deliberado|Intención|Queriendo|Adrede
+MAL PERDER|Rabieta|Hacer trampas|Enfadarse|Juego
 MAL PASO|Tropezar|Error|Torcerse|Desliz
 MUERTO DE ASCO|Aburrido|Sin hacer nada|Tedio|Ocioso
 LLENO DE BARRO|Sucio|Charcos|Botas|Lluvia

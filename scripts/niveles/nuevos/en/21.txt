@@ -94,7 +94,7 @@ BIKE HELMET|Head|Safety|Visor|Engine
 SMALL EYES|Mole|Face|Glasses|Mouse
 SELL THE HOUSE|Sign|Moving|Price|Signature
 BAD NEIGHBOR|Noise|Party|Wall|Complaint
-RED BAG|Leather|Handle|Shoulder|Zipper
+RED BAG|Leather|Handle|Shoulder|Strawberry
 BIG CITY|Traffic|Tube|Noise|Skyscrapers
 STRANGE DREAM|Pillow|Wake up|Fly|Tell
 RED BICYCLE|Pedals|Chain|Helmet|Child

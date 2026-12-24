@@ -34,10 +34,10 @@ SENEGAL|Dakar|África|Baobá|Rali
 MADAGASCAR|Ilha|Lêmures|Baobás|Antananarivo
 NOVA ZELÂNDIA|Kiwi|Maori|Hobbit|Oceania
 COSTA RICA|Pura vida|San José|Vulcões|Floresta
-EL SALVADOR|Pupusas|América Central|San Salvador|Vulcões
+EL SALVADOR|Pupusas|América Central|Menor da América|Vulcões
 PORTO RICO|Ilha|San Juan|Boricua|Caribe
 GENERAL|Exército|Estrelas|Comando|Militar
-SALVAMENTO|Praia|Piscina|Resgate|Apito
+SALVAMENTO|Praia|Piscina|Resgate|Boia
 ENFERMAGEM|Hospital|Injeção|Cuidados|Curso
 PSIQUIATRA|Mente|Divã|Médico|Terapia
 PARTEIRA|Parto|Bebê|Nascimento|Dar à luz
@@ -96,7 +96,7 @@ INTERFONE|Portaria|Chamar|Porta|Campainha
 ALPENDRE|Entrada|Coberto|Casa|Cadeira de balanço
 VIVEIRO|Mudas|Plantas|Cultivar|Jardim
 ORQUIDÁRIO|Orquídeas|Plantas|Viveiro|Coleção
-GEL DE BANHO|Banho|Sabão|Espuma|Frasco
+GEL DE BANHO|Chuveiro|Sabão|Espuma|Frasco
 COLÔNIA|Perfume|Aroma|Frasco|Borrifar
 MODELADOR|Cabelo|Cachos|Calor|Babyliss
 BARBEADOR|Barbear|Lâminas|Barba|Descartável
@@ -129,7 +129,7 @@ BRINCAR|Jogo|Crianças|Divertir|Partida
 CELEBRAR|Festa|Festejar|Brinde|Aniversário
 BRINDAR|Taças|Saúde|Champanhe|Tim tim
 CONVIDAR|Convite|Festa|Pagar|Chamar
-VISITAR|Ir ver|Museu|Avós|Visita
+VISITAR|Ir ver|Museu|Avós|Turista
 ACOMPANHAR|Ir junto|Companhia|Escoltar|Juntos
 PROTEGER|Cuidar|Escudo|Defender|Amparar
 DEFENDER|Proteger|Advogado|Defesa|Resistir
@@ -142,7 +142,7 @@ ENVELHECER|Rugas|Cabelos brancos|Anos|Velhice
 MORRER|Falecer|Morte|Fim|Expirar
 ENTERRAR|Terra|Cemitério|Túmulo|Pá
 CHOVER|Chuva|Nuvens|Gotas|Guarda-chuva
-NEVAR|Neve|Flocos|Inverno|Branco
+NEVAR|Neve|Flocos|Inverno|Cair flocos
 GRANIZAR|Granizo|Gelo|Bolinhas|Tempestade
 TROVEJAR|Trovão|Tempestade|Barulho|Céu
 GEAR|Gelo|Geada|Abaixo de zero|Congelar
@@ -258,14 +258,14 @@ ESCORPIANO|Signo|Novembro|Intenso|Água
 SAGITÁRIO|Arqueiro|Dezembro|Signo|Centauro
 CAPRICÓRNIO|Cabra|Janeiro|Signo|Trópico
 PEIXES|Pisces|Fevereiro|Signo|Água
-SÓDIO|Sal|Na|Elemento|Metal
-ESTANHO|Solda|Metal|Sn|Soldadinho
-ZINCO|Metal|Zn|Galvanizado|Pomada
-CLORO|Piscina|Água sanitária|Cl|Desinfetar
-IODO|Feridas|Mar|I|Desinfetante
+SÓDIO|Sal|Alcalino|Elemento|Metal
+ESTANHO|Solda|Metal|Lata|Soldadinho
+ZINCO|Metal|Latão|Galvanizado|Pomada
+CLORO|Piscina|Água sanitária|Halogênio|Desinfetar
+IODO|Feridas|Mar|Tireoide|Desinfetante
 ÂNION|Íon|Negativo|Carga|Química
 NÚCLEO|Centro|Átomo|Célula|Interior
-NÊUTRON|Neutro|Núcleo|Átomo|Partícula
+NÊUTRON|Sem carga|Núcleo|Átomo|Partícula
 COLCHEIA|Nota|Música|Meio tempo|Bandeirinha
 CLAVE|Sol|Pentagrama|Fá|Símbolo
 ESTROFE|Poema|Versos|Canção|Refrão
@@ -368,16 +368,16 @@ PATÍBULO|Corda|Execução|Cadafalso|Enforcado
 MASMORRA|Calabouço|Castelo|Prisioneiro|Escura
 ELMO|Capacete|Cavaleiro|Armadura|Viseira
 TORREÃO|Torre|Castelo|Defesa|Alto
-AMEIA|Muralha|Castelo|Ameias|Defesa
+AMEIA|Muralha|Castelo|Torre|Defesa
 FOSSO|Castelo|Água|Ponte levadiça|Crocodilos
-DUQUE|Ducado|Nobre|Duquesa|Título
+DUQUE|Ducado|Nobre|Palácio|Título
 CONDE|Condado|Nobre|Drácula|Monte Cristo
-MARQUÊS|Marquesado|Nobre|Título|Pombal
+MARQUÊS|Aristocrata|Nobre|Título|Pombal
 BARÃO|Nobre|Vermelho|Título|Baronesa
 SERVO|Feudal|Senhor|Servir|Terras
 PAJEM|Criado|Cartas|Servidor|Jovem
 DONZELA|Princesa|Torre|Jovem|Moça
-CORTE|Rei|Palácio|Cortesãos|Tesoura
+CORTE|Rei|Palácio|Coroa|Tesoura
 JUSTA|Cavaleiros|Lanças|Torneio|Medieval
 AMARELO|Cor|Sol|Limão|Banana
 MARROM|Cor|Chocolate|Terra|Café

@@ -47,7 +47,7 @@ BEBER CHÁ|Xícara|Londres|Saquinho|Limão
 CHEIRO A FUMO|Fogo|Tabaco|Lareira|Roupa
 NOVO CORTE|Cabeleireiro|Espelho|Tesoura|Surpresa
 NO DESERTO|Camelo|Areia|Sede|Oásis
-FECHADO HOJE|Cartaz|Loja|Domingo|Porta
+FECHADO HOJE|Cartaz|Loja|Domingo|Abre amanhã
 NÃO GRITES|Ouvido|Biblioteca|Silêncio|Raiva
 COMER SOPA|Colher|Prato|Inverno|Calor
 FOTO DE PASSE|Sério|Passaporte|Cabine|Fundo branco
@@ -337,7 +337,7 @@ LUZ NA NOITE|Farol|Vaga-lume|Candeeiro|Lua
 COMER JUNTOS|Mesa|Família|Falar|Domingo
 NO INVERNO|Neve|Casaco|Lareira|Frio
 ANDAR NA NEVE|Botas|Pegada|Frio|Silêncio
-COMER MASSA|Itália|Garfo|Tomate|Queijo
+COMER MASSA|Itália|Garfo|Tomate|Enrolar
 BEM VESTIDO|Gravata|Terno|Casamento|Elegante
 EM PARIS|Torre|Croissant|Museu|Amor
 LUZ DO SOL|Manhã|Janela|Calor|Verão

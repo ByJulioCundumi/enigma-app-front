@@ -94,7 +94,7 @@ CASCO DE MOTO|Cabeza|Seguridad|Visera|Motor
 OJOS PEQUEÑOS|Topo|Cara|Gafas|Ratón
 VENDER LA CASA|Cartel|Mudanza|Precio|Firma
 MAL VECINO|Ruido|Fiesta|Pared|Queja
-BOLSO ROJO|Cuero|Asa|Hombro|Cremallera
+BOLSO ROJO|Cuero|Asa|Hombro|Fresa
 CIUDAD GRANDE|Tráfico|Metro|Ruido|Rascacielos
 SUEÑO RARO|Almohada|Despertar|Volar|Contar
 BICI ROJA|Pedales|Cadena|Casco|Niño

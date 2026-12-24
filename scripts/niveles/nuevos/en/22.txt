@@ -47,7 +47,7 @@ DRINK TEA|Cup|London|Teabag|Lemon
 SMOKE SMELL|Fire|Tobacco|Fireplace|Clothes
 NEW HAIRCUT|Hairdresser|Mirror|Scissors|Surprise
 IN THE DESERT|Camel|Sand|Thirst|Oasis
-CLOSED TODAY|Sign|Shop|Sunday|Door
+CLOSED TODAY|Sign|Shop|Sunday|Back tomorrow
 DONT SHOUT|Ear|Library|Silence|Anger
 EAT SOUP|Spoon|Plate|Winter|Heat
 ID PHOTO|Serious|Passport|Booth|White background
@@ -337,7 +337,7 @@ LIGHT AT NIGHT|Firefly|Street lamp|Moon|Torch
 EAT TOGETHER|Table|Family|Talk|Sunday
 IN WINTER|Snow|Coat|Fireplace|Cold
 WALK IN SNOW|Boots|Footprint|Cold|Silence
-EAT PASTA|Italy|Fork|Tomato|Cheese
+EAT PASTA|Italy|Fork|Tomato|Twirl
 WELL DRESSED|Tie|Suit|Wedding|Elegant
 IN PARIS|Tower|Croissant|Museum|Love
 SUNLIGHT|Morning|Window|Heat|Summer

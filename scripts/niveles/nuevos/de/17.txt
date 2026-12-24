@@ -13,7 +13,7 @@ WELLE NEHMEN|Surfen|Brett|Meer|Paddeln
 GLÜCK BRINGEN|Klee|Amulett|Glück|Hufeisen
 ZEITVERTREIB|Warten|Beschäftigen|Weile|Vorher
 KACKA MACHEN|Baby|Töpfchen|Windel|Kind
-KNOTEN BINDEN|Krawatte|Seil|Binden|Schnürsenkel
+KNOTEN BINDEN|Krawatte|Seil|Seemann|Schnürsenkel
 PINZETTE|Finger|Greifen|Baby|Zeigefinger
 TIEFPUNKT|Schlimmste|Unten|Sinken|Krise
 EIN BIERCHEN|Bier|Kneipe|Freunde|Krug
@@ -39,7 +39,7 @@ BLAUE PISTE|Ski|Schnee|Leicht|Abfahrt
 SKIPASS|Ski|Lift|Gebiet|Ticket
 TÜTENSUPPE|Schnell|Pulver|Wasser|Nudeln
 WEICHES EI|Wasser|Dotter|Minuten|Eierbecher
-FRISCHER SAFT|Orange|Pressen|Frühstück|Glas
+FRISCHER SAFT|Orange|Pressen|Frühstück|Ohne Zucker
 EISTÜTE|Eis|Waffel|Kugel|Kegel
 EISBECHER|Eis|Becher|Löffel|Kugeln
 VOLLMILCH|Kuh|Tüte|Fett|Frühstück
@@ -61,7 +61,7 @@ SEIN GLÜCK|Versuchen|Lotto|Wagen|Zufall
 ANPROBE|Kabine|Größe|Spiegel|Laden
 KEINEN BISSEN|Essen|Hunger|Nichts|Teller
 EINS UND EINS|Folgern|Hinweise|Verstehen|Detektiv
-MASCHE BINDEN|Geschenk|Band|Haare|Masche
+MASCHE BINDEN|Geschenk|Band|Haare|Schleife
 STROM SPERREN|Rechnung|Stromausfall|Firma|Unbezahlt
 KNOBI SCHÄLEN|Küche|Zehen|Geruch|Haut
 EI BRATEN|Pfanne|Öl|Dotter|Ei
@@ -73,7 +73,7 @@ BRÖSEL REIBEN|Reibe|Alt|Panieren|Krümel
 AUFSTRICH|Toast|Messer|Brot|Dose
 EINSCHENKEN|Glas|Flasche|Kellner|Tisch
 HAND REICHEN|Helfen|Gruß|Anbieten|Arm
-ROMAN LESEN|Seiten|Sofa|Roman|Lesen
+ROMAN LESEN|Seiten|Sofa|Kapitel|Bestseller
 HANDLESEN|Handfläche|Zukunft|Linien|Wahrsagerin
 MENÜ LESEN|Restaurant|Speisen|Gerichte|Wählen
 DOPPELKOPF|Karten|Kneipe|Reizen|Runde
@@ -135,7 +135,7 @@ KNAPP|Zeit|Eilig|Eng|Gerade so
 VOLLGAS|Maximum|Party|Schnell|Alles
 TRAUERN|Schwarz|Beerdigung|Schmerz|Kleidung
 IN SCHALE|Anzug|Elegant|Gala|Fliege
-VOM ROST|Glut|Fleisch|Rost|Feuer
+VOM ROST|Glut|Fleisch|Grillen|Feuer
 AUF DEM RÜCKW|Rückkehr|Ecke|Zurück|Später
 MIT GEWALT|Gezwungen|Unfreiwillig|Zwang|Gegen
 NACH KARTE|Restaurant|Wählen|Menü|Gerichte
@@ -201,7 +201,7 @@ OHNE PLAN|Spontan|Frei|Nichts|Samstag
 OHNE TERMIN|Friseur|Kommen|Arzt|Warten
 OHNE AUTO|Laufen|Bus|Zu Fuß|Verkehr
 ÄRMELLOS|Top|Arme|Sommer|Träger
-FLACHE SCHUHE|Schuhe|Flach|Ballerinas|Bequem
+FLACHE SCHUHE|Ohne Absatz|Flach|Ballerinas|Bequem
 OHNE GRÄTEN|Fisch|Sauber|Filet|Kinder
 ENTSTEINT|Oliven|Kern|Einfach|Entfernt
 OHNE HAUT|Geschält|Huhn|Obst|Nackt
@@ -210,7 +210,7 @@ GNADENLOS|Grausam|Hart|Unerbittlich|Wild
 IN RUHE|Langsam|Ruhig|Relax|Ohne Eile
 BEHUTSAM|Zerbrechlich|Achtsam|Achtung|Langsam
 LIEBEVOLL|Liebe|Zart|Sorgfalt|Herz
-ZU SPÄT|Spät|Zug|Flugzeug|Warten
+ZU SPÄT|Verpasst|Zug|Flugzeug|Warten
 BEIZEITEN|Früh|Vorher|Vorausplanen|Puffer
 MIT POMMES|Steak|Frittiert|Ei|Teller
 MIT KÄSE|Pizza|Überbacken|Geschmolzen|Burger
@@ -223,7 +223,7 @@ MIT ALLEM|Komplett|Burger|Extra|Voll
 REDUZIERT|Rabatt|Preis|Gutschein|Angebot
 MIT DER LUPE|Detail|Prüfen|Klein|Schauen
 MIT DEN HÄNDEN|Essen|Finger|Greifen|Anfassen
-IN SANDALEN|Strand|Füße|Sommer|Pool
+IN SANDALEN|Strand|Füße|Sommer|Riemen
 IN STIEFELN|Regen|Berg|Füße|Winter
 MIT BART|Lippe|Haare|Herr|Schnurrbart
 MIT PONY|Stirn|Haare|Frisur|Schneiden
@@ -240,7 +240,7 @@ INNERLICH|Inneres|Hohl|Herz|Drinnen
 DA OBEN|Hoch|Darüber|Gipfel|Decke
 DA UNTEN|Tief|Darunter|Boden|Grund
 VORNE|Front|Voraus|Erster|Gesicht
-VON HINTEN|Rücken|Hinten|Heck|Verstecken
+VON HINTEN|Rücken|Überraschen|Heck|Verstecken
 HIER HERUM|Nah|Diese Gegend|Zone|Viertel
 AUF DEM WEG|Strecke|Weg|Reise|Währenddessen
 PER POST|Brief|Umschlag|Paket|Senden
@@ -249,34 +249,34 @@ STUNDENWEISE|Zahlen|Arbeit|Mieten|Uhr
 TAGEWEISE|Miete|Vertrag|Woche|Kalender
 PRO KOPF|Person|Jeder|Zahlen|Preis
 ÜBERRASCHEND|Unerwartet|Plötzlich|Erwischt|Schock
-AUS IRRTUM|Unabsichtlich|Fehler|Irrtum|Ups
+AUS IRRTUM|Unabsichtlich|Fehler|Verwechselt|Ups
 GEDANKENLOS|Vergessen|Abgelenkt|Unabsichtlich|Fehler
 AUS LAUNE|Lust|Einfach so|Geschmack|Wollen
 AUS SPASS|Vergnügen|Wille|Wollen|Hobby
 AUS LIEBE|Herz|Paar|Gefühl|Lieben
 FÜRS GELD|Kohle|Interesse|Zahlen|Euro
 HIER ESSEN|Bar|Hier|Kaffee|Oder mitnehmen
-FÜR IMMER|Ewig|Endlos|Nie|Immer
+FÜR IMMER|Ewig|Endlos|Nie|Ewige Liebe
 GAR NICHT|Nichts|Nutzlos|Keineswegs|Null
 NICHT SO WILD|Übertreiben|Drama|Schlimm|So schlimm
 ZU ALLEM ÜBEL|Obendrein|Dazu|Das Schlimmste|Gipfel
-FÜR MORGEN|Hausaufgaben|Frist|Morgen|Offen
+FÜR MORGEN|Hausaufgaben|Frist|Ein Tag mehr|Offen
 ZUM ABENDBROT|Abend|Menü|Gericht|Essen
 FÜR ZWEI|Paar|Tisch|Portion|Dinner
 FÜR KINDER|Kindlich|Kleine|Spielzeug|Alter
-AB ACHTZEHN|Große|Alter|Achtzehn|Ernst
-ALS GESCHENK|Einpacken|Geschenk|Papier|Schleife
+AB ACHTZEHN|Große|Alter|Volljährig|Ernst
+ALS GESCHENK|Einpacken|Geburtstag|Papier|Schleife
 IM SPASS|Witz|Spielen|Nicht ernst|Necken
 ZEITVERSETZT|Aufgezeichnet|TV|Später|Nicht live
 IM JOGGER|Sport|Bequem|Kleidung|Zuhause
 IM HANDTUCH|Dusche|Raus|Nass|Eingewickelt
-MIT DEM RAD|Treten|Räder|Radweg|Helm
+MIT DEM RAD|Treten|Räder|Radweg|Zwei Räder
 MIT DEM ROLLER|Räder|Stadt|Elektro|Gehweg
 IN EINER REIHE|Hintereinander|Schlange|Reihe|Schule
 IM KREISLAUF|Rund|Ring|Sitzen|Gruppe
 IM TEAM|Gruppe|Zusammen|Kollegen|Vereint
 AUF DEM SOFA|Wohnzimmer|Liegend|TV|Kissen
-IN DER REIHE|Warten|Reihe|Dran|Letzter
+IN DER REIHE|Warten|Bank|Dran|Letzter
 AN DER TÜR|Eingang|Klingel|Schwelle|Warten
 AN DER ECKE|Straße|Kreuzung|Abbiegen|Winkel
 AUF DEM BALKON|Lehnen|Geländer|Pflanzen|Fassade
@@ -295,7 +295,7 @@ IM SUPERMARKT|Wagen|Gänge|Kasse|Einkauf
 AUF DER BANK|Geld|Automat|Konto|Schalter
 SO SCHÖN|Glück|Froh|Gut|Fest
 WIE HÜBSCH|Schön|Attraktiv|Elegant|Kompliment
-WIE HÄSSLICH|Schrecklich|Hässlich|Scheußlich|Komisch
+WIE HÄSSLICH|Schrecklich|Entlein|Scheußlich|Komisch
 SO EIN LÄRM|Krach|Chaos|Leute|Radau
 SO EIN QUATSCH|Unsinn|Absurd|Blödsinn|Sinnlos
 KRASS|Unglaublich|Wahnsinn|Brutal|Genial
@@ -313,12 +313,12 @@ DIESER GERUCH|Nase|Gestank|Duft|Riechen
 SO EIN KRACH|Lärm|Radau|Stören|Ohren
 WIE STILL|Pst|Stumm|Nichts|Ruhig
 SO VIELE LEUTE|Menge|Voll|Menschen|Gedränge
-WAS FÜR WETTER|Klima|Regen|Sonne|Wetter
+WAS FÜR WETTER|Klima|Regen|Sonne|Vorhersage
 WAS FÜR EIN TAG|Lang|Anstrengend|Heute|Erschöpft
 DIESE NACHT|Party|Morgengrauen|Schlaflos|Dunkel
 WARUM NICHT|Ermutigen|Versuchen|Okay|Frage
 UND JETZT|Weiter|Zweifel|Danach|Plan
-MAL SEHEN|Schauen|Prüfen|Sehen|Neugier
+MAL SEHEN|Schauen|Prüfen|Vielleicht|Neugier
 LOS|Auf geht s|Mut|Komm|Schnell
 ACH WAS|Ungläubig|Echt|Niemals|Lüge
 HILFE HILFE|Rettung|Not|Schrei|Gefahr
@@ -390,7 +390,7 @@ DUMMER BLICK|Doof|Gaffen|Offener Mund|Blöd
 VERBLÜFFT|Staunen|Offener Mund|Überraschung|Platt
 EIN KUMMER|Schmerz|Traurigkeit|Schlechte Zeit|Problem
 AUSRUTSCHER|Boden|Nass|Fallen|Rutschen
-EIN STOLPERN|Fuß|Stein|Stolpern|Fast fallen
+EIN STOLPERN|Fuß|Stein|Bordstein|Fast fallen
 EIN KRATZER|Katze|Krallen|Haut|Schramme
 BLACKOUT|Licht|Dunkel|Unterbrechung|Kerzen
 EIN TIEF|Stimmung|Trauer|Müdigkeit|Unten
@@ -408,10 +408,10 @@ EINE BLASE|Schuh|Ferse|Haut|Neu
 EIN SPLITTER|Holz|Finger|Stecken|Stechen
 EIN WEILCHEN|Kurz|Zeit|Moment|Bisschen
 EIN KÄFFCHEN|Tasse|Café|Pause|Kaffee
-WASSERGLAS|Durst|Hahn|Trinken|Glas
+WASSERGLAS|Durst|Hahn|Trinken|Kellner
 TEETASSE|Aufguss|Beutel|Heiß|Englisch
-STÜCK BROT|Laib|Essen|Stück|Krume
-AUF REISE|Koffer|Urlaub|Flugzeug|Ziel
+STÜCK BROT|Laib|Essen|Bäcker|Krume
+AUF REISE|Koffer|Urlaub|Flugzeug|Reisepass
 TÜV|Auto|Prüfung|Inspektion|Plakette
 EGAL SEIN|Gleichgültig|Lässig|Ignorieren|Nichts
 ZUR KASSE|Zahlen|Laden|Kassierer|Bon
@@ -427,7 +427,7 @@ NEUGEBORENES|Baby|Geburt|Klinik|Winzig
 VOLLER BAUCH|Verdauung|Warten|Baden|Satt
 HALBPENSION|Hotel|Frühstück|Abendessen|Verpflegung
 HALBES KILO|Gramm|Gewicht|Fünfhundert|Waage
-SECHS EIER|Sechs|Eier|Schachtel|Hälfte
+SECHS EIER|Halbes Dutzend|Eier|Schachtel|Hälfte
 KEHRTWENDE|Drehen|Zurück|Umdrehen|Halb
 VORMITTAG|Imbiss|Elf|Pause|Brot
 VESPERZEIT|Kaffee|Fünf|Kuchen|Später
@@ -445,11 +445,11 @@ BLIND|Augen zu|Ohne Sehen|Tasten|Binde
 HÜPFEND|Springen|Hopsen|Frosch|Hase
 SCHULTERN|Tragen|Sieger|Held|Heben
 SCHREIEND|Stimmen|Brüllen|Laut|Streiten
-LAUT LACHEN|Lachen|Laut|Gelächter|Witz
-IN HAST|Rennen|Schnell|Fliegen|Hast
+LAUT LACHEN|Komisch|Laut|Gelächter|Witz
+IN HAST|Rennen|Schnell|Fliegen|Eile
 MIT BLEISTIFT|Schreiben|Radieren|Grafit|Zeichnung
 ZUR UNZEIT|Spät|Unpassend|Seltsam|Essen
-ZWÖLF UHR|Zwölf|Nacht|Uhr|Glocken
+ZWÖLF UHR|Mitternacht|Nacht|Uhr|Glocken
 GROSSCOUSIN|Familie|Onkel|Entfernt|Verwandt
 GROSSONKEL|Familie|Opa|Bruder|Älter
 MITBEWOHNER|Teilen|Miete|Küche|WG
@@ -470,9 +470,9 @@ FREISPRECHEN|Auto|Reden|Telefon|Lautsprecher
 SCHNELLLADEN|Handy|Kabel|Minuten|Akku
 FLATRATE|Festpreis|Monat|Unbegrenzt|Vertrag
 GLASFASER|Internet|Router|Tempo|Anschluss
-IN KOPIE|Mail|Email|Empfänger|CC
+IN KOPIE|Mail|Email|Empfänger|Weiterleiten
 BUSKARTE|Karte|Fahrten|Bus|Stempeln
-WECHSEL|Wechseln|U Bahn|Linie|Bahnsteig
+WECHSEL|Umsteigen|U Bahn|Linie|Bahnsteig
 SCHAFFNER|Fahrkarte|Zug|Kontrolle|Knipsen
 S BAHN|Zug|Vorort|Stadt|Bahnhof
 NACHTZUG|Liege|Schlafen|Reise|Wagen

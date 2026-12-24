@@ -8,7 +8,7 @@ LEGGINGS|Tight|Legs|Gym|Stretchy
 BOWLER HAT|Hat|Chaplin|Round|English
 DENIM|Jeans|Fabric|Blue|Cotton
 SPOOL|Thread|Fishing|Film|Wind
-TAPE MEASURE|Measure|Sewing|Inches|Roll up
+TAPE MEASURE|Tailor|Sewing|Inches|Roll up
 VELCRO|Fastener|Hook and loop|Sneakers|Rip
 BUTTONHOLE|Button|Slit|Shirt|Sew
 DISTAFF|Spin|Wool|Sleeping Beauty|Prick
@@ -19,7 +19,7 @@ SWAB|Floor|Bucket|Wet|Clean
 SOFTENER|Laundry|Washing machine|Soft|Scent
 ABACUS|Count|Beads|Ancient|Calculate
 COBBLESTONE|Street|Stone|Paved|Old town
-STILL|Distill|Liquor|Copper|Moonshine
+STILL|Whiskey|Liquor|Copper|Moonshine
 BEDCHAMBER|Bedroom|Bed|Room|Private
 STARCH|Ironing|Shirt|Stiff|Corn
 AMULET|Luck|Protection|Pendant|Charm
@@ -27,13 +27,13 @@ FISHHOOK|Fishing|Hook|Bait|Rod
 HARNESS|Climbing|Safety|Straps|Horse
 GAFF|Fishing|Hook|Pole|Land a fish
 BANISTER|Stairs|Support|Balcony|Hold
-SHOULDER BAG|Bag|Across|Shoulder|Strap
+SHOULDER BAG|Bag|Across|Purse|Strap
 KEG|Beer|Wood|Wine|Cask
 TROUGH|Water|Animals|Drink|Farm
 JERRY CAN|Petrol|Plastic|Water|Container
 LOGBOOK|Ship|Diary|Captain|Record
 GAS CYLINDER|Butane|Gas|Kitchen|Orange
-CLAY JUG|Cool water|Clay|Spain|Spout
+CLAY JUG|Cool water|Pottery|Spain|Spout
 BREW POT|Witch|Potion|Iron|Fire
 SHOEHORN|Shoe|Heel|Slip on|Help
 OIL LAMP|Oil|Light|Old|Flame
@@ -70,8 +70,8 @@ JAR|Jam|Glass|Lid|Preserve
 AMPHORA|Clay|Oil|Wine|Large
 EWER|Clay|Jug|Container|Archaeology
 CLOG|Wood|Holland|Shoe|Nurse
-PLASTER CAST|Broken arm|Plaster|Bone|Immobilize
-STAPLE|Stapler|Paper|Metal|Join
+PLASTER CAST|Broken arm|Signatures|Bone|Immobilize
+STAPLE|Office|Paper|Metal|Join
 ADHESIVE|Stick|Tube|Paste|Bottle
 FELT TIP|Fluorescent|Text|Yellow|Mark
 STYLUS|Write|Point|Tablet|Wax
@@ -144,15 +144,15 @@ SCAPULA|Back|Bone|Shoulder|Blade
 TIBIA|Leg|Bone|Shin|Fibula
 FIBULA|Leg|Bone|Thin|Ankle
 BUTTOCK|Bottom|Sit|Glute|Rear
-VOICE BOX|Throat|Voice|Vocal cords|Adam's apple
-BILE DUCT|Bile|Stones|Liver|Organ
+VOICE BOX|Throat|Speaking|Vocal cords|Adam's apple
+BILE DUCT|Tube|Stones|Liver|Organ
 SCLERA|Eye|White|Outer layer|Transplant
 UVULA|Throat|Dangling|Palate|Back
 SINEW|Knee|Tear|Tendon|Joint
 PACEMAKER|Heart|Beat|Electric|Implant
 INHALER|Asthma|Breathe|Spray|Lungs
 ANTIBIOTIC|Infection|Bacteria|Penicillin|Prescription
-EYE DROPS|Drops|Eyes|Irritation|Pharmacy
+EYE DROPS|Blink|Eyes|Irritation|Pharmacy
 QUARANTINE|Isolation|Contagion|Forty days|Lockdown
 EPIDEMIC|Contagion|Disease|Outbreak|Population
 HEADACHE|Pain|Head|Migraine|Aspirin
@@ -163,7 +163,7 @@ STYE|Eyelid|Eye|Pimple|Swelling
 ACNE|Pimples|Teenager|Face|Skin
 SCAB|Wound|Scratch|Blood|Heal
 BALDNESS|Hair|Bald|Head|Receding
-BLOOD TEST|Blood|Laboratory|Results|Needle
+BLOOD TEST|Fasting|Laboratory|Results|Needle
 STOP SIGN|Eight|Sides|Red|Shape
 ELLIPSE|Oval|Orbit|Curve|Planet
 SPIRAL|Snail|Turn|Whirl|Coil
@@ -172,12 +172,12 @@ OBLIQUE|Line|Slanted|Corner|Square
 RIGHT ANGLE|Ninety degrees|Set square|Corner|Perpendicular
 FLUORIDE|Teeth|Toothpaste|Gas|Element
 ARGON|Noble gas|Element|Light bulb|Inert
-POTASSIUM|Banana|Element|K|Mineral
+POTASSIUM|Banana|Element|Electrolyte|Mineral
 SILICON|Chip|Valley|Sand|Element
 CONCRETE|Cement|Building|Reinforced|Grey
 ASPHALT|Road|Black|Tar|Street
 PANE|Window|Transparent|Break|Glazier
-SATEEN|Fabric|Shiny|Smooth|Silky
+SATEEN|Fabric|Shiny|Smooth|Sheets
 COBALT|Blue|Metal|Element|Battery
 MAGNESIUM|Mineral|Element|Cramps|Metal
 TALC|Powder|Baby|Soft|Mineral
@@ -210,7 +210,7 @@ PANCETTA|Pork|Bacon|Italian|Fat
 KEFIR|Milk|Fermented|Yogurt|Drink
 MUESLI|Cereal|Oats|Breakfast|Nuts
 SCALLION|Green|Onion|Tender|Salad
-GREEN BEAN|Green|Pod|Legume|String
+GREEN BEAN|Runner|Pod|Legume|String
 PUFF PASTRY|Dough|Layers|Butter|Croissant
 MOUSSE|Chocolate|Foam|Dessert|Airy
 BLANCMANGE|Dessert|Mold|English|Wobbly
@@ -222,12 +222,12 @@ CARPACCIO|Raw|Thin|Beef|Italian
 CLOVE|Spice|Orange|Dentist|Aromatic
 NUTMEG|Spice|Grate|Bechamel|Aromatic
 SPEARMINT|Mint|Mojito|Leaf|Tea
-LINDEN TEA|Infusion|Nerves|Linden|Calm
+LINDEN TEA|Infusion|Nerves|Tree blossom|Calm
 ENSAIMADA|Majorca|Spiral|Icing sugar|Pastry
 NAMIBIA|Windhoek|Desert|Dunes|Africa
 BELIZE|Central America|Reef|Caribbean|Maya
 ICICLE|Ice|Roof|Hanging|Point
-CORK OAK|Tree|Cork|Bark|Pasture
+CORK OAK|Tree|Wine stopper|Bark|Pasture
 HOLM OAK|Tree|Acorns|Evergreen|Spain
 MILAN|Italy|Fashion|Duomo|Lombardy
 PORTO|Portugal|Wine|Douro|Bridges
@@ -362,7 +362,7 @@ CASTING|Audition|Actors|Selection|Tryout
 WALK ON|Appearance|Brief|Famous|Hitchcock
 PREQUEL|Before|Saga|Film|Backstory
 REMAKE|New version|Film|Copy|Redo
-SHORT FILM|Film|Brief|Short|Festival
+SHORT FILM|Film|Brief|Fifteen minutes|Festival
 WESTERN|Cowboys|West|Duel|Saloon
 THRILLER|Suspense|Film|Fear|Intrigue
 EPIC|Poem|Heroes|Homer|Saga
@@ -381,12 +381,12 @@ MALICE|Ill will|Spite|Evil|Wicked
 ACCENT|Mark|Pronounce|Foreign|Syllable
 DECREE|Law|Government|Order|Sign
 DISMISSAL|Job|Fire|Severance|Unemployed
-LEFT LUGGAGE|Luggage|Station|Storage|Locker
+LEFT LUGGAGE|Suitcases|Station|Storage|Locker
 FLOURISH|Signature|Scribble|Rubric|Stroke
 STAIRWAY|Stairs|Outside|Grand|Stone
 COFFER|Trunk|Wood|Store|Lid
 GARRET|Attic|Wardrobe|Upstairs|Store
-JEWEL|Gem|Precious|Treasure|Jewelry box
+JEWEL|Gem|Precious|Treasure|Ruby
 ALCHEMIST|Gold|Philosopher's stone|Transmute|Magic
 CINDER|Coal|Fire|Glowing|Hot
 SAWMILL|Wood|Logs|Saw|Planks

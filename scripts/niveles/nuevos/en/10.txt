@@ -45,7 +45,7 @@ VESUVIUS|Volcano|Naples|Pompeii|Eruption
 ARARAT|Mountain|Turkey|Noahs Ark|Armenia
 SINAI|Mountain|Moses|Tablets|Egypt
 POPOCATEPETL|Volcano|Mexico|Popo|Smokes
-CASSIOPEIA|Constellation|W|Queen|North
+CASSIOPEIA|Constellation|Stars|Queen|North
 PLEIADES|Cluster|Seven sisters|Taurus|Stars
 ANDROMEDA|Galaxy|Neighbor|Spiral|Princess
 SIRIUS|Star|Bright|Canis Major|Dog
@@ -58,9 +58,9 @@ SHIH TZU|Dog|Tibet|Long hair|Small
 YORKIE|Dog|Terrier|Small|Bow
 COCKER|Dog|Spaniel|Ears|Golden
 COLLARDS|Vegetable|Leaves|Stew|Greens
-CORN SALAD|Salad|Leaves|Small|Green
+CORN SALAD|Lamb's lettuce|Leaves|Small|Green
 ESCAROLE|Salad|Curly|Bitter|Leaves
-RED CABBAGE|Cabbage|Purple|Christmas|Red
+RED CABBAGE|Coleslaw|Purple|Christmas|Red
 CURLY KALE|Leaves|Green|Superfood|Cabbage
 FENNEL|Vegetable|Aniseed|Bulb|Aromatic
 MARJORAM|Herb|Aromatic|Oregano|Cooking
@@ -107,7 +107,7 @@ BROLLY STAND|Entrance|Umbrellas|Holder|Rain
 NEWS RACK|Furniture|Magazines|Newspapers|Lounge
 ANGORA|Wool|Rabbit|Soft|Goat
 MALLOW|Color|Pale violet|Flower|Pinkish
-COPPERY|Color|Copper|Hair|Reddish
+COPPERY|Color|Penny|Hair|Reddish
 ANTHRACITE|Color|Dark grey|Coal|Mineral
 PISTON|Engine|Cylinder|Rod|Plunger
 DASHBOARD|Car|Panel|Gauges|Front
@@ -135,7 +135,7 @@ MANE|Hair|Long|Lion|Loose
 GOATEE|Beard|Chin|Goat|Small
 HAIRPIECE|Fake hair|Added|Extension|Artificial
 CURL|Hair|Loop|Wavy|Ringlet
-HAIR DYE|Hair|Color|Tint|Salon
+HAIR DYE|Roots|Color|Tint|Salon
 HIGHLIGHTS|Hair|Streaks|Blonde|Salon
 PERM|Hair|Curls|Salon|Chemical
 MUST|Grape|Juice|Alcohol free|Harvest
@@ -149,9 +149,9 @@ MOCHA|Coffee|Chocolate|Pot|Italian
 CARAJILLO|Coffee|Brandy|Liqueur|Bar
 KALIMOTXO|Wine|Cola|Party|Drink
 SHANDY|Beer|Lemonade|Light|Drink
-SKIN DOCTOR|Doctor|Moles|Acne|Rash
-EYE DOCTOR|Doctor|Eyes|Sight|Glasses
-ENT DOCTOR|Doctor|Ear|Throat|Nose
+SKIN DOCTOR|Skin rash cream|Moles|Acne|Rash
+EYE DOCTOR|Chart of letters|Eyes|Sight|Glasses
+ENT DOCTOR|Tonsils|Ear|Throat|Nose
 NEUROLOGIST|Doctor|Brain|Nerves|Migraine
 GYNECOLOGIST|Doctor|Women|Pregnancy|Checkup
 UROLOGIST|Doctor|Kidney|Bladder|Prostate
@@ -161,10 +161,10 @@ RADIOLOGIST|Doctor|X rays|Scanner|Images
 ONCOLOGIST|Doctor|Cancer|Chemotherapy|Tumors
 ENDOCRINE|Doctor|Hormones|Thyroid|Diabetes
 PODIATRIST|Feet|Nails|Calluses|Insoles
-SPEECH COACH|Speech|Voice|Stutter|Therapy
+SPEECH COACH|Lisp|Voice|Stutter|Therapy
 LENS MAKER|Glasses|Prescription|Lenses|Optician
 ORTHODONTIST|Teeth|Braces|Retainer|Smile
-BIRTH NURSE|Birth|Delivery|Pregnant|Baby
+BIRTH NURSE|Midwife|Delivery|Pregnant|Baby
 MEDIC|Ambulance|Health|Technician|First aid
 PACKET FILTER|Network|Security|Computing|Firewall
 USB STICK|Pendrive|Files|Port|Keychain
@@ -176,7 +176,7 @@ FLAMBE|Fire|Brandy|Flame|Dessert
 GLAZE|Sugar|Shine|Donut|Coating
 CARAMELIZED|Sugar|Golden|Onion|Toasted
 AU GRATIN|Oven|Cheese|Golden|Crust
-SMOKED|Smoke|Salmon|Wood|Flavor
+SMOKED|Barbecue|Salmon|Wood|Flavor
 ADOBO|Paprika|Vinegar|Meat|Preserve
 MINCEMEAT|Meat|Chopped|Filling|Bits
 MOJO|Sauce|Canaries|Spicy|Potatoes
@@ -192,28 +192,28 @@ SHIITAKE|Mushroom|Japan|Brown|Wok
 PORTABELLA|Mushroom|Big|Grill|Brown
 PRUNER|Branches|Cut|Garden|Hedge
 SPRINKLER|Watering|Lawn|Spins|Water
-SEED TRAY|Sprouts|Tray|Plant|Germinate
+SEED TRAY|Sprouts|Greenhouse|Plant|Germinate
 MODERNISME|Gaudi|Curves|Style|Barcelona
 ANTHROPOLOGY|Science|Humans|Cultures|Tribes
 ARCHAEOLOGY|Science|Ruins|Dig|Remains
 BOTANY|Science|Plants|Garden|Linnaeus
 ZOOLOGY|Science|Animals|Species|Fauna
-EARTH SCIENCE|Science|Rocks|Geology|Layers
+EARTH SCIENCE|Volcanoes|Rocks|Geology|Layers
 METEOROLOGY|Science|Weather|Rain|Forecast
 GENETICS|Science|DNA|Mendel|Heredity
 ECOLOGY|Science|Environment|Green|Ecosystem
 NOUN|Name|Grammar|Thing|Common
 ADJECTIVE|Grammar|Quality|Describes|Pretty
-ADVERB|Grammar|Manner|Ly|Quickly
+ADVERB|Grammar|Manner|Slowly|Quickly
 PRONOUN|Grammar|He|She|We
 PREPOSITION|Grammar|Of|Towards|Link
-TILDE|Accent|Squiggle|N|Written
+TILDE|Accent|Squiggle|Spanish|Written
 DIAERESIS|Dots|Umlaut|Penguin|Two
 SEMICOLON|Sign|Pause|Comma|Punctuation
-HASH SIGN|Sign|Hashtag|Keyboard|Pound
+HASH SIGN|Trending topic|Hashtag|Keyboard|Pound
 DIMINUTIVE|Ito|Small|Suffix|Affection
-AUGMENTATIVE|On|Big|Suffix|Bigger
-SQUARE ROOT|Symbol|Math|Square|Inverse
+AUGMENTATIVE|Enlarge|Big|Suffix|Bigger
+SQUARE ROOT|Symbol|Math|Nine gives three|Inverse
 PRIME NUMBER|Divisible|Seven|Eleven|Math
 DENOMINATOR|Fraction|Bottom|Parts|Divide
 NUMERATOR|Fraction|Top|Parts|Count

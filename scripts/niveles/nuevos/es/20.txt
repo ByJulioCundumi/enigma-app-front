@@ -17,7 +17,7 @@ PONER FIN|Terminar|Acabar|Cortar|Punto final
 PONER ORDEN|Ordenar|Organizar|Caos|Autoridad
 PONER EN DUDA|Cuestionar|Desconfiar|Sospechar|Dudar
 PONER A PARIR|Criticar|Despellejar|Hablar mal|Rajar
-TENER GRIPE|Fiebre|Virus|Invierno|Cama
+TENER GRIPE|Fiebre|Virus|Invierno|Pañuelos
 TENER GANCHO|Atractivo|Encanto|Ligar|Carisma
 TENER TIRON|Éxito|Taquilla|Popular|Arrastre
 TENER MIGA|Complicado|Fondo|Interesante|Más de lo que parece
@@ -28,7 +28,7 @@ TENER PAREJA|Novio|Novia|Comprometido|Relación
 TENER GUARDIA|Médico|Noche|Turno|Hospital
 TENER DEUDAS|Deber|Préstamo|Banco|Números rojos
 TENER PIOJOS|Cabeza|Picor|Lendrera|Colegio
-BOTE DE GEL|Ducha|Jabón|Espuma|Baño
+BOTE DE GEL|Ducha|Jabón|Espuma|Bañera
 BOTE DE CHAMPU|Pelo|Lavar|Espuma|Ducha
 TUBO DE PASTA|Dientes|Cepillo|Apretar|Dentífrico
 PINZAS DE ROPA|Tender|Cuerda|Colgar|Colada
@@ -46,7 +46,7 @@ AZUCAR MORENO|Caña|Oscuro|Endulzar|Café
 SAL GORDA|Granos|Carne|Asar|Cocina
 CANELA EN RAMA|Arroz con leche|Especia|Palo|Aroma
 TOMATE FRITO|Salsa|Macarrones|Bote|Rojo
-DIA DE PAGA|Sueldo|Nómina|Cobrar|Fin de mes
+DIA DE PAGA|Sueldo|Nómina|Cobrar|Día treinta
 DIA DE REYES|Enero|Regalos|Roscón|Magos
 DIA DE ESTRENO|Película|Cine|Primera vez|Teatro
 DIA DE EXAMEN|Nervios|Estudiar|Notas|Aula
@@ -124,12 +124,12 @@ FLAN DE QUESO|Cremoso|Postre|Caramelo|Tarta
 PATATAS GAJO|Piel|Horno|Especias|Cuñas
 PATATAS PAJA|Finas|Crujientes|Fritas|Bolsa
 POLLO RELLENO|Navidad|Horno|Ciruelas|Asado
-HUEVOS FRITOS|Sartén|Puntilla|Aceite|Yema
+HUEVOS FRITOS|Sartén|Puntilla|Aceite|Patatas
 ARROZ CUBANO|Huevo|Plátano|Tomate|Blanco
 ARROZ AL HORNO|Valencia|Morcilla|Garbanzos|Cazuela
 ARROZ BASMATI|India|Aromático|Grano largo|Curry
 PAN CON ACEITE|Tostada|Oliva|Desayuno|Sal
-PAN CON AJO|Tostado|Mantequilla|Pizzería|Entrante
+PAN CON AJO|Tostado|Mantequilla|Pizzería|Vampiro
 CAFE IRLANDES|Whisky|Nata|Copa|Irlanda
 CAFE VIENES|Nata|Viena|Chocolate|Vaso
 CAFE SOLUBLE|Instantáneo|Polvo|Agua caliente|Rápido
@@ -146,7 +146,7 @@ LLEVAR LUTO|Negro|Duelo|Muerte|Ropa
 LLEVAR UN MOTE|Apodo|Sobrenombre|Llamar|Burla
 LLEVAR ESCOTE|Vestido|Pecho|Escotado|Fiesta
 PEDIR LA HORA|Reloj|Desconocido|Calle|Preguntar
-PEDIR LA BAJA|Médico|Enfermo|Trabajo|Parte
+PEDIR LA BAJA|Médico|Enfermo|Trabajo|Reposo
 PEDIR FIADO|Tienda|Pagar luego|Deuda|Cuenta
 PEDIR CAMBIO|Monedas|Billete|Suelto|Caja
 PERDER PUNTOS|Carnet|Multa|Tráfico|Infracción
@@ -159,7 +159,7 @@ COGER LA ONDA|Entender|Pillar|Captar|Indirecta
 TOMAR PARTIDO|Elegir bando|Posicionarse|Apoyar|Mojarse
 TOMAR EL MANDO|Dirigir|Liderar|Control|Capitán
 TOMAR UNA FOTO|Cámara|Disparar|Recuerdo|Móvil
-TOMAR LAS UVAS|Nochevieja|Doce|Campanadas|Suerte
+TOMAR LAS UVAS|Nochevieja|Doce|Campanadas|Medianoche
 PASAR FACTURA|Consecuencias|Notar|Edad|Cansancio
 PASAR REVISTA|Revisar|Inspección|Repasar|Soldados
 PASAR EL TRAGO|Superar|Mal momento|Aguantar|Difícil
@@ -177,14 +177,14 @@ SER MANITAS|Arreglar|Herramientas|Habilidad|Bricolaje
 SER SOSO|Aburrido|Sin gracia|Insípido|Seco
 SER SALADO|Gracioso|Simpático|Chispa|Salero
 SER BORDE|Antipático|Grosero|Seco|Maleducado
-SER RARO|Extraño|Peculiar|Diferente|Bicho raro
+SER RARO|Extraño|Peculiar|Diferente|Excéntrico
 SER FAN|Seguidor|Admirador|Ídolo|Fanático
 SER DIESTRO|Mano derecha|Hábil|Escribir|Zurdo no
 SER MIOPE|Gafas|Lejos|Borroso|Vista
 SER ALERGICO|Estornudos|Polen|Reacción|Antihistamínico
 SER VEGANO|Sin carne|Plantas|Sin lácteos|Tofu
 SER CELIACO|Gluten|Trigo|Intolerancia|Pan especial
-SER HIJO UNICO|Sin hermanos|Mimado|Solo|Familia
+SER HIJO UNICO|Sin hermanos|Mimado|Solo|Nadie con quien jugar
 SER GEMELO|Idéntico|Hermano|Parto|Igual
 SER UN AMOR|Encantador|Cariñoso|Dulce|Adorable
 SER UN SANTO|Bueno|Paciente|Bondad|Aguantar
@@ -217,7 +217,7 @@ SER UN GALLITO|Chulo|Pelea|Presumir|Desafiante
 SER UN ZORRO|Astuto|Listo|Pícaro|Taimado
 SER UN CARACOL|Lento|Despacio|Tardar|Pachorra
 SER UN BURRO|Bruto|Ignorante|Torpe|Animal
-A LA VINAGRETA|Aliño|Vinagre|Aceite|Ensalada
+A LA VINAGRETA|Aliño|Vinagre|Aceite|Mejillones
 A LA CARBONARA|Pasta|Huevo|Beicon|Italia
 A LA PIMIENTA|Salsa|Solomillo|Picante|Grano
 A LA NARANJA|Pato|Salsa|Cítrico|Dulce
@@ -232,7 +232,7 @@ A LA PAR|A la vez|Juntos|Igual|Simultáneo
 A LA TREMENDA|Dramático|Exagerar|Drama|Grave
 A LA PATA COJA|Saltar|Un pie|Rayuela|Juego
 AL ROJO VIVO|Caliente|Hierro|Tensión|Ardiente
-AL INSTANTE|Inmediato|Ya|Rápido|Enseguida
+AL INSTANTE|Inmediato|Ya|Rápido|Café soluble
 AL CONTRARIO|Opuesto|Revés|Diferente|Lo inverso
 AL MICROONDAS|Calentar|Minuto|Plato|Pitido
 AL NATURAL|Sin maquillaje|Atún|Lata|Sencillo
@@ -242,17 +242,17 @@ AL CARBON|Brasas|Pollo|Parrilla|Humo
 AL CURRY|India|Pollo|Especias|Amarillo
 AL WOK|Salteado|China|Verduras|Fuego
 AL PESTO|Albahaca|Pasta|Verde|Piñones
-EN MOTO|Casco|Dos ruedas|Moto|Viajar
+EN MOTO|Casco|Dos ruedas|Manillar|Viajar
 EN COCHE|Conducir|Carretera|Volante|Ir
 EN TREN|Vías|Estación|Vagón|Viajar
 EN AVION|Volar|Aeropuerto|Despegar|Viajar
 EN BARCO|Navegar|Puerto|Mar|Viajar
 EN PRIVADO|A solas|Confidencial|Sin testigos|Discreto
-EN PUBLICO|Delante de todos|Gente|Abierto|Público
+EN PUBLICO|Delante de todos|Gente|Abierto|Sin esconderse
 EN STOCK|Disponible|Almacén|Existencias|Tienda
 EN CUOTAS|Plazos|Pagar|Mensualidades|Financiar
 EN NEGRO|Sin contrato|Dinero|Ilegal|Sin factura
-EN HUELGA|Paro|Protesta|Sindicato|Trabajadores
+EN HUELGA|Paro|Protesta|Sindicato|Piquete
 EN REMOJO|Garbanzos|Agua|Noche|Ablandar
 EN CONSERVA|Lata|Atún|Bote|Guardar
 EN ESCABECHE|Vinagre|Bonito|Conserva|Laurel
@@ -276,7 +276,7 @@ BABI|Bata|Guardería|Cuadros|Mancharse
 BOLI BIC|Azul|Tapa|Escribir|Clásico
 PAPEL CHARON|Colores|Manualidades|Brillante|Cole
 GOMA EVA|Manualidades|Foam|Colores|Recortar
-PURPURINA|Brillo|Manualidades|Purpurinas|Carnaval
+PURPURINA|Brillo|Manualidades|Lentejuelas|Carnaval
 EXPULSION|Colegio|Castigo|Echar|Tarjeta roja
 FIN DE CARRERA|Universidad|Viaje|Graduado|Fiesta
 MASTER|Posgrado|Universidad|Estudiar más|Título
@@ -319,7 +319,7 @@ PARA MORIRSE|Increíble|Buenísimo|Extremo|Riquísimo
 PARA ENMARCAR|Memorable|Perfecto|Cuadro|Recordar
 PARA ALQUILAR|Cartel|Piso|Inquilino|Disponible
 FIESTA MAYOR|Pueblo|Patrón|Verano|Orquesta
-FIESTA BLANCA|Ropa blanca|Ibiza|Verano|Discoteca
+FIESTA BLANCA|Ibicenco|Ibiza|Verano|Discoteca
 CAJA NEGRA|Avión|Accidente|Grabación|Investigar
 CAJA TONTA|Televisión|Tele|Ver|Aparato
 CAJA DE PIZZA|Cartón|Repartidor|Grasa|Cuadrada
@@ -361,7 +361,7 @@ AÑO SABATICO|Descanso|Viajar|Sin trabajar|Pausa
 AÑO ESCOLAR|Curso|Septiembre|Junio|Colegio
 AÑO PASADO|Antes|Anterior|Recuerdo|Ayer
 AÑO QUE VIENE|Próximo|Futuro|Siguiente|Planes
-GORRA PLANA|Visera|Rapero|Moda|Plana
+GORRA PLANA|Visera|Rapero|Moda|Hip hop
 PARTIDO DE IDA|Eliminatoria|Primero|Vuelta|Copa
 SALTO DE CAMA|Despertar|Levantarse|Prisa|Brinco
 SALTO DE AGUA|Cascada|Río|Caída|Montaña
@@ -442,10 +442,10 @@ DAR GRIMA|Escalofrío|Tiza|Desagrado|Dentera
 DAR MAL ROLLO|Desconfianza|Inquietud|Sospecha|Vibración
 DAR POR HECHO|Suponer|Asumir|Seguro|Contar con
 DAR LA PATADA|Echar|Despedir|Fuera|Expulsar
-DAR CAÑA|Meter prisa|Animar|Fiesta|Caña
+DAR CAÑA|Meter prisa|Animar|Fiesta|Acelerar
 IR DE SPORT|Informal|Cómodo|Zapatillas|Ropa
 IR DE CHANDAL|Deporte|Cómodo|Domingo|Zapatillas
-IR A LA PISCINA|Bañador|Verano|Chapuzón|Toalla
+IR A LA PISCINA|Bañador|Verano|Chapuzón|Bikini
 VOLVER LOCO|Desesperar|Agobiar|Enloquecer|Locura
 MEDIA SONRISA|Sonreír|Discreto|Mueca|Leve
 MEDIO LITRO|Botella|Agua|Cantidad|Quinientos
@@ -459,14 +459,14 @@ TRES EN RAYA|Cruces|Círculos|Papel|Juego
 CUATRO GATOS|Poca gente|Vacío|Pocos|Desierto
 SIETE VIDAS|Gato|Sobrevivir|Suerte|Resistente
 CIEN POR CIEN|Totalmente|Completo|Seguro|Absoluto
-MIL VECES|Repetir|Muchas veces|Siempre|Otra vez
+MIL VECES|Repetir|Hartarse|Siempre|Otra vez
 MILEURISTA|Sueldo|Joven|Precario|Mes
 PRIMERA PLANA|Periódico|Portada|Noticia|Titular
 PRIMERA CLASE|Avión|Lujo|Asiento|Caro
 SEGUNDA MANO|Usado|Barato|Mercadillo|Ocasión
 TERCERA EDAD|Mayores|Jubilados|Abuelos|Viejos
 ULTIMO AVISO|Advertencia|Final|Carta|Embarque
-PLATO UNICO|Comida|Completo|Un solo plato|Menú
+PLATO UNICO|Comida|Completo|Sin primero|Menú
 PICOTEO|Picar|Aperitivo|Tapas|Compartir
 CUBATA|Copa|Ron|Hielo|Discoteca
 CLARA DE LIMON|Cerveza|Gaseosa|Verano|Terraza
@@ -482,7 +482,7 @@ CRISTALERIA|Copas|Vasos|Cristal|Mesa
 MESA CAMILLA|Brasero|Faldas|Invierno|Redonda
 DULCES SUEÑOS|Buenas noches|Dormir|Cama|Soñar
 MUCHO GUSTO|Presentación|Conocer|Saludar|Encantado
-QUE CALOR|Sudor|Verano|Abanico|Agosto
+QUE CALOR|Sudor|Verano|Abanico|Derretirse
 QUE FRIO|Tiritar|Invierno|Abrigo|Helado
 QUE HAMBRE|Comer|Tripa|Rugir|Apetito
 QUE DESCANSO|Alivio|Por fin|Relax|Paz

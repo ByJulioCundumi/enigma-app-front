@@ -186,12 +186,12 @@ MARKISE|Schatten|Terrasse|Stoff|Ausfahren
 HEIZKÖRPER|Warm|Wand|Rippen|Thermostat
 HEIZUNG|Winter|Wärme|Öl|Haus
 SPÜLMASCHINE|Geschirr|Tabs|Küche|Abwasch
-WÄSCHE|Waschen|Korb|Schmutzig|Trocknen
+WÄSCHE|Leine|Korb|Schmutzig|Trocknen
 TROCKNER|Wäsche|Wärme|Trommel|Flusen
 BÜGELEISEN|Bügeln|Falten|Heiß|Dampf
 WÄSCHELEINE|Aufhängen|Klammern|Garten|Trocknen
 WASCHPULVER|Wäsche|Pulver|Sauber|Schaum
-BLEICHE|Bleichen|Chlor|Putzen|Weiß
+BLEICHE|Haare|Chlor|Putzen|Weiß
 PUTZTUCH|Putzen|Stoff|Staub|Wischen
 STAUBWEDEL|Staub|Federn|Putzen|Stiel
 KEHRSCHAUFEL|Handfeger|Aufkehren|Staub|Schmutz
@@ -201,7 +201,7 @@ KERZENHALTER|Kerze|Leuchter|Licht|Tisch
 STREICHHOLZ|Anzünden|Schachtel|Kopf|Feuer
 TÜRSPION|Tür|Gucken|Loch|Besucher
 SCHARNIER|Tür|Drehen|Metall|Quietscht
-RIEGEL|Tür|Verriegeln|Schieben|Sicherheit
+RIEGEL|Tür|Schloss|Schieben|Sicherheit
 TÜRKLINKE|Tür|Öffnen|Drücken|Griff
 KOMMODE|Schubladen|Schlafzimmer|Möbel|Wäsche
 SCHMINKTISCH|Spiegel|Make-up|Möbel|Schlafzimmer
@@ -216,9 +216,9 @@ RASENMÄHER|Garten|Rasen|Motor|Mähen
 SPRINKLER|Rasen|Wasser|Dreht sich|Garten
 WASSERHAHN|Wasser|Waschbecken|Aufdrehen|Tropft
 SCHUBKARRE|Rad|Transport|Garten|Baustelle
-RECHEN|Laub|Garten|Zinken|Stiel
+RECHEN|Laub|Garten|Zinken|Herbst
 SCHIPPE|Graben|Erde|Sand|Stiel
-HACKE|Garten|Erde|Hacken|Beet
+HACKE|Garten|Erde|Werkzeug|Beet
 ROHRZANGE|Klempner|Greifen|Rohr|Werkzeug
 MEISSEL|Bildhauer|Hammer|Stein|Schlagen
 AXT|Holz|Hacken|Holzfäller|Klinge
@@ -233,7 +233,7 @@ ASTRONOM|Sterne|Teleskop|Wissenschaft|Nacht
 BALLERINA|Tutu|Ballett|Spitzenschuhe|Bühne
 BOTANIKER|Pflanzen|Wissenschaft|Herbarium|Blumen
 FERNFAHRER|Autobahn|Lastwagen|Ladung|Raststätte
-SCHLOSSER|Metall|Werkstatt|Schlösser|Feile
+SCHLOSSER|Metall|Werkstatt|Schlüssel|Feile
 CHIRURG|Operieren|Skalpell|OP-Saal|Arzt
 HAUSMEISTER|Gebäude|Reparaturen|Schlüssel|Treppenhaus
 BUCHHALTER|Zahlen|Steuern|Bilanz|Firma
@@ -253,12 +253,12 @@ HOLZFÄLLER|Axt|Bäume|Wald|Kariertes Hemd
 MODERATOR|Radio|Stimme|Mikrofon|Sendung
 STEUERMANN|Schiff|Ruder|Kurs|Navigieren
 BERGMANN|Bergwerk|Helm|Kohle|Ruhrgebiet
-MODEL|Laufsteg|Mode|Fotos|Posieren
+MODEL|Laufsteg|Posen|Fotos|Posieren
 KOMPONIST|Noten|Musik|Beethoven|Werke
 BABYSITTER|Kinder|Abend|Eltern|Aufpassen
 ARBEITER|Fabrik|Arbeit|Helm|Schicht
 PALÄONTOLOGE|Fossilien|Dinosaurier|Graben|Knochen
-SCHÄFER|Schafe|Herde|Hund|Stab
+SCHÄFER|Wolle|Herde|Hund|Stab
 POLITIKER|Regierung|Wahlen|Rede|Partei
 ENTWICKLER|Code|Computer|Software|Bugs
 CHEMIKER|Labor|Reagenzglas|Elemente|Formeln
@@ -357,7 +357,7 @@ GERIPPE|Knochen|Halloween|Gestell|Schädel
 STIRN|Kopf|Augenbrauen|Falten|Schwitzen
 KEHLE|Hals|Schlucken|Durst|Stimme
 KNOCHEN|Skelett|Hund|Kalzium|Hart
-LIPPE|Mund|Lippenstift|Kuss|Schmollmund
+LIPPE|Mund|Lächeln|Kuss|Schmollmund
 KIEFER|Kauen|Knochen|Mund|Zähne
 WANGE|Gesicht|Erröten|Kuss|Grübchen
 NACKEN|Hals|Hinten|Kopf|Verspannt
@@ -365,7 +365,7 @@ GAUMEN|Mund|Geschmack|Gewölbe|Zunge
 WADE|Bein|Muskel|Hinten|Radfahrer
 BRUST|Herz|Oberkörper|Atmen|Rippen
 BRONCHIEN|Lunge|Luft|Röhren|Bronchitis
-KNIE|Bein|Beugen|Knien|Pflaster
+KNIE|Bein|Beugen|Gelenk|Pflaster
 KNÖCHEL|Fuß|Verstaucht|Gelenk|Bein
 KNIESCHEIBE|Knie|Knochen|Rund|Patella
 LUFTRÖHRE|Luft|Hals|Röhre|Lunge
@@ -403,7 +403,7 @@ MOOS|Grün|Feucht|Stein|Weich
 FARN|Pflanze|Wedel|Schatten|Urzeit
 KAKTUS|Stacheln|Wüste|Wenig Wasser|Mexiko
 BAMBUS|Panda|Rohr|Schnell|Asien
-EICHE|Baum|Eicheln|Hart|Stark
+EICHE|Baum|Rinde|Hart|Stark
 FICHTE|Nadelbaum|Weihnachten|Wald|Zapfen
 PALME|Strand|Tropisch|Datteln|Hoch
 TRAUERWEIDE|Baum|Hängend|Fluss|Biegsam
@@ -431,7 +431,7 @@ NEKTAR|Blüte|Süß|Biene|Kolibri
 BAUMSAFT|Pflanze|Flüssig|Stamm|Ahorn
 HARZ|Kiefer|Klebrig|Bernstein|Baum
 RINDE|Baum|Stamm|Hart|Außen
-EICHEL|Eiche|Eichhörnchen|Frucht|Hut
+EICHEL|Herbst|Eichhörnchen|Frucht|Hut
 SCHIMMEL|Brot|Grün|Feuchtigkeit|Pilz
 KRAWATTE|Knoten|Hals|Hemd|Elegant
 ROCK|Frau|Kurz|Lang|Kleidung
@@ -476,7 +476,7 @@ LIEFERWAGEN|Lieferung|Ladung|Transporter|Schiebetür
 PADDELBOOT|Paddeln|See|Ruhig|Mieten
 KAJAK|Paddel|Fluss|Doppelpaddel|Eng
 LIMOUSINE|Lang|Luxus|Chauffeur|Prominente
-PANZER|Militär|Kanone|Ketten|Gepanzert
+PANZER|Militär|Kanone|Ketten|Schildkröte
 SESSELLIFT|Skigebiet|Sessel|Berg|Hinauf
 STRASSENBAHN|Schienen|Stadt|Elektrisch|Tram
 BOB|Eiskanal|Team|Schnell|Kufen
@@ -485,7 +485,7 @@ ZEPPELIN|Luftschiff|Luft|Riesig|Schweben
 SCHLAUCHBOOT|Aufblasbar|Motor|Meer|Gummi
 KUTSCHE|Pferde|Aschenputtel|Räder|Alt
 PLANWAGEN|Wilder Westen|Pferde|Siedler|Plane
-TRAGE|Krankenhaus|Patient|Tragen|Verletzt
+TRAGE|Krankenhaus|Patient|Sanitäter|Verletzt
 BAGGER|Baustelle|Schaufel|Erde|Maschine
 DAMPFWALZE|Asphalt|Walze|Baustelle|Platt
 BETONMISCHER|Zement|Dreht sich|Baustelle|Lastwagen

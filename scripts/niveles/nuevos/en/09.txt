@@ -32,7 +32,7 @@ THRESHOLD|Door|Entrance|Step|Cross
 SKIRTING|Wall|Bottom|Tiles|Baseboard
 FOYER|Entrance|House|Corridor|Coat rack
 WASHHOUSE|Clothes|Wash|Sink|Hang out
-ROOFLIGHT|Roof|Light|Window|Glass
+ROOFLIGHT|Roof|Light|Window|Attic
 PORTHOLE|Ship|Window|Round|Cabin
 SEINER|Boat|Fishing|Nets|Port
 WHALER|Whales|Harpoon|Ship|Hunt
@@ -89,7 +89,7 @@ CHESTNUT TREE|Tree|Burs|Autumn|Roasted
 BANANA PLANT|Tree|Bananas|Canaries|Bunch
 LINDEN|Tree|Tea|Flowers|Calming
 ALMOND TREE|Tree|White blossom|February|Almonds
-HAZEL|Tree|Nut|Hazelnuts|Shrub
+HAZEL|Tree|Nut|Filbert|Shrub
 MAHOGANY|Wood|Reddish|Furniture|Tropical
 EBONY|Wood|Black|Hard|Piano keys
 WALNUT TREE|Tree|Nuts|Wood|Furniture
@@ -116,8 +116,8 @@ CHICKPEA DIP|Chickpeas|Tahini|Spread|Lebanon
 MISO|Japan|Soy|Soup|Fermented
 SKIMMER|Kitchen|Holes|Fry|Lift out
 PEELER|Peel|Kitchen|Blade|Potato
-JUICER|Orange|Juice|Lemon|Squeeze
-ROUGH DRAFT|Drawing|Draft|First idea|Stroke
+JUICER|Orange|Kitchen gadget|Lemon|Squeeze
+ROUGH DRAFT|Drawing|Unfinished|First idea|Stroke
 SAGA|Family|Norse|Series|Story
 CHRONICLE|Account|Events|Journalism|Time
 ADAGE|Saying|Wisdom|Popular|Solomon
@@ -151,7 +151,7 @@ TERRY ROBE|Bath|Towel|Robe|Fluffy
 NIGHTGOWN|Sleep|Woman|Long|Pajamas
 ESPADRILLE|Esparto|Canvas|Sandal|Summer
 BABOUCHE|Slipper|Morocco|Leather|Pointed
-ANKLE BOOT|Boot|Ankle|Short|Heel
+ANKLE BOOT|Boot|Zip|Short|Heel
 BACKGAMMON|Board|Pieces|Dice|Triangles
 MAHJONG|China|Tiles|Game|Four winds
 WORD SEARCH|Find|Words|Grid|Puzzle
@@ -161,43 +161,43 @@ MUS|Cards|Bid|Ordago|Partners
 TUTE|Cards|Spanish deck|Call|Bar
 BRISCOLA|Cards|Trump|Deck|Game
 BLACKJACK|Twenty one|Cards|Casino|Dealer
-FOOTBALL POOL|Bet|Football|Coupon|Draw
+FOOTBALL POOL|Bet|Weekend matches|Coupon|Draw
 MINIGOLF|Holes|Ball|Obstacles|Putter
 FOOSBALL|Table|Rods|Players|Bar
 PINBALL|Machine|Ball|Flippers|Points
-SLOT MACHINE|Machine|Coins|Casino|Three cherries
+SLOT MACHINE|Lever|Coins|Casino|Three cherries
 KICKBOXING|Kicks|Gloves|Fight|Ring
 CAPOEIRA|Brazil|Dance|Fight|Berimbau
 REGATTA|Boats|Race|Sail|Rowing
 BODYBOARD|Board|Waves|Lying down|Beach
-BASQUE PELOTA|Fronton|Basket|Hand|Basque Country
+BASQUE PELOTA|Fronton|Basket|Hand|Bilbao
 KICKFLIP|Board|Wheels|Tricks|Ramp
 SEMIFINAL|Knockout|Next to last|Tournament|Four
 SERVE|Tennis|Start|Service|Ball
 SHOT|Goal|Header|Finish|Strike
 DRIBBLE|Weave|Dodge|Football|Skill
 SUBS BENCH|Substitutes|Coach|Touchline|Seat
-BIB NUMBER|Number|Shirt|Back|Athlete
+BIB NUMBER|Marathon|Shirt|Back|Athlete
 ULTRAS|Fans|Radical|Stand|Flares
 INFRARED|Heat|Remote|Invisible|Light
 ULTRAVIOLET|Sun|Rays|Sunburn|Purple
 RADIOGRAPHY|X rays|Bones|Rontgen|Doctor
 BUNSEN|Burner|Flame|Gas|Lighter
 SAMPLE TUBE|Glass|Laboratory|Chemistry|Rack
-VITAMIN|Orange|Health|C|Nutrient
+VITAMIN|Orange|Health|Citrus|Nutrient
 EARWAX|Ear|Wax|Cotton bud|Yellow
 BURP|Gas|Mouth|Baby|Noise
 TINGLING|Asleep|Leg|Prickling|Numb
-ITCH|Scratch|Mosquito|Skin|Itchiness
+ITCH|Scratch|Mosquito|Skin|Rash
 RASH|Spots|Skin|Redness|Allergy
 BUNION|Foot|Big toe|Bone|Shoe
 TWISTED ANKLE|Foot|Sprain|Injury|Pain
 NUTCRACKER|Nuts|Crack|Tchaikovsky|Ballet
-PRESSURE POT|Pressure|Steam|Fast|Valve
-PAELLA PAN|Paella|Pan|Wide|Handles
+PRESSURE POT|Whistling lid|Steam|Fast|Valve
+PAELLA PAN|Rice|Pan|Wide|Handles
 DEEP FRYER|Oil|Fries|Fry|Basket
-EGG CUP|Egg|Soft boiled|Holder|Cup
-PEPPER MILL|Pepper|Grinder|Table|Salt shaker
+EGG CUP|Breakfast|Soft boiled|Holder|Shell
+PEPPER MILL|Black grains|Grinder|Table|Salt shaker
 NAPKIN RACK|Napkins|Table|Stand|Paper
 BREADBASKET|Bread|Basket|Table|Keep
 SOUP TUREEN|Soup|Ladle|Lid|Dish

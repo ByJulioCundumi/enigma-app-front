@@ -5,7 +5,7 @@ RALO|Pia|Entupido|Água suja|Grade
 CABECEIRA|Cama|Encosto|Travesseiro|Madeira
 FRAQUE|Cauda|Elegante|Gravata borboleta|Gala
 LEGGING|Justa|Pernas|Academia|Elástica
-CHAPÉU COCO|Chapéu|Chaplin|Redondo|Inglês
+CHAPÉU COCO|Aba curta|Chaplin|Redondo|Inglês
 DENIM|Calça|Tecido|Azul|Algodão
 CARRETEL|Linha|Pesca|Fotos|Enrolar
 FITA MÉTRICA|Medir|Costura|Centímetros|Enrolar
@@ -56,12 +56,12 @@ FERRADURA|Cavalo|Ferro|Sorte|Casco
 MEALHEIRO|Porquinho|Poupança|Moedas|Ranhura
 GAIOLA|Pássaro|Grades|Leão|Preso
 CHICOTE|Domador|Couro|Indiana Jones|Estalo
-PANELÃO|Panela|Obelix|Poção|Tampa
+PANELÃO|Cozinha|Obelix|Poção|Tampa
 MOSQUITEIRO|Rede|Cama|Picadas|Malária
 BALCÃO|Loja|Atendente|Bar|Atender
 CANIVETE|Bolso|Suíço|Lâmina|Dobrável
 BACIA|Água|Lavar|Pés|Plástico
-GUARDA SOL|Sol|Praia|Sombra|Areia
+GUARDA SOL|Sol|Praia|Sombra|Chapéu
 PRESILHA|Cabelo|Prender|Preto|Fino
 PIRANHA|Cabelo|Prendedor|Dentes|Flamenca
 LAGAR|Esmagar|Uvas|Azeite|Prensar
@@ -97,7 +97,7 @@ CEIFADEIRA|Trigo|Campo|Máquina|Colheita
 BONDINHO|Esqui|Montanha|Subir|Cabo
 DIRIGÍVEL|Zepelim|Gás|Voar|Hindenburg
 ASA DELTA|Voar|Planador|Montanha|Arnês
-PORTA AVIÕES|Navio|Aviões|Marinha|Pista
+PORTA AVIÕES|Navio|Decolar|Marinha|Pista
 ENCOURAÇADO|Navio|Guerra|Canhões|Potemkin
 DECATLO|Dez provas|Atletismo|Olimpíadas|Combinada
 BARRA FIXA|Ginástica|Giros|Ferro|Aparelho
@@ -123,7 +123,7 @@ EXPULSÃO|Cartão vermelho|Árbitro|Futebol|Falta
 PIORRA|Girar|Fieira|Brinquedo|Rodar
 PEGA PEGA|Correr|Tocar|Crianças|Pegar
 ADIVINHA|Charada|Pista|Pensar|Resposta
-TRAVA LÍNGUA|Três pratos de trigo|Língua|Rápido|Difícil
+TRAVA LÍNGUA|Três pratos de trigo|O rato roeu|Rápido|Difícil
 PIADA|Graça|Rir|Contar|Humor
 PISCADELA|Olho|Fechar|Cúmplice|Sinal
 GARGALHADA|Riso|Alto|Rir|Ha ha ha
@@ -172,7 +172,7 @@ DIAGONAL|Linha|Inclinada|Canto|Quadrado
 ÂNGULO RETO|Noventa graus|Esquadro|Canto|Perpendicular
 FLÚOR|Dentes|Pasta|Gás|Elemento
 ARGÔNIO|Gás nobre|Elemento|Lâmpada|Inerte
-POTÁSSIO|Banana|Elemento|K|Mineral
+POTÁSSIO|Banana|Elemento|Eletrólito|Mineral
 SILÍCIO|Chip|Vale|Areia|Elemento
 CONCRETO|Cimento|Construção|Armado|Cinza
 ASFALTO|Estrada|Preto|Piche|Rua
@@ -201,7 +201,7 @@ MUSARANHO|Pequeno|Insetívoro|Focinho|Rato
 PEIXE ESPADA|Bico|Mar|Veloz|Pesca
 JAMANTA|Peixe|Plana|Ferrão|Mar
 BAIACU|Inchar|Veneno|Fugu|Espinhos
-ANDORINHÃO|Pássaro|Voar|Andorinha|Verão
+ANDORINHÃO|Pássaro|Voar|Veloz|Verão
 PERIQUITO|Pássaro|Gaiola|Verde|Mascote
 PICA PAU|Pássaro|Bico|Tronco|Carpinteiro
 PREÁ|Roedor|Mascote|Experimento|Pequeno
@@ -386,7 +386,7 @@ RUBRICA|Assinatura|Rabisco|Critério|Traço
 ESCADARIA|Escada|Exterior|Grande|Pedra
 ARCA|Baú|Madeira|Guardar|Noé
 DESVÃO|Telhado|Armário|Em cima|Guardar
-JOIA|Gema|Valiosa|Tesouro|Porta-joias
+JOIA|Gema|Valiosa|Tesouro|Rubi
 ALQUIMIA|Ouro|Pedra filosofal|Transmutar|Magia
 CENTELHA|Fogo|Faísca|Carvão|Brilho
 MADEIREIRA|Madeira|Toras|Serra|Tábuas

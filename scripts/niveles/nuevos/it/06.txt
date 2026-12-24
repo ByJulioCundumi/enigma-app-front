@@ -29,12 +29,12 @@ ULAN BATOR|Capitale|Steppa|Gengis Khan|Mongolia
 SPALATO|Croazia|Diocleziano|Dalmazia|Porto
 TRANSILVANIA|Dracula|Romania|Carpazi|Castelli
 CARTAGINE|Annibale|Rovine|Tunisia|Punica
-ALGERIA|Algeri|Sahara|Maghreb|Africa
+ALGERIA|Orano|Sahara|Maghreb|Africa
 DAKAR|Senegal|Capitale|Rally|Gorée
 ANTANANARIVO|Capitale|Madagascar|Altopiano|Malgascia
 AUCKLAND|Kiwi|Maori|Vele|Oceania
 COSTA RICA|Pura vida|San José|Vulcani|Foresta
-EL SALVADOR|Pupusas|America Centrale|San Salvador|Vulcani
+EL SALVADOR|Pupusas|America Centrale|Pollicino d'America|Vulcani
 PORTO RICO|Isola|San Juan|Boricua|Caraibi
 GENERALE|Esercito|Stelle|Comando|Militare
 SALVAGENTE|Spiaggia|Piscina|Ciambella|Galleggiare
@@ -142,10 +142,10 @@ INVECCHIARE|Rughe|Capelli bianchi|Anni|Vecchiaia
 MORIRE|Decedere|Morte|Fine|Spirare
 SEPPELLIRE|Terra|Cimitero|Tomba|Pala
 PIOVERE|Pioggia|Nuvole|Gocce|Ombrello
-NEVICARE|Neve|Fiocchi|Inverno|Bianco
+NEVICARE|Neve|Fiocchi|Inverno|Fiocca
 GRANDINARE|Grandine|Ghiaccio|Chicchi|Temporale
 TUONARE|Tuono|Temporale|Rumore|Cielo
-GELARE|Ghiaccio|Brina|Sotto zero|Congelare
+GELARE|Ghiaccio|Brina|Sotto zero|Inverno
 SCIOGLIERE|Fondere|Ghiaccio|Calore|Liquido
 EVAPORARE|Vapore|Acqua|Calore|Sparire
 GALLEGGIARE|Acqua|Boa|Superficie|Sughero
@@ -250,7 +250,7 @@ ASCENDENTE|Segno|Orizzonte|Nascita|Oroscopo
 ASTROLOGO|Oroscopo|Stelle|Prevedere|Segni
 TEMA NATALE|Nascita|Pianeti|Oroscopo|Carta
 ORIONE|Costellazione|Cacciatore|Cintura|Stelle
-CASSIOPEA|Costellazione|W|Regina|Stelle
+CASSIOPEA|Costellazione|Astri|Regina|Stelle
 ORSA MINORE|Costellazione|Carro|Stella polare|Piccola
 STELLA POLARE|Nord|Orientarsi|Marinai|Cielo
 PLEIADI|Ammasso|Sette sorelle|Toro|Stelle
@@ -258,11 +258,11 @@ SIRIO|Stella|Cane|Brillante|Cielo
 ANDROMEDA|Galassia|Vicina|Stelle|Spirale
 NADIR|Sotto|Opposto|Punto|Zenit
 ZENIT|Sopra|Punto|Cielo|Massimo
-SODIO|Sale|Na|Elemento|Metallo
+SODIO|Sale|Alcalino|Elemento|Metallo
 SALDATURA|Saldatore|Metallo|Giunto|Fondere
-ZINCO|Metallo|Zn|Zincato|Pomata
-CLORO|Piscina|Candeggina|Cl|Disinfettare
-IODIO|Ferite|Mare|I|Disinfettante
+ZINCO|Metallo|Ottone|Zincato|Pomata
+CLORO|Piscina|Candeggina|Alogeno|Disinfettare
+IODIO|Ferite|Mare|Tiroide|Disinfettante
 QUARK|Particella|Fisica|Protone|Gluone
 NUCLEO|Centro|Atomo|Cellula|Interno
 NEUTRONE|Neutro|Nucleo|Atomo|Particella
@@ -302,7 +302,7 @@ SEQUEL|Seconda parte|Film|Continuazione|Seguito
 OSCAR|Statuetta|Hollywood|Premio|Dorato
 VIVAIO|Piante|Fiori|Semi|Serra
 CAFFETTERIA|Caffè|Colazione|Bancone|Cornetto
-BAR|Bancone|Aperitivo|Barista|Caffè
+BAR|Bancone|Aperitivo|Cornetto|Caffè
 PENSIONE|Alloggio|Camera|Famiglia|Pasti
 TENDOPOLI|Tende|Campo|Emergenza|Accampamento
 TINTORIA|Lavaggio a secco|Abiti|Macchie|Negozio
@@ -370,10 +370,10 @@ CELATA|Casco|Cavaliere|Armatura|Visiera
 TORRIONE|Torre|Castello|Difesa|Alto
 MERLATURA|Mura|Castello|Merli|Difesa
 FOSSATO|Castello|Acqua|Ponte levatoio|Coccodrilli
-DUCA|Ducato|Nobile|Duchessa|Titolo
-CONTE|Contea|Nobile|Dracula|Montecristo
+DUCA|Palazzo|Nobile|Duchessa|Titolo
+CONTE|Castello|Nobile|Dracula|Montecristo
 MARCHESE|Marchesato|Nobile|Titolo|Marchesa
-BARONE|Nobile|Rosso|Titolo|Baronessa
+BARONE|Nobile|Rosso|Titolo|Feudo
 SERVO|Feudale|Signore|Terra|Servire
 PAGGIO|Re Magi|Lettere|Servitore|Giovane
 DONZELLA|Principessa|Torre|Giovane|Fanciulla

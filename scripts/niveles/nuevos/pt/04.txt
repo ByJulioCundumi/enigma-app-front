@@ -53,7 +53,7 @@ SALA DE JANTAR|Mesa|Cadeiras|Refeições|Família
 DORMITÓRIO|Cama|Dormir|Quarto|Armário
 VAGA|Estacionamento|Carro|Ocupada|Emprego
 MANSARDA|Telhado inclinado|Último andar|Janela|Sótão
-TELHA|Telhado|Barro|Chuva|Casa
+TELHA|Cerâmica|Barro|Chuva|Casa
 DEGRAU|Escada|Subir|Pisar|Passo
 CORRIMÃO|Escada|Segurar|Apoio|Mão
 SAGUÃO|Entrada|Recepção|Prédio|Hall
@@ -203,7 +203,7 @@ VINGANÇA|Revanche|Olho por olho|Rancor|Castigo
 VALENTIA|Coragem|Herói|Medo|Ousar
 TIMIDEZ|Vergonha|Corar|Calado|Introvertido
 ÓDIO|Detestar|Rancor|Contrário do amor|Ira
-AMOR|Coração|Casal|Namorados|Querer
+AMOR|Coração|Casal|Paixão|Querer
 PAIXÃO|Fogo|Intensa|Romance|Ardor
 VONTADE|Querer|Desejo|Ânimo|Força
 DOR|Ferida|Sofrer|Aspirina|Ai
@@ -228,7 +228,7 @@ ATLÂNTIDA|Cidade perdida|Submersa|Platão|Mito
 APOLO|Sol|Deus|Lira|Missão lunar
 POSEIDON|Tridente|Mar|Deus|Cavalos
 HADES|Submundo|Deus|Cérbero|Mortos
-ATENA|Sabedoria|Coruja|Deusa|Atenas
+ATENA|Sabedoria|Coruja|Deusa|Olimpo
 HÉRCULES|Doze trabalhos|Força|Herói|Semideus
 AQUILES|Calcanhar|Troia|Herói|Guerreiro
 ULISSES|Odisseia|Ítaca|Cavalo de Troia|Viagem
@@ -445,7 +445,7 @@ PORCELANA|Louça|Branca|Fina|China
 ARGILA|Barro|Modelar|Tijolos|Terra
 ADOBE|Barro|Palha|Tijolo|Casa
 VELOCÍMETRO|Velocidade|Painel|Ponteiro|Km/h
-PORTA MALAS|Bagagem|Carro|Atrás|Malas
+PORTA MALAS|Bagagem|Carro|Atrás|Estepe
 LIMPADOR|Para-brisa|Chuva|Palhetas|Vidro
 PARA CHOQUE|Batida|Carro|Frente|Atrás
 PORTA LUVAS|Carro|Compartimento|Documentos|Passageiro

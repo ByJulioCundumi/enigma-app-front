@@ -33,7 +33,9 @@ Límites de la respuesta (los espacios no cuentan):
 | zh | hanzi | 2 a 4 |
 | ko | solo hangul | 2 a 5 |
 
-Ninguna pista puede contener la respuesta, y cada pista tiene como mucho 24 caracteres.
+Ninguna pista puede contener la respuesta, y cada pista tiene entre 2 y 24 caracteres. Dos niveles no pueden tener las mismas cuatro pistas, y ninguna pista debe ser la palabra principal de la respuesta. En alemán, siempre Ä/Ö/Ü (KÄSE, no KAESE).
+
+Los niveles nuevos (ids ≥ 1501) se corrigen en `nuevos/<idioma>/*.txt` y después se ejecuta `construir.mjs`: los cambios hechos a mano en `moreLevels*.ts` se pierden al construir.
 
 ## Herramientas
 
@@ -51,7 +53,7 @@ Mientras se escribe, el bloque `N` va en `pendiente/N/<idioma>.txt`.
 2. Revisar cada idioma con `revisar-bloque.mjs` y corregir hasta 0 avisos. Cuando una respuesta ya existe o es muy larga, cambiarla por otra libre con el mismo sentido (comprobar con `libres.mjs`) y ajustar sus pistas.
 3. Mover los 10 archivos: `pendiente/N/<idioma>.txt` → `nuevos/<idioma>/N.txt`, y borrar `pendiente/N/`. Ojo: `git mv -k` se salta sin avisar los archivos que git aún no sigue.
 4. `node scripts/niveles/construir.mjs`. `TOTAL_LEVELS` debe subir 500.
-5. `node scripts/niveles/verificar.mjs`. Deben salir solo los 72 avisos antiguos, todos en ids ≤ 1500.
+5. `node scripts/niveles/verificar.mjs`. Deben salir solo los 13 avisos antiguos, todos en ids ≤ 1500.
 6. `npx tsc --noEmit -p .` y `npm test`.
 7. Comprobar a mano que algunas líneas coinciden entre idiomas.
 

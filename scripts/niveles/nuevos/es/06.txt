@@ -34,10 +34,10 @@ SENEGAL|Dakar|África|Baobab|Rally
 MADAGASCAR|Isla|Lémures|Baobabs|Antananarivo
 NUEVA ZELANDA|Kiwi|Maorí|Hobbit|Oceanía
 COSTA RICA|Pura vida|San José|Volcanes|Selva
-EL SALVADOR|Pupusas|Centroamérica|San Salvador|Volcanes
+EL SALVADOR|Pupusas|Centroamérica|Pulgarcito de América|Volcanes
 PUERTO RICO|Isla|San Juan|Boricua|Caribe
 GENERAL|Ejército|Estrellas|Mando|Militar
-SOCORRISTA|Playa|Piscina|Rescate|Silbato
+SOCORRISTA|Playa|Piscina|Rescate|Vigilar
 ENFERMERO|Hospital|Inyección|Cuidados|Bata
 PSIQUIATRA|Mente|Diván|Médico|Terapia
 PARTERA|Parto|Bebé|Comadrona|Nacimiento
@@ -129,7 +129,7 @@ JUGAR|Juego|Niños|Divertirse|Partida
 CELEBRAR|Fiesta|Festejar|Brindis|Cumpleaños
 BRINDAR|Copas|Salud|Champán|Chin chin
 INVITAR|Invitación|Fiesta|Pagar|Convidar
-VISITAR|Ir a ver|Museo|Abuelos|Visita
+VISITAR|Ir a ver|Museo|Abuelos|Turista
 ACOMPAÑAR|Ir con|Compañía|Escoltar|Juntos
 PROTEGER|Cuidar|Escudo|Defender|Amparar
 DEFENDER|Proteger|Abogado|Defensa|Resistir
@@ -142,7 +142,7 @@ ENVEJECER|Arrugas|Canas|Años|Vejez
 MORIR|Fallecer|Muerte|Fin|Expirar
 ENTERRAR|Tierra|Cementerio|Tumba|Pala
 LLOVER|Lluvia|Nubes|Gotas|Paraguas
-NEVAR|Nieve|Copos|Invierno|Blanco
+NEVAR|Nieve|Copos|Invierno|Caer copos
 GRANIZAR|Granizo|Hielo|Bolitas|Tormenta
 TRONAR|Trueno|Tormenta|Ruido|Cielo
 HELAR|Hielo|Escarcha|Bajo cero|Congelar
@@ -251,21 +251,21 @@ ARIES|Carnero|Marzo|Signo|Fuego
 TAURO|Toro|Abril|Signo|Tierra
 GEMINIS|Gemelos|Mayo|Signo|Aire
 CANCER|Cangrejo|Junio|Signo|Agua
-LEO|León|Agosto|Signo|Fuego
+LEO|Melena|Agosto|Signo|Fuego
 VIRGO|Virgen|Septiembre|Signo|Tierra
 LIBRA|Balanza|Octubre|Signo|Moneda
 ESCORPIO|Alacrán|Noviembre|Signo|Agua
 SAGITARIO|Arquero|Diciembre|Signo|Centauro
 CAPRICORNIO|Cabra|Enero|Signo|Trópico
 PISCIS|Peces|Febrero|Signo|Agua
-SODIO|Sal|Na|Elemento|Metal
-ESTAÑO|Soldadura|Metal|Sn|Soldadito
-ZINC|Metal|Zn|Galvanizado|Pomada
-CLORO|Piscina|Lejía|Cl|Desinfectar
-YODO|Heridas|Mar|I|Desinfectante
+SODIO|Sal|Alcalino|Elemento|Metal
+ESTAÑO|Soldadura|Metal|Hojalata|Soldadito
+ZINC|Metal|Latón|Galvanizado|Pomada
+CLORO|Piscina|Lejía|Halógeno|Desinfectar
+YODO|Heridas|Mar|Tiroides|Desinfectante
 ELECTRON|Negativo|Átomo|Electricidad|Partícula
 PROTON|Positivo|Núcleo|Átomo|Partícula
-NEUTRON|Neutro|Núcleo|Átomo|Partícula
+NEUTRON|Sin carga|Núcleo|Átomo|Partícula
 CORCHEA|Nota|Música|Medio tiempo|Banderita
 CLAVE|Sol|Pentagrama|Contraseña|Secreto
 ESTROFA|Poema|Versos|Canción|Estribillo
@@ -302,7 +302,7 @@ SECUELA|Segunda parte|Película|Continuación|Consecuencia
 OSCAR|Estatuilla|Hollywood|Premio|Dorado
 FLORISTERIA|Flores|Ramos|Tienda|Rosas
 CAFETERIA|Café|Desayuno|Barra|Tostadas
-BAR|Barra|Tapas|Caña|Camarero
+BAR|Cerveza|Tapas|Caña|Camarero
 HOSTAL|Alojamiento|Barato|Habitación|Pensión
 CAMPING|Tienda|Caravana|Acampada|Naturaleza
 TINTORERIA|Lavado en seco|Trajes|Manchas|Tienda
@@ -364,20 +364,20 @@ CHANTAJE|Extorsión|Dinero|Secreto|Amenaza
 FORAJIDO|Bandido|Oeste|Fuera de la ley|Recompensa
 SHERIFF|Estrella|Oeste|Pueblo|Comisario
 GUILLOTINA|Revolución|Francia|Cabeza|Cuchilla
-HORCA|Soga|Ejecución|Patíbulo|Ahorcado
+HORCA|Soga|Ejecución|Patíbulo|Verdugo
 MAZMORRA|Calabozo|Castillo|Prisionero|Oscura
 YELMO|Casco|Caballero|Armadura|Visera
 TORREON|Torre|Castillo|Defensa|Alta
-ALMENA|Muralla|Castillo|Almenas|Defensa
+ALMENA|Muralla|Castillo|Torre|Defensa
 FOSO|Castillo|Agua|Puente levadizo|Cocodrilos
-DUQUE|Ducado|Noble|Duquesa|Título
+DUQUE|Ducado|Noble|Palacio|Título
 CONDE|Condado|Noble|Drácula|Montecristo
-MARQUES|Marquesado|Noble|Título|Marquesa
-BARON|Noble|Rojo|Título|Baronesa
+MARQUES|Aristocracia|Noble|Título|Sade
+BARON|Noble|Rojo|Título|Feudo
 SIERVO|Feudal|Señor|Servir|Tierras
 PAJE|Rey Mago|Cartas|Servidor|Joven
 DONCELLA|Damisela|Princesa|Torre|Joven
-CORTE|Rey|Palacio|Cortesanos|Tijeras
+CORTE|Rey|Palacio|Corona|Tijeras
 JUSTA|Caballeros|Lanzas|Torneo|Medieval
 AMARILLO|Color|Sol|Limón|Plátano
 MARRON|Color|Chocolate|Tierra|Café

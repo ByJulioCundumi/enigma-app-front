@@ -93,7 +93,7 @@ GODMOTHER|Baptism|Fairy|Cinderella|Wedding
 GRANDCHILD|Grandparents|Child's child|Family|Little
 SON|Parents|Family|Descendant|Boy
 WIDOW|Husband died|Black|Mourning|Alone
-ORPHAN|No parents|Orphanage|Oliver Twist|Child
+ORPHAN|No parents|Annie|Oliver Twist|Child
 BOYFRIEND|Partner|Date|Love|Fiance
 WIFE|Woman|Marriage|Ring|Married
 TWINBROTHER|Sibling|Same birth|Double|Identical
@@ -142,7 +142,7 @@ PINKY|Finger|Little|Promise|Hand
 INDEXFINGER|Finger|Point|Pointer|Hand
 RINGFINGER|Finger|Ring|Fourth|Hand
 STERNUM|Bone|Chest|Ribs|Centre
-PELVIS|Hip|Bone|Dance|Elvis
+PELVIS|Hip|Bone|Dance|Hula
 VERTEBRA|Spine|Bone|Back|Disc
 FOREARM|Arm|Elbow|Wrist|Between
 INSTEP|Foot|Top|Shoe|Kick
@@ -362,8 +362,8 @@ LEND|Return|Book|Money|Loan
 STEAL|Thief|Theft|Loot|Crime
 HIDE|Conceal|Cover|Secret|Seek
 FIND|Discover|Search|Locate|Treasure
-WIN|Victory|Prize|Trophy|Winner
-LOSE|Defeat|Misplace|Loser|Match
+WIN|Victory|Prize|Trophy|Champion
+LOSE|Defeat|Misplace|Forfeit|Match
 DRAWGAME|Tie|Level|Score|Stalemate
 COUNT|Numbers|One two|Add up|Dracula
 MEASURE|Ruler|Metre|Height|Length
@@ -388,7 +388,7 @@ MOVEHOUSE|Boxes|New home|Removal|Van
 LEASE|Flat|Tenant|Contract|Landlord
 SPEND|Money|Buy|Splurge|Expense
 DONATE|Give|Blood|Charity|Organs
-INHERIT|Will|Inheritance|Grandpa|Legacy
+INHERIT|Will|Heir|Grandpa|Legacy
 BIGHEARTED|Give|Openhanded|Share|Kindness
 STINGY|Miser|Tight|Cheap|Mean
 MODEST|Simple|Lowly|Not proud|Shy
@@ -409,7 +409,7 @@ YOUNG|Youth|Boy|Teenager|Age
 ELDERLY|Old|Grandpa|Grey hair|Age
 ROUGH|Coarse|Wrinkles|Bark|Texture
 SMOOTH|Flat|Soft|Silky|Even
-SALTY|Salt|Sea|Crisps|Taste
+SALTY|Pretzel|Sea|Crisps|Taste
 SPOTLESS|Tidy|Soap|Shiny|Immaculate
 DIRTY|Grime|Stains|Mud|Filthy
 NEW|Recent|Fresh|Novelty|Unused
@@ -436,7 +436,7 @@ EXPENSIVE|Price|Luxury|Costly|Money
 CHEAP|Economical|Offer|Sale|Price
 PERFECT|Flawless|Faultless|Ideal|Ten
 BETRAYAL|Judas|Backstab|Traitor|Disloyalty
-GUILT|Guilty|Fault|Remorse|Blame
+GUILT|Shame|Fault|Remorse|Blame
 FAITH|Believe|Religion|Trust|Church
 RAGE|Ire|Anger|Fury|Temper
 HURRY|Fast|Urgency|Run|Rush

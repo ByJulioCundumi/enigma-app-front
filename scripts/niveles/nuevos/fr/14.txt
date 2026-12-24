@@ -3,9 +3,9 @@ BONNE NUIT|Dormir|Adieu|Lit|Lune
 BON APPETIT|Repas|Table|Savourer|Assiette
 BRAVO|Féliciter|Succès|Prix|Applaudissements
 BIENVENUE|Arriver|Salutation|Porte|Maison
-A BIENTOT|Au revoir|Départ|Bientôt|Ciao
+A BIENTOT|Au revoir|Départ|Se revoir|Ciao
 SIL VOUS PLAIT|Demander|Politesse|Aimable|Mot magique
-MERCI|Remercier|Politesse|Cadeau|Beaucoup
+MERCI|Gratitude|Politesse|Cadeau|Beaucoup
 DE RIEN|Réponse|Politesse|Service|Pas de quoi
 PARDON|Excuse|Erreur|Regret|Désolé
 SANTE|Toast|Éternuement|Verre|Médecin
@@ -14,14 +14,14 @@ FAIRE UN VOEU|Étoile filante|Bougies|Souffler|Génie
 CHEESECAKE|Dessert|Crémeux|Four|Biscuit
 CREPES|Sirop|Petit déjeuner|Poêle|Pile
 JUS MIXE|Milkshake|Fruit|Mixeur|Sain
-CAFE NOIR|Tasse|Noir|Sans lait|Expresso
+CAFE NOIR|Tasse|Amer|Sans lait|Expresso
 CAFE CREME|Café|Lait|Mousse|Tasse
 THE VERT|Infusion|Japon|Feuilles|Tasse
-THE A LA MENTHE|Menthe|Infusion|Digestion|Herbe
+THE A LA MENTHE|Maroc|Infusion|Digestion|Herbe
 VIENNOISERIE|Petit déjeuner|Feuilleté|Croissant|Beurre
-PETIT PAIN|Pain|Petit|Rond|Boulangerie
+PETIT PAIN|Pain|Beurre|Rond|Boulangerie
 LEVAIN|Pain|Fermenter|Farine|Boulanger
-PAIN GRILLE|Grille pain|Croustillant|Matin|Doré
+PAIN GRILLE|Tartine|Croustillant|Matin|Doré
 OEUF DUR|Cuit|Salade|Coquille|Dix minutes
 OEUF BROUILLE|Œuf|Poêle|Champignons|Mélanger
 BACON|Tranches|Petit déjeuner|Porc|Croustillant
@@ -40,7 +40,7 @@ GIROLLE|Forêt|Champignon|Automne|Chapeau
 LEGUME VERT|Haricots|Gousses|Bouillir|Long
 BARRE CEREALE|Céréales|Énergie|Chocolat|Snack
 JUS VERT|Épinards|Mixeur|Sain|Détox
-GATEAU MAISON|Mamie|Flan|Sucré|Fait maison
+GATEAU MAISON|Mamie|Flan|Sucré|Recette
 PLAT MAISON|Maman|Ragoût|Tradition|Foyer
 FAST FOOD|Burger|Frites|Rapide|Chaîne
 MALBOUFFE|Gras|Malsain|Friture|Viennoiseries
@@ -57,7 +57,7 @@ BOUILLIR EAU|Bulles|Cent degrés|Casserole|Pâtes
 PELER PATATES|Couteau|Peau|Cuisine|Éplucher
 BATTRE OEUFS|Fourchette|Omelette|Bol|Jaunes
 FAIRE UN OEUF|Poêle|Huile|Jaune|Grésiller
-BEURRER|Beurre|Couteau|Tartine|Confiture
+BEURRER|Étaler|Couteau|Tartine|Confiture
 PRESSER|Orange|Jus|Serrer|Citron
 RAPER FROMAGE|Râpe|Pâtes|Pizza|Gratiner
 GOUTER SOUPE|Cuillère|Saveur|Chaud|Souffler
@@ -79,8 +79,8 @@ RETIRER CASH|Distributeur|Carte|Billets|Banque
 COMPTER SOUS|Billets|Pièces|Caisse|Euros
 FLAMBER|Achats|Carte|Cher|Gaspiller
 BONNE AFFAIRE|Pas cher|Offre|Chance|Occasion
-TICKET CAISSE|Achat|Caisse|Papier|Prix
-CODE PIN|Carte|Code|Chiffres|Secret
+TICKET CAISSE|Achat|Preuve d'achat|Papier|Prix
+CODE PIN|Carte|Quatre chiffres|Chiffres|Secret
 RECLAMATION|Plainte|Protester|Registre|Client
 FAIRE LE LIT|Draps|Oreiller|Matin|Ranger
 ETENDRE LINGE|Pinces|Fil|Machine|Sécher
@@ -104,7 +104,7 @@ POUF|Siège|Mou|Billes|Salon
 INCLINABLE|Fauteuil|Dossier|Allonger|Avion
 TABLE DE NUIT|Lit|Lampe|Tiroir|Réveil
 PSYCHE|Se regarder|Corps entier|Chambre|Cabine
-BROSSE WC|Toilettes|Nettoyer|Brosse|Salle de bain
+BROSSE WC|Toilettes|Nettoyer|Cuvette|Salle de bain
 DESODORISANT|Odeur|Spray|Toilettes|Voiture
 SAVON LIQUIDE|Douche|Mousse|Odeur|Flacon
 CANARD BAIN|Baignoire|Jaune|Jouet|Flotter
@@ -123,15 +123,15 @@ GEL COIFFANT|Cheveux|Gel|Brillance|Coiffure
 BLUSH|Joues|Maquillage|Rose|Pinceau
 FARD|Paupière|Maquillage|Couleur|Pinceau
 CREME SOLAIRE|Plage|Protection|Coup de soleil|Soleil
-APRES SOLEIL|Crème|Après|Coup de soleil|Plage
+APRES SOLEIL|Crème|Après|Hydrater|Plage
 HYDRATANT|Crème|Peau|Sèche|Visage
 GOMMAGE|Peau|Boutons|Frotter|Doux
 SPA|Détente|Eau|Massage|Hôtel
 HAMMAM|Vapeur|Chaleur|Transpirer|Spa
 PEDICURE|Pieds|Ongles|Vernis|Salon
 EPILATION|Cire|Jambes|Poils|Douleur
-LIME A ONGLES|Ongles|Limer|Manucure|Trousse
-COTON TIGE|Oreilles|Coton|Bâtonnet|Nettoyer
+LIME A ONGLES|Vernis|Limer|Manucure|Trousse
+COTON TIGE|Oreilles|Hygiène|Bâtonnet|Nettoyer
 VANITY|Valise|Toilette|Brosse|Voyage
 SALLE ATTENTE|Médecin|Chaises|Magazines|Tour
 RENDEZ VOUS|Médecin|Heure|Cabinet|Prendre
@@ -143,7 +143,7 @@ ORTHO|Dents|Fils|Tordues|Dentiste
 BAGUES|Dents|Fils|Ado|Sourire
 OEIL AU BEURRE|Coup|Poing|Gonflé|Violet
 NEZ CASSE|Coup|Sang|Os|Ballon
-MAL AU VENTRE|Ventre|Trop manger|Crampe|Tisane
+MAL AU VENTRE|Estomac|Trop manger|Crampe|Tisane
 ETRE MALADE|Fièvre|Lit|Médecin|Grippe
 ARRET MALADIE|Médecin|Travail|Malade|Certificat
 PRENDRE FROID|Rhume|Hiver|Manteau|Éternuer
@@ -171,10 +171,10 @@ ETRE TRISTE|Pleurer|Cafard|Larmes|Abattu
 CREVE|Fatigué|Sans force|Dormir|Épuisé
 ETRE PERDU|Carte|Désorienté|Rue|GPS
 DANS LA LUNE|Distrait|Rêveur|Nuages|Rêver
-AU CHOMAGE|Sans emploi|Chômage|Chercher|CV
+AU CHOMAGE|Sans emploi|Allocation|Chercher|CV
 A LA MODE|Tendance|Moderne|Vêtements|Tous
 SAMUSER|Profiter|Fête|Rire|Bon moment
-GALERER|Souffrir|Stress|Peur|Galère
+GALERER|Souffrir|Stress|Peur|Difficulté
 SE FAIRE BEAU|Se préparer|Habits|Miroir|Fête
 ROUGIR|Honte|Joues|Timide|Rouge
 RONGER ONGLES|Nerfs|Doigts|Manie|Dents
@@ -214,7 +214,7 @@ SUPERPOUVOIR|Voler|Invisible|Force|Héros
 ENNEMI JURE|Méchant|Héros|Rival|Haine
 RAYON LASER|Lumière|Rouge|Science fiction|Pistolet
 VAISSEAU|Espace|Astronaute|Fusée|Galaxie
-HUIT PLANETES|Planètes|Soleil|Orbite|Terre
+HUIT PLANETES|Système solaire|Soleil|Orbite|Terre
 DECOMPTE|Dix|Zéro|Décollage|Nouvel An
 INVENTER|Inventeur|Idée|Brevet|Nouveau
 MANIP|Laboratoire|Tester|Scientifique|Éprouvette
@@ -225,7 +225,7 @@ VILAIN CANARD|Conte|Cygne|Laid|Andersen
 PATTE DOIE|Rides|Yeux|Âge|Sourire
 TOUR DE CARTES|Magicien|Carte|Disparaître|Chapeau haut
 CORDE RAIDE|Funambule|Cirque|Tomber|Perche
-HOMME CANON|Cirque|Canon|Voler|Filet
+HOMME CANON|Cirque|Obusier|Voler|Filet
 CARROUSEL|Chevaux de bois|Fête foraine|Tourner|Enfants
 STAND DE TIR|Cible|Fête foraine|Carabine|Lot
 TOURNOYER|Vertige|Tourner|Toupie|Cercle
@@ -250,7 +250,7 @@ PLAYLIST|Chanson|Enceinte|Danser|Musique
 LECHE VITRINE|Magasins|Sacs|Vêtements|Centre commercial
 ALLER EN TAPAS|Bar|Bières|Amis|Assiettes
 PARTIR LOIN|Valise|Vacances|Avion|Destination
-PIQUENIQUER|Campagne|Nappe|Panier|Sandwichs
+PIQUENIQUER|Campagne|Nappe|Panier|Manger dehors
 A LA PLAGE|Sable|Mer|Serviette|Été
 SALLE DE SPORT|Haltères|Exercice|Transpirer|Abonnement
 ALLER A LECOLE|Cartable|Enfants|Classe|Matin
@@ -271,7 +271,7 @@ PISTE VELO|Pédaler|Rue|Cycliste|Peinte
 MAISON PRESSE|Journaux|Magazines|Bonbons|Rue
 GRAND PLACE|Centre|Ville|Arcades|Mairie
 POINT DEAU|Boire|Parc|Robinet|Promenade
-ETRE EN RETARD|Retard|Horloge|Excuse|Ponctuel
+ETRE EN RETARD|Attendre|Horloge|Excuse|Ponctuel
 ETRE EN AVANCE|Avant|Attendre|Ponctuel|Tôt
 PERDRE CLES|Chercher|Poche|Serrurier|Porte
 PILER|Pédale|Crissement|Arrêter|Voiture
@@ -300,7 +300,7 @@ TIRER AU BUT|Ballon|Pied|But|Frappe
 DRIBBLER|Ballon|Sol|Basket|Rebond
 REBONDIR|Mur|Balle|Revenir|Caoutchouc
 MEDAILLE DOR|Jeux olympiques|Champion|Premier|Podium
-LIGNE ARRIVEE|Course|Arrivée|Gagnant|Franchir
+LIGNE ARRIVEE|Course|Ruban|Gagnant|Franchir
 DEPART|Coup de pistolet|Course|Commencer|Porte
 LANCEMENT|Fusée|Jeter|Javelot|Disque
 ROULADE|Rouler|Sol|Gymnastique|Tête
@@ -321,7 +321,7 @@ BOUEES BRAS|Bras|Piscine|Flotter|Enfant
 MASQUE TUBA|Eau|Yeux|Plonger|Respirer
 SEAU ET PELLE|Plage|Sable|Enfant|Château
 BRONZER|Plage|Serviette|Hâlé|Crème
-TREMPETTE|Baignoire|Mer|Piscine|Eau
+TREMPETTE|Baignoire|Mer|Piscine|Un petit tour
 CAMPER|Tente|Sac de couchage|Montagne|Feu de camp
 FAIRE UN FEU|Bois|Briquet|Camp|Étincelle
 BOTTES PLUIE|Pluie|Flaques|Caoutchouc|Pieds
@@ -335,7 +335,7 @@ SOUTIEN GORGE|Sous vêtement|Poitrine|Femme|Bonnet
 FAIRE PHOTOS|Appareil|Souvenirs|Flash|Voyage
 SELFIE|Portable|Photo|Visage|Sourire
 PHOTO GROUPE|Tous|Sourire|Classe|Ouistiti
-TELEPHONER|Téléphone|Composer|Numéro|Parler
+TELEPHONER|Appel|Composer|Numéro|Parler
 CHARGER|Batterie|Prise|Câble|Chargeur
 POSTER PHOTO|Réseaux|Instagram|Publier|Likes
 EFFACER PHOTO|Corbeille|Galerie|Moche|Supprimer
@@ -374,7 +374,7 @@ GRAND FRERE|Aîné|Protéger|Famille|Âge
 FILLEUL|Parrain|Baptême|Marraine|Enfant
 COMMUNION|Église|Enfant|Costume|Première
 NOCES DOR|Cinquante|Ans|Mariés|Anniversaire
-NOM DE FAMILLE|Nom|Famille|Dupont|Dernier
+NOM DE FAMILLE|Nom|État civil|Dupont|Dernier
 PRENOM|Baptême|Appeler|Personne|Premier
 SOBRIQUET|Surnom|Blague|Appeler|Amis
 FAIRE UN CALIN|Bras|Tendresse|Serrer|Ami
@@ -402,7 +402,7 @@ CNI|Identité|Document|Photo|Numéro
 CERTIFICAT|Papier|Officiel|Signature|Diplôme
 FORMULAIRE|Remplir|Cases|Données|Papier
 AGENT PUBLIC|Concours|Guichet|État|Bureau
-TAMPON|Document|Encre|Tamponner|Bureau
+TAMPON|Document|Encre|Cachet|Bureau
 FORMALITES|Démarches|Bureaucratie|Signatures|Lent
 DEMARCHE|Gestion|Papiers|Bureau|Lent
 PLAINTE|Police|Vol|Commissariat|Déclarer
@@ -432,7 +432,7 @@ OBTEMPERER|Obéir|Entendre|Conseil|Attention
 SE LIER|Rencontrer|École|Sympathie|Amis
 FAIRE DU BRUIT|Voisins|Déranger|Fort|Coups
 TRICHER|Jeu|Mentir|Copier|Antisèche
-BLAGUER|Drôle|Rire|Humour|Raconter
+BLAGUER|Drôle|Rire|Humour|Faire rire
 GRIMACER|Visage|Langue|Clown|Enfants
 FAIRE PIPI|Toilettes|Uriner|Enfant|Envie
 FAIRE DEVOIRS|Maison|Cahier|Professeur|Après midi
@@ -447,7 +447,7 @@ ERASMUS|Étudiant|Étranger|Bourse|Europe
 FAIRE CAMPING|Tente|Caravane|Nature|Sac de couchage
 FAIRE LE PONT|Férié|Lundi|Vendredi|Vacances
 FAIRE GREVE|Travailleurs|Protestation|Syndicat|Arrêter
-TRAVAIL POSTE|Travail|Nuit|Horaires|Rotation
+TRAVAIL POSTE|Usine|Nuit|Horaires|Rotation
 PATRONNE|Diriger|Bureau|Elle|Entreprise
 JOUR OFF|Libre|Travail|Demander|Absence
 HOTEL DE LUXE|Cinq étoiles|Cher|Suite|Piscine
@@ -470,7 +470,7 @@ SANTONS|Crèche|Noël|Figurines|Enfant Jésus
 DEPANNER|Aider|Service|Collaborer|Ami
 PRENDRE NOTES|Cours|Cahier|Écrire|Professeur
 PRENDRE LAIR|Respirer|Fenêtre|Poumons|Calme
-ALLUMER TELE|Télécommande|Canapé|Allumer|Émission
+ALLUMER TELE|Télécommande|Canapé|Bouton|Émission
 METTRE RADIO|Station|Voiture|Écouter|Infos
 BOUCLER|Ceinture|Boutons|Manteau|Voiture
 SE TEINDRE|Teinture|Cheveux|Couleur|Cheveux blancs
@@ -478,7 +478,7 @@ LAISSER BARBE|Homme|Poils|Visage|Sans raser
 SE MOUCHER|Nez|Mouchoir|Morve|Rhume
 HOQUET|Hic|Frayeur|Eau|Diaphragme
 AVOIR FIEVRE|Thermomètre|Chaud|Malade|Degrés
-MAL DE CRANE|Mal de tête|Fête|Matin|Alcool
+MAL DE CRANE|Mal de tête|Fête|Matin|Aspirine
 ETRE JALOUX|Envie|Couple|Insécurité|Vert
 FETER ANNIV|Gâteau|Fête|Bougies|Âge
 GONFLAGE|Fête|Air|Souffler|Ballons
@@ -492,9 +492,9 @@ DANS LE NOIR|Sans lumière|Panne|Nuit|Lampe torche
 EN CACHETTE|Secret|Sans voir|Se cacher|Discret
 SUR LA POINTE|Orteils|Silence|Danseuse|Sans bruit
 PAS EXPRES|Accident|Pardon|Pas ma faute|Maladroit
-POUR RIRE|Blague|Rire|Pas sérieux|Plaisanter
+POUR RIRE|Blague|Humour|Pas sérieux|Plaisanter
 BIEN SUR|Évidemment|Oui|Évident|Certes
-PAS QUESTION|Non|Jamais|Hors de question|Refuser
+PAS QUESTION|Non|Jamais|Refus|Refuser
 OUF|Soulagement|Heureusement|Chance|Tranquille
 BEURK|Dégoûtant|Répugnant|Nourriture|Grimace
 QUELLE PEUR|Peur|Cœur|Bouh|Sursaut

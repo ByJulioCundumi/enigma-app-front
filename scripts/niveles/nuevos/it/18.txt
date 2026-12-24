@@ -1,14 +1,14 @@
 GIRARE SPALLE|Girarsi|Ignorare|Tradire|Dietro
 METTERE SETE|Salato|Caldo|Bere|Acqua
 FARE CAPRICCI|Bambino|Birichino|Disturbare|Peste
-SEMBRARE VERO|Ingannare|Sembrare|Imitazione|Passare
+SEMBRARE VERO|Ingannare|Imitare|Imitazione|Passare
 FARSI NOTARE|Attenzione|Ridicolo|Spiccare|Notarsi
 FARE IL GIRO|Deviazione|Giro|Strada lunga|Evitare
 DIMETTERE|Ospedale|Medico|Guarito|Uscire
 TERGIVERSARE|Rimandare|Scuse|Ritardare|Evitare
 ATTESTARE|Notaio|Testimone|Assicurare|Verità
 FARE LA PIPPA|Pesante|Parlare|Annoiare|Lagna
-DARE AFFETTO|Coccole|Abbracci|Affetto|Tenerezza
+DARE AFFETTO|Coccole|Abbracci|Amore|Tenerezza
 INGELOSIRE|Coppia|Invidia|Provocare|Rivale
 DARE FRUTTI|Albero|Risultato|Raccolto|Successo
 DARE ADITO|Occasione|Motivo|Permettere|Pretesto
@@ -21,7 +21,7 @@ MANINE|Coppia|Mano|Cinema|Carezze
 FARE POSTO|Spazio|Spostarsi|Divano|Stringersi
 FARE MENTE|Ricordare|Pensare|Ricordarsi|Passato
 DIVERTIRE|Piacere|Spassoso|Ridere|Simpatico
-FARE MALE|Dolore|Ferire|Colpo|Male
+FARE MALE|Dolore|Ferire|Colpo|Ferita
 C E VENTO|Aria|Raffica|Ventoso|Mulini
 ZAPPARE|Telecomando|Canali|TV|Cambiare
 LECCHINO|Adulare|Capo|Ruffiano|Lustrascarpe
@@ -30,13 +30,13 @@ FARE UNA FOTO|Macchina|Sorridere|Cellulare|Scatto
 FARE UN VIDEO|Registrare|Cellulare|Social|Telecamera
 DARE UN VOTO|Prof|Esame|Valutare|Numero
 SFIDARE|Provare|Esaminare|Test|Sfida
-LANCIARE MODA|Tendenza|Famoso|Lanciare|Imporre
+LANCIARE MODA|Tendenza|Famoso|Influencer|Imporre
 FARE UOVA|Gallina|Nido|Pollaio|Uccello
 COPRICUSCINO|Cuscino|Fodera|Letto|Cotone
 METTERE CASCO|Moto|Bici|Testa|Cantiere
 CREMINA|Sole|Pelle|Idratare|Spalmare
 GHIACCIO SU|Botta|Bibita|Freddo|Gonfiore
-MAL DI TESTA|Testa|Dolore|Luce|Pulsante
+MAL DI TESTA|Emicrania|Dolore|Luce|Pulsante
 ALLERGIA|Polline|Starnuti|Prurito|Primavera
 AVERE MANO|Abilità|Abile|Talento|Sapere
 NAVIGATO|Esperienza|Teatro|Disinvoltura|Veterano
@@ -47,7 +47,7 @@ OCCHIO LUNGO|Vista|Azzeccare|Intuito|Notare
 AVERE TEMPO|Libero|Spazio|Agenda|Disponibile
 RAGAZZA|Coppia|Amore|Uscire|Lei
 CICLO|Mese|Donna|Dolore|Assorbente
-ARIA IN PANCIA|Pancia|Gonfiore|Aria|Ventre
+ARIA IN PANCIA|Gas|Gonfiore|Aria|Ventre
 CANUTO|Capelli|Bianco|Età|Anziano
 LENTIGGINI|Viso|Sole|Puntini|Rosso
 RUGHE|Pelle|Vecchiaia|Viso|Pieghe
@@ -89,7 +89,7 @@ AVERE CAMPO|Cellulare|Copertura|Tacche|Antenna
 AL FRESCO|Fuori|Notte|Estate|Terrazza
 AL DENTE|Pasta|Cottura|Sodo|Italia
 SU DUE PIEDI|Ora|Immediato|Rapido|In un attimo
-PAGARE SUBITO|Pagare|Soldi|Tutto|Banconote
+PAGARE SUBITO|Contanti|Soldi|Tutto|Banconote
 A CREDENZA|Dovere|Negozio|Pagare dopo|Conto
 A PESO|Chilo|Bilancia|Sfuso|Comprare
 SFUSO|Sciolto|Peso|Senza confezione|Legumi
@@ -117,7 +117,7 @@ ALLA PIETRA|Carne|Caldo|Arrostire|Piastra
 IN TEGAME|Coccio|Stufato|Cucina|Fuoco
 ALLA MARINARA|Vongole|Sugo|Mare|Pesce
 ALLA LUCE|Chiarezza|Finestra|Mostrare|Giorno
-A PALLINI|Vestito|Pallini|Flamenco|Punti
+A PALLINI|Vestito|Pois|Flamenco|Punti
 SU MISURA|Sarto|Personalizzato|Abito|Ordine
 PURO|Solo|Senza niente|Bevanda|Semplice
 A PELO|Senza sella|Cavallo|Niente|Nudo
@@ -127,7 +127,7 @@ A NUOTO|Nuotare|Attraversare|Acqua|Bracciate
 A REMI|Barca|Lago|Remare|Braccia
 A VELA|Barca|Vento|Mare|Navigare
 A PILE|Giocattolo|Torcia|Batteria|Telecomando
-A CARICA|Orologio|Giocattolo|Girare|Antico
+A CARICA|Orologio|Giocattolo|Girare|Senza pile
 A DISTANZA|Lontano|Online|Telecomando|Remoto
 A CREDITO|Prestito|Pagare|Debito|Banca
 A TENTONI|Buio|Toccare|Cercare|Ciechi
@@ -145,7 +145,7 @@ A RONDELLE|Tagliare|Pomodoro|Cetriolo|Fetta
 A CUBETTI|Tagliare|Cubi|Cipolla|Tritare
 A LISTARELLE|Tagliare|Peperone|Strisce|Julienne
 MATTINA|Presto|Alzarsi|Sole|Oggi
-DI STAGIONE|Frutta|Epoca|Stagione|Fresco
+DI STAGIONE|Frutta|Epoca|Mercato|Fresco
 PAZZESCO|Enorme|Tremendo|Grande|Tanto
 DA COLLEZIONE|Collezionista|Prezioso|Edizione|Conservare
 USA E GETTA|Bicchiere|Plastica|Una volta|Monouso
@@ -168,9 +168,9 @@ DA CUCINA|Strofinaccio|Robot|Utensile|Libro
 DA GIARDINO|Sedia|Tubo|Fiori|Tavolo
 DA MONTAGNA|Scarponi|Rifugio|Sentiero|Bici
 DI QUARTIERE|Negozio|Vicino|Bar|Vicini
-DI SEMPRE|Sempre|Antico|Amico|Tradizionale
+DI SEMPRE|Solito|Antico|Amico|Tradizionale
 AD UN TRATTO|All'improvviso|Subito|Senza avviso|Inatteso
-A SORPRESA|Improvviso|Colpo|Inatteso|Sorpresa
+A SORPRESA|Improvviso|Colpo|Inatteso|Senza preavviso
 D UN FIATO|Di seguito|Senza sosta|Diretto|Tutto
 IN UNA VOLTA|Di seguito|Libro|Serie|Senza alzarsi
 IN UN SORSO|Bere|Veloce|Bicchiere|Colpo
@@ -182,7 +182,7 @@ PER SENTITO|Voce|Sentire|Sapere|Raccontare
 IN PIU|Avanzare|Eccesso|Extra|Troppo
 IN MENO|Mancare|Carenza|Poco|Assente
 DA FAVOLA|Bellissimo|Fate|Bello|Fantasia
-DA RIDERE|Buffo|Ridicolo|Ridere|Barzelletta
+DA RIDERE|Buffo|Ridicolo|Comico|Barzelletta
 PIETOSO|Pessimo|Brutto|Pena|Orribile
 DA PAZZI|Caos|Incredibile|Assurdo|Follia
 DA BAMBINI|Infantile|Gioco|Piccoli|Innocente
@@ -193,7 +193,7 @@ ACCOVACCIATO|Chinato|Gambe|Ginocchia|Seduto
 FIANCHI|Braccia|Vita|Arrabbiato|Mani
 IN CIABATTE|Casa|Piedi|Comodo|Pantofole
 IN CALZINI|Piedi|Casa|Pavimento|Scivolare
-IN VESTAGLIA|Casa|Mattina|Vestaglia|Comodo
+IN VESTAGLIA|Casa|Mattina|Pantofole|Comodo
 CAMICIA NOTTE|Dormire|Notte|Pigiama|Donna
 IN BIKINI|Spiaggia|Piscina|Costume|Sole
 IN COMITIVA|Gruppo|Amici|Insieme|Quartiere
@@ -202,8 +202,8 @@ ALL ORA|Puntuale|Treno|Orologio|In tempo
 NEI TEMPI|Data|In tempo|Limite|Consegnare
 IN CORSO|Attuale|Ora|Anno|Processo
 IN VENDITA|Vendere|Cartello|Appartamento|Disponibile
-DA AFFITTARE|Affittare|Appartamento|Cartello|Inquilino
-IN OFFICINA|Officina|Rotto|Aggiustare|Lavori
+DA AFFITTARE|Proprietario|Appartamento|Cartello|Inquilino
+IN OFFICINA|Meccanico|Rotto|Aggiustare|Lavori
 TIROCINANTE|Praticante|Imparare|Azienda|Studente
 IN PROVA|Esperimento|Beta|Test|Collaudo
 IN ROSSO|Banca|Saldo|Negativo|Debito
@@ -219,7 +219,7 @@ BANCOMAT|Pagare|Banca|POS|Plastica
 IN INGLESE|Lingua|Parlare|Film|Sottotitoli
 IN SOLDONI|Chiaro|Comprensibile|Parlare|Semplice
 IN VERSI|Poesia|Rima|Poema|Strofa
-IN LIVE|Live|Concerto|Reale|TV
+IN LIVE|Diretta|Concerto|Reale|TV
 IN BREVE|Riassumendo|Brevemente|Conclusione|Totale
 IN BELLA|Ricopiare|Finale|Ordinato|Copia
 IN BRUTTA|Prima versione|Incompleto|Bozza|Prova
@@ -247,7 +247,7 @@ SONNOLENTO|Sbadigliare|Stanco|Dormire|Occhi
 IN SUDORE|Sudare|Estate|Ventaglio|Sole
 CON LA FEBBRE|Malato|Termometro|Letto|Caldo
 MOCCOLOSO|Naso|Fazzoletto|Raffreddore|Bambino
-CON LA TOSSE|Gola|Sciroppo|Tossire|Raffreddore
+CON LA TOSSE|Gola|Sciroppo|Tossire|Miele
 HANGOVER|Mattina|Bere|Testa|Acqua
 INDOLENZITO|Palestra|Muscoli|Dolore|Esercizio
 A LUME CANDELA|Torta|Compleanno|Romantico|Luce
@@ -259,7 +259,7 @@ AL CIOCCOLATO|Churros|Cacao|Dolce|Marrone
 CON MAIONESE|Salsa|Patatine|Uovo|Bianca
 COL KETCHUP|Salsa|Patatine|Pomodoro|Hamburger
 CON SENAPE|Salsa|Salsiccia|Gialla|Piccante
-COL CRUDO|Panino|Crudo|Melone|Pane
+COL CRUDO|Panino|Parma|Melone|Pane
 COL CHORIZO|Panino|Lenticchie|Rosso|Salume
 COL TONNO|Insalata|Scatola|Torta salata|Pasta
 CON UOVO|Fritto|Patate|Riso|Tuorlo
@@ -297,7 +297,7 @@ SENZA SPICCI|Banconota|Monete|Resto|Pagare
 SENZA FINE|Eterno|Interminabile|Infinito|Sempre
 NIENTE PIU|Semplicemente|Solo|Nulla|Così
 SENZA TREGUA|Senza sosta|Stress|Di seguito|Intenso
-SENZA FALLO|Sicuro|Promettere|Senza scuse|Certo
+SENZA FALLO|Sicuro|Promettere|Promessa|Certo
 SENZA FRENI|Sfrenato|Controllo|Velocità|Scatenato
 SFRENATO|Caos|Pazzo|Disordine|Scatenato
 SENZA PATENTE|Guidare|Multa|Permesso|Illegale
@@ -306,21 +306,21 @@ SOLD OUT|Concerto|Botteghino|Biglietti|Porta
 INCOMPIUTO|Incompleto|A metà|In sospeso|Cantiere
 SENZA PENSARE|Impulsivo|Veloce|Istinto|Senza dubbi
 SBADATO|Distratto|Svagato|Attraversare|Alla cieca
-ZITTO ZITTO|Silenzio|Muto|Zitto|Broncio
+ZITTO ZITTO|Silenzio|Muto|Acqua in bocca|Broncio
 DIGIUNO|Digiunare|Fame|Piatto|Dieta
 SENZA PAGARE|Gratis|Dovere|Imbucarsi|Moroso
 SENZA FIATARE|Obbedire|Tacere|Protestare|Accettare
 IMPASSIBILE|Attento|Guardare|Fisso|Imperturbabile
-CARTONE LATTE|Confezione|Cartone|Frigo|Litro
+CARTONE LATTE|Confezione|Scatola|Frigo|Litro
 BUSTA PANE|Panetteria|Carta|Filone|Stoffa
-PIATTO PIANO|Tavola|Secondo|Stoviglie|Piatto
+PIATTO PIANO|Tavola|Secondo|Stoviglie|Non fondo
 BURRIERA|Burro|Frigo|Contenitore|Colazione
 FORMAGGIERA|Formaggio|Coperchio|Campana|Tavola
-CAFFE FREDDO|Estate|Bicchiere|Freddo|Bar
+CAFFE FREDDO|Estate|Bicchiere|Ghiaccio|Bar
 ACQUA TONICA|Gin|Bollicine|Amara|Bibita
 ANALCOLICA|Birra|Guidare|Boccale|Zero
 A SCROCCO|Gratis|Faccia tosta|Senza pagare|Sfacciato
-PER POCO|Quasi|Sfiorare|Mancato poco|Capello
+PER POCO|Quasi|Sfiorare|Un soffio|Capello
 A QUANTO PARE|Sembra|Pare|Secondo|Dicono
 QUINDI|Dunque|Allora|Conclusione|Perciò
 LI INTORNO|Vicino|Attorno|Più o meno|Zona
@@ -340,32 +340,32 @@ PER ABITUDINE|Consuetudine|Sempre|Routine|Tradizione
 PER COLPA|Causa|Responsabile|Mancanza|Errore
 MULTIUSO|Utile|Versatile|Servire|Jolly
 PER IL SUGO|Sugo|Buono|Piatto|Pane
-PER IL VIAGGIO|Portare|Viaggio|Ultimo|Panino
+PER IL VIAGGIO|Portare|Bagaglio|Ultimo|Panino
 A CENA|Notte|Menù|Cucinare|Stasera
-PER DOLCE|Dolce|Fine|Torta|Frutta
+PER DOLCE|Gelato|Fine|Torta|Frutta
 COL CAFFE|Latte|Zucchero|Tazzina|Biscotti
-PER PICCOLI|Infantile|Piccoli|Giocattoli|Menù
+PER PICCOLI|Infantile|Bimbi|Giocattoli|Menù
 PER QUATTRO|Tavolo|Persone|Porzioni|Famiglia
 CICCHETTI|Bar|Porzioni|Birra|Stuzzichini
 PER ME|Io|Ordinare|Mio|Opinione
 PER TE|Regalo|Tuo|Offrire|Dare
-PER CAMBIARE|Cambiare|Diverso|Routine|Novità
+PER CAMBIARE|Tanto per|Diverso|Routine|Novità
 PER INIZIARE|Antipasto|Primo|Inizio|Aprire
 PER OGGI|Urgente|Scadenza|Giorno|Ora
 PER IERI|Urgente|Fretta|Tardi|Capo
-PER DOPO|Dopo|Tenere|Più tardi|Riservare
+PER DOPO|Non adesso|Tenere|Più tardi|Riservare
 SMETTILA|Basta|Fermati|Stop|Finiscila
 CHE FIGO|Bello|Forte|Carino|Stupendo
 CHE DELIZIA|Buono|Sapore|Mangiare|Squisito
 MERAVIGLIOSO|Fantastico|Bello|Stupore|Ideale
 CHE PIZZA|Pesante|Insistente|Annoiare|Noia
-CHE STRESS|Stress|Caldo|Gente|Agitazione
+CHE STRESS|Nervi|Caldo|Gente|Agitazione
 SFRONTATO|Faccia tosta|Approfittatore|Sfacciato|Che coraggio
 CHE CROCE|Peso|Soffrire|Pazienza|Penitenza
 CHE PAZIENZA|Sopportare|Calma|Santo|Aspettare
 CHE PENSIERO|Regalo|Premuroso|Bello|Gesto
 CHE GENTILE|Grazie|Premuroso|Educato|Garbato
-CHE SIMPATICO|Piacevole|Carino|Sorridente|Stare simpatico
+CHE SIMPATICO|Piacevole|Carino|Sorridente|Battute
 CHE ELEGANTE|Vestito|Classe|Bello|Distinto
 CHE BELLA|Bellezza|Complimento|Donna|Carina
 CHE ALTO|Statura|Gigante|Crescere|Torre
@@ -375,7 +375,7 @@ CHE SUCCEDE|Saluto|Problema|Accadere|Come va
 E UGUALE|Indifferente|Fa lo stesso|Non importa|Pari
 RIPOSA BENE|Dormire|Notte|Saluto|Letto
 CENTO ANNI|Compleanno|Anni|Tanti altri|Auguri
-BUON SABATO|Venerdì|Saluto|Sabato|Riposo
+BUON SABATO|Venerdì|Saluto|Domani è domenica|Riposo
 BUON COMPLE|Torta|Candeline|Anni|Festeggiare
 TIENI DURO|Forza|Sostegno|Animo|Dai
 BUONA SORTE|Augurare|Esame|Dita incrociate|Successo
@@ -399,48 +399,48 @@ TACI|Silenzio|Bocca|Muto|Ssst
 SENTA|Chiamare|Attenzione|Lei|Scusi
 MI SCUSI|Lei|Perdono|Educato|Attenzione
 MI DICA|Telefono|Rispondere|Ascoltare|Lei
-CHI E ULTIMO|Mercato|Ultimo|Turno|Fila
+CHI E ULTIMO|Mercato|Arrivare|Turno|Fila
 FISSARE|Medico|Appuntamento|Parrucchiere|Agenda
-UN FAVORE|Aiuto|Amico|Dovere|Favore
+UN FAVORE|Aiuto|Amico|Dovere|Gentilezza
 RADIOTAXI|Chiamare|Auto|Posteggio|Aeroporto
 ORDINARE CIBO|Consegna|App|Pizza|Rider
 SCROCCARE|Prestare|Dovere|Banca|Prestito
-ANCORA UNA|Giro|Bar|Ripetere|Ancora
-IL MENU|Ristorante|Cameriere|Menù|Piatti
+ANCORA UNA|Giro|Bar|Ripetere|Bicchiere
+IL MENU|Ristorante|Cameriere|Scegliere|Piatti
 CHIEDO AIUTO|Soccorso|Gridare|Aiuto|Pericolo
 CONSIGLIO|Opinione|Aiuto|Saggio|Dubbio
 PARERE|Opinione|Consultare|Votare|Giudizio
 RENDICONTO|Spiegazioni|Responsabile|Esigere|Giustificare
 MENDICARE|Strada|Chiedere|Moneta|Povero
 BERE|Sete|Acqua|Cameriere|Bicchiere
-PASSARE TURNO|Saltare|Gioco|Successivo|Passare
+PASSARE TURNO|Saltare|Gioco|Successivo|Domino
 PALLA AVANTI|Responsabilità|Altro|Scaricare|Colpa
 PASSO PAROLA|Quiz|Ruota|Successivo|Lettera
 PASSARE MOCIO|Mocio|Pavimento|Bagnare|Pulire
-PASSARE ANNO|Passare|Scuola|Settembre|Successivo
+PASSARE ANNO|Promosso|Scuola|Settembre|Successivo
 CAREZZE|Carezza|Schiena|Gatto|Morbido
 MANDARE CV|Lavoro|Curriculum|Azienda|Cercare
 PARLAR MALE|Criticare|Sparlare|Lamentarsi|Insultare
 ROVINARE|Guastare|Marcire|Sciupare|Perdere
 PANCIONE|Ingrassare|Ciccia|Trippa|Birra
-USCIRE FUORI|Uscire|Respirare|Fresco|Balcone
+USCIRE FUORI|Aria aperta|Respirare|Fresco|Balcone
 UN DRINK|Bar|Bevanda|Vedersi|Stuzzicare
 BUS|Fermata|Biglietto|Salire|Trasporto
 PARTECIPARE|Prendere parte|Coinvolgersi|Unirsi|Collaborare
 RINCORSA|Saltare|Correre|Slancio|Forza
-RIFOCILLARSI|Riposare|Recuperare|Energia|Mangiare
+RIFOCILLARSI|Riposare|Recuperare|Energia|Spuntino
 SERIAMENTE|Credere|Importanza|Rispettare|Formale
 RIDERCI SU|Ridere|Scherzo|Fregarsene|Risata
-GANCIO CHIAVI|Chiavi|Muro|Gancio|Appendere
+GANCIO CHIAVI|Ingresso|Muro|Mazzo|Appendere
 INSETTICIDA|Spray|Zanzare|Insetti|Veleno
 MOSCHICIDA|Mosche|Colpo|Paletta|Estate
-TRAPPOLA TOPI|Topo|Formaggio|Trappola|Scatto
+TRAPPOLA TOPI|Topo|Formaggio|Molla|Scatto
 BIRO|Scrivere|Inchiostro|Penna|Blu
 DISCARICA|Riciclare|Mobili|Rifiuti|Portare
 VASO DI FIORI|Pianta|Terracotta|Balcone|Terra
 DARE UN MORSO|Mordere|Assaggiare|Mangiare|Dente
 CIONDOLARE|Sonno|Addormentarsi|Testa|Divano
-FARE CENTRO|Azzeccare|Centro|Freccetta|Bersaglio
+FARE CENTRO|Azzeccare|Freccia|Freccetta|Bersaglio
 UGUALE|Indifferente|Lo stesso|Niente|Pari
 FARE UN GIRO|Passeggiare|Uscire|Passeggiata|Quartiere
 DISDIRE|Annullare|Assicurazione|Palestra|Abbonamento
@@ -453,22 +453,22 @@ PANNI|Vestire|Lavatrice|Mollette|Asciugare
 CEROTTI|Ferita|Taglio|Ginocchio|Pronto soccorso
 SFACCIATA|Sfacciato|Sfrontato|Spudorato|Fresco
 AVERE ARIA|Sembrare|Aspetto|Promettente|Apparenza
-AL MASSIMO|Pieno|Massimo|Occupato|Energia
+AL MASSIMO|Pieno|Limite|Occupato|Energia
 IN TRANSITO|Breve|Viaggio|Temporaneo|Visita
 FIACCO|Spossato|Stanco|Senza forze|Giù
 AFFILATO|Lucido|Brillante|Bene|Acuto
 IN CARNE|Peso|Chili|Dieta|Pancia
 MAGROLINO|Snello|Peso|Fine|Esile
 RIPORTARE|Portare|Auto|Tornare|Casa
-COMPRARE PANE|Panetteria|Filone|Mattina|Commissione
+COMPRARE PANE|Panetteria|Filone|Mattina|Fornaio
 AL DRITTO|Corretto|Al rovescio|Ben messo|Vestito
-ALL INIZIO|Inizio|Principio|Primo|Cominciare
+ALL INIZIO|Primo passo|Principio|Primo|Cominciare
 AL CALAR SERA|Notte|Imbrunire|Sera|Crepuscolo
 ANNUALE|Una volta|Compiere|Ogni anno|Anno
-AL MESE|Mensile|Stipendio|Ogni mese|Rata
+AL MESE|Mensile|Stipendio|Trenta giorni|Rata
 AL PASSO|Lento|Camminare|Cavallo|Senza fretta
 AL GALOPPO|Cavallo|Veloce|Correre|Corsa
-A NUDO|Nudo|Senza vestiti|Sincero|Verità
+A NUDO|Pelle|Senza vestiti|Sincero|Verità
 ALLA BIRRA|Pollo|Stufato|Cucinare|Bionda
 ALZATA DI MANO|Votare|Disegno|Alzare|Braccio
 A MOTORE|Barca|Macchina|Benzina|Motorizzato
@@ -480,7 +480,7 @@ A GRANDI SORSI|Bere|Sorsi|Gola|Bicchiere
 A PIZZICHI|Pizzicare|Dita|Pelle|Poco
 A PEZZI|Pezzetti|Tagliare|Rompere|Parti
 IL POMERIGGIO|Pisolino|Ora|Caffè|Merenda
-DA LUNEDI|Settimana|Inizio|Pigrizia|Lunedì
+DA LUNEDI|Settimana|Inizio|Pigrizia|Dopo domenica
 LUTTO|Nero|Morte|Dolore|Pena
 DA STRADA|Vestiti|Uscire|Abbigliamento|Quotidiano
 DA SOFFITTO|Lampada|Ventilatore|Appendere|Su
@@ -493,8 +493,8 @@ A FARE SPESE|Negozi|Centro commerciale|Borse|Spendere
 UNA VOLTA PER|Ormai|Definitivo|Finalmente|Finire
 FRONTALE|Viso|Davanti|Diretto|Dritto
 DI SBIECO|Guardare|Di nascosto|Lato|Occhio
-DA CINEMA|Incredibile|Cinema|Spettacolare|Fantastico
+DA CINEMA|Incredibile|Hollywood|Spettacolare|Fantastico
 SCHIFOSO|Pessimo|Orribile|Ripugnante|Brutto
 DA URLO|Incredibile|Fantastico|Fortissimo|Tremendo
 DA CANI|Brutto|Tempo|Giornata|Orribile
-DA GRANDI|Adulti|Cose|Parlare|Grandi
+DA GRANDI|Adulti|Cose|Parlare|Non bimbi

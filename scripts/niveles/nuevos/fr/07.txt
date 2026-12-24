@@ -29,7 +29,7 @@ MARATRE|Cendrillon|Blanche-Neige|Père|Belle-fille
 TRIPLES|Trois|Naissance|Frères|Bébés
 CELIBATAIRE|Sans couple|Libre|Seul|État civil
 PROMIS|Bague|Demande|Mariage|Fiançailles
-MARI|Épouse|Mariage|Alliance|Conjoint
+MARI|Épouse|Noces|Alliance|Conjoint
 HOTE|Fête|Maison|Invités|Accueillir
 INVITE|Fête|Carton|Mariage|Visite
 TOURISTE|Appareil photo|Carte|Vacances|Monuments
@@ -394,7 +394,7 @@ TOME|Livre|Volume|Série|Numéro
 MARQUE PAGE|Livre|Lecture|Ruban|Signet
 IMPRIMERIE|Gutenberg|Livres|Encre|Caractères
 DIPHTONGUE|Voyelles|Son|Syllabe|Grammaire
-CEDILLE|Ç|Signe|Lettre|Grammaire
+CEDILLE|Diacritique|Signe|Lettre|Grammaire
 ACCENT|Aigu|Grave|Circonflexe|Lettre
 PARENTHESE|Signe|Précision|Ouvrir|Fermer
 GUILLEMETS|Citation|Signe|Texte|Entre

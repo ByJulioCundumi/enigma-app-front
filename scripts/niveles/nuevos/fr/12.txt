@@ -27,7 +27,7 @@ APOGEE|Orbite|Lointain|Lune|Sommet
 PERSEIDES|Pluie|Août|Larmes|Saint Laurent
 HELIX|Spirale|Vis|ADN|Hélice
 TANGENTE|Droite|Touche|Un point|Courbe
-DEMI CERCLE|Moitié|Cercle|Arc|Diamètre
+DEMI CERCLE|Moitié|Rapporteur|Arc|Diamètre
 AIGU|Angle|Moins de 90 degrés|Fermé|Petit
 OBTUS|Angle|Plus de 90 degrés|Ouvert|Lent
 SCALENE|Triangle|Côtés inégaux|Différents|Figure
@@ -43,8 +43,8 @@ SUJET|Grammaire|Phrase|Verbe|Prédicat
 SIGLE|Lettres|ONU|Initiales|Abréger
 ABREVIATION|Raccourcir|Point|Etc|Mot
 ANGLICISME|Mot|Anglais|Emprunt|Étranger
-GERONDIF|Verbe|En|Ant|Forme
-INFINITIF|Verbe|Er|Ir|Forme
+GERONDIF|Verbe|En|Participe|Forme
+INFINITIF|Verbe|Chanter|Finir|Forme
 IMPERATIF|Mode|Verbe|Ordre|Commandement
 PRETERIT|Temps|Verbe|Passé|Simple
 CONDITIONNEL|Temps|Verbe|Rais|Hypothèse

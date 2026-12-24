@@ -1,24 +1,24 @@
 LADENBUMMEL|Geschäfte|Einkaufszentrum|Tüten|Schaufenster
 KNEIPENTOUR|Tapas|Bier|Runde|Freunde
 ES GEHT SO|Naja|Durchhalten|Mittelmäßig|Überleben
-UEBERLASTET|Beschäftigt|Stress|Keine Zeit|Eile
+ÜBERLASTET|Beschäftigt|Stress|Keine Zeit|Eile
 VOLL ZU TUN|Beschäftigt|Arbeit|Voller Kalender|Hektik
-INS BUERO|Büro|Montag|Pendeln|Stempeln
-WAEHLEN GEHEN|Wahlen|Urne|Stimmzettel|Wahllokal
+INS BÜRO|Schreibtisch|Montag|Pendeln|Stempeln
+WÄHLEN GEHEN|Demokratie|Urne|Stimmzettel|Wahllokal
 AUSGEHEN|Disco|Party|Spät|Drinks
-AUSWAERTS|Restaurant|Abend|Paar|Reservierung
+SCHICK ESSEN|Restaurant|Abend|Paar|Reservierung
 TEUER WERDEN|Preis|Geld|Viel zahlen|Rechnung
-GUENSTIG|Schnäppchen|Sparen|Wenig Geld|Angebot
+PREISWERT|Schnäppchen|Sparen|Wenig Geld|Angebot
 GUT LAUFEN|Erfolg|Klappen|Glück|Ergebnis
 WEGRENNEN|Fliehen|Abhauen|Flitzen|Tempo
 HALTS MAUL|Schweigen|Ruhe|Mund|Klappe
 ZUHAUSE ESSEN|Tupperdose|Kochen|Sparen|Familie
-WAESCHEKORB|Weide|Wäsche|Picknick|Geflecht
+HENKELKORB|Weide|Wäsche|Picknick|Geflecht
 LATTENROST|Bett|Matratze|Latten|Unterbau
 STORE|Gardine|Fenster|Leicht|Durchsichtig
 BIDET|Bad|Niedriges Becken|Hygiene|Sanitär
 ZAHNFADEN|Zähne|Faden|Zahnfleisch|Hygiene
-MUNDSPUELUNG|Mund|Spülen|Atem|Minze
+MUNDSPÜLUNG|Mund|Spülen|Atem|Minze
 ANANASSAFT|Tropisch|Obst|Glas|Gelb
 TOMATENSAFT|Rot|Bloody Mary|Flugzeug|Salz
 ERDBEERTORTE|Sahne|Rot|Kuchen|Geburtstag
@@ -33,7 +33,7 @@ CAFE BOMBON|Kondensmilch|Süß|Schichten|Valencia
 DOPPELTER|Stark|Espresso|Zwei Shots|Wachwerden
 WEINGLAS|Rot|Essen|Kelch|Prost
 LONGDRINK|Hoch|Cocktail|Schmal|Bar
-TASSE BRUEHE|Heiß|Winter|Consommé|Erkältung
+TASSE BRÜHE|Heiß|Winter|Consommé|Erkältung
 DUSCHTASSE|Bad|Boden|Flach|Abfluss
 PAPPTELLER|Picknick|Einweg|Geburtstag|Karton
 SONNENKERNE|Park|Schalen|Bank|Knabbern
@@ -43,7 +43,7 @@ SPIELUHR|Ballerina|Melodie|Kurbel|Schmuckkasten
 SCHMIRGEL|Holz|Rau|Schleifen|Tischler
 PAUSPAPIER|Zeichnen|Kopieren|Durchsichtig|Linien
 TESAFILM|Kleben|Durchsichtig|Rolle|Geschenk
-SCHLUESSEL|Tür|Schlüsselbund|Haustür|Kopie
+TÜRSCHLÜSSEL|Schloss|Schlüsselbund|Haustür|Kopie
 HAUPTHAHN|Wasser|Klempner|Zudrehen|Leitung
 STRANDSTUHL|Klappbar|Sand|Sonnenschirm|Handtuch
 SOFATISCH|Wohnzimmer|Sofa|Zeitschriften|Niedrig
@@ -62,7 +62,7 @@ TAXISTAND|Autos|Warten|Schlange|Grünes Licht
 EINZELFAHRT|Reise|Ohne Rückfahrt|Zug|Ticket
 SCHRANKE|Zug|Balken|Gleise|Kreuzung
 STOPPSCHILD|Achteck|Rot|Anhalten|Verkehr
-SICH MELDEN|Nachricht|Melden|Anrufen|Verschwunden
+SICH MELDEN|Nachricht|Lebenszeichen|Anrufen|Verschwunden
 STIERARENA|Corrida|Stier|Sand|Ränge
 TISCHDEKO|Blumen|Schmuck|Bankett|Kerzen
 STUBE|Sofa|Fernseher|Couch|Familie
@@ -113,7 +113,7 @@ ASTHMAANFALL|Inhalator|Atmen|Lunge|Atemnot
 FUSSWEH|Schuhe|Laufen|Absätze|Müdigkeit
 GRIMMIG|Unfreundlich|Ernst|Mürrisch|Schlechte Laune
 SCHEINHEILIG|Unschuldig|Brav|Tun als ob|Engelchen
-BOESER BLICK|Stirnrunzeln|Finster|Genervt|Schmollen
+MIESEPETRIG|Stirnrunzeln|Finster|Genervt|Schmollen
 KNOBI|Zehen|Küche|Geruch|Vampir
 SCHINKENBEIN|Halter|Messer|Scheiben|Serrano
 BRECHEISEN|Hebel|Aufbrechen|Einbrecher|Werkzeug
@@ -122,15 +122,15 @@ HAWK EYE|Tennis|Wiederholung|Linie|Technik
 LUCHSAUGEN|Sicht|Detail|Scharf|Beobachter
 REFLEKTOR|Straße|Leuchtet|Nacht|Fahrrad
 FISCHAUGE|Objektiv|Türspion|Weitwinkel|Gewölbt
-GELNAEGEL|Maniküre|Künstlich|Lack|Nagelstudio
+GELNÄGEL|Maniküre|Künstlich|Lack|Nagelstudio
 KATZENHAARE|Sofa|Allergie|Kleidung|Fusseln
-GAENSEHAUT|Angst|Schreck|Schauder|Haare
+GÄNSEHAUT|Angst|Schreck|Schauder|Haare
 TAFELWASSER|Flasche|Quelle|Natürlich|Sprudel
 WEIHWASSER|Kirche|Taufe|Becken|Priester
 KOKOSWASSER|Tropisch|Natürlich|Erfrischend|Palme
 MEERWASSER|Salzig|Wellen|Strand|Fische
 REGENWASSER|Wolken|Pfütze|Auffangen|Tonne
-SUESSWASSER|Fluss|See|Ohne Salz|Fisch
+SÜSSWASSER|Fluss|See|Ohne Salz|Fisch
 SOLE|Meer|Ozean|Salz|Brennen
 SOJAMILCH|Pflanzlich|Laktosefrei|Vegan|Tetrapak
 HAFERMILCH|Pflanzlich|Getreide|Laktosefrei|Kaffee
@@ -140,24 +140,24 @@ ARROZ A BANDA|Paella|Fisch|Alicante|Brühe
 SUPPENREIS|Brühig|Meeresfrüchte|Cremig|Löffel
 BRATREIS|Chinesisch|Wok|Ei|Erbsen
 GEKOCHTES EI|Kochen|Salat|Schale|Zehn Minuten
-KINDER EI|Schokolade|Überraschung|Spielzeug|Kinder
-GEFUELLTES EI|Thunfisch|Mayo|Häppchen|Hälfte
+KINDER EI|Schokolade|Überraschung|Spielzeug|Gelbe Kapsel
+GEFÜLLTES EI|Thunfisch|Mayo|Häppchen|Hälfte
 POCHIERTES EI|Wasser|Weiches Eigelb|Brunch|Essig
 ROHES EI|Ungekocht|Verquirlt|Eiweiß|Salmonellen
 BRATHUHN|Knusprig|Paniert|Flügel|Eimer
-CHIPSTUETE|Tüte|Knusprig|Snack|Salzig
+CHIPSTÜTE|Tüte|Knusprig|Snack|Salzig
 OLIVIERSALAT|Mayo|Kartoffeln|Grillen|Gurken
 FETTER FISCH|Sardine|Omega|Fett|Lachs
 SCHMORBRATEN|Ofen|Sonntag|Soße|Lamm
 SCHWEINERNES|Lende|Rippchen|Kotelett|Schwein
 ROHES FLEISCH|Tatar|Carpaccio|Ungekocht|Rot
 MAGERFLEISCH|Ohne Fett|Diät|Eiweiß|Filet
-ALTER KAESE|Gereift|Kräftig|Manchego|Hart
-ZIEGENKAESE|Rolle|Salat|Kräftig|Weiß
-FRISCHKAESE|Creme|Toast|Bagel|Weich
-SCHMELZKAESE|Ziehen|Fäden|Pizza|Überbacken
+BERGKÄSE|Gereift|Kräftig|Manchego|Hart
+ZIEGENKÄSE|Rolle|Salat|Kräftig|Weiß
+STREICHKÄSE|Creme|Toast|Bagel|Weich
+SCHMELZKÄSE|Ziehen|Fäden|Pizza|Überbacken
 ROSA SOSSE|Garnelen|Rosa|Mayo|Ketchup
-GRUENE SOSSE|Kräuter|Frankfurt|Eier|Kartoffeln
+GRÜNE SOSSE|Kräuter|Frankfurt|Eier|Kartoffeln
 SCHARFE SOSSE|Chili|Tabasco|Brennt|Feuer
 SOJASOSSE|Sushi|Salzig|Dunkel|Chinesisch
 WEISSE SOSSE|Lasagne|Mehl|Milch|Weiß
@@ -165,9 +165,9 @@ BUTTERKEKS|Frühstück|Eintunken|Rechteckig|Kaffee
 ROTER WEIN|Dunkle Trauben|Rioja|Rot|Kelch
 WEISSWEIN|Fisch|Kühl|Helle Trauben|Kelch
 ROSEWEIN|Sommer|Rosa|Kühl|Kelch
-SUESSWEIN|Dessert|Muskateller|Likör|Gläschen
+SÜSSWEIN|Dessert|Muskateller|Likör|Gläschen
 HAUSWEIN|Menü|Karaffe|Günstig|Wirtshaus
-GLUEHWEIN|Weihnachten|Gewürze|Zimt|Markt
+GLÜHWEIN|Weihnachten|Gewürze|Zimt|Markt
 SCHWARZBIER|Geröstet|Irland|Dunkel|Schaum
 HELLES BIER|Lager|Hell|Zapfhahn|Golden
 SCHWARZTEE|Englisch|Teein|Stark|Beutel
@@ -179,24 +179,24 @@ MATCHA|Grün|Pulver|Japan|Besen
 SEELENFREUND|Innig|Bruder|Vertrauen|Immer
 BUSENFREUND|Vertrauter|Eng|Geheimnisse|Bester
 FESTER FREUND|Vorstellen|Familie|Ernst|Beziehung
-AELTESTER|Erstgeborener|Erster|Erbe|Geschwister
-NESTHAEKCHEN|Jüngster|Klein|Letzter|Verwöhnt
+ÄLTESTER|Erstgeborener|Erster|Erbe|Geschwister
+NESTHÄKCHEN|Jüngster|Klein|Letzter|Verwöhnt
 SANDWICHKIND|Mittendrin|Mitte|Vergessen|Drei Kinder
 ADOPTIVKIND|Adoption|Familie|Pflege|Papiere
 PAPASKIND|Reich|Verwöhnt|Schnösel|Erbe
 ALLEINVATER|Allein|Erziehen|Papa|Familie
 ALLEINMUTTER|Allein|Erziehen|Mama|Familie
 POWERMUTTER|Kämpferin|Mutig|Kinder|Opfer
-KOENIGSHAUS|König|Königin|Krone|Palast
+KÖNIGSHAUS|König|Königin|Krone|Palast
 SENIOR|Alt|Rentner|Respekt|Sitzplatz
 JUGEND|Junge Leute|Teenager|Mode|Disco
-BOESER JUNGE|Rebell|Lederjacke|Motorrad|Gefahr
-VERWOEHNT|Trotz|Verzogen|Weinen|Unerzogen
+BÖSER JUNGE|Rebell|Lederjacke|Motorrad|Gefahr
+VERHÄTSCHELT|Trotz|Verzogen|Weinen|Unerzogen
 HOCHBEGABT|Genie|Talent|Früh|Mozart
 KINDSKOPF|Unreif|Spiele|Erwachsen|Kindisch
 SCHREIBABY|Weinen|Nacht|Schnuller|Quengeln
 BLINDENHUND|Blind|Geschirr|Hilfe|Labrador
-HUETEHUND|Schafe|Herde|Land|Collie
+HÜTEHUND|Schafe|Herde|Land|Collie
 SCHOSSHUND|Klein|Verwöhnt|Schoß|Schleife
 POLIZEIHUND|Spürnase|Drogen|Beamter|Dressiert
 JAGDHUND|Gewehr|Hase|Fährte|Spürhund
@@ -231,32 +231,32 @@ VERDURSTET|Wasser|Hitze|Trocken|Trinken
 GERAMMELT|Überfüllt|Menge|Vollgestopft|Bis oben
 LEBENSFROH|Energie|Fröhlich|Aktiv|Vital
 AUSTRETEN|Abmelden|Fitnessstudio|Abo|Beenden
-VOELLIG IRRE|Verrückt|Durchgeknallt|Plemplem|Zwangsjacke
+VÖLLIG IRRE|Verrückt|Durchgeknallt|Plemplem|Zwangsjacke
 LIEBESTOLL|Verliebt|Leidenschaft|Schwarm|Herz
 EINZIEHEN|Möbel|Unabhängig|Einrichten|Umzug
 SAHNEHAUBE|Steif|Schneebesen|Konditor|Fest
-LAERM MACHEN|Krach|Radau|Getöse|Skandal
+KRACH MACHEN|Nachbarn|Radau|Getöse|Skandal
 CHAOS STIFTEN|Durcheinander|Wirrwarr|Problem|Chaos
-KRIPPENFIGUR|Weihnachten|Figuren|Hirten|Stall
+KRIPPENFIGUR|Weihnachten|Figuren|Hirten|Schaf
 PLATZ BELEGEN|Reservieren|Erste Reihe|Sitz|Handtuch
-TAXI WINKEN|Winken|Straße|Anhalten|Fahrt
-VERKUEHLEN|Erkältung|Mantel|Zugluft|Zittern
-HAENDEDRUCK|Gruß|Einigung|Händedruck|Abmachung
+TAXI WINKEN|Arm heben|Straße|Anhalten|Fahrt
+VERKÜHLEN|Erkältung|Mantel|Zugluft|Zittern
+HÄNDEDRUCK|Gruß|Einigung|Begrüßung|Abmachung
 WICHTIGTUN|Prahlen|Wichtigtuer|Eingebildet|Großtun
-SICH GOENNEN|Laune|Ausgeben|Verwöhnen|Belohnung
-HOECHSTSTAND|Höhepunkt|Grenze|Rekord|Spitze
+SICH GÖNNEN|Laune|Ausgeben|Verwöhnen|Belohnung
+HÖCHSTSTAND|Höhepunkt|Grenze|Rekord|Spitze
 SECHSER|Lotterie|Weihnachten|Gewinn|Millionär
-BEWOELKT|Grau|Wolken|Ohne Sonne|Bedeckt
+WOLKENHIMMEL|Grau|Kein Blau|Ohne Sonne|Bedeckt
 RUHIGE SEE|Glatt|Ohne Wellen|Still|Ruhig
 RAUE SEE|Wellen|Wind|Gelbe Flagge|Sturm
 GRUNDSEE|Spannung|Wellen|Hintergrund|Probleme
 DICHTER NEBEL|Dunst|Keine Sicht|Straße|Grau
-SPRUEHREGEN|Sprühregen|Fein|Tropfen|Leicht
+SPRÜHREGEN|Feucht|Fein|Tropfen|Leicht
 ARMBRUCH|Gips|Bruch|Schlinge|Knochen
 SENKFUSS|Einlagen|Gewölbe|Gang|Orthopäde
 LIPPE OFFEN|Schlag|Wunde|Prügelei|Blut
 BUSSPUR|Bus|Taxi|Linie|Verboten für Autos
-GRUENANLAGE|Park|Bäume|Rasen|Natur
+GRÜNANLAGE|Park|Bäume|Rasen|Natur
 GESPERRT|Bauarbeiten|Absperrung|Umleitung|Polizei
 HOFPAUSE|Pausenhof|Pausenbrot|Spielen|Schule
 NOTENSCHNITT|Zeugnis|Durchschnitt|Noten|Jahr
@@ -290,31 +290,31 @@ MISTWETTER|Regen|Gewitter|Kälte|Grau
 GESTANK|Mief|Müll|Fäulnis|Nase
 BEIGESCHMACK|Mund|Bitter|Rest|Unangenehm
 HERZELEID|Enttäuschung|Gebrochenes Herz|Weinen|Trennung
-BOESES OMEN|Schwarze Katze|Zeichen|Aberglaube|Pech
+BÖSES OMEN|Schwarze Katze|Zeichen|Aberglaube|Pech
 UNWOHL|Unbehagen|Schlapp|Schwach|Nicht gut
 LEBENSGEFAHR|Schwer|Krankenwagen|Verletzung|Unfall
 FALSCHPARKER|Abschleppwagen|Strafzettel|Zweite Reihe|Auto
-NOTLOESUNG|Wählen|Weniger schlimm|Option|Hinnehmen
+NOTLÖSUNG|Wählen|Weniger schlimm|Option|Hinnehmen
 GUTE LEUTE|Nett|Gut|Edel|Liebenswert
 SIEHT GUT AUS|Appetitlich|Aussehen|Lecker|Vielversprechend
 SIEGESSERIE|Glück|Am Stück|Gewinnen|Phase
-GRUENE HAND|Garten|Talent|Pflanzen|Hand
+GRÜNE HAND|Garten|Talent|Pflanzen|Hand
 RANDVOLL|Voll|Rand|Überlaufen|Bis oben
 HANDSCHRIFT|Schrift|Lesbar|Schön|Schreiben
-GEDAECHTNIS|Erinnern|Daten|Elefant|Kopf
+GEDÄCHTNIS|Erinnern|Daten|Elefant|Kopf
 GUTER GLAUBE|Ehrlich|Absicht|Aufrichtig|Unschuld
-GUTES LEBEN|Gut leben|Luxus|Genießen|Entspannung
+GUTES LEBEN|Reichtum|Luxus|Genießen|Entspannung
 GUT IN FORM|Athlet|Sport|Stark|Gesund
 GUTE IDEE|Geistesblitz|Glühbirne|Einfall|Genial
-JAEHZORN|Schlechte Laune|Wut|Zorn|Mürrisch
-KAESEBLASS|Bleich|Krank|Augenringe|Aussehen
-PECHSTRAEHNE|Unglück|Missgeschick|Pechvogel|Schade
-BOESER RUF|Ruf|Gerüchte|Klatsch|Name
+WUTAUSBRUCH|Schlechte Laune|Explodieren|Zorn|Mürrisch
+KÄSEBLASS|Bleich|Krank|Augenringe|Aussehen
+PECHSTRÄHNE|Unglück|Missgeschick|Pechvogel|Schade
+BÖSER RUF|Ruf|Gerüchte|Klatsch|Name
 UNKRAUT|Vergeht nicht|Garten|Jäten|Wuchern
 WACHE NACHT|Schlaflos|Albtraum|Wach|Wachen
 FEHLSCHUSS|Verfehlen|Zielscheibe|Schuss|Vorbei
 VERDERBER|Verderben|Unglück|Bosheit|Mitreißen
-BOESES BLUT|Groll|Bosheit|Hass|Feindschaft
+BÖSES BLUT|Groll|Bosheit|Hass|Feindschaft
 GEMEINHEIT|Verrat|Scherz|Tiefschlag|Hereinlegen
 FEHLHALTUNG|Rücken|Krumm|Sitzen|Schmerzen
 IMMER GERADE|Nicht abbiegen|Vorwärts|Richtung|Straße
@@ -332,46 +332,46 @@ VERGANGEN|Vergessen|Damals|Verzeihen|Vorbei
 STOCKBETT|Zwei Etagen|Leiter|Geschwister|Oben und unten
 GESAGT GETAN|Schnell|Sofort|Erfüllen|Augenblicklich
 LAUT UND KLAR|Laut|Deutlich|Direkt|Botschaft
-SUENDENBOCK|Schuld|Unschuldig|Ausbaden|Strafe
+SÜNDENBOCK|Schuld|Unschuldig|Ausbaden|Strafe
 ZU KNAPP|Kurz|Mehr|Ungenügend|Lust
 HIMMLISCH|Köstlich|Lecker|Geschmack|Leckerbissen
 GROSSES TIER|Wichtig|Boss|Mafia|Mächtig
 SIEBHIRN|Vergessen|Zerstreut|Dorie|Erinnern
-BAERENHUNGER|Hungrig|Essen|Appetit|Gefräßig
+BÄRENHUNGER|Hungrig|Essen|Appetit|Gefräßig
 TIEFSCHLAF|Winterschlaf|Schlafen|Winter|Lang
-LIMONENGRUEN|Farbe|Neon|Sauer|Grell
+LIMONENGRÜN|Farbe|Neon|Sauer|Grell
 MARINEBLAU|Dunkel|Uniform|Matrose|Farbe
 ALTROSA|Zart|Pastell|Puder|Farbe
 PERLGRAU|Hell|Elegant|Schimmer|Farbe
 CREMEWEISS|Roh|Elfenbein|Knochen|Farbe
 HELLBLAU|Klar|Hell|Baby|Farbe
-DUNKELGRUEN|Dunkel|Glas|Flasche|Farbe
-OLIVGRUEN|Militär|Olive|Khaki|Farbe
+DUNKELGRÜN|Dunkel|Glas|Flasche|Farbe
+OLIVGRÜN|Militär|Olive|Khaki|Farbe
 PINK|Fuchsia|Grell|Barbie|Farbe
 FEUERROT|Intensiv|Flammen|Feuerwehr|Farbe
 LANGER ROCK|Knöchel|Hippie|Weit|Maxi
 KURZER ROCK|Mini|Knie|Beine|Sommer
 LANGER MANTEL|Winter|Wolle|Knie|Elegant
 LEGGINS|Hose|Elastisch|Fitness|Eng
-UNTERWAESCHE|Unterhose|Slip|BH|Drunter
-BETTWAESCHE|Laken|Kissenbezug|Bettdecke|Kissen
-DRECKWAESCHE|Korb|Waschmaschine|Flecken|Wäsche
+UNTERWÄSCHE|Unterhose|Slip|BH|Drunter
+BETTWÄSCHE|Laken|Kissenbezug|Bettdecke|Kissen
+DRECKWÄSCHE|Korb|Waschmaschine|Flecken|Wäsche
 DESIGNERMODE|Logo|Teuer|Exklusiv|Designer
 LOSLACHEN|Lachen|Explodieren|Lustig|Plötzlich
 KEINE EILE|Ruhe|Gelassen|Entspannt|Langsam
 KURZ VORBEI|Besuch|Kurz|Plaudern|Gesellschaft
-NICHT MOEGEN|Unsympathisch|Nicht ausstehen|Abneigung|Ablehnung
+NICHT MÖGEN|Unsympathisch|Igitt|Abneigung|Ablehnung
 UMKIPPEN|Ohnmacht|Zu Boden|Zusammenbrechen|Schlag
 KAJAL|Schminke|Strich|Lid|Schwarz
 ZETTEL STIFT|Notieren|Schreiben|Notizen|Zeichnen
 TONGESCHIRR|Topf|Kochtopf|Ton|Traditionell
 SCHACHTEL|Tabak|Zigaretten|Packung|Rauchen
 PUTZEIMER|Mopp|Wasser|Auswringen|Boden
-EISWUERFEL|Würfel|Getränk|Kalt|Gefrierfach
+EISSTÜCKE|Klirren|Getränk|Kalt|Gefrierfach
 BUDDELEIMER|Schaufel|Sand|Burg|Kinder
 DOPPELBETT|Zwei Personen|Paar|Groß|Hotel
 AUSZIEHBETT|Zwei Betten|Darunter|Kinder|Platzsparend
-HUEPFMATTE|Springen|Federn|Garten|Hüpfen
+HÜPFMATTE|Springen|Federn|Garten|Hüpfen
 LEDERSOFA|Leder|Wohnzimmer|Teuer|Sessel
 ENDURO|Schlamm|Sprünge|Gelände|Motorrad
 CITYRAD|Korb|Stadt|Gemütlich|Treten
@@ -384,11 +384,11 @@ LIEGEWAGEN|Schlafwagen|Nacht|Lange Reise|Abteil
 GEISTERBAHN|Kirmes|Angst|Fahrgeschäft|Monster
 STANDESAMT|Rathaus|Standesbeamter|Unterschreiben|Ohne Kirche
 KURZTRIP|Wochenende|Ausflug|Abschalten|Auszeit
-MAIBRUECKE|Feiertag|Frühling|Reise|Lang
+MAIBRÜCKE|Feiertag|Frühling|Reise|Lang
 RUMMEL|Kirmes|Park|Riesenrad|Achterbahn
 CHINESISCH|Frühlingsrolle|Reis|Stäbchen|Restaurant
-KINDERMENUE|Kinder|Nuggets|Spielzeug|Klein
-KAFFEE LIKOER|Nach dem Essen|Likör|Kaffee|Bar
+KINDERMENÜ|Kinder|Nuggets|Spielzeug|Klein
+KAFFEE LIKÖR|Nach dem Essen|Likör|Digestif|Bar
 BIER UND TAPA|Bier|Häppchen|Bar|Portion
 PULPO GALLEGO|Galicisch|Paprika|Brett|Kartoffeln
 SERRANO|Luftgetrocknet|Scheiben|Keule|Iberico
@@ -396,25 +396,25 @@ KOCHSCHINKEN|Gekocht|Sandwich|Scheiben|Rosa
 PAN TUMACA|Tomate|Katalonien|Öl|Brot
 FLAMENQUIN|Córdoba|Rolle|Paniert|Schinken
 HICKS|Erschrecken|Wasser|Luft anhalten|Mittel
-ENTSCHAERFEN|Herunterspielen|Beruhigen|Nicht schlimm|Relativieren
-NAEHEN|Nadel|Faden|Ohne Maschine|Fingerhut
+ENTSCHÄRFEN|Herunterspielen|Beruhigen|Nicht schlimm|Relativieren
+HANDNAHT|Nadel|Faden|Ohne Maschine|Fingerhut
 DEN SCHRITT|Entscheiden|Wagen|Springen|Bindung
 EIN ENGEL|Zauberhaft|Lieb|Süß|Liebenswert
-EIN PROFI|Genie|Maschine|Profi|Talent
+EIN PROFI|Genie|Maschine|Experte|Talent
 TOLLPATSCH|Ungeschickt|Kaputt|Linkisch|Katastrophe
-NERVTOETER|Lästig|Langweilig|Plage|Ermüdend
+NERVTÖTER|Lästig|Langweilig|Plage|Ermüdend
 KASPER|Lustig|Spaßvogel|Zum Lachen|Unsinn
 ANGSTHASE|Feigling|Angst|Ängstlich|Weglaufen
 SCHLAUBERGER|Schlau|Schnell|Gerissen|Intuitiv
-SCHWAETZER|Redselig|Klatschtante|Wiederholen|Papagei
+SCHWÄTZER|Redselig|Klatschtante|Wiederholen|Papagei
 HB BLEISTIFT|Prüfung|Grafit|Schreiben|Radiergummi
 RACKER|Frech|Unartig|Teufelchen|Schlingel
 TRANFUNZEL|Fade|Öde|Lahm|Ohne Pep
-SCHNAEPPCHEN|Gelegenheit|Billig|Angebot|Glück
+SONDERPREIS|Gelegenheit|Billig|Angebot|Rabatt
 EIN LUXUS|Privileg|Wunder|Toll|Teuer
 BARTHEKE|Barkeeper|Hocker|Bar|Anlehnen
 WIDERLICH|Fies|Abstoßend|Furchtbar|Hässlich
-LITERAT|Literatur|Philologie|Keine Zahlen|Geschichte
+LITERAT|Schriftsteller|Philologie|Keine Zahlen|Geschichte
 LANDMENSCH|Ländlich|Dorf|Natur|Bauernhof
 VERSCHWIEGEN|Geheimnis|Schweigen|Diskret|Vertrauen
 EINIG|Vereint|Gruppe|Gemeinsam|Mannschaft
@@ -425,16 +425,16 @@ DER HAMMER|Unglaublich|Wahnsinn|Bombe|Super
 EINE PLAGE|Lästig|Ärger|Langweilig|Störung
 EIN RUIN|Teuer|Kosten|Verlust|Pleite
 EINE BOMBE|Explosiv|Skandal|Sensation|Wow
-SUESS|Hübsch|Zärtlich|Niedlich|Goldig
+SÜSS|Hübsch|Zärtlich|Niedlich|Goldig
 EINE HEXE|Böse|Besen|Hexerin|Gemein
 AUFGEDREHT|Nervös|Aufgeregt|Energie|Elektrisch
 GESCHMACKLOS|Kitschig|Hässlich|Kitsch|Vulgär
 KLATSCHNASS|Nass|Durchweicht|Regen|Klitschnass
 WIE EINE KUH|Dick|Schwer|Groß|Weide
 REIBUNGSLOS|Leicht|Flüssig|Ohne Probleme|Seide
-KOENIGLICH|Verwöhnt|Luxus|Behandlung|Krone
+KÖNIGLICH|Verwöhnt|Luxus|Behandlung|Krone
 SACKVOLL|Betrunken|Blau|Wein|Fass
-TUETENSUPPE|Instant|Pulver|Nudeln|Schnell
+FERTIGSUPPE|Instant|Pulver|Nudeln|Schnell
 KLETTE|Anhänglich|Aufdringlich|Lästig|Haften
 SCHRUMPELIG|Runzelig|Alt|Trocken|Rosine
 ABIJAHR|Abi|Letztes|Gymnasium|Prüfung
@@ -449,10 +449,10 @@ UHRWERK|Präzise|Funktionieren|Schweizer|Perfekt
 WIE EIN KIND|Glücklich|Freude|Unschuldig|Froh
 BLITZSCHNELL|Schnell|Tempo|Gewitter|Flüchtig
 WIE EIN PFERD|Arbeiten|Viel|Tragen|Mühe
-WIE EIN LOEWE|Mutig|Raubtier|Brüllen|Kämpfen
+WIE EIN LÖWE|Mutig|Raubtier|Brüllen|Kämpfen
 STOLZ WIE PFAU|Stolz|Aufplustern|Angeben|Federn
 GRAPSCHER|Lange Finger|Tentakel|Aufdringlich|Acht
-TEDDYBAER|Groß|Haarig|Stark|Umarmung
+KUSCHELBÄR|Groß|Haarig|Stark|Umarmung
 VOYEUR|Gucken|Neugierig|Fenster|Spionieren
 WOLKE SIEBEN|Froh|Springen|Fröhlich|Glücklich
 WIE EIN ZOMBIE|Kein Schlaf|Müde|Schleppen|Untot
@@ -461,40 +461,40 @@ ALS OB NICHTS|Ruhig|Ignorieren|Normal|Gleichgültig
 WIE SARDINEN|Eng|U Bahn|Dose|Gedrängt
 MASSENWEISE|Viele|Plage|Reichlich|Ungeziefer
 SCHNAUZE VOLL|Satt|Müde|Haare|Ertragen
-BIS FUER IMMER|Abschied|Ewig|Erinnern|Immer
+BIS FÜR IMMER|Abschied|Ewig|Erinnern|Immer
 HASTA LA VISTA|Tschüss|Terminator|Ciao|Später
 IN DEN WOLKEN|Zerstreut|Träumen|Abwesend|Himmel
 AM LIMIT|Erschöpft|Finale|Fertig|Sterbend
 ERWERBSLOS|Ohne Job|Stütze|Amt|Gekündigt
 IN DEN WINDELN|Neuling|Anfänger|Baby|Unerfahren
-SPINDELDUERR|Dünn|Skelett|Abgemagert|Mager
+SPINDELDÜRR|Dünn|Skelett|Abgemagert|Mager
 IM NU|Schnell|Sofort|Moment|Augenblick
 GESCHMORTES|Eintopf|Topf|Kartoffeln|Soße
 NIE UND NIMMER|Niemals|Nein|Ablehnen|Auf keinen Fall
-NULL PLAN|Nichts|Nicht verstehen|Null|Keine Ahnung
+NULL PLAN|Nichts|Nicht verstehen|Ahnungslos|Keine Ahnung
 KEIN TROPFEN|Nichts|Trocken|Keiner|Leer
 KEIN WORT|Schweigen|Still|Geheimnis|Stumm
 GEWALTSAM|Kraft|Zwingen|Zwang|Sonst
-FUER LAU|Gratis|Frech|Ohne Zahlen|Schnorren
+FÜR LAU|Gratis|Frech|Ohne Zahlen|Schnorren
 EIGENE FAUST|Allein|Unabhängig|Ich lade ein|Ich zahle
 BRUTAL|Roh|Unvorsichtig|Übertrieben|Kraft
 HASTIG|Eilig|Rennen|Hektik|Schnell
-WIE FRUEHER|Traditionell|Altmodisch|Klassisch|Großeltern
+WIE FRÜHER|Traditionell|Altmodisch|Klassisch|Großeltern
 GERETTET|Sicher|Geschützt|Ohne Gefahr|Zuflucht
-BEREIT|Fertig|Fast|Vorbereitet|Moment
-MIT FAEUSTEN|Prügelei|Schläge|Gewalt|Boxen
-TAEGLICH|Alltäglich|Immer|Routine|Jeden Tag
-OFT|Häufig|Viele Male|Gewöhnlich|Öfter
-AB UND ZU|Ab und zu|Gelegentlich|Mal|Momente
+BEREIT|Fertig|Fast|Startklar|Moment
+MIT FÄUSTEN|Prügelei|Schläge|Gewalt|Boxen
+TÄGLICH|Alltäglich|Immer|Routine|Jeden Tag
+OFT|Häufig|Viele Male|Gewöhnlich|Meist
+AB UND ZU|Manchmal|Gelegentlich|Mal|Momente
 IM AUSTAUSCH|Tauschen|Gegenleistung|Bezahlung|Ausgleich
-DAFUER|Unterstützen|Ja|Stimmen|Pro
-MIT ABSICHT|Absicht|Gewollt|Mit Absicht|Bewusst
+DAFÜR|Unterstützen|Ja|Stimmen|Pro
+MIT ABSICHT|Vorsätzlich|Gewollt|Geplant|Bewusst
 TROTZKOPF|Trotz|Verlieren|Ärgern|Spiel
 FEHLTRITT|Stolpern|Fehler|Umknicken|Ausrutscher
-OEDE|Gelangweilt|Müßig|Langeweile|Gähnen
+TRIST|Gelangweilt|Müßig|Nichts los|Gähnen
 SCHLAMMIG|Schmutzig|Pfützen|Stiefel|Regen
 BUS ERWISCHEN|Haltestelle|Rennen|Bus|Rechtzeitig
-BIS SPAET|Nachteule|Nacht|Stunden|Spät
+BIS SPÄT|Nachteule|Nacht|Stunden|Party
 TOPAKTUELL|Mode|Trend|Neuheit|Aktuell
 BIS ZUM ENDE|Beenden|Nicht aufgeben|Ganz|Letzter
-WIE BESESSEN|Hektisch|Pausenlos|Verzweifelt|Besessen
+WIE BESESSEN|Hektisch|Pausenlos|Verzweifelt|Manisch

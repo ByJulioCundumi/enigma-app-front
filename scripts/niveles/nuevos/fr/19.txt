@@ -1,5 +1,5 @@
 FAIRE LES MAGS|Magasins|Centre commercial|Sacs|Vitrines
-TOURNEE BARS|Tapas|Demis|Tournée|Amis
+TOURNEE BARS|Tapas|Demis|Soirée|Amis
 COUCI COUCA|Moyen|Survivre|Comme ci|Tenir
 DEBORDE|Occupé|Stress|Pas le temps|Pressé
 OVERBOOKE|Occupé|Travail|Agenda plein|Pas le temps
@@ -24,7 +24,7 @@ JUS DE TOMATE|Rouge|Bloody Mary|Avion|Sel
 TARTE FRAISES|Chantilly|Rouge|Dessert|Anniversaire
 PAIN A L AIL|Pizzeria|Beurre|Grillé|Entrée
 PAIN PAYSAN|Rustique|Four à bois|Croûte|Traditionnel
-PAIN DUR|Dur|Pain perdu|Miettes|Vieux
+PAIN DUR|Dur|Baguette d'hier|Miettes|Vieux
 PAIN DE SEIGLE|Foncé|Céréale|Complet|Allemagne
 GLACE CREME|Blanc|Cornet|Été|Boule
 SANDWICH PORC|Baguette|Échine|Poivrons|Bar
@@ -51,23 +51,23 @@ TABLE BILLARD|Queue|Boules|Tapis|Vert
 SALLE DE BAINS|Douche|Lavabo|WC|Miroir
 CHEMISE SOIE|Doux|Élégant|Brillant|Tissu fin
 UNE PIECE|Piscine|Nager|Plage|Été
-HABIT TORERO|Torero|Broderie|Arène|Or
+HABIT TORERO|Matador|Broderie|Arène|Or
 ROBE DE MARIEE|Mariage|Blanc|Voile|Autel
 TENUE PLONGEE|Néoprène|Mer|Plonger|Scaphandre
-TENUE SOIREE|Étiquette|Soirée|Élégant|Nœud papillon
+TENUE SOIREE|Étiquette|Smoking|Élégant|Nœud papillon
 SOIREE CINEMA|Pop corn|Canapé|Film|Plaid
 VISITES|Hôpital|Patients|Horaire|Famille
 FERMETURE|Magasin|Bar|Dernier|Rideau
 STATION TAXI|Voitures|Attendre|Queue|Lumière verte
-BILLET SIMPLE|Voyage|Sans retour|Train|Billet
-BARRIERES|Train|Barrière|Voie|Croisement
+BILLET SIMPLE|Voyage|Sans retour|Train|Un seul trajet
+BARRIERES|Train|Passage à niveau|Voie|Croisement
 PANNEAU STOP|Octogone|Rouge|S arrêter|Circulation
 SIGNE DE VIE|Nouvelles|Réapparaître|Appeler|Disparu
 ARENES|Corrida|Taureau|Sable|Gradins
 CENTRE TABLE|Fleurs|Décor|Banquet|Décoration
 SEJOUR|Canapé|Télé|Salon|Famille
 SALLE CINEMA|Fauteuils|Écran|Pop corn|Noir
-SALLE REUNION|Réunion|Bureau|Grande table|Direction
+SALLE REUNION|Ordre du jour|Bureau|Grande table|Direction
 SALLE TRAVAIL|Bébé|Hôpital|Sage femme|Naître
 SALLE FETES|École|Scène|Remise|Chaises
 SALLE MARIAGE|Banquet|Mariés|Danse|Invités
@@ -76,7 +76,7 @@ MAS|Rural|Week end|Potager|Cheminée
 MAISON DE FOUS|Chaos|Désordre|Cris|Bazar
 MONT DE PIETE|Bijoux|Prêt|Gage|Argent
 BOUTIQUE MODE|Cabine|Cintres|Taille|Soldes
-FERIA AVRIL|Avril|Robe flamenca|Casetas|Sévillanes
+FERIA AVRIL|Séville|Robe flamenca|Casetas|Sévillanes
 COURS DE DANSE|Salsa|Pas|Partenaire|Académie
 COURS DE PIANO|Touches|Partition|Gammes|Professeure
 PROF DE MATHS|Nombres|Équations|Tableau|Lycée
@@ -89,7 +89,7 @@ LETTRE NOEL|Jouets|Décembre|Enfants|Demander
 ROMAN D AMOUR|Romantique|Passion|Livre|Fin heureuse
 JEU DE SOCIETE|Plateau|Dés|Pions|Famille
 TOUR DE MAIN|Magie|Truc|Magicien|Cartes
-SCOOTER MER|Mer|Vitesse|Vagues|Scooter des mers
+SCOOTER MER|Mer|Vitesse|Vagues|Jet ski
 JEU DE ROLE|Personnage|Dés|Dragons|Partie
 JEUX LUMIERE|Spectacle|Couleurs|Fête|Scène
 SERVICE A THE|Théière|Tasses|Plateau|Porcelaine
@@ -100,14 +100,14 @@ COURT TENNIS|Filet|Raquette|Terre battue|Ligne
 PISTE GLACE|Patiner|Froid|Lames|Hiver
 PISTE PADEL|Vitres|Raquette|Double|Balle
 PISTE DE SKI|Neige|Télésiège|Montagne|Descente
-CIRCUIT KART|Petites voitures|Circuit|Casque|Course
+CIRCUIT KART|Petites voitures|Pilote|Casque|Course
 BOULE DE FEU|Flammes|Sort|Météore|Mage
 BOULE DE GLACE|Cornet|Pot|Parfum|Été
 BOULE DE POILS|Chat|Vomir|Toilettage|Animal
 COUPE GLACEE|Dessert|Chantilly|Coulis|Longue cuillère
 COUPE DE CAVA|Bulles|Trinquer|Réveillon|Fêter
 FAITE|Branches|Feuilles|Ombre|Haut
-COUP SOLEIL|Été|Soleil|Vertige|Insolation
+COUP SOLEIL|Été|Chaleur|Vertige|Insolation
 QUINTE DE TOUX|Gorge|Tousser|S étouffer|Soudain
 CRISE D ASTHME|Inhalateur|Respirer|Poumons|Essoufflé
 MAL AUX PIEDS|Chaussures|Marcher|Talons|Fatigue
@@ -158,13 +158,13 @@ CREME FROMAGE|Crème|Tartine|Bagel|Doux
 FROMAGE FONDU|Coulant|Fils|Pizza|Gratiné
 SAUCE ROSE|Crevettes|Rose|Mayonnaise|Ketchup
 SAUCE VERTE|Persil|Merlu|Palourdes|Basque
-SAUCE PIMENT|Piment|Tabasco|Ça pique|Feu
+SAUCE PIMENT|Piquant|Tabasco|Ça pique|Feu
 SAUCE SOJA|Sushi|Salée|Foncée|Chinoise
-SAUCE BLANCHE|Lasagnes|Farine|Lait|Blanche
+SAUCE BLANCHE|Lasagnes|Farine|Lait|Béchamel
 BISCUIT MARIA|Petit déjeuner|Tremper|Rond|Café au lait
-VIN ROUGE|Raisin noir|Bordeaux|Rouge|Verre
-VIN BLANC|Poisson|Frais|Raisin blanc|Verre
-VIN ROSE|Été|Rose|Frais|Provence
+VIN ROUGE|Raisin noir|Bordeaux|Tanins|Verre
+VIN BLANC|Poisson|Frais|Chardonnay|Verre
+VIN ROSE|Été|Apéro|Frais|Provence
 VIN DOUX|Dessert|Muscat|Liqueur|Petit verre
 VIN MAISON|Menu|Pichet|Pas cher|Restaurant
 VIN CHAUD|Noël|Épices|Cannelle|Marché
@@ -174,25 +174,25 @@ THE NOIR|Anglais|Théine|Fort|Sachet
 THE ROUGE|Pu erh|Maigrir|Infusion|Chine
 THE AU LAIT|Angleterre|Goûter|Tasse|Cinq heures
 THE GLACE|Citron|Froid|Été|Canette
-THE MENTHE|Maroc|Maure|Menthe|Verre
+THE MENTHE|Maroc|Maure|Feuilles|Verre
 MATCHA|Vert|Poudre|Japon|Fouet
-FRERE D AME|Intime|Frère|Confiance|Toujours
+FRERE D AME|Intime|Meilleur ami|Confiance|Toujours
 AMI INTIME|Confident|Proche|Secrets|Meilleur
 PETIT AMI|Présenter|Famille|Sérieux|Engagement
 FILS AINE|Premier né|Premier|Héritier|Frères
 BENJAMIN|Petit|Dernier|Cadet|Chouchou
-ENFANT MILIEU|Sandwich|Milieu|Oublié|Trois enfants
+ENFANT MILIEU|Sandwich|Entre deux|Oublié|Trois enfants
 FILS ADOPTIF|Adoption|Famille|Accueil|Papiers
 FILS A PAPA|Riche|Gâté|Bourge|Héritage
 PERE SOLO|Seul|Éducation|Papa|Famille
 MERE SOLO|Seule|Éducation|Maman|Famille
 MERE COURAGE|Battante|Vaillante|Enfants|Sacrifice
-LA COURONNE|Roi|Reine|Couronne|Palais
+LA COURONNE|Roi|Reine|Trône|Palais
 PERSONNE AGEE|Vieillard|Retraité|Respect|Siège
-JEUNES|Jeunesse|Ados|Mode|Boîte
+JEUNES|Lycéens|Ados|Mode|Boîte
 BAD BOY|Rebelle|Blouson|Moto|Danger
 ENFANT GATE|Pourri gâté|Caprices|Colère|Mal élevé
-PETIT GENIE|Génie|Talent|Précoce|Mozart
+PETIT GENIE|Enfant|Talent|Précoce|Mozart
 GRAND ENFANT|Immature|Jeux|Adulte|Puéril
 PLEURNICHARD|Pleurs|Nuit|Tétine|Caprice
 CHIEN GUIDE|Aveugle|Harnais|Aide|Labrador
@@ -202,17 +202,17 @@ CHIEN POLICE|Flair|Drogue|Agent|Dressé
 CHIEN CHASSE|Fusil|Lièvre|Piste|Épagneul
 CHAT PERSAN|Poils longs|Nez écrasé|Élégant|Race
 CHAT SIAMOIS|Yeux bleus|Race|Thaïlande|Miaou
-CHAT SAUVAGE|Sauvage|Forêt|Lynx|Félin
+CHAT SAUVAGE|Moustaches|Forêt|Lynx|Félin
 CHAT BOTTE|Conte|Chapeau|Épée|Shrek
-LOISIRS|Loisir|Hobby|Repos|Vacances
+LOISIRS|Passe temps|Hobby|Repos|Vacances
 TEMPS MORT|Basket|Pause|Entraîneur|Tableau
 RAB|Ajouté|Minutes|Égalité|Fin
 TEMPS REEL|En direct|Instantané|Maintenant|En ligne
-TEMPS RECORD|Très vite|Record|Vitesse|Court
+TEMPS RECORD|Très vite|Chronomètre|Vitesse|Court
 PASSAGE AN|Raisins|Minuit|Réveillon|Trinquer
 FIN MOIS|Salaire|Fauché|Difficile|Trente
 FIN DE FETE|Dernier|Clôture|Feux|Adieu
-TEMPS PARTIEL|Matinées|Contrat|Partiel|Quatre heures
+TEMPS PARTIEL|Matinées|Contrat|Moitié du salaire|Quatre heures
 QUART DE KILO|Grammes|Poids|Charcuterie|Quart
 PREMIER JOUR|Début|Trac|Rentrée|École
 PREMIER AMOUR|Jeunesse|Baiser|Papillons|Inoubliable
@@ -232,16 +232,16 @@ SATURE|Plein à craquer|Foule|Rempli|Comble
 PLEIN DE VIE|Énergie|Joyeux|Actif|Vif
 SE DESABONNER|Annuler|Salle de sport|Abonnement|Partir
 FOU A LIER|Cinglé|Timbré|Dingue|Camisole
-FOU AMOUREUX|Amoureux|Passion|Béguin|Cœur
+FOU AMOUREUX|Coup de foudre|Passion|Béguin|Cœur
 S INSTALLER|Meubles|Indépendance|Décorer|Déménager
 BATTRE CREME|Fouetter|Fouet|Pâtisserie|Chantilly
 FAIRE BOUCAN|Bruit|Vacarme|Tapage|Raffut
 SEMER LE BAZAR|Confusion|Bazar|Problème|Chaos
-FAIRE CRECHE|Noël|Santons|Bergers|Étable
+FAIRE CRECHE|Noël|Santons|Bergers|Décembre
 PRENDRE SIEGE|Réserver|Premier rang|Place|Occuper
-ARRETER TAXI|Main|Rue|Arrêter|Course
+ARRETER TAXI|Main|Rue|Lever le bras|Course
 S ENRHUMER|Rhume|Manteau|Courant d air|Grelotter
-POIGNEE MAIN|Salut|Accord|Poignée|Marché
+POIGNEE MAIN|Salut|Accord|Serrer|Marché
 SE LA PETER|Frimer|Crâneur|Prétentieux|Important
 SE GATER|Caprice|Dépenser|S offrir|Récompense
 ATTEINDRE PIC|Maximum|Limite|Record|Sommet
@@ -251,14 +251,14 @@ MER CALME|Tranquille|Sans vagues|Lisse|Plate
 MER AGITEE|Vagues|Vent|Drapeau jaune|Houle
 HOULE DE FOND|Tension|Vagues|Arrière plan|Problèmes
 BRUME EPAISSE|Brume|On ne voit rien|Route|Gris
-PLUIE FINE|Crachin|Petite pluie|Gouttes|Bretagne
+PLUIE FINE|Crachin|Bruine|Gouttes|Bretagne
 BRAS CASSE|Plâtre|Fracture|Écharpe|Os
 PIEDS PLATS|Semelles|Voûte|Démarche|Podologue
 LEVRE FENDUE|Coup|Blessure|Bagarre|Sang
 VOIE DE BUS|Bus|Taxi|Ligne|Interdit aux voitures
 ESPACE VERT|Parc|Arbres|Pelouse|Nature
 ROUTE BARREE|Travaux|Barrière|Déviation|Police
-RECRE|Cour|Goûter|Jouer|École
+RECRE|Cour|Goûter|Jouer|Cloche
 NOTE MOYENNE|Bulletin|Notes|Trimestre|Calcul
 NOTE MINIMALE|Université|Bac|Filière|Seuil
 JOUR CHOME|Fête|Congé|Pont|Calendrier
@@ -272,17 +272,17 @@ VOCAL|Enregistrer|Répondeur|Écouter|Audio
 LONG VOCAL|WhatsApp|Minutes|Pénible|Écouter
 GROUPE AMIS|Messages|Amis|Sourdine|Notifications
 COCHES BLEUES|Bleu|Lu|WhatsApp|Vu
-FLASH INFO|Info|Urgent|Flash|Journal
+FLASH INFO|Info|Urgent|Radio|Journal
 FAKE NEWS|Rumeur|Mensonge|Réseaux|Infox
 BONNES ONDES|Ambiance|Positif|Joie|Bonne vibe
 BON GOUT|Élégance|Style|Classe|Déco
 BEAU PARTI|Prétendant|Célibataire|Riche|Mari
 COUP D OEIL|Viser juste|Vue|Intuition|Choisir
 GROS MANGEUR|Gourmand|Appétit|Tout|Manger
-BELLE LIGNE|Corps|Ligne|Svelte|Séduisant
+BELLE LIGNE|Corps|Mince|Svelte|Séduisant
 BON CHEMIN|Pèlerin|Compostelle|Salut|Coquille
 BON ACCUEIL|Gentillesse|Respect|Attention|Courtoisie
-MAIN SURE|Ferme|Chirurgien|Main|Précision
+MAIN SURE|Ferme|Chirurgien|Sans trembler|Précision
 ENDURANCE|Résistance|Coureur|Marathon|Tenir
 BONNE JOURNEE|Salut|Matin|Soleil|Au revoir
 MAUVAIS PAS|Peine|Dur moment|Passer|Épreuve
@@ -299,12 +299,12 @@ BRAVES GENS|Gentil|Bon|Noble|Aimable
 BONNE MINE|Appétissant|Aspect|Bon|Prometteur
 BONNE SERIE|Chance|Suite|Gagner|Moment
 MAIN VERTE|Jardin|Talent|Plantes|Doué
-A RAS BORD|Plein|Bord|Débordant|Rempli
+A RAS BORD|Plein|Déborder|Débordant|Rempli
 BELLE PLUME|Calligraphie|Lisible|Jolie|Écrire
 BONNE MEMOIRE|Se souvenir|Données|Éléphant|Tête
 BONNE FOI|Sincère|Intention|Honnête|Innocence
 BELLE VIE|Bien vivre|Luxe|Profiter|Détente
-BONNE FORME|Athlète|Sport|Fort|En bonne santé
+BONNE FORME|Athlète|Sport|Fort|Santé
 BONNE IDEE|Trouvaille|Ampoule|Génial|Eurêka
 SOUPE AU LAIT|Mauvaise humeur|Colère|Rage|Grognon
 MAUVAISE MINE|Pâle|Malade|Cernes|Teint
@@ -315,9 +315,9 @@ NUIT AGITEE|Insomnie|Cauchemars|Sans dormir|Veille
 VISER MAL|Rater|Cible|Tir|À côté
 MAUVAIS GENIE|Corrompre|Malheur|Malice|Entraîner
 MAUVAIS SANG|Rancune|Méchanceté|Haine|Fiel
-SALE COUP|Trahison|Crasse|Coup bas|Vacherie
-DOS VOUTE|Dos|Voûté|S asseoir|Douleur
-DROIT DEVANT|Sans tourner|Devant|Direction|Rue
+SALE COUP|Trahison|Crasse|Méchanceté|Vacherie
+DOS VOUTE|Dos|Bossu|S asseoir|Douleur
+DROIT DEVANT|Sans tourner|Tout droit|Direction|Rue
 SOLDEUR|Bon marché|Bazar|Tout|Discount
 ALLAITER|Bébé|Sein|Téter|Mère
 TOUT OUIE|Écouter|Attentif|Raconte|Concentré
@@ -345,14 +345,14 @@ VIEUX ROSE|Doux|Pastel|Poudré|Couleur
 GRIS PERLE|Clair|Élégant|Nacré|Couleur
 BLANC CASSE|Écru|Ivoire|Os|Couleur
 AZUR|Céleste|Clair|Bébé|Couleur
-VERT FONCE|Foncé|Verre|Bouteille|Couleur
-VERT OLIVE|Militaire|Olive|Kaki|Couleur
+VERT FONCE|Sapin|Verre|Bouteille|Couleur
+VERT OLIVE|Militaire|Martini|Kaki|Couleur
 ROSE BONBON|Fuchsia|Criard|Barbie|Couleur
 ROUGE FEU|Intense|Flammes|Pompier|Couleur
 JUPE LONGUE|Chevilles|Hippie|Ample|Maxi
 JUPE COURTE|Mini|Genou|Jambes|Été
 MANTEAU LONG|Hiver|Laine|Genoux|Élégant
-COLLANT SPORT|Collant|Élastique|Sport|Moulant
+COLLANT SPORT|Legging|Élastique|Sport|Moulant
 DESSOUS|Caleçon|Culotte|Soutien gorge|Lingerie
 LINGE DE LIT|Draps|Housse|Couette|Oreiller
 LINGE A LAVER|Panier|Machine|Taches|Lessive
@@ -365,8 +365,8 @@ TOMBER RAIDE|Évanouissement|Par terre|S effondrer|Coup
 CRAYON KHOL|Maquillage|Trait|Paupière|Noir
 PAPIER CRAYON|Noter|Écrire|Notes|Dessiner
 POT EN TERRE|Cocotte|Marmite|Argile|Traditionnel
-PAQUET CLOPES|Tabac|Cigarettes|Paquet|Fumer
-SEAU ESSOREUR|Serpillière|Eau|Essoreur|Sol
+PAQUET CLOPES|Tabac|Cigarettes|Vingt|Fumer
+SEAU ESSOREUR|Serpillière|Eau|Balai|Sol
 CUBE GLACE|Cube|Boisson|Froid|Congélateur
 SEAU DE PLAGE|Pelle|Sable|Château|Enfants
 LIT DOUBLE|Deux personnes|Couple|Grand|Hôtel
@@ -393,15 +393,15 @@ DEMI ET TAPA|Bière|Apéro|Bar|Portion
 POULPE|Galicien|Paprika|Planche|Pommes de terre
 JAMBON CRU|Sec|Tranches|Pata|Ibérique
 JAMBON BLANC|Cuit|Sandwich|Tranches|Rose
-PAN TOMATE|Tomate|Catalogne|Huile|Tartine
+PAN TOMATE|Ail|Catalogne|Huile|Tartine
 FLAMENQUIN|Cordoue|Roulé|Pané|Jambon
 STOP HOQUET|Peur|Eau|Retenir son souffle|Remède
 DEDRAMATISER|Minimiser|Calmer|Pas si grave|Relativiser
 COUDRE MAIN|Aiguille|Fil|Sans machine|Dé
 SAUTER LE PAS|Se décider|Oser|Se lancer|Engagement
-UN ANGE|Charmant|Gentil|Adorable|Ange
+UN ANGE|Charmant|Gentil|Adorable|Ailes
 UN CRACK|Génie|Machine|Phénomène|Doué
-EMPOTE|Gauche|Casser|Empoté|Catastrophe
+EMPOTE|Gauche|Casser|Maladroit|Catastrophe
 CASSE PIEDS|Pénible|Ennuyeux|Lourd|Fatigant
 RIGOLO|Drôle|Blagueur|Faire rire|Bêtises
 TROUILLARD|Lâche|Peur|Peureux|Fuir
@@ -413,7 +413,7 @@ RABAT JOIE|Fade|Ennuyeux|Éteint|Sans étincelle
 UNE AFFAIRE|Bon plan|Pas cher|Promo|Chance
 UN LUXE|Privilège|Merveille|Exceptionnel|Cher
 COMPTOIR BAR|Barman|Tabouret|Zinc|S accouder
-DEGOUTANT|Horrible|Dégoûtant|Infect|Nul
+DEGOUTANT|Horrible|Beurk|Infect|Nul
 LITTERAIRE|Littérature|Lettres|Pas les chiffres|Histoire
 CAMPAGNARD|Rural|Village|Nature|Ferme
 BOUCHE COUSUE|Secret|Se taire|Discret|Confiance
@@ -441,11 +441,11 @@ TERMINALE|Bac|Dernière année|Lycée|Examen
 ROUGE TOMATE|Rouge|Honte|Rougir|Écarlate
 TREMBLOTANT|Nerveux|Trembler|Gelée|Peur
 SOUCHE|Dormir|Profond|Bois|Ronfler
-GROS COCHON|Sale|Cochon|Goinfre|Désordonné
+GROS COCHON|Sale|Boue|Goinfre|Désordonné
 CANON|Beau|Séduisant|Bombe|Super
 MYOPE|Aveugle|Ne pas voir|Lunettes|Sous terre
 PILE A L HEURE|Ponctuel|Exact|Pile|Fixe
-PRECIS|Précis|Marcher|Suisse|Parfait
+PRECIS|Exact|Marcher|Suisse|Parfait
 COMME UN GAMIN|Heureux|Joie|Innocent|Content
 EN UN ECLAIR|Rapide|Vitesse|Orage|Fugace
 BOSSER DUR|Travailler|Beaucoup|Porter|Effort
@@ -463,7 +463,7 @@ PULLULER|Beaucoup|Fléau|Abondant|Bestioles
 RAS LE BOL|Marre|Fatigué|Cheveux|Supporter
 A JAMAIS|Adieu|Pour toujours|Éternel|Souvenir
 HASTA LA VISTA|Adieu|Terminator|Ciao|Plus tard
-TETE EN L AIR|Distrait|Rêver|Tête en l air|Ciel
+TETE EN L AIR|Distrait|Rêver|Étourdi|Ciel
 A BOUT|Épuisé|Fin|Fini|Mourant
 CHOMEUR|Sans emploi|Pôle emploi|Allocation|Licencié
 DEBUTANT|Novice|Bleu|Bébé|Sans savoir
@@ -474,24 +474,24 @@ SURTOUT PAS|Jamais|Non|Pas question|Refuser
 QUE DALLE|Rien|Pas compris|Zéro|Aucune idée
 PAS UNE GOUTTE|Rien|Sec|Aucune|Vide
 PAS UN MOT|Silence|Se taire|Secret|Muet
-PAR LA FORCE|Force|Obliger|Violence|Sinon
+PAR LA FORCE|Contrainte|Obliger|Violence|Sinon
 GRATOS|Gratuit|Culot|Sans payer|Resquiller
 A MON COMPTE|Seul|Indépendant|J invite|Je paie
 BRUTALEMENT|Brutal|Sans soin|Excessif|Force
-VITE FAIT|Vite|En courant|Pressé|Rapide
+VITE FAIT|Bâclé|En courant|Pressé|Rapide
 A L ANCIENNE|Traditionnel|Comme avant|Classique|Grands parents
-HORS DE DANGER|Sûr|Protégé|Hors danger|Abri
-PARE|Préparé|Presque|Prêt|Moment
-AUX POINGS|Bagarre|Poings|Violence|Marteau
+HORS DE DANGER|Sûr|Protégé|Sauvé|Abri
+PARE|Équipé|Presque|Prêt|Moment
+AUX POINGS|Bagarre|Boxe|Violence|Marteau
 TOUS LES JOURS|Quotidien|Toujours|Routine|Chaque jour
-FREQUEMMENT|Fréquent|Plusieurs fois|Habituel|Régulièrement
+FREQUEMMENT|Fréquent|Plusieurs fois|Habituel|Chaque semaine
 PAR MOMENTS|Parfois|Intermittent|De temps en temps|Instants
-EN ECHANGE|Troc|Échange|Paiement|Compensation
+EN ECHANGE|Troc|Contre|Paiement|Compensation
 POUR|Soutenir|Oui|Voter|Pro
 DELIBEREMENT|Intention|Délibéré|Volontairement|Exprès
 PERDANT|Colère|Perdre|S énerver|Jeu
 FAUX PAS|Trébucher|Erreur|Se tordre|Glissade
-MORT D ENNUI|Ennuyé|Désœuvré|Ennui|Oisif
+MORT D ENNUI|Ennuyé|Désœuvré|Bâiller|Oisif
 BOUEUX|Sale|Flaques|Bottes|Pluie
 CHOPER BUS|Arrêt|Courir|Bus|À temps
 JUSQU A TARD|Veiller|Nuit|Heures|Tard

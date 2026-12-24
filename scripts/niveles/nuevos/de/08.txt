@@ -61,7 +61,7 @@ MOSKITONETZ|Netz|Bett|Stiche|Malaria
 THEKE|Laden|Verkäufer|Bar|Bedienen
 KLAPPMESSER|Tasche|Schweizer|Klinge|Klappbar
 WASCHBECKEN|Wasser|Waschen|Schüssel|Füße
-STRANDSCHIRM|Sonne|Strand|Schatten|Sand
+STRANDSCHIRM|Sonne|Strand|Schatten|Meer
 HAARSPANGE|Haare|Klammer|Schwarz|Dünn
 EINSTECKKAMM|Haare|Flamenco|Mantilla|Zierde
 KELTER|Pressen|Trauben|Wein|Presse
@@ -110,7 +110,7 @@ KITESURFEN|Drachen|Brett|Wind|Sprünge
 SOFTBALL|Schläger|Ball|Baseball|Werfen
 MOTOCROSS|Motorrad|Schlamm|Sprünge|Strecke
 RALLYE|Auto|Beifahrer|Schotter|Dakar
-KART|Rennstrecke|Klein|Rennen|Kartbahn
+KART|Rennstrecke|Klein|Rennen|Lenkrad
 FELSKLETTERN|Fels|Seil|Wand|Griffe
 HÖHLENKUNDE|Höhlen|Lampe|Helm|Erkunden
 SKYDIVING|Flugzeug|Springen|Freier Fall|Fallschirm
@@ -143,12 +143,12 @@ TRENNUNG|Scheidung|Paar|Verlassen|Schlussmachen
 SKAPULA|Rücken|Knochen|Schulterblatt|Arm
 SCHIENBEIN|Bein|Knochen|Tibia|Wadenbein
 WADENBEIN|Bein|Knochen|Dünn|Knöchel
-GESÄSS|Po|Sitzen|Gesäßmuskel|Hintern
+GESÄSS|Po|Sitzen|Stuhl|Hintern
 KEHLKOPF|Hals|Stimme|Stimmbänder|Adamsapfel
 GALLENBLASE|Galle|Steine|Leber|Organ
 HORNHAUT|Auge|Durchsichtig|Linse|Transplantation
 ZÄPFCHEN|Hals|Hängend|Gaumen|Rachen
-BAND|Knie|Riss|Kreuzband|Gelenk
+BAND|Knie|Riss|Sehne|Gelenk
 PACEMAKER|Herz|Schlag|Elektrisch|Implantat
 INHALATOR|Asthma|Atmen|Spray|Lunge
 ANTIBIOTIKUM|Infektion|Bakterien|Penicillin|Rezept
@@ -172,12 +172,12 @@ DIAGONALE|Linie|Schräg|Ecke|Quadrat
 WINKEL|Neunzig Grad|Geodreieck|Ecke|Senkrecht
 FLUOR|Zähne|Zahnpasta|Gas|Element
 ARGON|Edelgas|Element|Glühbirne|Träge
-KALIUM|Banane|Element|K|Mineral
+KALIUM|Banane|Element|Elektrolyt|Mineral
 SILIZIUM|Chip|Valley|Sand|Element
-BETON|Zement|Bau|Stahlbeton|Grau
+BETON|Zement|Bau|Mischer|Grau
 ASPHALT|Straße|Schwarz|Teer|Fahrbahn
 FENSTERGLAS|Fenster|Durchsichtig|Zerbrechen|Glaser
-SATINSTOFF|Stoff|Glänzend|Seidig|Glatt
+SATINSTOFF|Stoff|Glänzend|Seidig|Bettwäsche
 KOBALT|Blau|Metall|Element|Akku
 MAGNESIUM|Mineral|Element|Krämpfe|Metall
 TALKUM|Puder|Baby|Weich|Mineral
@@ -210,7 +210,7 @@ PANCETTA|Schwein|Speck|Bacon|Fett
 KEFIR|Milch|Fermentiert|Joghurt|Getränk
 HAFERFLOCKEN|Getreide|Hafer|Frühstück|Nüsse
 SCHNITTLAUCH|Grün|Zwiebel|Kraut|Fein
-GRÜNE BOHNE|Grün|Bohne|Gemüse|Dünn
+GRÜNE BOHNE|Grün|Schote|Gemüse|Dünn
 BLÄTTERTEIG|Teig|Schichten|Butter|Croissant
 MOUSSE|Schokolade|Schaum|Dessert|Luftig
 FLAN|Dessert|Form|Karamell|Eier
@@ -235,7 +235,7 @@ MARSEILLE|Frankreich|Hafen|Mittelmeer|Bouillabaisse
 LYON|Frankreich|Gastronomie|Rhone|Lichter
 NIZZA|Frankreich|Riviera|Côte d'Azur|Promenade
 MÜNCHEN|Deutschland|Bier|Oktoberfest|Bayern
-HAMBURG|Deutschland|Hafen|Elbe|Hamburger
+HAMBURG|Deutschland|Hafen|Elbe|Reeperbahn
 FRANKFURT|Deutschland|Banken|Würstchen|Wolkenkratzer
 SALZBURG|Österreich|Mozart|Festspiele|Alpen
 DUBROVNIK|Kroatien|Stadtmauer|Adria|Game of Thrones

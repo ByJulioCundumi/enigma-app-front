@@ -47,7 +47,7 @@ BERE TE|Tazzina|Londra|Bustina|Limone
 PUZZA DI FUMO|Fuoco|Tabacco|Camino|Vestiti
 NUOVO TAGLIO|Parrucchiere|Specchio|Forbici|Sorpresa
 NEL DESERTO|Cammello|Sabbia|Sete|Oasi
-OGGI CHIUSO|Cartello|Negozio|Domenica|Porta
+OGGI CHIUSO|Cartello|Negozio|Domenica|Domani apriamo
 NON URLARE|Orecchio|Biblioteca|Silenzio|Rabbia
 MANGIA ZUPPA|Cucchiaio|Piatto|Inverno|Caldo
 FOTOTESSERA|Serio|Passaporto|Cabina|Sfondo bianco
@@ -337,7 +337,7 @@ LUCE DI NOTTE|Faro|Lucciola|Lampione|Luna
 A TAVOLA UNITI|Famiglia|Parlare|Domenica|Amici
 IN INVERNO|Neve|Cappotto|Camino|Freddo
 PASSI IN NEVE|Stivali|Impronta|Freddo|Silenzio
-MANGIA PASTA|Italia|Forchetta|Pomodoro|Formaggio
+MANGIA PASTA|Italia|Forchetta|Pomodoro|Arrotolare
 BEN VESTITO|Cravatta|Abito|Matrimonio|Elegante
 A PARIGI|Torre|Croissant|Museo|Amore
 LUCE DEL SOLE|Mattina|Finestra|Caldo|Estate

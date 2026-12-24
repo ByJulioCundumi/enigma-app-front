@@ -57,7 +57,7 @@ HERVIR AGUA|Burbujas|Cien grados|Cazo|Pasta
 PELAR PATATAS|Cuchillo|Piel|Cocina|Tortilla
 BATIR HUEVOS|Tenedor|Tortilla|Bol|Yemas
 FREIR HUEVO|Sartén|Aceite|Yema|Puntilla
-UNTAR PAN|Mantequilla|Cuchillo|Tostada|Mermelada
+UNTAR PAN|Mantequilla|Cuchillo|Tostada|Rebanada
 EXPRIMIR|Naranja|Zumo|Apretar|Limón
 RALLAR QUESO|Rallador|Pasta|Pizza|Gratinar
 PROBAR SOPA|Cuchara|Sabor|Caliente|Soplar
@@ -94,7 +94,7 @@ CERRAR PUERTA|Llave|Salir|Pomo|Cerrojo
 ABRIR VENTANA|Aire|Ventilar|Calor|Cristal
 TOCAR TIMBRE|Ding dong|Puerta|Visita|Botón
 COPIA DE LLAVE|Cerrajero|Duplicado|Llavero|Puerta
-VENTANAL|Ventana|Grande|Luz|Cristal
+VENTANAL|Vistas|Grande|Luz|Cristal
 MOSQUITERA|Mosquitos|Ventana|Red|Verano
 MOQUETA|Suelo|Alfombra|Hotel|Pelusa
 ALARGADOR|Enchufe|Cable|Lejos|Regleta
@@ -216,7 +216,7 @@ RAYO LASER|Luz|Rojo|Ciencia ficción|Pistola
 NAVE ESPACIAL|Espacio|Astronauta|Cohete|Galaxia
 SISTEMA SOLAR|Planetas|Sol|Órbita|Tierra
 CUENTA ATRAS|Diez|Cero|Despegue|Año Nuevo
-INVENTO|Inventor|Idea|Patente|Nuevo
+INVENTO|Edison|Idea|Patente|Nuevo
 EXPERIMENTO|Laboratorio|Probar|Científico|Probeta
 FORMULA|Matemáticas|Química|Agua|Ecuación
 MEDIA NARANJA|Pareja|Amor|Alma gemela|Fruta
@@ -250,7 +250,7 @@ PONER MUSICA|Canción|Altavoz|Bailar|Lista
 IR DE COMPRAS|Tiendas|Bolsas|Ropa|Centro comercial
 IR DE TAPAS|Bar|Cañas|Amigos|Raciones
 IR DE VIAJE|Maleta|Vacaciones|Avión|Destino
-IR DE PICNIC|Campo|Mantel|Cesta|Bocadillos
+IR DE PICNIC|Campo|Mantel|Cesta|Hormigas
 IR A LA PLAYA|Arena|Mar|Toalla|Verano
 IR AL GIMNASIO|Pesas|Ejercicio|Sudar|Cuota
 IR AL COLE|Mochila|Niños|Clase|Mañana
@@ -321,7 +321,7 @@ MANGUITOS|Brazos|Piscina|Flotar|Niño
 GAFAS DE BUCEO|Agua|Ojos|Bucear|Tubo
 CUBO Y PALA|Playa|Arena|Niño|Castillo
 TOMAR EL SOL|Playa|Toalla|Moreno|Crema
-DARSE UN BAÑO|Bañera|Mar|Piscina|Agua
+DARSE UN BAÑO|Bañera|Mar|Piscina|Patito de goma
 ACAMPAR|Tienda|Saco|Monte|Hoguera
 HACER FUEGO|Leña|Mechero|Campamento|Chispa
 BOTAS DE AGUA|Lluvia|Charcos|Goma|Pies
@@ -478,7 +478,7 @@ DEJARSE BARBA|Hombre|Pelo|Cara|Sin afeitar
 SONARSE|Nariz|Pañuelo|Mocos|Resfriado
 TENER HIPO|Hic|Susto|Agua|Diafragma
 TENER FIEBRE|Termómetro|Calor|Enfermo|Grados
-TENER RESACA|Dolor de cabeza|Fiesta|Mañana|Alcohol
+TENER RESACA|Dolor de cabeza|Fiesta|Mañana|Ibuprofeno
 TENER CELOS|Envidia|Pareja|Inseguridad|Verde
 CUMPLIR AÑOS|Tarta|Fiesta|Velas|Edad
 SOPLAR GLOBOS|Fiesta|Aire|Hinchar|Colores

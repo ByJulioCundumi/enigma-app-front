@@ -94,7 +94,7 @@ CAPACETE MOTO|Cabeça|Segurança|Viseira|Motor
 OLHOS MIÚDOS|Toupeira|Rosto|Óculos|Rato
 VENDER A CASA|Cartaz|Mudança|Preço|Assinatura
 MAU VIZINHO|Barulho|Festa|Parede|Queixa
-MALA VERMELHA|Couro|Alça|Ombro|Zíper
+MALA VERMELHA|Couro|Alça|Ombro|Morango
 CIDADE GRANDE|Trânsito|Metrô|Barulho|Arranha-céus
 SONHO BIZARRO|Travesseiro|Acordar|Voar|Contar
 BICI VERMELHA|Pedais|Corrente|Capacete|Criança

@@ -56,7 +56,7 @@ POU|Tête|Démangeaison|Lentes|Peigne fin
 QUETZAL|Guatemala|Plumes vertes|Oiseau|Sacré
 ROSSIGNOL|Chante|Nuit|Oiseau|Mélodie
 SURICATE|Guette|Désert|Debout|Terrier
-BOURDON|Bourdonne|Poilu|Fleur|Gros
+BOURDON|Insecte|Poilu|Fleur|Gros
 RAIE|Manta|Larges nageoires|Mer|Plane
 DINOSAURE|Disparu|Fossile|Jurassique|Reptile
 TOURTERELLE|Pigeon|Roucoule|Couple|Oiseau
@@ -210,7 +210,7 @@ PORTEMANTEAU|Manteaux|Entrée|Suspendre|Debout
 PARASOL|Soleil|Ombre|Plage|Ouvrir
 TROUSSE|Premiers secours|Pansements|Croix rouge|Boîte
 TELECOMMANDE|Télé|Boutons|Canapé|Zapper
-TELEVISEUR|Écran|Chaînes|Salon|Regarder
+TELEVISEUR|Écran|Chaînes|Salon|Télécommande
 ENCEINTE|Son|Musique|Volume|Bluetooth
 TONDEUSE|Jardin|Gazon|Moteur|Couper
 ARROSOIR|Plantes|Eau|Jardin|Bec
@@ -415,7 +415,7 @@ PIVOINE|Fleur|Rose|Gros pétales|Printemps
 PAQUERETTE|Petite fleur|Blanche|Pelouse|Pâques
 HIBISCUS|Fleur|Tropical|Hawaï|Tisane rouge
 OEILLET|Fleur|Rouge|Portugal|Boutonnière
-BLEUET|Fleur|Bleue|Champ|Blé
+BLEUET|Fleur|Pétales|Champ|Blé
 LYS|Fleur|Blanche|Pureté|Royauté
 GARDENIA|Fleur blanche|Parfum|Billie Holiday|Feuilles
 GLYCINE|Mauve|Grappes|Grimpante|Parfum

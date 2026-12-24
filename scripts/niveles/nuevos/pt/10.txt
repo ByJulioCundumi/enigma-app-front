@@ -45,7 +45,7 @@ VESÚVIO|Vulcão|Nápoles|Pompeia|Erupção
 ARARAT|Monte|Turquia|Arca de Noé|Armênia
 SINAI|Monte|Moisés|Tábuas|Egito
 POPOCATÉPETL|Vulcão|México|Popo|Fumega
-CASSIOPEIA|Constelação|W|Rainha|Norte
+CASSIOPEIA|Constelação|Estrelas|Rainha|Norte
 PLÊIADES|Aglomerado|Sete irmãs|Touro|Estrelas
 MESSIER|Galáxia|Vizinha|Espiral|Andrômeda
 SÍRIUS|Estrela|Brilhante|Cão Maior|Cachorro
@@ -207,12 +207,12 @@ ADJETIVO|Gramática|Qualidade|Qualifica|Bonito
 ADVÉRBIO|Gramática|Modo|Mente|Rapidamente
 PRONOME|Gramática|Ele|Ela|Nós
 PREPOSIÇÃO|Gramática|De|Para|Ligação
-TIL|Acento|Ondinha|Ã|Escrito
-TREMA|Pontos|Ü|Pinguim|Dois
-PONTO VÍRGULA|Sinal|Pausa|Vírgula|Pontuação
+TIL|Acento|Ondinha|Nasal|Escrito
+TREMA|Pontos|Diacrítico|Pinguim|Dois
+PONTO VÍRGULA|Sinal|Pausa|Texto|Pontuação
 CERQUILHA|Sinal|Hashtag|Teclado|Jogo da velha
 DIMINUTIVO|Inho|Pequeno|Sufixo|Carinho
-AUMENTATIVO|Ão|Grande|Sufixo|Cabeção
+AUMENTATIVO|Casarão|Grande|Sufixo|Cabeção
 RAIZ QUADRADA|Símbolo|Matemática|Quadrado|Inversa
 NÚMERO PRIMO|Divisível|Sete|Onze|Matemática
 DENOMINADOR|Fração|Embaixo|Partes|Dividir

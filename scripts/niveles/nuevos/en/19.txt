@@ -11,14 +11,14 @@ COST A LOT|Price|Pricey|Bill|Money
 COME CHEAP|Bargain|Saving|Deal|Little money
 GO WELL|Success|Work out|Luck|Result
 RUN OFF|Flee|Escape|Bolt|Speed
-ZIP IT|Quiet|Silence|Mouth|Zip it
+ZIP IT|Quiet|Silence|Mouth|Hush
 EAT AT HOME|Cook|Lunchbox|Save|Family
 HAMPER|Wicker|Laundry|Picnic|Basket
 BED BASE|Bed|Mattress|Slats|Frame
-NET CURTAIN|Curtain|Window|Sheer|Lace
+NET CURTAIN|See through|Window|Sheer|Lace
 BIDET|Bathroom|Low basin|Toilet|Wash
 DENTAL FLOSS|Teeth|Thread|Gums|Hygiene
-MOUTH RINSE|Mouth|Rinse|Breath|Mint
+MOUTH RINSE|Gargle|Dentist|Breath|Mint
 PINEAPPLE POP|Tropical|Fruit|Fizzy|Yellow
 TOMATO JUICE|Red|Bloody Mary|Plane|Salt
 BERRY TART|Cream|Red|Dessert|Birthday
@@ -54,13 +54,13 @@ BATHING SUIT|Pool|Swim|Beach|Summer
 SUIT OF LIGHTS|Bullfighter|Embroidery|Ring|Gold
 BRIDAL GOWN|Wedding|White|Veil|Altar
 DIVING SUIT|Neoprene|Sea|Scuba|Wetsuit
-EVENING WEAR|Formal|Gala|Elegant|Bow tie
+EVENING WEAR|Formal|Gala|Elegant|Ball gown
 CINEMA NIGHT|Popcorn|Sofa|Film|Blanket
 VISITING TIME|Hospital|Patients|Hours|Family
 CLOSING TIME|Shop|Pub|Last|Shutter
 TAXI RANK|Cabs|Wait|Queue|Green light
 ONE WAY TICKET|Trip|No return|Train|Single
-RAIL CROSSING|Train|Barrier|Track|Crossing
+RAIL CROSSING|Train|Barrier|Track|Bell
 STOP SIGNAL|Octagon|Red|Halt|Traffic
 SIGN OF LIFE|News|Turn up|Call|Missing
 BULLRING|Arena|Bullfight|Sand|Stands
@@ -83,7 +83,7 @@ MATHS TEACHER|Numbers|Equations|Blackboard|School
 ROADMAP|Plan|Steps|Itinerary|Goals
 FIG LEAF|Statue|Cover|Vine|Naked
 SHEET OF PAPER|Page|Write|Blank|Notebook
-LAUREL LEAF|Stew|Lentils|Aroma|Laurel
+LAUREL LEAF|Stew|Lentils|Aroma|Winner's crown
 WINE LIST|Restaurant|Sommelier|Red|Choose
 WISH LIST|Toys|Kings|Children|Ask for
 ROMANCE NOVEL|Love|Passion|Book|Happy ending
@@ -112,7 +112,7 @@ COUGHING FIT|Throat|Cough|Choke|Sudden
 ASTHMA ATTACK|Inhaler|Breathe|Lungs|Wheeze
 SORE FEET|Shoes|Walking|Heels|Tired
 SOUR FACE|Grumpy|Serious|Rude|Bad mood
-INNOCENT LOOK|Innocent|Good|Pretend|Cherub
+INNOCENT LOOK|Puppy|Good|Pretend|Cherub
 ANGRY FACE|Frown|Scowl|Annoyed|Pout
 GARLIC BULB|Cloves|Kitchen|Smell|Vampire
 LEG OF HAM|Ham stand|Knife|Slices|Serrano
@@ -136,7 +136,7 @@ SOY MILK|Plant|Lactose free|Vegan|Carton
 OAT MILK|Plant|Cereal|Lactose free|Coffee
 POWDERED MILK|Baby|Bottle|Dissolve|Tin
 FRIED MILK|Dessert|Battered|Cinnamon|Sweet
-FISH RICE|Paella|Fish stock|Alicante|Broth
+FISH RICE|Paella|Seafood|Alicante|Broth
 SOUPY RICE|Soup|Seafood|Creamy|Spoon
 FRIED RICE|Chinese|Wok|Egg|Peas
 HARD BOILED|Boil|Salad|Shell|Egg
@@ -163,7 +163,7 @@ SOY SAUCE|Sushi|Salty|Dark|Chinese
 WHITE SAUCE|Bechamel|Lasagne|Flour|Milk
 MARIE BISCUIT|Breakfast|Dunk|Round|Milky coffee
 RED WINE|Black grape|Rioja|Red|Glass
-WHITE WINE|Fish|Chilled|White grape|Glass
+WHITE WINE|Fish|Chilled|Chardonnay|Glass
 ROSE WINE|Summer|Pink|Fresh|Glass
 SWEET WINE|Dessert|Muscat|Liqueur|Small glass
 HOUSE WINE|Set menu|Jug|Cheap|Restaurant
@@ -181,7 +181,7 @@ CLOSE FRIEND|Confidant|Near|Secrets|Best
 STEADY DATE|Introduce|Family|Serious|Commitment
 ELDEST SON|Firstborn|First|Heir|Siblings
 YOUNGEST|Baby|Little|Last|Spoiled
-MIDDLE CHILD|Sandwich|Middle|Forgotten|Three
+MIDDLE CHILD|Sandwich|Between two|Forgotten|Three
 ADOPTED SON|Adoption|Family|Foster|Papers
 DADDYS BOY|Rich|Spoiled|Posh|Inheritance
 SINGLE DAD|Alone|Parenting|Father|Family
@@ -228,13 +228,13 @@ LAST WISH|Condemned|Final|Ask|Farewell
 FREEZING|Shiver|Icy|Winter|Frozen
 IN STITCHES|Laughing|Crack up|Funny|Joke
 PARCHED|Water|Heat|Dry|Drink
-CRAMMED|Crowded|Crowd|Rammed|Full
+CRAMMED|Crowded|Crowd|Sardines|Full
 FULL OF LIFE|Energy|Cheerful|Active|Lively
 UNSUBSCRIBE|Cancel|Gym|Subscription|Leave
 RAVING MAD|Crazy|Nuts|Bonkers|Straitjacket
 MADLY IN LOVE|Smitten|Passion|Crush|Heart
 SET UP HOME|Furniture|Move out|Decorate|Moving
-WHISK CREAM|Beat|Whisk|Baking|Stiff
+WHISK CREAM|Beat|Peaks|Baking|Stiff
 MAKE A RACKET|Noise|Din|Uproar|Rowdy
 MAKE A MESS|Confusion|Muddle|Trouble|Chaos
 NATIVITY SET|Christmas|Figurines|Shepherds|Manger
@@ -251,14 +251,14 @@ CALM SEA|Still|No waves|Smooth|Flat
 CHOPPY SEA|Waves|Wind|Yellow flag|Swell
 GROUNDSWELL|Tension|Surge|Undercurrent|Trouble
 THICK FOG|Mist|Cant see|Road|Grey
-LIGHT RAIN|Light rain|Mizzle|Spitting|Drops
+LIGHT RAIN|Drizzle|Mizzle|Spitting|Drops
 BROKEN ARM|Cast|Fracture|Sling|Bone
 FLAT FEET|Insoles|Arch|Gait|Podiatrist
 SPLIT LIP|Blow|Cut|Fight|Blood
 BUS LANE|Bus|Taxi|Line|No cars
 GREEN SPACE|Park|Trees|Grass|Parking
 ROAD CLOSED|Roadworks|Barrier|Detour|Police
-BREAK TIME|Playground|Sandwich|Play|School
+BREAK TIME|Playground|Sandwich|Play|Bell rings
 AVERAGE MARK|Record|Mean|Grades|Year
 CUTOFF MARK|University|Entrance|Degree|Minimum
 FEAST DAY|Holiday|Day off|Long weekend|Calendar
@@ -268,7 +268,7 @@ OWN GOAL|Mistake|Defender|Net|Bad luck
 GOALLESS DRAW|No goals|Boring|Nil nil|Match
 MIDFIELD|Centre|Circle|Half|Football
 WIFI ZONE|Internet|Free|Connection|Signal
-VOICE MESSAGE|Record|Answerphone|Listen|Message
+VOICE MESSAGE|Record|Answerphone|Listen|Beep
 LONG AUDIO|WhatsApp|Minutes|Long|Listen
 GROUP CHAT|Messages|Friends|Mute|Notifications
 BLUE TICKS|Blue|Read|WhatsApp|Seen
@@ -287,13 +287,13 @@ STAMINA|Endurance|Runner|Marathon|Last
 HAVE A NICE DAY|Greeting|Morning|Sun|Hello
 BITTER PILL|Upset|Hard moment|Go through|Ordeal
 FOUL WEATHER|Rain|Storm|Cold|Grey
-BAD SMELL|Stink|Pong|Rubbish|Nose
+BAD SMELL|Stink|Pong|Rubbish|Rotten egg
 AFTERTASTE|Mouth|Bitter|Linger|Unpleasant
 LOVESICK|Heartbreak|Broken heart|Cry|Breakup
 BAD OMEN|Black cat|Sign|Superstition|Bad luck
 OFF COLOUR|Unwell|Queasy|Poorly|Peaky
 BADLY HURT|Serious|Ambulance|Injury|Accident
-BADLY PARKED|Tow truck|Fine|Double parked|Car
+BADLY PARKED|Tow truck|Fine|Pavement|Car
 LESSER EVIL|Choose|Less bad|Option|Resign
 GOOD PEOPLE|Kind|Decent|Noble|Nice
 LOOKS GOOD|Tempting|Appearance|Tasty|Promising
@@ -306,10 +306,10 @@ GOOD FAITH|Sincere|Intention|Honest|Innocence
 GOOD LIFE|Live well|Luxury|Enjoy|Relax
 GOOD SHAPE|Athlete|Sport|Strong|Healthy
 GOOD IDEA|Hit|Lightbulb|Brainwave|Great
-BAD TEMPER|Mood|Temper|Anger|Rage
+BAD TEMPER|Mood|Short fuse|Anger|Rage
 PEAKY|Pale|Ill|Dark circles|Unwell
 TOUGH LUCK|Jinx|Misfortune|Mishap|Shame
-BAD NAME|Reputation|Rumours|Gossip|Name
+BAD NAME|Reputation|Rumours|Gossip|Slander
 WEED|Never dies|Garden|Pull up|Pest
 ROUGH NIGHT|Insomnia|Nightmares|No sleep|Restless
 POOR AIM|Miss|Target|Off|Shot
@@ -338,15 +338,15 @@ HEAVENLY|Delicious|Yummy|Flavour|Treat
 BIG FISH|Important|Boss|Mafia|Powerful
 SHORT MEMORY|Forget|Absent minded|Dory|Recall
 RAVENOUS|Hungry|Eat|Appetite|Starving
-DEEP SLEEP|Hibernate|Sleep|Winter|Long
+DEEP SLEEP|Hibernate|Bear|Winter|Long
 LIME GREEN|Colour|Neon|Acid|Bright
 NAVY BLUE|Dark|Uniform|Sailor|Colour
 DUSTY PINK|Soft|Pastel|Powdery|Colour
 PEARL GREY|Light|Elegant|Sheen|Colour
 ECRU|Cream|Ivory|Bone|Colour
-BABY BLUE|Light|Pale|Baby|Colour
-BOTTLE GREEN|Dark|Glass|Bottle|Colour
-OLIVE GREEN|Military|Olive|Khaki|Colour
+BABY BLUE|Light|Pale|Newborn boy|Colour
+BOTTLE GREEN|Dark|Glass|Wine|Colour
+OLIVE GREEN|Military|Martini|Khaki|Colour
 HOT PINK|Fuchsia|Loud|Barbie|Colour
 FIRE RED|Intense|Flames|Fireman|Colour
 MAXI SKIRT|Ankles|Hippie|Flowing|Long
@@ -356,7 +356,7 @@ GYM LEGGINGS|Tights|Stretchy|Gym|Tight
 UNDERWEAR|Pants|Knickers|Bra|Underneath
 BEDDING|Sheets|Cover|Duvet|Pillow
 DIRTY CLOTHES|Hamper|Washing machine|Stains|Laundry
-DESIGNER WEAR|Logo|Pricey|Exclusive|Designer
+DESIGNER WEAR|Logo|Pricey|Exclusive|Catwalk
 CRACK UP|Burst out|Laugh|Funny|Suddenly
 TAKE YOUR TIME|Calm|Relaxed|Easy|Slowly
 POP BY|Visit|While|Chat|Company
@@ -372,7 +372,7 @@ SAND BUCKET|Spade|Sand|Castle|Kids
 DOUBLE BED|Two people|Couple|Big|Hotel
 TRUNDLE BED|Two beds|Underneath|Kids|Save space
 REBOUNDER|Jump|Springs|Garden|Bounce
-LEATHER SOFA|Leather|Lounge|Pricey|Armchair
+LEATHER SOFA|Cow|Lounge|Pricey|Armchair
 DIRT BIKE|Mud|Jumps|Off road|Motocross
 CITY BIKE|Basket|Town|Gentle|Pedal
 ROLLERBLADES|Wheels|Inline|Skate|Row
@@ -380,19 +380,19 @@ PRIVATE JET|Luxury|Millionaire|Jet|Rich
 SAILING BOAT|Wind|Mast|Yacht|Sail
 PIRATE SHIP|Skull|Treasure|Hook|Flag
 FISHING BOAT|Nets|Fisherman|Harbour|Fish
-SLEEPER TRAIN|Bunks|Night|Long trip|Sleeper
+SLEEPER TRAIN|Bunks|Night|Long trip|Cabin
 GHOST TRAIN|Fair|Scary|Ride|Monsters
 CIVIL WEDDING|Registry|Mayor|Sign|No church
 MINI BREAK|Weekend|Short trip|Unwind|Escape
-MAY HOLIDAY|Bank holiday|Spring|Trip|May
+MAY HOLIDAY|Workers|Spring|Trip|May
 RIDES|Fair|Theme park|Ferris wheel|Rollercoaster
 CHINESE FOOD|Spring roll|Fried rice|Chopsticks|Takeaway
 KIDDIE MENU|Children|Nuggets|Toy|Small
 DIGESTIF|After lunch|Liqueur|Coffee|Bar
 PINT AND TAPA|Beer|Snack|Bar|Portion
 OCTOPUS DISH|Galician|Paprika|Board|Potatoes
-CURED HAM|Cured|Slices|Leg|Iberian
-COOKED HAM|Cooked|Sandwich|Slices|Pink
+CURED HAM|Salt|Slices|Leg|Iberian
+COOKED HAM|Boiled|Sandwich|Slices|Pink
 PAN CON TOMATE|Tomato|Catalonia|Olive oil|Toast
 FLAMENQUIN|Cordoba|Roll|Breaded|Ham
 CURE HICCUPS|Fright|Water|Hold breath|Remedy
@@ -410,9 +410,9 @@ BLABBERMOUTH|Talker|Gabby|Repeat|Natter
 HB PENCIL|Exam|Graphite|Write|Rubber
 RASCAL|Naughty|Bad|Little devil|Scamp
 WET BLANKET|Dull|Boring|Flat|No spark
-A BARGAIN|Bargain|Cheap|Deal|Luck
+A BARGAIN|Sale|Cheap|Deal|Luck
 A LUXURY|Privilege|Wonder|Exceptional|Pricey
-BAR COUNTER|Bartender|Stool|Counter|Lean
+BAR COUNTER|Bartender|Stool|Pub|Lean
 YUCKY|Horrible|Disgusting|Awful|Bad
 HUMANITIES|Literature|Arts|No numbers|History
 COUNTRY FOLK|Rural|Village|Nature|Farm
@@ -453,7 +453,7 @@ LIONHEARTED|Brave|Fierce|Roar|Fight
 PROUD AS PUNCH|Proud|Puff up|Show off|Christmas
 GROPER|Wandering hands|Tentacles|Handsy|Eight
 BIG BEAR|Big|Hairy|Strong|Hug
-ONLOOKER|Watch|Nosy|Window|Spy
+ONLOOKER|Watch|Nosy|Window|Bystander
 OVER THE MOON|Happy|Jump|Cheerful|Kid goat
 LIKE A ZOMBIE|No sleep|Tired|Shuffle|Undead
 FOLDING BED|Guests|Fold|Spare|Save space
@@ -465,7 +465,7 @@ SO LONG|Farewell|Bye|Forever|Remember
 HASTA LA VISTA|Bye|Terminator|Ciao|Later
 HEAD IN CLOUDS|Distracted|Dream|Absent|Sky
 ON LAST LEGS|Exhausted|End|Done|Dying
-OUT OF WORK|Jobless|Out of work|Job centre|Benefit
+OUT OF WORK|Jobless|Unemployed|Job centre|Benefit
 NEWBIE|Novice|Beginner|Baby|Clueless
 SKIN AND BONE|Thin|Skinny|Skeleton|Scrawny
 IN A JIFFY|Quick|Soon|Moment|Instantly
@@ -475,13 +475,13 @@ NOT A CLUE|Nothing|No idea|Zero|Clueless
 NOT A DROP|Nothing|Dry|None|Empty
 NOT A WORD|Silence|Quiet|Secret|Mute
 THE HARD WAY|Force|Compel|Violence|Or else
-FOR FREE|Free|Cheeky|No pay|Nerve
+FOR FREE|Gratis|Cheeky|No pay|Nerve
 ON MY OWN|Alone|Independent|My treat|I pay
-BRUTE FORCE|Brute|Careless|Excessive|Strength
+BRUTE FORCE|Smash|Careless|Excessive|Strength
 AT A RUN|Hurried|Running|Rush|Fast
 OLD SCHOOL|Traditional|As before|Classic|Grandparents
 OUT OF HARM|Safe|Protected|No danger|Shelter
-ALL SET|Prepared|Almost|Set|Moment
+ALL SET|Prepared|Almost|Ready|Moment
 FISTICUFFS|Fight|Punches|Violence|Hammer
 DAILY|Every day|Always|Routine|Each day
 OFTEN|Frequent|Many times|Usual|Regularly
@@ -491,10 +491,10 @@ IN FAVOUR|Support|Yes|Vote|Pro
 DELIBERATELY|Deliberate|Intention|Meaning to|Intended
 SORE LOSER|Tantrum|Lose|Angry|Game
 MISSTEP|Trip|Mistake|Twist|Slip
-BORED STIFF|Bored|Idle|Tedium|Nothing to do
+BORED STIFF|Yawn|Idle|Tedium|Nothing to do
 MUDDY|Dirty|Puddles|Boots|Rain
 CATCH THE BUS|Stop|Run|Bus|In time
-TILL LATE|Night owl|Night|Hours|Late night
-TRENDY|Fashion|Trend|Latest|Hip
+TILL LATE|Night owl|Night|Hours|Early hours
+TRENDY|Fashion|Influencer|Latest|Hip
 TO THE END|Finish|Never give up|Complete|Last
 LIKE CRAZY|Frantic|Nonstop|Desperate|Possessed

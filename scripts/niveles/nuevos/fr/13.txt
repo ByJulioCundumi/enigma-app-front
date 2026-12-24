@@ -6,7 +6,7 @@ CHAMALLOW|Bonbon|Blanc|Moelleux|Feu de camp
 REPULSIF|Moustiques|Spray|Piqûres|Été
 PIQURE|Moustique|Bouton|Démangeaison|Abeille
 PANIER OSIER|Pique-nique|Osier|Anse|Porter
-GLACE PILEE|Glace|Soda|Froid|Congélateur
+GLACE PILEE|Cocktail|Soda|Froid|Congélateur
 DUVET|Camping|Fermeture|Nuit|Tente
 NOIX DE COCO|Palmier|Fruit|Tropical|Île
 BUVETTE|Plage|Bar|Boissons|Été
@@ -53,7 +53,7 @@ POMPES|Bras|Sol|Exercice|Poitrine
 SQUATS|Jambes|S'accroupir|Exercice|Fessiers
 ETIREMENT|Muscles|Avant|Souplesse|Yoga
 SURVETEMENT|Vêtement|Sport|Pantalon|Confortable
-MASSEUR|Dos|Mains|Détendre|Huile
+MASSEUR|Dos|Mains|Détendre|Professionnel
 REGIME|Manger|Poids|Maigrir|Légumes
 COURBATURES|Douleur|Muscles|Lendemain|Exercice
 GUEULE DE BOIS|Alcool|Mal de tête|Matin|Fête
@@ -61,13 +61,13 @@ PARACETAMOL|Comprimé|Fièvre|Douleur|Pharmacie
 IBUPROFENE|Comprimé|Inflammation|Douleur|Pharmacie
 GOUTTES|Yeux|Flacon|Médicament|Peu
 MALAISE|Douleur|Légère|Inconfort|Embêtant
-BAIN DE BOUCHE|Bouche|Dents|Liquide|Cracher
+BAIN DE BOUCHE|Haleine|Dents|Liquide|Cracher
 MASQUE FFP|Visage|Virus|Couvrir|Médecin
 FIL DENTAIRE|Dents|Entre|Nettoyer|Dentiste
 CERNES|Yeux|Sommeil|Foncés|Fatigue
 FOSSETTES|Joues|Sourire|Creux|Visage
 CRANE CHAUVE|Tête|Sans cheveux|Brillant|Grand-père
-LIEN CHEVEUX|Cheveux|Élastique|Attacher|Queue de cheval
+LIEN CHEVEUX|Chouchou|Élastique|Attacher|Queue de cheval
 FAUX ONGLES|Émail|Couleur|Doigts|Manucure
 COUPE ONGLES|Doigts|Couper|Petit|Hygiène
 PATERE|Salle de bain|Accrocher|Mur|Crochet
@@ -80,7 +80,7 @@ FAUSSE PISTE|Détective|Tromperie|Mystère|Égarer
 TOURNIQUET|Métro|Tourner|Entrée|Passer
 ESPECES|Billets|Pièces|Payer|Carte
 MONNAIE|Payer|Reste|Magasin|Pièces
-CADDY|Supermarché|Roues|Pousser|Courses
+CADDY|Supermarché|Roues|Pousser|Pièce d'un euro
 POINTURE|Chaussures|Grand|Pied|Numéro
 VENDEUR|Magasin|Servir|Vendre|Comptoir
 CAISSIERE|Supermarché|Encaisser|Caisse|Ticket
@@ -117,7 +117,7 @@ PIEU|Vampire|Bois|Enfoncer|Pointe
 POTION|Sorcière|Magique|Chaudron|Boire
 SORTILEGE|Magie|Sorcière|Baguette|Formule
 MASCOTTE|Costume|Fête|Cacher|Déguisé
-LOUP MASQUE|Yeux|Masque|Zorro|Carnaval
+LOUP MASQUE|Yeux|Bal|Zorro|Carnaval
 CACHE OEIL|Œil|Pirate|Couvrir|Coudre
 FAMILLE|Parents|Enfants|Frères|Maison
 PARENT|Famille|Oncle|Cousin|Sang
@@ -132,7 +132,7 @@ DRAGEE|Bonbon|Mariage|Sucre|Baptême
 DISCOURS|Parler|Public|Micro|Mariage
 INVITATION|Fête|Carte|Invités|Mariage
 CARTE DE VOEUX|Anniversaire|Carte|Bravo|Noël
-PAPIER CADEAU|Cadeau|Papier|Déchirer|Nœud
+PAPIER CADEAU|Noël|Emballer|Déchirer|Nœud
 CHAPEAU FETE|Fête|Anniversaire|Cône|Tête
 MIRLITON|Fête|Souffler|Papier|Sifflet
 SEMELLE|Chaussure|Dessous|Caoutchouc|Marcher
@@ -140,7 +140,7 @@ TALONNETTE|Chaussure|Dedans|Pied|Confort
 CIRAGE|Chaussures|Brillant|Noir|Brosse
 CIREUR|Chaussures|Brillant|Rue|Métier
 PATAUGER|Flaque|Eau|Éclabousser|Enfant
-BRAISES|Charbon|Rouge|Barbecue|Feu
+BRAISES|Charbon|Rouge|Barbecue|Pommes de terre
 ALARME FUMEE|Plafond|Bip|Incendie|Fumée
 HYDRANT|Pompiers|Rue|Eau|Rouge
 AMBULANCIER|Ambulance|Urgence|Sauvetage|Premiers soins
@@ -159,7 +159,7 @@ CODE POSTAL|Numéro|Lettre|Ville|Enveloppe
 COMMANDE|Boutique en ligne|Acheter|Colis|Attendre
 LIVRER|Livreur|Colis|Recevoir|Domicile
 COMPOTE|Pomme|Cuite|Purée|Dessert
-JUS D ORANGE|Orange|Presser|Verre|Petit déjeuner
+JUS D ORANGE|Pulpe|Presser|Verre|Petit déjeuner
 SIROP D ERABLE|Arbre|Sucré|Crêpes|Liquide
 CONFISERIE|Friandise|Kiosque|Enfants|Sucre
 FRUITS SECS|Noix|Amandes|Grignoter|Sachet
@@ -173,7 +173,7 @@ CONSOMME|Soupe|Chaud|Malade|Grand-mère
 POULET ROTI|Four|Dimanche|Cuisse|Doré
 AILERONS|Poulet|Épicées|Barbecue|Doigts
 NUGGETS|Poulet|Pané|Enfants|Fast-food
-VIANDE HACHEE|Boulettes|Hamburger|Hachée|Bolognaise
+VIANDE HACHEE|Boulettes|Hamburger|Boucher|Bolognaise
 BIFTECK|Viande|Filet|Grill|Bœuf
 PAIN DE MIE|Sandwich|Tranches|Moelleux|Grille-pain
 MIE|Pain|Molle|Dedans|Oiseaux
@@ -194,7 +194,7 @@ CREME BATTUE|Dessert|Blanche|Fouetter|Fraises
 EPICES|Cuisine|Saveur|Cannelle|Poivre
 COLORANT|Couleur|Nourriture|Gouttes|Artificiel
 MAIZENA|Farine|Maïs|Épaissir|Sauce
-BOL A CEREALES|Récipient|Céréales|Rond|Lait
+BOL A CEREALES|Récipient|Matin|Rond|Lait
 COUVERCLE|Casserole|Couvrir|Cuisine|Vapeur
 TUPPERWARE|Plastique|Nourriture|Conserver|Couvercle
 PAPIER ALU|Aluminium|Emballer|Sandwich|Brillant
@@ -254,7 +254,7 @@ BLOQUER|Contact|Empêcher|Écran|Fermer
 TCHAT|Messages|Conversation|Groupe|Écrire
 STICKER|Autocollant|Tchat|Dessin|Drôle
 AUDIO|Son|Message|Enregistrer|Écouter
-MESSAGE VOCAL|Enregistrer|Tchat|Parler|Message
+MESSAGE VOCAL|Enregistrer|Tchat|Parler|Répondeur
 VU|Lu|Message|Double coche|Bleu
 EN LIGNE|Connecté|Internet|Tchat|Maintenant
 DECONNECTE|Sans internet|Éteint|Hors ligne|Dehors
@@ -333,7 +333,7 @@ PASSE PARTOUT|Ouvre tout|Hôtel|Portes|Concierge
 HAIE|Jardin|Arbustes|Clôture verte|Tailler
 GAZON|Jardin|Vert|Tondre|Herbe
 JARDINIERE|Balcon|Fleurs|Fenêtre|Allongée
-BAC A SABLE|Parc|Enfants|Pelle|Sable
+BAC A SABLE|Parc|Enfants|Pelle|Château
 SE COUVRIR|Froid|Écharpe|Veste|Hiver
 MAIGRIR|Poids|Régime|Kilos|Perdre
 GROSSIR|Poids|Kilos|Trop manger|Prendre
@@ -425,9 +425,9 @@ CAPTURER|Attraper|Police|Voleur|Filet
 TENIR PAROLE|Promesse|Engagement|Mot|Devoir
 DEPLACER|Changer de place|Meuble|Pousser|Bouger
 CHANCEUX|Chance|Loto|Trèfle|Heureux
-AIGRE|Citron|Goût|Acide|Vinaigre
+AIGRE|Citron|Goût|Acide|Lait tourné
 MOULANT|Ajusté|Pantalon|Étroit|Petit
-EN RETARD|Tard|Horloge|Retard|Lent
+EN RETARD|Tard|Horloge|Dernier|Lent
 FLOU|Photo|Pas net|Lunettes|On ne voit pas
 TAISEUX|Silence|Timide|Ne parle pas|Tranquille
 COMMERE|Pipelette|Secrets|Raconter|Voisine
@@ -482,13 +482,13 @@ FUTURE MAMAN|Bébé|Ventre|Neuf mois|Mère
 TREMPE|Mouillé|Pluie|Eau|Dégoulinant
 CHIC|Costume|Classe|Robe|Style
 NU|Sans vêtements|Peau|Douche|Habillé
-PIEDS NUS|Sans chaussures|Pieds|Plage|Sol
+PIEDS NUS|Sans chaussures|Orteils|Plage|Sol
 DESSINATEUR|Crayon|BD|Dessins|Artiste
 RESPIRATION|Poumons|Air|Nez|Souffle
 OUBLI|Mémoire|Distraction|Se souvenir|Trou
 BALLOTIN|Chocolats|Boîte|Fourrés|Cadeau
 POMME DE TERRE|Tubercule|Frire|Purée|Frites
-CUILLEREE|Cuillère|Mesure|Sirop|Sucre
+CUILLEREE|Dose|Mesure|Sirop|Sucre
 MAJUSCULE|Alphabet|Écrire|Grande|Début de phrase
 GROUPE DE ROCK|Musique|Bande|Jouer|Guitares
 DUETTISTES|Deux|Paire|Chanter|Ensemble

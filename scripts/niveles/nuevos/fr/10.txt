@@ -1,192 +1,192 @@
 EBRE|Fleuve|Saragosse|Delta|Espagne
-DOURO|Fleuve|Porto|Vin|Vallee
-TAGE|Fleuve|Tolede|Lisbonne|Long
-GUADALQUIVIR|Fleuve|Seville|Donana|Navigable
-GUADIANA|Fleuve|Yeux|Badajoz|Frontiere
-MINHO|Fleuve|Galice|Lugo|Frontiere
+DOURO|Fleuve|Porto|Vin|Vallée
+TAGE|Fleuve|Tolède|Lisbonne|Long
+GUADALQUIVIR|Fleuve|Séville|Doñana|Navigable
+GUADIANA|Fleuve|Yeux|Badajoz|Frontière
+MINHO|Fleuve|Galice|Lugo|Frontière
 RHIN|Fleuve|Allemagne|Lorelei|Cologne
 LA SEINE|Fleuve|Paris|Ponts|Bateaux mouches
-LA LOIRE|Fleuve|France|Chateaux|Vallee
+LA LOIRE|Fleuve|France|Châteaux|Vallée
 VOLGA|Fleuve|Russie|Caspienne|Long
 YANGZI|Fleuve|Chine|Trois Gorges|Bleu
 MEKONG|Fleuve|Vietnam|Delta|Laos
 ORENOQUE|Fleuve|Venezuela|Delta|Llanos
-PARANA|Fleuve|Argentine|Bresil|Iguazu
-MISSISSIPPI|Fleuve|Etats Unis|Huck Finn|Nouvelle Orleans
+PARANA|Fleuve|Argentine|Brésil|Iguazu
+MISSISSIPPI|Fleuve|États Unis|Huck Finn|Nouvelle Orléans
 TAMISE|Fleuve|Londres|Big Ben|Pont
 TIBRE|Fleuve|Rome|Romulus|Vatican
 ELBE|Fleuve|Hambourg|Dresde|Allemagne
-GANGE|Fleuve|Inde|Sacre|Benares
-EUPHRATE|Fleuve|Mesopotamie|Syrie|Irak
-LE TIGRE|Fleuve|Bagdad|Mesopotamie|Turquie
-JOURDAIN|Fleuve|Bapteme|Mer Morte|Israel
+GANGE|Fleuve|Inde|Sacre|Bénarès
+EUPHRATE|Fleuve|Mésopotamie|Syrie|Irak
+LE TIGRE|Fleuve|Bagdad|Mésopotamie|Turquie
+JOURDAIN|Fleuve|Baptême|Mer Morte|Israël
 COLORADO|Fleuve|Grand Canyon|Arizona|Rouge
-MINORQUE|Ile|Baleares|Mahon|Talayots
-LANZAROTE|Ile|Canaries|Volcans|Manrique
-RHODES|Ile|Grece|Colosse|Dodecanese
-MADERE|Ile|Portugal|Funchal|Vin
-ACORES|Iles|Portugal|Atlantique|Anticyclone
-JAVA|Ile|Indonesie|Jakarta|Cafe
-SUMATRA|Ile|Indonesie|Orang outan|Tigre
-BORNEO|Ile|Malaisie|Jungle|Orangs outans
-TAHITI|Ile|Polynesie|Gauguin|Papeete
-TASMANIE|Ile|Australie|Diable|Hobart
-CAPRI|Ile|Naples|Grotte bleue|Faraglioni
-MYKONOS|Ile|Grece|Moulins|Cyclades
-FORMENTERA|Ile|Baleares|Plages|Pityuses
-ACONCAGUA|Mont|Andes|Mendoza|Toit de l Amerique
+MINORQUE|Île|Baléares|Mahón|Talayots
+LANZAROTE|Île|Canaries|Volcans|Manrique
+RHODES|Île|Grèce|Colosse|Dodécanèse
+MADERE|Île|Portugal|Funchal|Vin
+ACORES|Îles|Portugal|Atlantique|Anticyclone
+JAVA|Île|Indonésie|Jakarta|Café
+SUMATRA|Île|Indonésie|Orang outan|Tigre
+BORNEO|Île|Malaisie|Jungle|Orangs outans
+TAHITI|Île|Polynésie|Gauguin|Papeete
+TASMANIE|Île|Australie|Diable|Hobart
+CAPRI|Île|Naples|Grotte bleue|Faraglioni
+MYKONOS|Île|Grèce|Moulins|Cyclades
+FORMENTERA|Île|Baléares|Plages|Pityuses
+ACONCAGUA|Mont|Andes|Mendoza|Toit de l Amérique
 KILIMANDJARO|Mont|Tanzanie|Neiges|Afrique
 CHOMOLUNGMA|Mont|Himalaya|Huit mille|Everest
 MONTE BIANCO|Mont|Alpes|Chamonix|Italie
 TEIDE|Volcan|Tenerife|Espagne|Parc national
-FUJI|Mont|Japon|Volcan|Enneige
+FUJI|Mont|Japon|Volcan|Enneigé
 ETNA|Volcan|Sicile|Actif|Catane
-VESUVE|Volcan|Naples|Pompei|Eruption
-ARARAT|Mont|Turquie|Arche de Noe|Armenie
-SINAI|Mont|Moise|Tables|Egypte
+VESUVE|Volcan|Naples|Pompéi|Éruption
+ARARAT|Mont|Turquie|Arche de Noé|Arménie
+SINAI|Mont|Moise|Tables|Égypte
 POPOCATEPETL|Volcan|Mexique|Popo|Fume
-CASSIOPEE|Constellation|W|Reine|Nord
-PLEIADES|Amas|Sept soeurs|Taureau|Etoiles
-MESSIER|Galaxie|Voisine|Spirale|Andromede
-SIRIUS|Etoile|Brillante|Grand Chien|Chien
-POLARIS|Etoile|Polaire|Nord|Petite Ourse
+CASSIOPEE|Constellation|Étoiles|Reine|Nord
+PLEIADES|Amas|Sept sœurs|Taureau|Étoiles
+MESSIER|Galaxie|Voisine|Spirale|Andromède
+SIRIUS|Étoile|Brillante|Grand Chien|Chien
+POLARIS|Étoile|Polaire|Nord|Petite Ourse
 ALSACIEN|Chien|Police|Loup|Rex
 SAINT BERNARD|Chien|Tonneau|Sauvetage|Grand
 ROTTWEILER|Chien|Garde|Noir|Fort
 PEKINOIS|Chien|Chine|Poil long|Nez plat
 SHIH TZU|Chien|Tibet|Poil long|Petit
 YORKSHIRE|Chien|Terrier|Petit|Noeud
-COCKER|Chien|Epagneul|Oreilles|Dore
-CHOU VERT|Legume|Feuilles|Pot au feu|Vert
+COCKER|Chien|Épagneul|Oreilles|Doré
+CHOU VERT|Légume|Feuilles|Pot au feu|Soupe
 MACHE|Salade|Feuilles|Petites|Verte
-SCAROLE|Salade|Frisee|Amere|Feuilles
-CHOU ROUGE|Chou|Violet|Noel|Rouge
+SCAROLE|Salade|Frisée|Amère|Feuilles
+CHOU ROUGE|Chou|Violet|Noël|Salade
 KALE|Feuilles|Vert|Superaliment|Frise
-FENOUIL|Legume|Anis|Bulbe|Aromatique
+FENOUIL|Légume|Anis|Bulbe|Aromatique
 MARJOLAINE|Herbe|Aromatique|Origan|Cuisine
 CIVE|Herbe|Fine|Oignon|Ciboulette
 CAYENNE|Piment|Fort|Rouge|Poudre
 MANCHEGO|Fromage|Brebis|La Manche|Affine
 ROQUEFORT|Fromage|Bleu|France|Brebis
-GORGONZOLA|Fromage|Bleu|Italie|Cremeux
-CAMEMBERT|Fromage|Normandie|Croute|Mou
-BRIE|Fromage|France|Mou|Croute
+GORGONZOLA|Fromage|Bleu|Italie|Crémeux
+CAMEMBERT|Fromage|Normandie|Croûte|Mou
+BRIE|Fromage|France|Mou|Croûte
 EMMENTAL|Fromage|Suisse|Trous|Tartines
 GRUYERE|Fromage|Suisse|Fondue|Dur
 CHEDDAR|Fromage|Anglais|Orange|Burger
-FETA|Fromage|Grece|Salade|Sale
+FETA|Fromage|Grèce|Salade|Sale
 RECUITE|Fromage|Italie|Ricotta|Lasagnes
-MASCARPONE|Fromage|Tiramisu|Creme|Italie
-BURRATA|Fromage|Italie|Cremeuse|Pouilles
+MASCARPONE|Fromage|Tiramisu|Crème|Italie
+BURRATA|Fromage|Italie|Crémeuse|Pouilles
 GOUDA|Fromage|Hollande|Meule|Jaune
 RACLETTE|Fromage|Suisse|Fondu|Pommes de terre
 SARDANE|Danse|Catalogne|Ronde|Cobla
-CHARLESTON|Danse|Annees vingt|Jambes|Jazz
+CHARLESTON|Danse|Années vingt|Jambes|Jazz
 BREAKDANCE|Danse|Rue|Tours|Hip hop
 CHA CHA|Danse|Cuba|Pas|Rythme
-LAMBADA|Danse|Bresil|Sensuelle|Ete
-TWIST|Danse|Annees soixante|Hanches|Chubby Checker
+LAMBADA|Danse|Brésil|Sensuelle|Été
+TWIST|Danse|Années soixante|Hanches|Chubby Checker
 SWING|Danse|Jazz|Big band|Lindy hop
 SEVILLANES|Danse|Feria|Volants|Palmas
 FANDANGO|Danse|Huelva|Andalou|Copla
 PASO DOBLE|Danse|Corrida|Marche|Espagne
 FRENCH CANCAN|Danse|Paris|Moulin Rouge|Jambes
-TARENTELLE|Danse|Italie|Naples|Araignee
-HULA|Danse|Hawai|Hanches|Jupe
+TARENTELLE|Danse|Italie|Naples|Araignée
+HULA|Danse|Hawaï|Hanches|Jupe
 HAKA|Danse|Maori|Rugby|All Blacks
 ZUMBA|Sport|Danse|Salle|Latino
 CARLIN|Chien|Nez plat|Rides|Pug
 SCHNAUZER|Chien|Barbe|Allemand|Moustache
-AKITA|Chien|Japon|Hachiko|Fidele
+AKITA|Chien|Japon|Hachiko|Fidèle
 BASSET|Chien|Hound|Oreilles|Pattes courtes
 BICHON|Chien|Blanc|Petit|Maltais
 DIVAN|Meuble|Sofa|Sans dossier|Psychanalyse
-CANAPE LIT|Meuble|Dormir|Depliable|Invites
-COUFFIN|Berceau|Bebe|Osier|Anses
-PARAPLUIERE|Entree|Parapluies|Support|Pluie
+CANAPE LIT|Meuble|Dormir|Dépliable|Invités
+COUFFIN|Berceau|Bébé|Osier|Anses
+PARAPLUIERE|Entrée|Parapluies|Support|Pluie
 PORTE REVUES|Meuble|Magazines|Journaux|Salon
-ANGORA|Laine|Lapin|Douce|Chevre
+ANGORA|Laine|Lapin|Douce|Chèvre
 PARME|Couleur|Violet pale|Fleur|Mauve
 AUBURN|Couleur|Cuivre|Cheveux|Roux
-ANTHRACITE|Couleur|Gris fonce|Charbon|Mineral
+ANTHRACITE|Couleur|Gris foncé|Charbon|Minéral
 PISTON|Moteur|Cylindre|Bielle|Embolo
 TABLEAU BORD|Voiture|Cadrans|Compteurs|Avant
-RESONATEUR|Echappement|Bruit|Tube|Voiture
+RESONATEUR|Échappement|Bruit|Tube|Voiture
 AMORTISSEUR|Voiture|Suspension|Bosses|Ressort
 CACHE MOYEU|Roue|Couvercle|Voiture|Enjoliveur
 CHASSIS|Voiture|Structure|Cadre|Base
 TURBO|Moteur|Compresseur|Puissance|Diesel
-TENSIOMETRE|Tension|Brassard|Medecin|Mesurer
-RESPIRATEUR|Reanimation|Air|Machine|Poumons
-PERFUSION|Serum|Veine|Hopital|Goutte a goutte
-SERUM|Perfusion|Sale|Hopital|Hydrater
+TENSIOMETRE|Tension|Brassard|Médecin|Mesurer
+RESPIRATEUR|Réanimation|Air|Machine|Poumons
+PERFUSION|Sérum|Veine|Hôpital|Goutte à goutte
+SERUM|Perfusion|Sale|Hôpital|Hydrater
 SUTURE|Points|Plaie|Aiguille|Coudre
-MICROPORE|Ruban|Adhesif|Pansement|Trousse
+MICROPORE|Ruban|Adhésif|Pansement|Trousse
 CIMETERRE|Sabre|Courbe|Arabe|Lame
 POIGNARD|Couteau|Arme|Court|Dague
 FRONDE|Pierre|David|Goliath|Lancer
 MASSE D ARMES|Arme|Coup|Gourdin|Lourde
-TOMAHAWK|Hache|Amerindien|Lancer|Guerre
+TOMAHAWK|Hache|Amérindien|Lancer|Guerre
 HAUBERT|Armure|Anneaux|Chevalier|Fer
 POMPADOUR|Coiffure|Elvis|Frange haute|Rockabilly
-DREADLOCKS|Coiffure|Bob Marley|Rasta|Meches
-IROQUOISE|Coiffure|Punk|Coq|Crete
-CRINIERE|Cheveux|Longs|Lion|Laches
-BARBICHE|Barbe|Menton|Chevre|Petite
+DREADLOCKS|Coiffure|Bob Marley|Rasta|Mèches
+IROQUOISE|Coiffure|Punk|Coq|Crête
+CRINIERE|Cheveux|Longs|Lion|Lâchés
+BARBICHE|Barbe|Menton|Chèvre|Petite
 POSTICHE|Faux cheveux|Ajout|Extension|Artificiel
-FRISETTE|Cheveux|Anneau|Ondule|Anglaise
+FRISETTE|Cheveux|Anneau|Ondulé|Anglaise
 TEINTURE|Cheveux|Couleur|Teindre|Salon
 MECHES|Cheveux|Reflets|Blondes|Salon
 PERMANENTE|Cheveux|Boucles|Salon|Chimique
 MOUT|Raisin|Jus|Sans alcool|Vendange
 MARC|Eau de vie|Galice|Queimada|Herbes
 MEZCAL|Alcool|Mexique|Agave|Ver
-KOMBUCHA|The|Fermente|Bulles|Champignon
-GRANITE|Glace|Citron|Ete|Rafraichissant
+KOMBUCHA|Thé|Fermenté|Bulles|Champignon
+GRANITE|Glace|Citron|Été|Rafraîchissant
 DECOCTION|Infusion|Herbes|Camomille|Chaude
-CAFE NOISETTE|Cafe|Lait|Tasse|Expresso
-MOKA|Cafe|Chocolat|Cafetiere|Italienne
-CAFE ARROSE|Cafe|Cognac|Liqueur|Bar
-KALIMOTXO|Vin|Cola|Fete|Boisson
-PANACHE|Biere|Limonade|Citron|Boisson
-DERMATOLOGUE|Medecin|Peau|Grains de beaute|Acne
-OCULISTE|Medecin|Yeux|Vue|Lunettes
-OTO RHINO|Medecin|Oreille|Gorge|Nez
-NEUROLOGUE|Medecin|Cerveau|Nerfs|Migraine
-GYNECOLOGUE|Medecin|Femme|Grossesse|Examen
-UROLOGUE|Medecin|Rein|Vessie|Prostate
-ORTHOPEDISTE|Medecin|Os|Fractures|Blessures
-ANESTHESISTE|Medecin|Endormir|Bloc|Anesthesie
-RADIOLOGUE|Medecin|Radios|Scanner|Images
-ONCOLOGUE|Medecin|Cancer|Chimiotherapie|Tumeurs
-ENDOCRINO|Medecin|Hormones|Thyroide|Diabete
+CAFE NOISETTE|Café|Lait|Tasse|Expresso
+MOKA|Café|Chocolat|Cafetière|Italienne
+CAFE ARROSE|Café|Cognac|Liqueur|Bar
+KALIMOTXO|Vin|Cola|Fête|Boisson
+PANACHE|Bière|Limonade|Citron|Boisson
+DERMATOLOGUE|Médecin|Peau|Grains de beauté|Acné
+OCULISTE|Médecin|Yeux|Vue|Lunettes
+OTO RHINO|Médecin|Oreille|Gorge|Nez
+NEUROLOGUE|Médecin|Cerveau|Nerfs|Migraine
+GYNECOLOGUE|Médecin|Femme|Grossesse|Examen
+UROLOGUE|Médecin|Rein|Vessie|Prostate
+ORTHOPEDISTE|Médecin|Os|Fractures|Blessures
+ANESTHESISTE|Médecin|Endormir|Bloc|Anesthésie
+RADIOLOGUE|Médecin|Radios|Scanner|Images
+ONCOLOGUE|Médecin|Cancer|Chimiothérapie|Tumeurs
+ENDOCRINO|Médecin|Hormones|Thyroïde|Diabète
 PODOLOGUE|Pieds|Ongles|Durillons|Semelles
-LOGOPEDE|Parole|Voix|Begaiement|Therapie
+LOGOPEDE|Parole|Voix|Bégaiement|Thérapie
 LUNETTIER|Lunettes|Ordonnance|Verres|Opticien
 ORTHODONTIE|Dents|Bagues|Appareil|Sourire
-ACCOUCHEUSE|Accouchement|Naissance|Enceinte|Bebe
-SECOURISTE|Ambulance|Sante|Technicien|Premiers secours
-PARE FEU|Reseau|Securite|Informatique|Foret
-MEMOIRE USB|Cle|Fichiers|Port|Porte cles
-MARINADE|Macerer|Repos|Viande|Liquide
-SOFRITO|Oignon|Tomate|Base|Poele
-PANURE|Oeuf|Farine|Frire|Pate
+ACCOUCHEUSE|Accouchement|Naissance|Enceinte|Bébé
+SECOURISTE|Ambulance|Santé|Technicien|Premiers secours
+PARE FEU|Réseau|Sécurité|Informatique|Forêt
+MEMOIRE USB|Clé|Fichiers|Port|Porte clés
+MARINADE|Macérer|Repos|Viande|Liquide
+SOFRITO|Oignon|Tomate|Base|Poêle
+PANURE|Oeuf|Farine|Frire|Pâte
 SAUMURE|Sel|Eau|Conserver|Olives
 FLAMBE|Feu|Cognac|Flamme|Dessert
 GLACAGE|Sucre|Brillant|Donut|Nappage
-CARAMELISE|Sucre|Dore|Oignon|Grille
-GRATINE|Four|Fromage|Dore|Croute
-FUME|Fumee|Saumon|Bois|Gout
+CARAMELISE|Sucre|Doré|Oignon|Grillé
+GRATINE|Four|Fromage|Doré|Croûte
+FUME|Hareng|Saumon|Bois|Goût
 ADOBO|Paprika|Vinaigre|Viande|Conserver
-HACHIS|Viande|Hachee|Farce|Morceaux
+HACHIS|Viande|Hachée|Farce|Morceaux
 MOJO|Sauce|Canaries|Piquante|Pommes de terre
 CHIMICHURRI|Sauce|Argentine|Persil|Asado
-TZATZIKI|Sauce|Yaourt|Concombre|Grece
+TZATZIKI|Sauce|Yaourt|Concombre|Grèce
 SAUCE BRAVA|Patates|Piquante|Tapa|Bar
 COQUE|Mollusque|Conserve|Coquille|Ria
 SCAMPI|Fruits de mer|Pinces|Rose|Langoustine
 OURSIN|Piquants|Rocher|Coraux|Corail
-HOLOTHURIE|Concombre|Fond marin|Allonge|Asie
+HOLOTHURIE|Concombre|Fond marin|Allongé|Asie
 ALLIGATOR|Reptile|Floride|Museau|Marais
 SHIITAKE|Champignon|Japon|Brun|Wok
 PORTOBELLO|Champignon|Grand|Grill|Brun
@@ -196,61 +196,61 @@ SEMIS|Pousses|Plateau|Planter|Germer
 MODERNISME|Gaudi|Courbes|Style|Barcelone
 ETHNOLOGIE|Science|Humains|Cultures|Tribus
 ARCHEOLOGIE|Science|Ruines|Fouiller|Vestiges
-BOTANIQUE|Science|Plantes|Jardin|Linne
-ZOOLOGIE|Science|Animaux|Especes|Faune
+BOTANIQUE|Science|Plantes|Jardin|Linné
+ZOOLOGIE|Science|Animaux|Espèces|Faune
 GEOLOGIE|Science|Roches|Terre|Couches
-METEOROLOGIE|Science|Temps|Pluie|Prevision
-GENETIQUE|Science|ADN|Mendel|Heredite
-ECOLOGIE|Science|Environnement|Vert|Ecosysteme
+METEOROLOGIE|Science|Temps|Pluie|Prévision
+GENETIQUE|Science|ADN|Mendel|Hérédité
+ECOLOGIE|Science|Environnement|Vert|Écosystème
 NOM COMMUN|Substantif|Grammaire|Chose|Nom
-QUALIFICATIF|Grammaire|Qualite|Adjectif|Joli
-ADVERBIAL|Grammaire|Maniere|Ment|Rapidement
+QUALIFICATIF|Grammaire|Qualité|Adjectif|Joli
+ADVERBIAL|Grammaire|Manière|Ment|Rapidement
 PRONOM|Grammaire|Il|Elle|Nous
 PREPOSITION|Grammaire|De|Vers|Lien
-TILDE|Accent|Vague|N|Ecrit
-TREMA|Points|U|Pingouin|Deux
-POINT VIRGULE|Signe|Pause|Virgule|Ponctuation
+TILDE|Accent|Vague|Espagnol|Écrit
+TREMA|Points|Diacritique|Pingouin|Deux
+POINT VIRGULE|Signe|Pause|Phrase|Ponctuation
 DIESE|Signe|Hashtag|Clavier|Musique
 DIMINUTIF|Ette|Petit|Suffixe|Tendresse
 AUGMENTATIF|Suffixe|Grand|Agrandir|Espagnol
-RACINE CARREE|Symbole|Maths|Carre|Inverse
+RACINE CARREE|Symbole|Maths|Carré|Inverse
 PREMIER|Nombre|Sept|Onze|Divisible
 DENOMINATEUR|Fraction|Bas|Parts|Diviser
 NUMERATEUR|Fraction|Haut|Parts|Compter
 MULTIPLE|Table|Fois|Dix|Maths
-ETAT FEDERAL|Etats|Union|Federation|Ligue
-PARLEMENT|Deputes|Lois|Chambre|Westminster
-MINISTERE|Gouvernement|Ministre|Portefeuille|Departement
-CHANCELIER|Allemagne|Exterieur|Ministre|Merkel
+ETAT FEDERAL|États|Union|Fédération|Ligue
+PARLEMENT|Députés|Lois|Chambre|Westminster
+MINISTERE|Gouvernement|Ministre|Portefeuille|Département
+CHANCELIER|Allemagne|Extérieur|Ministre|Merkel
 CONSEILLER|Mairie|Conseil|Village|Municipal
-SIEGE|Fauteuil|Depute|Congres|Elections
-PENDENTIF|Cou|Chaine|Bijou|Medaille
+SIEGE|Fauteuil|Député|Congrès|Élections
+PENDENTIF|Cou|Chaîne|Bijou|Médaille
 BRASSARD|Bras|Bijou|Anneau|Bracelet
 CHEVALIERE|Bague|Doigt|Bijou|Pierre
-CLAP DE FIN|Cinema|Prise|Action|Tournage
-GROS PLAN|Cinema|Visage|Pres|Cadrage
+CLAP DE FIN|Cinéma|Prise|Action|Tournage
+GROS PLAN|Cinéma|Visage|Près|Cadrage
 DOUBLAGE|Voix|Film|Traduire|Acteur
 SOUS TITRES|Texte|Film|Bas|Version originale
-OUVREUSE|Cinema|Lampe|Fauteuil|Place
-TROLLEYBUS|Bus|Cables|Electrique|Perche
+OUVREUSE|Cinéma|Lampe|Fauteuil|Place
+TROLLEYBUS|Bus|Câbles|Électrique|Perche
 QUAD|Moto|Quatre roues|Campagne|Tout terrain
-MONOCYCLE|Une roue|Cirque|Equilibre|Pedales
-TANDEM|Velo|Deux|Pedales|Couple
-TUK TUK|Moto taxi|Thailande|Taxi|Trois roues
+MONOCYCLE|Une roue|Cirque|Équilibre|Pédales
+TANDEM|Vélo|Deux|Pédales|Couple
+TUK TUK|Moto taxi|Thaïlande|Taxi|Trois roues
 CORTIJO|Ferme|Andalousie|Campagne|Maison
 HUTTE|Cabane|Paille|Boue|Humble
 BUNGALOW|Maison|Plain pied|Camping|Plage
 PAVILLON|Maison|Jardin|Piscine|Banlieue
-MITOYENNE|Maison|Mur|Rangee|Lotissement
+MITOYENNE|Maison|Mur|Rangée|Lotissement
 PENTHOUSE|Appartement|Dernier|Terrasse|Haut
 DUPLEX|Appartement|Deux niveaux|Escalier|Logement
-LOFT|Entrepot|Ouvert|Industriel|Logement
-PETIT PALAIS|Demeure|Hotel particulier|Seigneurial|Maison
+LOFT|Entrepôt|Ouvert|Industriel|Logement
+PETIT PALAIS|Demeure|Hôtel particulier|Seigneurial|Maison
 DESCENDEUR|Corde|Descendre|Paroi|Baudrier
 APNEE|Respiration|Plonger|Retenir|Sommeil
 HIPPISME|Chevaux|Sauts|Cavalier|Sport
 FRINGILLIDE|Oiseau|Darwin|Chant|Pinson
-BOUQUETIN|Gredos|Cornes|Rochers|Male
+BOUQUETIN|Gredos|Cornes|Rochers|Mâle
 CARIBOU|Renne|Canada|Migration|Bois
-ZAMBOMBA|Noel|Chant|Roseau|Frotter
-OTTAVINO|Flute|Petite|Aigue|Octave
+ZAMBOMBA|Noël|Chant|Roseau|Frotter
+OTTAVINO|Flûte|Petite|Aiguë|Octave

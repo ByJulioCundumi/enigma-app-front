@@ -10,7 +10,7 @@ CENETTA|Ristorante|Sera|Coppia|Prenotazione
 CARISSIMO|Prezzo|Soldi|Pagare tanto|Conto
 COSTARE POCO|Affare|Risparmio|Pochi soldi|Offerta
 ANDARE BENE|Successo|Funzionare|Fortuna|Risultato
-SCAPPARE VIA|Fuggire|Scappare|Filare|Velocità
+SCAPPARE VIA|Fuggire|Gambe in spalla|Filare|Velocità
 CUCI LA BOCCA|Tacere|Silenzio|Bocca|Segreto
 PRANZO A CASA|Schiscetta|Cucinare|Risparmio|Famiglia
 CESTO|Vimini|Panni sporchi|Picnic|Cesta
@@ -20,21 +20,21 @@ BIDET|Bagno|Lavabo basso|Igiene|Sanitario
 FILO DENTALE|Denti|Filo|Gengive|Igiene
 RISCIACQUO|Bocca|Sciacquare|Alito|Menta
 SUCCO ANANAS|Tropicale|Frutta|Bicchiere|Giallo
-SUCCO ROSSO|Rosso|Bloody Mary|Aereo|Sale
+SUCCO ROSSO|Pomodoro|Bloody Mary|Aereo|Sale
 TORTA FRAGOLE|Panna|Rosso|Dolce|Compleanno
 PANE ALL AGLIO|Pizzeria|Burro|Tostato|Antipasto
 PAGNOTTA|Rustico|Forno a legna|Crosta|Tradizionale
-PANE VECCHIO|Duro|Pancotto|Briciole|Vecchio
+PANE VECCHIO|Duro|Pancotto|Briciole|Raffermo
 PANE DI SEGALE|Scuro|Cereale|Integrale|Germania
 GELATO PANNA|Bianco|Cono|Estate|Pallina
 PANINO LOMBO|Baguette|Maiale|Peperoni|Bar
 FESA TACCHINO|Piastra|Leggero|Dieta|Carne bianca
 CAFFE BOMBON|Latte condensato|Dolce|Strati|Valencia
 CAFFE DOPPIO|Forte|Ristretto|Due dosi|Svegliarsi
-UN ROSSO|Rosso|Pasto|Calice|Brindisi
+UN ROSSO|Chianti|Pasto|Calice|Brindisi
 TUMBLER|Alto|Cocktail|Stretto|Bar
 TAZZA DI BRODO|Caldo|Inverno|Consommé|Raffreddore
-PIATTO DOCCIA|Bagno|Pavimento|Piatto|Scarico
+PIATTO DOCCIA|Bagno|Pavimento|Ceramica|Scarico
 PIATTO CARTA|Picnic|Usa e getta|Compleanno|Cartone
 SEMI|Parco|Gusci|Panchina|Girasole
 BORSONE|Bagaglio|Manico|Weekend|Valigia
@@ -56,7 +56,7 @@ ABITO DA SPOSA|Matrimonio|Bianco|Velo|Altare
 MUTA DA SUB|Neoprene|Mare|Immergersi|Scafandro
 ABITO SCURO|Etichetta|Gala|Elegante|Papillon
 FILM A CASA|Popcorn|Divano|Film|Coperta
-ORARIO VISITE|Ospedale|Pazienti|Orario|Famiglia
+ORARIO VISITE|Ospedale|Pazienti|Reparto|Famiglia
 CHIUSURA|Negozio|Bar|Ultimo|Saracinesca
 STAZIONE TAXI|Auto|Aspettare|Fila|Luce verde
 SOLA ANDATA|Viaggio|Senza ritorno|Treno|Semplice
@@ -82,7 +82,7 @@ LEZIONE PIANO|Tasti|Spartito|Scale|Maestra
 PROF DI MATE|Numeri|Equazioni|Lavagna|Liceo
 ROADMAP|Piano|Passi|Itinerario|Obiettivi
 FOGLIA DI FICO|Statua|Coprire|Vite|Nudo
-FOGLIO BIANCO|Pagina|Scrivere|Bianco|Quaderno
+FOGLIO BIANCO|Pagina|Scrivere|Vuoto|Quaderno
 FOGLIA ALLORO|Stufato|Lenticchie|Aroma|Corona
 CARTA DEI VINI|Ristorante|Sommelier|Rosso|Scegliere
 LETTERINA|Giocattoli|Dicembre|Bambini|Chiedere
@@ -139,7 +139,7 @@ LATTE FRITTO|Dolce|Impanato|Cannella|Zucchero
 RISO A BANDA|Paella|Pesce|Alicante|Brodo
 RISO BRODOSO|Zuppa|Frutti di mare|Cremoso|Cucchiaio
 RISO FRITTO|Cinese|Wok|Uovo|Piselli
-UOVO DURO|Bollire|Insalata|Guscio|Duro
+UOVO DURO|Bollire|Insalata|Guscio|Dieci minuti
 OVETTO KINDER|Cioccolato|Sorpresa|Giocattolo|Bambini
 UOVO RIPIENO|Tonno|Maionese|Aperitivo|Metà
 UOVO POCHE|Acqua|Tuorlo morbido|Brunch|Aceto
@@ -160,20 +160,20 @@ SALSA ROSA|Gamberi|Cocktail|Maionese|Ketchup
 SALSA VERDE|Prezzemolo|Bollito|Vongole|Basca
 TABASCO|Peperoncino|Salsa rossa|Brucia|Fuoco
 SALSA DI SOIA|Sushi|Salata|Scura|Cinese
-SALSA BIANCA|Lasagne|Farina|Latte|Bianca
+SALSA BIANCA|Lasagne|Farina|Latte|Besciamella
 FROLLINO|Colazione|Inzuppare|Rotondo|Caffellatte
-VINO ROSSO|Uva nera|Chianti|Rosso|Calice
+VINO ROSSO|Uva nera|Chianti|Rubino|Calice
 VINO BIANCO|Pesce|Fresco|Uva bianca|Calice
 VINO ROSATO|Estate|Rosa|Fresco|Calice
 VINO DOLCE|Dessert|Moscato|Liquore|Bicchierino
 VINO SFUSO|Menu|Caraffa|Economico|Trattoria
 VIN BRULE|Natale|Spezie|Cannella|Mercatini
-BIRRA SCURA|Tostata|Irlanda|Scura|Schiuma
+BIRRA SCURA|Tostata|Irlanda|Malto|Schiuma
 BIRRA BIONDA|Lager|Chiara|Spina|Dorata
-TE INGLESE|Inglese|Teina|Forte|Bustina
+TE INGLESE|Cinque in punto|Teina|Forte|Bustina
 TE ROSSO|Pu erh|Dimagrire|Infuso|Cina
 TE AL LATTE|Inghilterra|Merenda|Tazza|Cinque
-TE FREDDO|Limone|Freddo|Estate|Lattina
+TE FREDDO|Limone|Pesca|Estate|Lattina
 TE ALLA MENTA|Marocco|Moresco|Menta|Bicchiere
 MATCHA|Verde|Polvere|Giappone|Frusta
 ANIMA GEMELLA|Intimo|Fratello|Fiducia|Sempre
@@ -239,7 +239,7 @@ FARE CASINO|Rumore|Baccano|Chiasso|Scandalo
 PASTICCIO|Confusione|Disordine|Problema|Caos
 PRESEPIO|Natale|Statuine|Pastori|Capanna
 OCCUPARE|Riservare|Prima fila|Posto|Sedersi
-FERMARE TAXI|Mano|Strada|Fermare|Corsa
+FERMARE TAXI|Mano|Strada|Alzare il braccio|Corsa
 RAFFREDDARSI|Raffreddore|Cappotto|Corrente|Tremare
 DARSI LA MANO|Saluto|Accordo|Stretta|Patto
 DARSI ARIE|Vantarsi|Spaccone|Montato|Importante
@@ -296,7 +296,7 @@ FERITO GRAVE|Grave|Ambulanza|Lesione|Incidente
 SOSTA VIETATA|Carro attrezzi|Multa|Doppia fila|Auto
 MALE MINORE|Scegliere|Meno peggio|Opzione|Rassegnarsi
 BRAVA GENTE|Gentile|Buono|Nobile|Amabile
-BELL ASPETTO|Appetitoso|Aspetto|Buono|Promettente
+BELL ASPETTO|Appetitoso|Invitante|Buono|Promettente
 SERIE UTILE|Fortuna|Di fila|Vincere|Momento
 POLLICE VERDE|Giardino|Talento|Piante|Mano
 FINO ALL ORLO|Pieno|Orlo|Traboccante|Colmo
@@ -331,7 +331,7 @@ UN GIOCHETTO|Facile|Semplice|Liscio|Banale
 ACQUA PASSATA|Dimenticato|Passato|Perdonare|È finita
 LETTO A PIANI|Due piani|Scaletta|Fratelli|Sopra e sotto
 DETTO FATTO|Rapido|Subito|Mantenere|All istante
-FORTE E CHIARO|Forte|Chiaro|Diretto|Messaggio
+FORTE E CHIARO|Forte|Senza giri|Diretto|Messaggio
 FARE DA CAPRO|Colpa|Innocente|Caricarsi|Punizione
 SAPERE DI POCO|Corto|Di più|Insufficiente|Voglia
 DIVINO|Delizioso|Squisito|Sapore|Leccornia
@@ -345,8 +345,8 @@ ROSA ANTICO|Tenue|Pastello|Cipria|Colore
 GRIGIO PERLA|Chiaro|Elegante|Brillio|Colore
 BIANCO SPORCO|Crudo|Avorio|Osso|Colore
 AZZURRO CIELO|Celeste|Chiaro|Bebè|Colore
-VERDE SCURO|Scuro|Vetro|Bottiglia|Colore
-VERDE OLIVA|Militare|Oliva|Kaki|Colore
+VERDE SCURO|Abete|Vetro|Bottiglia|Colore
+VERDE OLIVA|Militare|Martini|Kaki|Colore
 ROSA SHOCKING|Fucsia|Sgargiante|Barbie|Colore
 ROSSO FUOCO|Intenso|Fiamme|Pompiere|Colore
 GONNA LUNGA|Caviglie|Hippie|Ampia|Maxi
@@ -387,9 +387,9 @@ FUGHETTA|Weekend|Viaggetto|Staccare|Scappata
 PONTE MAGGIO|Festivo|Primavera|Viaggio|Lungo
 GIOSTRE|Luna park|Parco|Ruota panoramica|Montagne russe
 CIBO CINESE|Involtini|Riso cantonese|Bacchette|Ristorante
-MENU BAMBINI|Bambini|Crocchette|Giocattolo|Piccolo
+MENU BAMBINI|Pastelli|Crocchette|Giocattolo|Piccolo
 CAFFE E AMARO|Dopo pranzo|Liquore|Caffè|Bar
-BIRRA E TAPA|Birra|Stuzzichino|Bar|Porzione
+BIRRA E TAPA|Aperitivo|Stuzzichino|Bar|Porzione
 POLPO GALIZIA|Galiziano|Paprica|Tagliere|Patate
 SERRANO|Stagionato|Fette|Coscia|Iberico
 PROSCIUTTINO|Cotto|Panino|Fette|Rosa
@@ -410,7 +410,7 @@ LINGUACCIA|Parlatore|Pettegolo|Ripetere|Pappagallo
 MATITA HB|Esame|Grafite|Scrivere|Gomma
 BIRBANTE|Monello|Cattivo|Diavoletto|Furfante
 MOSCIO|Insipido|Noioso|Spento|Senza grinta
-UN REGALO|Occasione|Economico|Offerta|Fortuna
+UN REGALO|Occasione|Economico|Offerta|Gratis
 UN LUSSO|Privilegio|Meraviglia|Eccezionale|Caro
 BANCONE BAR|Barista|Sgabello|Bar|Appoggiarsi
 UNO SCHIFO|Orribile|Disgustoso|Pessimo|Brutto
@@ -425,7 +425,7 @@ UNA FIGATA|Incredibile|Pazzesco|Bomba|Mitico
 SCOCCIATURA|Fastidio|Seccatura|Noia|Disturbo
 UNA ROVINA|Caro|Spesa|Perdita|Rovinarsi
 UNA BOMBA|Esplosivo|Scandalo|Sensazione|Schianto
-CHE TENERO|Bello|Tenero|Grazioso|Adorabile
+CHE TENERO|Bello|Cucciolo|Grazioso|Adorabile
 UNA STREGA|Cattiva|Scopa|Arpia|Malvagia
 SU DI GIRI|Nervoso|Agitato|Energia|Elettrico
 CATTIVO GUSTO|Pacchiano|Brutto|Kitsch|Volgare
@@ -470,7 +470,7 @@ NOVELLINO|Pivello|Alle prime armi|Bebè|Inesperto
 PELLE E OSSA|Magro|Scheletro|Smunto|Esile
 IN UN ATTIMO|Veloce|Subito|Momento|Istante
 BRASATO|Stufato|Pentola|Patate|Sugo
-NEANCHE MORTO|Mai|No|Rifiutare|Neanche per sogno
+NEANCHE MORTO|Mai|No|Rifiutare|Assolutamente
 UN ACCIDENTE|Niente|Non capire|Zero|Nessuna idea
 NEMMENO UNA|Niente|Secco|Nessuna|Vuoto
 BOCCA CUCITA|Silenzio|Tacere|Segreto|Muto
@@ -478,23 +478,23 @@ CON LE CATTIVE|Forza|Obbligare|Violenza|Altrimenti
 SCROCCONE|Gratis|Faccia tosta|Senza pagare|Sbafo
 PER CONTO MIO|Da solo|Indipendente|Offro io|Pago io
 ALLA GRANDE|Bruto|Senza cura|Esagerato|Forza
-IN FRETTA|In fretta|Correndo|Fretta|Veloce
+IN FRETTA|Rapido|Correndo|Di corsa|Veloce
 ALL ANTICA|Tradizionale|Come prima|Classico|Nonni
 SALVO|Sicuro|Protetto|Senza pericolo|Rifugio
 A PUNTO|Pronto|Quasi|Preparato|Momento
-A PUGNI|Rissa|Pugni|Violenza|Botte
-OGNI DI|Quotidiano|Sempre|Routine|Ogni dì
+A PUGNI|Rissa|Pugile|Violenza|Botte
+OGNI DI|Quotidiano|Sempre|Routine|Abitudine
 SOVENTE|Frequente|Molte volte|Abituale|Di frequente
 TALVOLTA|Ogni tanto|Intermittente|Raramente|Momenti
 IN CAMBIO|Baratto|Scambio|Pagamento|Compenso
 A FAVORE|Appoggiare|Sì|Votare|Pro
-DI PROPOSITO|Intenzione|Volutamente|Di proposito|Deliberato
+DI PROPOSITO|Intenzione|Volutamente|Apposta|Deliberato
 MALE PERDENTE|Capriccio|Perdere|Arrabbiarsi|Gioco
 PASSO FALSO|Inciampare|Errore|Storta|Scivolone
 MORTO DI NOIA|Annoiato|Ozio|Noia|Ozioso
 INFANGATO|Sporco|Pozzanghere|Stivali|Pioggia
 CORRIERA|Fermata|Correre|Autobus|In tempo
-FINO A TARDI|Nottambulo|Notte|Ore|Tardi
+FINO A TARDI|Nottambulo|Notte|Ore|Ore piccole
 TRENDY|Moda|Tendenza|Novità|Aggiornato
 FINO ALLA FINE|Finire|Non mollare|Completo|Ultimo
 OSSESSO|Frenetico|Senza sosta|Disperato|Indemoniato

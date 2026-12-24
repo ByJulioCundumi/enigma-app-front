@@ -394,7 +394,7 @@ CAPITULO|Libro|Parte|Número|Título
 MARCAPAGINAS|Libro|Página|Leer|Cinta
 IMPRENTA|Gutenberg|Libros|Tinta|Tipos
 VOCAL|A E I O U|Letra|Sonido|Abecedario
-CONSONANTE|Letra|B|Sonido|Vocal
+CONSONANTE|Letra|Sílaba|Sonido|Vocal
 SILABA|Palabra|Sonido|Dividir|Acento
 PARENTESIS|Signo|Aclaración|Abrir|Cerrar
 COMILLAS|Cita|Signo|Texto|Entre

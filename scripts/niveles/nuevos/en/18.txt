@@ -1,4 +1,4 @@
-TURN AWAY|Turn round|Ignore|Betray|Behind
+TURN AWAY|Reject|Ignore|Betray|Behind
 MAKE THIRSTY|Salty|Heat|Drink|Water
 ACT UP|Child|Naughty|Bother|Nuisance
 PASS AS REAL|Fool|Look like|Imitation|Fake
@@ -45,13 +45,13 @@ HAVE STYLE|Elegance|Dress|Class|Fashion
 GIFTED|Talent|Innate|Natural|Born
 SHARP EYE|Sight|Spot|Intuition|Notice
 HAVE TIME|Free|Slot|Diary|Available
-BE DATING|Partner|Love|Dating|Girl
+BE DATING|Partner|Love|Restaurant|Girl
 PERIOD|Month|Woman|Cramps|Pad
 GASSY|Tummy|Bloating|Air|Belly
 GREY HAIRS|Hair|White|Age|Older
 FRECKLES|Face|Sun|Dots|Redhead
 WRINKLES|Skin|Old age|Face|Creases
-EYE BAGS|Eyes|Sleepy|Dark|Tired
+EYE BAGS|Eyes|Sleepy|Dark|Cucumber slices
 SPOTS|Face|Acne|Teenager|Pimples
 SHATTERED|Tired|Exhausted|Drained|Spent
 ANY MINUTE|Arrive|Soon|Imminent|Almost
@@ -70,7 +70,7 @@ CASH IN|Profit|Exploit|Share|Gain
 MAKE MOST OF|Use|Benefit|Advantage|Exploit
 STAND UP FOR|Defend|Protect|Friend|Back
 CLAWS OUT|Defend|Cat|Attack|Temper
-SPOT ON|Correct|Truth|Spot on|Accurate
+SPOT ON|Correct|Truth|Exact|Accurate
 DINNER DATE|Invite|Restaurant|Evening|Treat
 COME TO NOUGHT|Fail|Fizzle|Smoke|Nothing
 COME LAST|Race|Lose|Bottom|Back
@@ -92,7 +92,7 @@ STRAIGHT AWAY|Now|Immediately|Quick|At once
 CASH UP FRONT|Pay|Cash|In full|All
 ON CREDIT|Owe|Shop|Pay later|Tab
 BY WEIGHT|Kilo|Scales|Loose|Buy
-IN BULK|Bulk|Weight|No packaging|Pulses
+IN BULK|Wholesale|Weight|No packaging|Pulses
 IN DETAIL|Thorough|Precise|Fine|Exact
 WHOLESALE|Many|Warehouse|Bulk|Trade
 FIRST LIGHT|Sunrise|Early|Sun|Rooster
@@ -106,7 +106,7 @@ TO THE POINT|Direct|Quick|Concrete|Brief
 ULTIMATELY|Final|After all|Finish|Finally
 SHORTLY|Later|Soon|After|In a bit
 AT RANDOM|Chance|Guess|Improvise|Luck
-FULL SAIL|Ship|Sail|Fast|Wind
+FULL SAIL|Ship|Mast|Fast|Wind
 SQUARED|Maths|Power|Two|Number
 DOUBLE BOILER|Cooking|Water|Pan|Melt
 AT A TROT|Horse|Hurry|Run|Quickly
@@ -114,11 +114,11 @@ LYING IN WAIT|Wait|Hunt|Hidden|Watch
 ON THE SIDE|Apart|Outside|Aloof|Edge
 SALT CRUSTED|Fish|Oven|Crust|Bream
 STONE GRILLED|Meat|Hot|Grill|Sizzle
-CLAY POT|Clay|Stew|Kitchen|Fire
+CLAY POT|Earthenware|Stew|Kitchen|Fire
 SEAFOOD SAUCE|Clams|Sauce|Sea|Fish
 IN DAYLIGHT|Clear|Window|Show|Day
 SPOTTY|Dress|Spots|Flamenco|Dots
-TAILOR MADE|Tailor|Custom|Suit|Order
+TAILOR MADE|Perfect fit|Custom|Suit|Order
 NEAT|Alone|Nothing added|Drink|Plain
 BAREBACK|No saddle|Horse|Nothing|Bare
 ON FOOT|Walk|Stroll|Pedestrian|Step
@@ -126,7 +126,7 @@ ON HORSEBACK|Ride|Rider|Stable|Gallop
 BY SWIMMING|Swim|Cross|Water|Strokes
 BY OAR|Boat|Lake|Row|Arms
 UNDER SAIL|Boat|Wind|Sea|Navigate
-BATTERY RUN|Toy|Torch|Battery|Remote
+BATTERY RUN|Toy|Torch|Replace|Remote
 CLOCKWORK|Clock|Toy|Turn|Old
 REMOTELY|Far|Online|Remote|Distance
 ON TICK|Loan|Pay|Debt|Bank
@@ -139,7 +139,7 @@ SIPPING|Drink|Little by little|Coffee|Hot
 BY SPOONFULS|Eat|Syrup|Medicine|Soup
 BY HANDFULS|Lots|Hand|Heap|Plenty
 IN STREAMS|Lots|Water|Sweat|Plenty
-HEAPS|Lots|Pile|Heap|Amount
+HEAPS|Lots|Pile|Loads|Amount
 IN PAIRS|Two|Socks|Together|Double
 SLICED|Cut|Tomato|Cucumber|Round
 DICED|Cut|Cubes|Onion|Chop
@@ -153,7 +153,7 @@ IN A BLAZER|Suit|Formal|Jacket|Smart
 IN HEELS|Shoes|High|Party|Woman
 STRAPPY|Dress|Shoulders|Summer|Top
 SHORT SLEEVE|Shirt|Summer|Arms|Heat
-POLO NECK|Jumper|Winter|Neck|Warm
+POLO NECK|Jumper|Winter|Turtle|Warm
 KNITTED|Wool|Knit|Jumper|Needles
 CORDS|Trousers|Fabric|Ribs|Thick
 LINEN SUIT|Fabric|Cool|Summer|Creases
@@ -191,7 +191,7 @@ ON THE HOUSE|Wine|Dessert|Special|Free
 ON EMPTY|Blood test|No breakfast|Stomach|Morning
 SQUATTING|Crouched|Legs|Knees|Low
 HANDS ON HIPS|Arms|Waist|Angry|Hands
-IN SLIPPERS|Home|Feet|Comfy|Soft
+IN SLIPPERS|Home|Feet|Comfy|At home
 IN SOCKS|Feet|Home|Floor|Slip
 IN A ROBE|Home|Morning|Bathrobe|Comfy
 IN NIGHTIE|Sleep|Night|Pyjamas|Woman
@@ -202,7 +202,7 @@ ON TIME|Punctual|Train|Clock|Prompt
 BY DEADLINE|Date|Due|Limit|Submit
 ONGOING|Current|Now|Year|Process
 ON THE MARKET|Sell|Sign|Flat|Available
-FOR RENT|Rent|Flat|Sign|Tenant
+FOR RENT|Landlord|Flat|Sign|Tenant
 UNDER REPAIR|Garage|Broken|Fix|Works
 TRAINEE|Unpaid|Learn|Company|Student
 IN TESTING|Experiment|Beta|Test|Trial
@@ -211,7 +211,7 @@ UNRIPE|Fruit|Green|Not ready|Hard
 IN PARALLEL|At once|Lines|Same time|Side
 DIAGONALLY|Cross|Corner|Slant|Tilted
 ZIGZAG|Bends|Wiggle|Wind|Jagged
-ASSEMBLY LINE|In a row|Assembly|One by one|Factory
+ASSEMBLY LINE|In a row|Conveyor|One by one|Factory
 EN BLOC|All together|Group|As one|United
 HARD CASH|Notes|Coins|Pay|Money
 IN COINS|Change|Loose|Small|Pay
@@ -221,16 +221,16 @@ PLAIN WORDS|Clear|Simple|Speak|Understandable
 IN VERSE|Poetry|Rhyme|Poem|Stanza
 LIVE SHOW|Direct|Concert|Real|TV
 IN SHORT|Briefly|Summary|Conclusion|Sum up
-FAIR COPY|Neat|Final|Tidy|Copy
+FAIR COPY|Neat|Final|Tidy|No mistakes
 DRAFT|First version|Unfinished|Sketch|Rough
 CAPITALS|Letters|Big|Shout|Upper case
 IN BOLD|Font|Highlight|Thick|Text
 IN ITALICS|Font|Slanted|Text|Emphasis
 AUTOPILOT|Alone|Pilot|Machine|Mindless
-FLIGHT MODE|Phone|Flight|No signal|Offline
+FLIGHT MODE|Phone|Plane|No signal|Offline
 ON VIBRATE|Phone|Silent|Buzz|Shake
 SPEAKERPHONE|Phone|Talk|Hands free|All hear
-ON REPEAT|Repeat|Song|Again|Loop
+ON REPEAT|Chorus|Song|Again|Loop
 PUT ON HOLD|Phone|Music|Wait|Call
 ON FIRE|Flames|Burn|Blaze|Firemen
 IN RUINS|Destroyed|Castle|Old|Wrecked
@@ -247,14 +247,14 @@ DROWSY|Yawn|Tired|Sleep|Eyes
 HOT AND BOTHER|Sweat|Summer|Fan|Sun
 FEVERISH|Ill|Thermometer|Bed|Hot
 SNOTTY|Nose|Tissue|Cold|Child
-COUGHING|Throat|Syrup|Cough|Cold
+COUGHING|Throat|Syrup|Cough|Honey
 HUNGOVER|Morning|Drink|Head|Water
 ACHY|Gym|Muscles|Pain|Exercise
 CANDLELIT|Cake|Birthday|Romantic|Light
 WITH MUSIC|Songs|Background|Party|Sound
 SWEETENER|Coffee|Sweet|Diabetes|Saccharin
 WITH HONEY|Sweet|Bees|Tea|Toast
-SPICED|Rice pudding|Spice|Powder|Sweet
+SPICED|Rice pudding|Cinnamon|Powder|Sweet
 CHOC COATED|Churros|Cocoa|Sweet|Brown
 WITH MAYO|Sauce|Chips|Egg|White
 WITH KETCHUP|Sauce|Chips|Tomato|Burger
@@ -285,8 +285,8 @@ CHEEKILY|Shameless|Bold|Nerve|Insolent
 WITH FLAIR|Grace|Style|Charm|Talent
 WITH CHARM|Grace|Art|Charisma|Wit
 WITH POISE|Elegance|Grace|Walk|Verve
-CAFFEINE FREE|Coffee|Caffeine|Sleep|Nerves
-NO BARS|Phone|Coverage|Bars|Isolated
+CAFFEINE FREE|Coffee|Decaf|Sleep|Nerves
+NO BARS|Phone|Coverage|Tunnel|Isolated
 NO POWER|Blackout|Dark|Cut|Candles
 NO WATER|Cut|Tap|Thirst|Drought
 NO LIFT|Stairs|Flat|Climb|Old
@@ -311,11 +311,11 @@ FASTING|Fast|Hunger|Plate|Diet
 UNPAID|Free|Owe|Sneak in|Debtor
 MEEKLY|Obey|Quiet|Protest|Accept
 UNBLINKING|Alert|Stare|Fixed|Impassive
-MILK CARTON|Container|Carton|Fridge|Litre
+MILK CARTON|Container|Cardboard|Fridge|Litre
 BREAD BAG|Bakery|Paper|Loaf|Cloth
 DINNER PLATE|Table|Main|Crockery|Flat
-BUTTER DISH|Butter|Fridge|Container|Breakfast
-CHEESE DOME|Cheese|Lid|Bell|Table
+BUTTER DISH|Spread|Fridge|Container|Breakfast
+CHEESE DOME|Mice|Lid|Bell|Table
 ICED COFFEE|Summer|Glass|Cold|Bar
 TONIC|Gin|Bubbles|Bitter|Mixer
 ALCOHOL FREE|Beer|Drive|Pint|Zero
@@ -327,7 +327,7 @@ ROUND THERE|Near|Around|More or less|Area
 ABOVE|Up|Exceed|Over|Surface
 BENEATH|Down|Under|Lower|Hide
 BY LETTER|Envelope|Stamp|Post|Write
-VIA INTERNET|Web|Buy|Internet|Net
+VIA INTERNET|Web|Buy|Online|Net
 BY WHATSAPP|Message|Phone|Voice note|Chat
 IN WRITING|Paper|Sign|Document|Record
 FOR MONTHS|Long|Time|Calendar|Period
@@ -336,7 +336,7 @@ IN ORDER|Queue|Turn|List|One by one
 BY AGE|Years|Older|Sort|Group
 BY SIZE|Big|Small|Sort|Measure
 BY COLOUR|Sort|Classify|Shades|Rainbow
-OUT OF HABIT|Habit|Always|Routine|Tradition
+OUT OF HABIT|Without thinking|Always|Routine|Tradition
 DUE TO|Cause|Responsible|Fault|Because
 ALL PURPOSE|Useful|Multipurpose|Serve|Handy
 MOPPING UP|Sauce|Tasty|Dish|Lick
@@ -344,18 +344,18 @@ FOR THE ROAD|Take|Trip|One last|Sandwich
 FOR SUPPER|Night|Menu|Cook|Tonight
 FOR PUDDING|Sweet|End|Cake|Fruit
 WITH COFFEE|Milk|Sugar|Cup|Biscuits
-KIDS MENU|Children|Little ones|Toys|Menu
+KIDS MENU|Children|Little ones|Toys|Crayons
 FOR FOUR|Table|People|Portions|Family
 TAPAS BAR|Bar|Portions|Beer|Nibbles
-FOR ME|I|Order|Mine|Opinion
+FOR ME|Myself|Order|Mine|Opinion
 FOR YOU|Gift|Yours|Offer|Give
-FOR A CHANGE|Change|Different|Routine|Novelty
+FOR A CHANGE|Something new|Different|Routine|Novelty
 TO START|Starter|First|Beginning|Open
 FOR TODAY|Urgent|Deadline|Day|Now
 ASAP|Urgent|Hurry|Late|Boss
-FOR LATER|After|Keep|Later on|Save
-STOP IT|Enough|Halt|Stop|Quit
-SO NEAT|Nice|Neat|Awesome|Lovely
+FOR LATER|After|Keep|Tupperware|Save
+STOP IT|Enough|Halt|Red light|Quit
+SO NEAT|Nice|Tidy|Awesome|Lovely
 DELISH|Tasty|Flavour|Eat|Delicious
 MARVELLOUS|Fantastic|Beautiful|Wonder|Ideal
 WHAT A BORE|Annoying|Pushy|Bored|Nuisance
@@ -367,15 +367,15 @@ SO THOUGHTFUL|Gift|Kind|Nice|Gesture
 HOW KIND|Thanks|Attentive|Polite|Gentle
 SO LIKEABLE|Pleasant|Nice|Smiley|Friendly
 SO ELEGANT|Dress|Class|Smart|Refined
-SO BEAUTIFUL|Beautiful|Compliment|Woman|Lovely
+SO BEAUTIFUL|Gorgeous|Compliment|Woman|Lovely
 SO TALL|Height|Giant|Grow|Tower
 SO SHORT|Height|Small|Tiny|Low
 YOU DONT SAY|Surprise|Unbelievable|Repeat|Seriously
 WHAT GIVES|Greeting|Problem|Happen|How are you
 WHO CARES|Same|Indifferent|Whatever|No matter
-SLEEP WELL|Sleep|Night|Goodbye|Bed
+SLEEP WELL|Dreams|Night|Goodbye|Bed
 MANY RETURNS|Birthday|Years|More|Congratulate
-GOOD WEEKEND|Friday|Goodbye|Saturday|Rest
+GOOD WEEKEND|Friday|Goodbye|Saturday|See you Monday
 HAPPY BDAY|Cake|Candles|Years|Congratulate
 CHIN UP|Strength|Support|Courage|Come on
 BEST OF LUCK|Wish|Exam|Fingers crossed|Success
@@ -391,7 +391,7 @@ MANY THANKS|Thank|Lots|So kind|Gratitude
 MY BAD|Sorry|Pardon|Regret|Mistake
 GO ON THEN|Okay|Come on|Fine|Agree
 OFF WE GO|Leave|Go out|Now|Off
-HOLD ON|Hold on|Stop|Moment|Still
+HOLD ON|Wait|Stop|Moment|Still
 ONE SEC|Moment|Instant|Wait|Quick
 THATS ENOUGH|Stop|Sufficient|Quit|Fed up
 ENOUGH|Stop|Sufficient|Halt|Over
@@ -401,7 +401,7 @@ BEG PARDON|Sir|Excuse|Polite|Attention
 YES HELLO|Phone|Answer|Listen|Sir
 WHO IS LAST|Market|Last|Turn|Queue
 BOOK IN|Doctor|Appointment|Hairdresser|Diary
-ASK A FAVOUR|Help|Friend|Owe|Favour
+ASK A FAVOUR|Help|Friend|Owe|Could you
 CALL A TAXI|Call|Car|Rank|Airport
 ORDER FOOD|Delivery|App|Pizza|Rider
 BORROW MONEY|Lend|Owe|Bank|Loan
@@ -415,7 +415,7 @@ BEG|Street|Alms|Coin|Poor
 ASK FOR DRINK|Thirst|Water|Waiter|Glass
 SKIP A TURN|Skip|Game|Next|Pass
 PASS THE BUCK|Responsibility|Other|Offload|Blame
-NEXT LETTER|Quiz|Wheel|Next|Letter
+NEXT LETTER|Quiz|Wheel|Next|Alphabet
 MOPPING|Mop|Floor|Wet|Clean
 GO UP A YEAR|Pass|School|Resit|Next
 STROKING|Caress|Back|Cat|Soft
@@ -423,16 +423,16 @@ SEND A CV|Job|Resume|Company|Search
 RANT|Criticise|Badmouth|Complain|Insult
 SPOIL|Ruin|Rot|Wreck|Go off
 POT BELLY|Fat|Tummy|Paunch|Beer
-FRESH AIR|Go out|Breathe|Fresh|Balcony
-GRAB A DRINK|Bar|Drink|Meet|Snack
+FRESH AIR|Go out|Breathe|Mountains|Balcony
+GRAB A DRINK|Bar|After work|Meet|Snack
 CATCH BUS|Stop|Ticket|Board|Transport
 TAKE PART|Join in|Involved|Join|Help
-RUN UP|Jump|Run|Momentum|Force
-GET STRONG|Rest|Recover|Energy|Eat
+RUN UP|Jump|Long jump|Momentum|Force
+GET STRONG|Rest|Recover|Energy|Dumbbells
 TAKE TO HEART|Believe|Important|Respect|Formal
-LAUGH OFF|Laugh|Joke|Shrug|Fun
+LAUGH OFF|No big deal|Joke|Shrug|Fun
 KEY RACK|Keys|Wall|Hook|Hang
-BUG SPRAY|Spray|Mosquitoes|Bugs|Poison
+BUG SPRAY|Summer nights|Mosquitoes|Bugs|Poison
 FLY SWATTER|Flies|Swat|Paddle|Summer
 MOUSETRAP|Mouse|Cheese|Trap|Snap
 BIRO|Write|Ink|Pen|Blue
@@ -452,7 +452,7 @@ LAY BASIS|Foundation|Begin|Pillar|Ground
 WASHING LINE|Dress|Washer|Line|Wardrobe
 PLASTERS|Wound|Cut|Knee|First aid
 CHEEKY|Nerve|Brazen|Face|Fresh
-LOOK GOOD|Seem|Look|Promising|Appearance
+LOOK GOOD|Seem|Mirror|Promising|Appearance
 FLAT OUT BUSY|Full|Max|Busy|Energy
 JUST VISITING|Brief|Trip|Temporary|Visit
 RUN DOWN|Feeble|Tired|No strength|Low
@@ -460,20 +460,20 @@ ON FORM|Spot on|Lucid|Good|Clever
 OVERWEIGHT|Weight|Kilos|Diet|Belly
 SLENDER|Thin|Weight|Svelte|Lean
 DRIVE HOME|Accompany|Car|Return|House
-BREAD RUN|Bakery|Loaf|Morning|Errand
+BREAD RUN|Bakery|Loaf|Morning|Bakery trip
 RIGHT WAY|Correct|Inside out|Proper|Clothes
-AT FIRST|Start|Beginning|First|Begin
+AT FIRST|Start|Beginning|Initially|Begin
 AT NIGHTFALL|Night|Darken|Evening|Dusk
-PER YEAR|Annual|Turn|Each year|Yearly
-PER MONTH|Monthly|Salary|Each month|Fee
-AT A WALK|Slow|Walk|Horse|No rush
+PER YEAR|Annual|Turn|Twelve months|Yearly
+PER MONTH|Monthly|Salary|Thirty days|Fee
+AT A WALK|Slow|Stroll|Horse|No rush
 AT A GALLOP|Horse|Fast|Run|Race
 LAID BARE|Naked|Exposed|Honest|Truth
 BEER STEWED|Chicken|Stew|Cook|Lager
 SHOW OF HANDS|Vote|Drawing|Raise|Arm
 MOTORISED|Boat|Engine|Petrol|Motor
-PEDAL POWER|Bike|Pedalo|Feet|Pedal
-DOWN PAYMENT|Advance|Payment|Deposit|Upfront
+PEDAL POWER|Bike|Pedalo|Feet|Swan boat
+DOWN PAYMENT|Advance|Mortgage|Deposit|Upfront
 HANDPICKED|Choose|Connections|Appoint|Point
 BITE BY BITE|Bite|Teeth|Eat|Mouthful
 SWIGS|Drink|Sips|Throat|Glass
@@ -484,7 +484,7 @@ MONDAYISH|Week|Start|Lazy|Monday
 GRIEVING|Black|Death|Grief|Sorrow
 STREET WEAR|Clothes|Go out|Dressed|Everyday
 CEILING FAN|Lamp|Fan|Hang|Up
-BATH TOWEL|Towel|Gel|Suit|Salts
+BATH TOWEL|Drying|Gel|Suit|Salts
 BEACH BAG|Towel|Parasol|Bag|Chair
 COUNTRY HOUSE|House|Rural|Day|Walk
 CITY CAR|Urban|Car|Asphalt|People

@@ -10,7 +10,7 @@ MASCARILLA|Boca|Nariz|Cubrir|Pandemia
 VARICELA|Granos|Picor|Niños|Virus
 SARAMPION|Manchas rojas|Vacuna|Virus|Fiebre
 GRIPE|Fiebre|Virus|Invierno|Cama
-TOS|Garganta|Jarabe|Resfriado|Toser
+TOS|Garganta|Jarabe|Resfriado|Pecho
 MIGRAÑA|Dolor de cabeza|Luz|Fuerte|Náuseas
 INSOLACION|Sol|Calor|Mareo|Playa
 MAREO|Barco|Vueltas|Náuseas|Vértigo
@@ -26,7 +26,7 @@ OCULISTA|Ojos|Gafas|Vista|Letras
 CARDIOLOGO|Corazón|Médico|Electro|Latidos
 CONGRESO|Diputados|Leyes|Hemiciclo|Votar
 DIPUTADO|Congreso|Elegido|Escaño|Partido
-SENADOR|Senado|Político|Elegido|Cámara alta
+SENADOR|Ley|Político|Elegido|Cámara alta
 MINISTRO|Gobierno|Cartera|Presidente|Ministerio
 GOBERNADOR|Estado|Provincia|Gobierno|Elegido
 CONSTITUCION|Carta magna|Leyes|Derechos|Nación
@@ -142,12 +142,12 @@ MEÑIQUE|Dedo|Pequeño|Promesa|Mano
 INDICE|Dedo|Señalar|Libro|Contenidos
 ANULAR|Dedo|Anillo|Cancelar|Mano
 ESTERNON|Hueso|Pecho|Costillas|Centro
-PELVIS|Cadera|Hueso|Bailar|Elvis
+PELVIS|Cadera|Hueso|Bailar|Pubis
 VERTEBRA|Columna|Hueso|Espalda|Disco
 ANTEBRAZO|Brazo|Codo|Muñeca|Entre
 EMPEINE|Pie|Arriba|Zapato|Chutar
 PUPILA|Ojo|Negra|Dilatarse|Luz
-IRIS|Ojo|Color|Arcoíris|Diosa
+IRIS|Ojo|Color|Pupila|Diosa
 RETINA|Ojo|Fondo|Visión|Imagen
 TIMPANO|Oído|Membrana|Sonido|Tambor
 LOBULO|Oreja|Pendiente|Cerebro|Blando
@@ -176,7 +176,7 @@ NOVELISTA|Novelas|Escribir|Autor|Libros
 DRAMATURGO|Obras|Teatro|Escribir|Shakespeare
 CINEASTA|Películas|Director|Cámara|Cine
 GUIONISTA|Guion|Diálogos|Película|Escribir
-EDITOR|Libros|Corregir|Editorial|Revisar
+EDITOR|Libros|Corregir|Manuscrito|Revisar
 ILUSTRADOR|Dibujos|Libros|Cuentos|Lápices
 INVENTOR|Inventos|Edison|Patente|Taller
 MATEMATICO|Números|Ecuaciones|Teoremas|Pizarra
@@ -332,7 +332,7 @@ PLANCHAR|Ropa|Arrugas|Vapor|Calor
 COSER|Aguja|Hilo|Botón|Costura
 TEJER|Lana|Agujas|Bufanda|Punto
 BORDAR|Hilo|Aguja|Tela|Adorno
-CAVAR|Pala|Hoyo|Tierra|Excavar
+CAVAR|Pala|Hoyo|Tierra|Zanja
 SEMBRAR|Semillas|Tierra|Campo|Plantar
 REGAR|Agua|Plantas|Manguera|Jardín
 COSECHAR|Recoger|Campo|Frutos|Siembra
@@ -436,7 +436,7 @@ CARO|Precio|Lujo|Costoso|Dinero
 BARATO|Económico|Oferta|Rebaja|Precio
 PERFECTO|Impecable|Sin fallos|Ideal|Diez
 TRAICION|Judas|Puñalada|Traidor|Deslealtad
-CULPA|Culpable|Error|Remordimiento|Responsable
+CULPA|Perdón|Error|Remordimiento|Responsable
 FE|Creer|Religión|Confianza|Iglesia
 RABIA|Ira|Enojo|Perro|Vacuna
 PRISA|Rápido|Urgencia|Corre|Apuro

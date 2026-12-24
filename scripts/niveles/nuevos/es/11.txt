@@ -89,8 +89,8 @@ ENROQUE|Ajedrez|Rey|Torre|Corto
 JAQUE|Ajedrez|Rey|Amenaza|Mate
 AHOGADO|Ajedrez|Tablas|Sin jugadas|Empate
 ALFIL|Ajedrez|Diagonal|Pieza|Obispo
-MEGABYTE|Memoria|Mil kilobytes|MB|Datos
-GIGABYTE|Memoria|Mil megas|GB|Datos
+MEGABYTE|Memoria|Mil kilobytes|Archivo|Datos
+GIGABYTE|Memoria|Mil megas|Disco duro|Datos
 PLACA BASE|Ordenador|Circuito|Componentes|Principal
 ADJUNTO|Correo|Archivo|Clip|Enviar
 TROYANO|Virus|Caballo|Engaño|Malicioso
@@ -98,7 +98,7 @@ MALWARE|Programa|Malicioso|Virus|Antivirus
 FORO|Internet|Debate|Mensajes|Hilo
 DESTRUCTOR|Buque|Guerra|Rápido|Armada
 PATERA|Barca|Migrantes|Estrecho|Pequeña
-MOTORA|Lancha|Motor|Rápida|Agua
+MOTORA|Lancha|Hélice|Rápida|Agua
 PÓRTICO|Entrada|Columnas|Gloria|Galería
 MENHIR|Piedra|Megalito|Vertical|Obélix
 DOLMEN|Megalito|Tumba|Losa|Piedras
@@ -182,6 +182,6 @@ LEGUA|Medida|Antigua|Distancia|Veinte mil
 ONZA|Medida|Peso|Oro|Chocolate
 GALÓN|Medida|Líquido|Gasolina|Estados Unidos
 PINTA|Medida|Cerveza|Pub|Aspecto
-CROMO|Elemento|Brillo|Metal|Cr
-ARSÉNICO|Elemento|Veneno|Semimetal|As
+CROMO|Elemento|Brillo|Metal|Parachoques
+ARSÉNICO|Elemento|Veneno|Semimetal|Raticida
 SÁNDALO|Árbol|Aroma|India|Incienso

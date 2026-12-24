@@ -34,11 +34,11 @@ SENEGAL|Dakar|Afrika|Baobab|Rallye
 MADAGASKAR|Insel|Lemuren|Baobabs|Antananarivo
 NEUSEELAND|Kiwi|Maori|Hobbit|Ozeanien
 COSTA RICA|Pura vida|San José|Vulkane|Regenwald
-EL SALVADOR|Pupusas|Mittelamerika|San Salvador|Vulkane
+EL SALVADOR|Pupusas|Mittelamerika|Kleinster der Region|Vulkane
 PUERTO RICO|Insel|San Juan|Boricua|Karibik
 GENERAL|Armee|Sterne|Befehl|Militär
 RETTUNGSRING|Strand|Schwimmbad|Rettung|Rot weiß
-PFLEGER|Krankenhaus|Spritze|Pflege|Kittel
+PFLEGER|Krankenhaus|Spritze|Patient|Kittel
 PSYCHIATER|Geist|Couch|Arzt|Therapie
 HEBAMME|Geburt|Baby|Entbindung|Kreißsaal
 BUTLER|Villa|Diener|Tablett|Alfred
@@ -138,13 +138,13 @@ FLIEHEN|Entkommen|Rennen|Flucht|Abhauen
 VERFOLGEN|Folgen|Hinterherlaufen|Polizei|Jagd
 RETTEN|Bergen|Feuerwehr|Rettung|Befreien
 HEILEN|Kurieren|Arzt|Wunde|Medizin
-ALTERN|Falten|Graue Haare|Jahre|Alter
+ALTERN|Falten|Graue Haare|Jahre|Geburtstage
 STERBEN|Verscheiden|Tod|Ende|Ableben
 BEGRABEN|Erde|Friedhof|Grab|Schaufel
 REGNEN|Regen|Wolken|Tropfen|Schirm
-SCHNEIEN|Schnee|Flocken|Winter|Weiß
-HAGELN|Hagel|Eis|Körner|Gewitter
-DONNERN|Donner|Gewitter|Lärm|Himmel
+SCHNEIEN|Schnee|Flocken|Winter|Frau Holle
+HAGELN|Dellen|Eis|Körner|Gewitter
+DONNERN|Blitz|Gewitter|Lärm|Himmel
 FRIEREN|Eis|Frost|Unter Null|Kalt
 SCHMELZEN|Tauen|Eis|Wärme|Flüssig
 VERDUNSTEN|Dampf|Wasser|Wärme|Verschwinden
@@ -173,7 +173,7 @@ LUSTIG|Witze|Lachen|Komisch|Spaßig
 ERNST|Formell|Ohne Lächeln|Streng|Verantwortlich
 AUFRICHTIG|Ehrlich|Offen|Wahrheit|Direkt
 FALSCH|Lüge|Imitation|Heuchler|Unecht
-TREU|Loyal|Hund|Partner|Treue
+TREU|Loyal|Hund|Partner|Ehrlich
 UNTREU|Verrat|Partner|Betrug|Affäre
 KREATIV|Fantasie|Ideen|Künstler|Originell
 TALENTIERT|Talent|Begabt|Genie|Fähigkeit
@@ -195,7 +195,7 @@ REIF|Obst|Erwachsen|Bereit|Banane
 VERFAULT|Gestank|Obst|Schimmel|Verdorben
 FRISCH|Neu|Kühl|Fisch|Brise
 RANZIG|Alt|Butter|Geruch|Verdorben
-MÜRBE|Weich|Fleisch|Mürbeteig|Locker
+MÜRBE|Weich|Fleisch|Kekse|Locker
 ROH|Ungekocht|Sushi|Fleisch|Natur
 VERBRANNT|Feuer|Schwarz|Toast|Verkohlt
 GEMÄSSIGT|Mild|Klima|Lau|Moderat
@@ -234,7 +234,7 @@ ABSCHLUSS|Universität|Diplom|Titel|Zeugnis
 KLASSENRAUM|Klasse|Bänke|Tafel|Schüler
 LABORANT|Kittel|Experimente|Reagenzglas|Beruf
 SCHULLEITER|Schule|Direktor|Leitung|Büro
-DEKAN|Fakultät|Universität|Ältester|Dekanat
+DEKAN|Fakultät|Universität|Ältester|Professor
 MITSCHÜLER|Klasse|Freund|Schule|Banknachbar
 TUTOR|Lehrer|Betreuer|Klasse|Nachhilfe
 KLASSENFAHRT|Bus|Klasse|Jugendherberge|Reise
@@ -258,11 +258,11 @@ SKORPION|Stachel|November|Sternzeichen|Wasser
 SCHÜTZE|Bogen|Dezember|Sternzeichen|Kentaur
 STEINBOCK|Ziege|Januar|Sternzeichen|Wendekreis
 FISCHE|Flossen|Februar|Sternzeichen|Wasser
-NATRIUM|Salz|Na|Element|Metall
-ZINN|Löten|Metall|Sn|Zinnsoldat
-ZINK|Metall|Zn|Verzinkt|Salbe
-CHLOR|Schwimmbad|Bleiche|Cl|Desinfizieren
-JOD|Wunden|Meer|I|Desinfektion
+NATRIUM|Salz|Alkalimetall|Element|Metall
+ZINN|Löten|Metall|Weißblech|Becher
+ZINK|Metall|Messing|Rost|Salbe
+CHLOR|Schwimmbad|Bleiche|Halogen|Desinfizieren
+JOD|Wunden|Meer|Schilddrüse|Desinfektion
 ANION|Ion|Negativ|Ladung|Chemie
 ATOMKERN|Zentrum|Atom|Spaltung|Kern
 NEUTRON|Neutral|Kern|Atom|Teilchen
@@ -316,7 +316,7 @@ STAU|Verkehr|Autos|Stoßstange|Berufsverkehr
 STRAFZETTEL|Strafe|Zahlen|Polizei|Verstoß
 PARKUHR|Parken|Münzen|Ticket|Straße
 RADFAHRER|Fahrrad|Treten|Helm|Trikot
-RAD|Rund|Auto|Platten|Fahrrad
+RAD|Rund|Auto|Platten|Speichen
 GÄNGE|Schaltung|Auto|Hebel|Schalten
 HERA|Göttin|Zeus|Gattin|Olymp
 DELPHI|Orakel|Tempel|Griechenland|Pythia
@@ -335,7 +335,7 @@ HEXENMEISTER|Magie|Zauber|Stab|Magier
 STÜRMER|Tore|Angriff|Spitze|Fußball
 VERTEIDIGER|Schützen|Abwehr|Fußball|Hinten
 FANGEMEINDE|Fans|Leidenschaft|Tribüne|Gesänge
-FAN|Fanatisch|Mannschaft|Schal|Stadion
+FAN|Trikot|Mannschaft|Schal|Stadion
 FANKURVE|Stadion|Fans|Gesänge|Stehplätze
 FOUL|Regelverstoß|Schiedsrichter|Freistoß|Unfair
 KANTERSIEG|Viele Tore|Klatsche|Sieg|Fußball
@@ -368,16 +368,16 @@ GALGEN|Strick|Hinrichtung|Schafott|Gehängt
 VERLIES|Zelle|Burg|Gefangener|Dunkel
 VISIER|Ritter|Rüstung|Gesicht|Klappe
 WEHRTURM|Turm|Burg|Verteidigung|Hoch
-ZINNE|Mauer|Burg|Zinnen|Verteidigung
+ZINNE|Mauer|Burg|Turm|Verteidigung
 BURGGRABEN|Burg|Wasser|Zugbrücke|Krokodile
-HERZOG|Herzogtum|Adel|Herzogin|Titel
-GRAF|Grafschaft|Adel|Dracula|Monte Christo
-MARKGRAF|Markgrafschaft|Adel|Titel|Grenze
-BARON|Adel|Rot|Titel|Baronin
+HERZOG|Palast|Adel|Krone|Titel
+GRAF|Schloss|Adel|Dracula|Monte Christo
+MARKGRAF|Brandenburg|Adel|Titel|Grenze
+BARON|Adel|Rot|Titel|Münchhausen
 LEIBEIGENER|Feudal|Herr|Dienen|Land
 PAGE|Diener|Briefe|Jung|Knappe
 JUNGFER|Fräulein|Prinzessin|Turm|Jung
-HOF|König|Palast|Höflinge|Bauernhof
+HOF|König|Palast|Thron|Gefolge
 TJOST|Ritter|Lanzen|Turnier|Mittelalter
 GELB|Farbe|Sonne|Zitrone|Banane
 BRAUN|Farbe|Schokolade|Erde|Kaffee
@@ -387,7 +387,7 @@ FLIEDER|Farbe|Lavendel|Hellviolett|Blume
 OCKER|Farbe|Erde|Gelblich|Pigment
 GRANATROT|Farbe|Dunkelrot|Wein|Stein
 GOLDEN|Gold|Glanz|Farbe|Medaille
-SILBERN|Silber|Glanz|Farbe|Metallisch
+SILBERN|Mond|Glanz|Farbe|Metallisch
 HIMMELBLAU|Hellblau|Himmel|Farbe|Argentinien
 KARMESIN|Rot|Intensiv|Blut|Farbe
 SCHARLACHROT|Rot|Leuchtend|Farbe|Buchstabe

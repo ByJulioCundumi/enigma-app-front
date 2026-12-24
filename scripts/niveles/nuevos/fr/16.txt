@@ -1,5 +1,5 @@
 PAS GRAVE|Calme|Pardonner|Tranquille|Sans souci
-DACCORD|Oui|Accord|Okay|Accepter
+DACCORD|Oui|Entendu|Okay|Accepter
 CA MARCHE|Oui|Pacte|Entendu|Accepter
 AUCUNE IDEE|Je sais pas|Hausser|Ignorer|Inconnu
 MEME PAS|Non|Nier|Pas du tout|Exagéré
@@ -49,7 +49,7 @@ JE SUIS RENTRE|Retour|Maison|Arriver|Voyage
 CA FAIT MAL|Douleur|Blessure|Médecin|Aïe
 JADORE|Aimer|Amour|Préféré|Génial
 JAIME PAS|Rejeter|Beurk|Repas|Préférer
-JAI ENVIE|Envie|Caprice|Vouloir|Désir
+JAI ENVIE|Tentation|Caprice|Vouloir|Désir
 CA GRATTE|Démangeaison|Gratter|Moustique|Peau
 JAI EU PEUR|Frayeur|Terreur|Noir|Trembler
 TANT MIEUX|Génial|Joie|Bravo|Content
@@ -62,13 +62,13 @@ TROP MIGNON|Joli|Bébé|Chaton|Adorable
 CEST CHER|Prix|Argent|Euros|Magasin
 PAS CHER|Prix|Affaire|Promo|Euros
 QUEL RELOU|Ennuyeux|Insister|Mouche|Casse pieds
-AIE AIE|Douleur|Aïe|Blessure|Coup
+AIE AIE|Douleur|Bobo|Blessure|Coup
 TROP HATE|Joie|Rêve|Attendre|Voyage
 QUEL STRESS|Examen|Trembler|Nerfs|Attendre
 JE SUIS NAZE|Épuisé|Dormir|Canapé|Bâillement
 CA MEMEUT|Cœur|Surprise|Larmes|Joie
 DEJA SI TARD|Montre|Pressé|Nuit|Retard
-SI TOT|Tôt|Montre|Matin|Avant
+SI TOT|Aube|Montre|Matin|Avant
 SI LOIN|Distance|Kilomètres|Voyage|Marcher
 SI PRES|À côté|Distance|Pas|Proche
 CEST BLINDE|Gens|Bar|Complet|Plein
@@ -79,13 +79,13 @@ IL FAIT FRAIS|Brise|Gilet|Automne|Agréable
 SALE TEMPS|Pluie|Gris|Nuages|Parapluie
 BEAU TEMPS|Soleil|Balade|Agréable|Ciel bleu
 IL PLEUT|Eau|Parapluie|Nuages|Gouttes
-IL TONNE|Orage|Bruit|Éclair|Ciel
+IL TONNE|Orage|Bruit|Éclair|Se cacher
 IL GRELE|Glace|Billes|Orage|Voiture
 LA NUIT TOMBE|Soir|Sombre|Lampadaires|Soleil
 LEVER DU JOUR|Matin|Aube|Lumière|Est
 SOLEIL COUCHE|Soir|Ouest|Orange|Tard
 CIEL COUVERT|Nuages|Triste|Hiver|Pluie
-ORAGE AUTOMNE|Pluie|Automne|Crue|Sud
+ORAGE AUTOMNE|Pluie|Feuilles mortes|Crue|Sud
 GROS VENT|Rafales|Arbres|Parapluie|Air
 GROSSE AVERSE|Pleuvoir|Orage|Beaucoup|Seaux
 ETRE TREMPE|Pluie|Mouillé|Eau|Flaque
@@ -101,7 +101,7 @@ UN AS|Expert|Champion|Génie|Carte
 ETRE PONCTUEL|Heure|Montre|À temps|Britannique
 SE RETROUVER|Amis|Rendez vous|Plan|Heure
 RESTO MIDI|Restaurant|Amis|Midi|Plan
-SOIREE CANAPE|Canapé|Plan|Film|Amis
+SOIREE CANAPE|Plaid|Plan|Film|Amis
 SORTIR|Porte|Clés|Rue|Partir
 ALLER AU LIT|Dormir|Nuit|Pyjama|Sommeil
 AVOIR RENDEZ|Médecin|Agenda|Coiffeur|Montre
@@ -119,7 +119,7 @@ AVOIR UN CHAT|Animal|Miauler|Litière|Moustaches
 AVOIR VOITURE|Conduire|Garage|Clés|Permis
 AVOIR UN POSTE|Travail|Salaire|Bureau|Contrat
 NEZ QUI COULE|Nez|Mouchoir|Rhume|Moucher
-FAIRE PLAISIR|Plaisir|Agréable|Voir|Délice
+FAIRE PLAISIR|Cadeau|Agréable|Voir|Délice
 FAIRE ENVIE|Jaloux|Vouloir|Autrui|Vert
 ENCOURAGER|Soutenir|Tu peux|Câlin|Force
 DONNER PERMIS|Laisser|Permettre|Oui|Autoriser
@@ -135,12 +135,12 @@ DONNER A BOIRE|Soif|Eau|Plantes|Animal
 COUP DE GRIFFE|Chat|Ongles|Griffer|Patte
 FAIRE PILATES|Tapis|Exercice|Posture|Gym
 FAIRE SOUPE|Marmite|Bouillon|Vermicelles|Hiver
-AIDER UN AMI|Aider|Ami|Sil te plaît|Devoir
+AIDER UN AMI|Coup de main|Ami|Sil te plaît|Devoir
 VISITER VILLE|Voyage|Monuments|Carte|Appareil
 FAIRE LA ROUE|Gym|Mains|Tourner|Culbute
 LAVION ARRIVE|Bras|Cuillère|Bébé|Enfant
 FAINEANTER|Canapé|Paresse|Ne rien faire|Allongé
-TAPER MAINS|Mains|Rythme|Flamenco|Applaudir
+TAPER MAINS|Bravo|Rythme|Flamenco|Applaudir
 FAIRE SIGNE|Gestes|Mains|Appeler|Saluer
 FAIRE LA OLA|Stade|Public|Se lever|Bras
 A LA VOTRE|Verres|Trinquer|Santé|Célébrer
@@ -148,7 +148,7 @@ UN SELFIE|Portable|Photo|Sourire|Bras
 FAIRE ESCALE|Avion|Aéroport|Arrêt|Correspondance
 ALLER EN COURS|École|Prof|Cartable|Salle
 PRENDRE METRO|Souterrain|Quai|Tunnel|Ville
-PRENDRE BUS|Arrêt|Ticket|Chauffeur|Ligne
+PRENDRE BUS|Arrêt|Ticket|Chauffeur|Abonnement
 ALLER EN MOTO|Casque|Deux roues|Moto|Vitesse
 AU MARCHE|Étals|Fruits|Poisson|Panier
 A LA BANQUE|Argent|Distributeur|Compte|Queue
@@ -177,7 +177,7 @@ CASSER VERRE|Cristal|Sol|Morceaux|Balai
 COUPER LE PAIN|Baguette|Couteau|Table|Partager
 HALL DENTREE|Immeuble|Entrée|Voisins|Boîtes
 METTRE CREME|Peau|Soleil|Mains|Hydrater
-COUPER ONGLES|Ciseaux|Mains|Pieds|Coupe ongles
+COUPER ONGLES|Ciseaux|Mains|Pieds|Manucure
 LAVER MAINS|Savon|Lavabo|Manger|Hygiène
 TOILETTE|Eau|Matin|Savon|Serviette
 PORTER VERRES|Voir|Lire|Nez|Lunettes
@@ -188,11 +188,11 @@ PORTER BARBE|Poils|Visage|Homme|Raser
 QUEUE CHEVAL|Cheveux|Élastique|Attacher|Coiffure
 FEU ROUGE|Arrêter|Voiture|Attendre|Carrefour
 CEDER PASSAGE|Panneau|Triangle|Voiture|Attendre
-COUP DE KLAXON|Klaxon|Voiture|Bip|Bouchon
+COUP DE KLAXON|Embouteillage|Voiture|Bip|Bouchon
 PLUS DESSENCE|Réservoir|Voiture|Arrêtée|Station
 PASSER PERMIS|Auto école|Examen|Conduire|Pratique
 A DROITE|Direction|Tourner|Côté|Main
-A GAUCHE|Direction|Tourner|Côté|Main
+A GAUCHE|Direction|Tourner|Côté|Cœur
 AU FOND|Couloir|Fin|Derrière|Toilettes
 AVOIR DIX|Note|Examen|Parfait|Excellent
 ANTISECHE|Triche|Copier|Prof|Pris
@@ -213,7 +213,7 @@ AUTRE TAILLE|Cabine|Petit|Grand|Magasin
 DEMI PORTION|Bar|Moitié|Assiette|Partager
 A GRIGNOTER|Apéro|Bar|Partager|Entrées
 EN CAS|Faim|Dix heures|Petit|Grignoter
-PAIN SUCRE|Viennoiserie|Petit déj|Sucre|Boulangerie
+PAIN SUCRE|Viennoiserie|Petit déj|Brioche|Boulangerie
 LAIT FROID|Verre|Frigo|Été|Céréales
 EAU FRAICHE|Frigo|Soif|Glaçon|Bouteille
 RIZ BLANC|Bouilli|Assiette|Simple|Grain
@@ -233,10 +233,10 @@ VESTIAIRE|Manteau|Boîte|Ticket|Accrocher
 VIENS DANSER|Partenaire|Piste|Inviter|Main
 ENVOYER BISOU|Main|Souffler|Tendresse|Au revoir
 ENREGISTRER|Valise|Aéroport|Comptoir|Poids
-RATER AVION|Avion|Retard|Aéroport|Porte
+RATER AVION|Vol|Retard|Aéroport|Porte
 UN BILLET|Guichet|Train|Voyage|Machine
 LIRE LA CARTE|Perdu|Rue|Direction|Plan
-BATTRE CARTES|Cartes|Mélanger|Jeu|Table
+BATTRE CARTES|Croupier|Mélanger|Jeu|Table
 LANCER LE DE|Six|Jeu|Plateau|Chance
 AVANCER PION|Plateau|Tour|Jeu|Case
 ECHEC ET MAT|Échecs|Roi|Gagner|Fin
@@ -250,9 +250,9 @@ COME BACK|Match|Perdre|Gagner|Finale
 REMISE EN JEU|Football|Ligne|Mains|Ballon
 LA PAUSE|Football|Repos|Vestiaire|Quinze minutes
 SIFFLER FAUTE|Arbitre|Sifflet|Football|Carton
-LANCER BALLON|Lancer|Balle|Cour|Jouer
+LANCER BALLON|Attraper|Balle|Cour|Jouer
 CAILLOUX|Pierres|Fenêtre|Enfants|Petits
-MARCHER AU PAS|Défilé|Rythme|Marcher|Danser
+MARCHER AU PAS|Défilé|Rythme|Soldats|Danser
 BALADE CHIEN|Chien|Laisse|Rue|Animal
 METTRE LAISSE|Chien|Collier|Balade|Attacher
 QUEMANDER|Chien|Récompense|Friandise|Regard
@@ -275,20 +275,20 @@ LE MATIN|Tôt|Petit déj|Réveil|Soleil
 LAPRES MIDI|Goûter|Après manger|Sieste|Soleil
 LE SOIR|Lune|Sombre|Dîner|Dormir
 APRES DEMAIN|Futur|Deux jours|Calendrier|Après
-AVANT HIER|Passé|Deux jours|Hier|Avant
+AVANT HIER|Passé|Deux jours|Hier|Calendrier
 LE LUNDI|Semaine|Premier|Travail|Début
 DES FOIS|De temps en temps|Occasionnel|Quelquefois|Peu
 TOUT LE TEMPS|Sans cesse|Chaque fois|Éternel|Constant
 PLUS JAMAIS|Aucune fois|Nier|Zéro|Nul
 DE JOUR|Lumière|Soleil|Matin|Clair
 PILE|Heure|Exact|Montre|Ponctuel
-EN VILLE|Ville|Milieu|Place|Rues
+EN VILLE|Immeubles|Milieu|Place|Rues
 A COTE|Près|Proche|Voisin|Collé
 EN FACE|Devant|Rue|Opposé|Visage
 A LINTERIEUR|Dedans|Boîte|Maison|Mettre
 A LEXTERIEUR|Dehors|Rue|Sortir|Jardin
 PLEIN DE|Beaucoup|Tas|Quantité|Énormément
-UN PEU|Peu|Pincée|Petit|Quelque
+UN PEU|Pas beaucoup|Pincée|Petit|Quelque
 EN TROP|Suffisant|Rester|Beaucoup|Plus
 PAS UN|Zéro|Rien|Aucun|Vide
 LA MOITIE|Milieu|Couper|Deux parts|Cinquante
@@ -304,7 +304,7 @@ QUELQUE CHOSE|Chose|Un peu|Question|Vague
 PERSONNE|Aucun|Vide|Seul|Pas un
 TOUT LE MONDE|Tous|Gens|Personnes|Monde
 CHACUN|Par personne|Partager|Un|Individuel
-LES DEUX|Ensemble|Couple|Deux|Paire
+LES DEUX|Ensemble|Couple|Tous les 2|Paire
 EN PREMIER|Un|Gagnant|Avant|Début
 EN ENTREE|Menu|Plat|Soupe|Salade
 EN PLAT|Menu|Viande|Poisson|Principal
@@ -323,14 +323,14 @@ EN BOCAL|Conserve|Pot|Tomate|Lentilles
 EN BEIGNET|Calamars|Pané|Frit|Farine
 PIL PIL|Morue|Ail|Huile|Bilbao
 FACON GALICE|Poulpe|Paprika|Espagne|Pommes de terre
-FRIT|Huile|Poêle|Œuf|Frites
+FRIT|Huile|Poêle|Œuf|Beignet
 PERIME|Date|Yaourt|Frigo|Jeter
 BIEN FRAIS|Frigo|Bière|Soda|Glace
 AU MICRO ONDES|Réchauffer|Restes|Hier|Repas
 METTRE HUILE|Poêle|Salade|Filet|Olive
 GOUTER SAUCE|Cuillère|Chaud|Sel|Saveur
 TREMPER PAIN|Sauce|Assiette|Œuf|Saucer
-SAUCER|Pain|Assiette|Propre|Sauce
+SAUCER|Pain|Assiette|Propre|Assiette vide
 CEST BON|Savoureux|Repas|Délicieux|Miam
 CEST FADE|Sans sel|Repas|Insipide|Goût
 TROP SALE|Sel|Repas|Eau|Soif
@@ -339,12 +339,12 @@ CA REFROIDIT|Repas|Froid|Table|Vite
 CA BRULE|Four|Fumée|Noir|Oubli
 CA FOND|Glace|Chaleur|Soleil|Neige
 CA BOUT|Eau|Bulles|Casserole|Cent degrés
-CA GOUTTE|Robinet|Eau|Toit|Goutte
+CA GOUTTE|Robinet|Eau|Toit|Fuite
 CA PIQUE|Blessure|Piquer|Alcool|Brûler
 CA SAIGNE|Blessure|Rouge|Nez|Pansement
 CA ENFLE|Coup|Glace|Cheville|Bosse
 CA CICATRISE|Blessure|Peau|Guérir|Croûte
-BANDER|Bande|Blessure|Cheville|Médecin
+BANDER|Pansement|Blessure|Cheville|Médecin
 OPERER|Chirurgien|Bloc|Hôpital|Anesthésie
 PRESCRIRE|Médecin|Remède|Papier|Pharmacie
 AUSCULTER|Médecin|Stéthoscope|Poitrine|Respirer
@@ -357,7 +357,7 @@ A TEMPS|Ponctuel|Juste|Arriver|Heure
 EN ROUTE|Voyager|Aller|Arriver|Trajet
 DE PASSAGE|Rapide|Visite|Chemin|Bref
 DE RETOUR|Revenir|Maison|Rentrer|Voyage
-ALLER RETOUR|Billet|Voyage|Retour|Train
+ALLER RETOUR|Billet|Voyage|Deux trajets|Train
 ALLER SIMPLE|Billet|Sans retour|Voyage|Train
 EN MARCHE|Moteur|Bouger|Démarrer|Train
 EN PAUSE|Arrêté|Vidéo|Bouton|Attendre
@@ -379,11 +379,11 @@ ASSORTI|Combiner|Couleurs|Vêtements|Couple
 BIEN HABILLE|Élégant|Coiffé|Vêtements|Fête
 EN NOIR|Couleur|Vêtements|Deuil|Sombre
 EN BLANC|Mariée|Vêtements|Couleur|Propre
-NU PIEDS|Pieds|Sans chaussures|Plage|Sable
+NU PIEDS|Orteils|Sans chaussures|Plage|Sable
 Y ALLER SEUL|Personne|Solitaire|Voyage|Un
 TOUS ENSEMBLE|Accompagnés|Groupe|Avec amis|Unis
 MAIN DANS MAIN|Couple|Enfant|Balade|Doigts
-PASSER DEVANT|Premier|Guider|Devant|Tête
+PASSER DEVANT|Premier|Guider|Doubler|Tête
 SUIVRE|Derrière|Arrière|Queue|Dernier
 LIRE MESSAGE|Portable|Notification|Texte|Écran
 LAISSER EN VU|Message|Ignorer|Vu|Lire
@@ -411,7 +411,7 @@ AU SOMMET|Montagne|Cime|Alpiniste|Photo
 TREMPER PIEDS|Eau|Rivière|Frais|Plage
 LE COUCHANT|Soleil|Orange|Plage|Soir
 VOIR LAUBE|Soleil|Tôt|Horizon|Matin
-A LA FIN|Dernier|Fin|Terminer|Finir
+A LA FIN|Dernier|Générique|Terminer|Finir
 AU MILIEU|Centre|Entre|Moitié|Sandwich
 SANS FLASH|Photo|Musée|Appareil|Lumière
 LARMES DE RIRE|Fou rire|Pleurer|Blague|Rire
@@ -419,13 +419,13 @@ EN LARMES|Pleurs|Triste|Mouchoir|Torrents
 CAPRICE|Enfant|Colère|Pleurer|Sol
 UNE ENVIE|Désir|Vouloir|Gâté|Jouet
 CHOUCHOUTER|Tendresse|Gâter|Mamie|Petit fils
-PUNIR|Puni|Chambre|Sans télé|Parents
-RECOMPENSER|Prix|Récompense|Médaille|Gagner
+PUNIR|Bêtise|Chambre|Sans télé|Parents
+RECOMPENSER|Prix|Trophée|Médaille|Gagner
 FELICITER|Bravo|Anniversaire|Applaudir|Succès
 CONSOLER|Câlin|Pleurer|Courage|Triste
 BORDER|Couverture|Lit|Enfant|Nuit
 FAIRE DODO|Bébé|Dormir|Berceau|Chanson
-LE BIBERON|Bébé|Lait|Tétine|Bouteille
+LE BIBERON|Bébé|Lait|Tétine|Stériliser
 CHANGER PILES|Télécommande|Jouet|Batterie|Horloge
 GONFLER PNEU|Vélo|Pompe|Air|Roue
 BALLON GONFLE|Souffler|Air|Fête|Caoutchouc
@@ -439,12 +439,12 @@ DEBOUCHER|Bouteille|Bouchon|Vin|Ouvrir
 GARDER SIEGE|Place|Serviette|Cinéma|Attendre
 OUVRIR BOITE|Lettres|Clé|Hall|Courrier
 UNE LETTRE|Facteur|Enveloppe|Timbre|Boîte
-COUPE A FRUITS|Fruits|Bol|Table|Pommes
+COUPE A FRUITS|Nature morte|Bol|Table|Pommes
 EPICIER|Magasin|Quartier|Comptoir|Vendre
 PIEDS GELES|Lit|Hiver|Chaussettes|Glacés
 DITES CHEESE|Photo|Sourire|Appareil|Ouistiti
 POSER|Photo|Modèle|Appareil|Immobile
-PHOTO FLOUE|Photo|Trouble|Bouger|Refaire
+PHOTO FLOUE|Pas nette|Trouble|Bouger|Refaire
 YEUX FERMES|Photo|Cligner|Dormir|Aveugle
 CADRE PHOTO|Mur|Souvenir|Verre|Table
 VALISE PLEINE|Habits|Fermer|Sasseoir|Voyage
@@ -459,7 +459,7 @@ SE GRATTER|Démangeaison|Ongles|Dos|Moustique
 SAUPOUDRER|Sucre|Cannelle|Dessus|Gâteau
 PELER ORANGE|Peau|Fruit|Ongles|Quartiers
 A LA VA VITE|Sans réfléchir|Folie|Rapide|Désordre
-EN GRAND|Fête|Luxe|Tout en grand|Célébrer
+EN GRAND|Fête|Luxe|Démesure|Célébrer
 DE LUXE|Cher|Élégant|Hôtel|Superbe
 A RAYURES|Tee shirt|Lignes|Zèbre|Marinière
 A CARREAUX|Chemise|Bûcheron|Tissu|Écossais
@@ -481,12 +481,12 @@ AU BORD DE LEAU|Mer|Rivière|Sable|Vagues
 SAIN ET SAUF|Bien|Sauvetage|Indemne|Revenir
 A PLAT|Fatigué|Épuisé|Cassé|Lessivé
 COMME NEUF|Réparé|Propre|Brillant|Neuf
-FRAIS COMME|Frais|Bien|Réveil|Gardon
+FRAIS COMME|En pleine forme|Bien|Réveil|Gardon
 EN DESCENTE|Descendre|Pente|Rouler|Vélo
 DE PRES|Proche|Regarder|Loupe|À côté
 EN GROUPE|Plusieurs|Équipe|Ensemble|Sortie
 ENTRE AMIS|Copains|Confiance|Dîner|Bande
-GENIAL|Super|Film|Génial|Incroyable
+GENIAL|Super|Film|Formidable|Incroyable
 AU SOLEIL|Bronzer|Chaleur|Plage|Allongé
 A LABRI|Dedans|Refuge|Pluie|Couvert
 COLORE|Arc en ciel|Gai|Feutres|Ballons

@@ -45,7 +45,7 @@ TEXUGO|Listras|Toca|Noturno|Cava
 CUPIM|Come madeira|Colônia|Praga|Montículo
 PEGA|Preto e branco|Ladra|Brilhos|Ave
 VÍBORA|Venenosa|Réptil|Presas|Zigue-zague
-TATU BOLA|Carapaça|Vira bola|Caatinga|Mascote da Copa
+TATU BOLA|Carapaça|Enrolado|Caatinga|Mascote da Copa
 ABUTRE|Carniça|Plana|Cabeça pelada|Ave
 TRAÇA|Inseto|Roupa|Papel|Armário
 GROU|Pernas longas|Origami|Ave|Migra
@@ -85,7 +85,7 @@ CARAMBOLA|Estrela|Amarela|Tropical|Azedinha
 ESPIGA|Grãos|Milho|Assada|Amarela
 AMORA|Preta|Silvestre|Geleia|Fruto
 NABO|Raiz|Branco|Legume|Sopa
-NOZ|Casca dura|Cérebro|Fruto seco|Quebra-nozes
+NOZ|Casca dura|Cérebro|Fruto seco|Nogueira
 AMÊNDOA|Fruto seco|Torrone|Leite vegetal|Oval
 AVELÃ|Chocolate|Fruto seco|Creme|Pequena
 PAÇOCA|Amendoim|Doce|Festa junina|Esfarela
@@ -194,7 +194,7 @@ DETERGENTE|Lavar|Louça|Sabão|Espuma
 ALVEJANTE|Branquear|Cloro|Limpeza|Cheiro forte
 FLANELA|Limpar|Tecido|Pó|Carro
 ESPANADOR|Pó|Penas|Limpar|Cabo
-PÁ DE LIXO|Vassoura|Lixo|Recolher|Varrer
+PÁ DE LIXO|Vassoura|Limpeza|Recolher|Varrer
 LIXEIRA|Lixo|Jogar fora|Saco|Tampa
 CESTO|Papéis|Escritório|Jogar fora|Vime
 CANDELABRO|Velas|Braços|Antigo|Luz
@@ -209,7 +209,7 @@ BIOMBO|Separar|Dobrável|Trocar de roupa|Painéis
 CABIDEIRO|Casacos|Entrada|Pendurar|De pé
 GUARDA CHUVA|Chuva|Abrir|Molhar|Cabo
 KIT|Primeiros socorros|Curativos|Cruz vermelha|Caixa
-PILHA|Controle remoto|Energia|Bateria pequena|AA
+PILHA|Controle remoto|Energia|Bateria pequena|Recarregável
 TELEVISOR|Tela|Canais|Sala|Assistir
 ALTO FALANTE|Som|Música|Volume|Caixa
 CORTADOR|Jardim|Grama|Motor|Cortar
@@ -367,7 +367,7 @@ PEITO|Tórax|Coração|Respirar|Pulmão
 PULMÃO|Respirar|Ar|Peito|Dois
 JOELHO|Perna|Dobrar|Rótula|Ajoelhar
 TORNOZELO|Pé|Torção|Articulação|Osso
-NÓ DOS DEDOS|Dedos|Punho|Bater|Articulação
+NÓ DOS DEDOS|Estalar|Punho|Bater|Articulação
 TRAQUEIA|Ar|Garganta|Tubo|Pulmões
 INTESTINO|Digestão|Comprido|Barriga|Tubo
 APÊNDICE|Órgão|Lado direito|Inútil|Cirurgia

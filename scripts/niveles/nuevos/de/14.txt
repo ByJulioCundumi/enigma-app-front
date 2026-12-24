@@ -1,11 +1,11 @@
-GUTEN MORGEN|Morgen|Gruß|Aufwachen|Hallo
+GUTEN MORGEN|Kaffee|Gruß|Aufwachen|Hallo
 GUTE NACHT|Schlafen|Abschied|Bett|Mond
 GUTEN APPETIT|Essen|Tisch|Genießen|Teller
 GRATULATION|Gratulieren|Erfolg|Preis|Applaus
 WILLKOMMEN|Ankommen|Gruß|Tür|Zuhause
 BIS SPÄTER|Tschüss|Abschied|Bald|Ciao
 BITTE|Fragen|Höflichkeit|Freundlich|Zauberwort
-DANKE|Danken|Höflichkeit|Geschenk|Vielen
+DANKE|Bitte|Höflichkeit|Geschenk|Vielen
 GERN|Antwort|Höflichkeit|Gefallen|Keine Ursache
 ES TUT MIR LEID|Entschuldigung|Fehler|Bedauern|Verzeihung
 PROST|Anstoßen|Glas|Trinken|Party
@@ -57,7 +57,7 @@ WASSER KOCHEN|Blasen|Hundert Grad|Kessel|Nudeln
 SCHÄLMESSER|Messer|Schale|Küche|Kartoffel
 EIER SCHLAGEN|Gabel|Omelett|Schüssel|Eigelb
 SPIEGELEIER|Pfanne|Öl|Eigelb|Brutzeln
-BUTTERN|Butter|Messer|Toast|Marmelade
+BUTTERN|Schmieren|Messer|Toast|Marmelade
 AUSPRESSEN|Orange|Saft|Drücken|Zitrone
 KÄSE REIBEN|Reibe|Nudeln|Pizza|Überbacken
 ABSCHMECKEN|Löffel|Geschmack|Heiß|Pusten
@@ -70,7 +70,7 @@ MITTAGESSEN|Mittag|Essen|Brötchen|Pause
 NASCHEN|Hunger|Snack|Schnell|Häppchen
 PIZZA HOLEN|Telefon|Lieferung|Bote|Abend
 KAFFEE HOLEN|Theke|Kellner|Tasse|Morgen
-EIN BIER|Bier|Kneipe|Freunde|Terrasse
+EIN BIER|Schaum|Kneipe|Freunde|Terrasse
 ZUPROSTEN|Toast|Prost|Gläser|Feier
 RESERVIEREN|Restaurant|Telefon|Abendessen|Personen
 DIE RECHNUNG|Restaurant|Kellner|Karte|Ende
@@ -88,7 +88,7 @@ WÄSCHE FALTEN|Schrank|T Shirts|Ordnen|Bügeln
 STAUB WISCHEN|Tuch|Möbel|Putzen|Regal
 MÜLL RAUS|Tüte|Tonne|Abend|Küche
 GASSI GEHEN|Spaziergang|Leine|Park|Pipi
-WÄSSERN|Wasser|Gießkanne|Topf|Garten
+WÄSSERN|Pflanzen|Gießkanne|Topf|Garten
 LICHT AUS|Schalter|Schlafen|Dunkel|Sparen
 TÜR ZUMACHEN|Schlüssel|Gehen|Klinke|Riegel
 FENSTER AUF|Luft|Lüften|Warm|Glas
@@ -151,7 +151,7 @@ HUSTENANFALL|Hals|Erkältung|Taschentuch|Sirup
 SCHWINDELIG|Boot|Drehen|Erbrechen|Auto
 HINFALLEN|Boden|Stolpern|Stoß|Knie
 HOCKEN|Knie|Bücken|Aufheben|Verstecken
-KNIEN|Knie|Boden|Beten|Heiratsantrag
+KNIEN|Kniebeuge|Boden|Beten|Heiratsantrag
 HINLEGEN|Bett|Sofa|Ausruhen|Waagerecht
 BIBBERN|Kalt|Zittern|Zähne|Winter
 WEINKRAMPF|Weinen|Schluckauf|Tränen|Kummer
@@ -178,7 +178,7 @@ LEIDEN|Schlimme Zeit|Stress|Angst|Furchtbar
 SICH SCHICK|Herrichten|Kleidung|Spiegel|Party
 ERRÖTEN|Scham|Wangen|Schüchtern|Rot
 NÄGELKAUEN|Nerven|Finger|Tick|Zähne
-HUNGER HABEN|Magen|Knurren|Essen|Appetit
+HUNGER HABEN|Magen|Knurren|Essen|Mittagszeit
 DURST HABEN|Wasser|Trinken|Trockener Mund|Hitze
 KALT HABEN|Zittern|Mantel|Winter|Decke
 HEISS HABEN|Sommer|Fächer|Ventilator|Schwitzen
@@ -189,7 +189,7 @@ GLÜCK HABEN|Lotto|Kleeblatt|Glückspilz|Gewinnen
 RECHT HABEN|Stimmen|Streit|Wahrheit|Korrekt
 VERMISSEN|Sehnsucht|Fern|Fehlen|Heimweh
 AUSNÜCHTERN|Betrunken|Kater|Sofa|Party
-SCHAFE ZÄHLEN|Schlaflos|Schlafen|Zahlen|Springen
+SCHAFE ZÄHLEN|Schlaflos|Schlafen|Einschlafen|Springen
 DURCHMACHEN|Ohne Schlaf|Schlaflosigkeit|Lernen|Wach
 WENIG SCHLAF|Augenringe|Müde|Früh|Vier Stunden
 AUF DER SEITE|Lage|Kissen|Bett|Schlafen
@@ -200,7 +200,7 @@ VIEL GLÜCK|Kleeblatt|Wunsch|Prüfung|Erfolg
 PECH|Zerbrochener Spiegel|Freitag dreizehn|Leiter|Unglück
 KATZE SCHWARZ|Aberglaube|Hexe|Kreuzen|Pech
 HASENPFOTE|Glücksbringer|Glück|Schlüsselanhänger|Tier
-BÖSER BLICK|Neid|Amulett|Fluch|Blick
+BÖSER BLICK|Neid|Amulett|Fluch|Amulettauge
 GOLDTOPF|Regenbogen|Kobold|Schatz|Münzen
 GUTE FEE|Aschenputtel|Zauberstab|Wünsche|Kürbis
 ZAUBERSTAB|Fee|Zauberer|Stern|Zauber
@@ -228,7 +228,7 @@ SEILAKROBAT|Seil|Zirkus|Fallen|Stange
 KANONENMANN|Zirkus|Kanone|Fliegen|Netz
 DREHSCHEIBE|Pferdchen|Jahrmarkt|Drehen|Kinder
 SCHIESSBUDE|Zielscheibe|Jahrmarkt|Gewehr|Preis
-IM KREIS|Schwindel|Drehen|Kreisel|Kreis
+IM KREIS|Schwindel|Drehen|Kreisel|Karussell
 TANZFLÄCHE|Disco|Tanzen|Lichter|Musik
 DJ|Musik|Disco|Plattenteller|Mischen
 RADIOSENDER|Radio|Frequenz|Moderator|Sendung
@@ -275,7 +275,7 @@ ZU SPÄT KOMMEN|Verspätung|Uhr|Ausrede|Pünktlich
 ZU FRÜH|Vorher|Warten|Pünktlich|Zeitig
 SCHLÜSSEL WEG|Suchen|Tasche|Schlüsseldienst|Tür
 VOLLBREMSUNG|Pedal|Quietschen|Anhalten|Auto
-HUPEN|Hupe|Auto|Verkehr|Piep
+HUPEN|Stau|Auto|Verkehr|Piep
 AUTO WASCHEN|Schwamm|Seife|Schlauch|Glanz
 PLATTFUSS|Nagel|Reifen|Luft|Fahrrad
 NEUE REIFEN|Wagenheber|Ersatzrad|Panne|Schlüssel
@@ -301,7 +301,7 @@ DRIBBELN|Ball|Boden|Basketball|Prellen
 ABPRALLEN|Wand|Ball|Zurück|Gummi
 GOLDMEDAILLE|Olympia|Meister|Erster|Podium
 ZIELLINIE|Rennen|Ankunft|Sieger|Überqueren
-START|Startschuss|Rennen|Beginnen|Tor
+START|Pistole|Rennen|Beginnen|Tor
 WURF|Rakete|Werfen|Speer|Diskus
 PURZELBAUM|Rollen|Boden|Turnen|Kopf
 RAD SCHLAGEN|Turnen|Hände|Drehen|Beine
@@ -321,7 +321,7 @@ SCHWIMMHILFE|Arme|Schwimmbad|Schwimmen|Kind
 TAUCHMASKE|Wasser|Augen|Tauchen|Schnorchel
 SANDEIMER|Strand|Sand|Kind|Burg
 SONNENBADEN|Strand|Handtuch|Braun|Creme
-IN DIE WANNE|Badewanne|Meer|Schwimmbad|Wasser
+IN DIE WANNE|Badewanne|Meer|Schwimmbad|Badeente
 ZELTEN|Zelt|Schlafsack|Berg|Lagerfeuer
 FEUER MACHEN|Holz|Feuerzeug|Lager|Funke
 REGENSTIEFEL|Regen|Pfützen|Gummi|Füße
@@ -390,7 +390,7 @@ LÖFFELN|Tiere|Baby|Essen|Teller
 KÜKEN|Gelb|Piep|Henne|Ei
 SCHAFHERDE|Schafe|Hirte|Gruppe|Feld
 KUHGLOCKE|Kuh|Glocke|Hals|Klang
-SCHEREN|Schaf|Wolle|Schneiden|Schere
+SCHEREN|Schaf|Wolle|Schneiden|Kahl
 HEUBALLEN|Kühe|Trocken|Bauernhof|Ballen
 STROHBALLEN|Trocken|Stall|Hut|Gelb
 FISCHGLAS|Fisch|Glas|Wasser|Rund
@@ -416,7 +416,7 @@ EINSAME INSEL|Schiffbrüchiger|Palme|Allein|Meer
 ENTERN|Piraten|Schiff|Angriff|Säbel
 PLANKE|Piraten|Holz|Springen|Haie
 VERZEIHEN|Tut mir leid|Fehler|Entschuldigung|Reue
-UM HILFE|Hilfe|Rettung|Brauchen|Gefallen
+UM HILFE|Notruf|Rettung|Brauchen|Gefallen
 GRUSELN|Horrorfilm|Zittern|Schreck|Schreien
 ERSCHRECKT|Buh|Angst|Verstecken|Überraschung
 SCHREIEN|Stimme|Laut|Rufen|Erschrecken
@@ -427,12 +427,12 @@ UMDREHEN|Drehen|Zurück|Hinten|Wenden
 SPAZIERGANG|Gehen|Park|Nachmittag|Entspannen
 NERVEN|Stören|Lästig|Drängeln|Kind
 SICH BEEILEN|Rennen|Spät|Schnell|Los
-MERKEN|Bemerken|Entdecken|Verstehen|Auffallen
+MERKEN|Gedächtnis|Entdecken|Verstehen|Auffallen
 FOLGEN|Zuhören|Hören|Achten|Rat
 NEUE FREUNDE|Kennenlernen|Schule|Sympathie|Neue
 LÄRM MACHEN|Nachbarn|Stören|Laut|Schläge
 SCHUMMELN|Spiel|Lügen|Abschreiben|Spickzettel
-WITZE REISSEN|Lustig|Lachen|Humor|Erzählen
+WITZE REISSEN|Lustig|Lachen|Humor|Komiker
 GRIMASSEN|Gesicht|Zunge|Clown|Kinder
 PIPI MACHEN|Klo|Urinieren|Kind|Müssen
 HAUSAUFGABE|Zuhause|Heft|Lehrer|Nachmittag
@@ -478,7 +478,7 @@ BART WACHSEN|Mann|Haare|Gesicht|Unrasiert
 NASE PUTZEN|Nase|Taschentuch|Rotz|Erkältung
 SCHLUCKAUF|Hicks|Schreck|Wasser|Zwerchfell
 FIEBER HABEN|Thermometer|Heiß|Krank|Grad
-VERKATERT|Kopfweh|Party|Morgen|Alkohol
+VERKATERT|Kopfweh|Party|Morgen|Aspirin
 EIFERSÜCHTIG|Neid|Paar|Unsicherheit|Grün
 EIN JAHR ÄLTER|Torte|Feier|Kerzen|Alter
 LUFTBALLONS|Feier|Luft|Pusten|Farben
@@ -490,11 +490,11 @@ SCHRITTWEISE|Langsam|Anleitung|Folgen|Ordnung
 AUSWENDIG|Erinnern|Lernen|Ohne schauen|Wiederholen
 IM DUNKELN|Ohne Licht|Stromausfall|Nacht|Taschenlampe
 HEIMLICH|Geheim|Ungesehen|Verstecken|Verstohlen
-AUF ZEHEN|Zehen|Stille|Ballerina|Leise
+AUF ZEHEN|Schleichen|Stille|Ballerina|Leise
 AUS VERSEHEN|Unfall|Entschuldigung|Keine Absicht|Tollpatsch
 IM SCHERZ|Witz|Lachen|Nicht ernst|Spaß
 NATÜRLICH|Klar|Ja|Offensichtlich|Sicher
 NIEMALS|Nein|Nie|Keinesfalls|Ablehnen
-ZUM GLÜCK|Erleichterung|Puh|Glück|Ruhig
+ZUM GLÜCK|Erleichterung|Puh|Kleeblatt|Ruhig
 IGITT|Eklig|Widerlich|Essen|Grimasse
 SO EIN SCHRECK|Angst|Herz|Buh|Zusammenzucken

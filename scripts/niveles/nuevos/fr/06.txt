@@ -96,7 +96,7 @@ INTERPHONE|Porte|Appeler|Sonner|Immeuble
 PORCHE|Entrée|Couvert|Maison|Seuil
 POTAGER|Légumes|Tomates|Cultiver|Jardin
 SERRE|Verre|Plantes|Chaleur|Culture
-GEL DOUCHE|Douche|Savon|Mousse|Bain
+GEL DOUCHE|Flacon|Savon|Mousse|Bain
 EAU DE COLOGNE|Parfum|Senteur|Flacon|Vaporiser
 FER A FRISER|Cheveux|Boucles|Chaleur|Coiffure
 RASOIR|Raser|Lames|Barbe|Jetable
@@ -129,7 +129,7 @@ JOUER|Jeu|Enfants|S'amuser|Partie
 CELEBRER|Fête|Fêter|Toast|Anniversaire
 TRINQUER|Verres|Santé|Champagne|Tchin
 INVITER|Invitation|Fête|Offrir|Convier
-VISITER|Aller voir|Musée|Grands parents|Visite
+VISITER|Aller voir|Musée|Grands parents|Touriste
 ACCOMPAGNER|Aller avec|Compagnie|Escorter|Ensemble
 PROTEGER|Garder|Bouclier|Défendre|Abriter
 DEFENDRE|Protéger|Avocat|Défense|Résister
@@ -142,9 +142,9 @@ VIEILLIR|Rides|Cheveux blancs|Années|Vieillesse
 MOURIR|Décéder|Mort|Fin|Expirer
 ENTERRER|Terre|Cimetière|Tombe|Pelle
 PLEUVOIR|Pluie|Nuages|Gouttes|Parapluie
-NEIGER|Neige|Flocons|Hiver|Blanc
-GRELER|Grêle|Glace|Grêlons|Orage
-TONNER|Tonnerre|Orage|Bruit|Ciel
+NEIGER|Bonhomme|Flocons|Hiver|Blanc
+GRELER|Toit abîmé|Glace|Grêlons|Orage
+TONNER|Éclair|Orage|Bruit|Ciel
 GELER|Glace|Givre|Sous zéro|Froid
 FONDRE|Liquéfier|Glace|Chaleur|Liquide
 EVAPORER|Vapeur|Eau|Chaleur|Disparaître
@@ -158,7 +158,7 @@ DOUBLER|Dépasser|Route|Voiture|Voie
 TOURNER|Virage|Pivoter|Volant|Rotation
 REBROUSSER|Chemin|Revenir|Arrière|Demi tour
 RUSE|Renard|Malin|Futé|Astucieux
-SAGE|Sagesse|Ancien|Savoir|Salomon
+SAGE|Philosophe|Ancien|Savoir|Salomon
 FUTE|Intelligent|Dégourdi|Rapide|Astucieux
 NAIF|Innocent|Candide|Crédule|Enfant
 AIMABLE|Gentil|Courtois|Doux|Poli
@@ -210,7 +210,7 @@ HUPPE|Oiseau|Crête|Plumet|Long bec
 ARA|Perroquet|Couleurs|Amazonie|Bleu
 EMEU|Australie|Oiseau|Ne vole pas|Grand
 BONITE|Poisson|Thon|Conserve|Rayée
-ROUGET|Poisson|Rouge|Barbillons|Méditerranée
+ROUGET|Poisson|Arêtes|Barbillons|Méditerranée
 BAR|Poisson|Loup|Mer|Four
 LOTTE|Poisson|Laid|Grosse tête|Baudroie
 CARPE|Poisson|Étang|Koï|Dorée
@@ -258,11 +258,11 @@ SCORPION|Dard|Novembre|Signe|Eau
 SAGITTAIRE|Archer|Décembre|Signe|Centaure
 CAPRICORNE|Chèvre|Janvier|Signe|Tropique
 SOLSTICE|Été|Hiver|Juin|Jour le plus long
-SODIUM|Sel|Na|Élément|Métal
+SODIUM|Sel|Alcalin|Élément|Métal
 SOUDURE|Fer à souder|Métal|Joint|Fondre
-ZINC|Métal|Zn|Galvanisé|Pommade
-CHLORE|Piscine|Javel|Cl|Désinfecter
-IODE|Plaies|Mer|I|Désinfectant
+ZINC|Métal|Laiton|Galvanisé|Pommade
+CHLORE|Piscine|Javel|Halogène|Désinfecter
+IODE|Plaies|Mer|Thyroïde|Désinfectant
 QUARK|Particule|Physique|Proton|Gluon
 NOYAU|Centre|Atome|Cellule|Fruit
 NEUTRON|Neutre|Noyau|Atome|Particule
@@ -368,16 +368,16 @@ POTENCE|Corde|Exécution|Échafaud|Pendu
 OUBLIETTE|Cachot|Château|Prisonnier|Sombre
 GANTELET|Gant|Chevalier|Armure|Défi
 DONJON|Tour|Château|Défense|Haut
-CRENEAU|Muraille|Château|Créneaux|Défense
+CRENEAU|Muraille|Château|Tour|Défense
 DOUVES|Château|Eau|Pont levis|Crocodiles
-DUC|Duché|Noble|Duchesse|Titre
-COMTE|Comté|Noble|Dracula|Monte Cristo
-MARQUIS|Marquisat|Noble|Titre|Marquise
-BARON|Noble|Rouge|Titre|Baronne
+DUC|Palais|Noble|Aristocrate|Titre
+COMTE|Château|Noble|Dracula|Monte Cristo
+MARQUIS|Aristocrate|Noble|Titre|Sade
+BARON|Noble|Rouge|Titre|Fief
 SERF|Féodal|Seigneur|Servir|Terres
 ECUYER|Chevalier|Armes|Jeune|Cheval
 DEMOISELLE|Princesse|Tour|Jeune|Damoiselle
-COUR|Roi|Palais|Courtisans|Récréation
+COUR|Roi|Palais|Trône|Récréation
 JOUTE|Chevaliers|Lances|Tournoi|Médiéval
 JAUNE CITRON|Couleur|Vif|Acide|Fluo
 BRUN|Couleur|Chocolat|Terre|Foncé
@@ -387,8 +387,8 @@ MAUVE|Couleur|Lavande|Violet clair|Pâle
 OCRE|Couleur|Terre|Jaunâtre|Pigment
 GRENAT|Couleur|Rouge foncé|Vin|Pierre
 DORE|Or|Brillant|Couleur|Médaille
-ARGENTE|Argent|Brillant|Couleur|Métallique
-BLEU CIEL|Bleu clair|Ciel|Couleur|Pastel
+ARGENTE|Lune|Brillant|Couleur|Métallique
+BLEU CIEL|Clair|Sans nuage|Couleur|Pastel
 CRAMOISI|Rouge|Intense|Sang|Couleur
 ECARLATE|Rouge|Vif|Couleur|Lettre
 INDIGO|Bleu|Teinture|Couleur|Arc en ciel
@@ -445,7 +445,7 @@ BLACKJACK|Cartes|Vingt et un|Casino|Croupier
 SOLITAIRE|Cartes|Seul|Ordinateur|Patience
 TOUR DE MAGIE|Magie|Illusion|Cartes|Prestidigitateur
 JETON|Jeu|Casino|Pion|Fiche
-CORDE A SAUTER|Sauter|Récréation|Filles|Jeu
+CORDE A SAUTER|Boxeur|Récréation|Filles|Jeu
 ECHASSES|Hautes|Cirque|Jambes|Équilibre
 CRAIES|Couleurs|Tableau|Trottoir|Blanc
 DADA|Cheval|Jouet|Enfant|Monter

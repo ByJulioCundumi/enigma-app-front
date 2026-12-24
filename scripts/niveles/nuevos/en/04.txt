@@ -11,7 +11,7 @@ FORTRESS|Walls|Defense|Towers|Stronghold
 OBSERVATORY|Dome|Telescope|Stars|Mountain top
 PLANETARIUM|Dome|Projected stars|Solar system|Show
 AQUARIUM|Fish|Tanks|Sharks|Glass
-ZOO|Cages|Animals|Zookeeper|Visit
+ZOO|Cages|Animals|Enclosure|Visit
 HIPPODROME|Horses|Bets|Races|Jockeys
 BMX TRACK|Bikes|Jumps|Dirt|Ramps
 AUDITORIUM|Seats|Lecture|Stage|Acoustics
@@ -47,7 +47,7 @@ DEPOT|Buses|Departures|Arrivals|Station
 SKYSCRAPER|Very tall|City|Floors|Manhattan
 SUBURB|Outskirts|Commute|Houses|Edge of city
 FLEA MARKET|Stalls|Bargains|Used items|Sunday
-FAIR|Rides|Cotton candy|Stalls|Funfair
+FAIR|Rides|Cotton candy|Stalls|Carousel
 LIVING ROOM|Couch|TV|Family|Lounge
 DINING ROOM|Table|Chairs|Meals|Family
 BEDROOM|Bed|Sleep|Closet|Room
@@ -68,7 +68,7 @@ SKYLIGHT|Roof|Light|Window|Glass
 BEAM|Wood|Ceiling|Support|Construction
 COLUMN|Support|Greek|Bridge|Building
 PARTITION|Thin wall|Divides|Office|Room
-FLOOR TILE|Floor|Ceramic|Square|Kitchen
+FLOOR TILE|Grout|Ceramic|Square|Kitchen
 BACKSPLASH|Kitchen wall|Tiles|Behind sink|Ceramic
 PARQUET|Wood|Floor|Strips|Varnish
 BLACKBOARD|Chalk|Classroom|Eraser|Teacher
@@ -115,7 +115,7 @@ PROCESSOR|CPU|Brain|Computer|Speed
 INBOX|Email|Messages|Unread|Folder
 USERNAME|Account|Login|Profile|Handle
 AVATAR|Profile|Character|Picture|Blue
-SEARCH ENGINE|Google|Search|Results|Web
+SEARCH ENGINE|Google|Results page|Results|Web
 UPLOAD|Send|File|Progress|Cloud
 PROJECTOR|Screen|Presentation|Light|Cinema
 GPS|Satellite|Location|Map|Route
@@ -123,7 +123,7 @@ WIFI|Wireless|Password|Internet|Signal
 HOLOGRAM|3D|Light|Futuristic|Image
 LASER|Beam|Light|Pointer|Red
 MICROSCOPE|Lenses|Cells|Lab|Magnify
-TEST TUBE|Tube|Lab|Glass|Rack
+TEST TUBE|Chemistry|Lab|Glass|Rack
 PRISM|Rainbow|Glass|Light|Triangle
 MAGNIFIER|Enlarge|Detective|Lens|Handle
 BAROMETER|Pressure|Weather|Atmosphere|Needle
@@ -382,7 +382,7 @@ ENGRAVING|Plate|Ink|Print|Etch
 CERAMICS|Clay|Kiln|Glaze|Vase
 POTTER|Clay|Wheel|Pots|Harry
 STAINED GLASS|Cathedral|Colors|Glass|Window
-SCULPTURE|Statue|Marble|Art|Chisel
+SCULPTURE|Statue|Marble|Art|The Thinker
 SCALE MODEL|Miniature|Small|Architect|Replica
 ORIGAMI|Paper|Fold|Japan|Crane
 COLLAGE|Cutouts|Glue|Art|Magazines
@@ -415,7 +415,7 @@ TUNE|Melody|Hum|Whistle|Notes
 UNISON|Same note|Together|Voices|In sync
 CHORD|Notes|Guitar|Major|Minor
 GUITAR PICK|Plastic|Strum|Triangle|Plectrum
-MUSIC STAND|Sheet music|Stand|Musician|Read
+MUSIC STAND|Orchestra|Folding|Musician|Read
 STAFF|Five lines|Notes|Clef|Music
 BLUES|Sadness|Guitar|Mississippi|Genre
 JAZZ|Improvise|Sax|New Orleans|Swing
@@ -454,7 +454,7 @@ AIRBAG|Crash|Inflates|Steering wheel|Safety
 TURN SIGNAL|Blinker|Light|Car|Indicate
 GAS PEDAL|Accelerate|Foot|Car|Speed
 PEDAL|Foot|Bicycle|Push|Brake
-SPARK PLUG|Spark|Engine|Ignition|Car
+SPARK PLUG|Mechanic|Engine|Ignition|Car
 CARBURETOR|Engine|Fuel|Air|Mix
 SPARE TIRE|Flat|Trunk|Wheel|Backup
 PATROL CAR|Police|Siren|Cruiser|Lights

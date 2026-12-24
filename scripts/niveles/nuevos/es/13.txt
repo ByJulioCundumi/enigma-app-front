@@ -53,7 +53,7 @@ FLEXIONES|Brazos|Suelo|Ejercicio|Pecho
 SENTADILLAS|Piernas|Agacharse|Ejercicio|Glúteos
 ESTIRAMIENTO|Músculos|Antes|Flexibilidad|Yoga
 CHÁNDAL|Ropa|Deporte|Pantalón|Cómodo
-MASAJISTA|Espalda|Manos|Relajar|Aceite
+MASAJISTA|Espalda|Manos|Relajar|Fisioterapeuta
 DIETA|Comer|Peso|Adelgazar|Verdura
 AGUJETAS|Dolor|Músculos|Día siguiente|Ejercicio
 RESACA|Alcohol|Dolor de cabeza|Mañana|Fiesta
@@ -80,7 +80,7 @@ PISTA FALSA|Detective|Engaño|Misterio|Despistar
 TORNIQUETE|Metro|Girar|Entrada|Pasar
 EFECTIVO|Billetes|Monedas|Pagar|Tarjeta
 VUELTO|Pagar|Sobra|Tienda|Monedas
-CARRO|Supermercado|Ruedas|Empujar|Compra
+CARRO|Supermercado|Ruedas|Empujar|Moneda
 TALLA|Ropa|Grande|Mediana|Pequeña
 DEPENDIENTE|Tienda|Atender|Vender|Mostrador
 CAJERA|Supermercado|Cobrar|Caja|Ticket
@@ -246,7 +246,7 @@ FOLIO|Papel|Blanco|Impresora|Hoja
 ANTIVIRUS|Ordenador|Proteger|Programa|Amenaza
 ASUNTO|Correo|Título|Tema|Mensaje
 DESTINATARIO|Correo|Carta|Recibe|Persona
-ADJUNTAR|Correo|Archivo|Clip|Enviar
+ADJUNTAR|Correo|Archivo|Clip|Añadir archivo
 ENVIAR|Mandar|Correo|Botón|Mensaje
 REENVIAR|Correo|Otra vez|Mensaje|Pasar
 BORRAR|Eliminar|Goma|Papelera|Tecla

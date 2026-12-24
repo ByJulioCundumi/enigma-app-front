@@ -34,7 +34,7 @@ SENEGAL|Dakar|Africa|Baobab|Rally
 MADAGASCAR|Island|Lemurs|Baobabs|Antananarivo
 NEW ZEALAND|Kiwi|Maori|Hobbit|Oceania
 COSTA RICA|Pura vida|San Jose|Volcanoes|Rainforest
-EL SALVADOR|Pupusas|Central America|San Salvador|Volcanoes
+EL SALVADOR|Pupusas|Central America|Smallest in the region|Volcanoes
 PUERTO RICO|Island|San Juan|Boricua|Caribbean
 GENERAL|Army|Stars|Command|Military
 COASTGUARD|Beach|Rescue|Boats|Shore patrol
@@ -87,8 +87,8 @@ DRAWER UNIT|Drawers|Furniture|Office|Wheels
 BOOKCASE|Books|Shelves|Wall|Furniture
 DISPLAY CASE|Glass|Exhibit|China|Museum
 SIDEBOARD|Dining room|Furniture|Dishes|Long
-DESK LAMP|Lamp|Desk|Adjustable|Study
-LIGHT BULB|Light|Edison|Burn out|Idea
+DESK LAMP|Bulb|Office|Adjustable|Study
+LIGHT BULB|Screw in|Edison|Burn out|Idea
 THERMOSTAT|Temperature|Heating|Degrees|Regulate
 BRAZIER|Embers|Heat|Coal|Winter
 SPACE HEATER|Heat|Electric|Winter|Appliance
@@ -96,13 +96,13 @@ INTERCOM|Door|Call|Buzz|Entry phone
 VERANDA|Entrance|Roofed|House|Rocking chair
 ALLOTMENT|Vegetables|Tomatoes|Grow|Plot
 HOTHOUSE|Glass|Plants|Warm|Growing
-SHOWER GEL|Shower|Soap|Foam|Bath
+SHOWER GEL|Wash|Soap|Foam|Bath
 COLOGNE|Perfume|Scent|Bottle|Spray
 CURLING IRON|Hair|Curls|Heat|Tongs
 RAZOR|Shave|Blades|Beard|Disposable
 BLADE|Sharp|Edge|Cut|Steel
 NAIL POLISH|Nails|Paint|Color|Lacquer
-BEGIN|Start|Commence|Launch|Beginning
+BEGIN|Start|Commence|Launch|Kick off
 FINISH|End|Conclude|Complete|Line
 ARRIVE|Reach|Destination|Come|Get there
 DEPART|Leave|Trip|Go away|Farewell
@@ -110,7 +110,7 @@ CALL|Phone|Ring|Name|Shout
 LOOK|Eyes|See|Glance|Gaze
 OBSERVE|Watch|Telescope|Detail|Notice
 SAVOR|Relish|Sample|Try|Flavor
-FEEL|Emotion|Touch|Sense|Feeling
+FEEL|Emotion|Touch|Sense|Mood
 DECIDE|Choose|Decision|Option|Resolve
 CHOOSE|Pick|Option|Vote|Prefer
 CHANGE|Modify|Alter|Coins|Clothes
@@ -185,7 +185,7 @@ ELASTIC|Rubber|Stretch|Flexible|Band
 FRAGILE|Break|Glass|Delicate|Careful
 RESISTANT|Strong|Durable|Endure|Robust
 ARMORED|Car|Steel|Bulletproof|Tank
-RUSTY|Rust|Iron|Corroded|Old
+RUSTY|Orange|Iron|Corroded|Old
 STICKY|Honey|Glue|Gum|Tacky
 SLICK|Ice|Wet floor|Soap|Fall
 SPONGY|Cake|Soft|Cotton|Fluffy
@@ -202,9 +202,9 @@ TEMPERATE|Mild|Climate|Moderate|Lukewarm
 HUMID|Damp|Moist|Steam|Jungle
 CLOUDY|Clouds|Gray|Sky|Overcast
 SUNNY|Sun|Clear|Fine weather|Bright
-RAINY|Rain|Autumn|Umbrella|Wet
-WINDY|Wind|Gusts|Kites|Breezy
-STORMY|Storm|Thunder|Lightning|Dark
+RAINY|Puddles|Autumn|Umbrella|Wet
+WINDY|Leaves flying|Gusts|Kites|Breezy
+STORMY|Clouds|Thunder|Lightning|Dark
 MISTY|Fog|Haze|Coast|Gray
 HOOPOE|Bird|Crest|Plumage|Long beak
 MACAW|Parrot|Colors|Amazon|Blue
@@ -225,7 +225,7 @@ DISC|Music|Hard|Round|Vinyl
 JOYSTICK|Lever|Video games|Controller|Arcade
 MESSAGE|Text|Phone|Send|Bottle
 SPAM|Junk|Email|Ads|Unwanted
-BLOG|Web log|Internet|Posts|Write
+BLOG|Online diary|Internet|Posts|Write
 FOLLOWER|Fan|Social media|Follow|Influencer
 SEARCH BAR|Google|Internet|Type|Results
 HYPERLINK|Link|Click|Web|URL
@@ -254,15 +254,15 @@ CANCER|Crab|June|Sign|Water
 LEO|Lion|August|Sign|Fire
 VIRGO|Virgin|September|Sign|Earth
 LIBRA|Scales|October|Sign|Balance
-SCORPIO|Scorpion|November|Sign|Water
+SCORPIO|Stinger|November|Sign|Water
 SAGITTARIUS|Archer|December|Sign|Centaur
 CAPRICORN|Goat|January|Sign|Tropic
 PISCES|Fish|February|Sign|Water
-SODIUM|Salt|Na|Element|Metal
+SODIUM|Salt|Alkali|Element|Metal
 PEWTER|Solder|Metal|Alloy|Tankard
-ZINC|Metal|Zn|Galvanized|Ointment
-CHLORINE|Pool|Bleach|Cl|Disinfect
-IODINE|Wounds|Sea|I|Disinfectant
+ZINC|Metal|Brass|Galvanized|Ointment
+CHLORINE|Pool|Bleach|Halogen|Disinfect
+IODINE|Wounds|Sea|Thyroid|Disinfectant
 QUARK|Particle|Up|Down|Physics
 NUCLEUS|Center|Atom|Cell|Core
 ISOTOPE|Atom|Carbon 14|Variant|Radioactive
@@ -312,9 +312,9 @@ HARD SHOULDER|Road|Edge|Breakdown|Side
 DITCH|Trench|Road|Edge|Water
 CURB|Sidewalk|Street|Step|Stone
 POTHOLE|Hole|Asphalt|Road|Bump
-TRAFFIC JAM|Traffic|Cars|Gridlock|Rush hour
+TRAFFIC JAM|Horns|Cars|Gridlock|Rush hour
 FINE|Penalty|Pay|Police|Ticket
-PARKING METER|Parking|Coins|Ticket|Street
+PARKING METER|Fine|Coins|Ticket|Street
 CYCLIST|Bicycle|Pedal|Helmet|Jersey
 WHEEL|Round|Car|Puncture|Bicycle
 GEARBOX|Change|Car|Stick|Speeds
@@ -347,7 +347,7 @@ WORLD CUP|Trophy|National teams|Four years|FIFA
 RECORD|Mark|Beat|Best|Guinness
 DOPING|Cheating|Substances|Test|Athlete
 TRANSFER|Signing|Contract|Player|Market
-BASEBALL BAT|Baseball|Wood|Hit|Swing
+BASEBALL BAT|Home run|Wood|Hit|Swing
 ARROW|Bow|Tip|Target|Cupid
 DARTBOARD|Target|Darts|Center|Pub
 MURDERER|Crime|Kill|Guilty|Detective
@@ -366,14 +366,14 @@ SHERIFF|Star|Wild West|Town|Marshal
 GUILLOTINE|Revolution|France|Head|Blade
 GALLOWS|Rope|Execution|Scaffold|Hanging
 OUBLIETTE|Cell|Castle|Prisoner|Dark
-HELM|Helmet|Knight|Armor|Visor
+HELM|Medieval|Knight|Armor|Visor
 TURRET|Tower|Castle|Defense|Tall
 BATTLEMENT|Wall|Castle|Crenels|Defense
 MOAT|Castle|Water|Drawbridge|Crocodiles
 DUKE|Duchy|Noble|Duchess|Title
 EARL|Noble|Count|Countess|Title
 MARQUIS|Marquess|Noble|Title|Marchioness
-BARON|Noble|Red|Title|Baroness
+BARON|Noble|Red|Title|Feudal
 SERF|Feudal|Lord|Serve|Land
 SQUIRE|Royal servant|Knight|Young|Shield
 MAIDEN|Damsel|Princess|Tower|Young
@@ -387,8 +387,8 @@ MAUVE|Color|Lavender|Light purple|Pale
 OCHRE|Color|Earth|Yellowish|Pigment
 GARNET|Dark red|Wine|Stone|Gem
 GOLDEN|Gold|Shine|Color|Medal
-SILVERY|Silver|Shine|Color|Metallic
-SKY BLUE|Light blue|Sky|Color|Argentina
+SILVERY|Moon|Shine|Color|Metallic
+SKY BLUE|Cloudless|Sky|Color|Argentina
 CRIMSON|Red|Intense|Blood|Color
 SCARLET|Red|Bright|Color|Letter
 INDIGO|Blue|Dye|Color|Rainbow
@@ -407,10 +407,10 @@ DIADEM|Crown|Princess|Diamonds|Head
 CHOKER|Neck|Necklace|Tight|Jewel
 MEDALLION|Pendant|Large|Jewel|Neck
 LOCKET|Photo|Pendant|Keepsake|Open
-ANKLET|Ankle|Jewel|Bracelet|Foot
+ANKLET|Beach|Jewel|Bracelet|Foot
 ALTARPIECE|Church|Painting|Panels|Triptych
 PULPIT|Sermon|Church|Preach|Raised
-BELL TOWER|Bells|Tower|Church|Storks
+BELL TOWER|Bells|Rope|Church|Storks
 ROSARY|Beads|Pray|Necklace|Hail Mary
 PSALM|Hymn|Bible|David|Praise
 PRAYER|Pray|Plea|Kneel|God
@@ -435,9 +435,9 @@ CYCLONE|Wind|Whirl|Storm|Eye
 MONSOON|Rains|India|Season|Wind
 GUST|Wind|Blast|Sudden|Puff
 THAW|Spring|Snow|Melt|Rivers
-DICE CUP|Dice|Cup|Shake|Board game
+DICE CUP|Yahtzee|Cup|Shake|Board game
 PLAYING CARDS|Deck|Pack|Play|Suits
-WILD CARD|Joker|Card|Any value|Surprise
+WILD CARD|Joker|Poker|Any value|Surprise
 ACE|Card|One|Best|Sleeve
 JACK|Card|Knave|Deck|Face card
 SPADES|Suit|Black|Card|Poker
@@ -445,13 +445,13 @@ TEXAS HOLDEM|Cards|Bet|Bluff|Chips
 SOLITAIRE|Cards|Alone|Computer|Patience
 CARD TRICK|Magic|Deceit|Cards|Prank
 TOKEN|Game|Casino|Counter|Piece
-JUMP ROPE|Jump|Rope|Recess|Skip
+JUMP ROPE|Playground|Boxer|Recess|Skip
 STILTS|Tall|Circus|Legs|Balance
 WAX CRAYON|Colors|Draw|Kids|Wax
 HOBBYHORSE|Stick|Toy|Rocking|Ride
 SUNSHADE|Beach|Shade|Sun|Sand
 WALKER|Baby|Wheels|Walk|Elderly
-SHOPPING CART|Supermarket|Shopping|Wheels|Push
+SHOPPING CART|Supermarket|Groceries|Wheels|Push
 PACIFIER|Baby|Suck|Teat|Crying
 BABY BOTTLE|Milk|Baby|Teat|Formula
 BIB|Baby|Eat|Neck|Stains

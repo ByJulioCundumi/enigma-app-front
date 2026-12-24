@@ -219,7 +219,7 @@ export const randomLevelsFr = [
   { id: 218, word: "LAPIN", words: ["Longues oreilles","Sauter","Animal","Blanc"] },
   { id: 219, word: "BALAI", words: ["Sol","Nettoyer","Poussière","Manche"] },
   { id: 220, word: "VADROUILLE", words: ["Sol","Eau","Nettoyer","Mouillée"] },
-  { id: 221, word: "SEAU", words: ["Eau","Porter","Récipient","Plastique"] },
+  { id: 221, word: "SEAU", words: ["Anse","Porter","Récipient","Plastique"] },
   { id: 222, word: "BROSSE", words: ["Dents","Nettoyer","Poils","Hygiène"] },
   { id: 223, word: "DENTIFRICE", words: ["Brosse","Menthe","Tube","Hygiène"] },
   { id: 224, word: "SAVON", words: ["Mousse","Laver","Mains","Propre"] },
@@ -1497,6 +1497,6 @@ export const randomLevelsFr = [
   { id: 1496, word: "PLATEAU", words: ["Aplati","Haut","Repas","Altitude"] },
   { id: 1497, word: "ARCHIPEL", words: ["Îles","Mer","Groupe","Océan"] },
   { id: 1498, word: "PENINSULE", words: ["Presque île","Terre","Mer","Espagne"] },
-  { id: 1499, word: "DETROIT", words: ["Passage","Mer","Étroit","Bateaux"] },
+  { id: 1499, word: "DETROIT", words: ["Passage","Mer","Gibraltar","Bateaux"] },
   { id: 1500, word: "GOLFE", words: ["Mer","Baie","Côte","Large"] },
 ];

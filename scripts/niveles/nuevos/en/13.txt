@@ -5,7 +5,7 @@ CAMPFIRE|Fire|Camping|Firewood|Night
 MARSHMALLOW|Candy|White|Fluffy|Bonfire
 REPELLENT|Mosquitoes|Spray|Bites|Summer
 STING|Mosquito|Welt|Itch|Bee
-PICNIC BASKET|Picnic|Wicker|Handle|Carry
+PICNIC BASKET|Blanket|Wicker|Handle|Carry
 ICE CUBE|Frozen|Soda|Cold|Freezer
 SLEEPING BAG|Camping|Zipper|Night|Tent
 COCONUT TREE|Palm|Fruit|Tropical|Island
@@ -53,9 +53,9 @@ PUSH UPS|Arms|Floor|Exercise|Chest
 SQUATS|Legs|Crouch|Exercise|Glutes
 STRETCHING|Muscles|Before|Flexibility|Yoga
 TRACKSUIT|Clothes|Sport|Trousers|Comfy
-MASSEUR|Back|Hands|Relax|Oil
+MASSEUR|Back|Hands|Relax|Therapist
 DIET|Eat|Weight|Slim down|Vegetables
-SORE MUSCLES|Pain|Muscles|Next day|Exercise
+SORE MUSCLES|Pain|Stairs|Next day|Exercise
 HANGOVER|Alcohol|Headache|Morning|Party
 PARACETAMOL|Pill|Fever|Pain|Pharmacy
 IBUPROFEN|Pill|Inflammation|Pain|Pharmacy
@@ -67,7 +67,7 @@ FLOSS|Teeth|Between|Clean|Dentist
 DARK CIRCLES|Eyes|Sleepy|Dark|Tired
 DIMPLES|Cheeks|Smile|Hole|Face
 BALD SPOT|Head|No hair|Shine|Grandpa
-HAIR TIE|Hair|Elastic|Ponytail|Tie up
+HAIR TIE|Scrunchie|Elastic|Ponytail|Tie up
 NAIL VARNISH|Enamel|Color|Fingers|Manicure
 NAIL CLIPPER|Fingers|Cut|Small|Hygiene
 TOWEL RAIL|Bathroom|Hang|Wall|Dry off
@@ -81,7 +81,7 @@ TURNSTILE|Subway|Turn|Entrance|Pass
 CASH|Bills|Coins|Pay|Card
 SMALL CHANGE|Pay|Leftover|Shop|Coins
 TROLLEY|Supermarket|Wheels|Push|Shopping
-CLOTHES SIZE|Clothes|Large|Medium|Small
+CLOTHES SIZE|Label|Large|Medium|Small
 SALESCLERK|Store|Serve|Sell|Counter
 CASHIER|Supermarket|Charge|Till|Receipt
 MANAGER|Boss|Store|In charge|Shift
@@ -107,21 +107,21 @@ SPOILER|Ending|Tell|Movie|Ruin
 POWER STRIP|Sockets|Cable|Several|Electricity
 BLACKOUT|Light|Dark|Outage|Candles
 GENERATOR|Electricity|Engine|Gasoline|Emergency
-SOLAR PANEL|Roof|Sun|Energy|Panel
+SOLAR PANEL|Roof|Sun|Energy|Electricity
 DAM|River|Water|Reservoir|Wall
 POLE|Street|Cables|Wood|Tall
 SEWAGE|Drain|Rats|Underground|Dirty water
-PEG LEG|Pirate|Leg|Wood|Limp
+PEG LEG|Pirate|Captain|Wood|Limp
 CROSSBONES|Cranium|Pirate|Bone|Halloween
 STAKE|Vampire|Wood|Drive in|Point
 ELIXIR|Witch|Magic|Cauldron|Drink
 SPELL|Magic|Witch|Wand|Charm
-FANCY MASK|Face|Costume|Hide|Carnival
+FANCY MASK|Face|Costume|Hide|Ballroom
 EYE MASK|Eyes|Disguise|Zorro|Carnival
 EYE PATCH|Eye|Pirate|Cover|Sew
 FAMILY|Parents|Children|Siblings|Home
 RELATIVE|Family|Uncle|Cousin|Blood
-TWIN SISTERS|Identical|Sisters|Born|Same day
+TWIN SISTERS|Identical|Same face|Born|Same day
 BIRTHDAY BOY|Cake|Candles|Presents|Party
 WEDDING CAKE|Tiers|Couple|Cream|Celebration
 BRIDESMAID|Wedding|Bride|Friend|Dress
@@ -134,8 +134,8 @@ INVITATION|Party|Card|Guests|Wedding
 GREETING CARD|Birthday|Card|Congratulations|Christmas
 WRAPPING|Present|Paper|Tear|Bow
 PAPER CROWN|Party|Birthday|Cone|Head
-PARTY HORN|Party|Blow|Paper|Whistle
-SHOE SOLE|Shoe|Bottom|Rubber|Step
+PARTY HORN|New Year|Blow|Paper|Whistle
+SHOE SOLE|Worn out|Bottom|Rubber|Step
 INSOLE|Shoe|Inside|Foot|Comfy
 SHOE POLISH|Shoes|Shine|Black|Brush
 SHOESHINE|Shoes|Shine|Street|Job
@@ -143,20 +143,20 @@ SPLASH|Puddle|Water|Splatter|Child
 EMBER|Charcoal|Red|Barbecue|Fire
 SMOKE ALARM|Ceiling|Beep|Fire|Kitchen
 HYDRANT|Firefighters|Street|Water|Red
-RESCUER|Ambulance|Emergency|Rescue|First aid
+RESCUER|Ambulance|Emergency|Hero|First aid
 RAMP|Wheelchair|Go up|Sloped|Skate
 DOORKNOB|Door|Turn|Round|Open
 CRANK|Turn|Hand|Lever|Old
 SILICONE|Gun|Glue|Hot|Crafts
 CONSTRUCTION|Builders|Building site|Crane|Bricks
 GRAVEL|Stones|Small|Path|Cement
-RIVER STONE|River|Round|Smooth|Skim
+RIVER STONE|Pebble|Round|Smooth|Skim
 CARDBOARD|Box|Brown|Paper|Recycle
 MOVING DAY|Boxes|New house|Truck|Change
 PACKAGING|Protect|Parcel|Tape|Shipping
 ADDRESS|Street|Number|Envelope|House
 ZIP CODE|Number|Letter|City|Envelope
-ONLINE ORDER|Online shop|Buy|Parcel|Wait
+ONLINE ORDER|Website|Buy|Parcel|Wait
 DELIVERY|Courier|Parcel|Receive|Home
 APPLESAUCE|Apple|Cooked|Puree|Dessert
 FRUIT JUICE|Orange|Squeeze|Glass|Breakfast
@@ -171,7 +171,7 @@ FRIED EGG|Pan|Yolk|Oil|Breakfast
 NOODLES|Soup|Thin|Pasta|Broth
 CHICKEN SOUP|Broth|Hot|Sick|Grandma
 ROAST CHICKEN|Oven|Sunday|Drumstick|Golden
-CHICKEN WINGS|Chicken|Spicy|Barbecue|Fingers
+CHICKEN WINGS|Bucket|Spicy|Barbecue|Fingers
 NUGGETS|Chicken|Breaded|Kids|Fast food
 MINCED MEAT|Meatballs|Burger|Ground|Bolognese
 STEAK|Meat|Fillet|Grill|Beef
@@ -194,7 +194,7 @@ WHIPPED CREAM|Dessert|White|Whisk|Strawberries
 SPICES|Kitchen|Flavor|Cinnamon|Pepper
 FOOD COLORING|Color|Food|Drops|Artificial
 CORNSTARCH|Flour|Maize|Thicken|Sauce
-CEREAL BOWL|Dish|Cereal|Round|Soup
+CEREAL BOWL|Dish|Breakfast|Round|Soup
 LID|Pot|Cover|Kitchen|Steam
 TUPPERWARE|Plastic|Food|Store|Lid
 TIN FOIL|Aluminium|Wrap|Sandwich|Shiny
@@ -211,7 +211,7 @@ MOLD|Cake|Oven|Shape|Jelly
 PINCH|Salt|Little|Fingers|Recipe
 SQUIRT|Oil|Water|Tap|Spurt
 HANDFUL|Hand|Amount|Rice|Grab
-ROUND SLICE|Lemon|Cut|Round|Thin
+ROUND SLICE|Lemon|Cut|Orange|Thin
 CHUNK|Piece|Cake|Part|Cut
 ZEST|Lemon|Grate|Peel|Orange
 SHELL|Egg|Nut|Crack|Outside
@@ -231,7 +231,7 @@ VOICEMAIL|Message|Call|Answering machine|Record
 RINGTONE|Call|Sound|Phone|Melody
 VIBRATION|Phone|Tremor|Silent|Buzz
 AIRPLANE MODE|Phone|Disconnect|Flight|Settings
-SCREENGRAB|Screen|Image|Save|Capture
+SCREENGRAB|Screen|Image|Save|Phone buttons
 ALBUM|Photos|Memories|Record|Pages
 FILTER|Photo|Effect|Social media|Coffee
 ZOOM|Closer|Camera|Enlarge|Lens
@@ -246,7 +246,7 @@ PRINTER PAPER|Paper|White|Sheet|Page
 ANTIVIRUS|Computer|Protect|Program|Threat
 SUBJECT LINE|Email|Title|Topic|Message
 RECIPIENT|Email|Letter|Receives|Person
-ATTACH|Email|File|Paperclip|Send
+ATTACH|Email|File|Paperclip|Add a file
 SEND|Dispatch|Email|Button|Message
 FORWARD|Email|Again|Message|Pass on
 DELETE|Remove|Eraser|Trash|Key
@@ -264,7 +264,7 @@ ONLINE COURSE|Learn|Internet|Classes|Certificate
 MATCHUP|Game|Play|Win|Start
 FINAL BOSS|Video game|Last|Hard|Level
 EXTRA LIFE|Video game|Heart|Another chance|Bonus
-SCORE|Points|Game|Record|Scoreboard
+SCORE|Points|Game|Record|Goals
 RANKING|Standings|First|Positions|List
 MISSION|Goal|Agent|Video game|Accomplish
 GEMS|Precious stones|Game|Shiny|Treasure
@@ -275,7 +275,7 @@ SUBSCRIBER|Channel|Follow|Magazine|Bell
 TREND|Fashion|Social media|Popular|Now
 DANCING|Music|Partner|Move|Party
 CHOREOGRAPHY|Dance|Steps|Rehearsal|Group
-BOWLING ALLEY|Pins|Lane|Ball|Strike
+BOWLING ALLEY|Pins|Lane|Ball|Rented shoes
 THRILL RIDE|Fair|Loops|Screams|Speed
 RAFFLE|Fair|Prizes|Tickets|Draw
 BOOTH|Fair|Small|Stand|Wooden
@@ -284,8 +284,8 @@ EXHIBITION|Museum|Paintings|Visit|Gallery
 PANORAMA|View|Photo|Wide|Lookout
 KEEPSAKE|Trip|Memory|Shop|Tourist
 FRIDGE MAGNET|Keepsake|Stick|Kitchen|Trip
-PENCIL ERASER|Rub out|Mistake|Pencil case|Pink
-CRAYON PENCIL|Draw|Paint|Pencil case|Wood
+PENCIL ERASER|Rub out|Mistake|School desk|Pink
+CRAYON PENCIL|Draw|Paint|Colours|Wood
 ASSIGNMENT|Home|Teacher|Notebook|Task
 EXERCISE|Gym|Book|Run|Practice
 PROBLEM|Math|Solve|Difficulty|Solution
@@ -308,20 +308,20 @@ EXTRA PAY|Christmas|Summer|Money|Bonus
 UNEMPLOYMENT|No job|Jobless|Search|Office
 WORKDAY|Work|Hours|Day|Full time
 NIGHT SHIFT|Work|Dark|Hospital|Guard
-OFFICE WORKER|Office|Computer|Papers|Desk
-INTERN|Internship|Student|Learn|Coffee
+OFFICE WORKER|Nine to five|Computer|Papers|Desk
+INTERN|Trainee|Student|Learn|Coffee
 SUPPLIER|Company|Supplies|Sell|Goods
 PROFIT|Gain|Company|Money|Advantage
 LOSSES|Money|Business|Less|Ruin
 COMPETITION|Rival|Company|Market|Contest
 EMBLEM|Brand|Symbol|Company|Design
-ADVERT|Advertising|Television|Product|Poster
+ADVERT|Commercial|Television|Product|Poster
 POSTER|Wall|Ad|Print|Stick up
 LEAFLET|Paper|Advertising|Information|Hand out
 COUPON|Discount|Cut out|Code|Save
 TWO FOR ONE|Offer|Free|Buy|Take
 CLEARANCE|Sales|Closing|Everything|Cheap
-BLACK FRIDAY|November|Deals|Friday|Shopping
+BLACK FRIDAY|November|Deals|After Thanksgiving|Shopping
 DELI|Ham|Cold cuts|Shop|Cheese
 FIRST PRIZE|Lottery|Christmas|Millions|Luck
 MILLIONAIRE|Rich|Money|Lottery|Mansion
@@ -335,8 +335,8 @@ LAWN|Garden|Green|Mow|Grass
 PLANTER|Balcony|Flowers|Window|Long
 SANDBOX|Park|Kids|Shovel|Sand
 WRAP UP|Cold|Scarf|Jacket|Winter
-LOSE WEIGHT|Weight|Diet|Kilos|Slim
-GAIN WEIGHT|Weight|Kilos|Overeat|Put on
+LOSE WEIGHT|Gym|Diet|Kilos|Slim
+GAIN WEIGHT|Christmas dinners|Kilos|Overeat|Put on
 SAVE|Money|Piggy bank|Keep|Spend less
 KNEAD|Bread|Dough|Hands|Flour
 FLATTEN|Step on|Crush|Force|Flat
@@ -345,7 +345,7 @@ PULL OUT|Car|Engine|Weeds|Remove
 SCARE|Fear|Boo|Ghost|Surprise
 WARN|Advise|Call|Danger|Tell
 BATHE|Water|Bathtub|Sea|Pool
-HEAT UP|Microwave|Fire|Heat|Food
+HEAT UP|Microwave|Fire|Boil|Food
 CHARGE|Phone|Battery|Weight|Carry
 GET MARRIED|Wedding|Ring|Couple|Church
 CHAT AWAY|Talk|Friends|Coffee|Converse
@@ -355,7 +355,7 @@ COLOR IN|Pencils|Drawing|Kids|Fill
 DEEP FREEZE|Ice|Cold|Freezer|Keep
 COPY|Exam|Same|Paste|Duplicate
 CORRECT|Mistakes|Teacher|Red|Fix
-CROSS|Street|Zebra crossing|Other side|Bridge
+CROSS|Street|Traffic lights|Other side|Bridge
 EAT BREAKFAST|Morning|Coffee|Toast|Eat
 DEFROST|Fridge|Ice|Heat|Microwave
 PASS OUT|Fall|Dizzy|Floor|Swoon
@@ -386,7 +386,7 @@ DENY|Say no|Head|Lie|Reject
 OBEY|Do as told|Orders|Dog|Parents
 PAY|Money|Checkout|Bill|Card
 PEEL|Potato|Banana|Skin|Knife
-WEIGH|Scale|Kilos|Balance|Weight
+WEIGH|Scale|Kilos|Balance|Grams
 PRICK|Needle|Tire|Fork|Balloon
 PLANT|Seed|Tree|Soil|Garden
 FRET|Nerves|Problem|Think|Fear
@@ -394,7 +394,7 @@ COMPLAIN|Protest|Claim|Moan|Annoyance
 SCORCH|Fire|Heat|Ash|Blaze
 SCRATCH|Itch|Nails|Back|Cat
 TIDY UP|Order|Bedroom|Toys|Pick up
-GIVE AWAY|Give|Birthday|Wrap|Surprise
+GIVE AWAY|Charity|Birthday|Wrap|Surprise
 SCOLD|Tell off|Parents|Bad|Punishment
 FILL IN|Form|Turkey|Gaps|Complete
 SLIP|Ice|Fall|Wet floor|Banana
@@ -404,7 +404,7 @@ ROAR|Lion|Loud|Sound|Tiger
 SHAKE|Rug|Wave|Dust|Move
 BLEED|Wound|Red|Cut|Nose
 SIT DOWN|Chair|Sofa|Rest|Seat
-DISH UP|Dish|Waiter|Drink|Useful
+DISH UP|Serve|Waiter|Drink|Useful
 LET GO|Free|Drop|Hand|Rope
 UNDERLINE|Line|Text|Important|Marker
 PERSPIRE|Heat|Exercise|Drops|Deodorant
@@ -424,7 +424,7 @@ FEED|Food|Give food|Animals|Baby
 CAPTURE|Catch|Police|Thief|Net
 FULFILL|Promise|Years|Word|Duty
 MOVE|Relocate|Furniture|Push|Shift
-LUCKY|Luck|Lottery|Clover|Happy
+LUCKY|Fortunate|Lottery|Clover|Happy
 SOUR|Lemon|Taste|Acid|Vinegar
 TIGHT|Snug|Trousers|Narrow|Small
 BEHIND|Late|Clock|Delay|Slow
@@ -435,9 +435,9 @@ LAME|Leg|Crutch|Walk|Paw
 FROZEN|Ice|Cold|Fridge|Hard
 SLIM|Thin|Slender|Light|Narrow
 MESSY|Bedroom|Chaos|Clothes everywhere|Tidy up
-FUN|Laughter|Funny|Game|Good time
-ASLEEP|Sleep|Bed|Snore|Wake up
-IN LOVE|Heart|Couple|Love|Butterflies
+FUN|Laughter|Party|Game|Good time
+ASLEEP|Dreaming|Bed|Snore|Wake up
+IN LOVE|Heart|Couple|Kiss|Butterflies
 DELICATE|Thin|Elegant|Paper|Thread
 LOOSE|Slack|Weak|Screw|Knot
 CHILLY|Cold|Blanket|Coat|Always
@@ -472,7 +472,7 @@ VALUABLE|Expensive|Jewel|Treasure|Important
 CHATTERBOX|Talks a lot|Parrot|Tongue|Conversation
 ENVIOUS|Jealousy|Wants yours|Green|Rage
 ROMANTIC|Flowers|Dinner|Candles|Love
-EARLY RISER|Early|Alarm clock|Morning|Rooster
+EARLY RISER|First light|Alarm clock|Morning|Rooster
 SLEEPYHEAD|Sleep|Bed|Nap|A lot
 PARTY ANIMAL|Parties|Night|Dance|Go out
 KNOW IT ALL|Smart aleck|Answers|Show off|Everything
@@ -494,7 +494,7 @@ BAND|Music|Group|Play|Rock
 DUO|Two|Pair|Sing|Together
 SONGBOOK|Songs|Book|Lyrics|Guitar
 PERMISSION|Authorization|Allow|Paper|Ask
-AUTO REPAIR|Mechanic|Car|Repair|Tools
+AUTO REPAIR|Mechanic|Car|Garage|Tools
 COLLISION|Cars|Hit|Accident|Impact
 RUN OVER|Pedestrian|Car|Accident|Street
 IDEAL WEIGHT|Scale|Diet|Kilos|Health

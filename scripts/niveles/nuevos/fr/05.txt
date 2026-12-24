@@ -93,7 +93,7 @@ MARRAINE|Baptême|Fée|Cendrillon|Mariage
 PETITFILS|Grands-parents|Fils du fils|Famille|Petit
 FISTON|Parents|Famille|Garçon|Papa
 VEUVE|Mari décédé|Noir|Deuil|Seule
-ORPHELIN|Sans parents|Orphelinat|Oliver Twist|Enfant
+ORPHELIN|Sans parents|Annie|Oliver Twist|Enfant
 FIANCE|Couple|Bague|Amour|Promis
 EPOUSE|Femme|Mariage|Alliance|Mariée
 SIAMOIS|Frères|Reliés|Chat|Inséparables
@@ -142,7 +142,7 @@ AURICULAIRE|Doigt|Petit|Promesse|Main
 INDEX|Doigt|Montrer|Livre|Pointer
 ANNULAIRE|Doigt|Bague|Quatrième|Main
 STERNUM|Os|Poitrine|Côtes|Centre
-PELVIS|Hanche|Os|Danser|Elvis
+PELVIS|Hanche|Os|Danser|Bassin
 VERTEBRE|Colonne|Os|Dos|Disque
 AVANTBRAS|Bras|Coude|Poignet|Entre
 COUDEPIED|Pied|Dessus|Chaussure|Frapper
@@ -367,7 +367,7 @@ PERDRE|Défaite|Égarer|Perdant|Match
 EGALISER|Nul|Score|Match|Égalité
 COMPTER|Nombres|Un deux|Additionner|Calcul
 MESURER|Règle|Mètre|Taille|Longueur
-COLLER|Colle|Unir|Scotch|Adhésif
+COLLER|Timbre|Unir|Scotch|Adhésif
 CASSER|Briser|Morceaux|Rompre|Verre
 BRICOLER|Outils|Panne|Arranger|Bricolage
 CONSTRUIRE|Bâtir|Briques|Chantier|Élever
@@ -383,16 +383,16 @@ TREMBLER|Froid|Peur|Séisme|Grelotter
 SELEVERTOT|Tôt|Réveil|Aube|Coq
 VEILLER|Nuit blanche|Tard|Fête|Cernes
 VOYAGER|Valise|Tourisme|Avion|Destination
-EMIGRER|Pays|Émigré|Partir|Frontière
+EMIGRER|Pays|Valise|Partir|Frontière
 DEMENAGER|Cartons|Nouvelle maison|Camion|Adresse
 LOCATION|Loyer|Appartement|Locataire|Bail
-DEPENSER|Argent|Acheter|Gaspiller|Dépense
+DEPENSER|Argent|Acheter|Gaspiller|Budget
 DONNER|Offrir|Sang|Charité|Organes
 HERITER|Testament|Héritage|Grand-père|Legs
 GENEREUX|Donner|Partager|Bonté|Large
 AVARE|Radin|Pingre|Grippe-sou|Harpagon
 HUMBLE|Modeste|Simple|Pauvre|Sans orgueil
-TETU|Obstiné|Mule|Buté|Têtu comme
+TETU|Obstiné|Mule|Buté|Borné
 DISTRAIT|Étourdi|Oublieux|Attention|Lune
 PONCTUEL|Heure|Montre|À l'heure|Suisse
 FURIEUX|Rage|Fâché|Colère|Hors de soi
@@ -440,7 +440,7 @@ CULPABILITE|Coupable|Faute|Remords|Responsable
 FOI|Croire|Religion|Confiance|Église
 RAGE|Colère|Fureur|Chien|Vaccin
 HATE|Vite|Urgence|Courir|Précipitation
-RISQUE|Danger|Risquer|Assurance|Hasard
+RISQUE|Danger|Péril|Assurance|Hasard
 DANGER|Risque|Alerte|Tête de mort|Attention
 SUCCES|Triomphe|Réussite|Gloire|But
 FIASCO|Défaite|Raté|Erreur|Flop

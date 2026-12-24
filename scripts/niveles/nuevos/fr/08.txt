@@ -1,11 +1,11 @@
 LORGNON|Œil|Lentille|Aristocrate|Verre
-BLANCO|Blanc|Erreur|Encre|Effacer
+BLANCO|Correcteur|Erreur|Encre|Effacer
 TISONNIER|Cheminée|Braises|Fer|Remuer
 SIPHON|Évier|Bouché|Eaux usées|Grille
 TETE DE LIT|Lit|Dossier|Oreiller|Bois
-QUEUE DE PIE|Queue|Élégant|Nœud papillon|Gala
+QUEUE DE PIE|Pingouin|Élégant|Nœud papillon|Gala
 LEGGING|Moulant|Jambes|Sport|Élastique
-CHAPEAU ROND|Chapeau|Chaplin|Melon|Anglais
+CHAPEAU ROND|Tête|Chaplin|Melon|Anglais
 DENIM|Jean|Tissu|Bleu|Coton
 BOBINE|Fil|Pêche|Pellicule|Enrouler
 METRE RUBAN|Mesurer|Couture|Centimètres|Enroulable
@@ -42,9 +42,9 @@ CARTOUCHE|Encre|Imprimante|Balle|Fusil
 LORGNETTE|Pirate|Loin|Regarder|Navire
 DAUBIERE|Fonte|Ragoût|Cuisine|Plat
 CHANDELLE|Bougie|Église|Procession|Cire
-CUVE|Eau|Réservoir|Camion|Pluie
+CUVE|Eau|Réservoir|Camion|Vin
 ECUELLE|Soupe|Riz|Creux|Céréales
-CALE|Caler|Porte|Bois|Triangle
+CALE|Bloquer|Porte|Bois|Triangle
 COUPOLE|Toit|Église|Ronde|Vatican
 DIGUE|Eau|Mur|Port|Retenir
 ECOUTILLE|Navire|Ouverture|Pont|Sous-marin
@@ -52,7 +52,7 @@ TAPIS DE YOGA|Plage|Yoga|Enrouler|Paille
 ETRIER|Cheval|Pied|Monter|Selle
 HOUSSE|Oreiller|Téléphone|Protéger|Couvrir
 ENTRAVE|Prisonnier|Chaîne|Cheville|Fer
-FER A CHEVAL|Cheval|Fer|Chance|Sabot
+FER A CHEVAL|Maréchal ferrant|Fer|Chance|Sabot
 CAGNOTTE|Cochon|Économies|Pièces|Fente
 CAGE|Oiseau|Barreaux|Lion|Enfermé
 CRAVACHE|Dompteur|Cuir|Cheval|Claquement
@@ -71,7 +71,7 @@ JARRE|Argile|Huile|Vin|Grande
 AMPHORE|Argile|Antique|Récipient|Archéologie
 GALOCHE|Bois|Hollande|Chaussure|Semelle
 PLATRE|Bras cassé|Os|Immobiliser|Blanc
-ATTACHE|Agrafeuse|Papier|Métal|Attacher ensemble
+ATTACHE|Agrafeuse|Papier|Métal|Trombone
 TUBE DE COLLE|Coller|Tube|Bâton|École
 FLUO|Surligneur|Texte|Jaune|Souligner
 MINE DE PLOMB|Écrire|Bois|Gommer|Pointe
@@ -97,14 +97,14 @@ MOISSONNEUSE|Blé|Champ|Machine|Récolte
 TELESIEGE|Ski|Montagne|Monter|Câble
 DIRIGEABLE|Zeppelin|Gaz|Voler|Hindenburg
 AILE DELTA|Voler|Planeur|Montagne|Harnais
-PORTE AVIONS|Navire|Avions|Marine|Pont d'envol
+PORTE AVIONS|Navire|Décollage|Marine|Pont d'envol
 CUIRASSE|Navire|Guerre|Canons|Potemkine
 DECATHLON|Dix épreuves|Athlétisme|Jeux olympiques|Combiné
 BARRE FIXE|Gymnastique|Tours|Acier|Agrès
 ANNEAUX|Gymnastique|Suspendu|Force|Cercles
 HALTEROPHILE|Poids|Soulever|Kilos|Force
 TIR A L ARC|Flèche|Cible|Viser|Jeux olympiques
-CANOE KAYAK|Pagaie|Rivière|Kayak|Ramer
+CANOE KAYAK|Pagaie|Rivière|Double pagaie|Ramer
 WINDSURF|Planche|Voile|Vent|Mer
 KITESURF|Cerf-volant|Planche|Vent|Sauts
 SOFTBALL|Batte|Balle|Baseball|Lancer
@@ -126,7 +126,7 @@ DEVINETTE|Énigme|Indice|Réfléchir|Réponse
 VIRELANGUE|Archiduchesse|Langue|Vite|Difficile
 PLAISANTERIE|Drôle|Rire|Raconter|Humour
 CLIN D OEIL|Œil|Fermer|Complice|Signe
-FOU RIRE|Rire|Fort|Incontrôlable|Larmes
+FOU RIRE|Hilarité|Fort|Incontrôlable|Larmes
 SOUPIR|Air|Hélas|Soulagement|Amour
 FRISSON|Froid|Tremblement|Peur|Chair de poule
 CLIGNEMENT|Yeux|Rapide|Ouvrir|Fermer
@@ -144,7 +144,7 @@ SCAPULA|Dos|Os|Épaule|Omoplate
 TIBIA|Jambe|Os|Mollet|Péroné
 PERONE|Jambe|Os|Fin|Cheville
 FESSE|Derrière|S'asseoir|Fessier|Postérieur
-GLOTTE|Gorge|Voix|Cordes vocales|Pomme d'Adam
+GLOTTE|Gorge|Voix|Cordes vocales|Son
 VESICULE|Bile|Calculs|Foie|Organe
 CORNEE|Œil|Transparente|Lentille|Greffe
 LUETTE|Gorge|Pendante|Palais|Fond
@@ -169,10 +169,10 @@ ELLIPSE|Ovale|Orbite|Courbe|Planète
 HELICE|Escargot|Tourner|Tourbillon|Ressort
 PARABOLE|Courbe|Lancer|Jésus|Antenne
 OBLIQUE|Ligne|Inclinée|Coin|Carré
-ANGLE DROIT|Quatre-vingt-dix degrés|Équerre|Coin|Perpendiculaire
+ANGLE DROIT|90 degrés|Équerre|Coin|Perpendiculaire
 FLUOR|Dents|Dentifrice|Gaz|Élément
 ARGON|Gaz noble|Élément|Ampoule|Inerte
-POTASSIUM|Banane|Élément|K|Minéral
+POTASSIUM|Banane|Élément|Électrolyte|Minéral
 SILICIUM|Puce|Vallée|Sable|Élément
 BETON|Ciment|Construction|Armé|Gris
 ASPHALTE|Route|Noir|Goudron|Rue
@@ -210,7 +210,7 @@ PANCETTA|Porc|Lard|Bacon|Gras
 KEFIR|Lait|Fermenté|Yaourt|Boisson
 MUESLI|Céréales|Avoine|Petit-déjeuner|Noix
 CIBOULETTE|Vert|Oignon|Herbe|Fine
-HARICOT VERT|Vert|Haricot|Légume|Fin
+HARICOT VERT|Vert|Fil|Légume|Fin
 FEUILLETAGE|Pâte|Couches|Beurre|Croissant
 BAVAROIS|Chocolat|Moule|Dessert|Léger
 CREME BRULEE|Dessert|Caramel|Œufs|Chalumeau
@@ -227,7 +227,7 @@ ENSAIMADA|Majorque|Spirale|Sucre|Brioche
 NAMIBIE|Windhoek|Désert|Dunes|Afrique
 BELIZE|Amérique centrale|Récif|Caraïbes|Mayas
 GLACON|Glace|Toit|Pendu|Pointe
-CHENE LIEGE|Arbre|Liège|Écorce|Bouchon
+CHENE LIEGE|Arbre|Bouchon de vin|Écorce|Bouchon
 YEUSE|Arbre|Glands|Chêne vert|Méditerranée
 MILAN|Italie|Mode|Duomo|Lombardie
 PORTO|Portugal|Vin|Douro|Ponts
@@ -238,7 +238,7 @@ MUNICH|Allemagne|Bière|Oktoberfest|Bavière
 HAMBOURG|Allemagne|Port|Elbe|Hamburger
 FRANCFORT|Allemagne|Banques|Saucisse|Gratte-ciel
 SALZBOURG|Autriche|Mozart|La Mélodie du bonheur|Alpes
-RAGUSE|Croatie|Remparts|Adriatique|Game of Thrones
+RAGUSE|Croatie|Remparts|Adriatique|Sicile
 ZURICH|Suisse|Banques|Lac|Montres
 COPENHAGUE|Danemark|Petite Sirène|Tivoli|Vélos
 OSLO|Norvège|Fjord|Nobel de la paix|Vikings

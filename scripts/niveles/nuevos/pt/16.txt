@@ -37,9 +37,9 @@ VEM CÁ|Chamar|Aproximar|Cão|Criança
 OLHA|Olhos|Ver|Repara|Apontar
 ESCUTA|Ouvido|Atenção|Ouvir|Calado
 OUVE LÁ|Chamar|Atenção|Desculpa|Ei
-DESPACHA|Rápido|Tarde|Correr|Vamos
+DESPACHA|Rápido|Tarde|Correr|Anda logo
 CALA A BOCA|Silêncio|Boca|Psiu|Barulho
-PRA MESA|Mesa|Comida|Chamar|Prato
+PRA MESA|Está servido|Comida|Chamar|Prato
 PRO BANHO|Água|Sabão|Crianças|Sujo
 VAMOS BRINCAR|Recreio|Crianças|Pátio|Divertir
 AO TRABALHO|Escritório|Segunda|Tarefa|Começar
@@ -50,7 +50,7 @@ DÓI|Dor|Ferida|Médico|Ai
 ADORO|Gostar|Amor|Favorito|Genial
 NÃO GOSTO|Rejeitar|Nojo|Comida|Preferir
 APETECE|Vontade|Desejo|Querer|Capricho
-COÇA|Comichão|Coçar|Mosquito|Pele
+COÇA|Comichão|Unhas|Mosquito|Pele
 QUE MEDO|Susto|Terror|Escuro|Tremer
 QUE BOM|Genial|Alegria|Bem feito|Contente
 QUE MAU|Péssimo|Desgosto|Problema|Pena
@@ -135,12 +135,12 @@ DAR DE BEBER|Sede|Água|Plantas|Animal
 PATADA DE GATO|Gato|Unhas|Arranhar|Garra
 FAZER PILATES|Tapete|Exercício|Postura|Ginásio
 FAZER SOPA|Panela|Caldo|Massa|Inverno
-FAZER FAVOR|Ajudar|Amigo|Por favor|Dever
+FAZER FAVOR|Ajudar|Amigo|Gentileza|Dever
 FAZER TURISMO|Viagem|Monumentos|Mapa|Câmara
 FAZER RODA|Ginástica|Mãos|Girar|Cambalhota
 FAZER AVIÃO|Braços|Colher|Bebê|Criança
 VADIAR|Sofá|Preguiça|Não fazer nada|Deitar
-PALMINHAS|Mãos|Ritmo|Flamenco|Aplaudir
+PALMINHAS|Mãos|Ritmo|Flamenco|Bebê
 FAZER SINAIS|Gestos|Mãos|Chamar|Acenar
 FAZER A ONDA|Estádio|Público|Levantar|Braços
 FAZER BRINDE|Copos|Chocar|Saúde|Celebrar
@@ -162,7 +162,7 @@ PÔR A SECAR|Molas|Corda|Sol|Roupa
 LEVANTAR MESA|Pratos|Arrumar|Depois de comer|Toalha
 ESFREGAR CHÃO|Esfregona|Balde|Molhado|Limpo
 MUDAR LÂMPADA|Luz|Casquilho|Escada|Fundida
-LIMPAR FRIGO|Frio|Limpar|Comida|Vencido
+LIMPAR FRIGO|Frio|Prateleiras|Comida|Vencido
 CESTO DE ROUPA|Suja|Máquina|Vime|Banheiro
 ACENDER A LUZ|Interruptor|Escuro|Candeeiro|Clique
 APAGAR LUZES|Interruptor|Dormir|Escuro|Poupar
@@ -181,7 +181,7 @@ CORTAR UNHAS|Tesoura|Mãos|Pés|Corta-unhas
 LAVAR AS MÃOS|Sabão|Pia|Comer|Higiene
 LAVAR A CARA|Água|Manhã|Sabão|Toalha
 PÔR ÓCULOS|Ver|Ler|Nariz|Lentes
-DOR DE DENTE|Dentista|Dente|Inchado|Ai
+DOR DE DENTE|Dentista|Cárie|Inchado|Ai
 VACINAR|Picada|Braço|Enfermeira|Gripe
 NARIZ TAPADO|Constipação|Respirar|Ranho|Spray
 TER BARBA|Pelo|Cara|Homem|Barbear
@@ -192,7 +192,7 @@ TOCAR BUZINA|Apito|Carro|Apitar|Trânsito
 SEM GASOLINA|Depósito|Carro|Parado|Bomba
 TIRAR A CARTA|Autoescola|Exame|Conduzir|Prático
 À DIREITA|Direção|Virar|Lado|Mão
-À ESQUERDA|Direção|Virar|Lado|Mão
+À ESQUERDA|Direção|Virar|Lado|Coração
 AO FUNDO|Corredor|Final|Atrás|Banheiro
 TIRAR DEZ|Nota|Exame|Perfeito|Excelente
 COLAR NA PROVA|Cábula|Batota|Professor|Apanhado
@@ -276,7 +276,7 @@ DE MANHÃ|Cedo|Pequeno-almoço|Acordar|Sol
 À NOITE|Lua|Escuro|Jantar|Dormir
 EM DOIS DIAS|Futuro|Depois|Calendário|Breve
 ANTEONTEM|Passado|Dois dias|Ontem|Antes
-NA SEGUNDA|Semana|Primeiro|Trabalho|Segunda
+NA SEGUNDA|Semana|Primeiro|Trabalho|Depois do domingo
 ÀS VEZES|De vez em quando|Ocasional|Alguma vez|Pouco
 SEMPRE|Todo o tempo|Cada vez|Eterno|Constante
 NUNCA|Jamais|Nenhuma vez|Negar|Zero
@@ -302,9 +302,9 @@ NADA|Zero|Vazio|Coisa nenhuma|Nulo
 TUDO|Completo|Inteiro|Total|Absoluto
 ALGUMA COISA|Coisa|Um pouco|Pergunta|Indefinido
 NINGUÉM|Nenhuma pessoa|Vazio|Sozinho|Nem um
-TODA A GENTE|Todos|Gente|Pessoas|Mundo
+TODA A GENTE|Todos|Multidão|Pessoas|Mundo
 CADA UM|Por pessoa|Repartir|Um|Individual
-OS DOIS|Ambos|Casal|Juntos|Dois
+OS DOIS|Ambos|Casal|Juntos|Um e outro
 PRIMEIRO|Um|Vencedor|Antes|Início
 DE ENTRADA|Menu|Prato|Sopa|Salada
 DE PRINCIPAL|Menu|Carne|Peixe|Prato
@@ -411,7 +411,7 @@ CHEGAR AO CUME|Montanha|Cimo|Alpinista|Foto
 MOLHAR OS PÉS|Água|Rio|Fresco|Praia
 VER O OCASO|Sol|Laranja|Praia|Tarde
 VER O NASCER|Sol|Madrugar|Horizonte|Manhã
-NO FIM|Último|Fim|Terminar|Acabar
+NO FIM|Último|Créditos|Terminar|Acabar
 NO MEIO|Centro|Entre|Metade|Sanduíche
 SEM FLASH|Foto|Museu|Câmara|Luz
 CHORAR DE RIR|Gargalhada|Lágrimas|Piada|Rir
@@ -425,7 +425,7 @@ FELICITAR|Parabéns|Aniversário|Aplaudir|Sucesso
 CONSOLAR|Abraço|Chorar|Ânimo|Triste
 CONCHEGAR|Manta|Cama|Criança|Noite
 CANTAR NANA|Bebê|Dormir|Berço|Canção
-DAR O BIBERÃO|Bebê|Leite|Bico|Garrafa
+DAR O BIBERÃO|Bebê|Leite|Bico|Arrotar
 TROCAR PILHAS|Comando|Brinquedo|Bateria|Relógio
 ENCHER PNEU|Bicicleta|Bomba|Ar|Roda
 ENCHER BALÃO|Soprar|Ar|Festa|Borracha
@@ -468,7 +468,7 @@ AO AR LIVRE|Fora|Natureza|Esplanada|Parque
 À SOMBRA|Árvore|Fresco|Guarda-sol|Sol
 SUBMERSO|Mergulhar|Mar|Piscina|Respirar
 À LUZ DE VELAS|Jantar|Romântico|Chama|Apagão
-A DOIS|Dois|Namorados|Dançar|Juntos
+A DOIS|Par romântico|Namorados|Dançar|Juntos
 EM FAMÍLIA|Pais|Filhos|Almoço|Domingo
 A SÓS|Sem ninguém|Íntimo|Segredo|Tranquilo
 POR TURNOS|Um a um|Ordem|Esperar|Rodar
@@ -493,7 +493,7 @@ COLORIDO|Arco-íris|Alegre|Canetas|Balões
 FLORIDO|Estampado|Vestido|Primavera|Jarra
 MAR ADENTRO|Barco|Longe|Ondas|Alto-mar
 TERRA FIRME|Porto|Pisar|Desembarcar|Chão
-FORTE COMO|Forte|Saudável|Carvalho|Avô
+FORTE COMO|Touro|Saudável|Carvalho|Avô
 FEITO UM NÓ|Confuso|Enredado|Não perceber|Perdido
 HOJE À TARDE|Hoje|Depois de almoço|Plano|Logo
 DE NOITE|Escuro|Lua|Postes|Tarde

@@ -32,7 +32,7 @@ SOLEIRA|Porta|Entrada|Passagem|Pisar
 RODAPÉ|Parede|Embaixo|Azulejos|Friso
 VESTÍBULO|Entrada|Casa|Corredor|Cabide
 LAVADOURO|Roupa|Lavar|Tanque|Estender
-LANTERNIM|Teto|Luz|Janela|Vidro
+LANTERNIM|Teto|Luz|Janela|Telhado
 OLHO DE BOI|Navio|Janela|Redonda|Camarote
 PESQUEIRO|Barco|Pesca|Redes|Porto
 BALEEIRO|Baleias|Arpão|Navio|Caça
@@ -154,8 +154,8 @@ BABUCHA|Chinelo|Marrocos|Couro|Pontuda
 BOTINA|Bota|Tornozelo|Curta|Salto
 GAMÃO|Tabuleiro|Peças|Dados|Triângulos
 MAHJONG|China|Peças|Jogo|Quatro ventos
-CAÇA PALAVRAS|Procurar|Palavras|Grade|Passatempo
-PUZZLE|Peças|Encaixar|Imagem|Montar
+CAÇA PALAVRAS|Procurar|Letras|Grade|Passatempo
+PUZZLE|Peças|Encaixar|Imagem|Mil peças
 CUBO MÁGICO|Cores|Girar|Faces|Rubik
 MUS|Cartas|Aposta|Órdago|Parceiros
 TUTE|Cartas|Baralho espanhol|Cantar|Bar

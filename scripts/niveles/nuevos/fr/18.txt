@@ -12,7 +12,7 @@ DONNER AMOUR|Câlins|Bisous|Affection|Tendresse
 RENDRE JALOUX|Couple|Envie|Provoquer|Rival
 PORTER FRUIT|Arbre|Résultat|Récolte|Succès
 DONNER LIEU|Occasion|Motif|Permettre|Prétexte
-TIRER FORT|Tirer|Sac|Coup sec|Fort
+TIRER FORT|Corde|Sac|Coup sec|Fort
 POUSSEE|Grandir|Enfant|Taille|Ado
 TITUBER|Chanceler|Ivre|Aller venir|Perdu
 FAIRE LECOLE|Manquer|Cours|S'échapper|École
@@ -30,7 +30,7 @@ PRENDRE PHOTO|Appareil|Sourire|Portable|Déclencher
 TOURNER VIDEO|Enregistrer|Portable|Réseaux|Caméra
 NOTER|Prof|Examen|Évaluer|Chiffre
 EPROUVER|Tester|Examiner|Test|Défi
-LANCER MODE|Tendance|Célèbre|Lancer|Imposer
+LANCER MODE|Tendance|Célèbre|Influenceur|Imposer
 FAIRE OEUFS|Poule|Nid|Poulailler|Oiseau
 TAIE|Oreiller|Housse|Lit|Coton
 METTRE CASQUE|Moto|Vélo|Tête|Chantier
@@ -44,7 +44,7 @@ BAGOUT|Parler|Convaincre|Tchatche|Bavard
 AVOIR STYLE|Élégance|S'habiller|Classe|Mode
 AVOIR UN DON|Talent|Cadeau|Inné|Art
 BON OEIL|Vue|Repérer|Intuition|Remarquer
-TEMPS LIBRE|Libre|Créneau|Agenda|Disponible
+TEMPS LIBRE|Loisirs|Créneau|Agenda|Disponible
 PETITE AMIE|Couple|Amour|Sortir|Fille
 REGLES|Mois|Femme|Douleur|Serviette
 FLATULENCES|Ventre|Ballonnement|Air|Bidon
@@ -61,24 +61,24 @@ MEFIANT|Soupçonner|Méfier|Douter|Inquiet
 CRAMER|Ras le bol|Travail|Fatigué|Stress
 MORDU|Amoureux|Pincé|Amour|Fou
 GLAUQUE|Mauvais|Difficile|Moche|Compliqué
-HALE|Soleil|Plage|Hâlé|Été
+HALE|Soleil|Plage|Bronzé|Été
 PALE|Blanc|Malade|Vertige|Sans couleur
-ROUGI|Honte|Soleil|Brûlé|Rougir
+ROUGI|Honte|Soleil|Brûlé|Pivoine
 PROMENER|Sortir|Chien|Laisse|Balade
 ABORDER|Parler|Mentionner|Conversation|Sujet
-EN PROFITER|Bénéfice|Profiter|Part|Gagner
+EN PROFITER|Bénéfice|Opportunité|Part|Gagner
 TIRER PARTI|Profiter|Rendement|Avantage|Utiliser
 PRENDRE PARTI|Défendre|Protéger|Ami|Soutenir
 SORTIR CROCS|Se défendre|Chat|Attaquer|Caractère
 JUSTE|Bien vu|Vérité|Correct|Exact
-INVITER DINER|Inviter|Restaurant|Rendez vous|Soir
+INVITER DINER|Bougies|Restaurant|Rendez vous|Soir
 FAIRE FLOP|Échouer|Oublier|Fumée|Rien
 FINIR DERNIER|Course|Perdre|Lanterne rouge|Queue
-PUBLIER PHOTO|Réseaux|Publier|Portable|Instagram
-PRENDRE KILOS|Prendre|Kilos|Balance|Manger
+PUBLIER PHOTO|Réseaux|Mentions J'aime|Portable|Instagram
+PRENDRE KILOS|Grossir|Kilos|Balance|Fêtes
 EMBARQUER|Bateau|Avion|Bord|Passager
 RECONFORTER|Égayer|Encourager|Consoler|Moral
-PERDRE POIDS|Régime|Kilos|Balance|Perdre
+PERDRE POIDS|Régime|Kilos|Balance|Sport
 FILER AU BAR|Café|Voisin|Bière|Coin
 PRENDRE AVION|Voler|Aéroport|Voyage|Embarquer
 SE CALER|S'adapter|Musique|Cadence|Habituer
@@ -112,7 +112,7 @@ BAIN MARIE|Cuisine|Eau|Casserole|Flan
 AU TROT|Cheval|Pressé|Courir|Vite
 AUX AGUETS|Attendre|Chasser|Caché|Surveiller
 EN MARGE|À part|Dehors|Étranger|Bord
-EN CROUTE SEL|Poisson|Four|Croûte|Dorade
+EN CROUTE SEL|Poisson|Four|Gros sel|Dorade
 A LA PIERRE|Viande|Chaud|Griller|Plancha
 EN COCOTTE|Terre|Ragoût|Cuisine|Feu
 MARINIERE|Moules|Sauce|Mer|Poisson
@@ -131,7 +131,7 @@ MECANIQUE|Horloge|Jouet|Remonter|Ancien
 A DISTANCE|Loin|En ligne|Télécommande|Remote
 A CREDIT AUTO|Prêt|Payer|Dette|Banque
 A TATONS|Noir|Toucher|Chercher|Aveugle
-TRAINE|Traîner|Sol|Forcé|Tirer
+TRAINE|Robe de mariée|Sol|Forcé|Tirer
 EN BOUSCULANT|Foule|Force|Se frayer|Coudes
 A COUPS DE PIED|Coups|Pieds|Maltraiter|Foot
 BISOUS|Affection|Manger|Câlins|Beaucoup
@@ -139,13 +139,13 @@ SIROTER|Boire|Peu à peu|Café|Chaud
 A LA CUILLERE|Manger|Sirop|Médicament|Soupe
 A POIGNEES|Beaucoup|Main|Tas|Abondant
 A FLOTS|Beaucoup|Eau|Transpirer|Abondant
-DES TAS|Beaucoup|Pile|Tas|Quantité
+DES TAS|Beaucoup|Pile|Plein|Quantité
 PAR PAIRES|Deux|Chaussettes|Ensemble|Double
 EN RONDELLES|Couper|Tomate|Concombre|Tranche
 EN DES|Couper|Cubes|Oignon|Hacher
 EN LANIERES|Couper|Poivron|Bandes|Julienne
 AU MATIN|Tôt|Se lever|Soleil|Aujourd'hui
-DE SAISON|Fruit|Époque|Saison|Frais
+DE SAISON|Fruit|Époque|Marché|Frais
 DE COMPET|Énorme|Terrible|Grand|Beaucoup
 DE COLLECTION|Collectionneur|Précieux|Édition|Garder
 JETABLE|Gobelet|Plastique|Une fois|Poubelle
@@ -168,7 +168,7 @@ DE CUISINE|Torchon|Robot|Ustensile|Livre
 DE JARDIN|Chaise|Tuyau|Fleurs|Table
 DE MONTAGNE|Chaussures|Refuge|Randonnée|Vélo
 DE QUARTIER|Boutique|Proche|Bar|Voisins
-DE TOUJOURS|Toujours|Ancien|Ami|Traditionnel
+DE TOUJOURS|Habituel|Ancien|Ami|Traditionnel
 SOUDAINEMENT|Tout à coup|Subit|Sans prévenir|Inattendu
 DE BUT EN BLANC|Soudain|Coup|Inattendu|Surprise
 DUNE TRAITE|Suite|Sans arrêt|Direct|Tout
@@ -187,12 +187,12 @@ LAMENTABLE|Nul|Mauvais|Pitié|Horrible
 DE FOUS|Chaos|Incroyable|Folie|Délire
 PUERIL|Infantile|Jeu|Petits|Innocent
 DE GRAND MERE|Traditionnel|Recette|Maison|Ancien
-OFFERT MAISON|Vin|Dessert|Spécialité|Offert
+OFFERT MAISON|Vin|Dessert|Spécialité|Cadeau
 A JEUN|Analyse|Sans petit déj|Estomac|Matin
 ACCROUPI|Baissé|Jambes|Genoux|Assis
 MAINS HANCHES|Bras|Taille|Colère|Mains
 EN CHAUSSONS|Maison|Pieds|Confort|Pantoufles
-PIEDS SOCKS|Pieds|Maison|Sol|Glisser
+PIEDS SOCKS|Chaussettes|Maison|Sol|Glisser
 EN PEIGNOIR|Maison|Matin|Robe de chambre|Confort
 EN NUISETTE|Dormir|Nuit|Pyjama|Femme
 EN BIKINI|Plage|Piscine|Maillot|Soleil
@@ -202,7 +202,7 @@ A LHEURE PILE|Pile|Train|Montre|À temps
 DANS LE DELAI|Date|À temps|Limite|Rendre
 EN COURS|Actuel|Maintenant|Année|Processus
 EN VENTE|Vendre|Panneau|Appart|Disponible
-LOUE|Louer|Appart|Panneau|Locataire
+LOUE|Bail|Appart|Panneau|Locataire
 EN REPARATION|Garage|Cassé|Réparer|Travaux
 STAGE|Apprenti|Apprendre|Entreprise|Étudiant
 EN TEST|Expérience|Bêta|Essai|Prototype
@@ -225,7 +225,7 @@ AU PROPRE|Recopier|Final|Ordonné|Copie
 AU BROUILLON|Première version|Inachevé|Ébauche|Essai
 EN MAJUSCULES|Lettres|Grandes|Crier|Capitales
 EN GRAS|Police|Souligner|Épais|Texte
-EN ITALIQUE|Police|Penché|Texte|Italique
+EN ITALIQUE|Police|Penché|Texte|Incliné
 EN AUTO|Seul|Pilote|Machine|Sans réfléchir
 HORS LIGNE|Portable|Vol|Sans réseau|Déconnecter
 EN VIBREUR|Portable|Silence|Trembler|Bourdonner
@@ -247,7 +247,7 @@ ENSOMMEILLE|Bâiller|Fatigué|Dormir|Yeux
 EN SUEUR|Transpirer|Été|Éventail|Soleil
 FIEVREUX|Malade|Thermomètre|Lit|Chaud
 MORVEUX|Nez|Mouchoir|Rhume|Enfant
-QUI TOUSSE|Gorge|Sirop|Tousser|Rhume
+QUI TOUSSE|Gorge|Sirop|Tousser|Miel
 EN GUEULE BOIS|Matin|Boire|Tête|Eau
 MAL PARTOUT|Salle de sport|Muscles|Douleur|Exercice
 CHANDELLES|Gâteau|Anniversaire|Romantique|Lumière
@@ -265,7 +265,7 @@ AU THON|Salade|Boîte|Tourte|Pâtes
 AVEC OEUF|Frit|Frites|Riz|Jaune
 AVEC DU RIZ|Poulet|Plat|Blanc|Accompagner
 POIVRE NOIR|Noir|Épice|Moulin|Piquant
-HUILE OLIVE|Pain|Olive|Tartine|Assaisonner
+HUILE OLIVE|Pain|Vierge|Tartine|Assaisonner
 AU VINAIGRE|Salade|Acide|Vinaigrette|Anchois
 EN CHAPEAU|Tête|Soleil|Bord|Cowboy
 EN CASQUETTE|Visière|Tête|Soleil|Sport
@@ -280,7 +280,7 @@ AVEC LES POTES|Bande|Se voir|Sortie|Ensemble
 AVEC TETE|Bon sens|Penser|Jugement|Prudence
 POLIMENT|Manières|Respect|S'il vous plaît|Courtois
 AVEC PASSION|Enthousiasme|Envie|Intense|Amour
-AVEC RAGE|Colère|Fureur|Force|Rage
+AVEC RAGE|Colère|Fureur|Force|Crier
 AVEC TOUPET|Sans gêne|Culotté|Culot|Insolent
 AVEC ART|Grâce|Style|Talent|Doigté
 AVEC CHARME|Grâce|Art|Sympathie|Allure
@@ -295,12 +295,12 @@ NON MEUBLE|Vide|Appart|Location|Nu
 SANS PAPIER|Toilettes|Rouleau|Imprimante|Manquer
 SANS MONNAIE|Billet|Pièces|Appoint|Payer
 SANS FIN|Éternel|Interminable|Infini|Toujours
-SANS PLUS|Simplement|Juste ça|Rien de plus|Comme ça
+SANS PLUS|Simplement|Juste ça|Rien d'autre|Comme ça
 SANS REPIT|Sans arrêt|Stress|D'affilée|Intense
 SANS FAUTE|Sûr|Promettre|Sans excuse|Promis
 SANS FREIN|Emballé|Contrôle|Vitesse|Débridé
 INCONTROLE|Pagaille|Fou|Chaos|Débordé
-SANS PERMIS|Conduire|Amende|Permis|Illégal
+SANS PERMIS|Conduire|Amende|Papiers|Illégal
 SANS TICKET|Train|Contrôleur|Amende|Frauder
 SANS BILLET|Concert|Guichet|Complet|Porte
 INACHEVE|Incomplet|À moitié|En suspens|Chantier
@@ -313,9 +313,9 @@ SANS BROUTER|Obéir|Se taire|Protester|Accepter
 IMPASSIBLE|Attentif|Regarder|Fixe|De marbre
 BRIQUE LAIT|Emballage|Carton|Frigo|Litre
 SAC A PAIN|Boulangerie|Papier|Baguette|Tissu
-PLAT|Table|Principal|Vaisselle|Plate
+PLAT|Table|Principal|Vaisselle|Lisse
 BEURRIER|Beurre|Frigo|Récipient|Petit déj
-A FROMAGE|Fromage|Couvercle|Cloche|Table
+A FROMAGE|Souris|Couvercle|Cloche|Table
 CAFE GLACE|Été|Verre|Froid|Bar
 TONIC|Gin|Bulles|Amer|Soda
 SANS ALCOOL|Bière|Conduire|Demi|Zéro
@@ -337,7 +337,7 @@ PAR AGE|Ans|Aîné|Trier|Groupe
 PAR TAILLE|Grand|Petit|Trier|Mesure
 PAR COULEURS|Trier|Classer|Tons|Arc en ciel
 PAR HABITUDE|Coutume|Toujours|Routine|Tradition
-A CAUSE DE|Cause|Responsable|Faute|Erreur
+A CAUSE DE|Coupable|Responsable|Faute|Erreur
 TOUT USAGE|Utile|Multiusage|Servir|Joker
 A SAUCER|Sauce|Bon|Plat|Pain
 POUR LA ROUTE|Emporter|Voyage|Dernier|Sandwich
@@ -349,7 +349,7 @@ POUR QUATRE|Table|Personnes|Portions|Famille
 AMUSE BOUCHE|Bar|Portions|Bière|Grignoter
 POUR MOI|Je|Commander|Mien|Avis
 POUR TOI|Cadeau|Tien|Offrir|Donner
-POUR CHANGER|Changer|Différent|Routine|Nouveauté
+POUR CHANGER|Autre chose|Différent|Routine|Nouveauté
 POUR DEBUTER|Entrée|Premier|Début|Ouvrir
 AUJOURDHUI|Urgent|Délai|Jour|Maintenant
 POUR HIER|Urgent|Pressé|Tard|Patron
@@ -360,22 +360,22 @@ UN DELICE|Bon|Saveur|Manger|Exquis
 MERVEILLEUX|Fantastique|Beau|Émerveillement|Idéal
 QUEL BOULET|Lourd|Insistant|Ennuyer|Pénible
 QUELLE GALERE|Stress|Chaleur|Monde|Angoisse
-QUEL TOUPET|Toupet|Sans gêne|Profiteur|Culot
+QUEL TOUPET|Insolent|Sans gêne|Profiteur|Culot
 QUELLE CROIX|Fardeau|Souffrir|Patience|Pénitence
-QUEL CALME|Supporter|Calme|Saint|Attendre
-ATTENTIONNE|Cadeau|Attentionné|Joli|Geste
+QUEL CALME|Supporter|Zen|Saint|Attendre
+ATTENTIONNE|Cadeau|Délicat|Joli|Geste
 TROP GENTIL|Merci|Attentionné|Poli|Aimable
-TROP SYMPA|Agréable|Sympa|Souriant|Plaire
-QUELLE CLASSE|Robe|Classe|Beau|Distingué
-TROP BELLE|Belle|Compliment|Femme|Jolie
+TROP SYMPA|Agréable|Gentil|Souriant|Plaire
+QUELLE CLASSE|Robe|Élégance|Beau|Distingué
+TROP BELLE|Ravissante|Compliment|Femme|Jolie
 TROP GRAND|Taille|Géant|Grandir|Tour
-TOUT PETIT|Taille|Petit|Court|Bas
+TOUT PETIT|Taille|Minuscule|Court|Bas
 TU RIGOLES|Surprise|Incroyable|Répéter|Sérieux
 QUOI DE NEUF|Salut|Problème|Arriver|Ça va
 PEU IMPORTE|Pareil|Indifférent|Égal|Même chose
 FAIS DODO|Dormir|Nuit|Au revoir|Lit
 ENCORE AUTANT|Anniversaire|Ans|Beaucoup plus|Souhaiter
-BON WE|Vendredi|Au revoir|Samedi|Repos
+BON WE|Vendredi|Au revoir|Samedi|À lundi
 JOYEUX ANNIV|Gâteau|Bougies|Ans|Souhaiter
 TIENS BON|Force|Soutien|Ânimo|Allez
 MERDE|Souhaiter|Examen|Doigts croisés|Succès
@@ -388,7 +388,7 @@ CORDIALEMENT|Mail|Formule|Poli|Signature
 UN CALIN|Bras|Affection|Serrer|Au revoir
 UN BISOU|Lèvres|Joue|Affection|Au revoir
 MILLE MERCIS|Remercier|Beaucoup|Très gentil|Gratitude
-DESOLE|Pardon|Désolé|Regretter|Erreur
+DESOLE|Pardon|Excuses|Regretter|Erreur
 ALLEZ VA|D'accord|Bon|Ok|Accepte
 ON BOUGE|Partir|Sortir|Maintenant|Départ
 ATTENDS|Patienter|Arrêter|Moment|Immobile
@@ -401,11 +401,11 @@ PARDON MADAME|Vous|Excusez|Poli|Attention
 JE VOUS ECOUTE|Téléphone|Répondre|Écouter|Allô
 DERNIER|Marché|Le bout|Tour|File
 RDV|Médecin|Rendez vous|Coiffeur|Agenda
-UN SERVICE|Aide|Ami|Devoir|Service
-APPELER TAXI|Appeler|Voiture|Station|Aéroport
+UN SERVICE|Aide|Ami|Devoir|Gentillesse
+APPELER TAXI|Chauffeur|Voiture|Station|Aéroport
 COMMANDER|Livraison|Appli|Pizza|Livreur
 EMPRUNTER|Prêter|Devoir|Banque|Prêt
-ENCORE UNE|Tournée|Bar|Répéter|Encore
+ENCORE UNE|Tournée|Bar|Répéter|Verre
 LA CARTE|Restaurant|Serveur|Menu|Plats
 APPEL AIDE|Au secours|Crier|Aide|Danger
 CONSEIL|Avis|Aide|Sage|Doute
@@ -413,12 +413,12 @@ DEMANDER AVIS|Opinion|Consulter|Voter|Jugement
 EXIGER|Explications|Responsable|Rendre des comptes|Justifier
 MENDIER|Rue|Aumône|Pièce|Pauvre
 A BOIRE|Soif|Eau|Serveur|Verre
-PASSER TOUR|Sauter|Jeu|Suivant|Passer
+PASSER TOUR|Sauter|Jeu|Suivant|Dominos
 REFILER|Responsabilité|Autre|Endosser|Bébé
 JE PASSE|Jeu|Lettre|Suivant|Quiz
 PASSER SERPI|Laver|Sol|Mouiller|Nettoyer
 PASSER CLASSE|Réussir|École|Rattrapage|Suivante
-CALINER|Câliner|Dos|Chat|Doux
+CALINER|Caresser|Dos|Chat|Doux
 ENVOYER CV|Travail|Curriculum|Entreprise|Chercher
 DIRE DU MAL|Critiquer|Médire|Se plaindre|Insulter
 GACHER|Abîmer|Pourrir|Ruiner|Perdre
@@ -428,9 +428,9 @@ UN VERRE|Bar|Boisson|Se voir|Grignoter
 EN BUS|Arrêt|Ticket|Monter|Transport
 PARTICIPER|Prendre part|S'impliquer|Rejoindre|Collaborer
 PRENDRE ELAN|Sauter|Courir|Lancée|Force
-RECUPERER|Se reposer|Récupérer|Énergie|Manger
+RECUPERER|Se reposer|Sieste|Énergie|Manger
 AU SERIEUX|Croire|Importance|Respecter|Formel
-EN RIRE|Rire|Blague|S'en ficher|Rigoler
+EN RIRE|Humour|Blague|S'en ficher|Rigoler
 ACCROCHE CLES|Clés|Mur|Crochet|Suspendre
 INSECTICIDE|Spray|Moustiques|Bestioles|Poison
 TAPETTE|Mouches|Coup|Raquette|Été
@@ -441,7 +441,7 @@ POT DE FLEURS|Plante|Terre cuite|Balcon|Terre
 CROQUE|Mordre|Goûter|Manger|Dent
 SOMNOLER|Sommeil|S'endormir|Tête|Canapé
 DANS LE MILLE|Viser|Centre|Fléchette|Cible
-EGAL|Pareil|Indifférent|Égal|Rien
+EGAL|Pareil|Indifférent|Bof|Rien
 FAIRE UN TOUR|Balade|Sortir|Promenade|Quartier
 RESILIER|Annuler|Assurance|Salle de sport|Abonnement
 APPETISSANT|Appétit|Odeur|Manger|Estomac
@@ -449,7 +449,7 @@ RADIEUX|Ciel|Dégagé|Chaleur|Soleil
 FRISQUET|Hiver|Manteau|Glacé|Température
 BRIEFER|Informer|Actualiser|Raconter|Nouvelles
 POSER BASES|Fondement|Commencer|Pilier|Fondation
-SECHER LINGE|S'habiller|Machine|Pinces|Sécher
+SECHER LINGE|S'habiller|Machine|Pinces|Corde
 COMPRESSE|Blessure|Coupure|Genou|Trousse
 GONFLE|Culot|Toupet|Sans gêne|Effronté
 SEMBLER|Paraître|Aspect|Prometteur|Apparence
@@ -459,13 +459,13 @@ FAIBLARD|Débile|Fatigué|Sans force|Mou
 AFFUTE|Lucide|Vif|Bien|Aiguisé
 GROSSE|Poids|Kilos|Régime|Ventre
 MAIGRE|Fluet|Poids|Svelte|Fin
-RACCOMPAGNER|Accompagner|Voiture|Rentrer|Maison
-ACHETER PAIN|Boulangerie|Baguette|Matin|Course
+RACCOMPAGNER|Escorter|Voiture|Rentrer|Maison
+ACHETER PAIN|Boulangerie|Baguette|Matin|Tôt le matin
 ENDROIT|Correct|À l'envers|Bien mis|Vêtement
-AU DEBUT|Début|Commencement|Premier|Commencer
+AU DEBUT|Premier pas|Commencement|Premier|Commencer
 NUIT TOMBEE|Nuit|Obscurité|Soir|Crépuscule
 PAR AN|Annuel|Fêter|Chaque année|Année
-PAR MOIS|Mensuel|Salaire|Chaque mois|Mensualité
+PAR MOIS|Mensuel|Salaire|Trente jours|Mensualité
 AU PAS|Lent|Marcher|Cheval|Sans hâte
 AU GALOP|Cheval|Vite|Courir|Course
 A NU|Nu|Sans vêtements|Sincère|Vérité
@@ -474,13 +474,13 @@ A MAIN LEVEE|Voter|Dessin|Lever|Bras
 A MOTEUR|Barque|Machine|Essence|Motorisé
 A PEDALES|Vélo|Pédalo|Pieds|Pédaler
 ACOMPTE|Avance|Paiement|Arrhes|Anticipé
-PAR PISTON|Choisir|Piston|Nomination|Désigner
+PAR PISTON|Choisir|Relations|Nomination|Désigner
 A BELLES DENTS|Mordre|Dents|Manger|Bouchée
 GOULUMENT|Boire|Gorgées|Gorge|Verre
 PAR PINCEES|Pincer|Doigts|Sel|Peu
 EN MORCEAUX|Bouts|Couper|Casser|Pièces
 APREM|Sieste|Heure|Café|Goûter
-UN LUNDI|Semaine|Début|Flemme|Lundi
+UN LUNDI|Semaine|Début|Flemme|Après dimanche
 ENDEUILLE|Noir|Mort|Chagrin|Peine
 DE VILLE|Vêtements|Sortir|Habillé|Quotidien
 PLAFONNIER|Lampe|Ventilateur|Accrocher|En haut
@@ -497,4 +497,4 @@ DE CINEMA|Incroyable|Film|Spectaculaire|Fantastique
 DEGUEU|Nul|Horrible|Répugnant|Mauvais
 TOP|Incroyable|Fantastique|Génial|Terrible
 DE CHIEN|Mauvais|Temps|Jour|Horrible
-DE GRANDS|Adultes|Choses|Parler|Grands
+DE GRANDS|Adultes|Choses|Parler|Enfants non

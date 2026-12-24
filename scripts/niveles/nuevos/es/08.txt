@@ -71,7 +71,7 @@ TINAJA|Barro|Aceite|Vino|Grande
 VASIJA|Barro|Ánfora|Recipiente|Arqueología
 ZUECO|Madera|Holanda|Zapato|Enfermera
 ESCAYOLA|Brazo roto|Yeso|Hueso|Inmovilizar
-GRAPA|Grapadora|Papel|Metal|Unir
+GRAPA|Oficina|Papel|Metal|Unir
 PEGAMENTO|Pegar|Tubo|Cola|Barra
 SUBRAYADOR|Fluorescente|Texto|Amarillo|Destacar
 LAPICERO|Escribir|Madera|Borrar|Punta
@@ -90,7 +90,7 @@ TUBO DE ESCAPE|Coche|Humo|Moto|Silenciador
 PASO DE CEBRA|Peatón|Rayas|Cruzar|Calle
 GUARDARRAIL|Carretera|Metal|Curva|Protección
 PASARELA|Puente|Peatones|Modelos|Desfile
-APARCAMIENTO|Coche|Plaza|Garaje|Estacionar
+APARCAMIENTO|Coche|Plaza|Garaje|Aeropuerto
 CARAVANA|Remolque|Camping|Atasco|Fila
 BULDOCER|Pala|Excavar|Obra|Orugas
 COSECHADORA|Trigo|Campo|Máquina|Cereal
@@ -172,7 +172,7 @@ DIAGONAL|Línea|Inclinada|Esquina|Cuadrado
 ANGULO RECTO|Noventa grados|Escuadra|Esquina|Perpendicular
 FLUOR|Dientes|Pasta|Gas|Elemento
 ARGON|Gas noble|Elemento|Bombilla|Inerte
-POTASIO|Plátano|Elemento|K|Mineral
+POTASIO|Plátano|Elemento|Electrolito|Mineral
 SILICIO|Chip|Valle|Arena|Elemento
 HORMIGON|Cemento|Construcción|Armado|Gris
 ASFALTO|Carretera|Negro|Alquitrán|Calle

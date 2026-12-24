@@ -15,7 +15,7 @@ SPADACCINO|Spada|Duello|Abile|Scherma
 LEGIONARIO|Roma|Legione|Soldato|Elmo
 CROCIATO|Crociate|Gerusalemme|Cavaliere|Croce
 TEMPLARE|Ordine|Cavaliere|Tempio|Croce rossa
-CITTADELLA|Fortezza|Citta|Difesa|Recinto
+CITTADELLA|Fortezza|Città|Difesa|Recinto
 BUNKER|Rifugio|Cemento|Guerra|Sotterraneo
 POLVERIERA|Polvere da sparo|Esplosivi|Deposito|Pericolo
 ARMERIA|Armi|Deposito|Guerra|Munizioni
@@ -32,7 +32,7 @@ SOGLIA|Porta|Ingresso|Passaggio|Varcare
 BATTISCOPA|Parete|In basso|Piastrelle|Pavimento
 VESTIBOLO|Entrata|Casa|Corridoio|Attaccapanni
 LAVANDERIA|Panni|Lavare|Lavatoio|Stendere
-LANTERNINO|Tetto|Luce|Finestra|Vetro
+LANTERNINO|Tetto|Luce|Finestra|Soffitta
 OBLO|Nave|Finestra|Rotondo|Cabina
 PESCHERECCIO|Barca|Pesca|Reti|Porto
 BALENIERA|Balene|Arpione|Nave|Caccia
@@ -175,7 +175,7 @@ KICKFLIP|Tavola|Ruote|Trick|Rampa
 SEMIFINALE|Eliminazione|Penultima|Torneo|Quattro
 SERVIZIO|Tennis|Inizio|Battuta|Palla
 CONCLUSIONE|Gol|Testa|Finale|Tiro
-DRIBBLING|Scartare|Schivare|Calcio|Abilita
+DRIBBLING|Scartare|Schivare|Calcio|Abilità
 PANCHINA|Riserve|Allenatore|Bordo campo|Sedile
 PETTORALE|Numero|Maglia|Schiena|Atleta
 CURVA SUD|Tifosi|Radicali|Ultras|Fumogeni
@@ -184,7 +184,7 @@ RAGGI UV|Sole|Abbronzatura|Scottatura|Viola
 RAGGI X|Radiografia|Ossa|Rontgen|Medico
 BECCO BUNSEN|Fiamma|Gas|Laboratorio|Accendino
 TUBO DA SAGGIO|Vetro|Laboratorio|Chimica|Provetta
-VITAMINA|Arancia|Salute|C|Nutriente
+VITAMINA|Arancia|Salute|Agrumi|Nutriente
 CERUME|Orecchio|Cera|Cotton fioc|Giallo
 RUTTO|Gas|Bocca|Neonato|Rumore
 FORMICOLIO|Addormentato|Gamba|Solletico|Spilli

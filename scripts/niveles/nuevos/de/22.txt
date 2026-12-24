@@ -47,7 +47,7 @@ TEETRINKEN|Tasse|London|Beutel|Zitrone
 RAUCHGERUCH|Feuer|Tabak|Kamin|Kleidung
 NEUE FRISUR|Friseur|Spiegel|Schere|Überraschung
 IN DER WÜSTE|Kamel|Sand|Durst|Oase
-HEUTE ZU|Schild|Laden|Sonntag|Tür
+HEUTE ZU|Schild|Laden|Sonntag|Morgen wieder
 SCHREI NICHT|Ohr|Bibliothek|Stille|Wut
 SUPPE ESSEN|Löffel|Teller|Winter|Hitze
 PASSFOTO|Ernst|Reisepass|Automat|Weißer Hintergrund
@@ -337,7 +337,7 @@ NACHTLICHT|Leuchtturm|Glühwürmchen|Laterne|Mond
 TISCHRUNDE|Familie|Sprechen|Sonntag|Freunde
 IM WINTER|Schnee|Mantel|Kamin|Kälte
 SCHNEETOUR|Stiefel|Abdruck|Kälte|Stille
-NUDELN ESSEN|Italien|Gabel|Tomate|Käse
+NUDELN ESSEN|Italien|Gabel|Tomate|Aufdrehen
 GUT GEKLEIDET|Krawatte|Anzug|Hochzeit|Elegant
 IN PARIS|Turm|Croissant|Museum|Liebe
 SONNENLICHT|Morgen|Fenster|Hitze|Sommer
@@ -387,7 +387,7 @@ LANGE HER|Opa|Geschichte|Erinnerung|Dinosaurier
 WAS IST DAS|Zeigen|Kind|Neugierig|Seltsam
 HUNDEANGST|Bellen|Beißen|Park|Rennen
 BRIEF LESEN|Umschlag|Brille|Liebe|Nachrichten
-EIN GESCHENK|Schleife|Geburtstag|Papier|Überraschung
+EIN GESCHENK|Schleife|Geburtstag|Weihnachten|Überraschung
 IST MEINS|Spielzeug|Bruder|Entfernen|Besitzer
 GANZE DREIMAL|Arzt|Wiederholen|Zahn|Tag
 DEN GANZEN TAG|Morgen|Arbeit|Strand|Müde

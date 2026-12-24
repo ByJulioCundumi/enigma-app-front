@@ -1,11 +1,11 @@
 GUTEN TAG|Gruß|Mittag|Nach dem Essen|Hallo
-BIS MORGEN|Abschied|Morgen|Tschüss|Nächster Tag
+BIS MORGEN|Abschied|Gute Nacht|Tschüss|Nächster Tag
 BIS DANN|Abschied|Bald|Tschüss|Wiedersehen
 PASS AUF DICH|Abschied|Gesundheit|Zuneigung|Jacke
 GUTE REISE|Abschied|Koffer|Flughafen|Urlaub
 FROHES FEST|Dezember|Baum|Geschenke|Nikolaus
-GUTES NEUES|Trauben|Mitternacht|Januar|Anstoßen
-MAHLZEIT|Essen|Tisch|Teller|Genießen
+GUTES NEUES|Trauben|Mitternacht|Januar|Feuerwerk
+MAHLZEIT|Essen|Tisch|Teller|Mittagspause
 DARF ICH|Vorbei|Höflichkeit|Tür|Entschuldigung
 DU KANNST DAS|Unterstützung|Kraft|Mut|Los
 AUF GEHTS|Gehen|Los|Jetzt|Starten
@@ -17,7 +17,7 @@ ENDLICH|Schließlich|Warten|Erleichterung|Angekommen
 FÜR ALLE FÄLLE|Vorbeugen|Schirm|Sicherheit|Zweifel
 PLÖTZLICH|Überraschung|Schnell|Ohne Warnung|Bumm
 OHNE ZWEIFEL|Sicher|Klar|Gewissheit|Ja
-SO EIN GLÜCK|Lotto|Kleeblatt|Glückspilz|Gewinnen
+SO EIN GLÜCK|Lotto|Kleeblatt|Glückspilz|Puh
 SO EIN ÄRGER|Wut|Verdruss|Faust|Grrr
 SCHADE|Traurigkeit|Jammer|Ach|Bedauern
 WIE SCHÖN|Hübsch|Blumen|Landschaft|Bewundern
@@ -106,7 +106,7 @@ GEGRILLT|Kohle|Grillen|Rauch|Glut
 KNOBLAUCHÖL|Garnelen|Knoblauch|Öl|Pfännchen
 WIENER ART|Semmelbrösel|Schnitzel|Frittieren|Knusprig
 IN SOSSE|Gericht|Tunken|Tomate|Eintopf
-IN SIRUP|Pfirsich|Süß|Dose|Sirup
+IN SIRUP|Pfirsich|Süß|Dose|Konserve
 BLUTIG|Fleisch|Rot|Steak|Blut
 GUT DURCH|Fleisch|Zu lang|Trocken|Gar
 MEDIUM|Fleisch|Perfekt|Saftig|Steak
@@ -175,7 +175,7 @@ GEBRAUCHT|Second Hand|Auto|Billig|Alt
 ANPROBIEREN|Umkleide|Größe|Spiegel|Laden
 EINWEIHEN|Neu|Kleidung|Erstes Mal|Kino
 FESTLICH|Elegant|Anzug|Feier|Langes Kleid
-IM SMOKING|Smoking|Formell|Hochzeit|Fliege
+IM SMOKING|Butler|Formell|Hochzeit|Fliege
 JOGGINGHOSE|Sport|Bequem|Kapuzenpulli|Sonntag
 IN UNIFORM|Schule|Polizei|Gleich|Arbeit
 SCHLAFANZUG|Bett|Haus|Nacht|Sonntag
@@ -192,7 +192,7 @@ ZERZAUST|Haare|Wind|Morgen|Strubbelig
 WUSCHELKOPF|Zerzaust|Morgen|Locken|Unordnung
 SCHEITEL|Frisur|Kamm|Haare|Seite
 TOUPET|Glatze|Falsches Haar|Kopf|Wind
-MITESSER|Haut|Gesicht|Teenager|Pickel
+MITESSER|Haut|Gesicht|Teenager|Nase
 JODTINKTUR|Wunde|Rot|Knie|Brennt
 FIEBERSAFT|Fieber|Baby|Medizin|Löffel
 ZUR HOCHZEIT|Anzug|Gast|Brautpaar|Kirche
@@ -207,7 +207,7 @@ EINEN HEBEN|Abend|Kneipe|Freunde|Party
 IN DEN CLUB|Disko|Nacht|Tanzen|Samstag
 FEIERN GEHEN|Tanzen|Freunde|Nacht|Musik
 EINKAUFEN|Supermarkt|Wagen|Liste|Milch
-IM ZELT|Zelt|Schlafsack|Natur|Wohnwagen
+IM ZELT|Camping|Schlafsack|Natur|Wohnwagen
 IN DEN ZOO|Tiere|Käfig|Elefant|Kinder
 INS MUSEUM|Bilder|Kunst|Eintritt|Führer
 IN DEN PARK|Schaukel|Bäume|Kinder|Spazieren
@@ -222,7 +222,7 @@ IN DEN HIMMEL|Sterne|Wolken|Oben|Beten
 AUF DIE UHR|Armbanduhr|Eile|Spät|Handgelenk
 FETTNAPF|Fehler|Irren|Tollpatsch|Ups
 HETZEN|Schnell|Druck|Los|Uhr
-STEINE WERFEN|Fluss|Werfen|Kinder|Wasser
+STEINE WERFEN|Fluss|Springen|Kinder|Wasser
 RAUCHSTOPP|Tabak|Gesundheit|Pflaster|Lunge
 WOHNUNGSJAGD|Miete|Umzug|Makler|Zuhause
 PARTNERSUCHE|Liebe|Single|App|Date
@@ -256,7 +256,7 @@ PAPIERSCHIFF|Falten|Pfütze|Schwimmen|Origami
 FLIEGER BAUEN|Falten|Fliegen|Klasse|Werfen
 BAUSTEINE|Steine|Bauen|Farben|Spielzeug
 AUF DEM BAUCH|Liegend|Bauch|Schlafen|Flach
-AUF DEM RÜCKEN|Liegend|Rücken|Himmel|Decke
+AUF DEM RÜCKEN|Liegend|Käfer|Himmel|Decke
 KOPFSTEHEN|Unordnung|Zimmer|Umgedreht|Chaos
 ANDERSRUM|Gegenteil|Umgedreht|Pulli|Spiegel
 HUCKEPACK|Rücken|Tragen|Rucksack|Last
@@ -290,19 +290,19 @@ SESSHAFT|Pflanze|Bleiben|Heim|Niederlassen
 QUALMEN|Schornstein|Sauer|Auto|Feuer
 MITHELFEN|Helfen|Hand|Gefallen|Freund
 ABSCHLIESSEN|Schließen|Tür|Schloss|Sicherheit
-RECHNEN|Berechnen|Zahlen|Geld|Addieren
+RECHNEN|Mathe|Zahlen|Geld|Addieren
 ARMDRÜCKEN|Arm|Kraft|Tisch|Gewinnen
 AUFPASSEN|Bewachen|Schauen|Kümmern|Moment
 VIERAUGE|Kurzsichtig|Augen|Sehen|Gläser
-IN EILE|Rennen|Spät|Schnell|Uhr
-GUT VERSTEHEN|Freunde|Verstehen|Sympathie|Frieden
+IN EILE|Rennen|Spät|Schnell|Hektik
+GUT VERSTEHEN|Freunde|Harmonie|Sympathie|Frieden
 STREITEN|Zanken|Feinde|Kämpfen|Reibung
 ZUG NEHMEN|Bahnhof|Gleis|Ticket|Waggon
 WELLEN|Surfen|Brett|Meer|Welle reiten
 LIEBGEWINNEN|Zuneigung|Mögen|Haustier|Bindung
 STRAUSS|Feld|Pflücken|Frühling|Gänseblümchen
 PILZE SAMMELN|Wald|Herbst|Korb|Forst
-GRIPPEKRANK|Fieber|Virus|Winter|Bett
+GRIPPEKRANK|Fieber|Virus|Winter|Ansteckend
 RANGEHEN|Anruf|Antworten|Hand|Klingeln
 LUFT HOLEN|Atmen|Lunge|Tauchen|Tief
 AUFTANKEN|Ausruhen|Energie|Erholen|Essen
@@ -313,7 +313,7 @@ HEISER|Stimmlos|Hals|Schreien|Kratzig
 ABSCHWEIFEN|Vergessen|Gespräch|Abgelenkt|Was sagte ich
 IMPONIEREN|Eindruck|Höflich|Geschenk|Elegant
 BLAMIEREN|Lächerlich|Scham|Panne|Peinlich
-EINSAM|Einsamkeit|Alle gehen|Leer|Verlassen
+EINSAM|Allein|Alle gehen|Leer|Verlassen
 BIKEN|Treten|Helm|Räder|Park
 NOTIEREN|Aufschreiben|Kellner|Notizbuch|Bestellung
 MASS NEHMEN|Maßband|Schneider|Band|Größe
@@ -330,7 +330,7 @@ KO SEIN|Erschöpft|Einschlafen|Sofa|Müde
 DAUMEN DREHEN|Klatsche|Nichtstun|Langeweile|Zeitung
 ANTRAG MACHEN|Ring|Hochzeit|Knie|Verlobte
 WUNSCH FREI|Sternschnuppe|Kerzen|Flaschengeist|Brunnen
-NUMMER ZIEHEN|Letzter|Schlange|Nummer|Metzger
+NUMMER ZIEHEN|Letzter|Schlange|Wartezimmer|Metzger
 TERMIN MACHEN|Arzt|Telefon|Uhrzeit|Friseur
 AUGEN AUF|Aufwachen|Schauen|Lider|Verstehen
 MUND AUF|Zahnarzt|Gähnen|Essen|Aaah
@@ -345,12 +345,12 @@ WASCHTAG|Maschine|Waschmittel|Schmutzig|Aufhängen
 FÖHNEN|Föhn|Handtuch|Dusche|Luft
 HAARSCHNITT|Friseur|Schere|Pony|Kurz
 WAXING|Wachs|Beine|Haare|Rasierer
-SCHUHE AN|Schuhe|Füße|Schnürsenkel|Raus
+SCHUHE AN|Schleife|Füße|Schnürsenkel|Raus
 HINAUSLEHNEN|Fenster|Balkon|Schauen|Kopf
 VERKRIECHEN|Verstecken spielen|Schrank|Verbergen|Unsichtbar
 VERIRREN|Karte|Straße|Orientierungslos|Wald
 EINNICKEN|Schlaf|Augen|Sofa|Verspätung
-NICHTS LOS|Gähnen|Nichts zu tun|Öde|Sonntag
+NICHTS LOS|Gähnen|Langeweile|Öde|Sonntag
 AMÜSIEREN|Vergnügen|Lachen|Party|Spielen
 VERLIEBEN|Herz|Schmetterlinge|Liebe auf den|Liebe
 SCHEIDUNG|Trennen|Anwalt|Ehe|Ende
@@ -365,19 +365,19 @@ BESCHNEIDEN|Schere|Baum|Äste|Garten
 LAUB HARKEN|Herbst|Rechen|Baum|Boden
 SCHNEE RÄUMEN|Schaufel|Winter|Tür|Weiß
 SCHNEEMANN|Schnee|Karotte|Schal|Kugeln
-RUTSCHEN|Rutsche|Eis|Gleiten|Runter
-NIESELN|Feiner Regen|Tropfen|Wolken|Niesel
+RUTSCHEN|Ausrutschen|Eis|Gleiten|Runter
+NIESELN|Feiner Regen|Tropfen|Wolken|Feucht
 SCHIRM KAPUTT|Wind|Speichen|Regen|Umgestülpt
 ABTROCKNEN|Handtuch|Dusche|Wasser|Sonne
 FÄCHELN|Fächer|Hitze|Luft|Sommer
-KLIMA AN|Klimaanlage|Hitze|Kühl|Fernbedienung
+KLIMA AN|Sommer|Hitze|Kühl|Fernbedienung
 WÄRMFLASCHE|Heiß|Bett|Winter|Bauch
 DUSCHHAUBE|Haare|Plastik|Wasser|Hotel
 FLÜSSIGSEIFE|Waschbecken|Schaum|Hygiene|Spender
 FEUCHTTÜCHER|Baby|Feucht|Putzen|Packung
 KLOROLLE|Klo|Hygiene|Bad|Pappe
-FOLIENROLLE|Plastik|Einwickeln|Küche|Durchsichtig
-SCHÄLER|Kartoffeln|Schale|Küche|Werkzeug
+FOLIENROLLE|Plastik|Einwickeln|Küche|Abreißen
+SCHÄLER|Kartoffeln|Sparschäler|Küche|Werkzeug
 PAPPKARTON|Umzug|Paket|Klebeband|Katze
 KLEBEZETTEL|Notiz|Gelb|Kleben|Erinnern
 GEODREIECK|Lineal|Dreieck|Zeichnen|Winkel
@@ -409,7 +409,7 @@ HERUMALBERN|Clown|Lachen|Quatsch|Albern
 ZAUBERN|Zauberer|Trick|Zauberstab|Zylinder
 WILDWASSER|Fluss|Floß|Paddel|Stromschnellen
 SKIURLAUB|Schnee|Berg|Ski|Piste
-PER ANHALTER|Straße|Daumen|Auto|Reisen
+PER ANHALTER|Straße|Daumen|Auto|Rucksack
 RAST MACHEN|Schlafen|Hotel|Anhalten|Reise
 DURCHRECHNEN|Zahlen|Taschenrechner|Geld|Subtrahieren
 VERSÖHNEN|Umarmung|Streitende|Vergebung|Freunde
@@ -419,11 +419,11 @@ RUTSCHEN SIE|Bewegen|Raum|Sofa|Enger
 GUT KÖNNEN|Freunde|Verstehen|Verbindung|Chemie
 ZUSCHLAGEN|Schlagen|Faust|Tisch|Stark
 LEIDTUN|Traurigkeit|Mitleid|Welpe|Arm
-ZUM LACHEN|Lustig|Witz|Gelächter|Lachen
+ZUM LACHEN|Lustig|Witz|Gelächter|Komiker
 ANGST MACHEN|Schreck|Dunkel|Film|Monster
 EKELN|Eklig|Kakerlake|Igitt|Abscheu
 EGAL|Gleichgültig|Einerlei|Achselzucken|Wurst
-RECHT GEBEN|Annehmen|Recht haben|Streit|Nachgeben
+RECHT GEBEN|Annehmen|Zustimmen|Streit|Nachgeben
 TIPP GEBEN|Helfen|Meinung|Weise|Empfehlen
 BEILEID|Beerdigung|Tut mir leid|Trauer|Umarmung
 AUFZIEHEN|Uhr|Spielzeug|Drehen|Alt
@@ -458,14 +458,14 @@ SCHWINDLIG|Boot|Drehen|Übelkeit|Auto
 AUF DIÄT|Salat|Kilos|Kur|Waage
 IN TRAUER|Schwarz|Beerdigung|Kummer|Familie
 NUR SPASS|Scherzen|Nicht ernst|Lachen|Witz
-FIT|Fitnessstudio|Muskeln|Gesund|Sport
+FIT|Hantel|Muskeln|Gesund|Sport
 WOHLFÜHLEN|Bequem|Gut|Entspannt|Ruhig
 INFORMIERT|Nachrichten|Aktuell|Bescheid|Modern
 AHNUNGSLOS|Nichts wissen|Prüfung|Verloren|Unwissend
 KRANK WERDEN|Fieber|Grippe|Bett|Virus
 GENESEN|Heilen|Besser|Erholen|Gesundheit
 SICH ERHEBEN|Stuhl|Respekt|Hymne|Stehen
-TWEET POSTEN|Schreiben|Soziales Netz|Vogel|Posten
+TWEET POSTEN|Schreiben|Soziales Netz|Vogel|Hashtag
 MECKERN|Beschweren|Sauer|Protestieren|Himmel
 GRIMASSE|Gesten|Fratzen|Ekel|Ausdruck
 HAARE SPALTEN|Probleme|Ausreden|Klagen|Einwände

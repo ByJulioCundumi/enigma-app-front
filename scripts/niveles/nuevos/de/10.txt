@@ -15,7 +15,7 @@ PARANA|Fluss|Argentinien|Brasilien|Iguazu
 MISSISSIPPI|Fluss|USA|Huck Finn|New Orleans
 THEMSE|Fluss|London|Big Ben|Brücke
 TIBER|Fluss|Rom|Romulus|Vatikan
-ELBSTROM|Fluss|Hamburg|Dresden|Deutschland
+ELBSTROM|Fluss|Hamburg|Dresden|Hochwasser
 GANGES|Fluss|Indien|Heilig|Varanasi
 EUPHRAT|Fluss|Mesopotamien|Syrien|Irak
 TIGRIS|Fluss|Bagdad|Mesopotamien|Türkei
@@ -45,7 +45,7 @@ VESUV|Vulkan|Neapel|Pompeji|Ausbruch
 ARARAT|Berg|Türkei|Arche Noah|Armenien
 SINAI|Berg|Mose|Tafeln|Ägypten
 POPOCATEPETL|Vulkan|Mexiko|Popo|Raucht
-KASSIOPEIA|Sternbild|W|Königin|Norden
+KASSIOPEIA|Sternbild|Sterne|Königin|Norden
 PLEJADEN|Sternhaufen|Sieben Schwestern|Stier|Sterne
 ANDROMEDA|Galaxie|Nachbarin|Spirale|Prinzessin
 SIRIUS|Stern|Hell|Großer Hund|Hund
@@ -118,7 +118,7 @@ FAHRGESTELL|Auto|Struktur|Rahmen|Basis
 TURBO|Motor|Lader|Leistung|Diesel
 MANSCHETTE|Blutdruck|Arm|Arzt|Messen
 BEATMUNG|Intensivstation|Luft|Maschine|Lunge
-TROPF|Infusion|Vene|Krankenhaus|Tropfen
+TROPF|Infusion|Vene|Krankenhaus|Kochsalz
 KOCHSALZ|Infusion|Salz|Krankenhaus|Lösung
 NAHT|Stiche|Wunde|Nadel|Nähen
 LEUKOPLAST|Band|Klebend|Verband|Verbandskasten
@@ -151,7 +151,7 @@ KALIMOTXO|Wein|Cola|Party|Getränk
 RADLER|Bier|Limonade|Zitrone|Getränk
 HAUTARZT|Arzt|Haut|Muttermale|Akne
 AUGENDOKTOR|Arzt|Augen|Sehen|Brille
-HNO ARZT|Arzt|Ohr|Hals|Nase
+HNO ARZT|Mandeln|Ohr|Hals|Nase
 NEUROLOGE|Arzt|Gehirn|Nerven|Migräne
 FRAUENARZT|Arzt|Frau|Schwangerschaft|Vorsorge
 UROLOGE|Arzt|Niere|Blase|Prostata
@@ -207,8 +207,8 @@ ADJEKTIV|Grammatik|Eigenschaft|Beschreibt|Schön
 ADVERB|Grammatik|Art und Weise|Umstand|Schnell
 PRONOMEN|Grammatik|Er|Sie|Wir
 PRÄPOSITION|Grammatik|Von|Nach|Verhältniswort
-TILDE|Akzent|Welle|N|Schrift
-TREMA|Punkte|Ü|Pinguin|Zwei
+TILDE|Akzent|Welle|Spanisch|Schrift
+TREMA|Punkte|Umlaut|Pinguin|Zwei
 STRICHPUNKT|Zeichen|Pause|Komma|Satzzeichen
 DOPPELKREUZ|Zeichen|Hashtag|Tastatur|Raute
 DIMINUTIV|Chen|Klein|Suffix|Verkleinerung
@@ -232,9 +232,9 @@ NAHAUFNAHME|Film|Gesicht|Nah|Einstellung
 SYNCHRON|Stimmen|Film|Übersetzen|Sprecher
 UNTERTITEL|Text|Film|Unten|Originalfassung
 PLATZWART|Kino|Taschenlampe|Sitz|Platz
-OBUS|Bus|Leitungen|Elektrisch|Stange
+OBUS|Oberleitung|Leitungen|Elektrisch|Stange
 QUAD|Motorrad|Vier Räder|Gelände|ATV
-EINRAD|Ein Rad|Zirkus|Gleichgewicht|Pedale
+EINRAD|Balance|Zirkus|Gleichgewicht|Pedale
 TANDEM|Fahrrad|Zwei|Pedale|Paar
 TUKTUK|Motorrikscha|Thailand|Taxi|Dreirad
 LANDGUT|Gehöft|Andalusien|Land|Haus

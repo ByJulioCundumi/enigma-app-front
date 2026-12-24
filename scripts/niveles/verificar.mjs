@@ -54,9 +54,13 @@ export const keyOf = (lang, word) =>
         .replace(/[̀-ͯ]/g, "")
         .replace(/\u0001/g, "Ñ");
 
+/** Escrituras sin diéresis que ya aparecieron en respuestas alemanas. */
+const GERMAN_NO_UMLAUT = /FUER|UEBER|GRUEN|KAESE|TUETE|SCHOEN|GLUECK|SPAET|FRUEH|BOESE|SUESS|KUECHE|STUECK|MUEDE|GROESSE|HOER|WAESCHE/;
+
 export function check(lang, levels) {
   const problems = [];
   const seen = new Map();
+  const clueSets = new Map();
   levels.forEach((l, i) => {
     const where = `${lang} #${l.id} ${l.word}`;
     if (l.id !== i + 1) problems.push(`${where}: id fuera de orden (esperado ${i + 1})`);
@@ -72,6 +76,12 @@ export function check(lang, levels) {
     // Casi repetidas: singular y plural (GATO / GATOS, LEON / LEONES).
     for (const other of [key + "S", key + "ES", key.replace(/E?S$/, "")])
       if (other !== key && seen.has(other) && !CJK.has(lang)) problems.push(`${where}: casi igual a #${seen.get(other)}`);
+    // Dos niveles con las mismas cuatro pistas: no hay forma de saber cuál es la respuesta.
+    const set = (l.words ?? []).map((w) => String(w).toLocaleUpperCase()).sort().join("|");
+    if (clueSets.has(set)) problems.push(`${where}: mismas pistas que #${clueSets.get(set)}`);
+    else clueSets.set(set, l.id);
+    // Alemán: las respuestas llevan diéresis (KÄSE, no KAESE).
+    if (lang === "de" && GERMAN_NO_UMLAUT.test(l.word)) problems.push(`${where}: ¿falta la diéresis?`);
     const clues = new Set();
     for (const w of l.words ?? []) {
       if (typeof w !== "string" || !w.trim()) {
@@ -81,6 +91,7 @@ export function check(lang, levels) {
       const c = w.toLocaleUpperCase();
       if (clues.has(c)) problems.push(`${where}: pista repetida «${w}»`);
       clues.add(c);
+      if (Array.from(w.trim()).length < 2) problems.push(`${where}: pista de un solo carácter «${w}»`);
       if (w.length > 24) problems.push(`${where}: pista larga «${w}»`);
       const gives = CJK.has(lang) ? w.includes(l.word) : c.split(WORD_CHARS).includes(l.word);
       if (gives) problems.push(`${where}: la pista «${w}» contiene la respuesta`);

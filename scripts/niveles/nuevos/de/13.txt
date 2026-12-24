@@ -53,7 +53,7 @@ LIEGESTÜTZE|Arme|Boden|Übung|Brust
 KNIEBEUGEN|Beine|Hocken|Übung|Po
 DEHNUNG|Muskeln|Vorher|Beweglichkeit|Yoga
 JOGGINGANZUG|Kleidung|Sport|Hose|Bequem
-MASSEUR|Rücken|Hände|Entspannen|Öl
+MASSEUR|Rücken|Hände|Entspannen|Beruf
 DIÄT|Essen|Gewicht|Abnehmen|Gemüse
 MUSKELKATER|Schmerz|Muskeln|Am Tag danach|Übung
 BRUMMSCHÄDEL|Alkohol|Kopfweh|Morgen|Party
@@ -81,7 +81,7 @@ DREHKREUZ|U-Bahn|Drehen|Eingang|Durchgehen
 BARGELD|Scheine|Münzen|Zahlen|Karte
 WECHSELGELD|Zahlen|Rest|Laden|Münzen
 WAGEN|Supermarkt|Räder|Schieben|Einkauf
-GRÖSSE|Kleidung|Groß|Mittel|Klein
+GRÖSSE|Kleidung|Etikett|Mittel|Klein
 VERKÄUFER|Laden|Bedienen|Verkaufen|Theke
 KASSIERERIN|Supermarkt|Kassieren|Kasse|Bon
 FILIALLEITER|Chef|Laden|Verantwortlich|Schicht
@@ -116,7 +116,7 @@ TOTENKOPF|Schädel|Pirat|Knochen|Halloween
 PFAHL|Vampir|Holz|Einschlagen|Spitze
 ZAUBERTRANK|Hexe|Magisch|Kessel|Trinken
 ZAUBERSPRUCH|Magie|Hexe|Zauberstab|Formel
-LARVENMASKE|Gesicht|Kostüm|Verstecken|Karneval
+LARVENMASKE|Gesicht|Kostüm|Verstecken|Fasching
 AUGENMASKE|Augen|Verkleidung|Zorro|Karneval
 AUGENKLAPPE|Auge|Pirat|Abdecken|Nähen
 FAMILIE|Eltern|Kinder|Geschwister|Zuhause
@@ -162,7 +162,7 @@ APFELMUS|Apfel|Gekocht|Püree|Nachtisch
 FRUCHTSAFT|Orange|Pressen|Glas|Frühstück
 AHORNHONIG|Baum|Süß|Pfannkuchen|Sirup
 NASCHEREI|Süßigkeit|Kiosk|Kinder|Zucker
-NÜSSE|Walnüsse|Mandeln|Knabbern|Tüte
+NÜSSE|Eichhörnchen|Mandeln|Knabbern|Tüte
 GEWÜRZGURKE|Essig|Grün|Burger|Klein
 SPECKWURST|Wurst|Scheiben|Brot|Schwein
 SCHEIBE|Schinken|Dünn|Käse|Schneiden
@@ -173,7 +173,7 @@ HÜHNERSUPPE|Brühe|Heiß|Krank|Oma
 BRATHÄHNCHEN|Ofen|Sonntag|Keule|Goldbraun
 CHICKEN WINGS|Hähnchen|Scharf|Grill|Finger
 NUGGETS|Hähnchen|Paniert|Kinder|Fastfood
-HACK|Frikadellen|Burger|Gehackt|Bolognese
+HACK|Frikadellen|Burger|Rind|Bolognese
 STEAK|Fleisch|Filet|Grill|Rind
 TOASTBROT|Sandwich|Scheiben|Weich|Toaster
 KRÜMEL|Brot|Klein|Tisch|Vögel
@@ -223,7 +223,7 @@ PROFIL|Soziales Netzwerk|Foto|Nutzer|Seite
 PROFILBILD|Soziales Netzwerk|Gesicht|Konto|Bild
 GEFÄLLT MIR|Herz|Daumen|Netzwerk|Beitrag
 KOMMENTAR|Meinung|Schreiben|Beitrag|Darunter
-TEILEN|Aufteilen|Freunde|Netzwerk|Geben
+TEILEN|Halbieren|Freunde|Netzwerk|Geben
 BEITRAG|Netzwerk|Hochladen|Foto|Follower
 LIVESTREAM|Live|Übertragung|Jetzt|Fernsehen
 VIDEOANRUF|Kamera|Sehen|Sprechen|Bildschirm
@@ -246,7 +246,7 @@ KOPIERPAPIER|Papier|Weiß|Drucker|Seite
 VIRENSCHUTZ|Computer|Schützen|Programm|Bedrohung
 BETREFF|E-Mail|Titel|Thema|Nachricht
 EMPFÄNGER|E-Mail|Brief|Bekommt|Person
-ANHÄNGEN|E-Mail|Datei|Büroklammer|Senden
+ANHÄNGEN|E-Mail|Datei|Büroklammer|Datei hinzufügen
 SENDEN|Schicken|E-Mail|Knopf|Nachricht
 WEITERLEITEN|E-Mail|Nochmal|Nachricht|Weitergeben
 LÖSCHEN|Entfernen|Radiergummi|Papierkorb|Taste
@@ -327,7 +327,7 @@ JACKPOT|Lotto|Weihnachten|Millionen|Glück
 MILLIONÄR|Reich|Geld|Lotto|Villa
 REICHTUM|Geld|Glück|Reich|Erbe
 VERMIETER|Miete|Wohnung|Besitzer|Haus
-MIETER|Miete|Wohnung|Wohnen|Zahlen
+MIETER|Vermieter|Wohnung|Wohnen|Zahlen
 NACHBARN|Nachbarschaft|Gebäude|Versammlung|Gruppe
 MASTERKEY|Öffnet alles|Hotel|Türen|Hausmeister
 HECKE|Garten|Büsche|Grüner Zaun|Schneiden
@@ -355,7 +355,7 @@ AUSMALEN|Stifte|Zeichnung|Kinder|Füllen
 EINFRIEREN|Eis|Kalt|Gefrierfach|Aufbewahren
 ABSCHREIBEN|Prüfung|Gleich|Einfügen|Kopieren
 KORRIGIEREN|Fehler|Lehrer|Rot|Verbessern
-ÜBERQÜREN|Straße|Zebrastreifen|Andere Seite|Brücke
+ÜBERQUEREN|Straße|Zebrastreifen|Andere Seite|Brücke
 FRÜHSTÜCKEN|Morgen|Kaffee|Toast|Essen
 AUFTAUEN|Kühlschrank|Eis|Erwärmen|Mikrowelle
 OHNMÄCHTIG|Fallen|Schwindel|Boden|Bewusstlos
@@ -385,7 +385,7 @@ NASS WERDEN|Regen|Wasser|Durchnässt|Regenschirm
 LEUGNEN|Nein sagen|Kopf|Lügen|Ablehnen
 GEHORCHEN|Folgen|Befehle|Hund|Eltern
 BEZAHLEN|Geld|Kasse|Rechnung|Karte
-SCHÄLEN|Kartoffel|Banane|Schale|Messer
+SCHÄLEN|Kartoffel|Banane|Karotte|Messer
 WIEGEN|Waage|Kilos|Gewicht|Messen
 STECHEN|Nadel|Reifen|Gabel|Ballon
 PFLANZEN|Samen|Baum|Erde|Garten
@@ -410,7 +410,7 @@ MARKIEREN|Linie|Text|Wichtig|Marker
 TRIEFEN|Hitze|Sport|Schweiß|Deo
 AUSSTREICHEN|Fehler|Strich|Liste|Löschen
 BRUMMEN|Lied|Ohne Text|Mund zu|Musik
-FÄRBEN|Haare|Farbe|Tönung|Kleidung
+FÄRBEN|Haare|Ostereier|Tönung|Kleidung
 WEGWERFEN|Müll|Werfen|Mülleimer|Loswerden
 ÜBERSETZEN|Sprache|Wörterbuch|Übersetzer|Englisch
 STOLPERN|Fallen|Stein|Fuß|Stufe

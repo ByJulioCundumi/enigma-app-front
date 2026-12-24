@@ -394,7 +394,7 @@ CAPITOLO|Libro|Parte|Numero|Titolo
 SEGNALIBRO|Libro|Pagina|Leggere|Nastro
 TIPOGRAFIA|Gutenberg|Libri|Inchiostro|Caratteri
 DITTONGO|Vocali|Suono|Unione|Grammatica
-CONSONANTE|Lettera|B|Suono|Vocale
+CONSONANTE|Lettera|Sillaba|Suono|Vocale
 ACCENTO|Grave|Acuto|Tonico|Lettera
 PARENTESI|Segno|Chiarimento|Aprire|Chiudere
 VIRGOLETTE|Citazione|Segno|Testo|Tra

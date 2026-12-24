@@ -182,7 +182,7 @@ AGUACERO|Lluvia fuerte|Mojarse|Paraguas|Torrencial
 VENTISCA|Nieve|Viento|Frío|Montaña
 NEVADA|Nieve|Blanco|Copos|Invierno
 HELADA|Hielo|Frío|Escarcha|Cultivos
-RAYO|Tormenta|Eléctrico|Cielo|Pararrayos
+RAYO|Tormenta|Eléctrico|Cielo|Trueno
 GOTERA|Techo|Gota|Cubo|Humedad
 PRONOSTICO|Tiempo|Mañana|Meteorólogo|Predicción
 TERNURA|Cariño|Dulzura|Bebé|Abrazo
@@ -246,7 +246,7 @@ ESTANDARTE|Bandera|Ejército|Insignia|Llevar
 TROVADOR|Poeta|Canciones|Medieval|Laúd
 JUGLAR|Malabares|Cantar|Medieval|Plaza
 MONJE|Monasterio|Capucha|Rezar|Hábito
-ABADIA|Abad|Monjes|Iglesia|Abadía
+ABADIA|Monasterio|Monjes|Iglesia|Claustro
 IMPERIO|Emperador|Territorios|Romano|Poder
 REINO|Rey|Corona|Territorio|Súbditos
 DINASTIA|Familia|Gobernantes|Herencia|Ming
@@ -382,7 +382,7 @@ GRABADO|Plancha|Tinta|Estampa|Arte
 CERAMICA|Barro|Horno|Vasija|Esmalte
 ALFARERO|Barro|Torno|Vasijas|Artesano
 VIDRIERA|Catedral|Colores|Cristal|Ventana
-ESCULTURA|Estatua|Mármol|Arte|Cincel
+ESCULTURA|Estatua|Mármol|Arte|Miguel Ángel
 MAQUETA|Modelo|Pequeño|Escala|Arquitecto
 ORIGAMI|Papel|Doblar|Japón|Grulla
 COLLAGE|Recortes|Pegar|Arte|Revistas
@@ -401,7 +401,7 @@ REGGAETON|Perreo|Puerto Rico|Urbano|Dembow
 JOTA|Baile|Aragón|Letra|Castañuelas
 RANCHERA|México|Mariachi|Canción|Sombrero
 MARIACHI|Trompeta|Sombrero|México|Serenata
-OPERA|Ópera|Soprano|Teatro|Aria
+OPERA|Tenor|Soprano|Teatro|Aria
 ZARZUELA|España|Teatro|Canciones|Género
 SINFONIA|Orquesta|Beethoven|Movimientos|Clásica
 SONATA|Piano|Composición|Mozart|Movimientos

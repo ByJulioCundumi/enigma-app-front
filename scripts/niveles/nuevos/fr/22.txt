@@ -47,7 +47,7 @@ BOIRE UN THE|Tasse|Londres|Sachet|Citron
 ODEUR DE BRULE|Feu|Tabac|Cheminée|Vêtements
 COUPE NEUVE|Coiffeur|Miroir|Ciseaux|Surprise
 AU DESERT|Chameau|Sable|Soif|Oasis
-JOUR FERME|Panneau|Magasin|Dimanche|Porte
+JOUR FERME|Panneau|Magasin|Dimanche|Ouvert demain
 CRIE PAS|Oreille|Bibliothèque|Silence|Colère
 MANGER SOUPE|Cuillère|Assiette|Hiver|Chaleur
 PHOTO ID|Sérieux|Passeport|Cabine|Fond blanc
@@ -337,7 +337,7 @@ LUEUR LA NUIT|Phare|Luciole|Réverbère|Lune
 MANGER A DEUX|Table|Famille|Parler|Dimanche
 EN HIVER|Neige|Manteau|Cheminée|Froid
 MARCHE NEIGE|Bottes|Empreinte|Froid|Silence
-MANGER PATES|Italie|Fourchette|Tomate|Fromage
+MANGER PATES|Italie|Fourchette|Tomate|Enrouler
 BIEN SAPE|Cravate|Costume|Mariage|Élégant
 A PARIS|Tour|Croissant|Musée|Amour
 LUMIERE JOUR|Matin|Fenêtre|Chaleur|Été

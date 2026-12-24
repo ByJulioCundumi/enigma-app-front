@@ -47,7 +47,7 @@ BEBER TE|Taza|Londres|Bolsita|Limón
 OLOR A HUMO|Fuego|Tabaco|Chimenea|Ropa
 PEINADO NUEVO|Peluquería|Espejo|Tijeras|Sorpresa
 EN EL DESIERTO|Camello|Arena|Sed|Oasis
-CERRADO HOY|Cartel|Tienda|Domingo|Puerta
+CERRADO HOY|Cartel|Tienda|Domingo|Mañana abrimos
 NO GRITES|Oído|Biblioteca|Silencio|Enfado
 COMER SOPA|Cuchara|Plato|Invierno|Calor
 FOTO DE CARNET|Serio|Pasaporte|Cabina|Fondo blanco
@@ -337,7 +337,7 @@ LUZ EN LA NOCHE|Faro|Luciérnaga|Farola|Luna
 COMER JUNTOS|Mesa|Familia|Hablar|Domingo
 EN INVIERNO|Nieve|Abrigo|Chimenea|Frío
 ANDAR EN NIEVE|Botas|Huella|Frío|Silencio
-COMER PASTA|Italia|Tenedor|Tomate|Queso
+COMER PASTA|Italia|Tenedor|Tomate|Enrollar
 BIEN VESTIDO|Corbata|Traje|Boda|Elegante
 EN PARIS|Torre|Croissant|Museo|Amor
 LUZ DEL SOL|Mañana|Ventana|Calor|Verano

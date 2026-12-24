@@ -39,7 +39,7 @@ VIALE|Largo|Alberi|Traffico|Strada
 VICOLO|Stretto|Cieco|Buio|Viuzza
 CORSO|Via principale|Passeggio|Lezioni|Shopping
 GAZEBO|Giardino|Padiglione|Ombra|Festa
-MARCIAPIEDE|Pedoni|Strada|Bordo|Camminare
+MARCIAPIEDE|Pedoni|Strada|Bordo|Cordolo
 FOGNA|Scarico|Tombino|Ratti|Sotterranea
 LAMPIONE|Strada|Notte|Luce|Palo
 FERMATA|Autobus|Aspettare|Pensilina|Scendere
@@ -158,7 +158,7 @@ ADATTAMENTO|Darwin|Specie|Cambiamento|Ambiente
 ATTRITO|Frizione|Calore|Frenare|Superficie
 INERZIA|Movimento|Fisica|Newton|Resistenza
 FULCRO|Leva|Punto|Appoggio|Centro
-CARRUCOLA|Corda|Ruota|Sollevare|Pozzo
+CARRUCOLA|Corda|Ruota|Sollevare|Gru
 INGRANAGGIO|Denti|Ruote|Meccanismo|Orologio
 SPIRALE|Elica|Vortice|Riccio|Avvolta
 NEBULOSA|Nube|Gas|Stelle|Spazio
@@ -262,7 +262,7 @@ NINJA|Giappone|Furtivo|Nero|Stelle
 CONQUISTADOR|Cortés|America|Spada|Navi
 AZTECO|Messico|Tenochtitlan|Piramidi|Montezuma
 INCA|Perù|Machu Picchu|Impero|Cusco
-MAYA|Calendario|Yucatan|Piramidi|Civiltà
+MAYA|Calendario|Yucatán|Piramidi|Civiltà
 ANEMONE|Tentacoli|Mare|Pesce pagliaccio|Scoglio
 MUREX|Porpora|Conchiglia|Spine|Fenici
 BARRACUDA|Denti|Pesce|Veloce|Predatore
@@ -337,7 +337,7 @@ MATE|Cannuccia|Yerba|Argentina|Zucca
 ESPRESSO|Caffè|Ristretto|Bar|Tazzina
 TE|Foglie|Infuso|Teiera|Inglese
 FRAPPE|Gelato|Cannuccia|Latte|Frullato
-FRULLATO|Frullatore|Frutta|Denso|Sano
+FRULLATO|Yogurt|Frutta|Denso|Sano
 ARANCIATA|Bibita|Arance|Frizzante|Lattina
 SIDRO|Mele|Frizzante|Normandia|Bevanda
 SANGRIA|Vino|Frutta|Spagna|Caraffa
@@ -345,7 +345,7 @@ MOJITO|Menta|Rum|Cuba|Lime
 PISCO|Uva|Perù|Cile|Sour
 WHISKY|Scozia|Ghiaccio|Malto|Botte
 VODKA|Russia|Trasparente|Patate|Distillato
-GIN|Ginepro|Tonica|Distillato|Martini
+GIN|Liquore|Tonica|Distillato|Martini
 MARITOZZO|Panna|Roma|Dolce|Colazione
 BOMBOLONE|Fritto|Crema|Zucchero|Spiaggia
 CIAMBELLA|Buco|Fritta|Zucchero|Salvagente

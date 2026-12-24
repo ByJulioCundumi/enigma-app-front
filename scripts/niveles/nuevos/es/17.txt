@@ -16,7 +16,7 @@ HACER CAQUITA|Bebé|Orinal|Pañal|Niño
 HACER UN NUDO|Corbata|Cuerda|Atar|Cordón
 HACER LA PINZA|Dedos|Coger|Bebé|Índice
 TOCAR FONDO|Peor|Abajo|Hundirse|Crisis
-TOMAR UNA CAÑA|Cerveza|Bar|Amigos|Terraza
+TOMAR UNA CAÑA|Cerveza|Bar|Amigos|Vaso pequeño
 TOMAR ASIENTO|Sentarse|Silla|Invitar|Pase
 MESA DE NOCHE|Cama|Lámpara|Cajón|Dormitorio
 TAPON DE OIDO|Ruido|Dormir|Piscina|Oreja
@@ -39,7 +39,7 @@ PISTA AZUL|Esquí|Nieve|Fácil|Bajar
 FORFAIT|Esquí|Pase|Remontes|Estación
 SOPA DE SOBRE|Rápido|Polvo|Agua|Fideos
 HUEVO PASADO|Agua|Yema|Minutos|Blando
-ZUMO NATURAL|Naranja|Exprimir|Desayuno|Vaso
+ZUMO NATURAL|Naranja|Exprimir|Desayuno|Sin azúcar
 CUCURUCHO|Helado|Galleta|Bola|Cono
 TARRINA|Helado|Vaso|Cuchara|Bolas
 LECHE ENTERA|Vaca|Brik|Grasa|Desayuno
@@ -58,13 +58,13 @@ COMPRAR FRUTA|Frutería|Kilo|Manzanas|Mercado
 COMPRAR PISO|Hipoteca|Banco|Vivienda|Llaves
 VENDER HUMO|Engañar|Promesas|Mentir|Nada
 PROBAR SUERTE|Intentar|Lotería|Arriesgar|Azar
-PROBAR LA ROPA|Probador|Talla|Espejo|Tienda
+PROBAR LA ROPA|Probador|Talla|Espejo|Otra talla
 PROBAR BOCADO|Comer|Hambre|Nada|Plato
 ATAR CABOS|Deducir|Pistas|Entender|Detective
 ATAR UN LAZO|Regalo|Cinta|Pelo|Moño
 CORTAR LA LUZ|Factura|Apagón|Compañía|Impago
 PELAR AJOS|Cocina|Dientes|Olor|Piel
-FREIR UN HUEVO|Sartén|Aceite|Yema|Puntilla
+FREIR UN HUEVO|Sartén|Aceite|Yema|Romper la cáscara
 ASAR SARDINAS|Brasa|Playa|Espeto|Pescado
 HERVIR HUEVOS|Cazo|Duros|Minutos|Agua
 HERVIR PASTA|Macarrones|Olla|Agua|Sal
@@ -114,7 +114,7 @@ ESTAR CASADO|Anillo|Boda|Marido|Esposa
 ESTAR SOLTERO|Libre|Pareja|Sin anillo|Ligar
 SER DE CIUDAD|Asfalto|Urbano|Edificios|Ruido
 SER DE PUEBLO|Campo|Plaza|Fiestas|Rural
-SER ZURDO|Izquierda|Mano|Escribir|Diestro
+SER ZURDO|Izquierda|Mano|Escribir|Messi
 SER FRIOLERO|Frío|Manta|Jersey|Calefacción
 SER CALUROSO|Calor|Sudar|Abanico|Verano
 SER GOLOSO|Dulces|Azúcar|Chocolate|Postre
@@ -138,7 +138,7 @@ IR DE ETIQUETA|Traje|Elegante|Gala|Pajarita
 A LA PARRILLA|Brasa|Carne|Rejilla|Fuego
 A LA VUELTA|Regreso|Esquina|Volver|Luego
 A LA FUERZA|Obligado|Sin querer|Forzado|Contra
-A LA CARTA|Restaurante|Elegir|Menú|Platos
+A LA CARTA|Restaurante|Elegir|Menú|Sin menú fijo
 A LA ESPERA|Aguardar|Pendiente|Atento|Paciencia
 A LA VISTA|Ver|Ojos|Delante|Claro
 A LA MODA|Tendencia|Ropa|Moderno|Estilo
@@ -160,17 +160,17 @@ DE DIARIO|Normal|Ropa|Cotidiano|Días
 DE DOMINGO|Arreglado|Ropa|Fiesta|Mejor
 DE VERDAD|En serio|Real|Cierto|Sincero
 DE MENTIRA|Falso|Juguete|Broma|Fingido
-DE VACACIONES|Verano|Descanso|Viaje|Playa
+DE VACACIONES|Verano|Descanso|Viaje|Fuera de oficina
 DE VIAJE|Fuera|Maleta|Trayecto|Turismo
-DE TODO|Variado|Mucho|Todo tipo|Surtido
+DE TODO|Variado|Mucho|Sin excepción|Surtido
 DE GUARDIA|Farmacia|Médico|Noche|Turno
 DE PIE|Levantado|Erguido|Sin sentarse|Firme
 DE SEDA|Tela|Suave|Pañuelo|Brillo
 DE LANA|Oveja|Jersey|Calor|Ovillo
-DE ALGODON|Camiseta|Tela|Blanco|Planta
+DE ALGODON|Camiseta|Tela|Blanco|Calcetines
 DE CUERO|Chaqueta|Piel|Bolso|Cinturón
 DE PAPEL|Hoja|Avión|Barco|Servilleta
-DE CARTON|Caja|Cartón|Mudanza|Reciclar
+DE CARTON|Caja|Corrugado|Mudanza|Reciclar
 DE CRISTAL|Vaso|Frágil|Ventana|Transparente
 DE MADERA|Árbol|Mesa|Carpintero|Roble
 DE PLASTICO|Botella|Bolsa|Reciclar|Envase
@@ -223,7 +223,7 @@ CON TODO|Completo|Hamburguesa|Extra|Lleno
 CON DESCUENTO|Rebaja|Precio|Cupón|Oferta
 CON LUPA|Detalle|Examinar|Pequeño|Mirar
 CON LAS MANOS|Comer|Dedos|Coger|Tocar
-CON CHANCLAS|Playa|Pies|Verano|Piscina
+CON CHANCLAS|Playa|Pies|Verano|Dedo gordo
 CON BOTAS|Lluvia|Montaña|Pies|Invierno
 CON BIGOTE|Labio|Pelo|Señor|Bocadillo
 CON FLEQUILLO|Frente|Pelo|Peinado|Cortar
@@ -234,12 +234,12 @@ CON BRACKETS|Dientes|Ortodoncia|Sonrisa|Hierros
 POR SUERTE|Afortunado|Menos mal|Fortuna|Bien
 POR DESGRACIA|Pena|Lamentar|Mal|Triste
 POR CIERTO|Cambiar|Tema|Además|Recordar
-POR LO MENOS|Mínimo|Al menos|Algo|Consuelo
+POR LO MENOS|Mínimo|Como poco|Algo|Consuelo
 POR DENTRO|Interior|Hueco|Corazón|Debajo
 POR FUERA|Exterior|Aspecto|Superficie|Fachada
 POR ARRIBA|Alto|Encima|Cima|Techo
 POR ABAJO|Bajo|Debajo|Suelo|Fondo
-POR DELANTE|Frente|Delante|Primero|Cara
+POR DELANTE|Frente|Adelantar|Primero|Cara
 POR DETRAS|Espalda|Atrás|Trasero|Ocultar
 POR AQUI|Cerca|Este lugar|Zona|Barrio
 POR EL CAMINO|Trayecto|Ruta|Viaje|Mientras
@@ -248,7 +248,7 @@ POR TELEFONO|Llamar|Hablar|Móvil|Línea
 POR HORAS|Pagar|Trabajo|Alquilar|Reloj
 POR DIAS|Alquiler|Contrato|Semana|Calendario
 POR CABEZA|Persona|Cada uno|Pagar|Precio
-POR SORPRESA|Imprevisto|De golpe|Pillar|Sorpresa
+POR SORPRESA|Imprevisto|De golpe|Pillar|Sin avisar
 POR ERROR|Sin querer|Fallo|Equivocación|Despiste
 POR DESPISTE|Olvido|Distraído|Sin querer|Fallo
 POR CAPRICHO|Antojo|Porque sí|Gusto|Querer
@@ -256,11 +256,11 @@ POR GUSTO|Placer|Voluntad|Querer|Afición
 POR AMOR|Corazón|Pareja|Sentimiento|Querer
 POR DINERO|Pasta|Interés|Pagar|Euros
 PARA TOMAR|Bar|Aquí|Café|O llevar
-PARA SIEMPRE|Eterno|Nunca acabar|Jamás|Siempre
-PARA NADA|Nada|Inútil|En absoluto|Cero
+PARA SIEMPRE|Eterno|Nunca acabar|Jamás|Amor eterno
+PARA NADA|De ningún modo|Inútil|En absoluto|Cero
 PARA TANTO|Exagerar|Tampoco|Grave|Drama
 PARA COLMO|Encima|Además|Lo peor|Remate
-PARA MAÑANA|Deberes|Plazo|Mañana|Pendiente
+PARA MAÑANA|Deberes|Plazo|Un día más|Pendiente
 PARA CENAR|Noche|Menú|Plato|Cena
 PARA DOS|Pareja|Mesa|Ración|Cena
 PARA NIÑOS|Infantil|Pequeños|Juguetes|Edad
@@ -270,7 +270,7 @@ EN BROMA|Chiste|Jugar|No en serio|Guasa
 EN DIFERIDO|Grabado|Tele|Después|No en directo
 EN CHANDAL|Deporte|Cómodo|Ropa|Casa
 EN TOALLA|Ducha|Salir|Mojado|Envuelto
-EN BICI|Pedalear|Ruedas|Carril|Casco
+EN BICI|Pedalear|Ruedas|Carril|Dos ruedas
 EN PATINETE|Ruedas|Ciudad|Eléctrico|Acera
 EN FILA|Uno tras otro|Cola|Hilera|Colegio
 EN CIRCULO|Redondo|Rueda|Sentarse|Corro
@@ -295,7 +295,7 @@ EN EL SUPER|Carro|Pasillos|Caja|Compra
 EN EL BANCO|Dinero|Cajero|Cuenta|Ventanilla
 QUE ALEGRIA|Felicidad|Contento|Bien|Fiesta
 QUE GUAPO|Bonito|Atractivo|Elegante|Piropo
-QUE FEO|Horrible|Feo|Esperpento|Raro
+QUE FEO|Horrible|Patito|Esperpento|Raro
 QUE JALEO|Ruido|Lío|Gente|Follón
 QUE TONTERIA|Bobada|Absurdo|Chorrada|Sin sentido
 QUE PASADA|Increíble|Alucinar|Brutal|Genial
@@ -306,14 +306,14 @@ QUE DESASTRE|Caos|Ruina|Mal|Catástrofe
 QUE MALA PATA|Mala suerte|Gafe|Fatal|Desgracia
 QUE CARA|Morro|Descaro|Jeta|Aprovechado
 QUE EXITO|Triunfo|Aplausos|Ganar|Bravo
-QUE ENVIDIA|Celos|Querer|Ajeno|Verde
+QUE ENVIDIA|Celos|Querer|Ajeno|Suertudo
 QUE GUSTO|Placer|Delicia|Rico|Relax
 QUE PEREZA|Vago|Desgana|Sofá|Bostezo
 QUE OLOR|Nariz|Peste|Aroma|Oler
 QUE RUIDO|Estruendo|Jaleo|Molestar|Oídos
 QUE SILENCIO|Calla|Mudo|Nada|Tranquilo
 QUE GENTE|Multitud|Lleno|Personas|Agobio
-QUE TIEMPO|Clima|Lluvia|Sol|Tiempo
+QUE TIEMPO|Clima|Lluvia|Sol|Pronóstico
 QUE DIA|Jornada|Agotador|Largo|Hoy
 QUE NOCHE|Fiesta|Madrugada|Insomnio|Oscuridad
 POR QUE NO|Animar|Probar|Vale|Pregunta
@@ -342,7 +342,7 @@ DE MIEDO|Estupendo|Genial|Increíble|Muy bien
 BUENISIMO|Delicioso|Rico|Excelente|Riquísimo
 MALISIMO|Horrible|Pésimo|Fatal|Terrible
 CAFE FRIO|Taza|Olvidar|Templado|Tarde
-PAN DURO|Ayer|Migas|Rallar|Duro
+PAN DURO|Ayer|Migas|Rallar|Diente roto
 PAN INTEGRAL|Fibra|Salvado|Moreno|Trigo
 AGUA DEL GRIFO|Jarra|Grifo|Gratis|Vaso
 AGUA TIBIA|Templada|Bebé|Baño|Ni fría
@@ -392,7 +392,7 @@ UN DISGUSTO|Pena|Tristeza|Mal rato|Problema
 UN RESBALON|Suelo|Mojado|Caer|Patinar
 UN TROPIEZO|Pie|Piedra|Tropezar|Casi caer
 UN ARAÑAZO|Gato|Uñas|Piel|Rasguño
-UN APAGON|Luz|Oscuras|Corte|Velas
+UN APAGON|Luz|Oscuras|Corte|Tormenta
 UN BAJON|Ánimo|Tristeza|Cansancio|Bajo
 UN SUBIDON|Euforia|Energía|Alegría|Arriba
 UN ANTOJO|Capricho|Embarazo|Ganas|Comer
@@ -408,10 +408,10 @@ UNA ROZADURA|Zapato|Talón|Piel|Nuevo
 UNA ASTILLA|Madera|Dedo|Clavar|Pinchar
 UN RATITO|Poco|Tiempo|Momento|Breve
 UN CAFELITO|Taza|Bar|Pausa|Café
-UN VASO DE AGUA|Sed|Grifo|Beber|Cristal
+UN VASO DE AGUA|Sed|Grifo|Beber|Camarero
 UNA TAZA DE TE|Infusión|Bolsita|Caliente|Inglés
 UN TROZO DE PAN|Barra|Comer|Pedazo|Miga
-IRSE DE VIAJE|Maleta|Vacaciones|Avión|Destino
+IRSE DE VIAJE|Maleta|Vacaciones|Avión|Hacer la maleta
 PASAR LA ITV|Coche|Revisión|Inspección|Pegatina
 PASAR DE TODO|Indiferente|Pasota|Ignorar|Nada
 PASAR POR CAJA|Pagar|Tienda|Cajero|Tique
@@ -430,11 +430,11 @@ MEDIO KILO|Gramos|Peso|Quinientos|Balanza
 MEDIA DOCENA|Seis|Huevos|Caja|Mitad
 MEDIA VUELTA|Girar|Volver|Darse|Media
 MEDIA MAÑANA|Almuerzo|Once|Pausa|Bocadillo
-MEDIA TARDE|Merienda|Cinco|Café|Tarde
+MEDIA TARDE|Merienda|Cinco|Café|Siesta terminada
 MEDIA MELENA|Pelo|Hombros|Corte|Peluquería
 MEDIO DORMIDO|Sueño|Despertar|Bostezo|Atontado
 MEDIO LLENO|Vaso|Optimista|Mitad|Agua
-MEDIO HERMANO|Padre|Madre|Familia|Hermano
+MEDIO HERMANO|Padre|Madre|Familia|Mismo padre
 MEDIO PUEBLO|Mucha gente|Fiesta|Vecinos|Todos
 TRES CUARTOS|Hora|Abrigo|Reloj|Fracción
 DOS A DOS|Empate|Marcador|Fútbol|Igualados
@@ -446,12 +446,12 @@ A SALTOS|Saltar|Brincar|Rana|Conejo
 A HOMBROS|Llevar|Ganador|Torero|Subir
 A GRITOS|Voces|Chillar|Fuerte|Discutir
 A CARCAJADAS|Risa|Fuerte|Reír|Chiste
-A TODA PRISA|Corriendo|Rápido|Volando|Prisa
+A TODA PRISA|Corriendo|Rápido|Volando|Tarde
 A LAPIZ|Escribir|Borrar|Grafito|Dibujo
 A DESHORA|Tarde|Fuera de hora|Raro|Comer
 A MEDIANOCHE|Doce|Noche|Reloj|Campanadas
 PRIMO SEGUNDO|Familia|Tíos|Lejano|Pariente
-TIO ABUELO|Familia|Abuelo|Hermano|Mayor
+TIO ABUELO|Familia|Tía abuela|Hermano|Mayor
 COMPI DE PISO|Compartir|Alquiler|Cocina|Convivir
 ASISTENTA|Limpieza|Casa|Horas|Ayuda
 POLICIA LOCAL|Agente|Multa|Ayuntamiento|Tráfico
@@ -470,7 +470,7 @@ MANOS LIBRES|Coche|Hablar|Teléfono|Altavoz
 CARGA RAPIDA|Móvil|Cable|Minutos|Batería
 TARIFA PLANA|Precio fijo|Mes|Ilimitado|Contrato
 FIBRA OPTICA|Internet|Router|Velocidad|Instalar
-EN COPIA|Correo|Email|Destinatario|CC
+EN COPIA|Correo|Email|Destinatario|Reenviar
 BONOBUS|Tarjeta|Viajes|Autobús|Picar
 TRANSBORDO|Cambiar|Metro|Línea|Andén
 REVISOR|Billete|Tren|Control|Picar

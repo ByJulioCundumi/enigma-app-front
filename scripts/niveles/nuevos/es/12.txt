@@ -44,7 +44,7 @@ SIGLA|Letras|ONU|Iniciales|Abreviar
 ABREVIATURA|Acortar|Punto|Etc|Palabra
 ANGLICISMO|Palabra|Inglés|Préstamo|Extranjera
 GERUNDIO|Verbo|Ando|Iendo|Forma
-INFINITIVO|Verbo|Ar|Er|Ir
+INFINITIVO|Verbo|Cantar|Comer|Vivir
 IMPERATIVO|Modo|Verbo|Orden|Mandato
 PRETÉRITO|Tiempo|Verbo|Pasado|Perfecto
 CONDICIONAL|Tiempo|Verbo|Ría|Hipótesis

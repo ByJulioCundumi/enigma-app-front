@@ -94,7 +94,7 @@ CASQUE MOTO|Tête|Sécurité|Visière|Moteur
 PETITS YEUX|Taupe|Visage|Lunettes|Souris
 VENTE MAISON|Panneau|Déménagement|Prix|Signature
 SALE VOISIN|Bruit|Fête|Mur|Plainte
-SAC ROUGE|Cuir|Anse|Épaule|Fermeture
+SAC ROUGE|Cuir|Anse|Épaule|Fraise
 GRANDE VILLE|Circulation|Métro|Bruit|Gratte ciel
 REVE ETRANGE|Oreiller|Réveil|Voler|Raconter
 VELO ROUGE|Pédales|Chaîne|Casque|Enfant

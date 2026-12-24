@@ -53,7 +53,7 @@ FLESSIONI|Braccia|Pavimento|Esercizio|Petto
 SQUAT|Gambe|Accovacciarsi|Esercizio|Glutei
 STRETCHING|Muscoli|Prima|Flessibilità|Yoga
 TUTA|Vestito|Sport|Pantaloni|Comoda
-MASSAGGI|Schiena|Mani|Rilassare|Olio
+MASSAGGI|Schiena|Mani|Rilassare|Più sedute
 DIETA|Mangiare|Peso|Dimagrire|Verdura
 ACIDO LATTICO|Dolore|Muscoli|Giorno dopo|Esercizio
 POSTUMI|Alcol|Mal di testa|Mattina|Festa
@@ -68,7 +68,7 @@ OCCHIAIE|Occhi|Sonno|Scure|Stanchezza
 FOSSETTE|Guance|Sorriso|Buco|Viso
 PELATO|Testa|Senza capelli|Lucida|Nonno
 ELASTICINO|Capelli|Gomma|Coda|Legare
-SMALTO UNGHIE|Unghie|Colore|Dita|Manicure
+SMALTO UNGHIE|Pennellino|Colore|Dita|Manicure
 TAGLIAUNGHIE|Dita|Tagliare|Piccolo|Igiene
 ASCIUGAMANO|Bagno|Appendere|Asciugarsi|Spugna
 TAPPETINO|Mouse|Bagno|Pavimento|Piccolo
@@ -80,7 +80,7 @@ FALSA PISTA|Detective|Inganno|Mistero|Depistare
 TORNELLO|Metro|Girare|Ingresso|Passare
 CONTANTI|Banconote|Monete|Pagare|Carta
 RESTO|Pagare|Avanzo|Negozio|Monete
-CARRETTO|Supermercato|Ruote|Spingere|Spesa
+CARRETTO|Supermercato|Ruote|Spingere|Moneta
 NUMERO|Scarpe|Grande|Piede|Misura
 COMMESSO|Negozio|Servire|Vendere|Bancone
 CASSIERA|Supermercato|Incassare|Cassa|Scontrino
@@ -116,7 +116,7 @@ TESCHIO|Cranio|Pirata|Osso|Halloween
 PALETTO|Vampiro|Legno|Conficcare|Punta
 POZIONE|Strega|Magica|Calderone|Bere
 INCANTESIMO|Magia|Strega|Bacchetta|Formula
-MASCHERONE|Viso|Costume|Nascondere|Carnevale
+MASCHERONE|Viso|Costume|Nascondere|Teatro greco
 ZORRO|Occhi|Maschera|Spada|Eroe
 BENDA NERA|Occhio|Pirata|Coprire|Cucire
 FAMIGLIA|Genitori|Figli|Fratelli|Casa
@@ -171,7 +171,7 @@ UOVO FRITTO|Padella|Tuorlo|Olio|Colazione
 CAPELLINI|Brodo|Sottili|Pasta|Minestra
 BRODO DI POLLO|Minestra|Caldo|Malato|Nonna
 POLLO ARROSTO|Forno|Domenica|Coscia|Dorato
-ALI DI POLLO|Pollo|Piccanti|Barbecue|Dita
+ALI DI POLLO|Fritte|Piccanti|Barbecue|Dita
 NUGGETS|Pollo|Impanato|Bambini|Fast food
 TRITA|Polpette|Hamburger|Carne|Ragù
 FIORENTINA|Carne|Filetto|Griglia|Manzo
@@ -185,7 +185,7 @@ SCONTRINO|Ristorante|Pagare|Cassa|Chiedere
 PRENOTAZIONE|Ristorante|Tavolo|Hotel|Chiamare
 COMMENSALE|Tavola|Mangiare|Invitato|Ristorante
 BUFFET|Libero|Servirsi|Hotel|Cibo
-DOPOCENA|Chiacchiere|Tavola|Caffè|Dopo cena
+DOPOCENA|Chiacchiere|Tavola|Caffè|Amaro
 CAFFELATTE|Colazione|Tazza|Marrone|Miscela
 DECAFFEINATO|Caffè|Senza|Notte|Dormire
 ZOLLETTA|Caffè|Cubetto|Dolce|Quadrata
@@ -246,7 +246,7 @@ FOGLIO|Carta|Bianco|Stampante|Pagina
 ANTIVIRUS|Computer|Proteggere|Programma|Minaccia
 OGGETTO|Email|Titolo|Tema|Messaggio
 DESTINATARIO|Email|Lettera|Riceve|Persona
-ALLEGARE|Email|File|Graffetta|Inviare
+ALLEGARE|Email|File|Graffetta|Aggiungere file
 INVIARE|Mandare|Email|Pulsante|Messaggio
 INOLTRARE|Email|Di nuovo|Messaggio|Passare
 ELIMINARE|Togliere|Gomma|Cestino|Tasto
@@ -318,7 +318,7 @@ LOGOTIPO|Marchio|Simbolo|Azienda|Design
 SPOT|Pubblicità|Televisione|Prodotto|Cartellone
 MANIFESTO|Muro|Annuncio|Poster|Attaccare
 VOLANTINO|Carta|Pubblicità|Informazioni|Distribuire
-BUONO SCONTO|Sconto|Ritagliare|Codice|Risparmiare
+BUONO SCONTO|Offerta|Ritagliare|Codice|Risparmiare
 PRENDI DUE|Offerta|Gratis|Comprare|Paghi uno
 SVENDITA|Saldi|Chiusura|Tutto|Economico
 BLACK FRIDAY|Novembre|Offerte|Venerdì|Acquisti
@@ -427,7 +427,7 @@ SPOSTARE|Cambiare posto|Mobile|Spingere|Muovere
 FORTUNATO|Fortuna|Lotteria|Quadrifoglio|Felice
 ASPRO|Limone|Sapore|Acido|Aceto
 ATTILLATO|Aderente|Pantaloni|Piccolo|Stretto
-IN RITARDO|Tardi|Orologio|Ritardo|Lento
+IN RITARDO|Tardi|Orologio|Ultimo|Lento
 SFOCATO|Foto|Non a fuoco|Occhiali|Non si vede
 ZITTO|Silenzio|Timido|Non parla|Quieto
 PETTEGOLO|Chiacchierone|Segreti|Raccontare|Vicino
@@ -494,7 +494,7 @@ BAND|Musica|Gruppo|Suonare|Rock
 IN DUE|Coppia|Cantare|Insieme|Duo
 CANZONIERE|Canzoni|Libro|Testi|Chitarra
 PERMESSO|Autorizzazione|Lasciare|Carta|Chiedere
-AUTOFFICINA|Meccanico|Auto|Riparare|Attrezzi
+AUTOFFICINA|Meccanico|Auto|Riparare|Carrozziere
 SCONTRO|Auto|Colpo|Incidente|Impatto
 INVESTIRE|Pedone|Auto|Incidente|Strada
 PESO IDEALE|Bilancia|Dieta|Chili|Salute

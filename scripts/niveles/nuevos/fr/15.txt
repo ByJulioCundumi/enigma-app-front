@@ -1,11 +1,11 @@
 BON APRES MIDI|Salut|Midi|Après déjeuner|Bonjour
-A DEMAIN|Au revoir|Demain|Salut|Lendemain
+A DEMAIN|Au revoir|À plus|Salut|Lendemain
 A PLUS|Au revoir|Bientôt|Salut|Se voir
 PRENDS SOIN|Au revoir|Santé|Tendresse|Manteau
 BON VOYAGE|Au revoir|Valise|Aéroport|Vacances
 JOYEUX NOEL|Décembre|Sapin|Cadeaux|Père Noël
-BONNE ANNEE|Raisins|Minuit|Janvier|Toast
-A TABLE|Repas|Table|Assiette|Savourer
+BONNE ANNEE|Raisins|Minuit|Janvier|Vœux
+A TABLE|Repas|Couverts|Assiette|Savourer
 EXCUSEZ MOI|Passer|Politesse|Porte|Pardon
 VAS Y|Soutien|Tu peux|Force|Allez
 ON Y VA|Aller|Allez|En route|Maintenant
@@ -33,8 +33,8 @@ IL FAIT BEAU|Ciel bleu|Lunettes|Chaleur|Soleil
 IL Y A DU VENT|Air|Parapluie|Cerf-volant|Souffler
 IL FAIT FROID|Hiver|Manteau|Écharpe|Glace
 IL FAIT CHAUD|Été|Sueur|Éventail|Août
-CIEL GRIS|Gris|Nuages|Sans soleil|Pluie
-IL NEIGE|Blanc|Flocons|Hiver|Bonhomme
+CIEL GRIS|Nuageux|Nuages|Sans soleil|Pluie
+IL NEIGE|Blanc|Flocons|Hiver|Par la fenêtre
 DEMI HEURE|Trente|Minutes|Horloge|Temps
 QUART DHEURE|Quinze|Minutes|Horloge|Moment
 A LAUBE|Nuit|Tôt|Sombre|Trois heures
@@ -49,8 +49,8 @@ UNE AUTRE|Serveur|Boissons|Amis|Répéter
 MA TOURNEE|Inviter|Bar|Amis|Boissons
 LE DERNIER|Bar|Au revoir|Verre|Fermer
 OFFRIR UN CAFE|Payer|Ami|Tasse|Gentil
-MOITIE MOITIE|Moitié|Addition|Couple|Diviser
-VERRE DEAU|Boire|Robinet|Soif|Verre
+MOITIE MOITIE|Équitable|Addition|Couple|Diviser
+VERRE DEAU|Boire|Robinet|Soif|Carafe
 VERRE DE LAIT|Vache|Blanc|Soir|Biscuits
 TASSE DE THE|Infusion|Anglais|Sachet|Cinq heures
 TASSE DE CAFE|Matin|Petit déjeuner|Caféine|Réveil
@@ -67,7 +67,7 @@ SOUPE A LAIL|Castille|Pain|Oeuf|Hiver
 PUREE MAISON|Doux|Beurre|Enfants|Fourchette
 THE CITRON|Infusion|Agrume|Rhume|Tasse
 EAU GAZEUSE|Bulles|Bouteille|Restaurant|Pétillant
-BOL DE CACAO|Cacao|Lait|Petit déjeuner|Grumeaux
+BOL DE CACAO|Tasse|Lait|Petit déjeuner|Grumeaux
 CASSE CROUTE|Pain|Excursion|Faim|Sandwich
 CACAHUETES|Bar|Sel|Singe|Coque
 CERNEAU|Cerveau|Coquille|Arbre|Noël
@@ -106,9 +106,9 @@ AU BARBECUE|Charbon|Grill|Fumée|Braise
 A LAIL|Crevettes|Ail|Huile|Cassolette
 PANE|Chapelure|Escalope|Frire|Croustillant
 EN SAUCE|Plat|Saucer|Tomate|Ragoût
-AU SIROP|Pêche|Sucré|Boîte|Sirop
+AU SIROP|Pêche|Sucré|Boîte|Conserve
 SAIGNANT|Viande|Rouge|Steak|Sang
-BIEN CUIT|Viande|Trop cuit|Sec|Cuit
+BIEN CUIT|Viande|Sans sang|Sec|Bifteck
 A POINT|Viande|Parfait|Juteux|Steak
 FRETILLER|Chien|Content|Queue|Saluer
 LA PATTE|Chien|Tour|Main|Friandise
@@ -142,7 +142,7 @@ MARQUER|But|Point|Cage|Fêter
 CARTON PLEIN|Beaucoup de buts|Raclée|Équipe|Match
 DERAPER|Voiture|Virage|Roue|Glisser
 FAIRE LE PLEIN|Station|Réservoir|Essence|Remplir
-MATCH NUL|Match|Égalité|Sans gagner|Nul
+MATCH NUL|Un partout|Égalité|Sans gagner|Nul
 FAIR PLAY|Sportivité|Règles|Honnête|Loyal
 JEU SALE|Triche|Faute|Jeu laid|Coup
 MARQUER UN BUT|Cage|Fêter|Ballon|Attaquant
@@ -159,7 +159,7 @@ RETWEETER|Partager|Réseau social|Oiseau|Répéter
 COUPER LE SON|Taire|Groupe|Notifications|Muet
 DESINSTALLER|Appli|Enlever|Effacer|Programme
 FORMATER|Ordinateur|Tout effacer|Disque|Redémarrer
-PIRATER|Pirate|Ordinateur|Mot de passe|Entrer
+PIRATER|Informatique|Ordinateur|Mot de passe|Entrer
 VIREMENT|Portable|Payer|Ami|Envoyer
 INVESTIR|Argent|Bourse|Gagner|Risque
 ETRE PAYE|Salaire|Fin du mois|Argent|Fiche de paie
@@ -173,7 +173,7 @@ EN PROMO|Réduction|Pas cher|Affiche|Prix
 EN SOLDES|Janvier|Réduction|Magasins|Vêtements
 DOCCASION|Seconde main|Voiture|Pas cher|Usagé
 ESSAYER|Cabine|Taille|Miroir|Magasin
-TOUT NEUF|Neuf|Vêtements|Première fois|Cinéma
+TOUT NEUF|Étiquette|Vêtements|Première fois|Cinéma
 TENUE DE GALA|Élégant|Costume|Fête|Robe longue
 TENUE CHIC|Smoking|Formel|Mariage|Noeud papillon
 EN SURVET|Sport|Confortable|Sweat|Dimanche
@@ -182,7 +182,7 @@ EN PYJAMA|Lit|Maison|Nuit|Dimanche
 EN MAILLOT|Plage|Piscine|Été|Eau
 EN TONGS|Plage|Pieds|Été|Piscine
 TORSE NU|Chaleur|Poitrine|Été|Plage
-PAS DORMI|Ne pas dormir|Nuit|Réveil|Insomnie
+PAS DORMI|Nuit blanche|Nuit|Réveil|Insomnie
 VOLE COUETTE|Couple|Lit|Froid|Nuit
 VERRE AU LIT|Table de nuit|Eau|Soif|Chevet
 REPETER|Réveil|Cinq minutes|Retarder|Bouton
@@ -207,7 +207,7 @@ BOIRE UN COUP|Soir|Bar|Amis|Fête
 EN BOITE|Discothèque|Nuit|Danser|Samedi
 FAIRE LA FETE|Danser|Amis|Nuit|Musique
 LES COURSES|Supermarché|Caddie|Liste|Lait
-PLANTER TENTE|Tente|Sac de couchage|Nature|Caravane
+PLANTER TENTE|Tente|Sac de couchage|Nature|Piquets
 ALLER AU ZOO|Animaux|Cage|Éléphant|Enfants
 ALLER AU MUSEE|Tableaux|Art|Entrée|Guide
 ALLER AU PARC|Balançoire|Arbres|Enfants|Promenade
@@ -255,11 +255,11 @@ BULLES|Savon|Souffler|Rondes|Enfants
 BATEAU PAPIER|Plier|Flaque|Flotter|Origami
 AVION PAPIER|Plier|Voler|Classe|Lancer
 LEGO|Briques|Construire|Couleurs|Jouet
-SUR LE VENTRE|Allongé|Ventre|Dormir|À plat
+SUR LE VENTRE|Allongé|Tortue|Dormir|À plat
 SUR LE DOS|Allongé|Dos|Ciel|Plafond
 PAGAILLE|Désordre|Chambre|Retourné|Chaos
 A LENVERS|Contraire|Retourné|Pull|Miroir
-PORTER A DOS|Porter|Sac à dos|Poids|Épaules
+PORTER A DOS|Randonnée|Sac à dos|Poids|Épaules
 A DADA|Dos|Enfant|Papa|Épaules
 DANS LES BRAS|Bébé|Porter|Tendresse|Mariée
 A GENOUX|Sol|Prier|Demander|Bague
@@ -268,7 +268,7 @@ FACE A FACE|Devant|Yeux|Rencontre|Direct
 MANO A MANO|Ensemble|Duel|Équipe|Deux
 COTE A COTE|Ensemble|Aide|Travail|Équipe
 UN PAR UN|File|Tour|Ordre|Individuel
-AU QUOTIDIEN|Routine|Quotidien|Petit à petit|Tous les jours
+AU QUOTIDIEN|Routine|Habitude|Petit à petit|Tous les jours
 GROGNON|Fâché|Bougon|Matin|Sourcils
 BIEN LUNE|Content|Sourire|Joyeux|Blagues
 EN SILENCE|Silencieux|Bibliothèque|Sans bruit|Chut
@@ -278,31 +278,31 @@ EN SECRET|Personne ne sait|Caché|Se taire|Confidence
 EN DIRECT|Télé|Maintenant|Concert|Live
 A FOND|Maximum|Volume|Plein|Fort
 EN PROFONDEUR|Nettoyage|Total|Accélérateur|Profond
-A MOITIE|Moitié|Pas fini|Partager|Incomplet
+A MOITIE|Inachevé|Pas fini|Partager|Incomplet
 A LOEIL|Calculer|Sans mesurer|Cuisine|À peu près
 A LA MAIN|Écrire|Laver|Sans machine|Artisanal
 A LA HATE|Vite|Stress|Tard|En courant
 PIANO PIANO|Tranquille|Lentement|Calme|Relax
-SUCRER|Café|Cuillère|Sucré|Sachet
+SUCRER|Café|Cuillère|Thé|Sachet
 ACCUSER|Montrer|Blâmer|Cest lui|Excuse
 FULMINER|Fâché|Furieux|Feu|Rage
 SENRACINER|Plante|Rester|Foyer|Sinstaller
 FUMER|Cheminée|Fâché|Voiture|Feu
 COUP DE MAIN|Aider|Main|Service|Ami
-FERMER A CLE|Fermer|Porte|Serrure|Sécurité
+FERMER A CLE|Verrouiller|Porte|Serrure|Sécurité
 FIN DE MOIS|Calculer|Chiffres|Argent|Additionner
 BRAS DE FER|Bras|Force|Table|Gagner
 SURVEILLER|Garder|Regarder|Soccuper|Moment
 BINOCLARD|Myopie|Yeux|Voir|Verres
 A LA BOURRE|Courir|Tard|Vite|Montre
-BONNE ENTENTE|Amis|Entente|Sympathie|Paix
+BONNE ENTENTE|Amis|Harmonie|Sympathie|Paix
 SENTENDRE MAL|Disputer|Ennemis|Se battre|Frictions
 PRENDRE TGV|Gare|Quai|Billet|Wagon
 PRENDRE VAGUE|Surf|Planche|Mer|Vague
 SATTACHER|Affection|Aimer|Animal|Attachement
 CUEILLETTE|Champ|Bouquet|Printemps|Marguerite
 CHAMPIS|Bois|Automne|Panier|Forêt
-ETRE GRIPPE|Fièvre|Virus|Hiver|Lit
+ETRE GRIPPE|Fièvre|Virus|Hiver|Contagion
 DECROCHER|Appel|Répondre|Main|Sonner
 INSPIRER|Souffle|Poumons|Plonger|Profond
 SE REQUINQUER|Reposer|Énergie|Récupérer|Manger
@@ -316,7 +316,7 @@ FAIRE TACHE|Ridicule|Honte|Lapin|Moche
 RESTER SEUL|Solitude|Tous partent|Vide|Abandon
 PEDALER|Vélo|Casque|Roues|Parc
 GRIFFONNER|Noter|Serveur|Carnet|Commande
-TOUR DE TAILLE|Mètre|Tailleur|Ruban|Taille
+TOUR DE TAILLE|Mètre|Tailleur|Ruban|Ceinture
 PULSATIONS|Poignet|Coeur|Médecin|Battements
 FRISSONNER|Grelotter|Hiver|Sans manteau|Gelé
 SUER|Transpirer|Été|Étouffer|Soleil
@@ -324,9 +324,9 @@ CREVER DE FAIM|Ventre|Sans nourriture|Pauvreté|Gargouiller
 PAGE TOURNEE|Oublier|Avancer|Livre|Nouvelle étape
 PASSER LA NUIT|Dormir|Hôtel|Maison|Jusquà demain
 FAUCHE|Problèmes|Argent|Stress|Pétrin
-SYMPA|Sympathique|Agréable|Amitié|Plaire
+SYMPA|Gentil|Agréable|Amitié|Plaire
 RELOU|Désagréable|Déplaire|Lourd|Grippe
-KO|Crevé|Sendormir|Canapé|Fatigué
+KO|Crevé|S'endormir|Canapé|Fatigué
 TUE MOUCHE|Tapette|Insecte|Ennui|Journal
 EPOUSE MOI|Bague|Mariage|Genou|Fiancée
 SOUHAIT|Étoile filante|Bougies|Génie|Puits
@@ -376,17 +376,17 @@ CHARLOTTE|Cheveux|Plastique|Eau|Hôtel
 SAVONNETTE|Lavabo|Mousse|Hygiène|Distributeur
 LINGETTES|Bébé|Humides|Nettoyer|Paquet
 PAPIER WC|WC|Hygiénique|Toilettes|Rouleau
-FILM ETIRABLE|Plastique|Emballer|Cuisine|Transparent
+FILM ETIRABLE|Plastique|Emballer|Cuisine|Rouleau
 EPLUCHURES|Pommes de terre|Peau|Cuisine|Poubelle
 GROS CARTON|Déménagement|Colis|Scotch|Chat
-POST IT|Note|Jaune|Coller|Rappel
+POST IT|Note|Jaune|Coller|Frigo
 EQUERRE|Règle|Triangle|Dessin|Angle
 SPECTACLE|Théâtre|École|Jouer|Parents
 PHOTO CLASSE|Remise|Photos|Élèves|Souvenir
 TOQUE|Diplôme|Lancer|Tête|Université
 REDOUBLER|Échouer|École|Encore|Année
 APPARITEUR|Concierge|Université|Clés|Couloir
-REUNION PROFS|Profs|Réunion|École|Directeur
+REUNION PROFS|Profs|Ordre du jour|École|Directeur
 GOLAZO|But|Incroyable|Lucarne|Cri
 SUR LE POTEAU|Cage|Montant|Presque|Ballon
 PEPINIERE|Jeunes|Club|Avenir|Football
@@ -409,7 +409,7 @@ FAIRE LE PITRE|Clown|Rire|Bêtises|Andouille
 FAIRE MAGIE|Magicien|Tour|Baguette|Chapeau
 EAUX VIVES|Rivière|Radeau|Pagaies|Rapides
 FAIRE DU SKI|Neige|Montagne|Skis|Piste
-FAIRE DU STOP|Route|Pouce|Voiture|Voyager
+FAIRE DU STOP|Route|Pouce|Voiture|Routard
 FAIRE ETAPE|Dormir|Hôtel|Sarrêter|Voyage
 ADDITIONNER|Chiffres|Calculette|Argent|Soustraire
 FAIRE LA PAIX|Câlin|Fin dispute|Pardon|Amis
@@ -418,12 +418,12 @@ CASER|Place|Espace|Écarter|Agenda
 SE POUSSER|Bouger|Espace|Canapé|Se serrer
 ACCROCHER|Amis|Bien sentendre|Connexion|Feeling
 COGNER|Taper|Poing|Table|Fort
-FAIRE PITIE|Tristesse|Pauvre|Chiot|Pitié
+FAIRE PITIE|Tristesse|Pauvre|Chiot|Compassion
 FAIRE RIRE|Drôle|Blague|Éclat|Rire
 TERRIFIER|Frayeur|Noir|Film|Monstre
 DEGOUTER|Dégoûtant|Cafard|Beurk|Répugner
 MEN FICHE|Indifférent|Égal|Hausser|Bof
-DONNER RAISON|Accepter|Avoir raison|Dispute|Céder
+DONNER RAISON|Accepter|Être d'accord|Dispute|Céder
 GUIDER|Aider|Avis|Sage|Recommander
 CONDOLEANCES|Enterrement|Désolé|Sympathie|Câlin
 REMONTER|Montre|Jouet|Tourner|Ancien
@@ -433,7 +433,7 @@ ASSUMER|Courageux|Responsable|Ne pas fuir|Affronter
 FAIRE SON SHOW|Attention|Ridicule|Exagérer|Scène
 OUI JE LE VEUX|Mariage|Accepter|Autel|Promesse
 PRENDRE GARDE|Prudence|Oeil|Danger|Doucement
-AVOIR ENVIE|Désirer|Vouloir|Envie|Avoir le goût
+AVOIR ENVIE|Désirer|Vouloir|Gourmandise|Souhait
 TOUX GRASSE|Toux|Gorge|Sirop|Rhume
 ATTACHEMENT|Aimer|Affection|Ami|Animal
 PISTONNE|Contacts|Boulot|Faveur|Piston
@@ -451,11 +451,11 @@ OCCUPE|Travail|Sans temps|Agenda|Toilettes
 FIN PRET|Préparé|Déjà|Habillé|Sortir
 DEBOUT|Levé|Jambes|Pas assis|Droit
 ASSIS|Chaise|Fesses|Se reposer|Canapé
-ALLONGE|Lit|Horizontal|Canapé|Repos
+ALLONGE|Lit|Horizontal|Canapé|Hamac
 ASSOUPI|Sommeil|Ronfler|Lit|Yeux fermés
 EN AVOIR MARRE|Fatigué|Assez|Ennui|Ras le bol
 ETOURDI|Bateau|Tourner|Nausée|Voiture
-AU REGIME|Salade|Kilos|Régime|Balance
+AU REGIME|Salade|Kilos|Maigrir|Diététicien
 EN DEUIL|Noir|Enterrement|Peine|Famille
 POUR DE FAUX|Plaisanter|Pas sérieux|Rire|Blague
 EN FORME|Salle de sport|Muscles|Sain|Sport
@@ -471,7 +471,7 @@ FAIRE LA MOUE|Gestes|Mimiques|Dégoût|Expression
 CHIPOTER|Problèmes|Excuses|Plaintes|Objections
 MEDIRE|Critiquer|Dénigrer|Ragot|Dos
 POSER LE PIED|Marcher|Entrer|Pas|Sol
-MODE SILENCE|Silence|Table|Vibrer|Portable
+MODE SILENCE|Discrétion|Table|Vibrer|Portable
 MITRAILLER|Appareil|Souvenir|Flash|Voyage
 FANFARONNER|Fierté|Frimer|Se pavaner|Fort
 TAILLER MINE|Crayon|Taille-crayon|Pointu|Copeaux
@@ -482,7 +482,7 @@ CLAQUEMENT|Doigts|Rythme|Main|Clac
 JOUER DU PIANO|Touches|Noir et blanc|Musique|Pianiste
 SALSA|Cuba|Couple|Hanches|Latino
 VALSER|Mariage|Tourner|Vienne|Trois temps
-CHANTER FAUX|Micro|Chanter|Écran|Paroles
+CHANTER FAUX|Micro|Fausse note|Écran|Paroles
 EMBOITER|Pièces|Puzzle|Table|Patience
 GRILLE SUDOKU|Chiffres|Cases|Crayon|Journal
 JOUER AU LOTO|Carton|Numéros|Ligne|Mamies
@@ -494,7 +494,7 @@ TOURON|Noël|Amande|Sucré|Décembre
 DECORTIQUER|Fruits de mer|Doigts|Noël|Crevettes
 DECAPSULER|Ouvre-boîte|Conserve|Anneau|Soda
 EAU COURANTE|Eau|Lavabo|Évier|Tourner
-LISTE COURSES|Courses|Papier|Noter|Supermarché
+LISTE COURSES|Penser à tout|Papier|Noter|Supermarché
 TOUT DROIT|Direction|Rue|Ne pas tourner|Devant
 TETE BAISSEE|Plonger|Piscine|Saut|Vite
 FAIRE DU THE|Théière|Eau chaude|Sachet|Infusion

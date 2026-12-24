@@ -240,7 +240,7 @@ ACUPUNTURA|Agulhas|China|Medicina|Pontos
 MANICURE|Unhas|Esmalte|Lixa|Mãos
 TATUAGEM|Tinta|Pele|Agulha|Desenho
 PIERCING|Orelha|Nariz|Argola|Furar
-ALUCINAÇÃO|Deserto|Ilusão|Calor|Água falsa
+ALUCINAÇÃO|Deserto|Ilusão|Calor|Ver coisas
 ABISMO|Profundo|Vazio|Queda|Escuro
 FIORDE|Noruega|Geleira|Mar|Montanhas
 COXILHA|Rio Grande do Sul|Colinas|Gaúcho|Capim
@@ -394,10 +394,10 @@ CAPÍTULO|Livro|Parte|Número|Título
 MARCADOR|Livro|Página|Ler|Fita
 PRENSA|Gutenberg|Livros|Tinta|Tipos
 DITONGO|Duas vogais|Som|Sílaba|Gramática
-CONSOANTE|Letra|B|Som|Vogal
+CONSOANTE|Letra|Sílaba|Som|Vogal
 HÍFEN|Traço|Palavra|Dividir|Composta
 PARÊNTESES|Sinal|Explicação|Abrir|Fechar
-CEDILHA|Ç|Sinal|Letra|Gramática
+CEDILHA|Diacrítico|Sinal|Letra|Gramática
 ASTERISCO|Estrela|Sinal|Nota|Teclado
 VERBO|Ação|Conjugar|Gramática|Infinitivo
 ANTÔNIMO|Contrário|Palavra|Oposto|Sinônimo
