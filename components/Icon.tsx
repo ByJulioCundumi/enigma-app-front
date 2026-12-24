@@ -3,8 +3,11 @@ import type { StyleProp, ViewStyle } from "react-native";
 import Svg, { Path } from "react-native-svg";
 
 import { ICON_BOX, ICON_PATHS } from "./iconPaths";
+import { EXTRA_PATHS } from "./iconPathsExtra";
 
-export type IconName = keyof typeof ICON_PATHS;
+const PATHS = { ...ICON_PATHS, ...EXTRA_PATHS };
+
+export type IconName = keyof typeof PATHS;
 
 type Props = { name: IconName; size: number; color: string; style?: StyleProp<ViewStyle> };
 
@@ -14,7 +17,7 @@ const VIEW_BOX = `0 0 ${ICON_BOX} ${ICON_BOX}`;
 export default memo(function Icon({ name, size, color, style }: Props) {
   return (
     <Svg width={size} height={size} viewBox={VIEW_BOX} style={style}>
-      <Path d={ICON_PATHS[name]} fill={color} />
+      <Path d={PATHS[name]} fill={color} />
     </Svg>
   );
 });

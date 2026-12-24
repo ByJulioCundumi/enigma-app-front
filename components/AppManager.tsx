@@ -16,7 +16,7 @@ export default function AppManager() {
   const musicEnabled = useAppSelector((s) => s.music.enabled);
   const cooldownEndsAt = useAppSelector((s) => s.energy.cooldownEndsAt);
   // Lo que se guarda en la nube: si cambia, se sube unos segundos después.
-  const level = useAppSelector((s) => s.progress.level);
+  const langs = useAppSelector((s) => s.progress.langs);
   const energy = useAppSelector((s) => s.energy.energy);
   const credited = useAppSelector((s) => s.energy.credited);
   const seen = useAppSelector((s) => s.tutorial.seen);
@@ -38,7 +38,7 @@ export default function AppManager() {
     dispatch(markCloudDirty());
     const timeout = setTimeout(() => dispatch(saveToCloud()), 5000);
     return () => clearTimeout(timeout);
-  }, [level, energy, credited, isVip, seen, dispatch]);
+  }, [langs, energy, credited, isVip, seen, dispatch]);
 
   useEffect(() => {
     if (!isVip) startAds((required) => dispatch(setPrivacyOptions(required)));

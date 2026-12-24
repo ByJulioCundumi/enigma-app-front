@@ -1,8 +1,12 @@
 import { LEGACY_VIP_GIFT, MAX_ENERGY } from "../data/energy.ts";
-import { isLanguage } from "../data/languages.ts";
+import { isLanguage, type LanguageCode } from "../data/languages.ts";
+import { freshProgress } from "../data/progress.ts";
 
-/** 1: formato de la versión 1.1. 2: orden propio de niveles, VIP sin energía ilimitada y compras de energía. */
-export const SAVE_VERSION = 2;
+/**
+ * 1: formato de la versión 1.1. 2: orden propio de niveles, VIP sin energía ilimitada y compras de energía.
+ * 3: cada idioma con su propio avance.
+ */
+export const SAVE_VERSION = 3;
 
 const whole = (value: unknown, fallback: number) =>
   typeof value === "number" && Number.isFinite(value) ? Math.max(0, Math.floor(value)) : fallback;
@@ -44,10 +48,26 @@ const toSecondVersion = (saved: any, seed: number) => {
   };
 };
 
-export const migrateSavedGame = (saved: any, seed = Math.floor(Math.random() * 2 ** 31)) => {
+/**
+ * Formato 2 → 3. El avance único pasa al idioma que se estaba usando; los demás empiezan de cero, con su propio orden.
+ * `fallback` es el idioma del teléfono, por si la partida era tan antigua que no guardaba ninguno.
+ */
+const toThirdVersion = (saved: any, seed: number, fallback: LanguageCode) => {
+  const language = isLanguage(saved.language?.language) ? saved.language.language : fallback;
+  const level = whole(saved.progress?.level, 0);
+  const mine = whole(saved.progress?.seed, seed);
+  const base = Math.min(whole(saved.progress?.base, 0), level);
+  return {
+    ...saved,
+    progress: { seed: mine, langs: level > 0 ? { [language]: { ...freshProgress(mine), level, base } } : {} },
+  };
+};
+
+export const migrateSavedGame = (saved: any, seed = Math.floor(Math.random() * 2 ** 31), fallback: LanguageCode = "en") => {
   if (!saved) return saved;
   const version = saved._persist?.version;
   if (version === SAVE_VERSION) return saved;
   const first = typeof version === "number" && version >= 1 ? saved : fromFirstVersion(saved);
-  return toSecondVersion(first, seed);
+  const second = version === 2 ? first : toSecondVersion(first, seed);
+  return toThirdVersion(second, seed, fallback);
 };

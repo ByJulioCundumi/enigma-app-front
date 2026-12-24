@@ -1,17 +1,18 @@
 import { useRouter } from "expo-router";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState, type ComponentRef } from "react";
 import { Image, StyleSheet, useWindowDimensions, View } from "react-native";
 import Animated, {
-  cancelAnimation, Easing, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
+  cancelAnimation, Easing, FadeIn, FadeInDown, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
 } from "react-native-reanimated";
 
 import Button from "@/components/Button";
 import LevelCard, { cardSize } from "@/components/LevelCard";
+import LogoIntro, { introPending, type Rect } from "@/components/LogoIntro";
 import Page from "@/components/Page";
 import CloudStatus from "@/components/CloudStatus";
 import Icon from "@/components/Icon";
 import Ribbon from "@/components/Ribbon";
-import TopBar from "@/components/TopBar";
+import TopBar, { TrophyButton } from "@/components/TopBar";
 import { colors } from "@/components/theme";
 import Txt from "@/components/Txt";
 import { ENERGY_COST } from "@/data/energy";
@@ -21,13 +22,18 @@ import { useText } from "@/i18n/useText";
 import { playEffect, setMusicTrack } from "@/services/sound";
 import { useAppActive } from "@/hooks/useAppActive";
 import { useAdDue } from "@/hooks/useAdDue";
+import { useHiddenClues } from "@/hooks/useHiddenClues";
+import { useProgress } from "@/hooks/useProgress";
 import { playInterstitial, spendEnergy } from "@/store/actions";
+import { openModal } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 
 /** Proporción del logo (alto / ancho). */
 const LOGO_RATIO = 300 / 1000;
 /** El anuncio que toca sale tras este rato en el inicio, no nada más llegar ni al volver de otra app. */
 const HOME_AD_DELAY_MS = 2000;
+/** Idiomas en los que ya se felicitó por completar el juego en esta sesión. */
+const congratulated = new Set<string>();
 
 export default function Home() {
   const t = useText();
@@ -36,12 +42,16 @@ export default function Home() {
   const { width, height } = useWindowDimensions();
   const language = useAppSelector((s) => s.language.language);
   const isVip = useAppSelector((s) => s.vip.isVip);
-  const progress = useAppSelector((s) => s.progress.level);
-  const completed = isGameCompleted(language, progress);
-  const seed = useAppSelector((s) => s.progress.seed);
-  const base = useAppSelector((s) => s.progress.base);
-  const level = getLevel(language, progress, { seed, base });
+  const progress = useProgress();
+  const completed = isGameCompleted(language, progress.level);
+  const level = getLevel(language, progress.level, progress);
+  const { hidden } = useHiddenClues(language, progress.seed, level.number);
   const leaving = useRef(false);
+  // Al abrir la app, las fichas de la pantalla de carga se convierten en el logo y lo demás aparece detrás.
+  const [intro, setIntro] = useState(introPending);
+  const [opening] = useState(intro);
+  const [logoRect, setLogoRect] = useState<Rect | null>(null);
+  const arrive = (delay: number) => (opening ? FadeInDown.delay(delay).duration(420) : undefined);
   const { ref: areaRef, area, onLayout } = useArea();
 
   const short = height < 700;
@@ -64,6 +74,17 @@ export default function Home() {
     return () => clearTimeout(timer);
   }, [isVip, active, busy, adDue, dispatch]);
 
+  // Juego completado en este idioma: se felicita una vez por sesión, tras el aviso del último logro.
+  const announcing = useAppSelector((s) => s.ui.unlocked.length > 0);
+  useEffect(() => {
+    if (!completed || intro || busy || announcing || !active || congratulated.has(language)) return;
+    const timer = setTimeout(() => {
+      congratulated.add(language);
+      dispatch(openModal("finished"));
+    }, 700);
+    return () => clearTimeout(timer);
+  }, [completed, intro, busy, announcing, active, language, dispatch]);
+
   const play = () => {
     if (leaving.current || completed) return;
     if (!dispatch(spendEnergy())) {
@@ -75,25 +96,33 @@ export default function Home() {
   };
 
   return (
-    <Page look="home">
+    <Page look="home" overlay={intro && <LogoIntro target={logoRect} onDone={() => setIntro(false)} />}>
       <TopBar />
       <View style={styles.body}>
-        <Logo width={logoWidth} top={Math.round(height * (short ? 0.025 : 0.045))} />
+        <Logo width={logoWidth} top={Math.round(height * (short ? 0.025 : 0.045))} hidden={intro} opening={opening} onPlace={setLogoRect} />
         <View ref={areaRef} style={styles.cardArea} onLayout={onLayout}>
           {area.height > 0 && (
-            <LevelCard
-              tilt
-              number={level.number}
-              clues={level.clues}
-              completed={completed}
-              width={card.width}
-              height={card.height}
-            />
+            <Animated.View entering={arrive(620)}>
+              <LevelCard
+                tilt
+                number={level.number}
+                clues={level.clues}
+                completed={completed}
+                hidden={hidden}
+                width={card.width}
+                height={card.height}
+              />
+            </Animated.View>
           )}
         </View>
-        <View style={[styles.bottom, { gap: short ? 10 : 14 }]}>
-          {!completed && (
+        <Animated.View entering={arrive(780)} style={[styles.bottom, { gap: short ? 10 : 14 }]}>
+          {completed ? (
+            <TrophyButton />
+          ) : (
             <View style={styles.levelRow}>
+              <View style={styles.trophy}>
+                <TrophyButton />
+              </View>
               <Ribbon small={short} label={t("levelLabel")} number={level.number} />
               {/* Aviso de progreso sin guardar en la nube, junto al nivel (sin descentrarlo). */}
               <View style={styles.cloud}>
@@ -102,40 +131,61 @@ export default function Home() {
             </View>
           )}
           <View style={styles.play}>
-            <Button big label={t("play")} cost={ENERGY_COST} disabled={completed} onPress={play} />
+            {completed ? (
+              <Button big label={t("playAgain")} onPress={() => dispatch(openModal("finished"))} />
+            ) : (
+              <Button big label={t("play")} cost={ENERGY_COST} onPress={play} />
+            )}
           </View>
           <View style={styles.cta}>
             <Icon name="hint" size={20} color={colors.sky} />
             <Txt style={styles.ctaText}>{t("homeHint")}</Txt>
           </View>
-        </View>
+        </Animated.View>
       </View>
     </Page>
   );
 }
 
+type LogoProps = {
+  width: number;
+  top: number;
+  /** Mientras dura la entrada, el logo lo dibuja LogoIntro en este mismo sitio. */
+  hidden: boolean;
+  opening: boolean;
+  onPlace: (rect: Rect) => void;
+};
+
 /** Logo con el lema debajo, flotando suavemente. */
-function Logo({ width, top }: { width: number; top: number }) {
+function Logo({ width, top, hidden, opening, onPlace }: LogoProps) {
   const t = useText();
   const float = useSharedValue(0);
 
   useEffect(() => {
+    if (hidden) return;
     float.set(withRepeat(withTiming(1, { duration: 2800, easing: Easing.inOut(Easing.sin) }), -1, true));
     return () => cancelAnimation(float);
-  }, [float]);
+  }, [float, hidden]);
 
-  // Sube y baja unos pocos píxeles, despacio: se nota vivo sin distraer.
-  const style = useAnimatedStyle(() => ({ transform: [{ translateY: -5 + float.get() * 10 }] }));
+  const place = useRef<ComponentRef<typeof View>>(null);
+  const measure = () => place.current?.measureInWindow((x, y) => onPlace({ x, y, width }));
+
+  // Sube y baja unos pocos píxeles, despacio: se nota vivo sin distraer. Sale de su sitio exacto, donde lo deja la entrada.
+  const style = useAnimatedStyle(() => ({ transform: [{ translateY: -float.get() * 8 }] }));
 
   return (
     <Animated.View style={[styles.logo, { marginTop: top }, style]} accessible accessibilityRole="image" accessibilityLabel="Enigma">
-      <Image
-        source={require("@/assets/images/logo.webp")}
-        style={{ width, height: width * LOGO_RATIO }}
-        resizeMode="contain"
-        fadeDuration={0}
-      />
-      <Txt style={styles.tagline}>{t("whatWord")}</Txt>
+      <View ref={place} onLayout={measure} collapsable={false}>
+        <Image
+          source={require("@/assets/images/logo.webp")}
+          style={{ width, height: width * LOGO_RATIO, opacity: hidden ? 0 : 1 }}
+          resizeMode="contain"
+          fadeDuration={0}
+        />
+      </View>
+      <Animated.View entering={opening ? FadeIn.delay(1300).duration(400) : undefined}>
+        <Txt style={styles.tagline}>{t("whatWord")}</Txt>
+      </Animated.View>
     </Animated.View>
   );
 }
@@ -143,6 +193,7 @@ function Logo({ width, top }: { width: number; top: number }) {
 const styles = StyleSheet.create({
   cta: { flexDirection: "row", alignItems: "center", gap: 8 },
   levelRow: { justifyContent: "center" },
+  trophy: { position: "absolute", right: "100%", top: 0, bottom: 0, marginRight: 12, justifyContent: "center" },
   cloud: { position: "absolute", left: "100%", top: 0, bottom: 0, marginLeft: 6, justifyContent: "center" },
   ctaText: { color: colors.sky, fontSize: 16, fontWeight: "900" },
   body: { flex: 1, width: "100%", maxWidth: 560, alignSelf: "center", alignItems: "center" },

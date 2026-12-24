@@ -114,7 +114,7 @@ const QUESTION: [string, number[]][] = [
 ];
 
 /** Los comandos de un «?» ya llevados a (x, y), escalados a `side` y girados sobre su centro: sin transformaciones. */
-const questionAt = (x: number, y: number, side: number, degrees: number) => {
+export const questionAt = (x: number, y: number, side: number, degrees: number) => {
   const a = (degrees * Math.PI) / 180;
   const k = side / 100;
   const cos = Math.cos(a);

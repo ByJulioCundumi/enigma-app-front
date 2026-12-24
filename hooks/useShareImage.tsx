@@ -1,19 +1,18 @@
 import * as Sharing from "expo-sharing";
-import { useEffect, useRef, useState, type ComponentProps, type ComponentRef, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ComponentRef, type ReactNode } from "react";
 import { StyleSheet, View } from "react-native";
 import { captureRef } from "react-native-view-shot";
 
-import ShareCard from "@/components/ShareCard";
+import ShareCard, { type ShareContent } from "@/components/ShareCard";
 
-type CardProps = Omit<ComponentProps<typeof ShareCard>, "onReady" | "ref">;
-type Job = { card: CardProps; title: string; fallback: () => void };
+type Job = { content: ShareContent; title: string; fallback: () => void };
 
 /**
  * Compartir como publicación: monta la tarjeta invisible, la guarda a 1080 × 1350 y abre el menú de compartir.
  * Si no se puede compartir una imagen (web, sin app que la reciba…) llama a `fallback` (compartir texto).
  * `stage` hay que dibujarlo en la pantalla o ventana que comparte.
  */
-export function useShareImage(): { share: (card: CardProps, title: string, fallback: () => void) => void; stage: ReactNode } {
+export function useShareImage(): { share: (content: ShareContent, title: string, fallback: () => void) => void; stage: ReactNode } {
   const ref = useRef<ComponentRef<typeof View>>(null);
   const [job, setJob] = useState<Job | null>(null);
   const started = useRef(false);
@@ -51,15 +50,15 @@ export function useShareImage(): { share: (card: CardProps, title: string, fallb
     return () => clearTimeout(timeout);
   });
 
-  const share = (card: CardProps, title: string, fallback: () => void) => {
+  const share = (content: ShareContent, title: string, fallback: () => void) => {
     if (job) return;
     started.current = false;
-    setJob({ card, title, fallback });
+    setJob({ content, title, fallback });
   };
 
   const stage = job ? (
     <View style={styles.stage} pointerEvents="none">
-      <ShareCard ref={ref} {...job.card} onReady={send} />
+      <ShareCard ref={ref} content={job.content} onReady={send} />
     </View>
   ) : null;
 

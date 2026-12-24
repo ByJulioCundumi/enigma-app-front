@@ -7,10 +7,15 @@ import Animated, {
 import { useText } from "@/i18n/useText";
 import { playEffect } from "@/services/sound";
 import Icon, { type IconName } from "./Icon";
+import Pulse from "./Pulse";
 import Txt from "./Txt";
 import { colors, formatCost } from "./theme";
 
+export type ActionName = "clear" | "hint" | "time" | "share";
+
 type Props = {
+  /** En el tutorial: el único botón que se puede tocar, que además brilla; null, ninguno. */
+  only?: ActionName | null;
   /** Precio actual de la pista y del tiempo extra (se duplican con cada uso). */
   hintCost: number;
   timeCost: number;
@@ -33,14 +38,15 @@ const LOOKS = {
 } as const;
 
 /** Borrar, pista, más tiempo y compartir: cuatro botones iguales, con su nombre y, si cuestan energía, el precio en la esquina. */
-export default function GameActions({ hintCost, timeCost, disabled, hintDisabled, onClear, onHint, onAddTime, onShare }: Props) {
+export default function GameActions({ only, hintCost, timeCost, disabled, hintDisabled, onClear, onHint, onAddTime, onShare }: Props) {
   const t = useText();
+  const off = (name: ActionName) => disabled || (only !== undefined && only !== name);
   return (
     <View style={styles.row}>
-      <Action look="soft" icon="clearAll" label={t("clear")} disabled={disabled} onPress={onClear} />
-      <Action look="gold" icon="hint" label={t("hint")} cost={hintCost} disabled={disabled || hintDisabled} onPress={onHint} />
-      <Action look="green" icon="addTime" label={t("moreTime")} cost={timeCost} disabled={disabled} onPress={onAddTime} />
-      <Action alive look="soft" icon="share" label={t("shareShort")} hint={t("shareLevel")} disabled={disabled} onPress={onShare} />
+      <Action look="soft" icon="clearAll" label={t("clear")} glow={only === "clear"} disabled={off("clear")} onPress={onClear} />
+      <Action look="gold" icon="hint" label={t("hint")} cost={hintCost} glow={only === "hint"} disabled={off("hint") || hintDisabled} onPress={onHint} />
+      <Action look="green" icon="addTime" label={t("moreTime")} cost={timeCost} glow={only === "time"} disabled={off("time")} onPress={onAddTime} />
+      <Action alive look="soft" icon="share" label={t("shareShort")} hint={t("shareLevel")} glow={only === "share"} disabled={off("share")} onPress={onShare} />
     </View>
   );
 }
@@ -55,10 +61,12 @@ type ActionProps = {
   disabled?: boolean;
   /** Late despacio y balancea el icono para llamar la atención. */
   alive?: boolean;
+  /** El tutorial pide tocarlo. */
+  glow?: boolean;
   onPress: () => void;
 };
 
-function Action({ look, icon, label, hint, cost, disabled, alive, onPress }: ActionProps) {
+function Action({ look, icon, label, hint, cost, disabled, alive, glow, onPress }: ActionProps) {
   const { face, edge, ink } = LOOKS[look];
   const moving = !!alive && !disabled;
   const beat = useSharedValue(0);
@@ -88,7 +96,7 @@ function Action({ look, icon, label, hint, cost, disabled, alive, onPress }: Act
         playEffect("wind");
         onPress();
       }}
-      style={[styles.edge, { backgroundColor: edge }, disabled && styles.off, beatStyle]}
+      style={[styles.edge, { backgroundColor: edge }, disabled && styles.off, glow && styles.glow, beatStyle]}
     >
       {({ pressed }) => (
         <>
@@ -108,6 +116,7 @@ function Action({ look, icon, label, hint, cost, disabled, alive, onPress }: Act
               </Txt>
             </View>
           )}
+          {glow && <Pulse radius={18} />}
         </>
       )}
     </AnimatedPressable>
@@ -119,6 +128,7 @@ const styles = StyleSheet.create({
   row: { flexDirection: "row", gap: 9, width: "100%", paddingTop: 4 },
   edge: { flex: 1, borderRadius: 18, paddingBottom: 4 },
   off: { opacity: 0.5 },
+  glow: { zIndex: 5 },
   face: {
     height: 52, alignItems: "center", justifyContent: "center", gap: 1, paddingHorizontal: 5, borderRadius: 18, borderWidth: 1.5,
     borderColor: "#ffffff40",

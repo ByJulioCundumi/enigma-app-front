@@ -35,6 +35,27 @@ class PlayGamesModule : Module() {
       }
     }
 
+    AsyncFunction("player") { promise: Promise ->
+      val activity = ready(promise) ?: return@AsyncFunction
+      PlayGames.getPlayersClient(activity).currentPlayer
+        .addOnSuccessListener { player ->
+          promise.resolve(mapOf("id" to player.playerId, "name" to player.displayName))
+        }
+        .addOnFailureListener { promise.resolve(null) }
+    }
+
+    // El SDK no permite cerrar sesión ni cambiar de cuenta desde el juego: se hace en Play Store.
+    AsyncFunction("openPlayStore") {
+      val activity = appContext.currentActivity
+      val intent = activity?.packageManager?.getLaunchIntentForPackage("com.android.vending")
+      try {
+        if (intent != null) activity.startActivity(intent)
+        intent != null
+      } catch (e: Exception) {
+        false
+      }
+    }
+
     AsyncFunction("load") { name: String, promise: Promise ->
       val activity = ready(promise) ?: return@AsyncFunction
       val client = PlayGames.getSnapshotsClient(activity)

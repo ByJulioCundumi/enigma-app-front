@@ -6,10 +6,13 @@ import Animated, {
   ZoomIn,
 } from "react-native-reanimated";
 
+import Pulse from "./Pulse";
 import Tile from "./Tile";
 import Txt from "./Txt";
+import { colors } from "./theme";
 
-export type Key = { letter: string; used: boolean };
+/** `removed`: la descartó una pista porque no está en la palabra; se ve apagada y no se puede tocar. `hinted`: la puso una pista. */
+export type Key = { letter: string; used: boolean; removed?: boolean; hinted?: boolean };
 
 type Props = {
   rows: Key[][];
@@ -18,10 +21,14 @@ type Props = {
   /** Alto máximo de cada tecla (pantallas bajas). */
   maxKeyHeight?: number;
   disabled?: boolean;
+  /** En el tutorial: la tecla (contando desde la primera) que hay que tocar. */
+  glow?: number;
   onPressKey: (row: number, col: number) => void;
 };
 
 const GAP = 6;
+/** Las letras descartadas: se leen, pero está claro que ya no cuentan. */
+const OFF_OPACITY = 0.42;
 /** Relleno y borde de la bandeja: GameRoom los descuenta del ancho de las teclas. */
 export const TRAY_PADDING = 10;
 export const TRAY_BORDER = 2;
@@ -30,7 +37,7 @@ export const TRAY_BORDER = 2;
  * Teclado de fichas blancas: al empezar el nivel caen una tras otra; al usar una deja su hueco con la letra en sombra,
  * para saber cuál falta, y al devolverla vuelve con un saltito.
  */
-export default function GameKeyboard({ rows, width, maxKeyHeight = 54, disabled, onPressKey }: Props) {
+export default function GameKeyboard({ rows, width, maxKeyHeight = 54, disabled, glow = -1, onPressKey }: Props) {
   const perRow = Math.max(8, ...rows.map((r) => r.length));
   const keyWidth = Math.max(26, Math.min(52, (Math.min(width, 500) + GAP) / perRow - GAP));
   const keyHeight = Math.max(32, Math.min(keyWidth * 1.12, maxKeyHeight));
@@ -48,23 +55,26 @@ export default function GameKeyboard({ rows, width, maxKeyHeight = 54, disabled,
   return (
     <View style={styles.container}>
       {rows.map((row, r) => (
-        <View key={r} style={styles.row}>
+        <View key={r} style={[styles.row, glow >= 0 && row.includes(rows.flat()[glow]) && styles.top]}>
           {row.map((key, c) => {
             const order = index++;
+            if (key.removed) return <OffKey key={`${r}-${c}-off`} letter={key.letter} width={keyWidth} height={keyHeight} />;
             return key.used ? (
               <Animated.View
                 key={`${r}-${c}-hole`}
                 entering={FadeIn.duration(180)}
                 accessibilityElementsHidden
-                style={[styles.hole, { width: keyWidth, height: keyHeight, borderRadius: radius }]}
+                style={[styles.hole, key.hinted && styles.top, { width: keyWidth, height: keyHeight, borderRadius: radius }]}
               >
                 <Txt allowFontScaling={false} style={[styles.ghost, { fontSize: Math.min(keyWidth, keyHeight) * 0.46 }]}>
                   {key.letter}
                 </Txt>
+                {key.hinted && <RisingKey letter={key.letter} width={keyWidth} height={keyHeight} />}
               </Animated.View>
             ) : (
               <Animated.View
                 key={`${r}-${c}-key`}
+                style={order === glow && styles.top}
                 entering={
                   intro
                     ? ZoomIn.delay(order * 22).duration(260).easing(Easing.out(Easing.back(2)))
@@ -80,12 +90,68 @@ export default function GameKeyboard({ rows, width, maxKeyHeight = 54, disabled,
                 >
                   <Tile flat size={keyWidth} height={keyHeight} letter={key.letter} />
                 </Pressable>
+                {order === glow && <Pulse radius={radius} />}
               </Animated.View>
             );
           })}
         </View>
       ))}
     </View>
+  );
+}
+
+/** Una letra que descartó la pista: dice que no con la cabeza, en rojo, y se queda en su sitio apagada y tachada con una X. Ya no se puede tocar. */
+function OffKey({ letter, width, height }: { letter: string; width: number; height: number }) {
+  const time = useSharedValue(0);
+  useEffect(() => {
+    time.set(withTiming(1, { duration: 760, easing: Easing.linear }));
+  }, [time]);
+  const body = useAnimatedStyle(() => {
+    const p = time.get();
+    const shake = Math.min(1, p / 0.6);
+    const off = Math.max(0, (p - 0.55) / 0.45);
+    return {
+      opacity: 1 - off * (1 - OFF_OPACITY),
+      transform: [{ translateX: Math.sin(shake * Math.PI * 6) * (1 - shake) * 6 }, { scale: 1 + Math.sin(shake * Math.PI) * 0.1 - off * 0.06 }],
+    };
+  });
+  // El rojo aparece enseguida y se va mientras la tecla se apaga.
+  const red = useAnimatedStyle(() => ({ opacity: Math.max(0, Math.min(1, time.get() * 12, (1 - time.get()) / 0.4)) }));
+  // Los dos trazos de la X, uno detrás de otro. Van fuera de la tecla para que no se apaguen con ella.
+  const first = useAnimatedStyle(() => ({ transform: [{ rotate: "45deg" }, { scaleX: Math.max(0, Math.min(1, (time.get() - 0.5) / 0.22)) }] }));
+  const second = useAnimatedStyle(() => ({ transform: [{ rotate: "-45deg" }, { scaleX: Math.max(0, Math.min(1, (time.get() - 0.72) / 0.22)) }] }));
+  const small = Math.min(width, height);
+  const stroke = { width: small * 0.78, height: Math.max(2.5, small * 0.075), borderRadius: small * 0.04 };
+  return (
+    <View accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+      <Animated.View style={body}>
+        <Tile flat size={width} height={height} letter={letter} />
+        <Animated.View style={[styles.over, red]}>
+          <Tile flat look="red" size={width} height={height} letter={letter} />
+        </Animated.View>
+      </Animated.View>
+      <View style={styles.cross} pointerEvents="none">
+        <Animated.View style={[styles.stroke, stroke, first]} />
+        <Animated.View style={[styles.stroke, stroke, second]} />
+      </View>
+    </View>
+  );
+}
+
+/** La tecla de la letra que puso la pista: se vuelve dorada y sube hacia la palabra; queda su hueco. */
+function RisingKey({ letter, width, height }: { letter: string; width: number; height: number }) {
+  const rise = useSharedValue(0);
+  useEffect(() => {
+    rise.set(withTiming(1, { duration: 380, easing: Easing.in(Easing.quad) }));
+  }, [rise]);
+  const style = useAnimatedStyle(() => {
+    const p = rise.get();
+    return { opacity: 1 - p, transform: [{ translateY: -p * height * 1.3 }, { scale: 1 + Math.sin(p * Math.PI) * 0.25 }] };
+  });
+  return (
+    <Animated.View pointerEvents="none" style={[styles.over, style]}>
+      <Tile flat look="gold" size={width} height={height} letter={letter} />
+    </Animated.View>
   );
 }
 
@@ -143,6 +209,10 @@ const styles = StyleSheet.create({
     alignItems: "center", justifyContent: "center", backgroundColor: "#06154d99", borderWidth: 1.5, borderColor: "#9cbcff26",
     borderTopColor: "#00000040", borderTopWidth: 2.5,
   },
+  over: { position: "absolute", left: 0, top: 0 },
+  top: { zIndex: 1 },
+  cross: { position: "absolute", left: 0, right: 0, top: 0, bottom: 0, alignItems: "center", justifyContent: "center" },
+  stroke: { position: "absolute", backgroundColor: colors.red },
   ghost: { color: "#c6d8ff47", fontWeight: "900" },
   // Al pulsar, la ficha se encoge un poco y se hunde sobre su canto.
   pressed: { transform: [{ translateY: 2 }, { scale: 0.94 }] },

@@ -12,6 +12,9 @@ text{font:400 214px "Arial Rounded MT Bold","Segoe UI Black",sans-serif}
 <svg id="logo" width="1000" height="300" viewBox="0 0 1000 300"></svg>
 <script>
 const svg = document.getElementById("logo");
+// ?solo=0..5: una sola letra en su sitio (piezas de la animación de entrada, components/LogoIntro.tsx).
+const pieza = new URLSearchParams(location.search).get("solo");
+const solo = pieza === null ? null : Number(pieza);
 const NAVY = "#14256e";
 const BASE = 226, DEPTH = 16, GAP = 8, LUPA_W = 118, LUPA_GAP = 18;
 
@@ -81,9 +84,8 @@ svg.innerHTML = `<defs>
     </filter>
   </defs>
   <g transform="translate(500 150) scale(${k}) translate(-500 -150)">
-    ${parts.filter((p) => p.l).map(letra).join("")}
-    ${lupa}
-    ${destello(lx + RING + 20, cy - RING + 2, 18)}
-    ${destello(parts[5].cx + parts[5].w / 2 + 10, 70, 14)}
+    ${solo === null ? parts.filter((p) => p.l).map(letra).join("") : parts[solo].l ? letra(parts[solo]) : ""}
+    ${solo === null || solo === 2 ? lupa : ""}
+    ${solo === null ? destello(lx + RING + 20, cy - RING + 2, 18) + destello(parts[5].cx + parts[5].w / 2 + 10, 70, 14) : ""}
   </g>`;
 </script>

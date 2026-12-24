@@ -1,11 +1,12 @@
-import { memo, useEffect, useRef, useState } from "react";
-import { Animated, Easing, StyleSheet, View } from "react-native";
+import { memo, useEffect } from "react";
+import { StyleSheet, View } from "react-native";
 import Reanimated, {
   cancelAnimation, Easing as REasing, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
 } from "react-native-reanimated";
 import Svg, { Circle, Path } from "react-native-svg";
 
 import { useText } from "@/i18n/useText";
+import ClueCard from "./ClueCard";
 import Star from "./Star";
 import Tile from "./Tile";
 import Txt from "./Txt";
@@ -15,6 +16,12 @@ type Props = {
   number: number;
   clues: readonly string[];
   completed?: boolean;
+  /** Pistas boca abajo; en la partida se tocan para voltearlas. */
+  hidden?: readonly number[];
+  onReveal?: (clue: number) => void;
+  revealPrice?: number;
+  /** En el tutorial: la pista oculta que hay que tocar. */
+  glow?: number;
   /** Inclinado, como el tablero de la portada de Focus. */
   tilt?: boolean;
   /** Espacio libre arriba, dentro del tablero (para la cinta del nivel). */
@@ -42,7 +49,7 @@ export const wordSize = (clue: string, size: number, width: number) => {
   return Math.max(10, Math.min(size, width / (longest * 0.62)));
 };
 
-export default memo(function LevelCard({ number, clues, completed, tilt, inset = 0, width, height }: Props) {
+export default memo(function LevelCard({ number, clues, completed, hidden, onReveal, revealPrice, glow, tilt, inset = 0, width, height }: Props) {
   const t = useText();
   const pad = Math.max(10, width * 0.045);
   const gap = Math.max(10, width * 0.04);
@@ -58,36 +65,6 @@ export default memo(function LevelCard({ number, clues, completed, tilt, inset =
     { x: pad, y: top + boxHeight + gap },
   ];
 
-  // Cada pista guarda en qué hueco está; al cambiar de nivel giran una posición.
-  const order = useRef([0, 1, 2, 3]);
-  const [animated] = useState(() => positions.map((p) => new Animated.ValueXY(p)));
-  const previous = useRef(number);
-
-  // Si cambia el tamaño de la pantalla, las pistas se recolocan sin animación.
-  useEffect(() => {
-    order.current.forEach((item, slot) => animated[item].setValue(positions[slot]));
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [width, height]);
-
-  useEffect(() => {
-    if (previous.current === number) return;
-    previous.current = number;
-    const prev = order.current;
-    const next = [prev[3], prev[0], prev[1], prev[2]];
-    order.current = next;
-    Animated.parallel(
-      next.map((item, slot) =>
-        Animated.timing(animated[item], {
-          toValue: positions[slot],
-          duration: 900,
-          easing: Easing.inOut(Easing.ease),
-          useNativeDriver: true,
-        })
-      )
-    ).start();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [number]);
-
   return (
     <View style={[styles.board, { width, height }, tilt && styles.tilt]}>
       {completed ? (
@@ -102,9 +79,17 @@ export default memo(function LevelCard({ number, clues, completed, tilt, inset =
         clues.slice(0, 4).map((clue, index) => {
           const look = CLUE_LOOKS[index];
           return (
-            <Animated.View
-              key={index}
-              style={[styles.clue, { transform: [{ translateX: animated[index].x }, { translateY: animated[index].y }] }]}
+            // Con la palabra en la clave, un nivel nuevo reparte las cartas otra vez: boca abajo y volteándose.
+            <ClueCard
+              key={`${number}-${index}-${clue}`}
+              {...positions[index]}
+              width={boxWidth}
+              height={boxHeight}
+              turn={index}
+              hidden={hidden?.includes(index) ?? false}
+              onReveal={onReveal && (() => onReveal(index))}
+              price={revealPrice}
+              glow={glow === index}
             >
               <Tile size={boxWidth} height={boxHeight} look={look}>
                 <View style={styles.mark}>
@@ -121,7 +106,7 @@ export default memo(function LevelCard({ number, clues, completed, tilt, inset =
                   </Txt>
                 </View>
               </Tile>
-            </Animated.View>
+            </ClueCard>
           );
         })
       )}
@@ -169,7 +154,6 @@ const styles = StyleSheet.create({
     borderRadius: 30, backgroundColor: colors.well, borderWidth: 2.5, borderColor: "#ffffff2e",
   },
   tilt: { transform: [{ rotate: "-3deg" }] },
-  clue: { position: "absolute", left: 0, top: 0 },
   center: { ...StyleSheet.absoluteFill, justifyContent: "center", alignItems: "center", zIndex: 100 },
   congrats: { ...StyleSheet.absoluteFill, justifyContent: "center", alignItems: "center", padding: 20, gap: 10 },
   congratsTitle: { fontSize: 26, fontWeight: "900", color: colors.text, textAlign: "center" },

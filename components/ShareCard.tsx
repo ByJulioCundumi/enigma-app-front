@@ -1,166 +1,294 @@
 import { LinearGradient } from "expo-linear-gradient";
-import type { ComponentRef, Ref } from "react";
+import type { ComponentRef, ReactNode, Ref } from "react";
 import { Image, StyleSheet, View } from "react-native";
 import QRCode from "react-native-qrcode-svg";
-import Svg, { G, Rect } from "react-native-svg";
+import Svg, { Defs, Path, RadialGradient, Rect, Stop } from "react-native-svg";
 
+import type { Achievement } from "@/data/achievements";
+import { LANGUAGES, type LanguageCode } from "@/data/languages";
+import { useAchievementTitle } from "@/hooks/useAchievementTitle";
+import { useText } from "@/i18n/useText";
 import { STORE_URL } from "@/services/share";
-import { Lens, wordSize } from "./LevelCard";
+import ClueBack from "./ClueBack";
+import { FLAGS } from "./flags";
+import { Lens } from "./LevelCard";
 import LevelMedal from "./LevelMedal";
+import Medal, { TIERS } from "./Medal";
+import { questionAt } from "./Page";
 import Tile from "./Tile";
 import Txt from "./Txt";
-import { colors, gradients } from "./theme";
+import { colors } from "./theme";
 
 /** Tamaño de la tarjeta en puntos; se guarda a 1080 × 1350 (4:5, el formato de una publicación). */
 export const SHARE_WIDTH = 360;
 export const SHARE_HEIGHT = 450;
 const LOGO_RATIO = 300 / 1000;
+const FOOTER = 72;
 
-type Props = {
-  /** El nivel del jugador, que va en la ficha del centro. Sin él (la imagen del juego en general), lleva el «?». */
-  level?: number;
-  clues: readonly string[];
-  /** Cuántas letras tiene la respuesta: se dibujan las casillas vacías, nunca la palabra. */
-  letters: number;
-  question: string;
-  footer: string;
-  onReady: () => void;
-  ref?: Ref<ComponentRef<typeof View>>;
-};
+export type ShareContent =
+  | {
+      /** `level`: el reto del jugador, con su número en la ficha del centro. `game`: el juego en general, con el «?». */
+      kind: "level" | "game";
+      level?: number;
+      clues: readonly string[];
+      /** Cuántas letras tiene la respuesta: se dibujan las casillas vacías, nunca la palabra. */
+      letters: number;
+    }
+  | { kind: "achievement"; achievement: Achievement; language: LanguageCode };
 
-/** Pared de fichas inclinada, la misma idea que el fondo de la app pero quieta. */
-function Wall() {
-  const cell = 74;
-  const side = cell * 0.78;
-  const rects = [];
-  for (let r = -2; r < 9; r++)
-    for (let c = -2; c < 7; c++)
-      rects.push(
-        <Rect
-          key={`${r}-${c}`}
-          x={c * cell + (r % 2 ? cell / 2 : 0)}
-          y={r * cell}
-          width={side}
-          height={side}
-          rx={side * 0.26}
-          fill="none"
-          stroke="#fff"
-          strokeWidth={2.5}
-          strokeOpacity={Math.max(0.02, 0.08 - r * 0.006)}
-        />
-      );
+type Props = { content: ShareContent; onReady: () => void; ref?: Ref<ComponentRef<typeof View>> };
+
+const SKIES = {
+  level: ["#57a0ff", "#2b68fa", "#1a43cf", "#0d2589"],
+  game: ["#a06bff", "#6d3bf0", "#3f2bd0", "#141f86"],
+  achievement: ["#3fb6ff", "#2a6ef0", "#1a43cf", "#0d2589"],
+} as const;
+
+/** El fondo del juego, quieto: signos «?» en diagonal, y una luz detrás de lo importante. */
+function Backdrop({ glow, y }: { glow: string; y: number }) {
+  const cell = 66;
+  let d = "";
+  for (let r = -1; r < 8; r++)
+    for (let c = -1; c < 7; c++) d += questionAt(c * cell + (r % 2 ? cell / 2 : 0), r * cell, 46, (r + c) % 2 ? 14 : -14);
   return (
     <Svg width={SHARE_WIDTH} height={SHARE_HEIGHT} style={StyleSheet.absoluteFill}>
-      <G transform={`rotate(-14 ${SHARE_WIDTH / 2} ${SHARE_HEIGHT / 2})`}>
-        {rects}
-      </G>
+      <Defs>
+        <RadialGradient id="share-glow" cx="50%" cy={`${(y / SHARE_HEIGHT) * 100}%`} rx="62%" ry="50%">
+          <Stop offset="0" stopColor={glow} stopOpacity={0.75} />
+          <Stop offset="1" stopColor={glow} stopOpacity={0} />
+        </RadialGradient>
+      </Defs>
+      <Path d={d} fill="none" stroke="#fff" strokeWidth={7} strokeLinecap="round" strokeLinejoin="round" strokeOpacity={0.08} />
+      <Rect width={SHARE_WIDTH} height={SHARE_HEIGHT} fill="url(#share-glow)" />
     </Svg>
   );
 }
 
-/**
- * Imagen del desafío para compartir como publicación: logo, la pregunta, las cuatro pistas con el nivel en el centro, las casillas de la
- * respuesta vacías y un QR a Google Play. Se dibuja fuera de la vista y se captura con react-native-view-shot.
- */
-export default function ShareCard({ level, clues, letters, question, footer, onReady, ref }: Props) {
-  const board = 324;
-  const gap = 8;
-  const tileWidth = (board - gap * 3) / 2;
-  const tileHeight = 82;
-  const count = Math.max(letters, 1);
-  const slot = Math.min(32, (board - (count - 1) * 5) / count);
-
+/** Rayos detrás de la medalla: 12 cuñas que salen del centro. */
+function Rays({ size, color }: { size: number; color: string }) {
+  let d = "";
+  for (let i = 0; i < 12; i++) {
+    const a = (i * Math.PI) / 6;
+    const p = (angle: number) => `${(50 + Math.cos(angle) * 50).toFixed(1)} ${(50 + Math.sin(angle) * 50).toFixed(1)}`;
+    d += `M50 50L${p(a - 0.13)}L${p(a + 0.13)}Z`;
+  }
   return (
-    <View ref={ref} collapsable={false} style={styles.card}>
-      <LinearGradient colors={gradients.home} locations={[0, 0.35, 0.7, 1]} style={StyleSheet.absoluteFill} />
-      <Wall />
+    <Svg width={size} height={size} viewBox="0 0 100 100" style={styles.rays}>
+      <Defs>
+        <RadialGradient id="share-rays" gradientUnits="userSpaceOnUse" cx={50} cy={50} rx={50} ry={50}>
+          <Stop offset="0.3" stopColor={color} stopOpacity={0.6} />
+          <Stop offset="1" stopColor={color} stopOpacity={0} />
+        </RadialGradient>
+      </Defs>
+      <Path d={d} fill="url(#share-rays)" />
+    </Svg>
+  );
+}
 
-      {/* Arriba solo el logo y la pregunta: el resto del espacio es para las pistas. */}
-      <Image
-        source={require("@/assets/images/logo.webp")}
-        style={styles.logo}
-        resizeMode="contain"
-        fadeDuration={0}
-        onLoad={onReady}
-      />
-      <Txt allowFontScaling={false} style={styles.question} numberOfLines={1} adjustsFontSizeToFit>
-        {question}
+/** Lo que ocupa un texto, en múltiplos de su tamaño: el cirílico es más ancho y el chino, japonés y coreano, casi el doble. */
+const textWidth = (text: string) =>
+  Array.from(text).reduce((sum, ch) => {
+    const code = ch.codePointAt(0)!;
+    return sum + (code > 0x2e80 ? 1.02 : code > 0x3ff ? 0.68 : /[MW]/i.test(ch) ? 0.9 : 0.61);
+  }, 0);
+/** El tamaño al que un texto cabe en una línea. */
+const oneLine = (text: string, size: number, width: number) => Math.min(size, width / Math.max(1, textWidth(text)));
+/** El de una pista: ninguna palabra se parte; las frases usan dos líneas. */
+const clueSize = (clue: string, width: number) => Math.min(...clue.split(/\s+/).map((word) => oneLine(word, 21, width)));
+
+function Headline({ text }: { text: string }) {
+  return (
+    <Txt allowFontScaling={false} numberOfLines={1} style={[styles.headline, { fontSize: oneLine(text, 33, SHARE_WIDTH - 36) }]}>
+      {text}
+    </Txt>
+  );
+}
+
+/** La llamada a responder: una pastilla dorada, como un botón. */
+function Callout({ text }: { text: string }) {
+  return (
+    <View style={styles.callout}>
+      <Txt allowFontScaling={false} numberOfLines={1} style={[styles.calloutText, { fontSize: oneLine(text, 17, 270) }]}>
+        {text}
       </Txt>
+    </View>
+  );
+}
 
-      {/* Las cuatro pistas y, en la ficha dorada del centro, el icono de nivel y su número. */}
-      <View style={[styles.board, { width: board, padding: gap, gap }]}>
-        {[0, 1].map((row) => (
-          <View key={row} style={[styles.row, { gap }]}>
-            {clues.slice(row * 2, row * 2 + 2).map((clue, i) => (
-              <Tile key={i} size={tileWidth} height={tileHeight} look="blank">
-                <View style={styles.lens}>
-                  <Lens size={14} color={colors.navy} />
-                </View>
-                <View style={styles.wordBox}>
-                  <Txt
-                    allowFontScaling={false}
-                    style={[styles.word, { fontSize: wordSize(clue, 22, tileWidth - 24) }]}
-                    numberOfLines={2}
-                  >
-                    {clue}
-                  </Txt>
-                </View>
-              </Tile>
-            ))}
-          </View>
-        ))}
-        <View style={styles.center} pointerEvents="none">
-          <View style={styles.medal}>
-            <LevelMedal size={52} level={level} />
+/** Tablero cuadrado con las cuatro pistas, como en la partida, y las casillas vacías de la respuesta. */
+function Riddle({ level, clues, letters }: { level?: number; clues: readonly string[]; letters: number }) {
+  const board = 222;
+  const gap = 8;
+  const tile = (board - 4 - gap * 3) / 2;
+  const count = Math.max(letters, 1);
+  const space = count > 9 ? 4 : 6;
+  const slot = Math.min(32, (SHARE_WIDTH - 32 - (count - 1) * space) / count);
+  return (
+    <>
+      <View>
+        {/* Dos fichas asoman por detrás del tablero, para que no quede solo en medio. */}
+        <View style={styles.leftTile}>
+          <Tile size={66} look="gold" letter="?" />
+        </View>
+        <View style={styles.rightTile}>
+          <Tile size={58} look="blank" letter="?" />
+        </View>
+        <View style={[styles.board, { width: board, height: board, padding: gap, gap }]}>
+          {/* En el mismo sitio que en la partida: en el sentido del reloj. */}
+          {[0, 1].map((row) => (
+            <View key={row} style={{ flexDirection: "row", gap }}>
+              {(row === 0 ? [clues[0], clues[1]] : [clues[3], clues[2]]).map((clue, i) => (
+                clue === "?" ? (
+                  <ClueBack key={i} width={tile} height={tile} />
+                ) : (
+                  <Tile key={i} size={tile}>
+                    <View style={styles.lens}>
+                      <Lens size={15} color={colors.navy} />
+                    </View>
+                    <View style={styles.wordBox}>
+                      <Txt allowFontScaling={false} numberOfLines={/\s/.test(clue) ? 2 : 1} style={[styles.word, { fontSize: clueSize(clue, tile - 14) }]}>
+                        {clue}
+                      </Txt>
+                    </View>
+                  </Tile>
+                )
+              ))}
+            </View>
+          ))}
+          <View style={styles.center} pointerEvents="none">
+            <View style={styles.medal}>
+              <LevelMedal size={46} level={level} />
+            </View>
           </View>
         </View>
       </View>
-
-      {/* Casillas de la respuesta, vacías: dicen cuántas letras tiene, nunca la palabra. */}
-      <View style={styles.slots}>
+      <View style={[styles.slots, { gap: space }]}>
         {Array.from({ length: count }, (_, i) => (
-          <View key={i} style={[styles.slot, { width: slot, height: Math.min(36, slot * 1.15) }]} />
+          <View key={i} style={[styles.slot, { width: slot, height: slot, borderRadius: slot * 0.26 }]} />
         ))}
       </View>
+    </>
+  );
+}
 
-      <View style={styles.footer}>
-        <View style={styles.qr}>
-          <QRCode value={STORE_URL} size={44} color={colors.navy} backgroundColor="#fff" />
-        </View>
-        <Txt allowFontScaling={false} style={styles.footerText} numberOfLines={2}>
-          {footer}
+/** Abajo, siempre igual: el logo, la invitación a jugar y el QR a Google Play. */
+function Footer({ onReady }: { onReady: () => void }) {
+  const t = useText();
+  return (
+    <View style={styles.footer}>
+      <View style={styles.brand}>
+        <Image
+          source={require("@/assets/images/logo.webp")}
+          style={styles.logo}
+          resizeMode="contain"
+          fadeDuration={0}
+          onLoad={onReady}
+        />
+        <Txt allowFontScaling={false} numberOfLines={2} style={styles.footerText}>
+          {t("playFree")}
         </Txt>
+      </View>
+      <View style={styles.qr}>
+        <QRCode value={STORE_URL} size={54} color={colors.navy} backgroundColor="#fff" />
       </View>
     </View>
   );
 }
 
+/**
+ * Imagen para compartir como publicación. Está pensada para que quien la vea quiera responder: un gancho arriba, el
+ * reto (o la medalla) en el centro, la llamada a contestar y, abajo, cómo conseguir el juego. Nunca enseña la palabra.
+ * Se dibuja fuera de la vista y se captura con react-native-view-shot.
+ */
+export default function ShareCard({ content, onReady, ref }: Props) {
+  const t = useText();
+  const title = useAchievementTitle();
+  let body: ReactNode;
+  if (content.kind === "achievement") {
+    const { achievement, language } = content;
+    body = (
+      <>
+        <Headline text={t("achGot")} />
+        <View style={styles.language}>
+          <Image source={FLAGS[language]} style={styles.flag} fadeDuration={0} />
+          <Txt allowFontScaling={false} style={styles.languageText}>
+            {LANGUAGES.find((l) => l.code === language)?.name}
+          </Txt>
+        </View>
+        <View style={styles.trophy}>
+          <Rays size={300} color={TIERS[achievement.tier][0]} />
+          <Medal achievement={achievement} size={176} />
+        </View>
+        <Txt allowFontScaling={false} numberOfLines={2} style={styles.achievement}>
+          {title(achievement)}
+        </Txt>
+        <Callout text={t("achChallenge")} />
+      </>
+    );
+  } else {
+    body = (
+      <>
+        <Headline text={t(content.kind === "level" ? "hookLevel" : "hookGame")} />
+        <Txt allowFontScaling={false} style={styles.sub}>
+          {t("homeHint")}
+        </Txt>
+        <Riddle level={content.level} clues={content.clues} letters={content.letters} />
+        <Callout text={t("hookSub")} />
+      </>
+    );
+  }
+
+  return (
+    <View ref={ref} collapsable={false} style={styles.card}>
+      <LinearGradient colors={SKIES[content.kind]} locations={[0, 0.35, 0.7, 1]} style={StyleSheet.absoluteFill} />
+      <Backdrop glow={content.kind === "game" ? "#d3b0ff" : "#8ccbff"} y={185} />
+      <View style={styles.body}>{body}</View>
+      <Footer onReady={onReady} />
+    </View>
+  );
+}
+
 const styles = StyleSheet.create({
-  card: {
-    width: SHARE_WIDTH, height: SHARE_HEIGHT, alignItems: "center", paddingTop: 16, paddingBottom: 14, overflow: "hidden",
-    backgroundColor: colors.bg,
+  card: { width: SHARE_WIDTH, height: SHARE_HEIGHT, overflow: "hidden", backgroundColor: colors.bg },
+  body: { flex: 1, alignItems: "center", justifyContent: "space-between", paddingTop: 11, paddingBottom: 8 },
+  headline: {
+    color: "#fff", lineHeight: 39, fontWeight: "900", textAlign: "center",
+    textShadowColor: "#0a1a6acc", textShadowOffset: { width: 0, height: 2.5 }, textShadowRadius: 1,
   },
-  logo: { width: 200, height: 200 * LOGO_RATIO },
-  question: {
-    flexShrink: 0, marginTop: 6, marginBottom: 10, color: "#fff", fontSize: 25, lineHeight: 32, fontWeight: "900", textAlign: "center", paddingHorizontal: 16,
-    textShadowColor: "#0a1a6a", textShadowOffset: { width: 0, height: 2 }, textShadowRadius: 3,
-  },
-  board: { borderRadius: 22, backgroundColor: colors.well, borderWidth: 2, borderColor: "#ffffff2e" },
-  row: { flexDirection: "row" },
-  lens: { position: "absolute", top: 7, right: 9, opacity: 0.28 },
-  wordBox: { flex: 1, alignSelf: "stretch", alignItems: "center", justifyContent: "center", paddingHorizontal: 12 },
+  sub: { color: "#ffe07a", fontSize: 15, lineHeight: 19, fontWeight: "900", textAlign: "center", marginTop: -3 },
+  board: { borderRadius: 26, backgroundColor: "#07124ab8", borderWidth: 2, borderColor: "#ffffff40" },
+  leftTile: { position: "absolute", left: -50, top: 26, transform: [{ rotate: "-16deg" }] },
+  rightTile: { position: "absolute", right: -46, bottom: 22, transform: [{ rotate: "15deg" }] },
+  lens: { position: "absolute", top: 9, right: 9, opacity: 0.28 },
+  wordBox: { flex: 1, alignSelf: "stretch", alignItems: "center", justifyContent: "center", paddingHorizontal: 6 },
   word: { color: colors.navy, fontWeight: "900", textAlign: "center" },
   center: { ...StyleSheet.absoluteFill, alignItems: "center", justifyContent: "center" },
   medal: { transform: [{ rotate: "-6deg" }] },
-  slots: { flexDirection: "row", gap: 5, marginTop: 14 },
-  slot: {
-    borderRadius: 7, backgroundColor: colors.hole, borderTopWidth: 3, borderTopColor: "#00000040", borderWidth: 1,
-    borderColor: "#ffffff1f",
+  slots: { flexDirection: "row", justifyContent: "center" },
+  slot: { backgroundColor: "#07124ab8", borderWidth: 2, borderColor: "#ffffff73" },
+  callout: {
+    paddingHorizontal: 18, paddingVertical: 4, borderRadius: 999, backgroundColor: colors.gold, borderBottomWidth: 3,
+    borderBottomColor: colors.goldEdge,
+  },
+  calloutText: { color: colors.navy, lineHeight: 22, fontWeight: "900", textAlign: "center" },
+  language: {
+    flexDirection: "row", alignItems: "center", gap: 7, paddingHorizontal: 12, paddingVertical: 4, borderRadius: 999,
+    backgroundColor: "#07124a99",
+  },
+  flag: { width: 22, height: 16.5, borderRadius: 3 },
+  languageText: { color: "#fff", fontSize: 14, lineHeight: 18, fontWeight: "900" },
+  trophy: { width: 190, height: 180, alignItems: "center", justifyContent: "center" },
+  rays: { position: "absolute", left: -55, top: -60 },
+  achievement: {
+    color: "#fff", fontSize: 24, lineHeight: 29, fontWeight: "900", textAlign: "center", paddingHorizontal: 22,
+    textShadowColor: "#0a1a6acc", textShadowOffset: { width: 0, height: 2 }, textShadowRadius: 1,
   },
   footer: {
-    marginTop: "auto", flexDirection: "row", alignItems: "center", gap: 12,
-    paddingHorizontal: 10, paddingVertical: 6, borderRadius: 16, backgroundColor: colors.well,
+    height: FOOTER, flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingLeft: 16, paddingRight: 12,
+    backgroundColor: "#07124ad9",
   },
-  qr: { padding: 3, borderRadius: 7, backgroundColor: "#fff" },
-  footerText: { maxWidth: 190, color: colors.text, fontSize: 14, lineHeight: 18, fontWeight: "800" },
+  brand: { flex: 1, gap: 1 },
+  logo: { width: 112, height: 112 * LOGO_RATIO, marginLeft: -3 },
+  footerText: { color: "#dbe6ff", fontSize: 12, lineHeight: 15, fontWeight: "800", paddingRight: 12 },
+  qr: { padding: 4, borderRadius: 9, backgroundColor: "#fff" },
 });

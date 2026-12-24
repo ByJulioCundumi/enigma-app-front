@@ -10,6 +10,7 @@ const LOOKS = {
   gold: { face: colors.gold, edge: colors.goldEdge, text: colors.navy },
   blue: { face: colors.blue, edge: colors.blueEdge, text: "#fff" },
   green: { face: colors.green, edge: colors.greenEdge, text: "#fff" },
+  red: { face: colors.red, edge: colors.redEdge, text: "#fff" },
   soft: { face: colors.soft, edge: colors.softEdge, text: colors.text },
 } as const;
 

@@ -1,6 +1,11 @@
+import { newlyUnlocked, TIER_REWARD, unpaid } from "@/data/achievements";
 import { ENERGY_COST } from "@/data/energy";
+import { freshProgress, type Solve } from "@/data/progress";
 import { isOnline, showInterstitial, showRewarded } from "@/services/ads";
-import { consumeEnergy, openModal, refreshEnergy, restartAdClock, setAdShowing, setHouseAd, type HouseAdKind } from "./slices";
+import {
+  achievementsUnlocked, consumeEnergy, levelCompleted, openModal, payAchievements, refreshEnergy, restartAdClock, setAdShowing, setHouseAd,
+  type HouseAdKind,
+} from "./slices";
 import type { AppThunk } from "./store";
 
 /** Cobra energía (por defecto, lo que cuesta jugar). Si no alcanza, abre la ventana de energía y devuelve false. */
@@ -14,18 +19,31 @@ export const spendEnergy = (amount: number = ENERGY_COST): AppThunk<boolean> => 
   return true;
 };
 
+/** Guarda un nivel superado en el idioma actual y, con los logros que consiga, su energía y su aviso en cola. */
+export const solveLevel = (solve: Solve): AppThunk => (dispatch, getState) => {
+  const { language } = getState().language;
+  const read = () => getState().progress.langs[language] ?? freshProgress(getState().progress.seed);
+  const before = read();
+  dispatch(levelCompleted({ language, ...solve }));
+  const won = newlyUnlocked(before, read());
+  if (won.length === 0) return;
+  const pay = unpaid(won, before);
+  if (pay.length > 0) dispatch(payAchievements(language, pay));
+  dispatch(achievementsUnlocked(won.map((a) => ({ id: a.id, language, energy: pay.includes(a) ? TIER_REWARD[a.tier] : 0 }))));
+};
+
 /* ---------- Anuncio propio ---------- */
 
 let finishHouseAd: ((earned: boolean) => void) | null = null;
 
-/** Muestra el anuncio propio y espera a que se cierre. Devuelve true si se vio entero. */
+/** Muestra el anuncio propio (la oferta de Plus) y espera a que se cierre. Devuelve true si se vio entero. */
 const showHouseAd =
   (kind: HouseAdKind): AppThunk<Promise<boolean>> =>
   (dispatch) =>
     new Promise((resolve) => {
       finishHouseAd?.(false);
       finishHouseAd = resolve;
-      dispatch(setHouseAd(kind));
+      dispatch(setHouseAd({ kind }));
     });
 
 /** Lo llama la ventana del anuncio propio al cerrarse. */
@@ -41,9 +59,12 @@ export const closeHouseAd =
 /** Entre dos anuncios de pantalla completa pasa al menos este tiempo, para que no salgan dos seguidos al cambiar de pantalla. */
 const INTERSTITIAL_GAP_MS = 30 * 1000;
 let lastInterstitialAt = 0;
+/** Con internet se turnan el anuncio real y la oferta de Plus: tras uno real, el siguiente es el propio. */
+let plusTurn = false;
 
 /**
- * Anuncio de pantalla completa (nunca para VIP); sin internet (o en Expo Go), el propio de 10 s.
+ * Anuncio de pantalla completa (nunca para VIP). Con internet, uno real y al siguiente la oferta de Plus, por turnos;
+ * si le toca al real y aún no está listo, no sale nada y el turno sigue siendo suyo. Sin internet (o en Expo Go), el propio.
  * Mientras se ve, `ui.adShowing` evita que salga otro encima.
  */
 export const playInterstitial = (): AppThunk<Promise<void>> => async (dispatch, getState) => {
@@ -57,8 +78,14 @@ export const playInterstitial = (): AppThunk<Promise<void>> => async (dispatch, 
   lastInterstitialAt = Date.now();
   dispatch(setAdShowing(true));
   try {
-    // El propio (Plus y otros juegos) solo cuando no hay internet para el real.
-    if ((await showInterstitial()) === "offline") await dispatch(showHouseAd("interstitial"));
+    if (plusTurn && (await isOnline())) {
+      plusTurn = false;
+      await dispatch(showHouseAd("interstitial"));
+      return;
+    }
+    const result = await showInterstitial();
+    if (result === "shown") plusTurn = true;
+    if (result === "offline") await dispatch(showHouseAd("interstitial"));
   } finally {
     dispatch(setAdShowing(false));
     lastInterstitialAt = Date.now();

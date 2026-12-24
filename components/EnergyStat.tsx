@@ -1,4 +1,5 @@
-import { Pressable, StyleSheet, View } from "react-native";
+import { Pressable, StyleSheet } from "react-native";
+import Animated, { ZoomIn } from "react-native-reanimated";
 
 import { useCountdown } from "@/hooks/useCountdown";
 import { useGiftCountdown } from "@/hooks/useGiftCountdown";
@@ -6,6 +7,7 @@ import { useText } from "@/i18n/useText";
 import { playEffect } from "@/services/sound";
 import { openModal } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
+import GiftIcon from "./GiftIcon";
 import Icon from "./Icon";
 import Txt from "./Txt";
 import { colors, formatNumber, formatTime, shadow } from "./theme";
@@ -17,14 +19,14 @@ export default function EnergyStat() {
   const { energy, cooldownEndsAt } = useAppSelector((s) => s.energy);
   const seconds = useCountdown(cooldownEndsAt);
   const isVip = useAppSelector((s) => s.vip.isVip);
-  // Punto dorado, discreto: avisa de que el regalo de Plus está listo: se reclama a mano en la ventana de energía.
+  // Con el regalo de Plus listo, el «+» se vuelve un regalo dorado hasta que se reclama en la ventana de energía.
   const giftSeconds = useGiftCountdown();
   const giftReady = isVip && giftSeconds === 0;
 
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={`${t("energy")}: ${energy}`}
+      accessibilityLabel={`${t("energy")}: ${energy}${giftReady ? `. ${t("claimGift")}` : ""}`}
       hitSlop={6}
       onPress={() => {
         playEffect("wind");
@@ -34,10 +36,9 @@ export default function EnergyStat() {
     >
       <Icon name="bolt" size={16} color={colors.gold} />
       <Txt style={styles.value}>{cooldownEndsAt === null ? formatNumber(energy) : formatTime(seconds)}</Txt>
-      <View style={styles.plus}>
-        <Icon name="add" size={15} color="#fff" />
-      </View>
-      {giftReady && <View style={styles.dot} accessibilityLabel={t("claimGift")} />}
+      <Animated.View key={giftReady ? "gift" : "add"} entering={ZoomIn.duration(240)} style={[styles.plus, giftReady && styles.gift]}>
+        {giftReady ? <GiftIcon size={15} color={colors.navy} /> : <Icon name="add" size={15} color="#fff" />}
+      </Animated.View>
     </Pressable>
   );
 }
@@ -49,9 +50,6 @@ const styles = StyleSheet.create({
   },
   pressed: { opacity: 0.8 },
   value: { color: colors.text, fontSize: 15, fontWeight: "900", fontVariant: ["tabular-nums"] },
-  dot: {
-    position: "absolute", top: 0, right: 2, width: 11, height: 11, borderRadius: 6, backgroundColor: colors.gold,
-    borderWidth: 2, borderColor: colors.navy,
-  },
   plus: { width: 22, height: 22, borderRadius: 11, alignItems: "center", justifyContent: "center", backgroundColor: colors.blue },
+  gift: { backgroundColor: colors.gold },
 });

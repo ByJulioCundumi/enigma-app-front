@@ -97,9 +97,13 @@ const connect = (): AppThunk<Promise<boolean>> => (dispatch) => {
       await sdk.initConnection();
       const products = (await sdk.fetchProducts({ skus: SKUS, type: "in-app" })) ?? [];
       const prices: Record<string, string> = {};
-      for (const product of products) if (product.displayPrice) prices[product.id] = product.displayPrice;
+      const values: Record<string, number> = {};
+      for (const product of products) {
+        if (product.displayPrice) prices[product.id] = product.displayPrice;
+        if (product.price) values[product.id] = product.price;
+      }
       if (prices[PRODUCT_ID]) dispatch(setVipPrice(prices[PRODUCT_ID]));
-      dispatch(setPackPrices(prices));
+      dispatch(setPackPrices({ prices, values }));
       return true;
     } catch (error) {
       console.warn("Google Play Billing no disponible:", error);

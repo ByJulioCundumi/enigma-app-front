@@ -1,6 +1,8 @@
 import type { ReactNode } from "react";
 import { Pressable, StyleSheet, View } from "react-native";
 
+import { unlockedCount } from "@/data/achievements";
+import { useProgress } from "@/hooks/useProgress";
 import { useText } from "@/i18n/useText";
 import { playEffect } from "@/services/sound";
 import { openModal, type ModalName } from "@/store/slices";
@@ -49,6 +51,34 @@ export default function TopBar({ onBack, center, hideVip }: Props) {
   );
 }
 
+/** La entrada a los logros, con cuántos lleva en el idioma actual. */
+export function TrophyButton() {
+  const t = useText();
+  const dispatch = useAppDispatch();
+  const count = unlockedCount(useProgress());
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={`${t("achievements")}: ${count}`}
+      hitSlop={6}
+      onPress={() => {
+        playEffect("wind");
+        dispatch(openModal("achievements"));
+      }}
+      style={({ pressed }) => [styles.round, styles.trophy, pressed && styles.pressed]}
+    >
+      <Icon name="trophy" size={24} color={colors.gold} />
+      {count > 0 && (
+        <View style={styles.count}>
+          <Txt allowFontScaling={false} style={styles.countText}>
+            {count}
+          </Txt>
+        </View>
+      )}
+    </Pressable>
+  );
+}
+
 export function RoundButton({ icon, label, text, onPress }: { icon: IconName; label: string; text?: string; onPress: () => void }) {
   return (
     <Pressable
@@ -81,6 +111,12 @@ const styles = StyleSheet.create({
     backgroundColor: colors.well, borderWidth: 1, borderColor: colors.line, ...shadow,
   },
   wide: { width: "auto", paddingHorizontal: 11 },
+  trophy: { width: 48, height: 48, borderRadius: 24, borderWidth: 2, borderColor: "#ffffff2e" },
+  count: {
+    position: "absolute", top: -5, right: -5, minWidth: 21, height: 21, paddingHorizontal: 5, borderRadius: 11, alignItems: "center",
+    justifyContent: "center", backgroundColor: colors.gold,
+  },
+  countText: { color: colors.navy, fontSize: 12, lineHeight: 15, fontWeight: "900" },
   code: { color: colors.text, fontSize: 13, fontWeight: "900" },
   pressed: { opacity: 0.75 },
 });

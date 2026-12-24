@@ -14,6 +14,8 @@ text{font-family:"Arial Rounded MT Bold","Segoe UI Black",sans-serif}
 <script>
 const capa = new URLSearchParams(location.search).get("capa") ?? "completo";
 const mono = capa === "mono";
+// ?solo=0..5: una sola ficha en su sitio (piezas de la animación de entrada).
+const solo = new URLSearchParams(location.search).get("solo");
 // Colores de components/theme.ts.
 const NAVY = "#14256e", OUTLINE = "#0a1a5c";
 
@@ -63,6 +65,7 @@ const giros = [-6, 4, -3, 5, -4, 6];
 const pos = (i) => [512 + (i % 3 - 1) * PASO, 512 + (i < 3 ? -1 : 1) * (PASO / 2 + 8)];
 
 const fichas = letras.map((l, i) => {
+  if (solo !== null && Number(solo) !== i) return "";
   const [x, y] = pos(i), s = l === "I" ? S + 10 : S;
   if (!mono) {
     const dentro = l === "I" ? `${ficha({ s, oro: true })}${lupa(s, NAVY)}` : ficha({ s, letra: l });

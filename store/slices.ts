@@ -5,11 +5,13 @@ import {
   claimGift, creditPurchase, ENERGY_COST, FRESH_HELP, helpAfterSolve, MAX_ENERGY, settleEnergy, type EnergyState,
   type HelpTrack,
 } from "@/data/energy";
-import { isLanguage, type LanguageCode } from "@/data/languages";
+import { TIER_REWARD, type Achievement } from "@/data/achievements";
+import { isLanguage, LANGUAGES, type LanguageCode } from "@/data/languages";
 import { randomSeed } from "@/data/levels";
+import { afterSolve, freshProgress, replay, type ProgressMap, type Solve } from "@/data/progress";
 import type { TextKey } from "@/i18n/texts";
 
-const deviceLanguage = (): LanguageCode => {
+export const deviceLanguage = (): LanguageCode => {
   const codes = getLocales().map((l) => l.languageCode);
   return codes.find(isLanguage) ?? "en";
 };
@@ -18,7 +20,7 @@ const deviceLanguage = (): LanguageCode => {
 
 /** Lo que se guarda en Google Play Juegos: lo que el jugador no debe perder al cambiar de teléfono. */
 export interface CloudSave {
-  progress: { level: number; seed: number; base: number };
+  progress: { langs: ProgressMap };
   energy: { energy: number; credited: string[] };
   vip: { isVip: boolean };
   tutorial: { seen: boolean };
@@ -26,6 +28,11 @@ export interface CloudSave {
 
 /** Sustituye la partida por la de la nube. El VIP y las compras ya sumadas nunca se pierden. */
 export const restoreSave = createAction("cloud/restore", (save: CloudSave) => withNow(save));
+
+/** La energía de unos logros: se suma y queda apuntada en su idioma, para no pagarla dos veces. */
+export const payAchievements = createAction("achievements/pay", (language: LanguageCode, won: readonly Achievement[]) =>
+  withNow({ language, won })
+);
 
 /* ---------- Energía ---------- */
 
@@ -69,6 +76,9 @@ const energySlice = createSlice({
       .addCase("vip/unlockVip", (state) => settleEnergy({ ...state, fastRefill: true }, Date.now()))
       // Sin VIP vuelve la espera normal. La energía que tiene se queda: puede venir de paquetes pagados aparte.
       .addCase("vip/revokeVip", (state) => settleEnergy({ ...state, fastRefill: false }, Date.now()))
+      .addCase(payAchievements, (state, { payload, meta }) =>
+        settleEnergy({ ...state, energy: state.energy + payload.won.reduce((sum, a) => sum + TIER_REWARD[a.tier], 0) }, meta.now)
+      )
       .addCase(restoreSave, (state, { payload, meta }) => {
         const credited = [...new Set([...(state.credited ?? []), ...payload.energy.credited])].slice(-100);
         return settleEnergy(
@@ -86,15 +96,55 @@ const energySlice = createSlice({
 
 const progressSlice = createSlice({
   name: "progress",
-  // Cada jugador recibe los niveles en su propio orden (ver data/levels.ts).
-  initialState: () => ({ level: 0, seed: randomSeed(), base: 0 }),
+  // Cada idioma lleva su avance; `seed` es el orden de niveles con el que empieza uno nuevo (ver data/levels.ts).
+  initialState: () => ({ seed: randomSeed(), langs: {} as ProgressMap }),
   reducers: {
-    levelCompleted: (state, { payload }: PayloadAction<number>) => {
-      state.level = Math.max(state.level, payload + 1);
+    levelCompleted: (state, { payload }: PayloadAction<Solve & { language: LanguageCode }>) => {
+      state.langs[payload.language] = afterSolve(state.langs[payload.language] ?? freshProgress(state.seed), payload);
+    },
+    /** Se acabó el tiempo: la racha sin perder vuelve a cero. */
+    levelLost: (state, { payload }: PayloadAction<LanguageCode>) => {
+      const entry = state.langs[payload];
+      if (entry) entry.streak = 0;
+    },
+    /** Completó el idioma y vuelve a jugar desde el nivel 1 con sus logros. */
+    replayLanguage: {
+      prepare: (language: LanguageCode) => ({ payload: { language, seed: randomSeed(), at: Date.now() } }),
+      reducer: (state, { payload }: PayloadAction<{ language: LanguageCode; seed: number; at: number }>) => {
+        const entry = state.langs[payload.language];
+        if (entry) state.langs[payload.language] = replay(entry, payload.seed, payload.at);
+      },
+    },
+    /** Empezar de cero en un idioma o en todos. Queda la fecha para que la nube no devuelva lo borrado. */
+    resetProgress: {
+      prepare: (language: LanguageCode | "all") => ({ payload: { language, seed: randomSeed(), at: Date.now() } }),
+      reducer: (state, { payload }: PayloadAction<{ language: LanguageCode | "all"; seed: number; at: number }>) => {
+        for (const { code } of LANGUAGES)
+          if (payload.language === "all" || payload.language === code) state.langs[code] = freshProgress(payload.seed, payload.at, state.langs[code]?.paid);
+      },
     },
   },
   extraReducers: (builder) => {
-    builder.addCase(restoreSave, (_, { payload }) => ({ ...payload.progress }));
+    builder.addCase(payAchievements, (state, { payload }) => {
+      const entry = state.langs[payload.language];
+      for (const { kind, goal } of entry ? payload.won : []) entry!.paid = { ...entry!.paid, [kind]: Math.max(entry!.paid?.[kind] ?? 0, goal) };
+    });
+    builder.addCase(restoreSave, (state, { payload }) => {
+      state.langs = payload.progress.langs;
+    });
+  },
+});
+
+/* ---------- Cuenta de Google Play Juegos ---------- */
+
+/** Con qué cuenta se guardó la partida la última vez: si cambia, se pregunta con qué progreso seguir. */
+const accountSlice = createSlice({
+  name: "account",
+  initialState: { playerId: null as string | null },
+  reducers: {
+    setPlayerId: (state, { payload }: PayloadAction<string>) => {
+      state.playerId = payload;
+    },
   },
 });
 
@@ -178,7 +228,8 @@ const vipSlice = createSlice({
 
 /* ---------- Interfaz (no se guarda) ---------- */
 
-export type ModalName = "energy" | "vip" | "settings" | "language" | "tutorial" | "games";
+export type ModalName =
+  | "energy" | "vip" | "settings" | "language" | "tutorial" | "games" | "progress" | "achievements" | "account" | "finished";
 export type StoreMessage = { key: TextKey; ok: boolean };
 /** Estado de Google Play Juegos: sin servicio (Expo Go, web o sin configurar), sin sesión, o conectado. */
 export type CloudStatus = "unavailable" | "signedOut" | "ready";
@@ -186,6 +237,9 @@ export type CloudStatus = "unavailable" | "signedOut" | "ready";
 export type CloudSync = "pending" | "saving" | "saved" | "error";
 /** Anuncio propio a la vista (sin internet o en Expo Go): de pantalla completa o con premio. */
 export type HouseAdKind = "interstitial" | "rewarded";
+/** Un logro recién conseguido, a la espera de su aviso. */
+/** Un logro por anunciar y la energía que dio (0 si ya se había pagado antes de empezar de cero). */
+export type Unlocked = { id: string; language: LanguageCode; energy: number };
 
 const uiSlice = createSlice({
   name: "ui",
@@ -194,18 +248,28 @@ const uiSlice = createSlice({
     vipPrice: null as string | null,
     /** Precios de los paquetes de energía según Google Play, por id de producto. */
     packPrices: {} as Record<string, string>,
+    /** Los mismos precios en número, para calcular cuánto se ahorra. */
+    packValues: {} as Record<string, number>,
     cloud: "unavailable" as CloudStatus,
     cloudBusy: false,
     cloudSync: "pending" as CloudSync,
     /** Cuándo se guardó en la nube por última vez (en esta sesión). */
     cloudSavedAt: null as number | null,
     cloudMessage: null as StoreMessage | null,
+    /** Nombre del jugador en Play Juegos, para que se vea en qué cuenta se guarda. */
+    cloudPlayer: null as string | null,
+    /** Partida de otra cuenta, a la espera de que el jugador elija entre esa y la de este teléfono. */
+    cloudConflict: null as CloudSave | null,
+    /** Logros recién conseguidos, en cola para el aviso. */
+    unlocked: [] as Unlocked[],
+    /** Pistas ocultas ya volteadas del último nivel (`id`, ver useHiddenClues). */
+    revealed: { id: "", clues: [] as number[] },
     storeMessage: null as StoreMessage | null,
     storeBusy: false,
     privacyOptions: false,
     /** Hay un anuncio de pantalla completa a la vista. */
     adShowing: false,
-    houseAd: null as HouseAdKind | null,
+    houseAd: null as { kind: HouseAdKind } | null,
     /** Desde cuándo cuenta el minuto para el próximo anuncio de pantalla completa (al abrir el juego, o el último). */
     adClockAt: Date.now(),
   },
@@ -225,11 +289,29 @@ const uiSlice = createSlice({
       state.storeMessage = payload;
       state.storeBusy = false;
     },
-    setPackPrices: (state, { payload }: PayloadAction<Record<string, string>>) => {
-      state.packPrices = payload;
+    setPackPrices: (state, { payload }: PayloadAction<{ prices: Record<string, string>; values: Record<string, number> }>) => {
+      state.packPrices = payload.prices;
+      state.packValues = payload.values;
     },
     setCloud: (state, { payload }: PayloadAction<CloudStatus>) => {
       state.cloud = payload;
+    },
+    setCloudPlayer: (state, { payload }: PayloadAction<string | null>) => {
+      state.cloudPlayer = payload;
+    },
+    setCloudConflict: (state, { payload }: PayloadAction<CloudSave | null>) => {
+      state.cloudConflict = payload;
+    },
+    achievementsUnlocked: (state, { payload }: PayloadAction<Unlocked[]>) => {
+      state.unlocked.push(...payload);
+    },
+    /** El aviso del primero de la cola ya se vio. */
+    clueRevealed: (state, { payload }: PayloadAction<{ id: string; clue: number }>) => {
+      const before = state.revealed.id === payload.id ? state.revealed.clues : [];
+      state.revealed = { id: payload.id, clues: [...before, payload.clue] };
+    },
+    unlockedSeen: (state) => {
+      state.unlocked.shift();
     },
     setCloudSync: (state, { payload }: PayloadAction<CloudSync>) => {
       state.cloudSync = payload;
@@ -246,7 +328,7 @@ const uiSlice = createSlice({
     setStoreBusy: (state, { payload }: PayloadAction<boolean>) => {
       state.storeBusy = payload;
     },
-    setHouseAd: (state, { payload }: PayloadAction<HouseAdKind | null>) => {
+    setHouseAd: (state, { payload }: PayloadAction<{ kind: HouseAdKind } | null>) => {
       state.houseAd = payload;
     },
     setAdShowing: (state, { payload }: PayloadAction<boolean>) => {
@@ -262,7 +344,9 @@ const uiSlice = createSlice({
 });
 
 export const { addEnergy, claimEnergyGift, consumeEnergy, creditPack, refreshEnergy } = energySlice.actions;
-export const { levelCompleted } = progressSlice.actions;
+export const { levelCompleted, levelLost, replayLanguage, resetProgress } = progressSlice.actions;
+export const { setPlayerId } = accountSlice.actions;
+export const accountReducer = accountSlice.reducer;
 export const { helpBought, helpsAfterSolve } = helpsSlice.actions;
 export const helpsReducer = helpsSlice.reducer;
 export const { finishTutorial } = tutorialSlice.actions;
@@ -270,7 +354,7 @@ export const { setLanguage } = languageSlice.actions;
 export const { toggleMusic } = musicSlice.actions;
 export const { unlockVip, revokeVip } = vipSlice.actions;
 export const { openModal, closeModal, setVipPrice, setStoreMessage, setStoreBusy, setPrivacyOptions, setAdShowing, restartAdClock, setHouseAd, setPackPrices, setCloud,
-  setCloudBusy, setCloudSync, setCloudMessage } =
+  setCloudBusy, setCloudSync, setCloudMessage, setCloudPlayer, setCloudConflict, achievementsUnlocked, unlockedSeen, clueRevealed } =
   uiSlice.actions;
 
 export const energyReducer = energySlice.reducer;

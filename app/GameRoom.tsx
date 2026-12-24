@@ -14,6 +14,8 @@ import TopBar from "@/components/TopBar";
 import { colors, formatLevel } from "@/components/theme";
 import WordInputBox, { type ValidationState } from "@/components/WordInputBox";
 import { ENERGY_COST, helpPrice, helpStep, levelReward } from "@/data/energy";
+import { BLIND_BONUS } from "@/data/hidden";
+import { spareKeys } from "@/data/hints";
 import { buildKeyboard, getFillers, getLevel, isGameCompleted, KEYBOARD_ROWS, levelTime } from "@/data/levels";
 import { useAppActive } from "@/hooks/useAppActive";
 import { useArea } from "@/hooks/useArea";
@@ -21,10 +23,12 @@ import { useShareImage } from "@/hooks/useShareImage";
 import { useLevelTimer } from "@/hooks/useLevelTimer";
 import { useText } from "@/i18n/useText";
 import { useAdDue } from "@/hooks/useAdDue";
+import { useHiddenClues } from "@/hooks/useHiddenClues";
+import { useProgress } from "@/hooks/useProgress";
 import { playEffect, setMusicTrack, setTicking } from "@/services/sound";
 import { shareWithLink } from "@/services/share";
-import { playInterstitial, spendEnergy } from "@/store/actions";
-import { addEnergy, helpBought, helpsAfterSolve, levelCompleted, openModal } from "@/store/slices";
+import { playInterstitial, solveLevel, spendEnergy } from "@/store/actions";
+import { addEnergy, clueRevealed, helpBought, helpsAfterSolve, levelLost, openModal } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 
 const EXTRA_SECONDS = 60;
@@ -59,10 +63,8 @@ export default function GameRoom() {
   const isVip = useAppSelector((s) => s.vip.isVip);
   const modalOpen = useAppSelector((s) => s.ui.modal !== null);
   const adShowing = useAppSelector((s) => s.ui.adShowing || s.ui.houseAd !== null);
-  const savedLevel = useAppSelector((s) => s.progress.level);
-  // Orden propio del jugador: el número de nivel sigue seguido, la palabra no.
-  const seed = useAppSelector((s) => s.progress.seed);
-  const base = useAppSelector((s) => s.progress.base);
+  // El avance del idioma, con su orden propio: el número de nivel sigue seguido, la palabra no.
+  const { level: savedLevel, seed, base, resetAt } = useProgress();
   const order = useMemo(() => ({ seed, base }), [seed, base]);
   const tutorialSeen = useAppSelector((s) => s.tutorial.seen);
 
@@ -70,6 +72,9 @@ export default function GameRoom() {
   const [index, setIndex] = useState(() => getLevel(language, savedLevel, order).index);
   const level = getLevel(language, index, order);
   const fillers = getFillers(language);
+  // Pistas que siguen boca abajo; `blind`: el nivel las tiene y no ha volteado ninguna.
+  const { id: levelId, hidden, price: revealPrice, blind } = useHiddenClues(language, seed, level.number);
+  const visibleClues = level.clues.map((clue, i) => (hidden.includes(i) ? "?" : clue));
 
   const [status, setStatus] = useState<Status>("playing");
   const [boxes, setBoxes] = useState<string[]>(() => level.letters.map(() => ""));
@@ -99,6 +104,7 @@ export default function GameRoom() {
     playing,
     () => {
       setStatus("lost");
+      dispatch(levelLost(language));
       // Si el tiempo se acabó mientras estaba en otra app, el golpe lo verá al volver, sin vibrarle fuera del juego.
       if (!appActive) return;
       playEffect("fail");
@@ -129,6 +135,12 @@ export default function GameRoom() {
     router.replace("/");
   };
   const onBack = useEffectEvent(goHome);
+  /** Vuelve al inicio porque aquí no hay nivel que jugar. */
+  const leave = () => {
+    if (leaving.current) return;
+    leaving.current = true;
+    router.replace("/");
+  };
 
   useEffect(() => {
     const subscription = BackHandler.addEventListener("hardwareBackPress", () => {
@@ -188,14 +200,25 @@ export default function GameRoom() {
     setStatus("playing");
   };
 
-  // Si cambian el idioma desde un popup, el nivel se rehace en el idioma nuevo y el reloj sigue.
+  // Si cambia el idioma, toca el nivel por el que iba en ese idioma (cada uno lleva su avance) y el reloj sigue.
   const firstLanguage = useRef(language);
   useEffect(() => {
     if (firstLanguage.current === language) return;
     firstLanguage.current = language;
-    setup(index, true);
+    // Ese idioma ya está completado: en el inicio puede volver a empezarlo.
+    if (isGameCompleted(language, savedLevel)) return leave();
+    const next = getLevel(language, savedLevel, order).index;
+    setIndex(next);
+    setup(next, true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [language]);
+
+  // El progreso empezó de cero (borrado, vuelta a jugar u otra partida de la nube): este nivel ya no es el que toca.
+  const [startedWith] = useState({ language, resetAt });
+  useEffect(() => {
+    if (startedWith.language === language && startedWith.resetAt !== resetAt) leave();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [resetAt]);
 
   /* ---------- Escritura ---------- */
 
@@ -206,6 +229,9 @@ export default function GameRoom() {
     }
     return from;
   };
+
+  // Premio por acertar: 1 de energía, 5 con VIP; y algo más si no volteó ninguna de las pistas ocultas.
+  const reward = levelReward(isVip) + (blind ? BLIND_BONUS : 0);
 
   /** Comprueba la palabra; `byHint` si la última letra la puso una pista (hintsUsed aún no se ha actualizado). */
   const check = (current: string[], byHint = false) => {
@@ -220,12 +246,12 @@ export default function GameRoom() {
     }
     setValidation("correct");
     setStatus("solved");
-    setSolvedIn(Math.max(0, timer.clock.total - timer.left));
+    const seconds = Math.max(0, timer.clock.total - timer.left);
+    setSolvedIn(seconds);
     playEffect("win");
-    dispatch(levelCompleted(index));
+    dispatch(solveLevel({ index, seconds, perfect: !byHint && hintsUsed === 0 && extraTimes === 0 }));
     dispatch(helpsAfterSolve({ hint: byHint || hintsUsed > 0, time: extraTimes > 0 }));
-    // Premio por acertar: 1 de energía, 5 con VIP.
-    dispatch(addEnergy(levelReward(isVip)));
+    dispatch(addEnergy(reward));
   };
 
   /** Escribe `letter` (de la tecla `key`, o de una pista si key es null) en la casilla `box`. */
@@ -287,12 +313,34 @@ export default function GameRoom() {
   /* ---------- Ayudas ---------- */
 
   const wrongBoxes = level.letters.map((l, i) => i).filter((i) => boxes[i] !== level.letters[i]);
-  const hintDisabled = wrongBoxes.length <= 1;
+  // La pista pone una letra o descarta una que sobra, al azar. La última letra no la pone nunca: resolvería el nivel sola.
+  const spares = spareKeys(keys, level.letters, boxes, sources);
+  const canPlace = wrongBoxes.length > 1;
+  const hintDisabled = !canPlace && spares.length === 0;
 
   const hint = () => {
     if (status !== "playing" || hintDisabled || !dispatch(spendEnergy(hintPrice))) return;
     dispatch(helpBought({ kind: "hint", step: hintStep }));
     playEffect("action");
+    if (canPlace && (spares.length === 0 || Math.random() < 0.5)) placeHint();
+    else removeHint();
+    setHintsUsed(hintsUsed + 1);
+  };
+
+  /** Apaga en el teclado una letra que sobra; si estaba en una casilla, la deja vacía. */
+  const removeHint = () => {
+    const key = spares[Math.floor(Math.random() * spares.length)];
+    setKeys(keys.map((k, i) => (i === key ? { ...k, used: false, removed: true } : k)));
+    const box = sources.indexOf(key);
+    if (box === -1) return;
+    setBoxes(boxes.map((l, i) => (i === box ? "" : l)));
+    setSources(sources.map((s, i) => (i === box ? null : s)));
+    setSelected(box);
+    setValidation("idle");
+  };
+
+  /** Pone una letra correcta en una casilla al azar y la deja fija. */
+  const placeHint = () => {
     const box = wrongBoxes[Math.floor(Math.random() * wrongBoxes.length)];
     const letter = level.letters[box];
     // Si todas las teclas de esa letra están usadas, alguna está en una casilla equivocada: se libera.
@@ -306,7 +354,7 @@ export default function GameRoom() {
       workingSources[b] = null;
     };
     release(box);
-    let key = workingKeys.findIndex((k) => k.letter === letter && !k.used);
+    let key = workingKeys.findIndex((k) => k.letter === letter && !k.used && !k.removed);
     if (key === -1) {
       const holder = workingBoxes.findIndex((l, i) => l === letter && level.letters[i] !== letter && workingSources[i] !== null);
       if (holder !== -1) {
@@ -314,18 +362,23 @@ export default function GameRoom() {
         release(holder);
       }
     }
-    if (key !== -1) workingKeys[key].used = true;
+    if (key !== -1) workingKeys[key] = { letter, used: true, hinted: true };
     workingBoxes[box] = letter;
     workingSources[box] = key === -1 ? null : key;
     const nextLocked = [...locked];
     nextLocked[box] = true;
     setLocked(nextLocked);
-    setHintsUsed(hintsUsed + 1);
     setBoxes(workingBoxes);
     setSources(workingSources);
     setKeys(workingKeys);
     setSelected(nextEmpty(box, workingBoxes));
     check(workingBoxes, true);
+  };
+
+  const reveal = (clue: number) => {
+    if (status !== "playing" || !hidden.includes(clue) || !dispatch(spendEnergy(revealPrice))) return;
+    playEffect("action");
+    dispatch(clueRevealed({ id: levelId, clue }));
   };
 
   const addTime = () => {
@@ -366,20 +419,14 @@ export default function GameRoom() {
 
   /** Si no se puede compartir la imagen (web, sin app que la reciba…), se comparte el texto con las pistas. */
   const shareAsText = () => {
-    const clues = level.clues.slice(0, 4).map((c) => `• ${c}`).join("\n");
+    const clues = visibleClues.slice(0, 4).map((c) => `• ${c}`).join("\n");
     shareWithLink(t("shareLevelMessage", { n: formatLevel(level.number), c: clues }), t("shareLevel"));
   };
 
   /** La imagen del desafío: el nivel, las pistas, casillas vacías (nunca la respuesta) y el QR de Google Play. */
   const shareLevel = () =>
     share(
-      {
-        level: level.number,
-        clues: level.clues,
-        letters: level.letters.length,
-        question: t("whatWord"),
-        footer: t("playFree"),
-      },
+      { kind: "level", level: level.number, clues: visibleClues, letters: level.letters.length },
       t("shareLevel"),
       shareAsText
     );
@@ -410,7 +457,7 @@ export default function GameRoom() {
               stars={stars}
               seconds={solvedIn}
               hints={hintsUsed}
-              reward={levelReward(isVip)}
+              reward={reward}
               boosted={isVip}
               last={isGameCompleted(language, index + 1)}
               busy={changing || adWaiting || adShowing}
@@ -423,7 +470,7 @@ export default function GameRoom() {
           {status === "lost" && (
             <LoseScreen
               number={level.number}
-              clues={level.clues}
+              clues={visibleClues}
               letters={boxes}
               locked={locked}
               seconds={timer.clock.total}
@@ -443,7 +490,16 @@ export default function GameRoom() {
         <TimeBar timeLeft={timer.left} totalTime={timer.clock.total} />
         <View ref={cardAreaRef} style={styles.cardArea} onLayout={onLayout}>
           {cardArea.height > 0 && (
-            <LevelCard number={level.number} clues={level.clues} width={card.width} height={card.height} />
+            <LevelCard
+              number={level.number}
+              clues={level.clues}
+              // Al acertar se voltean todas: se ve qué escondían.
+              hidden={status === "solved" ? undefined : hidden}
+              onReveal={status === "playing" ? reveal : undefined}
+              revealPrice={revealPrice}
+              width={card.width}
+              height={card.height}
+            />
           )}
         </View>
         <View style={styles.answer}>

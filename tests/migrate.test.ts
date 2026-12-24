@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { freshProgress } from "../data/progress.ts";
 import { migrateSavedGame, SAVE_VERSION } from "../store/migrate.ts";
 
 test("conserva la partida de la versión 1.0", () => {
@@ -19,7 +20,8 @@ test("conserva la partida de la versión 1.0", () => {
     energy: { energy: 537, cooldownEndsAt: null, fastRefill: true, credited: [] },
     language: { language: "es" },
     music: { enabled: false },
-    progress: { level: 999, seed: 7, base: 999 },
+    // El avance único pasa al idioma en el que jugaba.
+    progress: { seed: 7, langs: { es: { ...freshProgress(7), level: 999, base: 999 } } },
     tutorial: { seen: true },
     vip: { isVip: true },
     _persist,
@@ -33,17 +35,26 @@ test("de la versión 1.1: orden propio desde el nivel actual", () => {
     vip: { isVip: false },
     _persist: { version: 1 },
   };
-  const out = migrateSavedGame(saved, 9);
-  assert.deepEqual(out.progress, { level: 42, seed: 9, base: 42 });
+  const out = migrateSavedGame(saved, 9, "fr");
+  assert.deepEqual(out.progress, { seed: 9, langs: { fr: { ...freshProgress(9), level: 42, base: 42 } } });
   assert.deepEqual(out.energy, { energy: 4, cooldownEndsAt: 123, fastRefill: false, credited: [] });
+});
+
+test("de la versión 1.4: el avance se queda en su idioma, con su orden, y no se toca la energía", () => {
+  const energy = { energy: 1, cooldownEndsAt: 55, fastRefill: true, credited: ["a"] };
+  const out = migrateSavedGame(
+    { energy, language: { language: "ja" }, progress: { level: 80, seed: 3, base: 10 }, vip: { isVip: true }, _persist: { version: 2 } }, 9
+  );
+  assert.deepEqual(out.progress, { seed: 3, langs: { ja: { ...freshProgress(3), level: 80, base: 10 } } });
+  assert.deepEqual(out.energy, energy);
 });
 
 test("instalación nueva, partida actual y datos dañados", () => {
   assert.equal(migrateSavedGame(undefined), undefined);
-  const current = { progress: { level: 3, seed: 1, base: 0 }, _persist: { version: SAVE_VERSION } };
+  const current = { progress: { seed: 1, langs: {} }, _persist: { version: SAVE_VERSION } };
   assert.equal(migrateSavedGame(current), current);
   const broken = migrateSavedGame({ energy: { energy: null }, topics: {}, _persist: { version: -1 } });
   assert.equal(broken.energy.energy, 10);
-  assert.equal(broken.progress.level, 0);
+  assert.deepEqual(broken.progress.langs, {});
   assert.ok(!("language" in broken));
 });

@@ -4,6 +4,7 @@ import { StatusBar } from "expo-status-bar";
 import { Provider } from "react-redux";
 import { PersistGate } from "redux-persist/integration/react";
 
+import AchievementToast from "@/components/AchievementToast";
 import AppManager from "@/components/AppManager";
 import HouseAd from "@/components/HouseAd";
 import Modals from "@/components/Modals";
@@ -25,6 +26,7 @@ export default function RootLayout() {
             contentStyle: { backgroundColor: colors.bg },
           }}
         />
+        <AchievementToast />
         <Modals />
         <HouseAd />
       </PersistGate>

@@ -84,7 +84,10 @@ export function WinScreen({ number, word, stars, seconds, hints, reward, boosted
       </Animated.View>
       <View style={styles.actions}>
         {last ? (
-          <Txt style={styles.note}>{t("allDone")}</Txt>
+          <>
+            <Txt style={styles.note}>{t("allDone")}</Txt>
+            <Button big label={t("next")} busy={busy} onPress={onNext} />
+          </>
         ) : (
           <Button big label={t("next")} busy={busy} onPress={onNext} />
         )}
@@ -138,10 +141,11 @@ export function LoseScreen({ number, clues, letters, locked, seconds, hints, cos
           <LinearGradient colors={gradients.loseCard} style={StyleSheet.absoluteFill} />
           <Txt style={[styles.title, width < 400 && styles.narrowTitle]}>{t("timeUp")}</Txt>
           <View style={styles.clues}>
-            {clues.slice(0, 4).map((clue, i) => (
+            {/* En el mismo sitio que en el tablero. */}
+            {[0, 1, 3, 2].map((i) => (
               <View key={i} style={styles.clue}>
                 <Txt style={styles.clueText} numberOfLines={2} adjustsFontSizeToFit minimumFontScale={0.7}>
-                  {clue}
+                  {clues[i]}
                 </Txt>
               </View>
             ))}

@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import { Animated, Pressable, ScrollView, StyleSheet, View, type ScrollViewInstance } from "react-native";
 import Reanimated, {
-  cancelAnimation, Easing, useAnimatedStyle, useSharedValue, withRepeat, withTiming, ZoomIn,
+  cancelAnimation, Easing, useAnimatedStyle, useSharedValue, withDelay, withRepeat, withSpring, withTiming, ZoomIn,
 } from "react-native-reanimated";
 
 import Icon from "./Icon";
@@ -61,7 +61,9 @@ export default function WordInputBox({
         onPress={() => onPressBox(index)}
         style={[styles.cell, { width: side + 6, height: side + 6, borderRadius: side * 0.24 + 3 }, selected && letter !== "" && styles.selected]}
       >
-        {letter ? (
+        {letter && locked[index] ? (
+          <HintLetter key={`hint-${letter}`} letter={letter} side={side} look={lookOf(index)} />
+        ) : letter ? (
           // Cada letra entra con un saltito; la clave cambia con la letra para repetirlo.
           <Reanimated.View key={letter} entering={ZoomIn.duration(160)}>
             <Tile flat size={side} look={lookOf(index)} letter={letter} />
@@ -106,6 +108,32 @@ export default function WordInputBox({
   );
 }
 
+/** La letra de una pista: cae desde arriba con rebote justo cuando su tecla ha subido, y suelta un anillo dorado. */
+function HintLetter({ letter, side, look }: { letter: string; side: number; look: TileLook }) {
+  const drop = useSharedValue(0);
+  const ring = useSharedValue(0);
+  useEffect(() => {
+    drop.set(withDelay(240, withSpring(1, { damping: 9, stiffness: 170, mass: 0.7 })));
+    ring.set(withDelay(420, withTiming(1, { duration: 620, easing: Easing.out(Easing.cubic) })));
+  }, [drop, ring]);
+  const tile = useAnimatedStyle(() => {
+    const p = drop.get();
+    return { opacity: Math.min(1, p * 4), transform: [{ translateY: (p - 1) * side * 0.9 }, { scale: 1.6 - p * 0.6 }] };
+  });
+  const pulse = useAnimatedStyle(() => {
+    const p = ring.get();
+    return { opacity: p === 0 ? 0 : 1 - p, transform: [{ scale: 0.9 + p * 0.75 }] };
+  });
+  return (
+    <View>
+      <Reanimated.View pointerEvents="none" style={[styles.ring, { borderRadius: side * 0.28 }, pulse]} />
+      <Reanimated.View style={tile}>
+        <Tile flat size={side} look={look} letter={letter} />
+      </Reanimated.View>
+    </View>
+  );
+}
+
 /** Cursor dorado que parpadea suave en la casilla vacía elegida: ahí cae la próxima letra. */
 function Caret({ height }: { height: number }) {
   const blink = useSharedValue(1);
@@ -132,5 +160,6 @@ const styles = StyleSheet.create({
     alignItems: "center", justifyContent: "center", backgroundColor: "#a9c4ff24", borderWidth: 2, borderColor: "#a9c4ff73",
   },
   selectedSlot: { backgroundColor: "#ffc92833", borderColor: colors.gold, borderWidth: 2.5 },
+  ring: { position: "absolute", left: 0, right: 0, top: 0, bottom: 0, borderWidth: 4, borderColor: colors.gold },
   caret: { width: 3, borderRadius: 2, backgroundColor: colors.gold },
 });

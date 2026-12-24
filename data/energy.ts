@@ -59,6 +59,19 @@ export const ENERGY_PACKS = [
   { id: "enigma_energy_3000", energy: 5000, price: "US$11.99", tag: "bestValue" },
 ] as const;
 export type EnergyPack = (typeof ENERGY_PACKS)[number];
+/** Partidas que da un paquete, sin contar ayudas. */
+export const packPlays = (pack: EnergyPack) => Math.floor(pack.energy / ENERGY_COST);
+/**
+ * Cuánta energía de más da un paquete por el mismo dinero que el más pequeño, en %. Sale de los precios que cobra Google Play
+ * en cada país (`values`); sin tienda, de los de referencia. Si falta algún precio, 0: no se promete nada.
+ */
+export const packExtra = (pack: EnergyPack, values: Record<string, number>): number => {
+  const known = Object.keys(values).length > 0;
+  const cost = (p: EnergyPack) => (known ? values[p.id] : Number(p.price.replace("US$", ""))) || 0;
+  const base = ENERGY_PACKS[0];
+  if (!cost(pack) || !cost(base)) return 0;
+  return Math.max(0, Math.floor(((pack.energy / cost(pack)) / (base.energy / cost(base)) - 1) * 100));
+};
 export const findPack = (id: string) => ENERGY_PACKS.find((p) => p.id === id);
 
 export interface EnergyState {
