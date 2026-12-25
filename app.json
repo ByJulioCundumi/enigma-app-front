@@ -2,7 +2,7 @@
   "expo": {
     "name": "Enigma",
     "slug": "enigma-app",
-    "version": "1.5.2",
+    "version": "1.5.3",
     "orientation": "portrait",
     "icon": "./assets/images/appIcon.png",
     "scheme": "enigmaapp",
@@ -10,7 +10,7 @@
     "backgroundColor": "#0c1f48",
     "android": {
       "package": "com.enigma.guesstheword",
-      "versionCode": 29,
+      "versionCode": 30,
       "predictiveBackGestureEnabled": false,
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-foreground.png",
