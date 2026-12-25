@@ -21,16 +21,24 @@ const roll = (seed: number, number: number) => {
   return (h ^ (h >>> 15)) >>> 0;
 };
 
+/** De cada diez niveles, a cuántos les tocan pistas ocultas en el sorteo. */
+const ODDS = 6;
+/** Como mucho, niveles seguidos sin ninguna: si pasan estos, el siguiente las lleva aunque no le tocaran. */
+export const MAX_WITHOUT = 3;
+
 /**
- * Qué pistas (0 a 3) empiezan ocultas en el nivel `number`: una o dos; si son dos, en diagonal. Es al azar, pero
- * repartido para que se note variado: de cada dos niveles uno tiene ocultas (no se sabe cuál) y, de cada dos con ocultas, uno tiene
- * una y otro dos, en cualquier orden.
+ * Qué pistas (0 a 3) empiezan ocultas en el nivel `number`: una o dos; si son dos, en diagonal. Cada nivel se sortea por
+ * su cuenta, así que pueden salir en varios seguidos; lo único que no pasa es que haya más de MAX_WITHOUT sin ninguna.
  * El azar sale del orden de la partida (`seed`): cada jugador tiene el suyo y salir y volver a entrar no lo cambia.
  */
 export const hiddenClues = (seed: number, number: number): readonly number[] => {
   if (number < HIDDEN_FROM) return NONE;
-  const duo = Math.floor((number - HIDDEN_FROM) / 2);
-  if ((number - HIDDEN_FROM) % 2 !== roll(seed, duo) % 2) return NONE;
-  const sets = roll(seed, -1 - Math.floor(duo / 2)) % 2 === duo % 2 ? ONE : DIAGONALS;
-  return sets[roll(~seed, duo) % sets.length];
+  // El último nivel al que le tocaron, contando este; los del principio cuentan como si le hubieran tocado al 0.
+  let last = number;
+  while (last >= HIDDEN_FROM && roll(seed, last) % 10 >= ODDS) last--;
+  if (last < HIDDEN_FROM) last = 0;
+  if ((number - last) % (MAX_WITHOUT + 1) !== 0) return NONE;
+  const pick = roll(~seed, number);
+  const sets = pick % 2 ? ONE : DIAGONALS;
+  return sets[(pick >>> 1) % sets.length];
 };
