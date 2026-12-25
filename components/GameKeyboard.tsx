@@ -11,7 +11,7 @@ import Tile from "./Tile";
 import Txt from "./Txt";
 import { colors } from "./theme";
 
-/** `removed`: la descartó una pista porque no está en la palabra; se ve apagada y no se puede tocar. `hinted`: la puso una pista. */
+/** `removed`: la descartó una pista porque no está en la palabra; queda su hueco tachado y no se puede tocar. `hinted`: la puso una pista. */
 export type Key = { letter: string; used: boolean; removed?: boolean; hinted?: boolean };
 
 type Props = {
@@ -27,8 +27,8 @@ type Props = {
 };
 
 const GAP = 6;
-/** Las letras descartadas: se leen, pero está claro que ya no cuentan. */
-const OFF_OPACITY = 0.42;
+/** Lo que dura descartar una letra: la tecla que se cae y la línea que la tacha. */
+const DISCARD_MS = 1100;
 /** Relleno y borde de la bandeja: GameRoom los descuenta del ancho de las teclas. */
 export const TRAY_PADDING = 10;
 export const TRAY_BORDER = 2;
@@ -58,7 +58,7 @@ export default function GameKeyboard({ rows, width, maxKeyHeight = 54, disabled,
         <View key={r} style={[styles.row, glow >= 0 && row.includes(rows.flat()[glow]) && styles.top]}>
           {row.map((key, c) => {
             const order = index++;
-            if (key.removed) return <OffKey key={`${r}-${c}-off`} letter={key.letter} width={keyWidth} height={keyHeight} />;
+            if (key.removed) return <OffKey key={`${r}-${c}-off`} letter={key.letter} width={keyWidth} height={keyHeight} radius={radius} />;
             return key.used ? (
               <Animated.View
                 key={`${r}-${c}-hole`}
@@ -100,40 +100,55 @@ export default function GameKeyboard({ rows, width, maxKeyHeight = 54, disabled,
   );
 }
 
-/** Una letra que descartó la pista: dice que no con la cabeza, en rojo, y se queda en su sitio apagada y tachada con una X. Ya no se puede tocar. */
-function OffKey({ letter, width, height }: { letter: string; width: number; height: number }) {
+/** Cuánto lleva hecho un tramo de la animación: 0 antes de `from`, 1 después de `to`. */
+const part = (p: number, from: number, to: number) => {
+  "worklet";
+  return Math.max(0, Math.min(1, (p - from) / (to - from)));
+};
+
+/**
+ * Una letra que descartó la pista, en dos tiempos: primero la tecla se pone roja, dice que no con la cabeza y se cae; después,
+ * una línea tacha la letra que queda en su hueco. Ya no se puede tocar.
+ */
+function OffKey({ letter, width, height, radius }: { letter: string; width: number; height: number; radius: number }) {
+  const small = Math.min(width, height);
+  const length = small * 0.88;
   const time = useSharedValue(0);
   useEffect(() => {
-    time.set(withTiming(1, { duration: 760, easing: Easing.linear }));
+    time.set(withTiming(1, { duration: DISCARD_MS, easing: Easing.linear }));
   }, [time]);
   const body = useAnimatedStyle(() => {
-    const p = time.get();
-    const shake = Math.min(1, p / 0.6);
-    const off = Math.max(0, (p - 0.55) / 0.45);
+    const shake = part(time.get(), 0, 0.34);
+    const fall = part(time.get(), 0.34, 0.6);
     return {
-      opacity: 1 - off * (1 - OFF_OPACITY),
-      transform: [{ translateX: Math.sin(shake * Math.PI * 6) * (1 - shake) * 6 }, { scale: 1 + Math.sin(shake * Math.PI) * 0.1 - off * 0.06 }],
+      opacity: 1 - part(fall, 0.45, 1),
+      transform: [
+        { translateX: Math.sin(shake * Math.PI * 6) * (1 - shake) * 6 }, { translateY: fall * fall * height * 0.95 - Math.sin(fall * Math.PI) * 5 },
+        { rotate: `${fall * 24}deg` }, { scale: 1 + Math.sin(shake * Math.PI) * 0.1 - fall * 0.2 },
+      ],
     };
   });
-  // El rojo aparece enseguida y se va mientras la tecla se apaga.
-  const red = useAnimatedStyle(() => ({ opacity: Math.max(0, Math.min(1, time.get() * 12, (1 - time.get()) / 0.4)) }));
-  // Los dos trazos de la X, uno detrás de otro. Van fuera de la tecla para que no se apaguen con ella.
-  const first = useAnimatedStyle(() => ({ transform: [{ rotate: "45deg" }, { scaleX: Math.max(0, Math.min(1, (time.get() - 0.5) / 0.22)) }] }));
-  const second = useAnimatedStyle(() => ({ transform: [{ rotate: "-45deg" }, { scaleX: Math.max(0, Math.min(1, (time.get() - 0.72) / 0.22)) }] }));
-  const small = Math.min(width, height);
-  const stroke = { width: small * 0.78, height: Math.max(2.5, small * 0.075), borderRadius: small * 0.04 };
+  const red = useAnimatedStyle(() => ({ opacity: part(time.get(), 0, 0.07) }));
+  // La línea crece desde abajo a la izquierda, como un trazo de lápiz.
+  const line = useAnimatedStyle(() => {
+    const drawn = part(time.get(), 0.68, 1);
+    return { transform: [{ rotate: "-45deg" }, { translateX: (length * (drawn - 1)) / 2 }, { scaleX: drawn }] };
+  });
+  const stroke = { width: length, height: Math.max(3, small * 0.1), borderRadius: small * 0.05 };
   return (
-    <View accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
-      <Animated.View style={body}>
+    <View style={styles.top} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+      <View style={[styles.hole, { width, height, borderRadius: radius }]}>
+        <Txt allowFontScaling={false} style={[styles.ghost, styles.offLetter, { fontSize: small * 0.46 }]}>{letter}</Txt>
+      </View>
+      <View style={styles.cross} pointerEvents="none">
+        <Animated.View style={[styles.stroke, stroke, line]} />
+      </View>
+      <Animated.View style={[styles.over, body]} pointerEvents="none">
         <Tile flat size={width} height={height} letter={letter} />
         <Animated.View style={[styles.over, red]}>
           <Tile flat look="red" size={width} height={height} letter={letter} />
         </Animated.View>
       </Animated.View>
-      <View style={styles.cross} pointerEvents="none">
-        <Animated.View style={[styles.stroke, stroke, first]} />
-        <Animated.View style={[styles.stroke, stroke, second]} />
-      </View>
     </View>
   );
 }
@@ -214,6 +229,8 @@ const styles = StyleSheet.create({
   cross: { position: "absolute", left: 0, right: 0, top: 0, bottom: 0, alignItems: "center", justifyContent: "center" },
   stroke: { position: "absolute", backgroundColor: colors.red },
   ghost: { color: "#c6d8ff47", fontWeight: "900" },
+  // La letra tachada se lee algo mejor que la de una tecla usada: se sabe cuál se descartó.
+  offLetter: { color: "#c6d8ff8c" },
   // Al pulsar, la ficha se encoge un poco y se hunde sobre su canto.
   pressed: { transform: [{ translateY: 2 }, { scale: 0.94 }] },
   tray: {

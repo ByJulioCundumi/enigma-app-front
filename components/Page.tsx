@@ -5,9 +5,10 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Animated, {
   cancelAnimation, Easing, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
 } from "react-native-reanimated";
-import Svg, { Path } from "react-native-svg";
+import Svg from "react-native-svg";
 
 import { useBottomSpace } from "@/hooks/useBottomSpace";
+import { BlurredQuestions, questionAt } from "./Questions";
 import { colors, gradients } from "./theme";
 
 type Props = {
@@ -43,8 +44,8 @@ export default function Page({ children, overlay, look = "game" }: Props) {
 }
 
 /**
- * Fondo de todas las pantallas (inicio, partida, resultados y anuncio propio): una pared de signos «?» en diagonal, solo el
- * trazo y casi transparente, que se apaga hacia abajo y se desliza muy despacio. Recuerda al teclado de fichas sin
+ * Fondo de todas las pantallas (inicio, partida, resultados y anuncio propio): una pared de signos «?» en diagonal,
+ * desenfocados y casi transparentes, que se apaga hacia abajo y se desliza muy despacio. Recuerda al teclado de fichas sin
  * competir con el tablero.
  */
 export const TileWall = memo(function TileWall() {
@@ -81,12 +82,7 @@ export const TileWall = memo(function TileWall() {
         const x = (c - 1) * cell + (r % 2 ? cell / 2 : 0);
         d += questionAt(x, y, side, (r + c) % 2 ? 12 : -12);
       }
-      tiles.push(
-        <Path
-          key={r} d={d} fill="none" stroke="#fff" strokeWidth={side * 0.15} strokeLinecap="round" strokeLinejoin="round"
-          strokeOpacity={opacity * 1.4}
-        />
-      );
+      tiles.push(<BlurredQuestions key={r} d={d} side={side} opacity={opacity} />);
     }
     return tiles;
   }, [count, cell, side, reach, height]);
@@ -106,30 +102,6 @@ export const TileWall = memo(function TileWall() {
     </View>
   );
 });
-
-/** El «?» en una caja de 100: el gancho y el palo (curvas Q) y el punto, un trazo mínimo con punta redonda. */
-const QUESTION: [string, number[]][] = [
-  ["M", [28, 34]], ["Q", [28, 10, 50, 10]], ["Q", [72, 10, 72, 31]], ["Q", [72, 45, 58, 52]], ["Q", [50, 56, 50, 66]],
-  ["M", [50, 87]], ["L", [50, 87.5]],
-];
-
-/** Los comandos de un «?» ya llevados a (x, y), escalados a `side` y girados sobre su centro: sin transformaciones. */
-export const questionAt = (x: number, y: number, side: number, degrees: number) => {
-  const a = (degrees * Math.PI) / 180;
-  const k = side / 100;
-  const cos = Math.cos(a);
-  const sin = Math.sin(a);
-  let d = "";
-  for (const [cmd, pts] of QUESTION) {
-    d += cmd;
-    for (let i = 0; i < pts.length; i += 2) {
-      const px = pts[i] - 50;
-      const py = pts[i + 1] - 50;
-      d += `${(x + side / 2 + (px * cos - py * sin) * k).toFixed(1)} ${(y + side / 2 + (px * sin + py * cos) * k).toFixed(1)} `;
-    }
-  }
-  return d;
-};
 
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: colors.bg },

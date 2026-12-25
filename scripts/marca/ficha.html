@@ -1,6 +1,6 @@
 <!doctype html><meta charset="utf-8">
 <!-- Imágenes de la ficha de Play. Las genera scripts/marca/ficha.mjs, que rellena ICONOS y pasa los parámetros:
-     ?tipo=captura&n=0..7&idioma=es|en|pt|fr|it|de|ru|ja|zh|ko&pantalla=url (1080x1920)  |  ?tipo=grafico&idioma=es|en|pt|fr|it|de|ru|ja|zh|ko&carpeta=url&logo=url (1024x500) -->
+     ?tipo=captura&n=0..6&idioma=es|en|pt|fr|it|de|ru|ja|zh|ko&pantalla=url (1080x1920)  |  ?tipo=grafico&idioma=es|en|pt|fr|it|de|ru|ja|zh|ko&carpeta=url&logo=url (1024x500) -->
 <style>
 *{margin:0;box-sizing:border-box}
 body{overflow:hidden;color:#fff;font-family:"Segoe UI Black","Segoe UI",sans-serif;font-weight:900}
@@ -44,16 +44,16 @@ const q = new URLSearchParams(location.search), idioma = q.get("idioma"), n = +q
 document.documentElement.lang = idioma;
 /** Un título por captura, en el orden de SCENES (ficha.mjs); tras «|», la segunda línea, en dorado. */
 const TITULOS = {
-  es: ["4 pistas,|1 palabra secreta", "Juego clásico:|4 pistas a la vista", "Más difícil:|1 pista oculta", "¿Te atreves?|2 pistas ocultas", "Reto máximo:|3 pistas ocultas", "Consigue|22 logros", "Supera|10 000 niveles", "Juega en|10 idiomas"],
-  en: ["4 clues,|1 secret word", "Classic game:|all 4 clues in sight", "Trickier:|1 hidden clue", "Do you dare?|2 hidden clues", "Top challenge:|3 hidden clues", "Earn|22 achievements", "Beat|10,000 levels", "Play in|10 languages"],
-  pt: ["4 pistas,|1 palavra secreta", "Jogo clássico:|4 pistas à vista", "Mais difícil:|1 pista oculta", "Você encara?|2 pistas ocultas", "Desafio máximo:|3 pistas ocultas", "Ganhe|22 conquistas", "Supere|10.000 níveis", "Jogue em|10 idiomas"],
-  fr: ["4 indices,|1 mot secret", "Jeu classique :|4 indices visibles", "Plus difficile :|1 indice caché", "Tu oses ?|2 indices cachés", "Défi ultime :|3 indices cachés", "Débloque|22 succès", "Relève|10 000 niveaux", "Joue en|10 langues"],
-  it: ["4 indizi,|1 parola segreta", "Gioco classico:|4 indizi in vista", "Più difficile:|1 indizio nascosto", "Te la senti?|2 indizi nascosti", "Sfida massima:|3 indizi nascosti", "Ottieni|22 traguardi", "Supera|10.000 livelli", "Gioca in|10 lingue"],
-  de: ["4 Hinweise,|1 geheimes Wort", "Klassisch:|4 offene Hinweise", "Schwieriger:|1 Hinweis verdeckt", "Traust du dich?|2 Hinweise verdeckt", "Für Profis:|3 Hinweise verdeckt", "Sammle|22 Erfolge", "Meistere|10.000 Level", "Spiel in|10 Sprachen"],
-  ru: ["4 подсказки,|1 тайное слово", "Классика:|все 4 подсказки", "Сложнее:|1 подсказка скрыта", "Рискнёшь?|2 подсказки скрыты", "Для мастеров:|3 подсказки скрыты", "Открой|22 достижения", "Пройди|10 000 уровней", "Играй|на 10 языках"],
-  ja: ["4つのヒントで|ひみつの言葉", "基本ルール|ヒント4つで推理", "少し難しい|ヒント1つが裏向き", "挑戦する？|ヒント2つが裏向き", "最高難度|ヒント3つが裏向き", "集めよう|22の実績", "10,000の|レベルに挑戦", "遊べる言語|10言語"],
-  zh: ["4 条线索，|1 个秘密词语", "经典玩法：|4 条线索全公开", "更难一点：|1 条线索隐藏", "敢挑战吗？|2 条线索隐藏", "终极挑战：|3 条线索隐藏", "解锁|22 项成就", "挑战|10,000 个关卡", "支持|10 种语言"],
-  ko: ["단서 4개,|비밀 단어 1개", "기본 게임:|단서 4개 공개", "더 어렵게:|단서 1개 숨김", "도전해 볼까요?|단서 2개 숨김", "최고 난도:|단서 3개 숨김", "모아 보세요|업적 22개", "도전하세요|10,000개 레벨", "플레이 언어|10개 언어"],
+  es: ["4 pistas,|1 palabra secreta", "Juego clásico:|4 pistas a la vista", "Más difícil:|1 pista oculta", "¿Te atreves?|2 pistas ocultas", "Consigue|22 logros", "Supera|10 000 niveles", "Juega en|10 idiomas"],
+  en: ["4 clues,|1 secret word", "Classic game:|all 4 clues in sight", "Trickier:|1 hidden clue", "Do you dare?|2 hidden clues", "Earn|22 achievements", "Beat|10,000 levels", "Play in|10 languages"],
+  pt: ["4 pistas,|1 palavra secreta", "Jogo clássico:|4 pistas à vista", "Mais difícil:|1 pista oculta", "Você encara?|2 pistas ocultas", "Ganhe|22 conquistas", "Supere|10.000 níveis", "Jogue em|10 idiomas"],
+  fr: ["4 indices,|1 mot secret", "Jeu classique :|4 indices visibles", "Plus difficile :|1 indice caché", "Tu oses ?|2 indices cachés", "Débloque|22 succès", "Relève|10 000 niveaux", "Joue en|10 langues"],
+  it: ["4 indizi,|1 parola segreta", "Gioco classico:|4 indizi in vista", "Più difficile:|1 indizio nascosto", "Te la senti?|2 indizi nascosti", "Ottieni|22 traguardi", "Supera|10.000 livelli", "Gioca in|10 lingue"],
+  de: ["4 Hinweise,|1 geheimes Wort", "Klassisch:|4 offene Hinweise", "Schwieriger:|1 Hinweis verdeckt", "Traust du dich?|2 Hinweise verdeckt", "Sammle|22 Erfolge", "Meistere|10.000 Level", "Spiel in|10 Sprachen"],
+  ru: ["4 подсказки,|1 тайное слово", "Классика:|все 4 подсказки", "Сложнее:|1 подсказка скрыта", "Рискнёшь?|2 подсказки скрыты", "Открой|22 достижения", "Пройди|10 000 уровней", "Играй|на 10 языках"],
+  ja: ["4つのヒントで|ひみつの言葉", "基本ルール|ヒント4つで推理", "少し難しい|ヒント1つが裏向き", "挑戦する？|ヒント2つが裏向き", "集めよう|22の実績", "10,000の|レベルに挑戦", "遊べる言語|10言語"],
+  zh: ["4 条线索，|1 个秘密词语", "经典玩法：|4 条线索全公开", "更难一点：|1 条线索隐藏", "敢挑战吗？|2 条线索隐藏", "解锁|22 项成就", "挑战|10,000 个关卡", "支持|10 种语言"],
+  ko: ["단서 4개,|비밀 단어 1개", "기본 게임:|단서 4개 공개", "더 어렵게:|단서 1개 숨김", "도전해 볼까요?|단서 2개 숨김", "모아 보세요|업적 22개", "도전하세요|10,000개 레벨", "플레이 언어|10개 언어"],
 }[idioma];
 const GRAFICO = {
   es: { lema: "4 pistas. 1 palabra.<br><em>¿Puedes adivinarla?</em>", lista: ["10 000 niveles", "10 idiomas", "Pistas ocultas", "22 logros"] },

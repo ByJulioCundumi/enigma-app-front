@@ -9,6 +9,7 @@ import { useBottomSpace } from "@/hooks/useBottomSpace";
 import { useText } from "@/i18n/useText";
 import BigStar from "./BigStar";
 import Button, { TextButton } from "./Button";
+import ClueBack from "./ClueBack";
 import Confetti from "./Confetti";
 import EnergyStat from "./EnergyStat";
 import FlipTile from "./FlipTile";
@@ -21,7 +22,7 @@ import StatBar from "./StatBar";
 import Tile from "./Tile";
 import Txt from "./Txt";
 import VipButton from "./VipButton";
-import { colors, formatLevel, formatTime, gradients } from "./theme";
+import { colors, formatTime, gradients } from "./theme";
 
 type WinProps = {
   number: number;
@@ -46,14 +47,14 @@ type WinProps = {
 
 /**
  * Nivel superado. La misma tarjeta que la de nivel perdido, pero de fiesta: las estrellas asoman por arriba, la palabra se
- * voltea del «?» a sus letras, debajo quedan las pistas que la describían y, en una fila, los datos y el nivel.
+ * voltea del «?» a sus letras, debajo quedan las pistas que la describían y los datos, y el nivel monta sobre el borde de abajo.
  */
 export function WinScreen({ number, word, clues, stars, seconds, hints, reward, boosted, last, busy, onNext, onShare, onHome }: WinProps) {
   const t = useText();
   const { width, height } = useWindowDimensions();
   // En pantallas bajas se aprieta para que los dos botones quepan sin desplazar.
   const short = height < 700;
-  const k = short ? 0.77 : 1;
+  const k = Math.max(0.66, Math.min(1, 0.66 + (height - 640) * 0.0013));
   return (
     <Screen look="win" top={<Status />} backdrop={<Rays />}>
       <Animated.View entering={FadeInDown.duration(320)} style={[styles.win, { paddingTop: STARS_OUT * k }]}>
@@ -64,16 +65,16 @@ export function WinScreen({ number, word, clues, stars, seconds, hints, reward, 
           </Txt>
           {last && <Txt style={styles.note}>{t("allDone")}</Txt>}
           <WordTiles word={word} />
-          <Board clues={clues} />
-          <View style={styles.summary}>
-            <View style={styles.stats}>
-              <Stat icon="timer" color={colors.sky} label={t("timeUsed")} value={formatTime(seconds)} />
-              <Stat icon="hint" color={colors.gold} label={t("hintsUsed")} value={String(hints)} />
-              <Stat icon="bolt" color={colors.gold} label={t("energy")} value={`+${reward}`} boosted={boosted} />
-            </View>
-            <LevelTile number={number} />
+          <Board clues={clues} solved />
+          <View style={[styles.stats, short && styles.shortStats]}>
+            <Stat icon="timer" color={colors.sky} label={t("timeUsed")} value={formatTime(seconds)} />
+            <View style={styles.divider} />
+            <Stat icon="hint" color={colors.gold} label={t("hintsUsed")} value={String(hints)} />
+            <View style={styles.divider} />
+            <Stat icon="bolt" color={colors.gold} label={t("energy")} value={`+${reward}`} boosted={boosted} />
           </View>
         </View>
+        <LevelBadge number={number} color={colors.navy} />
         <View style={styles.stars} accessible accessibilityLabel={`${stars}/3`}>
           <Confetti x={STARS_WIDTH / 2} y={60 * k} reach={Math.min(width, 420) * 0.55} />
           {[1, 2, 3].map((n) => (
@@ -112,6 +113,8 @@ type LoseProps = {
   /** Sale un anuncio: los botones esperan. */
   busy: boolean;
   onRetry: () => void;
+  /** Retar a los amigos con una imagen del nivel, sin la palabra. */
+  onShare: () => void;
   onHome: () => void;
 };
 
@@ -120,11 +123,16 @@ type LoseProps = {
  * jugador llevaba escrito y sus datos. La palabra no se revela (el nivel se repite, así que sería regalarlo).
  * Arriba, Plus y energía por si falta.
  */
-export function LoseScreen({ number, clues, letters, locked, seconds, hints, cost, busy, onRetry, onHome }: LoseProps) {
+export function LoseScreen({ number, clues, letters, locked, seconds, hints, cost, busy, onRetry, onShare, onHome }: LoseProps) {
   const t = useText();
   const { width, height } = useWindowDimensions();
   // En pantallas bajas se aprieta para que los dos botones quepan sin desplazar.
   const short = height < 700;
+  const medal = short ? 58 : MEDAL;
+  // «Compartir» y «Reintentar» van en una fila: lo que queda para cada texto, sin icono, precio ni márgenes.
+  const row = Math.min(width - 40, 400) - 8;
+  const shareRoom = (row * 10) / 23 - 46;
+  const retryRoom = (row * 13) / 23 - 74;
   const inner = cardInner(width);
   const side = Math.min(44, Math.floor((inner + 5) / letters.length) - 5);
   return (
@@ -132,20 +140,11 @@ export function LoseScreen({ number, clues, letters, locked, seconds, hints, cos
       look="lose"
       top={<Status />}
     >
-      <Animated.View entering={FadeInDown.duration(320)} style={styles.lose}>
-        <View style={[styles.loseCard, short && styles.shortCard]}>
+      <Animated.View entering={FadeInDown.duration(320)} style={[styles.lose, { paddingTop: medal / 2 }]}>
+        <View style={[styles.loseCard, { paddingTop: medal / 2 + (short ? 4 : 12) }, short && styles.shortCard]}>
           <LinearGradient colors={gradients.loseCard} style={StyleSheet.absoluteFill} />
           <Txt style={[styles.title, width < 400 && styles.narrowTitle]}>{t("timeUp")}</Txt>
-          <View style={styles.clues}>
-            {/* En el mismo sitio que en el tablero. */}
-            {[0, 1, 3, 2].map((i) => (
-              <View key={i} style={styles.clue}>
-                <Txt style={styles.clueText} numberOfLines={2} adjustsFontSizeToFit minimumFontScale={0.7}>
-                  {clues[i]}
-                </Txt>
-              </View>
-            ))}
-          </View>
+          <Board clues={clues} />
           <View style={styles.tried} accessible accessibilityLabel={letters.map((l) => l || "?").join(" ")}>
             {letters.map((letter, i) =>
               letter ? (
@@ -167,18 +166,27 @@ export function LoseScreen({ number, clues, letters, locked, seconds, hints, cos
           />
         </View>
         <Animated.View entering={ZoomIn.delay(150).springify()} style={styles.medal}>
-          <Tile size={MEDAL} look={{ face: "#fff", edge: "#ffb0bd", ink: colors.red }}>
-            <Icon name="timer" size={MEDAL * 0.56} color={colors.redEdge} />
+          <Tile size={medal} look={{ face: "#fff", edge: "#ffb0bd", ink: colors.red }}>
+            <Icon name="timer" size={medal * 0.56} color={colors.redEdge} />
           </Tile>
         </Animated.View>
-        <View style={styles.level}>
-          <View style={styles.badge}>
-            <Ribbon small label={t("levelLabel")} number={number} />
+        <LevelBadge number={number} color="#24106b" />
+      </Animated.View>
+      <View style={[styles.actions, styles.loseActions, short && styles.shortActions]}>
+        {/* Sin icono en «Reintentar»: comparte fila y tiene que caber lo que cuesta. */}
+        <View style={styles.pair}>
+          <View style={styles.shareHalf}>
+            <Button
+              tight look="soft" icon="share" label={t("shareShort")} labelSize={lineSize(t("shareShort"), 17, shareRoom)}
+              disabled={busy} onPress={onShare}
+            />
+          </View>
+          <View style={styles.retryHalf}>
+            <Button
+              tight label={t("retry")} labelSize={lineSize(t("retry"), 17, retryRoom)} cost={cost} busy={busy} onPress={onRetry}
+            />
           </View>
         </View>
-      </Animated.View>
-      <View style={[styles.actions, short && styles.shortActions]}>
-        <Button big label={t("retry")} icon="retry" cost={cost} busy={busy} onPress={onRetry} />
         <TextButton icon="home" label={t("back")} disabled={busy} onPress={onHome} />
       </View>
     </Screen>
@@ -200,7 +208,7 @@ function Stat({ icon, color, label, value, boosted }: { icon: IconName; color: s
   return (
     <View style={styles.stat} accessible accessibilityLabel={`${label}: ${value}`}>
       <View style={styles.statRow}>
-        <Icon name={icon} size={16} color={color} />
+        <Icon name={icon} size={19} color={color} />
         <Txt style={styles.statValue} numberOfLines={1}>
           {value}
         </Txt>
@@ -219,66 +227,62 @@ function Stat({ icon, color, label, value, boosted }: { icon: IconName; color: s
   );
 }
 
-/** El nivel logrado, en una ficha dorada que entra al final, como un sello. */
-function LevelTile({ number }: { number: number }) {
+/** El número de nivel, centrado: monta sobre el borde de abajo de la tarjeta, como las estrellas o el reloj sobre el de arriba. */
+function LevelBadge({ number, color }: { number: number; color: string }) {
   const t = useText();
-  const text = formatLevel(number);
   return (
-    <Animated.View
-      entering={ZoomIn.delay(700).springify()}
-      accessible
-      accessibilityLabel={`${t("levelLabel")} ${text}`}
-    >
-      <View style={styles.levelTile}>
-        <Tile size={Math.max(70, text.length * 12 + 18)} height={STATS_HEIGHT} look="gold">
-          <Txt allowFontScaling={false} style={styles.levelLabel} numberOfLines={1}>
-            {t("levelLabel")}
-          </Txt>
-          <Txt allowFontScaling={false} style={styles.levelNumber} numberOfLines={1}>
-            {text}
-          </Txt>
-        </Tile>
+    <View style={styles.level}>
+      {/* La insignia es translúcida: este fondo evita que se vea el borde de la tarjeta por detrás. */}
+      <View style={[styles.badge, { backgroundColor: color }]}>
+        <Ribbon small label={t("levelLabel")} number={number} />
       </View>
-    </Animated.View>
+    </View>
   );
 }
 
-/** Las cuatro pistas en fichas casi cuadradas, como en el tablero; el «?» del centro ya es una marca de resuelto. */
-function Board({ clues }: { clues: readonly string[] }) {
+/** Las cuatro pistas en fichas casi cuadradas, como en el tablero; al superar el nivel, el «?» del centro es una marca de resuelto. */
+function Board({ clues, solved }: { clues: readonly string[]; solved?: boolean }) {
   const { width, height } = useWindowDimensions();
   // Cuanto más alta la pantalla, más grandes: en las bajas todo tiene que caber sin desplazar.
-  const tall = Math.round(Math.max(74, Math.min(108, 74 + (height - 640) * 0.17)));
+  const tall = Math.round(Math.max(68, Math.min(108, 68 + (height - 640) * 0.15)));
   const wide = Math.min((cardInner(width) - BOARD_GAP) / 2, tall * 1.2);
   return (
     <View style={[styles.board, { width: wide * 2 + BOARD_GAP }]}>
       {/* En el mismo sitio que en la partida: en el sentido del reloj. */}
-      {[0, 1, 3, 2].map((i) => (
-        <Tile key={i} size={wide} height={tall}>
-          <View style={styles.lens}>
-            <Lens size={15} color={colors.navy} />
-          </View>
-          <View style={styles.clueBox}>
-            <Txt
-              style={[styles.clueText, { fontSize: wordSize(clues[i], 17, wide - 14) }]}
-              numberOfLines={3}
-              adjustsFontSizeToFit
-              minimumFontScale={0.7}
-            >
-              {clues[i]}
-            </Txt>
-          </View>
-        </Tile>
-      ))}
-      <View style={styles.solvedLayer} pointerEvents="none">
+      {[0, 1, 3, 2].map((i) =>
+        // Una pista oculta que no se volteó sigue tapada.
+        clues[i] === "?" ? (
+          <ClueBack key={i} width={wide} height={tall} />
+        ) : (
+          <Tile key={i} size={wide} height={tall}>
+            <View style={styles.lens}>
+              <Lens size={15} color={colors.navy} />
+            </View>
+            <View style={styles.clueBox}>
+              <Txt
+                style={[styles.clueText, { fontSize: wordSize(clues[i], 17, wide - 14) }]}
+                numberOfLines={3}
+                adjustsFontSizeToFit
+                minimumFontScale={0.7}
+              >
+                {clues[i]}
+              </Txt>
+            </View>
+          </Tile>
+        )
+      )}
+      <View style={styles.markLayer} pointerEvents="none">
         <Animated.View entering={ZoomIn.delay(560).springify()}>
-          <View style={styles.solvedMark}>
-            <Tile size={38} look="gold">
-              <Svg width={24} height={24} viewBox="0 0 100 100">
-                <Path
-                  d="M18 54L41 76L82 28" fill="none" stroke={colors.navy} strokeWidth={18} strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </Svg>
+          <View style={styles.mark}>
+            <Tile size={38} look="gold" letter={solved ? undefined : "?"}>
+              {solved && (
+                <Svg width={24} height={24} viewBox="0 0 100 100">
+                  <Path
+                    d="M18 54L41 76L82 28" fill="none" stroke={colors.navy} strokeWidth={18} strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </Svg>
+              )}
             </Tile>
           </View>
         </Animated.View>
@@ -327,19 +331,20 @@ function WordTiles({ word }: { word: string }) {
 /** El ancho útil dentro de la tarjeta: el de la pantalla menos márgenes, bordes y relleno. */
 const cardInner = (width: number) => Math.min(width - 40, 400) - 37;
 
+/** El tamaño al que un texto cabe en una línea; cirílico, chino, japonés y coreano son más anchos. */
+const lineSize = (text: string, size: number, room: number) =>
+  Math.min(size, room / Array.from(text).reduce((sum, ch) => sum + (ch > "\u2e80" ? 1.02 : ch > "\u03ff" ? 0.68 : 0.6), 0));
+
 /** Entre las fichas de las pistas. */
 const BOARD_GAP = 8;
-/** La fila de los datos y la ficha del nivel miden lo mismo. */
-const STATS_HEIGHT = 54;
 
 const STARS_WIDTH = 268;
 /** La estrella del centro y lo que sube sobre las otras dos. */
 const STARS_HEIGHT = 124;
 /** Lo que asoman las estrellas por encima de la tarjeta de nivel superado. */
 const STARS_OUT = 66;
-/** El reloj que asoma por encima de la tarjeta de nivel perdido. */
+/** El reloj que asoma por encima de la tarjeta de nivel perdido; en pantallas bajas, menor. */
 const MEDAL = 84;
-/** Huecos y paneles sobre el rojo de nivel perdido. */
 /** Tarjeta de nivel perdido: violeta como la partida; el rojo queda en el reloj, para decir «fallaste» sin gritar. */
 const LOSE_WELL = "#160850b3";
 const LOSE_RED = "#ff6f86";
@@ -351,65 +356,59 @@ const styles = StyleSheet.create({
   content: { flexGrow: 1, alignItems: "center", justifyContent: "center", gap: 18, paddingTop: 4, paddingHorizontal: 20 },
   top: { flexDirection: "row", justifyContent: "flex-end", paddingHorizontal: 14 },
   status: { flexDirection: "row", alignItems: "center", gap: 8 },
-  win: { width: "100%", maxWidth: 400 },
+  win: { width: "100%", maxWidth: 400, paddingBottom: 22 },
   winCard: {
-    paddingHorizontal: 16, paddingBottom: 18, gap: 14, borderRadius: 34, borderWidth: 2.5,
+    paddingHorizontal: 16, paddingBottom: 36, gap: 14, borderRadius: 34, borderWidth: 2.5,
     borderColor: "#cfe0ff80", overflow: "hidden",
   },
-  shortWin: { paddingBottom: 12, gap: 8 },
+  shortWin: { paddingBottom: 28, gap: 7 },
   winTitle: { alignSelf: "stretch" },
   stars: {
     position: "absolute", top: 0, alignSelf: "center", width: STARS_WIDTH, flexDirection: "row", alignItems: "flex-end", justifyContent: "center", gap: 2,
   },
   title: { color: colors.text, fontSize: 29, fontWeight: "900", textAlign: "center" },
-  summary: { alignSelf: "stretch", flexDirection: "row", alignItems: "center", gap: 10 },
   stats: {
-    flex: 1, height: STATS_HEIGHT, flexDirection: "row", alignItems: "center", paddingHorizontal: 4, borderRadius: 18,
-    backgroundColor: colors.well,
+    alignSelf: "stretch", height: 58, flexDirection: "row", alignItems: "center", borderRadius: 18, backgroundColor: colors.well,
   },
-  stat: { flex: 1, alignItems: "center", gap: 1 },
-  statRow: { flexDirection: "row", alignItems: "center", gap: 3 },
-  statValue: { color: colors.text, fontSize: 17, lineHeight: 21, fontWeight: "900", fontVariant: ["tabular-nums"] },
-  statLabel: { color: colors.muted, fontSize: 11, lineHeight: 15, fontWeight: "800" },
+  shortStats: { height: 50 },
+  divider: { width: 1.5, height: 30, borderRadius: 1, backgroundColor: "#ffffff24" },
+  stat: { flex: 1, alignItems: "center", gap: 1, paddingHorizontal: 6 },
+  statRow: { flexDirection: "row", alignItems: "center", gap: 5 },
+  statValue: { color: colors.text, fontSize: 20, lineHeight: 24, fontWeight: "900", fontVariant: ["tabular-nums"] },
+  statLabel: { color: colors.muted, fontSize: 12.5, lineHeight: 16, fontWeight: "800" },
   boost: {
     height: 15, flexDirection: "row", alignItems: "center", gap: 3, paddingHorizontal: 6, borderRadius: 8, backgroundColor: colors.gold,
   },
   boostText: { color: colors.navy, fontSize: 11, lineHeight: 14, fontWeight: "900" },
-  levelTile: { transform: [{ rotate: "-4deg" }] },
-  levelLabel: { color: colors.navy, fontSize: 11, lineHeight: 14, fontWeight: "900", opacity: 0.75 },
-  levelNumber: { color: colors.navy, fontSize: 21, lineHeight: 25, fontWeight: "900", fontVariant: ["tabular-nums"] },
   board: { alignSelf: "center", flexDirection: "row", flexWrap: "wrap", gap: BOARD_GAP },
   lens: { position: "absolute", top: 8, right: 8, opacity: 0.28 },
   clueBox: { flex: 1, alignSelf: "stretch", alignItems: "center", justifyContent: "center", paddingHorizontal: 6 },
   secondary: { flexDirection: "row", alignItems: "center", gap: 2, marginTop: 6 },
+  pair: { flexDirection: "row", gap: 8 },
+  shareHalf: { flex: 10 },
+  retryHalf: { flex: 13 },
   shareSlot: { flex: 4 },
   // «Volver al inicio» es más largo que «Compartir».
   homeSlot: { flex: 5 },
   word: { flexDirection: "row", flexWrap: "nowrap", justifyContent: "center" },
-  lose: { width: "100%", maxWidth: 400, paddingTop: MEDAL / 2, paddingBottom: 22 },
+  lose: { width: "100%", maxWidth: 400, paddingBottom: 22 },
   loseCard: {
-    paddingTop: MEDAL / 2 + 12, paddingHorizontal: 16, paddingBottom: 36, gap: 14, borderRadius: 34, borderWidth: 2.5,
+    paddingHorizontal: 16, paddingBottom: 36, gap: 14, borderRadius: 34, borderWidth: 2.5,
     borderColor: "#c9b8ff66", overflow: "hidden",
   },
   shortActions: { marginTop: -10, gap: 0 },
-  shortCard: { paddingTop: MEDAL / 2 + 4, paddingBottom: 30, gap: 10 },
+  shortCard: { paddingBottom: 28, gap: 8 },
   narrowTitle: { fontSize: 25 },
-  // La insignia es translúcida: este fondo evita que se vea el borde de la tarjeta por detrás.
-  badge: { borderRadius: 999, backgroundColor: "#24106b" },
+  badge: { borderRadius: 999 },
   medal: { position: "absolute", top: 0, left: 0, right: 0, alignItems: "center" },
-  // La insignia del nivel monta sobre el borde de abajo, como el reloj sobre el de arriba.
   level: { position: "absolute", bottom: 0, left: 0, right: 0, alignItems: "center" },
-  clues: { flexDirection: "row", flexWrap: "wrap", gap: 8 },
-  clue: {
-    flexGrow: 1, flexBasis: "45%", minHeight: 44, justifyContent: "center", paddingHorizontal: 10, paddingVertical: 6,
-    borderRadius: 14, backgroundColor: colors.tile, borderBottomWidth: 4, borderBottomColor: "#b9a6f5",
-  },
-  solvedLayer: { ...StyleSheet.absoluteFill, alignItems: "center", justifyContent: "center" },
-  solvedMark: { transform: [{ rotate: "-6deg" }] },
+  markLayer: { ...StyleSheet.absoluteFill, alignItems: "center", justifyContent: "center" },
+  mark: { transform: [{ rotate: "-6deg" }] },
   clueText: { color: colors.navy, fontSize: 15, fontWeight: "900", textAlign: "center" },
   tried: { flexDirection: "row", justifyContent: "center", gap: 5 },
   hole: { alignItems: "center", justifyContent: "center", backgroundColor: LOSE_WELL, borderWidth: 1.5, borderColor: "#c4b2ff40" },
   holeMark: { color: "#c9b8ff99", fontWeight: "900" },
   note: { color: colors.muted, fontSize: 15, fontWeight: "800", textAlign: "center" },
   actions: { width: "100%", maxWidth: 320, gap: 4, marginTop: 4 },
+  loseActions: { maxWidth: 400 },
 });

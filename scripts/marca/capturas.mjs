@@ -13,15 +13,14 @@ const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
 // Cada Chrome con su puerto: así se pueden sacar varios idiomas a la vez.
 const PORT = 9300 + (process.pid % 600);
 /**
- * Los niveles que se enseñan. `hidden`: las pistas boca abajo (0 a 3, en el sentido del reloj).
+ * Los niveles que se enseñan. `hidden`: las pistas boca abajo (0 a 2, en el sentido del reloj).
  * El 31 es el gato en cada idioma (GATO, CAT, CHAT, KATZE, КОШКА, ねこ…); los demás son palabras que se reconocen en todos.
  */
-const CAT = 31, TACO = 1608, TOKYO = 2713, INDIA = 2689;
+const CAT = 31, TACO = 1608, TOKYO = 2713;
 const MODES = [
   { shot: "2-cuatro-pistas", number: CAT, hidden: [] },
   { shot: "3-una-oculta", number: TACO, hidden: [2] },
   { shot: "4-dos-ocultas", number: TOKYO, hidden: [1, 3] },
-  { shot: "5-tres-ocultas", number: INDIA, hidden: [1, 2, 3] },
 ];
 /** Las etiquetas de los botones que se tocan y la palabra del nivel 31. */
 const SHOTS = {
@@ -92,8 +91,12 @@ try {
     }
     throw new Error("La pantalla no terminó de cargar");
   };
+  /** En el teléfono, un texto que no cabe se encoge (adjustsFontSizeToFit); en la web se corta con «…»: aquí se encoge igual. */
+  const fit = `(()=>{for(const e of document.querySelectorAll('div,span')){if(getComputedStyle(e).textOverflow!=='ellipsis'||e.children.length||!e.offsetWidth)continue;
+    let size=parseFloat(getComputedStyle(e).fontSize);const r=document.createRange();r.selectNodeContents(e);for(const least=size*0.6;(e.scrollWidth>e.clientWidth||r.getBoundingClientRect().width>e.getBoundingClientRect().width+0.01)&&size>least;)e.style.fontSize=(size-=0.5)+'px'}})()`;
   const shot = async (name) => {
     await settled();
+    await js(fit);
     const { data } = await send("Page.captureScreenshot", { format: "png" });
     writeFileSync(join(OUT, `${name}.png`), Buffer.from(data, "base64"));
     console.log(name);
@@ -164,8 +167,8 @@ try {
     for (const mode of MODES) {
       const word = Array.from(mode.number === CAT ? labels.word : wordOf(language, mode.number));
       await enter(language, mode);
-      // Deja al menos dos casillas vacías: con una sola, la pista sale desactivada. Con tres ocultas aún no se sabe nada.
-      const typed = mode.hidden.length === 3 ? 0 : Math.max(0, Math.min(2, word.length - 2));
+      // Deja al menos dos casillas vacías: con una sola, la pista sale desactivada.
+      const typed = Math.max(0, Math.min(2, word.length - 2));
       await type(word.slice(0, typed));
       await wait(500);
       await shot(`${language}-${mode.shot}`);
@@ -176,13 +179,22 @@ try {
       await wait(5000);
       // «Siguiente» enseña una rueda mientras prepara el nivel que viene.
       for (let i = 0; i < 60 && (await js("[...document.querySelectorAll('[role=progressbar]')].some(b=>b.offsetWidth<60&&b.offsetWidth)")); i++) await wait(250);
-      await shot(`${language}-7-nivel`);
+      // Si el equipo va lento, pasa el minuto y sale el anuncio propio: se cierra en cuanto deja.
+      const ad = `(()=>{const b=[...document.querySelectorAll('[role=button]')].find(b=>{const r=b.getBoundingClientRect();return r.y<60&&r.x>290&&r.width&&r.width<56&&Math.abs(r.width-r.height)<2});if(!b)return null;const r=b.getBoundingClientRect();return[r.x+r.width/2,r.y+r.height/2]})()`;
+      for (let i = 0; i < 30; i++) {
+        const at = await js(ad);
+        if (!at) break;
+        await click(...at);
+        await wait(700);
+      }
+      await wait(800);
+      await shot(`${language}-6-nivel`);
     }
     await open(language, TOKYO);
     await settled();
     await press(`${labels.achievements}:`);
     await wait(1500);
-    await shot(`${language}-6-logros`);
+    await shot(`${language}-5-logros`);
     // En los demás idiomas, algo de avance: cada uno guarda el suyo.
     const others = Object.fromEntries(Object.keys(SHOTS).map((code, i) => [code, { level: [2712, 640, 58, 1204, 12, 310, 4, 95, 21, 7][i], seed: 1, base: 0,
       perfect: 0, fast: 0, streak: 0, best: 0, resetAt: 0, paid: {}, wins: 0 }]));
@@ -190,7 +202,7 @@ try {
     await settled();
     await press(labels.language);
     await wait(1200);
-    await shot(`${language}-8-idiomas`);
+    await shot(`${language}-7-idiomas`);
   }
   await send("Browser.close");
 } finally {

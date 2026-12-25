@@ -12,7 +12,7 @@ const SHOTS = resolve(process.argv[2]);
 const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
 const PORT = 9300 + (process.pid % 600);
 /** En el orden de la ficha (Google Play admite ocho como mucho); los títulos están en ficha.html. */
-const SCENES = ["1-inicio", "2-cuatro-pistas", "3-una-oculta", "4-dos-ocultas", "5-tres-ocultas", "6-logros", "7-nivel", "8-idiomas"];
+const SCENES = ["1-inicio", "2-cuatro-pistas", "3-una-oculta", "4-dos-ocultas", "5-logros", "6-nivel", "7-idiomas"];
 
 const icons = {};
 for (const file of ["iconPaths", "iconPathsExtra"])

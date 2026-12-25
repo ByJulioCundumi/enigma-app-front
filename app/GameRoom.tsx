@@ -443,6 +443,10 @@ export default function GameRoom() {
         )
     );
 
+  /** Retar con el nivel que se resistió: las pistas y las casillas vacías. La palabra no sale, el nivel se repite. */
+  const shareLoss = () =>
+    share({ kind: "lost", level: level.number, clues: visibleClues, letters: level.letters.length }, t("shareLevel"), shareAsText);
+
   const retry = () => {
     if (!dispatch(spendEnergy())) return;
     setup(index);
@@ -492,6 +496,7 @@ export default function GameRoom() {
               cost={cost}
               busy={adWaiting || adShowing}
               onRetry={retry}
+              onShare={shareLoss}
               onHome={goHome}
             />
           )}

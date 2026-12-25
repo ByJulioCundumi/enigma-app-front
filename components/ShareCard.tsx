@@ -16,7 +16,7 @@ import Icon from "./Icon";
 import { Lens } from "./LevelCard";
 import LevelMedal from "./LevelMedal";
 import Medal, { TIERS } from "./Medal";
-import { questionAt } from "./Page";
+import { BlurredQuestions, questionAt } from "./Questions";
 import Tile from "./Tile";
 import Txt from "./Txt";
 import { colors, formatTime } from "./theme";
@@ -29,9 +29,13 @@ const FOOTER = 72;
 
 export type ShareContent =
   | {
-      /** `level`: el reto del jugador, con su número en la ficha del centro. `game`: el juego en general, con el «?». */
-      kind: "level" | "game";
+      /**
+       * `level` (desde la partida) y `lost` (al perder): el reto del jugador a sus amigos, con su número en la ficha del
+       * centro; solo cambia el color. `game`: el juego en general, con el «?».
+       */
+      kind: "level" | "lost" | "game";
       level?: number;
+      /** «?» en las que siguen ocultas. */
       clues: readonly string[];
       /** Cuántas letras tiene la respuesta: se dibujan las casillas vacías, nunca la palabra. */
       letters: number;
@@ -53,10 +57,11 @@ const SKIES = {
   level: ["#57a0ff", "#2b68fa", "#1a43cf", "#0d2589"],
   game: ["#a06bff", "#6d3bf0", "#3f2bd0", "#141f86"],
   won: ["#3fb6ff", "#2a6ef0", "#1a43cf", "#0d2589"],
+  lost: ["#8a5cf5", "#5b33d6", "#3a1a9e", "#1c0b5c"],
   achievement: ["#3fb6ff", "#2a6ef0", "#1a43cf", "#0d2589"],
 } as const;
 
-/** El fondo del juego, quieto: signos «?» en diagonal, y una luz detrás de lo importante. */
+/** El fondo del juego, quieto: signos «?» en diagonal, desenfocados, y una luz detrás de lo importante. */
 function Backdrop({ glow, y }: { glow: string; y: number }) {
   const cell = 66;
   let d = "";
@@ -70,7 +75,7 @@ function Backdrop({ glow, y }: { glow: string; y: number }) {
           <Stop offset="1" stopColor={glow} stopOpacity={0} />
         </RadialGradient>
       </Defs>
-      <Path d={d} fill="none" stroke="#fff" strokeWidth={7} strokeLinecap="round" strokeLinejoin="round" strokeOpacity={0.08} />
+      <BlurredQuestions d={d} side={46} opacity={0.085} />
       <Rect width={SHARE_WIDTH} height={SHARE_HEIGHT} fill="url(#share-glow)" />
     </Svg>
   );
@@ -269,10 +274,24 @@ export default function ShareCard({ content, onReady, ref }: Props) {
         <Callout text={t("wonChallenge")} />
       </>
     );
+  } else if (content.kind !== "game") {
+    body = (
+      <>
+        <Headline text={t("hookLevel")} />
+        <View style={styles.rule}>
+          <Icon name="hint" size={18} color={colors.gold} />
+          <Txt allowFontScaling={false} numberOfLines={1} style={styles.timeText}>
+            {t("homeHint")}
+          </Txt>
+        </View>
+        <Riddle level={content.level} clues={content.clues} letters={content.letters} />
+        <Callout text={t("levelChallenge")} />
+      </>
+    );
   } else {
     body = (
       <>
-        <Headline text={t(content.kind === "level" ? "hookLevel" : "hookGame")} />
+        <Headline text={t("hookGame")} />
         <Txt allowFontScaling={false} style={styles.sub}>
           {t("homeHint")}
         </Txt>
@@ -285,7 +304,7 @@ export default function ShareCard({ content, onReady, ref }: Props) {
   return (
     <View ref={ref} collapsable={false} style={styles.card}>
       <LinearGradient colors={SKIES[content.kind]} locations={[0, 0.35, 0.7, 1]} style={StyleSheet.absoluteFill} />
-      <Backdrop glow={content.kind === "game" ? "#d3b0ff" : "#8ccbff"} y={185} />
+      <Backdrop glow={content.kind === "game" || content.kind === "lost" ? "#d3b0ff" : "#8ccbff"} y={185} />
       <View style={styles.body}>{body}</View>
       <Footer onReady={onReady} />
     </View>
@@ -304,6 +323,10 @@ const styles = StyleSheet.create({
   time: {
     flexDirection: "row", alignItems: "center", gap: 5, marginLeft: 8, paddingLeft: 8, paddingRight: 11, paddingVertical: 3,
     borderRadius: 999, backgroundColor: "#07124a99",
+  },
+  rule: {
+    flexDirection: "row", alignItems: "center", gap: 5, paddingLeft: 8, paddingRight: 12, paddingVertical: 3, borderRadius: 999,
+    backgroundColor: "#12054a99",
   },
   timeText: { color: "#fff", fontSize: 16, lineHeight: 20, fontWeight: "900", fontVariant: ["tabular-nums"] },
   board: { borderRadius: 26, backgroundColor: "#07124ab8", borderWidth: 2, borderColor: "#ffffff40" },

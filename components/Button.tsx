@@ -24,6 +24,8 @@ type Props = {
   big?: boolean;
   /** Menos margen, para tres botones en una fila. */
   tight?: boolean;
+  /** Tamaño de la letra, cuando quien lo usa sabe cuánto hueco hay. */
+  labelSize?: number;
   /** Solo el icono; `label` queda para lectores de pantalla. */
   iconOnly?: boolean;
   busy?: boolean;
@@ -31,7 +33,7 @@ type Props = {
 };
 
 /** Botón con canto, como una ficha: al pulsarlo se hunde. */
-export default function Button({ label, onPress, look = "gold", icon, cost, big, tight, iconOnly, busy, disabled }: Props) {
+export default function Button({ label, onPress, look = "gold", icon, cost, big, tight, labelSize, iconOnly, busy, disabled }: Props) {
   const { face, edge, text } = LOOKS[look];
   const off = disabled || busy;
   return (
@@ -55,7 +57,7 @@ export default function Button({ label, onPress, look = "gold", icon, cost, big,
               {icon && <Icon name={icon} size={big || iconOnly ? 24 : 20} color={text} />}
               {!iconOnly && (
                 <Txt
-                  style={[styles.label, big && styles.bigLabel, big && label.length > 16 && styles.longLabel, { color: text }]}
+                  style={[styles.label, big && styles.bigLabel, big && label.length > 16 && styles.longLabel, labelSize !== undefined && { fontSize: labelSize }, { color: text }]}
                   numberOfLines={1}
                   adjustsFontSizeToFit
                 >

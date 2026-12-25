@@ -1,14 +1,11 @@
-import { LinearGradient } from "expo-linear-gradient";
 import type { ReactNode } from "react";
 import { StyleSheet, View } from "react-native";
 
 import Tile from "./Tile";
 import Txt from "./Txt";
-import { colors } from "./theme";
+import { CLUE_LOOKS, colors } from "./theme";
 
-const LOOK = { face: "#2f68f2", edge: "#153aa8", ink: colors.gold };
-
-/** Los «?» tenues del fondo: posición en partes de la carta, tamaño en partes de su lado menor y giro. */
+/** Los «?» tenues del fondo: posición en partes de la carta, tamaño en partes de su lado menor y giro. Nítidos: sobre blanco, desenfocados parecen manchas. */
 const GHOSTS = [
   { left: "3%", top: "2%", size: 0.36, turn: "-18deg" },
   { right: "4%", top: "8%", size: 0.27, turn: "16deg" },
@@ -19,22 +16,20 @@ const GHOSTS = [
 type Props = {
   width: number;
   height: number;
-  /** Algo sobre el borde de abajo del marco: lo que cuesta voltearla. */
+  /** Algo sobre el borde de abajo: lo que cuesta voltearla. */
   children?: ReactNode;
 };
 
-/** El dorso de una pista oculta: una carta azul con marco, un sello y el «?» dorado en relieve, como el del logo. */
+/** El dorso de una pista oculta: una ficha blanca como las demás pistas, con el «?» dorado en relieve, como el del logo. */
 export default function ClueBack({ width, height, children }: Props) {
   const small = Math.min(width, height);
-  const inset = Math.max(4, small * 0.065);
-  const seal = small * 0.62;
-  const mark = { fontSize: small * 0.46, lineHeight: small * 0.56 };
+  const box = small * 0.62;
+  const mark = { fontSize: small * 0.56, lineHeight: small * 0.66 };
   const lift = Math.max(2, small * 0.035);
-  // En las cartas bajitas (el tutorial) el precio va al lado del sello: debajo lo taparía.
+  // En las cartas bajitas (el tutorial) el precio va al lado del «?»: debajo lo taparía.
   const beside = !!children && height < 76;
   return (
-    <Tile size={width} height={height} look={LOOK} flat>
-      <LinearGradient colors={["#6aa3ff", "#3b78fa", "#2454dd"]} style={styles.fill} />
+    <Tile size={width} height={height} look={CLUE_LOOKS[0]}>
       {GHOSTS.map(({ size, turn, ...place }) => (
         <Txt
           key={turn}
@@ -44,24 +39,21 @@ export default function ClueBack({ width, height, children }: Props) {
           ?
         </Txt>
       ))}
-      <View style={[styles.frame, { left: inset, right: inset, top: inset, bottom: inset, borderRadius: small * 0.17 }]} />
-      <View style={[styles.seal, { width: seal, height: seal, borderRadius: seal / 2 }, beside ? { marginRight: width * 0.42 } : children ? { marginBottom: small * 0.09 } : null]}>
+      <View style={[styles.box, { width: box, height: box }, beside ? { marginRight: width * 0.42 } : children ? { marginBottom: small * 0.16 } : null]}>
         {/* Dos letras, una detrás de otra: el canto oscuro le da el relieve de las fichas doradas. */}
         <Txt allowFontScaling={false} style={[styles.mark, styles.markEdge, mark, { transform: [{ translateY: lift }] }]}>?</Txt>
         <Txt allowFontScaling={false} style={[styles.mark, mark]}>?</Txt>
       </View>
-      {children && <View style={beside ? [styles.beside, { right: width * 0.1 }] : [styles.foot, { bottom: inset * 0.6 }]}>{children}</View>}
+      {children && <View style={beside ? [styles.beside, { right: width * 0.1 }] : [styles.foot, { bottom: Math.max(4, small * 0.05) }]}>{children}</View>}
     </Tile>
   );
 }
 
 const styles = StyleSheet.create({
-  fill: { position: "absolute", left: 0, right: 0, top: 0, bottom: 0 },
-  ghost: { position: "absolute", color: "#ffffff24", fontWeight: "900" },
-  frame: { position: "absolute", borderWidth: 2, borderColor: "#cfe0ff80" },
-  seal: { alignItems: "center", justifyContent: "center", backgroundColor: "#143cb8b3", borderWidth: 2, borderColor: "#cfe0ff59" },
+  ghost: { position: "absolute", color: "#14256e12", fontWeight: "900" },
+  box: { alignItems: "center", justifyContent: "center" },
   mark: { position: "absolute", color: colors.gold, fontWeight: "900", textAlign: "center" },
-  markEdge: { color: "#a85f00" },
+  markEdge: { color: colors.goldEdge },
   beside: { position: "absolute", top: 0, bottom: 0, justifyContent: "center" },
   foot: { position: "absolute", left: 0, right: 0, alignItems: "center" },
 });
