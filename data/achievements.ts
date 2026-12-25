@@ -9,28 +9,30 @@ export interface Achievement {
   kind: AchievementKind;
   goal: number;
   tier: Tier;
+  /** Energía que da al conseguirlo, una sola vez por idioma. */
+  energy: number;
 }
 
-const family = (kind: AchievementKind, goals: [number, Tier][]): Achievement[] =>
-  goals.map(([goal, tier]) => ({ id: `${kind}-${goal}`, kind, goal, tier }));
-
-/** El último de «levels» es completar el juego: su meta es TOTAL_LEVELS (lo comprueba tests/progress.test.ts). */
-export const ACHIEVEMENTS: readonly Achievement[] = [
-  ...family("levels", [
-    [1, "bronze"], [10, "bronze"], [50, "bronze"], [100, "silver"], [250, "silver"], [500, "gold"], [1000, "gold"],
-    [2500, "diamond"], [5000, "diamond"], [10000, "legend"],
-  ]),
-  ...family("perfect", [[10, "bronze"], [50, "silver"], [250, "gold"], [1000, "diamond"]]),
-  ...family("fast", [[10, "bronze"], [50, "silver"], [250, "gold"], [1000, "diamond"]]),
-  ...family("streak", [[10, "bronze"], [25, "silver"], [50, "gold"], [100, "diamond"]]),
-];
+const family = (kind: AchievementKind, goals: [goal: number, tier: Tier, energy: number][]): Achievement[] =>
+  goals.map(([goal, tier, energy]) => ({ id: `${kind}-${goal}`, kind, goal, tier, energy }));
 
 /**
- * Energía de cada logro. Es un extra pequeño: la energía de verdad viene de los anuncios (10 cada uno), de Plus y de los
- * paquetes. Los de bronce son 7 y se consiguen al empezar; todos los de un idioma, con 10 000 niveles, dan menos que el
- * paquete más barato (lo comprueba tests/progress.test.ts).
+ * Los logros, con su meta, su medalla y la energía que dan, cada uno según lo que cuesta: los rápidos (10 segundos) dan más
+ * que los de sin ayudas, y las rachas, mucho más por nivel. Son generosos (decisión del usuario), con los del principio más
+ * contenidos porque se repiten en los 10 idiomas. Completar el juego regala 5000, lo pedido por el usuario; los demás, juntos,
+ * dan menos de lo que cuesta jugar los 10 000 niveles, sin contar el extra por acertar a ciegas (tests/progress.test.ts).
+ * El último de «levels» es completar el juego: su meta es TOTAL_LEVELS (también lo comprueba esa prueba).
  */
-export const TIER_REWARD: Record<Tier, number> = { bronze: 2, silver: 4, gold: 8, diamond: 15, legend: 50 };
+export const ACHIEVEMENTS: readonly Achievement[] = [
+  ...family("levels", [
+    [1, "bronze", 5], [10, "bronze", 15], [50, "bronze", 40], [100, "silver", 75], [250, "silver", 150], [500, "gold", 300],
+    [1000, "gold", 500], [2500, "diamond", 1200], [5000, "diamond", 2500], [10000, "legend", 5000],
+  ]),
+  ...family("perfect", [[10, "bronze", 15], [50, "silver", 60], [250, "gold", 200], [1000, "diamond", 750]]),
+  ...family("fast", [[10, "bronze", 20], [50, "silver", 80], [250, "gold", 300], [1000, "diamond", 1000]]),
+  ...family("streak", [[10, "bronze", 15], [25, "silver", 50], [50, "gold", 150], [100, "diamond", 500]]),
+];
+
 /** De unos logros recién conseguidos, los que aún no se pagaron en ese idioma (se borró el progreso y se repiten: no). */
 export const unpaid = (won: readonly Achievement[], p: LanguageProgress) => won.filter((a) => a.goal > (p.paid?.[a.kind] ?? 0));
 

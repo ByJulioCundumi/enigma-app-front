@@ -2,14 +2,14 @@ import { StyleSheet, View } from "react-native";
 
 import Icon from "./Icon";
 import Txt from "./Txt";
-import { colors } from "./theme";
+import { colors, formatLevel } from "./theme";
 
 /** Energía que da algo: «+4» con el rayo. */
 export default function EnergyChip({ amount }: { amount: number }) {
   return (
     <View style={styles.chip}>
       <Icon name="bolt" size={15} color={colors.gold} />
-      <Txt allowFontScaling={false} style={styles.text}>{`+${amount}`}</Txt>
+      <Txt allowFontScaling={false} style={styles.text}>{`+${formatLevel(amount)}`}</Txt>
     </View>
   );
 }

@@ -1,4 +1,4 @@
-import { newlyUnlocked, TIER_REWARD, unpaid } from "@/data/achievements";
+import { newlyUnlocked, unpaid } from "@/data/achievements";
 import { ENERGY_COST } from "@/data/energy";
 import { freshProgress, type Solve } from "@/data/progress";
 import { isOnline, showInterstitial, showRewarded } from "@/services/ads";
@@ -29,7 +29,7 @@ export const solveLevel = (solve: Solve): AppThunk => (dispatch, getState) => {
   if (won.length === 0) return;
   const pay = unpaid(won, before);
   if (pay.length > 0) dispatch(payAchievements(language, pay));
-  dispatch(achievementsUnlocked(won.map((a) => ({ id: a.id, language, energy: pay.includes(a) ? TIER_REWARD[a.tier] : 0 }))));
+  dispatch(achievementsUnlocked(won.map((a) => ({ id: a.id, language, energy: pay.includes(a) ? a.energy : 0 }))));
 };
 
 /* ---------- Anuncio propio ---------- */

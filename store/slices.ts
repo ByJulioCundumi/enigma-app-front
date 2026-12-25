@@ -5,7 +5,7 @@ import {
   claimGift, creditPurchase, ENERGY_COST, FRESH_HELP, helpAfterSolve, MAX_ENERGY, settleEnergy, type EnergyState,
   type HelpTrack,
 } from "@/data/energy";
-import { TIER_REWARD, type Achievement } from "@/data/achievements";
+import type { Achievement } from "@/data/achievements";
 import { isLanguage, LANGUAGES, type LanguageCode } from "@/data/languages";
 import { randomSeed } from "@/data/levels";
 import { afterSolve, freshProgress, replay, type ProgressMap, type Solve } from "@/data/progress";
@@ -78,7 +78,7 @@ const energySlice = createSlice({
       // Sin VIP vuelve la espera normal. La energía que tiene se queda: puede venir de paquetes pagados aparte.
       .addCase("vip/revokeVip", (state) => settleEnergy({ ...state, fastRefill: false }, Date.now()))
       .addCase(payAchievements, (state, { payload, meta }) =>
-        settleEnergy({ ...state, energy: state.energy + payload.won.reduce((sum, a) => sum + TIER_REWARD[a.tier], 0) }, meta.now)
+        settleEnergy({ ...state, energy: state.energy + payload.won.reduce((sum, a) => sum + a.energy, 0) }, meta.now)
       )
       .addCase(restoreSave, (state, { payload, meta }) => {
         const credited = [...new Set([...(state.credited ?? []), ...payload.energy.credited])].slice(-100);

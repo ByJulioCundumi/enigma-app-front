@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Image, Pressable, StyleSheet, View } from "react-native";
 import Animated, { FadeIn, ZoomIn } from "react-native-reanimated";
 
-import { ACHIEVEMENTS, achievementValue, isUnlocked, TIER_REWARD, unlockedCount, unpaid, type Achievement } from "@/data/achievements";
+import { ACHIEVEMENTS, achievementValue, isUnlocked, unlockedCount, unpaid, type Achievement } from "@/data/achievements";
 import { LANGUAGES, type LanguageCode } from "@/data/languages";
 import { useAchievementTitle } from "@/hooks/useAchievementTitle";
 import { useProgress } from "@/hooks/useProgress";
@@ -67,7 +67,7 @@ export default function AchievementsModal({ onClose }: { onClose: () => void }) 
         </Animated.View>
         <Txt style={styles.heroTitle}>{title(shown)}</Txt>
         {/* Lo que dará al conseguirlo; si ya se pagó (antes de empezar de cero), no se promete otra vez. */}
-        {!unlocked && unpaid([shown], progress).length > 0 && <EnergyChip amount={TIER_REWARD[shown.tier]} />}
+        {!unlocked && unpaid([shown], progress).length > 0 && <EnergyChip amount={shown.energy} />}
         {unlocked ? (
           <Animated.View entering={FadeIn} style={styles.heroButton}>
             <Button look="gold" icon="share" label={t("shareAch")} onPress={shareIt} />
