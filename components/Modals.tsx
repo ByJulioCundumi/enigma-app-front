@@ -69,10 +69,12 @@ function SettingsModal({ onClose }: ModalProps) {
   const t = useText();
   const language = useAppSelector((s) => s.language.language);
   const { share, stage } = useShareImage();
-  // La imagen del juego muestra el primer nivel (el del tutorial): nunca uno que el jugador tenga por delante.
+  // La imagen del juego muestra el nivel 69 en el orden original: impone más que el primero. Dos de sus pistas van
+  // tapadas, en diagonal: arriba a la izquierda y abajo a la derecha.
   const shareGame = () => {
-    const level = getLevel(language, 0);
-    share({ kind: "game", clues: level.clues, letters: level.letters.length }, t("share"), () =>
+    const level = getLevel(language, 68);
+    const clues = level.clues.map((clue, i) => (i % 2 ? clue : "?"));
+    share({ kind: "game", level: level.number, clues, letters: level.letters.length }, t("share"), () =>
       shareWithLink(t("shareMessage"), t("share"))
     );
   };

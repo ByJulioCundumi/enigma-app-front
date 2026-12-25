@@ -18,11 +18,10 @@ export const FRESH_HELP: HelpTrack = { last: -1, clean: 0 };
 export const HELP_RESET_LEVELS = 3;
 
 /**
- * Escalón del precio de la próxima ayuda: dentro del nivel se duplica con cada uso; al empezar otro nivel
- * (o reintentar) se queda en el último precio pagado.
+ * Escalón del precio de la próxima ayuda: el siguiente al último pagado. Al reintentar, salir o pasar de nivel sigue
+ * en el que se alcanzó (el que ya mostraba el botón); nunca retrocede hasta los niveles limpios de helpAfterSolve.
  */
-export const helpStep = (track: HelpTrack, usedThisLevel: number) =>
-  usedThisLevel > 0 ? track.last + 1 : Math.max(track.last, 0);
+export const helpStep = (track: HelpTrack) => track.last + 1;
 
 /** Al superar un nivel: si no usó la ayuda, suma un nivel limpio; con 3 seguidos vuelve al precio inicial. */
 export const helpAfterSolve = (track: HelpTrack, used: boolean): HelpTrack => {

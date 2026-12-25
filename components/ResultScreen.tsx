@@ -20,10 +20,10 @@ import { TileWall } from "./Page";
 import Rays from "./Rays";
 import Ribbon from "./Ribbon";
 import StatBar from "./StatBar";
-import Tile from "./Tile";
+import Tile, { type TileColors } from "./Tile";
 import Txt from "./Txt";
 import VipButton from "./VipButton";
-import { colors, formatTime, gradients } from "./theme";
+import { CLUE_LOOKS, colors, formatTime, gradients, rose } from "./theme";
 
 export type WinResult = {
   number: number;
@@ -79,7 +79,7 @@ export function WinCard({ number, word, clues, stars, seconds, hints, tries, rew
           <Stat icon="bolt" color={colors.gold} label={t("energy")} value={`+${reward}`} />
         </View>
       </View>
-      <LevelBadge number={number} color={colors.navy} />
+      <LevelBadge number={number} />
       <View style={styles.stars} accessible accessibilityLabel={`${stars}/3`}>
         {!still && <Confetti x={STARS_WIDTH / 2} y={60 * k} reach={Math.min(width, 420) * 0.55} />}
         {[1, 2, 3].map((n) => (
@@ -156,17 +156,17 @@ export function LoseScreen({ number, clues, letters, locked, seconds, hints, cos
   return (
     <Screen
       look="lose"
-      top={<Status />}
+      top={<Status background={rose.well} />}
     >
       <Animated.View entering={FadeInDown.duration(320)} style={[styles.lose, { paddingTop: medal / 2 }]}>
         <View style={[styles.loseCard, { paddingTop: medal / 2 + (short ? 4 : 12) }, short && styles.shortCard]}>
           <LinearGradient colors={gradients.loseCard} style={StyleSheet.absoluteFill} />
           <Txt style={[styles.title, width < 400 && styles.narrowTitle]}>{t("timeUp")}</Txt>
-          <Board clues={clues} />
+          <Board clues={clues} look={rose.clue} />
           <View style={styles.tried} accessible accessibilityLabel={letters.map((l) => l || "?").join(" ")}>
             {letters.map((letter, i) =>
               letter ? (
-                <Tile key={i} size={side} look={locked[i] ? "gold" : "blank"} letter={letter} />
+                <Tile key={i} size={side} look={locked[i] ? "gold" : rose.clue} letter={letter} />
               ) : (
                 <View key={i} style={[styles.hole, { width: side, height: side, borderRadius: side * 0.24 }]}>
                   <Txt allowFontScaling={false} style={[styles.holeMark, { fontSize: side * 0.46 }]}>
@@ -178,24 +178,25 @@ export function LoseScreen({ number, clues, letters, locked, seconds, hints, cos
           </View>
           <StatBar
             compact
-            background={LOSE_WELL}
-            left={{ icon: "timer", color: LOSE_RED, label: t("timeUsed"), value: formatTime(seconds) }}
+            background={rose.well}
+            muted={rose.muted}
+            left={{ icon: "timer", color: rose.muted, label: t("timeUsed"), value: formatTime(seconds) }}
             right={{ icon: "hint", color: colors.gold, label: t("hintsUsed"), value: String(hints) }}
           />
         </View>
         <Animated.View entering={ZoomIn.delay(150).springify()} style={styles.medal}>
-          <Tile size={medal} look={{ face: "#fff", edge: "#ffb0bd", ink: colors.red }}>
+          <Tile size={medal} look={rose.clue}>
             <Icon name="timer" size={medal * 0.56} color={colors.redEdge} />
           </Tile>
         </Animated.View>
-        <LevelBadge number={number} color="#24106b" />
+        <LevelBadge number={number} color={rose.deep} />
       </Animated.View>
       <View style={[styles.actions, styles.loseActions, short && styles.shortActions]}>
         {/* Sin icono en «Reintentar»: comparte fila y tiene que caber lo que cuesta. */}
         <View style={styles.pair}>
           <View style={styles.shareHalf}>
             <Button
-              tight look="soft" icon="share" label={t("shareShort")} labelSize={lineSize(t("shareShort"), 17, shareRoom)}
+              tight look="light" icon="share" label={t("shareShort")} labelSize={lineSize(t("shareShort"), 17, shareRoom)}
               disabled={busy} onPress={onShare}
             />
           </View>
@@ -205,18 +206,18 @@ export function LoseScreen({ number, clues, letters, locked, seconds, hints, cos
             />
           </View>
         </View>
-        <TextButton icon="home" label={t("back")} disabled={busy} onPress={onHome} />
+        <TextButton icon="home" label={t("back")} color={rose.muted} disabled={busy} onPress={onHome} />
       </View>
     </Screen>
   );
 }
 
 /** Arriba, Plus y la energía, que ya cuenta el premio. */
-export function Status() {
+export function Status({ background }: { background?: string }) {
   return (
     <View style={styles.status}>
       <VipButton />
-      <EnergyStat />
+      <EnergyStat background={background} />
     </View>
   );
 }
@@ -243,20 +244,18 @@ function Stat({ icon, color, label, value }: { icon: IconName; color: string; la
 }
 
 /** El número de nivel, centrado: monta sobre el borde de abajo de la tarjeta, como las estrellas o el reloj sobre el de arriba. */
-function LevelBadge({ number, color }: { number: number; color: string }) {
+function LevelBadge({ number, color = "#0d1a5e" }: { number: number; color?: string }) {
   const t = useText();
   return (
     <View style={styles.level}>
-      {/* La insignia es translúcida: este fondo evita que se vea el borde de la tarjeta por detrás. */}
-      <View style={[styles.badge, { backgroundColor: color }]}>
-        <Ribbon small label={t("levelLabel")} number={number} />
-      </View>
+      {/* Con fondo opaco: si no, se vería el borde de la tarjeta por detrás. */}
+      <Ribbon small label={t("levelLabel")} number={number} background={color} />
     </View>
   );
 }
 
 /** Las cuatro pistas en fichas casi cuadradas, como en el tablero; al superar el nivel, el «?» del centro es una marca de resuelto. */
-function Board({ clues, solved }: { clues: readonly string[]; solved?: boolean }) {
+function Board({ clues, solved, look = CLUE_LOOKS[0] }: { clues: readonly string[]; solved?: boolean; look?: TileColors }) {
   const { width, height, still } = useFrame();
   // Cuanto más alta la pantalla, más grandes: en las bajas todo tiene que caber sin desplazar.
   const tall = Math.round(Math.max(68, Math.min(108, 68 + (height - 640) * 0.15)));
@@ -267,9 +266,9 @@ function Board({ clues, solved }: { clues: readonly string[]; solved?: boolean }
       {[0, 1, 3, 2].map((i) =>
         // Una pista oculta que no se volteó sigue tapada.
         clues[i] === "?" ? (
-          <ClueBack key={i} width={wide} height={tall} />
+          <ClueBack key={i} width={wide} height={tall} look={look} />
         ) : (
-          <Tile key={i} size={wide} height={tall}>
+          <Tile key={i} size={wide} height={tall} look={look}>
             <View style={styles.lens}>
               <Lens size={15} color={colors.navy} />
             </View>
@@ -360,9 +359,6 @@ const STARS_HEIGHT = 124;
 const STARS_OUT = 66;
 /** El reloj que asoma por encima de la tarjeta de nivel perdido; en pantallas bajas, menor. */
 const MEDAL = 84;
-/** Tarjeta de nivel perdido: violeta como la partida; el rojo queda en el reloj, para decir «fallaste» sin gritar. */
-const LOSE_WELL = "#160850b3";
-const LOSE_RED = "#ff6f86";
 
 const styles = StyleSheet.create({
   screen: {
@@ -406,20 +402,19 @@ const styles = StyleSheet.create({
   lose: { width: "100%", maxWidth: 400, paddingBottom: 22 },
   loseCard: {
     paddingHorizontal: 16, paddingBottom: 36, gap: 14, borderRadius: 34, borderWidth: 2.5,
-    borderColor: "#c9b8ff66", overflow: "hidden",
+    borderColor: "#ffd9dd80", overflow: "hidden",
   },
   shortActions: { marginTop: -10, gap: 0 },
   shortCard: { paddingBottom: 28, gap: 8 },
   narrowTitle: { fontSize: 25 },
-  badge: { borderRadius: 999 },
   medal: { position: "absolute", top: 0, left: 0, right: 0, alignItems: "center" },
   level: { position: "absolute", bottom: 0, left: 0, right: 0, alignItems: "center" },
   markLayer: { ...StyleSheet.absoluteFill, alignItems: "center", justifyContent: "center" },
   mark: { transform: [{ rotate: "-6deg" }] },
   clueText: { color: colors.navy, fontSize: 15, fontWeight: "900", textAlign: "center" },
   tried: { flexDirection: "row", justifyContent: "center", gap: 5 },
-  hole: { alignItems: "center", justifyContent: "center", backgroundColor: LOSE_WELL, borderWidth: 1.5, borderColor: "#c4b2ff40" },
-  holeMark: { color: "#c9b8ff99", fontWeight: "900" },
+  hole: { alignItems: "center", justifyContent: "center", backgroundColor: rose.well, borderWidth: 1.5, borderColor: rose.line },
+  holeMark: { color: "#ffe1e4b3", fontWeight: "900" },
   note: { color: colors.muted, fontSize: 15, fontWeight: "800", textAlign: "center" },
   actions: { width: "100%", maxWidth: 320, gap: 4, marginTop: 4 },
   loseActions: { maxWidth: 400 },

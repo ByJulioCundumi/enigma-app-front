@@ -8,14 +8,11 @@ import { colors, formatLevel } from "./theme";
 type Props = {
   /** Alto de la ficha; el ancho sale del número. */
   size: number;
-  /** El nivel: podio y número. Sin él, la ficha lleva el «?». */
-  level?: number;
+  level: number;
 };
 
-/** La ficha dorada del centro de las pistas en la imagen que se comparte. */
+/** La ficha dorada con el podio y el número de nivel, en el centro de las pistas en la imagen que se comparte. */
 export default function LevelMedal({ size, level }: Props) {
-  if (level === undefined) return <Tile size={size} look="gold" letter="?" />;
-
   const text = formatLevel(level);
   // Los números largos ensanchan la ficha y bajan un poco la letra: hasta «10,000» caben enteros.
   const font = size * (text.length > 3 ? 0.4 : 0.52);

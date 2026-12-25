@@ -116,11 +116,11 @@ export default function GameRoom() {
   const { endsAt } = timer.clock;
   // El VIP ve los mismos precios que todos, para que la partida se vea igual, pero spendEnergy no le descuenta nada.
   const cost = ENERGY_COST;
-  // Cada ayuda duplica su precio con cada uso; en el nivel siguiente se queda en el último precio pagado y solo
+  // Cada ayuda duplica su precio con cada uso y se queda en el que alcanzó, también al reintentar o en otro nivel; solo
   // vuelve a 5 tras superar 3 niveles seguidos sin usarla.
   const helps = useAppSelector((s) => s.helps);
-  const hintStep = helpStep(helps.hint, hintsUsed);
-  const timeStep = helpStep(helps.time, extraTimes);
+  const hintStep = helpStep(helps.hint);
+  const timeStep = helpStep(helps.time);
   const hintPrice = helpPrice(hintStep);
   const timePrice = helpPrice(timeStep);
 

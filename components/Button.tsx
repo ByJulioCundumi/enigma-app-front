@@ -3,7 +3,7 @@ import { ActivityIndicator, Pressable, StyleSheet, View } from "react-native";
 import { playEffect } from "@/services/sound";
 import Icon, { type IconName } from "./Icon";
 import Txt from "./Txt";
-import { colors, formatCost } from "./theme";
+import { colors, formatCost, rose } from "./theme";
 
 const LOOKS = {
   primary: { face: colors.blue, edge: colors.blueEdge, text: "#fff" },
@@ -12,6 +12,8 @@ const LOOKS = {
   green: { face: colors.green, edge: colors.greenEdge, text: "#fff" },
   red: { face: colors.red, edge: colors.redEdge, text: "#fff" },
   soft: { face: colors.soft, edge: colors.softEdge, text: colors.text },
+  /** Sobre el rojo del nivel perdido. */
+  light: { face: rose.clue.face, edge: rose.clue.edge, text: colors.redEdge },
 } as const;
 
 type Props = {
@@ -90,7 +92,7 @@ export function Cost({ cost, tight }: { cost: number | "free"; tight?: boolean }
 }
 
 /** Acción secundaria: solo texto. */
-export function TextButton({ label, icon, disabled, onPress }: Pick<Props, "label" | "icon" | "disabled" | "onPress">) {
+export function TextButton({ label, icon, disabled, color = colors.muted, onPress }: Pick<Props, "label" | "icon" | "disabled" | "onPress"> & { color?: string }) {
   return (
     <Pressable
       accessibilityRole="button"
@@ -103,8 +105,8 @@ export function TextButton({ label, icon, disabled, onPress }: Pick<Props, "labe
       }}
       style={({ pressed }) => [styles.plain, (pressed || disabled) && styles.dim]}
     >
-      {icon && <Icon name={icon} size={18} color={colors.muted} />}
-      <Txt style={styles.plainLabel} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.7}>
+      {icon && <Icon name={icon} size={18} color={color} />}
+      <Txt style={[styles.plainLabel, { color }]} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.7}>
         {label}
       </Txt>
     </Pressable>
@@ -134,6 +136,6 @@ const styles = StyleSheet.create({
   longCost: { fontSize: 12 },
   costText: { flexShrink: 1, color: "#fff", fontSize: 14, fontWeight: "900", fontVariant: ["tabular-nums"] },
   plain: { minHeight: 46, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 8, paddingHorizontal: 12 },
-  plainLabel: { color: colors.muted, fontSize: 15, fontWeight: "800", textAlign: "center", flexShrink: 1 },
+  plainLabel: { fontSize: 15, fontWeight: "800", textAlign: "center", flexShrink: 1 },
   dim: { opacity: 0.6 },
 });

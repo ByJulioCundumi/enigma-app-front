@@ -22,7 +22,7 @@ import WinRays from "./Rays";
 import { Status, WinCard, type WinResult } from "./ResultScreen";
 import Tile from "./Tile";
 import Txt from "./Txt";
-import { colors, gradients } from "./theme";
+import { CLUE_LOOKS, colors, gradients, rose } from "./theme";
 
 /** Tamaño de la tarjeta en puntos; se guarda a 1080 × 1350 (4:5, el formato de una publicación). */
 export const SHARE_WIDTH = 360;
@@ -36,11 +36,11 @@ const FOOTER = 72;
 export type ShareContent =
   | {
       /**
-       * `level` (desde la partida) y `lost` (al perder): el reto del jugador a sus amigos, con su número en la ficha del
-       * centro; solo cambia el color. `game`: el juego en general, con el «?».
+       * `level` (desde la partida) y `lost` (al perder, en rojo): el reto del jugador a sus amigos. `game`: el juego en
+       * general, con el nivel 69. El número va en la ficha del centro.
        */
       kind: "level" | "lost" | "game";
-      level?: number;
+      level: number;
       /** «?» en las que siguen ocultas. */
       clues: readonly string[];
       /** Cuántas letras tiene la respuesta: se dibujan las casillas vacías, nunca la palabra. */
@@ -57,10 +57,13 @@ type Props = { content: ShareContent; onReady: () => void; ref?: Ref<ComponentRe
 
 const SKIES = {
   level: ["#57a0ff", "#2b68fa", "#1a43cf", "#0d2589"],
-  game: ["#a06bff", "#6d3bf0", "#3f2bd0", "#141f86"],
-  lost: ["#8a5cf5", "#5b33d6", "#3a1a9e", "#1c0b5c"],
+  game: ["#57a0ff", "#2b68fa", "#1a43cf", "#0d2589"],
+  lost: gradients.lose,
   achievement: ["#3fb6ff", "#2a6ef0", "#1a43cf", "#0d2589"],
 } as const;
+
+/** La luz de detrás: celeste en las azules y rosada en la del nivel perdido. */
+const GLOW = { level: "#8ccbff", game: "#8ccbff", lost: "#ffd0d4", achievement: "#8ccbff" } as const;
 
 /** El fondo del juego, quieto: signos «?» en diagonal, desenfocados, y una luz detrás de lo importante. */
 function Backdrop({ glow, y }: { glow: string; y: number }) {
@@ -114,9 +117,9 @@ const oneLine = (text: string, size: number, width: number) => Math.min(size, wi
 /** El de una pista: ninguna palabra se parte; las frases usan dos líneas. */
 const clueSize = (clue: string, width: number) => Math.min(...clue.split(/\s+/).map((word) => oneLine(word, 21, width)));
 
-function Headline({ text }: { text: string }) {
+function Headline({ text, red }: { text: string; red?: boolean }) {
   return (
-    <Txt allowFontScaling={false} numberOfLines={1} style={[styles.headline, { fontSize: oneLine(text, 33, SHARE_WIDTH - 36) }]}>
+    <Txt allowFontScaling={false} numberOfLines={1} style={[styles.headline, red && styles.redHeadline, { fontSize: oneLine(text, 33, SHARE_WIDTH - 36) }]}>
       {text}
     </Txt>
   );
@@ -134,7 +137,8 @@ function Callout({ text }: { text: string }) {
 }
 
 /** Tablero cuadrado con las cuatro pistas, como en la partida, y debajo las casillas vacías de la respuesta. */
-function Riddle({ level, clues, letters }: { level?: number; clues: readonly string[]; letters: number }) {
+function Riddle({ level, clues, letters, red }: { level: number; clues: readonly string[]; letters: number; red: boolean }) {
+  const look = red ? rose.clue : CLUE_LOOKS[0];
   const board = 222;
   const gap = 8;
   const tile = (board - 4 - gap * 3) / 2;
@@ -149,17 +153,17 @@ function Riddle({ level, clues, letters }: { level?: number; clues: readonly str
           <Tile size={66} look="gold" letter="?" />
         </View>
         <View style={styles.rightTile}>
-          <Tile size={58} look="blank" letter="?" />
+          <Tile size={58} look={look} letter="?" />
         </View>
-        <View style={[styles.board, { width: board, height: board, padding: gap, gap }]}>
+        <View style={[styles.board, red && styles.redWell, { width: board, height: board, padding: gap, gap }]}>
           {/* En el mismo sitio que en la partida: en el sentido del reloj. */}
           {[0, 1].map((row) => (
             <View key={row} style={{ flexDirection: "row", gap }}>
               {(row === 0 ? [clues[0], clues[1]] : [clues[3], clues[2]]).map((clue, i) => (
                 clue === "?" ? (
-                  <ClueBack key={i} width={tile} height={tile} />
+                  <ClueBack key={i} width={tile} height={tile} look={look} />
                 ) : (
-                  <Tile key={i} size={tile}>
+                  <Tile key={i} size={tile} look={look}>
                     <View style={styles.lens}>
                       <Lens size={15} color={colors.navy} />
                     </View>
@@ -182,7 +186,7 @@ function Riddle({ level, clues, letters }: { level?: number; clues: readonly str
       </View>
       <View style={[styles.slots, { gap: space }]}>
         {Array.from({ length: count }, (_, i) => (
-          <View key={i} style={[styles.slot, { width: slot, height: slot, borderRadius: slot * 0.26 }]} />
+          <View key={i} style={[styles.slot, red && styles.redWell, { width: slot, height: slot, borderRadius: slot * 0.26 }]} />
         ))}
       </View>
     </>
@@ -190,10 +194,10 @@ function Riddle({ level, clues, letters }: { level?: number; clues: readonly str
 }
 
 /** Abajo, siempre igual: el logo, la invitación a jugar y el QR a Google Play. */
-function Footer({ onReady, large }: { onReady: () => void; large?: boolean }) {
+function Footer({ onReady, large, red }: { onReady: () => void; large?: boolean; red?: boolean }) {
   const t = useText();
   return (
-    <View style={[styles.footer, large && styles.largeFooter]}>
+    <View style={[styles.footer, large && styles.largeFooter, red && styles.redFooter]}>
       <View style={styles.brand}>
         <Image
           source={require("@/assets/images/logo.webp")}
@@ -202,7 +206,7 @@ function Footer({ onReady, large }: { onReady: () => void; large?: boolean }) {
           fadeDuration={0}
           onLoad={onReady}
         />
-        <Txt allowFontScaling={false} numberOfLines={2} style={[styles.footerText, large && styles.largeFooterText]}>
+        <Txt allowFontScaling={false} numberOfLines={2} style={[styles.footerText, large && styles.largeFooterText, red && { color: rose.muted }]}>
           {t("playFree")}
         </Txt>
       </View>
@@ -247,6 +251,8 @@ export default function ShareCard({ content, onReady, ref }: Props) {
   const title = useAchievementTitle();
   if (content.kind === "won") return <WinPoster ref={ref} result={content.result} onReady={onReady} />;
 
+  // La del nivel perdido es roja, como su pantalla; las demás, azules.
+  const red = content.kind === "lost";
   let body: ReactNode;
   if (content.kind === "achievement") {
     const { achievement, language } = content;
@@ -272,14 +278,14 @@ export default function ShareCard({ content, onReady, ref }: Props) {
   } else {
     body = (
       <>
-        <Headline text={t("hookLevel")} />
-        <View style={styles.rule}>
+        <Headline text={t("hookLevel")} red={red} />
+        <View style={[styles.rule, red && styles.redWell]}>
           <Icon name="hint" size={18} color={colors.gold} />
           <Txt allowFontScaling={false} numberOfLines={1} style={styles.ruleText}>
             {t("homeHint")}
           </Txt>
         </View>
-        <Riddle level={content.level} clues={content.clues} letters={content.letters} />
+        <Riddle level={content.level} clues={content.clues} letters={content.letters} red={red} />
         <Callout text={t("levelChallenge")} />
       </>
     );
@@ -288,9 +294,9 @@ export default function ShareCard({ content, onReady, ref }: Props) {
   return (
     <View ref={ref} collapsable={false} style={styles.card}>
       <LinearGradient colors={SKIES[content.kind]} locations={[0, 0.35, 0.7, 1]} style={StyleSheet.absoluteFill} />
-      <Backdrop glow={content.kind === "game" || content.kind === "lost" ? "#d3b0ff" : "#8ccbff"} y={185} />
+      <Backdrop glow={GLOW[content.kind]} y={185} />
       <View style={styles.body}>{body}</View>
-      <Footer onReady={onReady} />
+      <Footer onReady={onReady} red={red} />
     </View>
   );
 }
@@ -308,7 +314,7 @@ const styles = StyleSheet.create({
   },
   rule: {
     flexDirection: "row", alignItems: "center", gap: 5, paddingLeft: 8, paddingRight: 12, paddingVertical: 3, borderRadius: 999,
-    backgroundColor: "#12054a99",
+    backgroundColor: "#07124a99",
   },
   ruleText: { color: "#fff", fontSize: 16, lineHeight: 20, fontWeight: "900" },
   board: { borderRadius: 26, backgroundColor: "#07124ab8", borderWidth: 2, borderColor: "#ffffff40" },
@@ -342,6 +348,9 @@ const styles = StyleSheet.create({
     height: FOOTER, flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingLeft: 16, paddingRight: 12,
     backgroundColor: "#07124ad9",
   },
+  redWell: { backgroundColor: rose.well },
+  redFooter: { backgroundColor: "#5a112ce0" },
+  redHeadline: { textShadowColor: "#7a1c38cc", textShadowOffset: { width: 0, height: 2.5 }, textShadowRadius: 1 },
   largeFooter: { height: 92, paddingLeft: 20, paddingRight: 16 },
   brand: { flex: 1, gap: 1 },
   logo: { width: 112, height: 112 * LOGO_RATIO, marginLeft: -3 },

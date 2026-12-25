@@ -42,9 +42,21 @@ export const gradients = {
   game: ["#8a5cff", "#6a35e8", "#4a1fbd", "#2a0f80"],
   popup: ["#2c63f2", "#1b41c4", "#142f98"],
   win: ["#3fb6ff", "#2a6ef0", "#1a43cf"],
-  // Nivel perdido: fondo morado oscuro; el rojo, más suave, queda solo en la tarjeta.
-  lose: ["#4a2a8c", "#2e1666", "#180b40"],
-  loseCard: ["#5b36cc", "#4122a6", "#2d157c"],
+  // Nivel perdido: del coral al frambuesa, con la misma luz que los azules, para decir «fallaste» sin gritar.
+  lose: ["#ff9c98", "#ee707b", "#d24c63", "#a5304e"],
+  loseCard: ["#c9485f", "#ae3853", "#8a2843"],
+} as const;
+
+/** Las piezas que van sobre el rojo del nivel perdido (su pantalla y su imagen): sin azules, que ahí chocan. */
+export const rose = {
+  /** Fichas de las pistas. */
+  clue: { face: "#fff9f8", edge: "#f4b0b8", ink: "#14256e" },
+  /** Paneles y huecos. */
+  well: "#5a112ca6",
+  line: "#ffd9dd59",
+  muted: "#ffe1e4",
+  /** Lo que tiene que ser opaco: la insignia del nivel. */
+  deep: "#701c37",
 } as const;
 
 /** Las cuatro pistas son fichas blancas, como las de Focus; el «?» dorado del centro es la ficha especial. */

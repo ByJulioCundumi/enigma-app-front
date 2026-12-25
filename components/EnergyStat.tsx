@@ -14,7 +14,7 @@ import Txt from "./Txt";
 import { colors, formatNumber, formatTime, shadow } from "./theme";
 
 /** Contador de energía. Durante la espera muestra el tiempo que falta (con VIP, como mucho 10 segundos). */
-export default function EnergyStat() {
+export default function EnergyStat({ background = colors.well }: { background?: string }) {
   const t = useText();
   const dispatch = useAppDispatch();
   const { still } = useFrame();
@@ -34,7 +34,7 @@ export default function EnergyStat() {
         playEffect("wind");
         dispatch(openModal("energy"));
       }}
-      style={({ pressed }) => [styles.badge, pressed && styles.pressed]}
+      style={({ pressed }) => [styles.badge, { backgroundColor: background }, pressed && styles.pressed]}
     >
       <Icon name="bolt" size={16} color={colors.gold} />
       <Txt style={styles.value}>{cooldownEndsAt === null ? formatNumber(energy) : formatTime(seconds)}</Txt>
@@ -48,7 +48,7 @@ export default function EnergyStat() {
 const styles = StyleSheet.create({
   badge: {
     height: 40, minWidth: 78, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 6, paddingLeft: 11,
-    paddingRight: 8, borderRadius: 20, backgroundColor: colors.well, borderWidth: 1, borderColor: colors.line, ...shadow,
+    paddingRight: 8, borderRadius: 20, borderWidth: 1, borderColor: colors.line, ...shadow,
   },
   pressed: { opacity: 0.8 },
   value: { color: colors.text, fontSize: 15, fontWeight: "900", fontVariant: ["tabular-nums"] },

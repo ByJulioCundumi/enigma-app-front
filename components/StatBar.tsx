@@ -8,15 +8,15 @@ import { colors, shadow } from "./theme";
 type Stat = { icon: IconName; color: string; label: string; value: string };
 
 /** Panel con uno o dos datos, uno a cada lado. `children` va debajo, dentro del mismo panel. */
-export default function StatBar({ left, right, compact, background, children }: { left: Stat; right?: Stat; compact?: boolean; background?: string; children?: ReactNode }) {
+export default function StatBar({ left, right, compact, background, muted, children }: { left: Stat; right?: Stat; compact?: boolean; background?: string; muted?: string; children?: ReactNode }) {
   return (
     <View style={[styles.panel, compact && styles.compact, background !== undefined && { backgroundColor: background }]}>
       <View style={styles.row}>
-        <Count {...left} compact={compact} />
+        <Count {...left} compact={compact} muted={muted} />
         {right && (
           <>
             <View style={styles.line} />
-            <Count {...right} compact={compact} />
+            <Count {...right} compact={compact} muted={muted} />
           </>
         )}
       </View>
@@ -25,7 +25,7 @@ export default function StatBar({ left, right, compact, background, children }: 
   );
 }
 
-function Count({ icon, color, label, value, compact }: Stat & { compact?: boolean }) {
+function Count({ icon, color, label, value, compact, muted = colors.muted }: Stat & { compact?: boolean; muted?: string }) {
   return (
     <View style={styles.count} accessible accessibilityLabel={`${label}: ${value}`}>
       <Icon name={icon} size={compact ? 22 : 28} color={color} />
@@ -33,7 +33,7 @@ function Count({ icon, color, label, value, compact }: Stat & { compact?: boolea
         <Txt style={[styles.value, compact && styles.smallValue]} numberOfLines={1} adjustsFontSizeToFit>
           {value}
         </Txt>
-        <Txt style={styles.label} numberOfLines={1} adjustsFontSizeToFit>
+        <Txt style={[styles.label, { color: muted }]} numberOfLines={1} adjustsFontSizeToFit>
           {label}
         </Txt>
       </View>
@@ -51,6 +51,6 @@ const styles = StyleSheet.create({
   texts: { flexShrink: 1, alignItems: "flex-start" },
   value: { color: colors.text, fontSize: 22, lineHeight: 26, fontWeight: "900", fontVariant: ["tabular-nums"] },
   smallValue: { fontSize: 19, lineHeight: 22 },
-  label: { color: colors.muted, fontSize: 13, fontWeight: "700" },
+  label: { fontSize: 13, fontWeight: "700" },
   line: { width: 1, height: 30, backgroundColor: colors.line },
 });

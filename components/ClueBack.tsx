@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { StyleSheet, View } from "react-native";
 
-import Tile from "./Tile";
+import Tile, { type TileColors } from "./Tile";
 import Txt from "./Txt";
 import { CLUE_LOOKS, colors } from "./theme";
 
@@ -16,12 +16,13 @@ const GHOSTS = [
 type Props = {
   width: number;
   height: number;
+  look?: TileColors;
   /** Algo sobre el borde de abajo: lo que cuesta voltearla. */
   children?: ReactNode;
 };
 
 /** El dorso de una pista oculta: una ficha blanca como las demás pistas, con el «?» dorado en relieve, como el del logo. */
-export default function ClueBack({ width, height, children }: Props) {
+export default function ClueBack({ width, height, look = CLUE_LOOKS[0], children }: Props) {
   const small = Math.min(width, height);
   const box = small * 0.62;
   const mark = { fontSize: small * 0.56, lineHeight: small * 0.66 };
@@ -29,7 +30,7 @@ export default function ClueBack({ width, height, children }: Props) {
   // En las cartas bajitas (el tutorial) el precio va al lado del «?»: debajo lo taparía.
   const beside = !!children && height < 76;
   return (
-    <Tile size={width} height={height} look={CLUE_LOOKS[0]}>
+    <Tile size={width} height={height} look={look}>
       {GHOSTS.map(({ size, turn, ...place }) => (
         <Txt
           key={turn}

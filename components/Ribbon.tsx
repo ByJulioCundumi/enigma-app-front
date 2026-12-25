@@ -5,20 +5,20 @@ import Tile from "./Tile";
 import Txt from "./Txt";
 import { colors, formatLevel } from "./theme";
 
-type Props = { number: number | string; label: string; small?: boolean };
+type Props = { number: number | string; label: string; small?: boolean; /** Otro fondo para el panel. */ background?: string };
 
 /**
  * Insignia del nivel: un icono de podio (la palabra «nivel» queda para lectores de pantalla) y el número en una ficha dorada, como la del «?», sobre un panel azul marino.
  * La grande va en la portada; la pequeña, en la cabecera de la partida.
  */
-export default function Ribbon({ number, label, small }: Props) {
+export default function Ribbon({ number, label, small, background }: Props) {
   const text = typeof number === "number" ? formatLevel(number) : number;
   const side = small ? 34 : 46;
   // Los números largos ensanchan la ficha en vez de encoger la cifra; hasta 5 cifras (10000) caben enteras.
   const width = Math.max(side, side * 0.33 * text.length + side * 0.55);
   return (
     <View
-      style={[styles.badge, small && styles.small]}
+      style={[styles.badge, small && styles.small, background !== undefined && { backgroundColor: background }]}
       accessible
       accessibilityRole="header"
       accessibilityLabel={`${label} ${text}`}
