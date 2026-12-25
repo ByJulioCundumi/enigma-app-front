@@ -5,7 +5,7 @@ import { persistReducer, persistStore } from "redux-persist";
 
 import { migrateSavedGame, SAVE_VERSION } from "./migrate";
 import { randomSeed } from "@/data/levels";
-import { accountReducer, deviceLanguage, energyReducer, helpsReducer, languageReducer, musicReducer, progressReducer, tutorialReducer, uiReducer, vipReducer } from "./slices";
+import { accountReducer, deviceLanguage, energyReducer, helpsReducer, languageReducer, musicReducer, progressReducer, triesReducer, tutorialReducer, uiReducer, vipReducer } from "./slices";
 
 const rootReducer = combineReducers({
   account: accountReducer,
@@ -14,6 +14,7 @@ const rootReducer = combineReducers({
   language: languageReducer,
   music: musicReducer,
   progress: progressReducer,
+  tries: triesReducer,
   tutorial: tutorialReducer,
   vip: vipReducer,
   ui: uiReducer,
@@ -27,7 +28,7 @@ const persistedReducer = persistReducer<RootState>(
     version: SAVE_VERSION,
     storage: AsyncStorage,
     // "ui" queda fuera: ninguna ventana debe reaparecer al abrir la app.
-    whitelist: ["account", "energy", "helps", "language", "music", "progress", "tutorial", "vip"],
+    whitelist: ["account", "energy", "helps", "language", "music", "progress", "tries", "tutorial", "vip"],
     migrate: async (saved) => migrateSavedGame(saved, randomSeed(), deviceLanguage()) as any,
   },
   rootReducer as any

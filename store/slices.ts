@@ -9,6 +9,7 @@ import { TIER_REWARD, type Achievement } from "@/data/achievements";
 import { isLanguage, LANGUAGES, type LanguageCode } from "@/data/languages";
 import { randomSeed } from "@/data/levels";
 import { afterSolve, freshProgress, replay, type ProgressMap, type Solve } from "@/data/progress";
+import { countTry, type Tries } from "@/data/tries";
 import type { TextKey } from "@/i18n/texts";
 
 export const deviceLanguage = (): LanguageCode => {
@@ -132,6 +133,18 @@ const progressSlice = createSlice({
     builder.addCase(restoreSave, (state, { payload }) => {
       state.langs = payload.progress.langs;
     });
+  },
+});
+
+/* ---------- Intentos ---------- */
+
+/** Cuántas veces se ha empezado el nivel que toca en cada idioma. Se queda en el teléfono: no va a la nube. */
+const triesSlice = createSlice({
+  name: "tries",
+  initialState: {} as Tries,
+  reducers: {
+    levelStarted: (state, { payload }: PayloadAction<{ language: LanguageCode; id: string }>) =>
+      countTry(state, payload.language, payload.id),
   },
 });
 
@@ -345,6 +358,8 @@ const uiSlice = createSlice({
 
 export const { addEnergy, claimEnergyGift, consumeEnergy, creditPack, refreshEnergy } = energySlice.actions;
 export const { levelCompleted, levelLost, replayLanguage, resetProgress } = progressSlice.actions;
+export const { levelStarted } = triesSlice.actions;
+export const triesReducer = triesSlice.reducer;
 export const { setPlayerId } = accountSlice.actions;
 export const accountReducer = accountSlice.reducer;
 export const { helpBought, helpsAfterSolve } = helpsSlice.actions;

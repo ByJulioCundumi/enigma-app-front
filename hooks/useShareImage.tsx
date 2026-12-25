@@ -3,12 +3,12 @@ import { useEffect, useRef, useState, type ComponentRef, type ReactNode } from "
 import { StyleSheet, View } from "react-native";
 import { captureRef } from "react-native-view-shot";
 
-import ShareCard, { type ShareContent } from "@/components/ShareCard";
+import ShareCard, { shareSize, type ShareContent } from "@/components/ShareCard";
 
 type Job = { content: ShareContent; title: string; fallback: () => void };
 
 /**
- * Compartir como publicación: monta la tarjeta invisible, la guarda a 1080 × 1350 y abre el menú de compartir.
+ * Compartir como publicación: monta la tarjeta invisible, la guarda como imagen y abre el menú de compartir.
  * Si no se puede compartir una imagen (web, sin app que la reciba…) llama a `fallback` (compartir texto).
  * `stage` hay que dibujarlo en la pantalla o ventana que comparte.
  */
@@ -32,7 +32,7 @@ export function useShareImage(): { share: (content: ShareContent, title: string,
     await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
     if (!mounted.current) return;
     try {
-      const uri = await captureRef(ref, { format: "png", width: 1080, height: 1350, result: "tmpfile" });
+      const uri = await captureRef(ref, { format: "png", ...shareSize(job.content), result: "tmpfile" });
       if (!(await Sharing.isAvailableAsync())) throw new Error("sharing unavailable");
       if (!mounted.current) return;
       await Sharing.shareAsync(uri, { mimeType: "image/png", dialogTitle: job.title });

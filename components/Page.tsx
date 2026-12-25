@@ -1,6 +1,6 @@
 import { LinearGradient } from "expo-linear-gradient";
 import { memo, useEffect, useMemo, type ReactNode } from "react";
-import { StyleSheet, useWindowDimensions, View } from "react-native";
+import { StyleSheet, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Animated, {
   cancelAnimation, Easing, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
@@ -8,6 +8,7 @@ import Animated, {
 import Svg from "react-native-svg";
 
 import { useBottomSpace } from "@/hooks/useBottomSpace";
+import { useFrame } from "@/hooks/useFrame";
 import { BlurredQuestions, questionAt } from "./Questions";
 import { colors, gradients } from "./theme";
 
@@ -49,7 +50,7 @@ export default function Page({ children, overlay, look = "game" }: Props) {
  * competir con el tablero.
  */
 export const TileWall = memo(function TileWall() {
-  const { width, height } = useWindowDimensions();
+  const { width, height, still } = useFrame();
   const cell = Math.max(64, Math.min(96, width / 4.6));
   const side = cell * 0.78;
   // Lienzo cuadrado de sobra: girado y en movimiento, sigue cubriendo las esquinas.
@@ -58,10 +59,11 @@ export const TileWall = memo(function TileWall() {
   const shift = useSharedValue(0);
 
   useEffect(() => {
+    if (still) return;
     // Avanza una casilla justa en cada vuelta: al reiniciar, la pared queda igual y no se nota el salto.
     shift.set(withRepeat(withTiming(1, { duration: 26000, easing: Easing.linear }), -1, false));
     return () => cancelAnimation(shift);
-  }, [shift]);
+  }, [shift, still]);
 
   const style = useAnimatedStyle(() => ({
     transform: [{ rotate: "-14deg" }, { translateX: -shift.get() * cell }],

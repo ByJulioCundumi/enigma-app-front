@@ -2,6 +2,7 @@ import { Pressable, StyleSheet } from "react-native";
 import Animated, { ZoomIn } from "react-native-reanimated";
 
 import { useCountdown } from "@/hooks/useCountdown";
+import { useFrame } from "@/hooks/useFrame";
 import { useGiftCountdown } from "@/hooks/useGiftCountdown";
 import { useText } from "@/i18n/useText";
 import { playEffect } from "@/services/sound";
@@ -16,6 +17,7 @@ import { colors, formatNumber, formatTime, shadow } from "./theme";
 export default function EnergyStat() {
   const t = useText();
   const dispatch = useAppDispatch();
+  const { still } = useFrame();
   const { energy, cooldownEndsAt } = useAppSelector((s) => s.energy);
   const seconds = useCountdown(cooldownEndsAt);
   const isVip = useAppSelector((s) => s.vip.isVip);
@@ -36,7 +38,7 @@ export default function EnergyStat() {
     >
       <Icon name="bolt" size={16} color={colors.gold} />
       <Txt style={styles.value}>{cooldownEndsAt === null ? formatNumber(energy) : formatTime(seconds)}</Txt>
-      <Animated.View key={giftReady ? "gift" : "add"} entering={ZoomIn.duration(240)} style={[styles.plus, giftReady && styles.gift]}>
+      <Animated.View key={giftReady ? "gift" : "add"} entering={still ? undefined : ZoomIn.duration(240)} style={[styles.plus, giftReady && styles.gift]}>
         {giftReady ? <GiftIcon size={15} color={colors.navy} /> : <Icon name="add" size={15} color="#fff" />}
       </Animated.View>
     </Pressable>

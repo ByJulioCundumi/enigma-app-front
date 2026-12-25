@@ -17,6 +17,7 @@ import { ENERGY_COST, helpPrice, helpStep, levelReward } from "@/data/energy";
 import { BLIND_BONUS } from "@/data/hidden";
 import { spareKeys } from "@/data/hints";
 import { buildKeyboard, getFillers, getLevel, isGameCompleted, KEYBOARD_ROWS, levelTime } from "@/data/levels";
+import { triesOf, tryId } from "@/data/tries";
 import { useAppActive } from "@/hooks/useAppActive";
 import { useArea } from "@/hooks/useArea";
 import { useShareImage } from "@/hooks/useShareImage";
@@ -28,7 +29,7 @@ import { useProgress } from "@/hooks/useProgress";
 import { playEffect, setMusicTrack, setTicking } from "@/services/sound";
 import { shareWithLink } from "@/services/share";
 import { playInterstitial, solveLevel, spendEnergy } from "@/store/actions";
-import { addEnergy, clueRevealed, helpBought, helpsAfterSolve, levelLost, openModal } from "@/store/slices";
+import { addEnergy, clueRevealed, helpBought, helpsAfterSolve, levelLost, levelStarted, openModal } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 
 const EXTRA_SECONDS = 60;
@@ -175,6 +176,12 @@ export default function GameRoom() {
     if (!tutorialSeen) dispatch(openModal("tutorial"));
   }, [tutorialSeen, dispatch]);
 
+  // Cuántas partidas lleva en este nivel: cuenta cada «Jugar» y cada «Reintentar», también si sale a mitad.
+  const tries = useAppSelector((s) => triesOf(s.tries, language, tryId({ seed, resetAt }, index)));
+  const countStart = (i: number) => dispatch(levelStarted({ language, id: tryId({ seed, resetAt }, i) }));
+  const onEnter = useEffectEvent(() => void countStart(index));
+  useEffect(() => onEnter(), []);
+
   // Primer nivel: el tiempo empieza al cerrar el tutorial. En los demás, al entrar.
   const startClock = useEffectEvent(() => {
     if (!started) timer.start(timer.clock.total);
@@ -186,6 +193,7 @@ export default function GameRoom() {
   /** Deja el nivel `i` listo para jugar; con `keepClock`, sin devolver el tiempo ni las ayudas gastadas. */
   const setup = (i: number, keepClock = false) => {
     const next = getLevel(language, i, order);
+    countStart(i);
     setBoxes(next.letters.map(() => ""));
     setSources(next.letters.map(() => null));
     setLocked(next.letters.map(() => false));
@@ -431,10 +439,16 @@ export default function GameRoom() {
       shareAsText
     );
 
-  /** Presumir el nivel superado: la imagen lleva la palabra descubierta, las estrellas y el tiempo. */
+  /** Lo que enseñan la pantalla de nivel superado y su imagen de compartir. */
+  const result = {
+    number: level.number, word: level.word, clues: level.clues, stars, seconds: solvedIn, hints: hintsUsed, tries, reward,
+    last: isGameCompleted(language, index + 1),
+  };
+
+  /** Presumir el nivel superado: la imagen es la misma pantalla, con el QR de Google Play donde van los botones. */
   const shareWin = () =>
     share(
-      { kind: "won", level: level.number, clues: level.clues, word: level.word, stars, seconds: solvedIn },
+      { kind: "won", result },
       t("shareLevel"),
       () =>
         shareWithLink(
@@ -468,15 +482,7 @@ export default function GameRoom() {
         <>
           {status === "solved" && showWin && (
             <WinScreen
-              number={level.number}
-              word={level.word}
-              clues={level.clues}
-              stars={stars}
-              seconds={solvedIn}
-              hints={hintsUsed}
-              reward={reward}
-              boosted={isVip}
-              last={isGameCompleted(language, index + 1)}
+              {...result}
               busy={changing || adWaiting || adShowing}
               onNext={next}
               onShare={shareWin}

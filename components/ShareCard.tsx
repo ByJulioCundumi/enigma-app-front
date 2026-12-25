@@ -7,23 +7,29 @@ import Svg, { Defs, Path, RadialGradient, Rect, Stop } from "react-native-svg";
 import type { Achievement } from "@/data/achievements";
 import { LANGUAGES, type LanguageCode } from "@/data/languages";
 import { useAchievementTitle } from "@/hooks/useAchievementTitle";
+import { FrameContext } from "@/hooks/useFrame";
 import { useText } from "@/i18n/useText";
 import { STORE_URL } from "@/services/share";
-import BigStar from "./BigStar";
 import ClueBack from "./ClueBack";
 import { FLAGS } from "./flags";
 import Icon from "./Icon";
 import { Lens } from "./LevelCard";
 import LevelMedal from "./LevelMedal";
 import Medal, { TIERS } from "./Medal";
+import { TileWall } from "./Page";
 import { BlurredQuestions, questionAt } from "./Questions";
+import WinRays from "./Rays";
+import { Status, WinCard, type WinResult } from "./ResultScreen";
 import Tile from "./Tile";
 import Txt from "./Txt";
-import { colors, formatTime } from "./theme";
+import { colors, gradients } from "./theme";
 
 /** Tamaño de la tarjeta en puntos; se guarda a 1080 × 1350 (4:5, el formato de una publicación). */
 export const SHARE_WIDTH = 360;
 export const SHARE_HEIGHT = 450;
+/** La de nivel superado reproduce la pantalla de un teléfono: 1080 × 1920 (9:16, el formato de una historia). */
+const WIN_WIDTH = 432;
+const WIN_HEIGHT = 768;
 const LOGO_RATIO = 300 / 1000;
 const FOOTER = 72;
 
@@ -40,23 +46,18 @@ export type ShareContent =
       /** Cuántas letras tiene la respuesta: se dibujan las casillas vacías, nunca la palabra. */
       letters: number;
     }
-  | {
-      /** El nivel superado, para presumirlo: la palabra descubierta, las estrellas y el tiempo. */
-      kind: "won";
-      level: number;
-      clues: readonly string[];
-      word: string;
-      stars: number;
-      seconds: number;
-    }
+  /** El nivel superado, para presumirlo: la misma pantalla, con el QR donde van los botones. */
+  | { kind: "won"; result: WinResult }
   | { kind: "achievement"; achievement: Achievement; language: LanguageCode };
+
+/** Las medidas en píxeles con las que se guarda cada imagen. */
+export const shareSize = (content: ShareContent) => ({ width: 1080, height: content.kind === "won" ? 1920 : 1350 });
 
 type Props = { content: ShareContent; onReady: () => void; ref?: Ref<ComponentRef<typeof View>> };
 
 const SKIES = {
   level: ["#57a0ff", "#2b68fa", "#1a43cf", "#0d2589"],
   game: ["#a06bff", "#6d3bf0", "#3f2bd0", "#141f86"],
-  won: ["#3fb6ff", "#2a6ef0", "#1a43cf", "#0d2589"],
   lost: ["#8a5cf5", "#5b33d6", "#3a1a9e", "#1c0b5c"],
   achievement: ["#3fb6ff", "#2a6ef0", "#1a43cf", "#0d2589"],
 } as const;
@@ -132,11 +133,8 @@ function Callout({ text }: { text: string }) {
   );
 }
 
-/**
- * Tablero cuadrado con las cuatro pistas, como en la partida, y debajo la respuesta: casillas vacías o, con `word`, la
- * palabra en fichas verdes.
- */
-function Riddle({ level, clues, letters, word }: { level?: number; clues: readonly string[]; letters: number; word?: string }) {
+/** Tablero cuadrado con las cuatro pistas, como en la partida, y debajo las casillas vacías de la respuesta. */
+function Riddle({ level, clues, letters }: { level?: number; clues: readonly string[]; letters: number }) {
   const board = 222;
   const gap = 8;
   const tile = (board - 4 - gap * 3) / 2;
@@ -183,66 +181,72 @@ function Riddle({ level, clues, letters, word }: { level?: number; clues: readon
         </View>
       </View>
       <View style={[styles.slots, { gap: space }]}>
-        {word
-          ? Array.from(word).map((letter, i) => <Tile key={i} size={slot} look="green" letter={letter} />)
-          : Array.from({ length: count }, (_, i) => (
-              <View key={i} style={[styles.slot, { width: slot, height: slot, borderRadius: slot * 0.26 }]} />
-            ))}
+        {Array.from({ length: count }, (_, i) => (
+          <View key={i} style={[styles.slot, { width: slot, height: slot, borderRadius: slot * 0.26 }]} />
+        ))}
       </View>
     </>
   );
 }
 
-/** Lo conseguido: las estrellas y el tiempo, en una fila. */
-function Score({ stars, seconds }: { stars: number; seconds: number }) {
+/** Abajo, siempre igual: el logo, la invitación a jugar y el QR a Google Play. */
+function Footer({ onReady, large }: { onReady: () => void; large?: boolean }) {
+  const t = useText();
   return (
-    <View style={styles.score}>
-      {[1, 2, 3].map((n) => (
-        <BigStar key={n} size={30} won={n <= stars} tilt={(n - 2) * 10} />
-      ))}
-      <View style={styles.time}>
-        <Icon name="timer" size={17} color={colors.sky} />
-        <Txt allowFontScaling={false} style={styles.timeText}>
-          {formatTime(seconds)}
+    <View style={[styles.footer, large && styles.largeFooter]}>
+      <View style={styles.brand}>
+        <Image
+          source={require("@/assets/images/logo.webp")}
+          style={[styles.logo, large && styles.largeLogo]}
+          resizeMode="contain"
+          fadeDuration={0}
+          onLoad={onReady}
+        />
+        <Txt allowFontScaling={false} numberOfLines={2} style={[styles.footerText, large && styles.largeFooterText]}>
+          {t("playFree")}
         </Txt>
+      </View>
+      <View style={styles.qr}>
+        <QRCode value={STORE_URL} size={large ? 72 : 54} color={colors.navy} backgroundColor="#fff" />
       </View>
     </View>
   );
 }
 
-/** Abajo, siempre igual: el logo, la invitación a jugar y el QR a Google Play. */
-function Footer({ onReady }: { onReady: () => void }) {
-  const t = useText();
+/** Las pantallas altas de hoy: con esta altura, la tarjeta sale al mismo tamaño que en ellas. Al acabar el juego lleva un texto más. */
+const winFrame = (last: boolean) => ({ width: WIN_WIDTH, height: last ? 800 : 915, still: true });
+
+/** La pantalla de nivel superado tal cual, con la invitación a jugar en lugar de los botones. */
+function WinPoster({ result, onReady, ref }: { result: WinResult; onReady: () => void; ref?: Props["ref"] }) {
   return (
-    <View style={styles.footer}>
-      <View style={styles.brand}>
-        <Image
-          source={require("@/assets/images/logo.webp")}
-          style={styles.logo}
-          resizeMode="contain"
-          fadeDuration={0}
-          onLoad={onReady}
-        />
-        <Txt allowFontScaling={false} numberOfLines={2} style={styles.footerText}>
-          {t("playFree")}
-        </Txt>
+    <FrameContext value={winFrame(result.last)}>
+      <View ref={ref} collapsable={false} style={[styles.card, styles.poster]}>
+        <LinearGradient colors={gradients.win} style={StyleSheet.absoluteFill} />
+        <TileWall />
+        <WinRays />
+        <View style={styles.status}>
+          <Status />
+        </View>
+        <View style={styles.result}>
+          <WinCard {...result} />
+        </View>
+        <Footer large onReady={onReady} />
       </View>
-      <View style={styles.qr}>
-        <QRCode value={STORE_URL} size={54} color={colors.navy} backgroundColor="#fff" />
-      </View>
-    </View>
+    </FrameContext>
   );
 }
 
 /**
  * Imagen para compartir como publicación. Está pensada para que quien la vea quiera responder: un gancho arriba, el
  * reto (o la medalla) en el centro, la llamada a contestar y, abajo, cómo conseguir el juego. La palabra solo se enseña al
- * presumir un nivel ya superado.
+ * presumir un nivel ya superado, que reproduce su pantalla.
  * Se dibuja fuera de la vista y se captura con react-native-view-shot.
  */
 export default function ShareCard({ content, onReady, ref }: Props) {
   const t = useText();
   const title = useAchievementTitle();
+  if (content.kind === "won") return <WinPoster ref={ref} result={content.result} onReady={onReady} />;
+
   let body: ReactNode;
   if (content.kind === "achievement") {
     const { achievement, language } = content;
@@ -265,38 +269,18 @@ export default function ShareCard({ content, onReady, ref }: Props) {
         <Callout text={t("achChallenge")} />
       </>
     );
-  } else if (content.kind === "won") {
-    body = (
-      <>
-        <Headline text={t("wonHook")} />
-        <Score stars={content.stars} seconds={content.seconds} />
-        <Riddle level={content.level} clues={content.clues} letters={Array.from(content.word).length} word={content.word} />
-        <Callout text={t("wonChallenge")} />
-      </>
-    );
-  } else if (content.kind !== "game") {
+  } else {
     body = (
       <>
         <Headline text={t("hookLevel")} />
         <View style={styles.rule}>
           <Icon name="hint" size={18} color={colors.gold} />
-          <Txt allowFontScaling={false} numberOfLines={1} style={styles.timeText}>
+          <Txt allowFontScaling={false} numberOfLines={1} style={styles.ruleText}>
             {t("homeHint")}
           </Txt>
         </View>
         <Riddle level={content.level} clues={content.clues} letters={content.letters} />
         <Callout text={t("levelChallenge")} />
-      </>
-    );
-  } else {
-    body = (
-      <>
-        <Headline text={t("hookGame")} />
-        <Txt allowFontScaling={false} style={styles.sub}>
-          {t("homeHint")}
-        </Txt>
-        <Riddle level={content.level} clues={content.clues} letters={content.letters} />
-        <Callout text={t("hookSub")} />
       </>
     );
   }
@@ -313,22 +297,20 @@ export default function ShareCard({ content, onReady, ref }: Props) {
 
 const styles = StyleSheet.create({
   card: { width: SHARE_WIDTH, height: SHARE_HEIGHT, overflow: "hidden", backgroundColor: colors.bg },
+  poster: { width: WIN_WIDTH, height: WIN_HEIGHT },
+  status: { flexDirection: "row", justifyContent: "flex-end", paddingTop: 14, paddingHorizontal: 14 },
+  result: { flex: 1, alignItems: "center", justifyContent: "center", paddingHorizontal: 20 },
   body: { flex: 1, alignItems: "center", justifyContent: "space-between", paddingTop: 11, paddingBottom: 8 },
   headline: {
-    color: "#fff", lineHeight: 39, fontWeight: "900", textAlign: "center",
+    // La línea es más alta que su hueco para que no se corten la «g» ni la «¡».
+    color: "#fff", lineHeight: 47, marginVertical: -4, fontWeight: "900", textAlign: "center",
     textShadowColor: "#0a1a6acc", textShadowOffset: { width: 0, height: 2.5 }, textShadowRadius: 1,
-  },
-  sub: { color: "#ffe07a", fontSize: 15, lineHeight: 19, fontWeight: "900", textAlign: "center", marginTop: -3 },
-  score: { flexDirection: "row", alignItems: "center", gap: 3, marginTop: -4 },
-  time: {
-    flexDirection: "row", alignItems: "center", gap: 5, marginLeft: 8, paddingLeft: 8, paddingRight: 11, paddingVertical: 3,
-    borderRadius: 999, backgroundColor: "#07124a99",
   },
   rule: {
     flexDirection: "row", alignItems: "center", gap: 5, paddingLeft: 8, paddingRight: 12, paddingVertical: 3, borderRadius: 999,
     backgroundColor: "#12054a99",
   },
-  timeText: { color: "#fff", fontSize: 16, lineHeight: 20, fontWeight: "900", fontVariant: ["tabular-nums"] },
+  ruleText: { color: "#fff", fontSize: 16, lineHeight: 20, fontWeight: "900" },
   board: { borderRadius: 26, backgroundColor: "#07124ab8", borderWidth: 2, borderColor: "#ffffff40" },
   leftTile: { position: "absolute", left: -50, top: 26, transform: [{ rotate: "-16deg" }] },
   rightTile: { position: "absolute", right: -46, bottom: 22, transform: [{ rotate: "15deg" }] },
@@ -360,8 +342,11 @@ const styles = StyleSheet.create({
     height: FOOTER, flexDirection: "row", alignItems: "center", justifyContent: "space-between", paddingLeft: 16, paddingRight: 12,
     backgroundColor: "#07124ad9",
   },
+  largeFooter: { height: 92, paddingLeft: 20, paddingRight: 16 },
   brand: { flex: 1, gap: 1 },
   logo: { width: 112, height: 112 * LOGO_RATIO, marginLeft: -3 },
+  largeLogo: { width: 146, height: 146 * LOGO_RATIO },
+  largeFooterText: { fontSize: 15, lineHeight: 19 },
   footerText: { color: "#dbe6ff", fontSize: 12, lineHeight: 15, fontWeight: "800", paddingRight: 12 },
   qr: { padding: 4, borderRadius: 9, backgroundColor: "#fff" },
 });

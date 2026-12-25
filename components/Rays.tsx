@@ -1,9 +1,11 @@
 import { useEffect } from "react";
-import { StyleSheet, useWindowDimensions, View } from "react-native";
+import { StyleSheet, View } from "react-native";
 import Animated, {
   cancelAnimation, Easing, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
 } from "react-native-reanimated";
 import Svg, { Defs, Path, RadialGradient, Stop } from "react-native-svg";
+
+import { useFrame } from "@/hooks/useFrame";
 
 const COUNT = 12;
 /** Los rayos en una caja de 200 con centro en (100, 100): la mitad de cada porción, luz; la otra mitad, hueco. */
@@ -17,14 +19,15 @@ const PATH = Array.from({ length: COUNT }, (_, i) => {
 
 /** Rayos de luz que giran muy despacio detrás de la tarjeta de nivel superado y se apagan hacia fuera. */
 export default function Rays() {
-  const { width, height } = useWindowDimensions();
+  const { width, height, still } = useFrame();
   const size = Math.max(width, height) * 1.25;
   const turn = useSharedValue(0);
 
   useEffect(() => {
+    if (still) return;
     turn.set(withRepeat(withTiming(1, { duration: 40000, easing: Easing.linear }), -1));
     return () => cancelAnimation(turn);
-  }, [turn]);
+  }, [turn, still]);
 
   const style = useAnimatedStyle(() => ({ transform: [{ rotate: `${turn.get() * 360}deg` }] }));
   return (

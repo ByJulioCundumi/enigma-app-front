@@ -1,11 +1,12 @@
 import { LinearGradient } from "expo-linear-gradient";
 import type { ReactNode } from "react";
-import { ScrollView, StyleSheet, useWindowDimensions, View } from "react-native";
+import { ScrollView, StyleSheet, View } from "react-native";
 import Animated, { FadeIn, FadeInDown, ZoomIn } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Svg, { Path } from "react-native-svg";
 
 import { useBottomSpace } from "@/hooks/useBottomSpace";
+import { useFrame } from "@/hooks/useFrame";
 import { useText } from "@/i18n/useText";
 import BigStar from "./BigStar";
 import Button, { TextButton } from "./Button";
@@ -24,20 +25,23 @@ import Txt from "./Txt";
 import VipButton from "./VipButton";
 import { colors, formatTime, gradients } from "./theme";
 
-type WinProps = {
+export type WinResult = {
   number: number;
   word: string;
   /** Las cuatro pistas, ya todas a la vista. */
   clues: readonly string[];
   stars: number;
-  /** Energía ganada con el nivel. */
-  reward: number;
-  /** VIP: el premio va multiplicado por cinco. */
-  boosted: boolean;
   seconds: number;
   hints: number;
+  /** Cuántas partidas le tomó superarlo. */
+  tries: number;
+  /** Energía ganada con el nivel. */
+  reward: number;
   /** Es el último nivel del juego. */
   last: boolean;
+};
+
+type WinProps = WinResult & {
   busy: boolean;
   onNext: () => void;
   /** Presumir el nivel superado con una imagen. */
@@ -46,44 +50,58 @@ type WinProps = {
 };
 
 /**
- * Nivel superado. La misma tarjeta que la de nivel perdido, pero de fiesta: las estrellas asoman por arriba, la palabra se
+ * La tarjeta de nivel superado. Como la de nivel perdido, pero de fiesta: las estrellas asoman por arriba, la palabra se
  * voltea del «?» a sus letras, debajo quedan las pistas que la describían y los datos, y el nivel monta sobre el borde de abajo.
+ * La usan la pantalla y la imagen de compartir, que por eso son iguales.
  */
-export function WinScreen({ number, word, clues, stars, seconds, hints, reward, boosted, last, busy, onNext, onShare, onHome }: WinProps) {
+export function WinCard({ number, word, clues, stars, seconds, hints, tries, reward, last }: WinResult) {
   const t = useText();
-  const { width, height } = useWindowDimensions();
-  // En pantallas bajas se aprieta para que los dos botones quepan sin desplazar.
+  const { width, height, still } = useFrame();
   const short = height < 700;
   const k = Math.max(0.66, Math.min(1, 0.66 + (height - 640) * 0.0013));
   return (
+    <Animated.View entering={still ? undefined : FadeInDown.duration(320)} style={[styles.win, { paddingTop: STARS_OUT * k }]}>
+      <View style={[styles.winCard, { paddingTop: (STARS_HEIGHT - STARS_OUT) * k + 2 }, short && styles.shortWin]}>
+        <LinearGradient colors={gradients.popup} style={StyleSheet.absoluteFill} />
+        <Txt style={[styles.title, styles.winTitle]} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.5}>
+          {t(last ? "congrats" : "levelDone")}
+        </Txt>
+        {last && <Txt style={styles.note}>{t("allDone")}</Txt>}
+        <WordTiles word={word} />
+        <Board clues={clues} solved />
+        <View style={[styles.stats, short && styles.shortStats]}>
+          <Stat icon="timer" color={colors.sky} label={t("timeUsed")} value={formatTime(seconds)} />
+          <View style={styles.divider} />
+          <Stat icon="hint" color={colors.gold} label={t("hintsUsed")} value={String(hints)} />
+          <View style={styles.divider} />
+          <Stat icon="retry" color={colors.green} label={t("tries")} value={String(tries)} />
+          <View style={styles.divider} />
+          <Stat icon="bolt" color={colors.gold} label={t("energy")} value={`+${reward}`} />
+        </View>
+      </View>
+      <LevelBadge number={number} color={colors.navy} />
+      <View style={styles.stars} accessible accessibilityLabel={`${stars}/3`}>
+        {!still && <Confetti x={STARS_WIDTH / 2} y={60 * k} reach={Math.min(width, 420) * 0.55} />}
+        {[1, 2, 3].map((n) => (
+          <Animated.View
+            key={n} entering={still ? undefined : ZoomIn.delay(80 + n * 140).springify()} style={n === 2 && { marginBottom: 20 * k }}
+          >
+            <BigStar size={(n === 2 ? 104 : 78) * k} won={n <= stars} tilt={(n - 2) * 12} />
+          </Animated.View>
+        ))}
+      </View>
+    </Animated.View>
+  );
+}
+
+/** Nivel superado: la tarjeta con el resultado y los botones para seguir, presumirlo o volver al inicio. */
+export function WinScreen({ busy, onNext, onShare, onHome, ...result }: WinProps) {
+  const t = useText();
+  // En pantallas bajas se aprieta para que los dos botones quepan sin desplazar.
+  const short = useFrame().height < 700;
+  return (
     <Screen look="win" top={<Status />} backdrop={<Rays />}>
-      <Animated.View entering={FadeInDown.duration(320)} style={[styles.win, { paddingTop: STARS_OUT * k }]}>
-        <View style={[styles.winCard, { paddingTop: (STARS_HEIGHT - STARS_OUT) * k + 2 }, short && styles.shortWin]}>
-          <LinearGradient colors={gradients.popup} style={StyleSheet.absoluteFill} />
-          <Txt style={[styles.title, styles.winTitle]} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.5}>
-            {t(last ? "congrats" : "levelDone")}
-          </Txt>
-          {last && <Txt style={styles.note}>{t("allDone")}</Txt>}
-          <WordTiles word={word} />
-          <Board clues={clues} solved />
-          <View style={[styles.stats, short && styles.shortStats]}>
-            <Stat icon="timer" color={colors.sky} label={t("timeUsed")} value={formatTime(seconds)} />
-            <View style={styles.divider} />
-            <Stat icon="hint" color={colors.gold} label={t("hintsUsed")} value={String(hints)} />
-            <View style={styles.divider} />
-            <Stat icon="bolt" color={colors.gold} label={t("energy")} value={`+${reward}`} boosted={boosted} />
-          </View>
-        </View>
-        <LevelBadge number={number} color={colors.navy} />
-        <View style={styles.stars} accessible accessibilityLabel={`${stars}/3`}>
-          <Confetti x={STARS_WIDTH / 2} y={60 * k} reach={Math.min(width, 420) * 0.55} />
-          {[1, 2, 3].map((n) => (
-            <Animated.View key={n} entering={ZoomIn.delay(80 + n * 140).springify()} style={n === 2 && { marginBottom: 20 * k }}>
-              <BigStar size={(n === 2 ? 104 : 78) * k} won={n <= stars} tilt={(n - 2) * 12} />
-            </Animated.View>
-          ))}
-        </View>
-      </Animated.View>
+      <WinCard {...result} />
       <View style={[styles.actions, short && styles.shortActions]}>
         <Button big label={t("next")} busy={busy} onPress={onNext} />
         <View style={styles.secondary}>
@@ -125,7 +143,7 @@ type LoseProps = {
  */
 export function LoseScreen({ number, clues, letters, locked, seconds, hints, cost, busy, onRetry, onShare, onHome }: LoseProps) {
   const t = useText();
-  const { width, height } = useWindowDimensions();
+  const { width, height } = useFrame();
   // En pantallas bajas se aprieta para que los dos botones quepan sin desplazar.
   const short = height < 700;
   const medal = short ? 58 : MEDAL;
@@ -194,7 +212,7 @@ export function LoseScreen({ number, clues, letters, locked, seconds, hints, cos
 }
 
 /** Arriba, Plus y la energía, que ya cuenta el premio. */
-function Status() {
+export function Status() {
   return (
     <View style={styles.status}>
       <VipButton />
@@ -203,26 +221,23 @@ function Status() {
   );
 }
 
-/** Un dato del nivel: el valor con su icono y, debajo, qué es; con Plus, la energía dice que va por cinco. */
-function Stat({ icon, color, label, value, boosted }: { icon: IconName; color: string; label: string; value: string; boosted?: boolean }) {
+/** Un dato del nivel: el valor con su icono y, debajo, qué es. */
+function Stat({ icon, color, label, value }: { icon: IconName; color: string; label: string; value: string }) {
+  const { width } = useFrame();
+  // Van cuatro en una fila: en pantallas estrechas se encogen.
+  const room = cardInner(width) / 4 - 9;
+  const narrow = width < 390;
   return (
     <View style={styles.stat} accessible accessibilityLabel={`${label}: ${value}`}>
       <View style={styles.statRow}>
-        <Icon name={icon} size={19} color={color} />
-        <Txt style={styles.statValue} numberOfLines={1}>
+        <Icon name={icon} size={narrow ? 16 : 19} color={color} />
+        <Txt style={[styles.statValue, narrow && styles.narrowStat]} numberOfLines={1}>
           {value}
         </Txt>
       </View>
-      {boosted ? (
-        <View style={styles.boost}>
-          <Icon name="crown" size={10} color={colors.navy} />
-          <Txt style={styles.boostText}>x5</Txt>
-        </View>
-      ) : (
-        <Txt style={styles.statLabel} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.7}>
-          {label}
-        </Txt>
-      )}
+      <Txt style={[styles.statLabel, { fontSize: lineSize(label, 12.5, room) }]} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.7}>
+        {label}
+      </Txt>
     </View>
   );
 }
@@ -242,7 +257,7 @@ function LevelBadge({ number, color }: { number: number; color: string }) {
 
 /** Las cuatro pistas en fichas casi cuadradas, como en el tablero; al superar el nivel, el «?» del centro es una marca de resuelto. */
 function Board({ clues, solved }: { clues: readonly string[]; solved?: boolean }) {
-  const { width, height } = useWindowDimensions();
+  const { width, height, still } = useFrame();
   // Cuanto más alta la pantalla, más grandes: en las bajas todo tiene que caber sin desplazar.
   const tall = Math.round(Math.max(68, Math.min(108, 68 + (height - 640) * 0.15)));
   const wide = Math.min((cardInner(width) - BOARD_GAP) / 2, tall * 1.2);
@@ -272,7 +287,7 @@ function Board({ clues, solved }: { clues: readonly string[]; solved?: boolean }
         )
       )}
       <View style={styles.markLayer} pointerEvents="none">
-        <Animated.View entering={ZoomIn.delay(560).springify()}>
+        <Animated.View entering={still ? undefined : ZoomIn.delay(560).springify()}>
           <View style={styles.mark}>
             <Tile size={38} look="gold" letter={solved ? undefined : "?"}>
               {solved && (
@@ -313,7 +328,7 @@ function Screen({ look, top, backdrop, children }: ScreenProps) {
 
 /** La palabra en fichas que se voltean, siempre en una línea: las largas se encogen hasta caber en la tarjeta. */
 function WordTiles({ word }: { word: string }) {
-  const { width } = useWindowDimensions();
+  const { width } = useFrame();
   const letters = Array.from(word);
   const n = Math.max(1, letters.length);
   const gap = n > 9 ? 3 : 6;
@@ -372,14 +387,11 @@ const styles = StyleSheet.create({
   },
   shortStats: { height: 50 },
   divider: { width: 1.5, height: 30, borderRadius: 1, backgroundColor: "#ffffff24" },
-  stat: { flex: 1, alignItems: "center", gap: 1, paddingHorizontal: 6 },
+  stat: { flex: 1, alignItems: "center", gap: 1, paddingHorizontal: 3 },
   statRow: { flexDirection: "row", alignItems: "center", gap: 5 },
   statValue: { color: colors.text, fontSize: 20, lineHeight: 24, fontWeight: "900", fontVariant: ["tabular-nums"] },
+  narrowStat: { fontSize: 17 },
   statLabel: { color: colors.muted, fontSize: 12.5, lineHeight: 16, fontWeight: "800" },
-  boost: {
-    height: 15, flexDirection: "row", alignItems: "center", gap: 3, paddingHorizontal: 6, borderRadius: 8, backgroundColor: colors.gold,
-  },
-  boostText: { color: colors.navy, fontSize: 11, lineHeight: 14, fontWeight: "900" },
   board: { alignSelf: "center", flexDirection: "row", flexWrap: "wrap", gap: BOARD_GAP },
   lens: { position: "absolute", top: 8, right: 8, opacity: 0.28 },
   clueBox: { flex: 1, alignSelf: "stretch", alignItems: "center", justifyContent: "center", paddingHorizontal: 6 },
