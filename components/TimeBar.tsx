@@ -31,7 +31,10 @@ export default function TimeBar({ timeLeft, totalTime }: Props) {
   useEffect(() => {
     shown.set(withTiming(progress, { duration: 1000, easing: Easing.linear }));
   }, [progress, shown]);
-  const fill = useAnimatedStyle(() => ({ width: `${shown.get() * 100}%` }));
+  // La barra no cambia de ancho: se desliza hacia la izquierda, por debajo del cronómetro. Cambiar el ancho obligaría a
+  // recolocar la pantalla en cada fotograma durante todo el nivel.
+  const full = useSharedValue(0);
+  const fill = useAnimatedStyle(() => ({ transform: [{ translateX: (shown.get() - 1) * full.get() }] }));
 
   return (
     <View
@@ -43,7 +46,10 @@ export default function TimeBar({ timeLeft, totalTime }: Props) {
       <View style={styles.channel}>
         {/* El relleno acaba siempre debajo del cronómetro: nunca queda una punta suelta. */}
         <View style={styles.range}>
-          <Animated.View style={[styles.fill, { backgroundColor: look.edge }, fill]}>
+          <Animated.View
+            style={[styles.fill, { backgroundColor: look.edge }, fill]}
+            onLayout={(e) => full.set(e.nativeEvent.layout.width)}
+          >
             <LinearGradient colors={look.fill} style={styles.face} />
             <View style={styles.shine} />
           </Animated.View>

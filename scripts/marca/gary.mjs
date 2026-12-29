@@ -2,6 +2,7 @@
  * Gary, el personaje de los videos (Enigma Shorts), para dentro del juego: assets/images/gary/*.webp.
  * Lo dibuja el mismo código de los videos (motor/dibujos.js), así que es idéntico. Cada gesto es un busto cuadrado cortado
  * por el pecho, con las manos sobre el borde de abajo: en el juego siempre se asoma por detrás de algo.
+ * wink, think y thinkBlink no salen de aquí: están compuestos a partir de idle, lookUp y lookUpBlink.
  * Uso: node scripts/marca/gary.mjs [carpeta de Enigma Shorts]   (necesita Chrome)
  */
 import { spawn } from "node:child_process";

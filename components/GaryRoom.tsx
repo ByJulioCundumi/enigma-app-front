@@ -11,7 +11,8 @@ const PANIC_AT = 10;
 /** Lo que asoma callado: hasta los ojos. */
 const REST = 0.72;
 /**
- * Callado, sigue la partida con la mirada: las pistas de arriba, las letras de abajo, se estira a mirar mejor y te mira a ti.
+ * Callado, sigue la partida con la mirada: las pistas de arriba, las letras de abajo, se estira a mirar mejor (o se queda
+ * pensando, con la mano en la barbilla) y te mira a ti.
  * Cuando el jugador escribe lo acompaña de cerca: mira la tecla y luego la casilla donde cayó la letra.
  */
 const LOOKS: readonly { mood: GaryMood; rest: number; ms: number; next: number }[] = [
@@ -21,12 +22,25 @@ const LOOKS: readonly { mood: GaryMood; rest: number; ms: number; next: number }
   { mood: "idle", rest: REST, ms: 1500, next: 0 },
   { mood: "lookDown", rest: 0.8, ms: 420, next: 5 },
   { mood: "lookLeft", rest: 0.8, ms: 1700, next: 0 },
+  { mood: "wink", rest: 0.86, ms: 750, next: 0 },
+  { mood: "think", rest: 0.96, ms: 3400, next: 3 },
 ];
 /** La mirada cuando el jugador acaba de escribir; desde esta, está pendiente de lo que escribe. */
 const TYPING = 4;
+/** De vez en cuando, tras mirarte, te guiña un ojo. */
+const YOU = 3;
+const WINK = 6;
+const WINK_CHANCE = 0.4;
+/** Tras mirar las letras, la mitad de las veces lo piensa. */
+const LETTERS = 1;
+const THINK = 7;
+const THINK_CHANCE = 0.5;
+/** La mirada que sigue a esta. */
+const after = (look: number) =>
+  look === YOU && Math.random() < WINK_CHANCE ? WINK : look === LETTERS && Math.random() < THINK_CHANCE ? THINK : LOOKS[look].next;
 
 /** Lo que hace ante algo de la partida: con `line` lo dice; sin ella, es solo un gesto. `stale`: era del nivel anterior. */
-export type GaryCue = { id: number; mood: "talk" | "read" | "wow" | "sad" | "dizzy" | "laugh" | "cheer"; line?: string; stale?: boolean };
+export type GaryCue = { id: number; mood: "talk" | "read" | "wow" | "sad" | "dizzy" | "laugh" | "cheer" | "wave"; line?: string; stale?: boolean };
 /** Lo que dura un gesto. */
 const GESTURE_MS = 1500;
 /** Lo mínimo que dura una mirada, y un susto con su grito. */
@@ -57,7 +71,7 @@ type Props = {
 /**
  * Gary en la partida, un compañero más: siempre asomado hasta los ojos por detrás de las casillas, siguiendo con la mirada las
  * pistas y lo que se escribe. Casi siempre calla: observa y reacciona con gestos a cómo se juega, y cada uno lo termina antes de
- * empezar otro. Muy de vez en cuando dice algo; se asusta en los últimos segundos y salta al acertar. Reacciona si lo tocan.
+ * empezar otro. De vez en cuando dice algo; se asusta en los últimos segundos y salta al acertar. Reacciona si lo tocan.
  */
 export default function GaryRoom({ size, cue, timeLeft, playing, covered, solved, onTalk, clock, react, typed }: Props) {
   /** Lo que está haciendo ahora. */
@@ -118,13 +132,13 @@ export default function GaryRoom({ size, cue, timeLeft, playing, covered, solved
 
   const active = playing && !covered;
   const busy = active && !taps.mood && acting !== null && !cue?.stale;
-  const watching = look >= TYPING;
+  const watching = look >= TYPING && look !== WINK && look !== THINK;
   // Hasta con el pánico se fija en lo que se escribe.
   const panic = active && !watching && timeLeft > 0 && timeLeft <= PANIC_AT;
   const quiet = active && !busy && !panic && !taps.mood;
   useEffect(() => {
     if (!quiet) return;
-    const timer = setTimeout(() => setLook(LOOKS[look].next), LOOKS[look].ms);
+    const timer = setTimeout(() => setLook(after(look)), LOOKS[look].ms);
     return () => clearTimeout(timer);
   }, [quiet, look, typed]);
 

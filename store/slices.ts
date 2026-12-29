@@ -6,10 +6,12 @@ import {
   type HelpTrack,
 } from "@/data/energy";
 import type { Achievement } from "@/data/achievements";
+import { markOf, type SavedMark } from "@/data/unsaved";
 import { isLanguage, LANGUAGES, type LanguageCode } from "@/data/languages";
 import { randomSeed } from "@/data/levels";
 import { afterSolve, freshProgress, replay, type ProgressMap, type Solve } from "@/data/progress";
 import { countTry, type Tries } from "@/data/tries";
+import { usedIn, type Used, type UsedHints } from "@/data/used";
 import type { TextKey } from "@/i18n/texts";
 
 export const deviceLanguage = (): LanguageCode => {
@@ -148,13 +150,38 @@ const triesSlice = createSlice({
   },
 });
 
+/* ---------- Pistas ya usadas ---------- */
+
+/** Las pistas pagadas del nivel que toca en cada idioma: siguen puestas hasta superarlo. Se queda en el teléfono. */
+const usedSlice = createSlice({
+  name: "used",
+  initialState: {} as Used,
+  reducers: {
+    clueRevealed: (state, { payload }: PayloadAction<{ language: LanguageCode; id: string; clue: number }>) => {
+      const before = usedIn(state as Used, payload.language, payload.id);
+      return { ...state, [payload.language]: { ...before, clues: [...before.clues, payload.clue] } };
+    },
+    hintsKept: (state, { payload }: PayloadAction<{ language: LanguageCode; id: string; hints: UsedHints }>) => ({
+      ...state,
+      [payload.language]: { ...usedIn(state as Used, payload.language, payload.id), hints: payload.hints },
+    }),
+  },
+});
+
 /* ---------- Cuenta de Google Play Juegos ---------- */
 
-/** Con qué cuenta se guardó la partida la última vez: si cambia, se pregunta con qué progreso seguir. */
+/**
+ * Con qué cuenta se guardó la partida la última vez (si cambia, se pregunta con qué progreso seguir) y qué había en ella.
+ * `saved` falta en las partidas de versiones anteriores hasta que se vuelve a guardar.
+ */
 const accountSlice = createSlice({
   name: "account",
-  initialState: { playerId: null as string | null },
+  initialState: { playerId: null } as { playerId: string | null; saved?: SavedMark },
   reducers: {
+    /** Este progreso ya está en la nube. */
+    progressSaved: (state, { payload }: PayloadAction<ProgressMap>) => {
+      state.saved = markOf(payload);
+    },
     setPlayerId: (state, { payload }: PayloadAction<string>) => {
       state.playerId = payload;
     },
@@ -295,6 +322,8 @@ const uiSlice = createSlice({
     packPrices: {} as Record<string, string>,
     /** Los mismos precios en número, para calcular cuánto se ahorra. */
     packValues: {} as Record<string, number>,
+    /** Hay internet. */
+    online: true,
     cloud: "checking" as CloudStatus,
     cloudBusy: false,
     cloudSync: "pending" as CloudSync,
@@ -309,8 +338,6 @@ const uiSlice = createSlice({
     cloudConflict: null as CloudSave | null,
     /** Logros recién conseguidos, en cola para el aviso. */
     unlocked: [] as Unlocked[],
-    /** Pistas ocultas ya volteadas del último nivel (`id`, ver useHiddenClues). */
-    revealed: { id: "", clues: [] as number[] },
     storeMessage: null as StoreMessage | null,
     storeBusy: false,
     privacyOptions: false,
@@ -341,6 +368,9 @@ const uiSlice = createSlice({
       state.packPrices = payload.prices;
       state.packValues = payload.values;
     },
+    setOnline: (state, { payload }: PayloadAction<boolean>) => {
+      state.online = payload;
+    },
     setCloud: (state, { payload }: PayloadAction<CloudStatus>) => {
       state.cloud = payload;
     },
@@ -354,10 +384,6 @@ const uiSlice = createSlice({
       state.unlocked.push(...payload);
     },
     /** El aviso del primero de la cola ya se vio. */
-    clueRevealed: (state, { payload }: PayloadAction<{ id: string; clue: number }>) => {
-      const before = state.revealed.id === payload.id ? state.revealed.clues : [];
-      state.revealed = { id: payload.id, clues: [...before, payload.clue] };
-    },
     unlockedSeen: (state) => {
       state.unlocked.shift();
     },
@@ -398,7 +424,9 @@ export const { addEnergy, claimEnergyGift, consumeEnergy, creditPack, refreshEne
 export const { levelCompleted, levelLost, replayLanguage, resetProgress } = progressSlice.actions;
 export const { levelStarted } = triesSlice.actions;
 export const triesReducer = triesSlice.reducer;
-export const { setPlayerId } = accountSlice.actions;
+export const { clueRevealed, hintsKept } = usedSlice.actions;
+export const usedReducer = usedSlice.reducer;
+export const { setPlayerId, progressSaved } = accountSlice.actions;
 export const accountReducer = accountSlice.reducer;
 export const { helpBought, helpsAfterSolve } = helpsSlice.actions;
 export const helpsReducer = helpsSlice.reducer;
@@ -411,7 +439,7 @@ export const { setReminders, remindersAsked, homeSeen } = remindersSlice.actions
 export const remindersReducer = remindersSlice.reducer;
 export const { unlockVip, revokeVip } = vipSlice.actions;
 export const { openModal, closeModal, setVipPrice, setStoreMessage, setStoreBusy, setPrivacyOptions, setAdShowing, restartAdClock, setHouseAd, setPackPrices, setCloud,
-  setCloudBusy, setCloudAhead, setCloudSync, setCloudMessage, setCloudPlayer, setCloudConflict, achievementsUnlocked, unlockedSeen, clueRevealed } =
+  setCloudBusy, setCloudAhead, setCloudSync, setCloudMessage, setCloudPlayer, setCloudConflict, achievementsUnlocked, unlockedSeen, setOnline } =
   uiSlice.actions;
 
 export const energyReducer = energySlice.reducer;

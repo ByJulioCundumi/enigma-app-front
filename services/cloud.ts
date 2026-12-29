@@ -4,7 +4,7 @@ import { cleanMap, cleanProgress, bringsProgress, mergeProgress, solvedTotal, ty
 import PlayGames from "@/modules/play-games";
 import type { TextKey } from "@/i18n/texts";
 import {
-  openModal, resetProgress, restoreSave, setCloud, setCloudAhead, setCloudBusy, setCloudConflict, setCloudMessage, setCloudPlayer, setCloudSync,
+  openModal, progressSaved, resetProgress, restoreSave, setCloud, setCloudAhead, setCloudBusy, setCloudConflict, setCloudMessage, setCloudPlayer, setCloudSync,
   setPlayerId, type CloudSave,
 } from "@/store/slices";
 import type { LanguageCode } from "@/data/languages";
@@ -137,7 +137,8 @@ export const saveToCloud = (): AppThunk<Promise<boolean>> => (dispatch, getState
         .then(() => true)
         .catch(() => false);
       if (!read || getState().ui.cloudAhead) {
-        dispatch(setCloudSync(read ? "pending" : "error"));
+        // Sin internet no es un fallo: queda por subir hasta que vuelva.
+        dispatch(setCloudSync(read || !getState().ui.online ? "pending" : "error"));
         return false;
       }
     }
@@ -146,6 +147,12 @@ export const saveToCloud = (): AppThunk<Promise<boolean>> => (dispatch, getState
     const ok = await games.save(SLOT, data, `Enigma · ${solvedTotal(save.progress.langs)}`).catch(() => false);
     // Si mientras se subía cambió algo, aún queda por subir.
     const changed = JSON.stringify(pick(getState())) !== JSON.stringify(save);
+    // Sin internet, Play Juegos lo guarda solo en el teléfono: aún no está a salvo.
+    if (!getState().ui.online) {
+      dispatch(setCloudSync("pending"));
+      return false;
+    }
+    if (ok) dispatch(progressSaved(save.progress.langs));
     dispatch(setCloudSync(!ok ? "error" : changed ? "pending" : "saved"));
     return ok;
   });
@@ -268,6 +275,12 @@ export const startCloud = (): AppThunk<Promise<void>> => async (dispatch, getSta
   const signedIn = await PlayGames.signIn(false).catch(() => false);
   dispatch(setCloud(signedIn ? "ready" : "signedOut"));
   if (signedIn) await dispatch(sync()).catch(() => dispatch(setCloudSync("error")));
+};
+
+/** Volvió internet: se conecta si hacía falta y sube lo que quedó pendiente, sin esperar a que cambie nada. */
+export const backOnline = (): AppThunk<Promise<void>> => async (dispatch, getState) => {
+  await dispatch(startCloud());
+  if (getState().ui.cloudSync !== "saved") await dispatch(saveToCloud());
 };
 
 const message = (key: TextKey, ok: boolean) => setCloudMessage({ key, ok });

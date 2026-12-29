@@ -22,7 +22,7 @@ export function useReminders() {
   const language = useAppSelector((s) => s.language.language);
   const progress = useProgress();
   const level = getLevel(language, progress.level, progress);
-  const { hidden } = useHiddenClues(language, progress.seed, level.number);
+  const { hidden } = useHiddenClues(language, progress, level.number);
   // Con el idioma completado no hay enigma pendiente que enseñar.
   const pending = enabled && !isGameCompleted(language, progress.level);
   const { title, body } = reminderText(level.clues, hidden, t("remindNotice"));

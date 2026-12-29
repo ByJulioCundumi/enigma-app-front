@@ -10,10 +10,10 @@ import GaryHome from "@/components/GaryHome";
 import LevelCard, { cardSize } from "@/components/LevelCard";
 import LogoIntro, { introPending, type Rect } from "@/components/LogoIntro";
 import Page from "@/components/Page";
-import { CloudButton } from "@/components/CloudStatus";
 import Icon from "@/components/Icon";
 import Ribbon from "@/components/Ribbon";
-import TopBar, { TrophyButton } from "@/components/TopBar";
+import TopBar from "@/components/TopBar";
+import UnsavedNotice, { UNSAVED_SIZE } from "@/components/UnsavedNotice";
 import { colors } from "@/components/theme";
 import Txt from "@/components/Txt";
 import { ENERGY_COST } from "@/data/energy";
@@ -28,6 +28,7 @@ import { useAppActive } from "@/hooks/useAppActive";
 import { useAdDue } from "@/hooks/useAdDue";
 import { useHiddenClues } from "@/hooks/useHiddenClues";
 import { useProgress } from "@/hooks/useProgress";
+import { useUnsaved } from "@/hooks/useUnsaved";
 import { playInterstitial, spendEnergy } from "@/store/actions";
 import { openModal } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
@@ -50,7 +51,8 @@ export default function Home() {
   const progress = useProgress();
   const completed = isGameCompleted(language, progress.level);
   const level = getLevel(language, progress.level, progress);
-  const { hidden } = useHiddenClues(language, progress.seed, level.number);
+  const { hidden } = useHiddenClues(language, progress, level.number);
+  const unsaved = useUnsaved() > 0;
   const leaving = useRef(false);
   // Al abrir la app, las fichas de la pantalla de carga se convierten en el logo y lo demás aparece detrás.
   const [intro, setIntro] = useState(introPending);
@@ -135,23 +137,12 @@ export default function Home() {
           )}
         </View>
         <Animated.View entering={arrive(780)} style={[styles.bottom, { gap: short ? 10 : 14 }]}>
-          {completed ? (
-            <View style={styles.completedRow}>
-              <TrophyButton />
-              <CloudButton />
-            </View>
-          ) : (
-            <View style={styles.levelRow}>
-              <View style={styles.trophy}>
-                <TrophyButton />
-              </View>
-              <Ribbon small={short} label={t("levelLabel")} number={level.number} />
-              {/* Si el progreso está guardado en la nube: siempre a la vista, al otro lado del nivel. */}
-              <View style={styles.cloud}>
-                <CloudButton />
-              </View>
-            </View>
-          )}
+          {/* Jugando sin internet, junto al nivel sale el icono de progreso sin guardar; el hueco del otro lado lo deja centrado. */}
+          <View style={styles.levelRow}>
+            {unsaved && !completed && <View style={styles.balance} />}
+            {!completed && <Ribbon small={short} label={t("levelLabel")} number={level.number} />}
+            <UnsavedNotice />
+          </View>
           <View style={styles.play}>
             {completed ? (
               <Button big label={t("playAgain")} onPress={() => dispatch(openModal("finished"))} />
@@ -213,12 +204,10 @@ function Logo({ width, top, hidden, opening, onPlace }: LogoProps) {
 }
 
 const styles = StyleSheet.create({
+  levelRow: { flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 12 },
+  balance: { width: UNSAVED_SIZE },
   tilt: { transform: [{ rotate: "-3deg" }] },
   cta: { flexDirection: "row", alignItems: "center", gap: 8 },
-  levelRow: { justifyContent: "center" },
-  completedRow: { flexDirection: "row", gap: 18 },
-  trophy: { position: "absolute", right: "100%", top: 0, bottom: 0, marginRight: 12, justifyContent: "center" },
-  cloud: { position: "absolute", left: "100%", top: 0, bottom: 0, marginLeft: 12, justifyContent: "center" },
   ctaText: { color: colors.sky, fontSize: 16, fontWeight: "900" },
   body: { flex: 1, width: "100%", maxWidth: 560, alignSelf: "center", alignItems: "center" },
   logo: { alignItems: "center" },

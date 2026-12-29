@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { endTopic, garyClues, garyOnWrong, greeting, hasRested, pickLine, pickWord, reactionTo, readingTime, roomTalk } from "../data/gary.ts";
+import { chatTopic, endTopic, garyClues, garyOnWrong, greeting, hasRested, pickLine, pickWord, reactionTo, readingTime, roomTalk, wrongTopic } from "../data/gary.ts";
 import { GARY, type GaryTopic } from "../i18n/gary/index.ts";
 
 test("Gary no repite ninguna frase hasta haberlas dicho todas", () => {
@@ -60,19 +60,34 @@ test("su respuesta nunca es una pista del nivel: podría estar oculta", () => {
   for (let i = 0; i < 200; i++) assert.equal(pickWord(wordAt, 10_000, 0, 10_000), "LUNA");
 });
 
-test("en la partida casi siempre calla: dice algo uno de cada tres o cuatro niveles", () => {
+test("en la partida habla poco: dice algo uno de cada dos niveles, más o menos", () => {
   const N = 8000;
   const mean = (happens: () => boolean) => Array.from({ length: N }, happens).filter(Boolean).length / N;
   const perLevel = [0, 1, 2].reduce((sum, moment) => sum + mean(() => roomTalk(moment, false) !== null), 0);
-  assert.ok(perLevel > 0.22 && perLevel < 0.34, String(perLevel));
+  assert.ok(perLevel > 0.4 && perLevel < 0.56, String(perLevel));
   assert.equal(roomTalk(2, true, () => 0.2), "stuck");
 });
 
 test("entre dos comentarios descansa, y ante los fallos cambia de gesto", () => {
   assert.equal(hasRested(100_000), true);
-  assert.equal(hasRested(120_000), false);
-  assert.equal(hasRested(131_000), true);
-  assert.deepEqual([1, 2, 3, 4].map(garyOnWrong), ["wow", "sad", "dizzy", "wow"]);
+  assert.equal(hasRested(121_000), false);
+  assert.equal(hasRested(123_000), true);
+  assert.deepEqual([1, 2, 3, 4, 5].map(garyOnWrong), ["wow", "laugh", "sad", "dizzy", "wow"]);
+});
+
+test("se burla solo a veces, y nunca de quien ya lleva muchos fallos", () => {
+  const said = (fails: number) => new Set(Array.from({ length: 200 }, () => wrongTopic(fails)));
+  assert.deepEqual([...said(1)].sort(), ["tease", "wrong"]);
+  assert.deepEqual([...said(6)].sort(), ["team", "wrong"]);
+  const lost = (tries: number) => new Set(Array.from({ length: 200 }, () => endTopic(false, 60, tries)));
+  assert.deepEqual([...lost(1)].sort(), ["lose", "teaseLose"]);
+  assert.deepEqual([...lost(4)].sort(), ["lose", "loseMany"]);
+});
+
+test("conversa de todo; los chistes, solo donde caben en dos partes", () => {
+  const topics = (jokes: boolean) => new Set(Array.from({ length: 500 }, () => chatTopic(jokes)));
+  assert.deepEqual([...topics(true)].sort(), ["guess", "home", "joke", "remember", "tips"]);
+  assert.ok(!topics(false).has("joke"));
 });
 
 test("saluda según el momento", () => {
@@ -91,7 +106,7 @@ test("comenta cómo fue el nivel", () => {
   assert.equal(endTopic(true, 5, 1), "winFast");
   assert.equal(endTopic(true, 5, 4), "winHard");
   assert.equal(endTopic(true, 30, 1), "win");
-  assert.equal(endTopic(false, 60, 1), "lose");
+  assert.equal(endTopic(false, 60, 1, () => 0.9), "lose");
   assert.equal(endTopic(false, 60, 3, () => 0), "loseMany");
 });
 
@@ -116,7 +131,7 @@ test("Gary tiene el mismo repertorio en los diez idiomas, con sus huecos, y cabe
   assert.equal(all.length, 10);
   const topics = Object.keys(GARY.es).filter((key) => key !== "hello") as GaryTopic[];
   const holes = (line: string) => (line.match(/\{\w+\}/g) ?? []).sort().join();
-  const short = new Set(["start", "read", "clue", "team", "stuck", "playing", "guess", "wrong", "hint", "time", "reveal"]);
+  const short = new Set(["start", "read", "clue", "team", "stuck", "playing", "guess", "wrong", "tease", "hint", "time", "reveal"]);
   for (const [language, texts] of all) {
     let total = 0;
     for (const topic of topics) {
@@ -126,9 +141,11 @@ test("Gary tiene el mismo repertorio en los diez idiomas, con sus huecos, y cabe
       assert.equal(new Set(lines).size, lines.length, `${language} ${topic}`);
       lines.forEach((line, i) => {
         assert.equal(holes(line), holes(GARY.es[topic][i]), `${language}: ${line}`);
-        assert.ok(line.length <= (short.has(topic) ? 48 : 54), `${language}: ${line}`);
+        const parts = line.split("|");
+        assert.equal(parts.length, topic === "joke" ? 2 : 1, `${language}: ${line}`);
+        assert.ok(parts.every((part) => part.length <= (short.has(topic) ? 48 : 54)), `${language}: ${line}`);
       });
     }
-    assert.ok(total > 110);
+    assert.ok(total > 350);
   }
 });

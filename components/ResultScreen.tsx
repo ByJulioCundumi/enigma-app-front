@@ -33,6 +33,7 @@ import StarDrop from "./StarDrop";
 import StatBar from "./StatBar";
 import Tile, { type TileColors } from "./Tile";
 import Txt from "./Txt";
+import UnsavedNotice from "./UnsavedNotice";
 import VipButton from "./VipButton";
 import { CLUE_LOOKS, colors, formatTime, gradients, rose } from "./theme";
 
@@ -148,7 +149,7 @@ export function WinScreen({ busy, onMusic, onNext, onShare, onHome, ...result }:
   const short = useFrame().height < 700;
   const { go, finale } = useCelebration(result.stars, busy, onMusic);
   return (
-    <Screen look="win" top={<Status />} backdrop={<Rays />} overlay={finale && <ConfettiRain />}>
+    <Screen look="win" top={<><UnsavedNotice /><View style={styles.push} /><Status /></>} backdrop={<Rays />} overlay={finale && <ConfettiRain />}>
       <WinCard {...result} go={go} finale={finale} />
       <View style={[styles.actions, short && styles.shortActions]}>
         <GaryCorner on={finale} mood="cheer" seconds={result.seconds} tries={result.tries} />
@@ -275,8 +276,9 @@ function GaryCorner({ on, mood, seconds, tries }: { on: boolean; mood: "cheer" |
   const { height } = useFrame();
   const gary = useGary(progress.level, progress);
   const garyOn = useAppSelector((s) => s.prefs.gary);
-  // Casi siempre basta con su gesto; lo comenta uno de cada cuatro niveles.
-  const [line, setLine] = useState(() => (commentsEnd() ? gary.say(endTopic(mood === "cheer", seconds, tries)) : undefined));
+  // Muchas veces basta con su gesto; lo comenta menos de la mitad de los niveles.
+  const [topic] = useState(() => (commentsEnd() ? endTopic(mood === "cheer", seconds, tries) : null));
+  const [line, setLine] = useState(() => (topic ? gary.say(topic) : undefined));
   const [shown, setShown] = useState(false);
   const taps = useGaryTaps(gary.react, false, !shown || line !== undefined);
   const said = taps.mood ? taps.line : shown ? line : undefined;
@@ -294,7 +296,7 @@ function GaryCorner({ on, mood, seconds, tries }: { on: boolean; mood: "cheer" |
   const tight = height < 790;
   return (
     <View style={[styles.gary, tight && styles.tightGary]} pointerEvents="box-none">
-      <GaryPeek size={tight ? 80 : 96} mood={taps.mood ?? mood} line={said} out={!shown || taps.hiding} tap={taps.tap} onTouch={taps.touch} style={styles.garyPeek} />
+      <GaryPeek size={tight ? 80 : 96} mood={taps.mood ?? (topic === "teaseLose" && line ? "laugh" : mood)} line={said} out={!shown || taps.hiding} tap={taps.tap} onTouch={taps.touch} style={styles.garyPeek} />
       <View style={styles.garyTalk} pointerEvents="none">
         {said && <GaryBubble text={said} side="left" size={tight ? 13 : 15} delay={taps.mood ? 0 : 260} />}
       </View>
@@ -461,7 +463,8 @@ const styles = StyleSheet.create({
     position: "absolute", left: 0, right: 0, top: 0, bottom: 0, zIndex: 10, overflow: "hidden", backgroundColor: colors.bg,
   },
   content: { flexGrow: 1, alignItems: "center", justifyContent: "center", gap: 18, paddingTop: 4, paddingHorizontal: 20 },
-  top: { flexDirection: "row", justifyContent: "flex-end", paddingHorizontal: 14 },
+  top: { flexDirection: "row", justifyContent: "flex-end", alignItems: "center", gap: 8, paddingHorizontal: 14 },
+  push: { flex: 1, minWidth: 0 },
   status: { flexDirection: "row", alignItems: "center", gap: 8 },
   win: { width: "100%", maxWidth: 400, paddingBottom: 22 },
   winCard: {

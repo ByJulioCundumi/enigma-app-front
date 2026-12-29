@@ -18,7 +18,7 @@ import GameKeyboard from "./GameKeyboard";
 import Icon from "./Icon";
 import LevelCard from "./LevelCard";
 import Popup from "./Popup";
-import ShareCard, { SHARE_HEIGHT, SHARE_WIDTH } from "./ShareCard";
+import ShareCard, { RIDDLE_HEIGHT, SHARE_WIDTH } from "./ShareCard";
 import TimeBar from "./TimeBar";
 import Txt from "./Txt";
 import WordInputBox from "./WordInputBox";
@@ -241,13 +241,13 @@ const styles = StyleSheet.create({
   energyText: { color: "#fff", fontSize: 16, lineHeight: 20, fontWeight: "900", fontVariant: ["tabular-nums"] },
   shareLayer: { position: "absolute", left: 0, right: 0, top: 0, bottom: 0, zIndex: 9, alignItems: "center", justifyContent: "center" },
   photo: {
-    width: SHARE_WIDTH * SHARE_SCALE + 8, height: SHARE_HEIGHT * SHARE_SCALE + 8, borderRadius: 16, borderWidth: 4, borderColor: "#fff",
+    width: SHARE_WIDTH * SHARE_SCALE + 8, height: RIDDLE_HEIGHT * SHARE_SCALE + 8, borderRadius: 16, borderWidth: 4, borderColor: "#fff",
     overflow: "hidden", transform: [{ rotate: "-4deg" }], backgroundColor: "#fff",
   },
   // La tarjeta de verdad, a la mitad: se encoge desde el centro, así que hay que devolverla a la esquina.
   photoInner: {
-    position: "absolute", left: (-SHARE_WIDTH * (1 - SHARE_SCALE)) / 2, top: (-SHARE_HEIGHT * (1 - SHARE_SCALE)) / 2, width: SHARE_WIDTH,
-    height: SHARE_HEIGHT, transform: [{ scale: SHARE_SCALE }],
+    position: "absolute", left: (-SHARE_WIDTH * (1 - SHARE_SCALE)) / 2, top: (-RIDDLE_HEIGHT * (1 - SHARE_SCALE)) / 2, width: SHARE_WIDTH,
+    height: RIDDLE_HEIGHT, transform: [{ scale: SHARE_SCALE }],
   },
   dots: { flexDirection: "row", justifyContent: "center", gap: 6 },
   dot: { width: 8, height: 8, borderRadius: 4, backgroundColor: "#ffffff40" },

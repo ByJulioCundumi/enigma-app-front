@@ -20,12 +20,18 @@ type Input = {
   ahead: boolean;
   /** En este teléfono aún no se ha superado ningún nivel: no hay nada que guardar, quizá sí que recuperar. */
   fresh: boolean;
+  /** No hay internet. */
+  offline: boolean;
+  /** Superó niveles que aún no están en la nube. */
+  unsaved: boolean;
 };
 
 /** Qué decir y qué ofrecer según cómo esté el progreso en la nube. */
-export const cloudView = ({ cloud, sync, ahead, fresh }: Input): CloudView => {
+export const cloudView = ({ cloud, sync, ahead, fresh, offline, unsaved }: Input): CloudView => {
   if (cloud === "checking") return { text: "syncSaving", tone: "info", hint: null, action: null };
   if (cloud === "unavailable") return { text: "syncLocal", tone: "warn", hint: "cloudUnavailable", action: null };
+  // Sin internet no hay nada que pulsar: se guarda solo en cuanto vuelva.
+  if (offline) return { text: "syncOffline", tone: unsaved ? "warn" : "info", hint: unsaved ? "syncOfflineHint" : null, action: null };
   if (cloud === "signedOut")
     return fresh
       ? { text: "syncSignedOut", tone: "warn", hint: "cloudBackHint", action: "restore" }

@@ -2,7 +2,7 @@ import { LinearGradient } from "expo-linear-gradient";
 import { useRouter } from "expo-router";
 import { Image, Linking, Pressable, StyleSheet, Switch, View } from "react-native";
 
-import { unlockedCount } from "@/data/achievements";
+import { ACHIEVEMENTS, unlockedCount } from "@/data/achievements";
 import { LANGUAGES, type LanguageCode } from "@/data/languages";
 import { getLevel, TOTAL_LEVELS } from "@/data/levels";
 import { useProgress } from "@/hooks/useProgress";
@@ -69,25 +69,33 @@ function SettingsModal({ onClose }: ModalProps) {
   const t = useText();
   const language = useAppSelector((s) => s.language.language);
   const { share, stage } = useShareImage();
-  // La imagen del juego muestra el nivel 69 en el orden original: impone más que el primero. Dos de sus pistas van
+  // La imagen del juego muestra el nivel 253 en el orden original: impone más que el primero. Dos de sus pistas van
   // tapadas, en diagonal: arriba a la izquierda y abajo a la derecha.
   const shareGame = () => {
-    const level = getLevel(language, 68);
+    const level = getLevel(language, 252);
     const clues = level.clues.map((clue, i) => (i % 2 ? clue : "?"));
     share({ kind: "game", level: level.number, clues, letters: level.letters.length }, t("share"), () =>
       shareWithLink(t("shareMessage"), t("share"))
     );
   };
+  const progress = useProgress();
   const router = useRouter();
   const dispatch = useAppDispatch();
   const privacyOptions = useAppSelector((s) => s.ui.privacyOptions);
 
   return (
     <Popup icon="settings" title={t("settings")} onClose={onClose}>
+      {/* Lo primero, y siempre a la vista: los logros y si el progreso está a salvo en la nube. */}
+      <View style={styles.group}>
+        <Option
+          icon="trophy" text={t("achievements")} detail={`${unlockedCount(progress)} / ${ACHIEVEMENTS.length}`}
+          onPress={() => dispatch(openModal("achievements"))}
+        />
+      </View>
+      <CloudSection />
       <View style={styles.group}>
         <Option icon="options" text={t("preferences")} onPress={() => dispatch(openModal("preferences"))} />
       </View>
-      <CloudSection />
       <View style={styles.group}>
         <Option icon="help" text={t("howToPlay")} onPress={() => dispatch(openModal("tutorial"))} />
         <Option divided icon="share" text={t("share")} onPress={shareGame} />
@@ -235,7 +243,7 @@ function IconTile({ icon }: { icon: IconName | "gary" }) {
       {icon === "gary" ? (
         <Image source={require("@/assets/images/gary/idle.webp")} style={styles.garyFace} fadeDuration={0} />
       ) : (
-        <Icon name={icon} size={18} color={colors.sky} />
+        <Icon name={icon} size={18} color={icon === "trophy" ? colors.gold : colors.sky} />
       )}
     </View>
   );
@@ -260,10 +268,11 @@ function Toggle({ icon, text, divided, value, onChange }: RowProps & { value: bo
   );
 }
 
-function Option({ icon, text, divided, onPress }: RowProps & { onPress: () => void }) {
+function Option({ icon, text, detail, divided, onPress }: RowProps & { /** Un dato a la derecha. */ detail?: string; onPress: () => void }) {
   return (
     <Pressable
       accessibilityRole="button"
+      accessibilityLabel={detail ? `${text}: ${detail}` : text}
       onPress={() => {
         playEffect("wind");
         onPress();
@@ -272,6 +281,7 @@ function Option({ icon, text, divided, onPress }: RowProps & { onPress: () => vo
     >
       <IconTile icon={icon} />
       <Txt style={styles.lineText}>{text}</Txt>
+      {detail && <Txt style={styles.lineDetail}>{detail}</Txt>}
       <Icon name="next" size={18} color={colors.muted} />
     </Pressable>
   );
@@ -371,6 +381,7 @@ const styles = StyleSheet.create({
   line: { minHeight: 50, flexDirection: "row", alignItems: "center", gap: 12, paddingVertical: 6 },
   divider: { borderTopWidth: 1, borderTopColor: colors.line },
   lineText: { flex: 1, minWidth: 0, color: colors.text, fontSize: 15, fontWeight: "800" },
+  lineDetail: { color: colors.gold, fontSize: 14, fontWeight: "900", fontVariant: ["tabular-nums"] },
   tile: { width: 36, height: 36, borderRadius: 11, alignItems: "center", justifyContent: "center", backgroundColor: "#3f86ff4d" },
   pressed: { opacity: 0.7 },
   garyFace: { width: 34, height: 34, marginTop: 2 },

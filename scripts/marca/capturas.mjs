@@ -24,16 +24,16 @@ const MODES = [
 ];
 /** Las etiquetas de los botones que se tocan y la palabra del nivel 31. */
 const SHOTS = {
-  es: { play: "Jugar", word: "GATO", achievements: "Logros", language: "Idioma" },
-  en: { play: "Play", word: "CAT", achievements: "Achievements", language: "Language" },
-  pt: { play: "Jogar", word: "GATO", achievements: "Conquistas", language: "Idioma" },
-  fr: { play: "Jouer", word: "CHAT", achievements: "Succès", language: "Langue" },
-  it: { play: "Gioca", word: "GATTO", achievements: "Traguardi", language: "Lingua" },
-  de: { play: "Spielen", word: "KATZE", achievements: "Erfolge", language: "Sprache" },
-  ru: { play: "Играть", word: "КОШКА", achievements: "Достижения", language: "Язык" },
-  ja: { play: "プレイ", word: "ねこ", achievements: "実績", language: "言語" },
-  zh: { play: "开始", word: "小猫", achievements: "成就", language: "语言" },
-  ko: { play: "플레이", word: "고양이", achievements: "업적", language: "언어" },
+  es: { play: "Jugar", word: "GATO", settings: "Ajustes", achievements: "Logros", language: "Idioma" },
+  en: { play: "Play", word: "CAT", settings: "Settings", achievements: "Achievements", language: "Language" },
+  pt: { play: "Jogar", word: "GATO", settings: "Ajustes", achievements: "Conquistas", language: "Idioma" },
+  fr: { play: "Jouer", word: "CHAT", settings: "Réglages", achievements: "Succès", language: "Langue" },
+  it: { play: "Gioca", word: "GATTO", settings: "Impostazioni", achievements: "Traguardi", language: "Lingua" },
+  de: { play: "Spielen", word: "KATZE", settings: "Einstellungen", achievements: "Erfolge", language: "Sprache" },
+  ru: { play: "Играть", word: "КОШКА", settings: "Настройки", achievements: "Достижения", language: "Язык" },
+  ja: { play: "プレイ", word: "ねこ", settings: "設定", achievements: "実績", language: "言語" },
+  zh: { play: "开始", word: "小猫", settings: "设置", achievements: "成就", language: "语言" },
+  ko: { play: "플레이", word: "고양이", settings: "설정", achievements: "업적", language: "언어" },
 };
 /** Una semilla con la que el nivel tiene justo esas pistas ocultas. */
 const seedFor = (number, hidden) => {
@@ -192,6 +192,8 @@ try {
     }
     await open(language, TOKYO);
     await settled();
+    await press(labels.settings);
+    await wait(1200);
     await press(`${labels.achievements}:`);
     await wait(1500);
     await shot(`${language}-5-logros`);

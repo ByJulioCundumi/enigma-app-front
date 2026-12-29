@@ -85,13 +85,26 @@ const music = createMusic<Track>({
 /** El tic tac va por su cuenta: suena por encima de la melodía de la partida, y del audio del teléfono se ocupa la música. */
 const ticking = createTicking((track) => getPlayer(TICKS[track], true), quietly);
 
-const preload = () => {
-  Object.values(EFFECTS).forEach((source) => quietly(() => getPlayer(source)));
-  Object.values(TICKS).forEach((source) => quietly(() => getPlayer(source, true)));
+/** Lo que se espera entre un sonido y el siguiente al prepararlos. */
+const PRELOAD_GAP_MS = 60;
+/**
+ * Espera a que la primera pantalla esté dibujada y prepara los sonidos de uno en uno: todos a la vez frenarían la entrada del
+ * logo. Primero los de los botones; si uno hace falta antes de su turno, se prepara al tocarlo. Devuelve cómo pararlo.
+ */
+const preloadEffects = () => {
+  const queue = [
+    ...Object.values(EFFECTS).map((source) => () => getPlayer(source)),
+    ...Object.values(TICKS).map((source) => () => getPlayer(source, true)),
+  ];
+  const next = () => {
+    const load = queue.shift();
+    if (!load) return;
+    quietly(load);
+    timer = setTimeout(next, PRELOAD_GAP_MS);
+  };
+  let timer = setTimeout(next, 600);
+  return () => clearTimeout(timer);
 };
-
-/** Espera a que la primera pantalla esté dibujada: así el primer toque ya suena al momento. */
-const preloadEffects = () => setTimeout(preload, 600);
 
 const stopEffects = () => Object.values(EFFECTS).forEach((source) => quietly(() => players.get(source)?.pause()));
 
@@ -109,9 +122,9 @@ export const startSound = () => {
   // La app puede volver a montarse tras salir con «atrás»: el estado se lee otra vez.
   setActive(AppState.currentState !== "background");
   const subscription = AppState.addEventListener("change", (state) => setActive(state === "active"));
-  const preload = preloadEffects();
+  const stopPreload = preloadEffects();
   return () => {
-    clearTimeout(preload);
+    stopPreload();
     subscription.remove();
     setActive(false);
   };

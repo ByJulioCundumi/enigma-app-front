@@ -11,7 +11,7 @@ import { ru } from "./ru.ts";
 import { zh } from "./zh.ts";
 
 /**
- * Todo lo que dice Gary: frases cortas, según lo que esté pasando. Las de la partida (`clue`, `team`, `stuck`, `playing`, `guess`, `wrong`, `hint`, `time`,
+ * Todo lo que dice Gary: frases cortas, según lo que esté pasando. Las de la partida (`clue`, `team`, `stuck`, `playing`, `guess`, `wrong`, `tease`, `hint`, `time`,
  * `reveal`) son las más cortas: su globo sale junto a las casillas.
  */
 export type GaryTexts = {
@@ -25,6 +25,8 @@ export type GaryTexts = {
   back: readonly string[];
   /** Ocurrencias en el inicio. */
   home: readonly string[];
+  /** Chistes en dos partes, separadas por «|»: primero una y después la otra. */
+  joke: readonly string[];
   /** Consejos de verdad: `{time}` y `{share}` son los nombres de esos botones. */
   tips: readonly string[];
   /** Se acuerda de una palabra que ya superó el jugador, `{w}`. */
@@ -46,6 +48,8 @@ export type GaryTexts = {
   guess: readonly string[];
   /** El jugador falla una palabra. */
   wrong: readonly string[];
+  /** Lo mismo, pero se burla con cariño, como un amigo. */
+  tease: readonly string[];
   /** Compra una pista, más tiempo o voltea una pista oculta. */
   hint: readonly string[];
   time: readonly string[];
@@ -57,6 +61,8 @@ export type GaryTexts = {
   /** Se acabó el tiempo; o ya van varias veces. */
   lose: readonly string[];
   loseMany: readonly string[];
+  /** Se acabó el tiempo y se burla con cariño. */
+  teaseLose: readonly string[];
   /** Lo tocan: cosquillas, susto, enfado y, si insisten, mareo. */
   laugh: readonly string[];
   wow: readonly string[];

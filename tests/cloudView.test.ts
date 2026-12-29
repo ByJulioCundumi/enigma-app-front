@@ -3,7 +3,7 @@ import { test } from "node:test";
 
 import { cloudView } from "../data/cloudView.ts";
 
-const base = { cloud: "ready", sync: "saved", ahead: false, fresh: false } as const;
+const base = { cloud: "ready", sync: "saved", ahead: false, fresh: false, offline: false, unsaved: false } as const;
 
 test("con todo guardado no se ofrece ningún botón", () => {
   assert.equal(cloudView(base).action, null);
@@ -23,4 +23,12 @@ test("guardar con cambios pendientes y reintentar si falló; sin Play Juegos no 
   assert.equal(cloudView({ ...base, sync: "pending" }).action, "save");
   assert.equal(cloudView({ ...base, sync: "error" }).action, "retry");
   for (const cloud of ["checking", "unavailable"] as const) assert.equal(cloudView({ ...base, cloud }).action, null);
+});
+
+test("sin internet avisa de lo que falta por guardar, sin botones que no servirían", () => {
+  const offline = { ...base, offline: true } as const;
+  assert.deepEqual(cloudView({ ...offline, unsaved: true }), { text: "syncOffline", tone: "warn", hint: "syncOfflineHint", action: null });
+  assert.equal(cloudView(offline).hint, null);
+  for (const cloud of ["ready", "signedOut"] as const) assert.equal(cloudView({ ...offline, cloud, sync: "error", ahead: true }).action, null);
+  assert.notEqual(cloudView({ ...offline, cloud: "unavailable" }).text, "syncOffline");
 });

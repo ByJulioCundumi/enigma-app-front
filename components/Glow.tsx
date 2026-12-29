@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { StyleSheet } from "react-native";
+import { StyleSheet, View } from "react-native";
 import Animated, {
   cancelAnimation, Easing, useAnimatedStyle, useSharedValue, withDelay, withRepeat, withSequence, withTiming,
 } from "react-native-reanimated";
@@ -16,7 +16,7 @@ type Props = {
   go: boolean;
 };
 
-/** Luz dorada detrás de las estrellas: crece con cada una, estalla en el final y se queda respirando. */
+/** Luz dorada detrás de las estrellas: crece con cada una, estalla en el final y se queda respirando. En la imagen de compartir, quieta. */
 export default function Glow({ width, height, stars, go }: Props) {
   const { still } = useFrame();
   const light = useSharedValue(0);
@@ -38,19 +38,23 @@ export default function Glow({ width, height, stars, go }: Props) {
     return () => cancelAnimation(light);
   }, [go, still, stars, light]);
   const style = useAnimatedStyle(() => ({ opacity: Math.min(1, light.get()), transform: [{ scale: 0.6 + light.get() * 0.4 }] }));
-  if (still) return null;
+  const place = { width, height, marginLeft: -width / 2, marginTop: -height / 2 };
+  const halo = (
+    <Svg width={width} height={height} viewBox="0 0 100 100" preserveAspectRatio="none">
+      <Defs>
+        <RadialGradient id="glow" cx="50" cy="50" r="50" gradientUnits="userSpaceOnUse">
+          <Stop offset="0" stopColor="#fff0b0" stopOpacity={0.95} />
+          <Stop offset="0.4" stopColor="#ffd34d" stopOpacity={0.5} />
+          <Stop offset="1" stopColor="#ffc928" stopOpacity={0} />
+        </RadialGradient>
+      </Defs>
+      <Circle cx={50} cy={50} r={50} fill="url(#glow)" />
+    </Svg>
+  );
+  if (still) return <View style={[styles.glow, place]}>{halo}</View>;
   return (
-    <Animated.View renderToHardwareTextureAndroid style={[styles.glow, { width, height, marginLeft: -width / 2, marginTop: -height / 2 }, style]}>
-      <Svg width={width} height={height} viewBox="0 0 100 100" preserveAspectRatio="none">
-        <Defs>
-          <RadialGradient id="glow" cx="50" cy="50" r="50" gradientUnits="userSpaceOnUse">
-            <Stop offset="0" stopColor="#fff0b0" stopOpacity={0.95} />
-            <Stop offset="0.4" stopColor="#ffd34d" stopOpacity={0.5} />
-            <Stop offset="1" stopColor="#ffc928" stopOpacity={0} />
-          </RadialGradient>
-        </Defs>
-        <Circle cx={50} cy={50} r={50} fill="url(#glow)" />
-      </Svg>
+    <Animated.View renderToHardwareTextureAndroid style={[styles.glow, place, style]}>
+      {halo}
     </Animated.View>
   );
 }

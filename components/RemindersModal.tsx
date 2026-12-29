@@ -80,7 +80,7 @@ function Notice() {
   const language = useAppSelector((s) => s.language.language);
   const progress = useProgress();
   const level = getLevel(language, progress.level, progress);
-  const { hidden } = useHiddenClues(language, progress.seed, level.number);
+  const { hidden } = useHiddenClues(language, progress, level.number);
   const { title, body } = reminderText(level.clues, hidden, t("remindNotice"));
   const drop = useSharedValue(0);
   useEffect(() => {

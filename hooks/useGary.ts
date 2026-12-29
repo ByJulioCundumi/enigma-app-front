@@ -1,4 +1,4 @@
-import { garyGuess, garyMemory, pickLine, type GaryReaction } from "@/data/gary";
+import { chatTopic, garyGuess, garyMemory, pickLine, type GaryReaction } from "@/data/gary";
 import type { LevelOrder } from "@/data/levels";
 import { GARY, type GaryTopic } from "@/i18n/gary";
 import { useText } from "@/i18n/useText";
@@ -19,10 +19,7 @@ export const useGary = (index: number, order: LevelOrder) => {
     return word ? fill(pickLine(texts[topic]), word) : say("home");
   };
   /** Conversación: su respuesta, una ocurrencia, un consejo o un recuerdo. */
-  const chat = () => {
-    const dice = Math.random();
-    return say(dice < 0.35 ? "guess" : dice < 0.65 ? "home" : dice < 0.87 ? "tips" : "remember");
-  };
+  const chat = () => say(chatTopic(false));
   /** Lee una o dos pistas y se pregunta qué será; sin ninguna a la vista, piensa en voz alta. */
   const about = ([one, two]: readonly string[]) =>
     two ? pickLine(texts.read).replace("{c}", one).replace("{d}", two) : one ? pickLine(texts.clue).replace("{c}", one) : say("playing");

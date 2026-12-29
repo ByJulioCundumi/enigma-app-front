@@ -1,13 +1,14 @@
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 
 import { useAppActive } from "@/hooks/useAppActive";
 import { useReminders } from "@/hooks/useReminders";
 import { startAds } from "@/services/ads";
-import { markCloudDirty, saveToCloud, startCloud } from "@/services/cloud";
+import { backOnline, markCloudDirty, saveToCloud, startCloud } from "@/services/cloud";
 import { setVibrationEnabled } from "@/services/haptics";
+import { watchNetwork } from "@/services/network";
 import { setMusicEnabled, setSoundsEnabled, startSound } from "@/services/sound";
 import { startStore } from "@/services/vip";
-import { refreshEnergy, setPrivacyOptions } from "@/store/slices";
+import { refreshEnergy, setOnline, setPrivacyOptions } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 
 /** Arranca los servicios y vigila la espera de energía. No dibuja nada. */
@@ -40,6 +41,15 @@ export default function AppManager() {
     if (active) dispatch(startCloud());
     else dispatch(saveToCloud());
   }, [active, dispatch]);
+
+  // Sin internet se avisa de lo que falta por guardar; al volver, se sube solo.
+  const online = useAppSelector((s) => s.ui.online);
+  const wasOnline = useRef(online);
+  useEffect(() => watchNetwork((now) => dispatch(setOnline(now))), [dispatch]);
+  useEffect(() => {
+    if (online && !wasOnline.current) dispatch(backOnline());
+    wasOnline.current = online;
+  }, [online, dispatch]);
 
   useEffect(() => {
     dispatch(markCloudDirty());

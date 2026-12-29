@@ -19,13 +19,14 @@ import { BLIND_BONUS } from "@/data/hidden";
 import { spareKeys } from "@/data/hints";
 import { buildKeyboard, getFillers, getLevel, isGameCompleted, KEYBOARD_ROWS, levelTime } from "@/data/levels";
 import { triesOf, tryId } from "@/data/tries";
+import { hintsOf, startBoard, usedIn } from "@/data/used";
 import { useAppActive } from "@/hooks/useAppActive";
 import { useArea } from "@/hooks/useArea";
 import { useShareImage } from "@/hooks/useShareImage";
 import { useLevelTimer } from "@/hooks/useLevelTimer";
 import { useText } from "@/i18n/useText";
 import { useAdDue } from "@/hooks/useAdDue";
-import { feelsLikeTalking, garyClues, garyOnWrong } from "@/data/gary";
+import { feelsLikeTalking, garyClues, garyOnWrong, WRONG_CHANCE, wrongTopic, type RoomTopic } from "@/data/gary";
 import { useGary } from "@/hooks/useGary";
 import { useHiddenClues } from "@/hooks/useHiddenClues";
 import { useProgress } from "@/hooks/useProgress";
@@ -33,7 +34,7 @@ import { feel } from "@/services/haptics";
 import { playEffect, setMusicTrack, setTicking } from "@/services/sound";
 import { shareWithLink } from "@/services/share";
 import { playInterstitial, solveLevel, spendEnergy } from "@/store/actions";
-import { addEnergy, clueRevealed, helpBought, helpsAfterSolve, levelLost, levelStarted, openModal } from "@/store/slices";
+import { addEnergy, clueRevealed, helpBought, hintsKept, helpsAfterSolve, levelLost, levelStarted, openModal } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 
 const EXTRA_SECONDS = 60;
@@ -78,22 +79,28 @@ export default function GameRoom() {
   const level = getLevel(language, index, order);
   const fillers = getFillers(language);
   // Pistas que siguen boca abajo; `blind`: el nivel las tiene y no ha volteado ninguna.
-  const { id: levelId, hidden, price: revealPrice, blind } = useHiddenClues(language, seed, level.number);
+  const { id: levelId, hidden, price: revealPrice, blind } = useHiddenClues(language, { seed, resetAt }, level.number);
   const visibleClues = level.clues.map((clue, i) => (hidden.includes(i) ? "?" : clue));
 
   const [status, setStatus] = useState<Status>("playing");
-  const [boxes, setBoxes] = useState<string[]>(() => level.letters.map(() => ""));
+  // Las pistas ya usadas en un nivel siguen donde quedaron hasta superarlo, aunque se salga y se vuelva.
+  const used = useAppSelector((s) => s.used);
+  const boardFor = (i: number) => {
+    const { word, letters } = getLevel(language, i, order);
+    return startBoard(word, letters, usedIn(used, language, tryId({ seed, resetAt }, i)).hints, () => buildKeyboard(letters, fillers));
+  };
+  const [first] = useState(() => boardFor(index));
+  const [boxes, setBoxes] = useState<string[]>(first.boxes);
   /** Tecla que llenó cada casilla (null si está vacía o la puso una pista). */
-  const [sources, setSources] = useState<(number | null)[]>(() => level.letters.map(() => null));
-  const [locked, setLocked] = useState<boolean[]>(() => level.letters.map(() => false));
-  const [keys, setKeys] = useState<Key[]>(
-    () => buildKeyboard(level.letters, fillers).map((letter) => ({ letter, used: false }))
-  );
-  const [selected, setSelected] = useState(0);
+  const [sources, setSources] = useState<(number | null)[]>(first.sources);
+  const [locked, setLocked] = useState<boolean[]>(first.locked);
+  const [keys, setKeys] = useState<Key[]>(first.keys);
+  const [selected, setSelected] = useState(() => Math.max(0, first.locked.indexOf(false)));
   const [validation, setValidation] = useState<ValidationState>("idle");
   const [extraTimes, setExtraTimes] = useState(0);
   const [changing, setChanging] = useState(false);
-  const [hintsUsed, setHintsUsed] = useState(0);
+  /** Las de este nivel, también las de partidas anteriores: siguen puestas. */
+  const [hintsUsed, setHintsUsed] = useState(first.hints);
   /** Segundos que se tardó en acertar; se muestra en la pantalla de nivel superado. */
   const [solvedIn, setSolvedIn] = useState(0);
   /** Pasó un minuto desde el último anuncio: sale en la próxima pausa (nivel superado o perdido). */
@@ -135,9 +142,17 @@ export default function GameRoom() {
   // En pantallas bajas, una sola: un globo de dos renglones taparía las pistas.
   const garyOnClue = () => gary.about(garyClues(level.clues, hidden, height >= 700));
   const garyDoes = (mood: GaryCue["mood"], line?: string) => setCue((last) => ({ id: (last?.id ?? 0) + 1, mood, line }));
-  /** Reacciona a algo de la partida con un gesto; muy de vez en cuando, además lo comenta. */
-  const garyReacts = (topic: "wrong" | "hint" | "time" | "reveal", mood: GaryCue["mood"]) =>
-    feelsLikeTalking() ? garyDoes("talk", gary.say(topic)) : garyDoes(mood);
+  /** Reacciona a algo de la partida con un gesto; de vez en cuando, además lo comenta. */
+  const garyReacts = (topic: "hint" | "time" | "reveal", mood: GaryCue["mood"]) =>
+    garyDoes(mood, feelsLikeTalking() ? gary.say(topic) : undefined);
+  /** Ante un fallo: un gesto casi siempre; a veces lo comenta, se burla con cariño o, si van muchos, anima. */
+  const garyOnFail = (count: number) => {
+    if (!feelsLikeTalking(WRONG_CHANCE)) return garyDoes(garyOnWrong(count));
+    const topic = wrongTopic(count);
+    garyDoes(({ tease: "laugh", team: "cheer", wrong: "talk" } as const)[topic], gary.say(topic));
+  };
+  const garyTalks = (topic: RoomTopic) =>
+    topic === "read" ? garyDoes("read", garyOnClue()) : garyDoes(topic === "start" ? "wave" : topic === "team" ? "cheer" : "talk", gary.say(topic));
   /** Las palabras equivocadas de este nivel. */
   const fails = useRef(0);
 
@@ -221,15 +236,16 @@ export default function GameRoom() {
     // Lo que Gary decía era del nivel anterior, o de otro idioma.
     setCue((last) => last && { ...last, stale: true });
     fails.current = 0;
-    setBoxes(next.letters.map(() => ""));
-    setSources(next.letters.map(() => null));
-    setLocked(next.letters.map(() => false));
-    setKeys(buildKeyboard(next.letters, fillers).map((letter) => ({ letter, used: false })));
-    setSelected(0);
+    const board = boardFor(i);
+    setBoxes(board.boxes);
+    setSources(board.sources);
+    setLocked(board.locked);
+    setKeys(board.keys);
+    setSelected(Math.max(0, board.locked.indexOf(false)));
     setValidation("idle");
-    if (keepClock) return;
+    if (keepClock) return setHintsUsed(Math.max(hintsUsed, board.hints));
     setExtraTimes(0);
-    setHintsUsed(0);
+    setHintsUsed(board.hints);
     setShowWin(false);
     setWinMusic(false);
     timer.start(levelTime(next.letters.length));
@@ -279,7 +295,7 @@ export default function GameRoom() {
       Animated.timing(shake, { toValue: 1, duration: 400, useNativeDriver: true }).start(() => shake.setValue(0));
       feel("wrong");
       fails.current++;
-      garyReacts("wrong", garyOnWrong(fails.current));
+      garyOnFail(fails.current);
       return;
     }
     setValidation("correct");
@@ -366,10 +382,16 @@ export default function GameRoom() {
     garyReacts("hint", "cheer");
   };
 
+  /** Lo que puso o quitó la pista se guarda: al volver a este nivel estará igual. */
+  const keepHints = (nextKeys: Key[], nextLocked: boolean[], nextSources: (number | null)[]) =>
+    dispatch(hintsKept({ language, id: levelId, hints: hintsOf(level.word, nextKeys, nextLocked, nextSources) }));
+
   /** Apaga en el teclado una letra que sobra; si estaba en una casilla, la deja vacía. */
   const removeHint = () => {
     const key = spares[Math.floor(Math.random() * spares.length)];
-    setKeys(keys.map((k, i) => (i === key ? { ...k, used: false, removed: true } : k)));
+    const nextKeys = keys.map((k, i) => (i === key ? { ...k, used: false, removed: true } : k));
+    setKeys(nextKeys);
+    keepHints(nextKeys, locked, sources);
     const box = sources.indexOf(key);
     if (box === -1) return;
     setBoxes(boxes.map((l, i) => (i === box ? "" : l)));
@@ -411,13 +433,14 @@ export default function GameRoom() {
     setSources(workingSources);
     setKeys(workingKeys);
     setSelected(nextEmpty(box, workingBoxes));
+    keepHints(workingKeys, nextLocked, workingSources);
     check(workingBoxes, true);
   };
 
   const reveal = (clue: number) => {
     if (status !== "playing" || !hidden.includes(clue) || !dispatch(spendEnergy(revealPrice))) return;
     playEffect("action");
-    dispatch(clueRevealed({ id: levelId, clue }));
+    dispatch(clueRevealed({ language, id: levelId, clue }));
     garyReacts("reveal", "wow");
   };
 
@@ -573,7 +596,7 @@ export default function GameRoom() {
             covered={modalOpen || adShowing || status === "lost" || showWin}
             solved={status === "solved"}
             clock={playing && endsAt !== null ? { from: endsAt - timer.clock.total * 1000, total: timer.clock.total * 1000 } : null}
-            onTalk={(topic) => (topic === "read" ? garyDoes("read", garyOnClue()) : garyDoes("talk", gary.say(topic)))}
+            onTalk={garyTalks}
           />}
           <View style={styles.answer}>
             <WordInputBox

@@ -11,8 +11,8 @@ import Tile from "./Tile";
 import Txt from "./Txt";
 import { colors } from "./theme";
 
-/** `removed`: la descartó una pista porque no está en la palabra; queda su hueco tachado y no se puede tocar. `hinted`: la puso una pista. */
-export type Key = { letter: string; used: boolean; removed?: boolean; hinted?: boolean };
+/** `removed`: la descartó una pista porque no está en la palabra; queda su hueco tachado y no se puede tocar. `hinted`: la puso una pista. `settled`: ya estaba así al entrar en el nivel, sin animación. */
+export type Key = { letter: string; used: boolean; removed?: boolean; hinted?: boolean; settled?: boolean };
 
 type Props = {
   rows: Key[][];
@@ -58,7 +58,7 @@ export default function GameKeyboard({ rows, width, maxKeyHeight = 54, disabled,
         <View key={r} style={[styles.row, glow >= 0 && row.includes(rows.flat()[glow]) && styles.top]}>
           {row.map((key, c) => {
             const order = index++;
-            if (key.removed) return <OffKey key={`${r}-${c}-off`} letter={key.letter} width={keyWidth} height={keyHeight} radius={radius} />;
+            if (key.removed) return <OffKey key={`${r}-${c}-off`} letter={key.letter} width={keyWidth} height={keyHeight} radius={radius} settled={key.settled} />;
             return key.used ? (
               <Animated.View
                 key={`${r}-${c}-hole`}
@@ -69,7 +69,7 @@ export default function GameKeyboard({ rows, width, maxKeyHeight = 54, disabled,
                 <Txt allowFontScaling={false} style={[styles.ghost, { fontSize: Math.min(keyWidth, keyHeight) * 0.46 }]}>
                   {key.letter}
                 </Txt>
-                {key.hinted && <RisingKey letter={key.letter} width={keyWidth} height={keyHeight} />}
+                {key.hinted && !key.settled && <RisingKey letter={key.letter} width={keyWidth} height={keyHeight} />}
               </Animated.View>
             ) : (
               <Animated.View
@@ -110,13 +110,14 @@ const part = (p: number, from: number, to: number) => {
  * Una letra que descartó la pista, en dos tiempos: primero la tecla se pone roja, dice que no con la cabeza y se cae; después,
  * una línea tacha la letra que queda en su hueco. Ya no se puede tocar.
  */
-function OffKey({ letter, width, height, radius }: { letter: string; width: number; height: number; radius: number }) {
+function OffKey({ letter, width, height, radius, settled = false }: { letter: string; width: number; height: number; radius: number; settled?: boolean }) {
   const small = Math.min(width, height);
   const length = small * 0.88;
-  const time = useSharedValue(0);
+  const time = useSharedValue(settled ? 1 : 0);
   useEffect(() => {
+    if (settled) return;
     time.set(withTiming(1, { duration: DISCARD_MS, easing: Easing.linear }));
-  }, [time]);
+  }, [time, settled]);
   const body = useAnimatedStyle(() => {
     const shake = part(time.get(), 0, 0.34);
     const fall = part(time.get(), 0.34, 0.6);

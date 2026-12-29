@@ -12,6 +12,9 @@ import { colors } from "./theme";
 /** Los dibuja el mismo código de los videos (scripts/marca/gary.mjs): boca cerrada y boca abierta. */
 const POSES = {
   idle: [require("@/assets/images/gary/idle.webp"), require("@/assets/images/gary/blink.webp")],
+  wink: [require("@/assets/images/gary/wink.webp"), require("@/assets/images/gary/blink.webp")],
+  nap: [require("@/assets/images/gary/blink.webp"), require("@/assets/images/gary/blink.webp")],
+  think: [require("@/assets/images/gary/think.webp"), require("@/assets/images/gary/thinkBlink.webp")],
   lookUp: [require("@/assets/images/gary/lookUp.webp"), require("@/assets/images/gary/lookUpBlink.webp")],
   lookDown: [require("@/assets/images/gary/lookDown.webp"), require("@/assets/images/gary/lookDownBlink.webp")],
   lookLeft: [require("@/assets/images/gary/lookLeft.webp"), require("@/assets/images/gary/lookLeftBlink.webp")],
@@ -29,7 +32,7 @@ const POSES = {
 export type GaryMood = keyof typeof POSES;
 
 /** Callado, mirando a un sitio u otro: parpadea. */
-const QUIET = ["idle", "lookUp", "lookDown", "lookLeft"] as const;
+const QUIET = ["wink", "nap", "think", "idle", "lookUp", "lookDown", "lookLeft"] as const;
 type QuietMood = (typeof QUIET)[number];
 const isQuiet = (mood: GaryMood): mood is QuietMood => (QUIET as readonly GaryMood[]).includes(mood);
 
@@ -181,6 +184,11 @@ export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, mute
       )}
     </Animated.View>
   );
+}
+
+/** Gary quieto, para las imágenes de compartir. */
+export function GaryStill({ size, mood, onLoad }: { size: number; mood: GaryMood; onLoad?: () => void }) {
+  return <Image source={POSES[mood][isQuiet(mood) ? 0 : 1]} style={{ width: size, height: size }} fadeDuration={0} onLoad={onLoad} />;
 }
 
 /** Desde aquí está fuera del todo. */

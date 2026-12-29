@@ -16,7 +16,9 @@ export const useLevelTimer = (initial: Clock, playing: boolean, onExpire: () => 
     if (!playing || endsAt === null) return;
     let interval: ReturnType<typeof setInterval> | undefined;
     const tick = () => {
-      setNow(Date.now());
+      // La pantalla solo se vuelve a dibujar cuando cambia el segundo, no en cada comprobación.
+      const time = Date.now();
+      setNow((shown) => (secondsLeft({ endsAt, total }, shown) === secondsLeft({ endsAt, total }, time) ? shown : time));
       if (secondsLeft({ endsAt, total }, Date.now()) > 0) return;
       clearInterval(interval);
       expire();
