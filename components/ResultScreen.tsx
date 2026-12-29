@@ -1,24 +1,35 @@
 import { LinearGradient } from "expo-linear-gradient";
-import type { ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { ScrollView, StyleSheet, View } from "react-native";
-import Animated, { FadeIn, FadeInDown, ZoomIn } from "react-native-reanimated";
+import Animated, {
+  cancelAnimation, Easing, FadeIn, FadeInDown, useAnimatedStyle, useSharedValue, withRepeat, withSequence, withTiming, ZoomIn,
+} from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Svg, { Path } from "react-native-svg";
 
 import { useBottomSpace } from "@/hooks/useBottomSpace";
+import { useCelebration } from "@/hooks/useCelebration";
 import { useFrame } from "@/hooks/useFrame";
+import { commentsEnd, endTopic, readingTime } from "@/data/gary";
+import { useGary } from "@/hooks/useGary";
+import { useGaryTaps } from "@/hooks/useGaryTaps";
+import { useProgress } from "@/hooks/useProgress";
 import { useText } from "@/i18n/useText";
-import BigStar from "./BigStar";
+import { useAppSelector } from "@/store/store";
 import Button, { TextButton } from "./Button";
 import ClueBack from "./ClueBack";
 import Confetti from "./Confetti";
+import ConfettiRain from "./ConfettiRain";
+import { GaryBubble, GaryPeek } from "./Gary";
 import EnergyStat from "./EnergyStat";
 import FlipTile from "./FlipTile";
+import Glow from "./Glow";
 import Icon, { type IconName } from "./Icon";
 import { Lens, wordSize } from "./LevelCard";
 import { TileWall } from "./Page";
 import Rays from "./Rays";
 import Ribbon from "./Ribbon";
+import StarDrop from "./StarDrop";
 import StatBar from "./StatBar";
 import Tile, { type TileColors } from "./Tile";
 import Txt from "./Txt";
@@ -43,29 +54,49 @@ export type WinResult = {
 
 type WinProps = WinResult & {
   busy: boolean;
+  /** Acaba la fanfarria: entra la melodía. */
+  onMusic: () => void;
   onNext: () => void;
   /** Presumir el nivel superado con una imagen. */
   onShare: () => void;
   onHome: () => void;
 };
 
+/** Un latido al llegar el final de la celebración: crece y vuelve. */
+function usePop(finale: boolean, amount: number) {
+  const pop = useSharedValue(0);
+  useEffect(() => {
+    if (!finale) return;
+    pop.set(withSequence(withTiming(1, { duration: 130, easing: Easing.out(Easing.quad) }), withTiming(0, { duration: 420, easing: Easing.out(Easing.back(2)) })));
+    return () => cancelAnimation(pop);
+  }, [finale, pop]);
+  return useAnimatedStyle(() => ({ transform: [{ scale: 1 + pop.get() * amount }] }));
+}
+
+/** `go` y `finale`: ver useCelebration. En la imagen de compartir no hay animación y no hacen falta. */
+type Party = { go?: boolean; finale?: boolean };
+
 /**
  * La tarjeta de nivel superado. Como la de nivel perdido, pero de fiesta: las estrellas asoman por arriba, la palabra se
  * voltea del «?» a sus letras, debajo quedan las pistas que la describían y los datos, y el nivel monta sobre el borde de abajo.
  * La usan la pantalla y la imagen de compartir, que por eso son iguales.
  */
-export function WinCard({ number, word, clues, stars, seconds, hints, tries, reward, last }: WinResult) {
+export function WinCard({ number, word, clues, stars, seconds, hints, tries, reward, last, go = false, finale = false }: WinResult & Party) {
   const t = useText();
   const { width, height, still } = useFrame();
   const short = height < 700;
   const k = Math.max(0.66, Math.min(1, 0.66 + (height - 640) * 0.0013));
+  const titlePop = usePop(finale, 0.14);
+  const energyPop = usePop(finale, 0.35);
   return (
     <Animated.View entering={still ? undefined : FadeInDown.duration(320)} style={[styles.win, { paddingTop: STARS_OUT * k }]}>
       <View style={[styles.winCard, { paddingTop: (STARS_HEIGHT - STARS_OUT) * k + 2 }, short && styles.shortWin]}>
         <LinearGradient colors={gradients.popup} style={StyleSheet.absoluteFill} />
-        <Txt style={[styles.title, styles.winTitle]} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.5}>
-          {t(last ? "congrats" : "levelDone")}
-        </Txt>
+        <Animated.View style={[styles.winTitle, titlePop]}>
+          <Txt style={styles.title} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.5}>
+            {t(last ? "congrats" : "levelDone")}
+          </Txt>
+        </Animated.View>
         {last && <Txt style={styles.note}>{t("allDone")}</Txt>}
         <WordTiles word={word} />
         <Board clues={clues} solved />
@@ -76,34 +107,54 @@ export function WinCard({ number, word, clues, stars, seconds, hints, tries, rew
           <View style={styles.divider} />
           <Stat icon="retry" color={colors.green} label={t("tries")} value={String(tries)} />
           <View style={styles.divider} />
-          <Stat icon="bolt" color={colors.gold} label={t("energy")} value={`+${reward}`} />
+          <Animated.View style={[styles.statSlot, energyPop]}>
+            <Stat icon="bolt" color={colors.gold} label={t("energy")} value={`+${reward}`} />
+          </Animated.View>
         </View>
       </View>
       <LevelBadge number={number} />
       <View style={styles.stars} accessible accessibilityLabel={`${stars}/3`}>
-        {!still && <Confetti x={STARS_WIDTH / 2} y={60 * k} reach={Math.min(width, 420) * 0.55} />}
+        <Glow width={360 * k} height={190 * k} stars={stars} go={go} />
+        {finale && !still && <Confetti x={STARS_WIDTH / 2} y={60 * k} reach={Math.min(width, 420) * 0.62} />}
         {[1, 2, 3].map((n) => (
-          <Animated.View
-            key={n} entering={still ? undefined : ZoomIn.delay(80 + n * 140).springify()} style={n === 2 && { marginBottom: 20 * k }}
-          >
-            <BigStar size={(n === 2 ? 104 : 78) * k} won={n <= stars} tilt={(n - 2) * 12} />
-          </Animated.View>
+          <View key={n} style={n === 2 && { marginBottom: 20 * k }}>
+            <StarDrop index={n - 1} size={(n === 2 ? 104 : 78) * k} won={n <= stars} tilt={(n - 2) * 12} stars={stars} go={go} />
+          </View>
         ))}
       </View>
     </Animated.View>
   );
 }
 
-/** Nivel superado: la tarjeta con el resultado y los botones para seguir, presumirlo o volver al inicio. */
-export function WinScreen({ busy, onNext, onShare, onHome, ...result }: WinProps) {
+/** «Siguiente» respira despacio cuando acaba la celebración: es lo que toca. */
+function Breathe({ on, children }: { on: boolean; children: ReactNode }) {
+  const breath = useSharedValue(0);
+  useEffect(() => {
+    if (!on) return;
+    breath.set(withRepeat(withTiming(1, { duration: 700, easing: Easing.inOut(Easing.quad) }), -1, true));
+    return () => cancelAnimation(breath);
+  }, [on, breath]);
+  const style = useAnimatedStyle(() => ({ transform: [{ scale: 1 + breath.get() * 0.035 }] }));
+  return <Animated.View style={style}>{children}</Animated.View>;
+}
+
+/**
+ * Nivel superado: la tarjeta con el resultado y los botones para seguir, presumirlo o volver al inicio. Se celebra: las
+ * estrellas caen una a una con su golpe y, tras la última, suena la fanfarria, salta el confeti y entra la melodía.
+ */
+export function WinScreen({ busy, onMusic, onNext, onShare, onHome, ...result }: WinProps) {
   const t = useText();
   // En pantallas bajas se aprieta para que los dos botones quepan sin desplazar.
   const short = useFrame().height < 700;
+  const { go, finale } = useCelebration(result.stars, busy, onMusic);
   return (
-    <Screen look="win" top={<Status />} backdrop={<Rays />}>
-      <WinCard {...result} />
+    <Screen look="win" top={<Status />} backdrop={<Rays />} overlay={finale && <ConfettiRain />}>
+      <WinCard {...result} go={go} finale={finale} />
       <View style={[styles.actions, short && styles.shortActions]}>
-        <Button big label={t("next")} busy={busy} onPress={onNext} />
+        <GaryCorner on={finale} mood="cheer" seconds={result.seconds} tries={result.tries} />
+        <Breathe on={finale}>
+          <Button big label={t("next")} busy={busy} onPress={onNext} />
+        </Breathe>
         <View style={styles.secondary}>
           <View style={styles.shareSlot}>
             <Button tight look="soft" icon="share" label={t("shareShort")} disabled={busy} onPress={onShare} />
@@ -127,6 +178,8 @@ type LoseProps = {
   /** Todo el tiempo que tuvo, con el extra. */
   seconds: number;
   hints: number;
+  /** Cuántas partidas lleva en este nivel. */
+  tries: number;
   cost: number | "free";
   /** Sale un anuncio: los botones esperan. */
   busy: boolean;
@@ -141,7 +194,7 @@ type LoseProps = {
  * jugador llevaba escrito y sus datos. La palabra no se revela (el nivel se repite, así que sería regalarlo).
  * Arriba, Plus y energía por si falta.
  */
-export function LoseScreen({ number, clues, letters, locked, seconds, hints, cost, busy, onRetry, onShare, onHome }: LoseProps) {
+export function LoseScreen({ number, clues, letters, locked, seconds, hints, tries, cost, busy, onRetry, onShare, onHome }: LoseProps) {
   const t = useText();
   const { width, height } = useFrame();
   // En pantallas bajas se aprieta para que los dos botones quepan sin desplazar.
@@ -192,6 +245,7 @@ export function LoseScreen({ number, clues, letters, locked, seconds, hints, cos
         <LevelBadge number={number} color={rose.deep} />
       </Animated.View>
       <View style={[styles.actions, styles.loseActions, short && styles.shortActions]}>
+        <GaryCorner on={!busy} mood="sad" seconds={seconds} tries={tries} />
         {/* Sin icono en «Reintentar»: comparte fila y tiene que caber lo que cuesta. */}
         <View style={styles.pair}>
           <View style={styles.shareHalf}>
@@ -211,6 +265,44 @@ export function LoseScreen({ number, clues, letters, locked, seconds, hints, cos
     </Screen>
   );
 }
+
+/**
+ * Gary asomado tras el primer botón: al ganar se apunta el mérito y al perder le echa la culpa a otro. Su sitio está siempre
+ * reservado, para que nada se mueva cuando sale; en pantallas bajas no cabe.
+ */
+function GaryCorner({ on, mood, seconds, tries }: { on: boolean; mood: "cheer" | "sad"; seconds: number; tries: number }) {
+  const progress = useProgress();
+  const { height } = useFrame();
+  const gary = useGary(progress.level, progress);
+  const garyOn = useAppSelector((s) => s.prefs.gary);
+  // Casi siempre basta con su gesto; lo comenta uno de cada cuatro niveles.
+  const [line, setLine] = useState(() => (commentsEnd() ? gary.say(endTopic(mood === "cheer", seconds, tries)) : undefined));
+  const [shown, setShown] = useState(false);
+  const taps = useGaryTaps(gary.react, false, !shown || line !== undefined);
+  const said = taps.mood ? taps.line : shown ? line : undefined;
+  useEffect(() => {
+    if (!shown || !line) return;
+    const timer = setTimeout(() => setLine(undefined), readingTime(line) + 800);
+    return () => clearTimeout(timer);
+  }, [shown, line]);
+  useEffect(() => {
+    if (!on) return;
+    const timer = setTimeout(() => setShown(true), 500);
+    return () => clearTimeout(timer);
+  }, [on]);
+  if (!garyOn || height < GARY_FROM) return null;
+  const tight = height < 790;
+  return (
+    <View style={[styles.gary, tight && styles.tightGary]} pointerEvents="box-none">
+      <GaryPeek size={tight ? 80 : 96} mood={taps.mood ?? mood} line={said} out={!shown || taps.hiding} tap={taps.tap} onTouch={taps.touch} style={styles.garyPeek} />
+      <View style={styles.garyTalk} pointerEvents="none">
+        {said && <GaryBubble text={said} side="left" size={tight ? 13 : 15} delay={taps.mood ? 0 : 260} />}
+      </View>
+    </View>
+  );
+}
+/** Alto de pantalla desde el que cabe. */
+const GARY_FROM = 720;
 
 /** Arriba, Plus y la energía, que ya cuenta el premio. */
 export function Status({ background }: { background?: string }) {
@@ -258,7 +350,10 @@ function LevelBadge({ number, color = "#0d1a5e" }: { number: number; color?: str
 function Board({ clues, solved, look = CLUE_LOOKS[0] }: { clues: readonly string[]; solved?: boolean; look?: TileColors }) {
   const { width, height, still } = useFrame();
   // Cuanto más alta la pantalla, más grandes: en las bajas todo tiene que caber sin desplazar.
-  const tall = Math.round(Math.max(68, Math.min(108, 68 + (height - 640) * 0.15)));
+  // En las medianas ceden algo más, por el sitio de Gary (que no sale en las imágenes de compartir).
+  const garyOn = useAppSelector((s) => s.prefs.gary);
+  const spare = still || !garyOn || height < GARY_FROM ? 0 : Math.max(0, Math.min(16, (830 - height) * 0.2));
+  const tall = Math.round(Math.max(60, Math.min(108, 68 + (height - 640) * 0.15 - spare)));
   const wide = Math.min((cardInner(width) - BOARD_GAP) / 2, tall * 1.2);
   return (
     <View style={[styles.board, { width: wide * 2 + BOARD_GAP }]}>
@@ -305,9 +400,9 @@ function Board({ clues, solved, look = CLUE_LOOKS[0] }: { clues: readonly string
   );
 }
 
-type ScreenProps = { look: "win" | "lose"; top: ReactNode; backdrop?: ReactNode; children: ReactNode };
+type ScreenProps = { look: "win" | "lose"; top: ReactNode; backdrop?: ReactNode; overlay?: ReactNode; children: ReactNode };
 
-function Screen({ look, top, backdrop, children }: ScreenProps) {
+function Screen({ look, top, backdrop, overlay, children }: ScreenProps) {
   const insets = useSafeAreaInsets();
   const bottomSpace = useBottomSpace();
   return (
@@ -321,6 +416,7 @@ function Screen({ look, top, backdrop, children }: ScreenProps) {
       >
         {children}
       </ScrollView>
+      {overlay}
     </Animated.View>
   );
 }
@@ -383,6 +479,7 @@ const styles = StyleSheet.create({
   },
   shortStats: { height: 50 },
   divider: { width: 1.5, height: 30, borderRadius: 1, backgroundColor: "#ffffff24" },
+  statSlot: { flex: 1, flexDirection: "row" },
   stat: { flex: 1, alignItems: "center", gap: 1, paddingHorizontal: 3 },
   statRow: { flexDirection: "row", alignItems: "center", gap: 5 },
   statValue: { color: colors.text, fontSize: 20, lineHeight: 24, fontWeight: "900", fontVariant: ["tabular-nums"] },
@@ -418,4 +515,8 @@ const styles = StyleSheet.create({
   note: { color: colors.muted, fontSize: 15, fontWeight: "800", textAlign: "center" },
   actions: { width: "100%", maxWidth: 320, gap: 4, marginTop: 4 },
   loseActions: { maxWidth: 400 },
+  gary: { height: 48, marginTop: -8, marginBottom: -6, flexDirection: "row", alignItems: "flex-end" },
+  tightGary: { height: 38 },
+  garyPeek: { marginLeft: 6 },
+  garyTalk: { flex: 1, height: "100%", alignItems: "flex-start", justifyContent: "center", paddingLeft: 4, paddingBottom: 6 },
 });

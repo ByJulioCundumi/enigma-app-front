@@ -1,7 +1,8 @@
 import { useRouter } from "expo-router";
 import { useEffect, useEffectEvent, useMemo, useRef, useState } from "react";
-import { Animated, BackHandler, StyleSheet, useWindowDimensions, Vibration, View } from "react-native";
+import { Animated, BackHandler, StyleSheet, useWindowDimensions, View } from "react-native";
 
+import GaryRoom, { type GaryCue } from "@/components/GaryRoom";
 import GameActions from "@/components/GameActions";
 import GameKeyboard, { KeyTray, TRAY_BORDER, TRAY_PADDING, type Key } from "@/components/GameKeyboard";
 import LevelCard, { cardSize } from "@/components/LevelCard";
@@ -24,8 +25,11 @@ import { useShareImage } from "@/hooks/useShareImage";
 import { useLevelTimer } from "@/hooks/useLevelTimer";
 import { useText } from "@/i18n/useText";
 import { useAdDue } from "@/hooks/useAdDue";
+import { feelsLikeTalking, garyClues, garyOnWrong } from "@/data/gary";
+import { useGary } from "@/hooks/useGary";
 import { useHiddenClues } from "@/hooks/useHiddenClues";
 import { useProgress } from "@/hooks/useProgress";
+import { feel } from "@/services/haptics";
 import { playEffect, setMusicTrack, setTicking } from "@/services/sound";
 import { shareWithLink } from "@/services/share";
 import { playInterstitial, solveLevel, spendEnergy } from "@/store/actions";
@@ -109,7 +113,7 @@ export default function GameRoom() {
       // Si el tiempo se acabó mientras estaba en otra app, el golpe lo verá al volver, sin vibrarle fuera del juego.
       if (!appActive) return;
       playEffect("fail");
-      Vibration.vibrate(300);
+      feel("lost");
     }
   );
   const started = timer.clock.endsAt !== null;
@@ -123,6 +127,19 @@ export default function GameRoom() {
   const timeStep = helpStep(helps.time);
   const hintPrice = helpPrice(hintStep);
   const timePrice = helpPrice(timeStep);
+
+  // Gary, el de los videos: comenta la partida desde detrás de las casillas.
+  const garyOn = useAppSelector((s) => s.prefs.gary);
+  const gary = useGary(index, order);
+  const [cue, setCue] = useState<GaryCue | null>(null);
+  // En pantallas bajas, una sola: un globo de dos renglones taparía las pistas.
+  const garyOnClue = () => gary.about(garyClues(level.clues, hidden, height >= 700));
+  const garyDoes = (mood: GaryCue["mood"], line?: string) => setCue((last) => ({ id: (last?.id ?? 0) + 1, mood, line }));
+  /** Reacciona a algo de la partida con un gesto; muy de vez en cuando, además lo comenta. */
+  const garyReacts = (topic: "wrong" | "hint" | "time" | "reveal", mood: GaryCue["mood"]) =>
+    feelsLikeTalking() ? garyDoes("talk", gary.say(topic)) : garyDoes(mood);
+  /** Las palabras equivocadas de este nivel. */
+  const fails = useRef(0);
 
   /* ---------- Ciclo de vida ---------- */
 
@@ -151,8 +168,15 @@ export default function GameRoom() {
     return () => subscription.remove();
   }, []);
 
-  // Aquí no hay música: el protagonista es el tic tac.
-  useEffect(() => setMusicTrack(null), []);
+  // Jugando, la melodía va muy baja: el protagonista es el tic tac. Calla al acabar el nivel, vuelve alegre en la pantalla de
+  // nivel superado tras la fanfarria (useCelebration) y nunca suena con un anuncio a la vista.
+  const [winMusic, setWinMusic] = useState(false);
+  const track = adShowing ? null : playing ? "game" : winMusic ? "win" : null;
+  useEffect(() => setMusicTrack(track), [track]);
+  /** Si ya va de vuelta al inicio, allí suena la suya. */
+  const startWinMusic = () => {
+    if (!leaving.current) setWinMusic(true);
+  };
 
   // Tic tac mientras corre el tiempo, cada vez más rápido, también con una ventana abierta; con un anuncio a la vista calla.
   useEffect(() => {
@@ -194,6 +218,9 @@ export default function GameRoom() {
   const setup = (i: number, keepClock = false) => {
     const next = getLevel(language, i, order);
     countStart(i);
+    // Lo que Gary decía era del nivel anterior, o de otro idioma.
+    setCue((last) => last && { ...last, stale: true });
+    fails.current = 0;
     setBoxes(next.letters.map(() => ""));
     setSources(next.letters.map(() => null));
     setLocked(next.letters.map(() => false));
@@ -204,6 +231,7 @@ export default function GameRoom() {
     setExtraTimes(0);
     setHintsUsed(0);
     setShowWin(false);
+    setWinMusic(false);
     timer.start(levelTime(next.letters.length));
     setStatus("playing");
   };
@@ -249,7 +277,9 @@ export default function GameRoom() {
       setValidation("incorrect");
       shake.setValue(0);
       Animated.timing(shake, { toValue: 1, duration: 400, useNativeDriver: true }).start(() => shake.setValue(0));
-      Vibration.vibrate(100);
+      feel("wrong");
+      fails.current++;
+      garyReacts("wrong", garyOnWrong(fails.current));
       return;
     }
     setValidation("correct");
@@ -333,6 +363,7 @@ export default function GameRoom() {
     if (canPlace && (spares.length === 0 || Math.random() < 0.5)) placeHint();
     else removeHint();
     setHintsUsed(hintsUsed + 1);
+    garyReacts("hint", "cheer");
   };
 
   /** Apaga en el teclado una letra que sobra; si estaba en una casilla, la deja vacía. */
@@ -387,6 +418,7 @@ export default function GameRoom() {
     if (status !== "playing" || !hidden.includes(clue) || !dispatch(spendEnergy(revealPrice))) return;
     playEffect("action");
     dispatch(clueRevealed({ id: levelId, clue }));
+    garyReacts("reveal", "wow");
   };
 
   const addTime = () => {
@@ -396,6 +428,7 @@ export default function GameRoom() {
     playEffect("action");
     setExtraTimes(extraTimes + 1);
     timer.add(EXTRA_SECONDS);
+    garyReacts("time", "laugh");
   };
 
   /* ---------- Fin del nivel ---------- */
@@ -484,6 +517,7 @@ export default function GameRoom() {
             <WinScreen
               {...result}
               busy={changing || adWaiting || adShowing}
+              onMusic={startWinMusic}
               onNext={next}
               onShare={shareWin}
               onHome={goHome}
@@ -499,6 +533,7 @@ export default function GameRoom() {
               locked={locked}
               seconds={timer.clock.total}
               hints={hintsUsed}
+              tries={tries}
               cost={cost}
               busy={adWaiting || adShowing}
               onRetry={retry}
@@ -527,18 +562,32 @@ export default function GameRoom() {
             />
           )}
         </View>
-        <View style={styles.answer}>
-          <WordInputBox
-            letters={boxes}
-            locked={locked}
-            selectedIndex={selected}
-            validationState={validation}
-            width={inner}
-            maxSide={short ? 42 : 56}
-            disabled={status !== "playing"}
-            onPressBox={pressBox}
-            shakeAnim={shake}
-          />
+        <View>
+          {garyOn && <GaryRoom
+            size={short ? 62 : 78}
+            react={(kind) => (kind === "clue" ? garyOnClue() : gary.say(kind))}
+            typed={boxes.join("")}
+            cue={cue}
+            timeLeft={timer.left}
+            playing={playing && started}
+            covered={modalOpen || adShowing || status === "lost" || showWin}
+            solved={status === "solved"}
+            clock={playing && endsAt !== null ? { from: endsAt - timer.clock.total * 1000, total: timer.clock.total * 1000 } : null}
+            onTalk={(topic) => (topic === "read" ? garyDoes("read", garyOnClue()) : garyDoes("talk", gary.say(topic)))}
+          />}
+          <View style={styles.answer}>
+            <WordInputBox
+              letters={boxes}
+              locked={locked}
+              selectedIndex={selected}
+              validationState={validation}
+              width={inner}
+              maxSide={short ? 42 : 56}
+              disabled={status !== "playing"}
+              onPressBox={pressBox}
+              shakeAnim={shake}
+            />
+          </View>
         </View>
         <GameActions
           hintCost={hintPrice}

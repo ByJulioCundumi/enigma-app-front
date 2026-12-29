@@ -2,6 +2,26 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { createMusic } from "../services/music.ts";
 
+test("la de nivel superado empieza siempre desde el principio; la del inicio sigue donde iba", async () => {
+  const log: string[] = [];
+  const music = createMusic({
+    tracks: ["home", "win"] as const,
+    fromStart: ["win"],
+    getPlayer: (track) => ({
+      loop: false, play: () => log.push(`${track} play`), pause: () => {}, seekTo: (s: number) => log.push(`${track} a ${s}`),
+    }),
+    claimAudio: async () => {},
+  });
+  await music.set({ track: "home" });
+  await music.set({ track: "win" });
+  await music.set({ active: false });
+  await music.set({ active: true });
+  await music.set({ track: null });
+  await music.set({ track: "win" });
+  await music.set({ track: "home" });
+  assert.deepEqual(log, ["home play", "win a 0", "win play", "win play", "win a 0", "win play", "home play"]);
+});
+
 const setup = () => {
   const playing = new Set<string>();
   const created: string[] = [];

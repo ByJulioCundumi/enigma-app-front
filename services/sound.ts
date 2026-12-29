@@ -13,9 +13,29 @@ const EFFECTS = {
   error: require("@/assets/sounds/soundError2.mp3"),
   fail: require("@/assets/sounds/soundError3.mp3"),
   win: require("@/assets/sounds/soundLevelUp.mp3"),
+  star1: require("@/assets/sounds/star1.mp3"),
+  star2: require("@/assets/sounds/star2.mp3"),
+  star3: require("@/assets/sounds/star3.mp3"),
+  fanfare: require("@/assets/sounds/fanfare.mp3"),
+  garyRead: require("@/assets/sounds/garyRead.mp3"),
+  garyTalk: require("@/assets/sounds/garyTalk.mp3"),
+  garyCheer: require("@/assets/sounds/garyCheer.mp3"),
+  garySad: require("@/assets/sounds/garySad.mp3"),
+  garyPanic: require("@/assets/sounds/garyPanic.mp3"),
+  garyHello: require("@/assets/sounds/garyHello.mp3"),
+  garyLaugh: require("@/assets/sounds/garyLaugh.mp3"),
+  garyWow: require("@/assets/sounds/garyWow.mp3"),
+  garyAngry: require("@/assets/sounds/garyAngry.mp3"),
+  garyDizzy: require("@/assets/sounds/garyDizzy.mp3"),
+  garyUp: require("@/assets/sounds/garyUp.mp3"),
+  garyDown: require("@/assets/sounds/garyDown.mp3"),
 };
+/** La melodía de los videos del juego (scripts/marca/melodia.py): entera en el inicio, muy baja y sin batería jugando, y su parte
+ * alegre al superar un nivel. */
 const TRACKS = {
   home: require("@/assets/sounds/musicHome.mp3"),
+  game: require("@/assets/sounds/musicGame.mp3"),
+  win: require("@/assets/sounds/musicWin.mp3"),
 };
 /** El tic tac del reloj de la partida (scripts/marca/tictac.py): el bucle tranquilo y la pista final, que acelera. */
 const TICKS = {
@@ -23,7 +43,7 @@ const TICKS = {
   run: require("@/assets/sounds/tickRun.mp3"),
 };
 
-type Effect = keyof typeof EFFECTS;
+export type Effect = keyof typeof EFFECTS;
 type Track = keyof typeof TRACKS;
 
 /**
@@ -54,6 +74,7 @@ const quietly = (action: () => unknown) => {
 
 const music = createMusic<Track>({
   tracks: Object.keys(TRACKS) as Track[],
+  fromStart: ["win"],
   // Conserva el audio entre niveles: si no, la música de otra app entraría y saldría en cada victoria.
   getPlayer: (track) => getPlayer(TRACKS[track], true),
   // Con la música del juego puesta se pausa la de otras apps; sin ella, conviven.
@@ -61,7 +82,7 @@ const music = createMusic<Track>({
     setAudioModeAsync({ playsInSilentMode: false, interruptionMode: exclusive ? "doNotMix" : "mixWithOthers" }),
 });
 
-/** El tic tac va por su cuenta: en la partida no hay música, pero del audio del teléfono se ocupa ella. */
+/** El tic tac va por su cuenta: suena por encima de la melodía de la partida, y del audio del teléfono se ocupa la música. */
 const ticking = createTicking((track) => getPlayer(TICKS[track], true), quietly);
 
 const preload = () => {
@@ -74,7 +95,11 @@ const preloadEffects = () => setTimeout(preload, 600);
 
 const stopEffects = () => Object.values(EFFECTS).forEach((source) => quietly(() => players.get(source)?.pause()));
 
+/** La app está a la vista: fuera de ella no suena ningún efecto (un temporizador podría lanzarlo). */
+let onScreen = true;
+
 const setActive = (active: boolean) => {
+  onScreen = active;
   if (!active) stopEffects();
   quietly(() => music.set({ active }));
   quietly(() => ticking.set({ active }));
@@ -97,15 +122,35 @@ export const setMusicTrack = (track: Track | null) => quietly(() => music.set({ 
 /** Pone el tic tac de un nivel que se acaba a la hora dada (ms), o lo quita con null. */
 export const setTicking = (endsAt: number | null) => quietly(() => ticking.set({ endsAt }));
 
-/** El botón de música calla también el tic tac: es un sonido de fondo continuo. */
-export const setMusicEnabled = (enabled: boolean) => {
-  quietly(() => music.set({ enabled }));
+/** El interruptor de música de Ajustes: las melodías. */
+export const setMusicEnabled = (enabled: boolean) => quietly(() => music.set({ enabled }));
+
+let soundsOn = true;
+/** El de sonidos: los efectos, la voz de Gary y el tic tac. */
+export const setSoundsEnabled = (enabled: boolean) => {
+  soundsOn = enabled;
+  if (!enabled) stopEffects();
   quietly(() => ticking.set({ enabled }));
 };
 
+/** La voz de Gary: si empieza otra frase, deja la que iba diciendo. */
+const VOICES: ReadonlySet<Effect> = new Set(["garyRead", "garyTalk", "garyCheer", "garySad", "garyPanic", "garyHello", "garyLaugh", "garyWow", "garyAngry", "garyDizzy"]);
+let voice: AudioPlayer | null = null;
+
+/** Corta esa voz de Gary si aún suena: dejó la frase a medias. */
+export const hushVoice = (name: Effect) =>
+  quietly(() => {
+    if (voice && voice === players.get(EFFECTS[name])) voice.pause();
+  });
+
 export const playEffect = (name: Effect) =>
   quietly(() => {
+    if (!onScreen || !soundsOn) return;
     const player = getPlayer(EFFECTS[name]);
+    if (VOICES.has(name)) {
+      if (voice && voice !== player) voice.pause();
+      voice = player;
+    }
     quietly(() => player.seekTo(0));
     player.play();
   });

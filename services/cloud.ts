@@ -4,7 +4,7 @@ import { cleanMap, cleanProgress, bringsProgress, mergeProgress, solvedTotal, ty
 import PlayGames from "@/modules/play-games";
 import type { TextKey } from "@/i18n/texts";
 import {
-  openModal, resetProgress, restoreSave, setCloud, setCloudBusy, setCloudConflict, setCloudMessage, setCloudPlayer, setCloudSync,
+  openModal, resetProgress, restoreSave, setCloud, setCloudAhead, setCloudBusy, setCloudConflict, setCloudMessage, setCloudPlayer, setCloudSync,
   setPlayerId, type CloudSave,
 } from "@/store/slices";
 import type { LanguageCode } from "@/data/languages";
@@ -89,23 +89,60 @@ const run = <T,>(task: () => Promise<T>) => {
   return next;
 };
 
+const readCloud = async (s: RootState): Promise<CloudSave | null> => {
+  const save = parse(await PlayGames!.load(SLOT), s.language.language);
+  if (save) return save;
+  const old = await PlayGames!.load(OLD_SLOT);
+  return parse(old, oldLanguage(s, old));
+};
+
 /** Lee la ranura en la misma cola que las escrituras: nunca se abre la partida dos veces a la vez. */
 const loadCloud = (): AppThunk<Promise<CloudSave | null>> => (_, getState) =>
   run(async () => {
-    const save = parse(await PlayGames!.load(SLOT), getState().language.language);
-    if (save) return save;
-    const old = await PlayGames!.load(OLD_SLOT);
-    return parse(old, oldLanguage(getState(), old));
+    checkedAt = Date.now();
+    return readCloud(getState());
   });
+
+/** Cuándo se leyó la nube por última vez, para no volver a hacerlo en cada ida y vuelta (también al cerrar un anuncio). */
+let checkedAt = 0;
+const CHECK_EVERY_MS = 60_000;
+
+/**
+ * Mira si otro teléfono con la misma cuenta dejó en la nube un progreso más avanzado. No lo trae sin permiso (podría haber
+ * un nivel a medias): lo señala, y mientras tanto no se escribe encima. Va en la cola, así que un guardado que venga detrás
+ * ya lo sabe.
+ */
+export const checkCloud = (): AppThunk<Promise<void>> => (dispatch, getState) => {
+  if (!PlayGames || !synced || getState().ui.cloud !== "ready" || Date.now() - checkedAt < CHECK_EVERY_MS) return Promise.resolve();
+  return run(() => dispatch(lookAhead())).catch(() => {});
+};
+
+/** Lee la nube y apunta si va por delante. Solo dentro de la cola. */
+const lookAhead = (): AppThunk<Promise<void>> => async (dispatch, getState) => {
+  const cloud = await readCloud(getState());
+  checkedAt = Date.now();
+  if (synced) dispatch(setCloudAhead(!!cloud && bringsProgress(getState().progress.langs, cloud.progress.langs)));
+};
 
 /** Guarda la partida en Play Juegos (en orden, una escritura detrás de otra). */
 export const saveToCloud = (): AppThunk<Promise<boolean>> => (dispatch, getState) => {
   const games = PlayGames;
   if (!games || !synced || getState().ui.cloud !== "ready") return Promise.resolve(false);
   return run(async () => {
+    if (getState().ui.cloudAhead) return false;
+    dispatch(setCloudSync("saving"));
+    // Si hace rato que no se lee, antes de escribir se mira que otro teléfono no vaya por delante.
+    if (Date.now() - checkedAt > CHECK_EVERY_MS) {
+      const read = await dispatch(lookAhead())
+        .then(() => true)
+        .catch(() => false);
+      if (!read || getState().ui.cloudAhead) {
+        dispatch(setCloudSync(read ? "pending" : "error"));
+        return false;
+      }
+    }
     const save = pick(getState());
     const data = JSON.stringify({ format: FORMAT, savedAt: Date.now(), ...save });
-    dispatch(setCloudSync("saving"));
     const ok = await games.save(SLOT, data, `Enigma · ${solvedTotal(save.progress.langs)}`).catch(() => false);
     // Si mientras se subía cambió algo, aún queda por subir.
     const changed = JSON.stringify(pick(getState())) !== JSON.stringify(save);
@@ -116,7 +153,9 @@ export const saveToCloud = (): AppThunk<Promise<boolean>> => (dispatch, getState
 
 /** Marca que hay cambios por subir (los sube AppManager a los pocos segundos). */
 export const markCloudDirty = (): AppThunk => (dispatch, getState) => {
-  if (getState().ui.cloudSync !== "saving") dispatch(setCloudSync("pending"));
+  // Sin haber podido leer la nube no se guarda nada: sigue el aviso de error, con su botón de reintentar.
+  const { cloudSync } = getState().ui;
+  if (cloudSync !== "saving" && (synced || cloudSync !== "error")) dispatch(setCloudSync("pending"));
 };
 
 /** El jugador de la sesión actual. Si no se puede saber y ya había uno, es un error: mejor no tocar ninguna partida. */
@@ -132,6 +171,7 @@ const currentPlayer = async (known: string | null) => {
  * Si la cuenta ya no es la de antes y las dos partidas tienen avance, no decide: pregunta al jugador.
  */
 const sync = (): AppThunk<Promise<"restored" | "kept" | "ask">> => async (dispatch, getState) => {
+  dispatch(setCloudSync("saving"));
   const known = getState().account.playerId;
   const player = await currentPlayer(known);
   dispatch(setCloudPlayer(player?.name ?? null));
@@ -140,6 +180,7 @@ const sync = (): AppThunk<Promise<"restored" | "kept" | "ask">> => async (dispat
   const switched = known !== null && player !== null && player.id !== known;
 
   if (switched && cloud && solvedTotal(cloud.progress.langs) > 0 && solvedTotal(local.progress.langs) > 0) {
+    dispatch(setCloudSync("pending"));
     dispatch(setCloudConflict(cloud));
     dispatch(openModal("account"));
     return "ask";
@@ -163,6 +204,7 @@ const sync = (): AppThunk<Promise<"restored" | "kept" | "ask">> => async (dispat
       result = "restored";
     }
   }
+  dispatch(setCloudAhead(false));
   await dispatch(saveToCloud());
   return result;
 };
@@ -190,6 +232,7 @@ export const resolveConflict =
     dispatch(setCloudConflict(null));
     if (!player) return; // Sin saber la cuenta no se escribe: se volverá a preguntar al sincronizar.
     dispatch(setPlayerId(player.id));
+    dispatch(setCloudAhead(false));
     synced = true;
     await dispatch(saveToCloud());
   };
@@ -215,57 +258,54 @@ export const startCloud = (): AppThunk<Promise<void>> => async (dispatch, getSta
     return;
   }
   if (getState().ui.cloudConflict) return void dispatch(openModal("account"));
-  // Ya sincronizado: solo hay que volver a hacerlo si cambió la cuenta de Google Play Juegos mientras estaba fuera.
+  // Ya sincronizado: solo hay que volver a hacerlo si cambió la cuenta de Google Play Juegos mientras estaba fuera. Con la
+  // misma, se mira si jugó en otro teléfono.
   if (synced && getState().ui.cloud === "ready") {
     const player = await PlayGames.player().catch(() => null);
-    if (!player || player.id === getState().account.playerId) return;
+    if (!player || player.id === getState().account.playerId) return dispatch(checkCloud());
     synced = false;
   }
   const signedIn = await PlayGames.signIn(false).catch(() => false);
   dispatch(setCloud(signedIn ? "ready" : "signedOut"));
-  if (signedIn) await dispatch(sync()).catch(() => {});
+  if (signedIn) await dispatch(sync()).catch(() => dispatch(setCloudSync("error")));
 };
 
 const message = (key: TextKey, ok: boolean) => setCloudMessage({ key, ok });
 
-/** Botón «Conectar»: inicio de sesión de Google Play Juegos y sincronización. */
-export const connectCloud = (): AppThunk<Promise<void>> => async (dispatch) => {
+/** Conectar para guardar o, en un teléfono sin progreso, para recuperarlo: sesión de Google Play Juegos y sincronización. */
+export const connectCloud = (): AppThunk<Promise<void>> => async (dispatch, getState) => {
   if (!PlayGames) return void dispatch(message("cloudUnavailable", false));
   dispatch(setCloudBusy(true));
   try {
+    const empty = solvedTotal(getState().progress.langs) === 0;
     if (!(await PlayGames.signIn(true))) return void dispatch(message("cloudSignInFailed", false));
     dispatch(setCloud("ready"));
     const result = await dispatch(sync());
     if (result === "ask") return void dispatch(setCloudBusy(false));
-    dispatch(message(result === "restored" ? "cloudRestored" : "cloudSaved", true));
+    if (result === "restored") dispatch(message("cloudRestored", true));
+    else if (empty) dispatch(message("cloudNone", false));
+    // Guardado (o no): ya lo dice el estado.
+    else dispatch(setCloudBusy(false));
   } catch {
+    dispatch(setCloudSync("error"));
     dispatch(message("cloudError", false));
   }
 };
 
-/** Botón «Guardar ahora». */
-export const saveCloudNow = (): AppThunk<Promise<void>> => async (dispatch) => {
+/**
+ * Botones «Guardar ahora», «Reintentar» y «Recuperar progreso». Si falta leer la nube o tiene algo más avanzado, primero se
+ * junta con lo de aquí (en cada idioma queda lo que va por delante): nunca se pierde progreso, compras ni Plus.
+ */
+export const syncCloudNow = (): AppThunk<Promise<void>> => async (dispatch, getState) => {
   dispatch(setCloudBusy(true));
   try {
-    if (!synced && (await dispatch(sync())) === "ask") return void dispatch(setCloudBusy(false));
-    dispatch((await dispatch(saveToCloud())) ? message("cloudSaved", true) : message("cloudError", false));
+    const result = synced && !getState().ui.cloudAhead ? ((await dispatch(saveToCloud())) ? "kept" : "failed") : await dispatch(sync());
+    if (result === "restored") dispatch(message("cloudRestored", true));
+    else if (result === "failed") dispatch(message("cloudError", false));
+    // Guardado: ya lo dice el estado, con la hora.
+    else dispatch(setCloudBusy(false));
   } catch {
-    dispatch(message("cloudError", false));
-  }
-};
-
-/** Botón «Recuperar»: trae la partida de la nube aunque vaya por detrás. Nunca quita el VIP ni compras. */
-export const restoreCloudNow = (): AppThunk<Promise<void>> => async (dispatch, getState) => {
-  if (!PlayGames) return void dispatch(message("cloudUnavailable", false));
-  dispatch(setCloudBusy(true));
-  try {
-    // Con la cuenta por confirmar, primero se sincroniza (y puede que haya que preguntar).
-    if (!synced && (await dispatch(sync())) === "ask") return void dispatch(setCloudBusy(false));
-    const cloud = await dispatch(loadCloud());
-    if (!cloud) return void dispatch(message("cloudNone", false));
-    dispatch(restoreSave(withLocalPurchases(pick(getState()), cloud)));
-    dispatch(message("cloudRestored", true));
-  } catch {
+    dispatch(setCloudSync("error"));
     dispatch(message("cloudError", false));
   }
 };

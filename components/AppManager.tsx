@@ -1,9 +1,11 @@
 import { useEffect } from "react";
 
 import { useAppActive } from "@/hooks/useAppActive";
+import { useReminders } from "@/hooks/useReminders";
 import { startAds } from "@/services/ads";
 import { markCloudDirty, saveToCloud, startCloud } from "@/services/cloud";
-import { setMusicEnabled, startSound } from "@/services/sound";
+import { setVibrationEnabled } from "@/services/haptics";
+import { setMusicEnabled, setSoundsEnabled, startSound } from "@/services/sound";
 import { startStore } from "@/services/vip";
 import { refreshEnergy, setPrivacyOptions } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
@@ -14,6 +16,8 @@ export default function AppManager() {
   const active = useAppActive();
   const isVip = useAppSelector((s) => s.vip.isVip);
   const musicEnabled = useAppSelector((s) => s.music.enabled);
+  const soundsEnabled = useAppSelector((s) => s.prefs.sounds);
+  const vibration = useAppSelector((s) => s.prefs.vibration);
   const cooldownEndsAt = useAppSelector((s) => s.energy.cooldownEndsAt);
   // Lo que se guarda en la nube: si cambia, se sube unos segundos después.
   const langs = useAppSelector((s) => s.progress.langs);
@@ -21,8 +25,11 @@ export default function AppManager() {
   const credited = useAppSelector((s) => s.energy.credited);
   const seen = useAppSelector((s) => s.tutorial.seen);
 
+  useReminders();
   useEffect(() => startSound(), []);
   useEffect(() => setMusicEnabled(musicEnabled), [musicEnabled]);
+  useEffect(() => setSoundsEnabled(soundsEnabled), [soundsEnabled]);
+  useEffect(() => setVibrationEnabled(vibration), [vibration]);
 
   useEffect(() => {
     dispatch(startStore());

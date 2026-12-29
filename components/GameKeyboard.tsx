@@ -235,7 +235,6 @@ const styles = StyleSheet.create({
   pressed: { transform: [{ translateY: 2 }, { scale: 0.94 }] },
   tray: {
     padding: TRAY_PADDING, borderRadius: 24, overflow: "hidden", borderWidth: TRAY_BORDER, borderColor: "#a6c4ff59", marginTop: 2,
-    borderBottomWidth: TRAY_BORDER + 3, borderBottomColor: "#0a1d5e",
   },
   shine: { position: "absolute", top: -20, bottom: -20, left: 0, width: SHINE },
 });

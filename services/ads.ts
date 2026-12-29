@@ -1,6 +1,8 @@
 import * as Network from "expo-network";
+import { AppState } from "react-native";
 
 import { loadAdsSdk } from "./adsNative";
+import { watchOverlay, withTimeout } from "./overlay";
 import { isTestMode } from "./runtime";
 
 type AdsSdk = NonNullable<ReturnType<typeof loadAdsSdk>>;
@@ -82,6 +84,7 @@ const createSlot = (kind: Kind) => {
 
       let earned = false;
       let finish: ((earned: boolean) => void) | null = null;
+      let watch: ReturnType<typeof watchOverlay> | null = null;
       const timeout = setTimeout(() => {
         ad.removeAllListeners();
         reject(new Error("Tiempo agotado"));
@@ -90,6 +93,7 @@ const createSlot = (kind: Kind) => {
       // Con premio devuelve si se ganó; el intersticial, si llegó a verse.
       const end = (seen: boolean) => {
         show = null;
+        watch?.stop();
         ad.removeAllListeners();
         finish?.(isRewarded ? earned : seen);
       };
@@ -100,14 +104,15 @@ const createSlot = (kind: Kind) => {
         show = () =>
           new Promise<boolean>((done) => {
             finish = done;
+            // Si Android quita el anuncio sin avisar, el juego sigue igual en lugar de quedarse esperando.
+            watch = watchOverlay(AppState, end);
             ad.show().catch(() => end(false));
           });
         resolve();
       });
       if (isRewarded) on(RewardedAdEventType.EARNED_REWARD, () => (earned = true));
-      on(AdEventType.CLOSED, () => {
-        end(true);
-      });
+      on(AdEventType.OPENED, () => watch?.opened());
+      on(AdEventType.CLOSED, () => end(true));
       on(AdEventType.ERROR, () => {
         clearTimeout(timeout);
         end(false);
@@ -141,7 +146,7 @@ export const showRewarded = async (): Promise<RewardResult> => {
   // Expo Go y la web no tienen AdMob: se comportan como sin internet y sale el anuncio propio.
   if (isTestMode) return "failed";
   try {
-    if (!(await startAds())) return "failed";
+    if (!(await withTimeout(startAds(), LOAD_TIMEOUT_MS, false))) return "failed";
     await rewarded.load();
     return (await rewarded.present()) ? "earned" : "closed";
   } catch {
@@ -170,7 +175,7 @@ const ping = async (): Promise<boolean> => {
 export const isOnline = async (): Promise<boolean> => {
   if (isTestMode) return false;
   try {
-    const state = await Network.getNetworkStateAsync();
+    const state = await withTimeout<Network.NetworkState>(Network.getNetworkStateAsync(), 1500, {});
     if (state.isConnected === false || state.isInternetReachable === false) return false;
     if (state.isInternetReachable === true) return true;
   } catch {}

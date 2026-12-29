@@ -6,19 +6,23 @@ import Animated, {
 } from "react-native-reanimated";
 
 import Button from "@/components/Button";
+import GaryHome from "@/components/GaryHome";
 import LevelCard, { cardSize } from "@/components/LevelCard";
 import LogoIntro, { introPending, type Rect } from "@/components/LogoIntro";
 import Page from "@/components/Page";
-import CloudStatus from "@/components/CloudStatus";
+import { CloudButton } from "@/components/CloudStatus";
 import Icon from "@/components/Icon";
 import Ribbon from "@/components/Ribbon";
 import TopBar, { TrophyButton } from "@/components/TopBar";
 import { colors } from "@/components/theme";
 import Txt from "@/components/Txt";
 import { ENERGY_COST } from "@/data/energy";
+import { solvedTotal } from "@/data/progress";
+import { REMINDERS_FROM } from "@/data/reminders";
 import { getLevel, isGameCompleted } from "@/data/levels";
 import { useArea } from "@/hooks/useArea";
 import { useText } from "@/i18n/useText";
+import { remindersAvailable } from "@/services/reminders";
 import { playEffect, setMusicTrack } from "@/services/sound";
 import { useAppActive } from "@/hooks/useAppActive";
 import { useAdDue } from "@/hooks/useAdDue";
@@ -42,6 +46,7 @@ export default function Home() {
   const { width, height } = useWindowDimensions();
   const language = useAppSelector((s) => s.language.language);
   const isVip = useAppSelector((s) => s.vip.isVip);
+  const garyOn = useAppSelector((s) => s.prefs.gary);
   const progress = useProgress();
   const completed = isGameCompleted(language, progress.level);
   const level = getLevel(language, progress.level, progress);
@@ -58,6 +63,8 @@ export default function Home() {
   const logoWidth = Math.min(440, width * 0.9, (height * (short ? 0.14 : 0.18)) / LOGO_RATIO);
   // El tablero ocupa lo que dejan libre el logo, el nivel y el botón (con aire para la inclinación).
   const card = cardSize(Math.min(area.width, 460) * 0.86, area.height * 0.88);
+  // Gary mide lo que deja el hueco entre el lema y el tablero: callado, asoma hasta los ojos sin tapar el lema.
+  const garySize = Math.round(Math.max(48, Math.min(92, ((area.height - card.height) / 2 + 4) / 0.71)));
 
   useEffect(() => setMusicTrack("home"), []);
 
@@ -85,8 +92,19 @@ export default function Home() {
     return () => clearTimeout(timer);
   }, [completed, intro, busy, announcing, active, language, dispatch]);
 
+  // Los avisos para volver se ofrecen una sola vez, en calma y cuando ya conoce el juego. Después, en Ajustes.
+  const offer = useAppSelector((s) => !s.reminders.asked && solvedTotal(s.progress.langs) >= REMINDERS_FROM);
+  useEffect(() => {
+    if (!offer || completed || intro || busy || announcing || !active || !remindersAvailable()) return;
+    const timer = setTimeout(() => {
+      if (!leaving.current) dispatch(openModal("reminders"));
+    }, 900);
+    return () => clearTimeout(timer);
+  }, [offer, completed, intro, busy, announcing, active, dispatch]);
+
   const play = () => {
-    if (leaving.current || completed) return;
+    // Con un anuncio a punto de salir se espera: si no, saldría encima del nivel y el tiempo se acabaría detrás.
+    if (leaving.current || completed || busy) return;
     if (!dispatch(spendEnergy())) {
       playEffect("error");
       return;
@@ -102,9 +120,10 @@ export default function Home() {
         <Logo width={logoWidth} top={Math.round(height * (short ? 0.025 : 0.045))} hidden={intro} opening={opening} onPlace={setLogoRect} />
         <View ref={areaRef} style={styles.cardArea} onLayout={onLayout}>
           {area.height > 0 && (
-            <Animated.View entering={arrive(620)}>
+            // Gary se asoma por detrás del tablero, igual de inclinado y por encima de lo que haya: no ocupa sitio ni mueve nada.
+            <Animated.View entering={arrive(620)} style={styles.tilt}>
+              {garyOn && <GaryHome key={language} size={garySize} completed={completed} busy={busy} delay={opening ? 1500 : 250} />}
               <LevelCard
-                tilt
                 number={level.number}
                 clues={level.clues}
                 completed={completed}
@@ -117,16 +136,19 @@ export default function Home() {
         </View>
         <Animated.View entering={arrive(780)} style={[styles.bottom, { gap: short ? 10 : 14 }]}>
           {completed ? (
-            <TrophyButton />
+            <View style={styles.completedRow}>
+              <TrophyButton />
+              <CloudButton />
+            </View>
           ) : (
             <View style={styles.levelRow}>
               <View style={styles.trophy}>
                 <TrophyButton />
               </View>
               <Ribbon small={short} label={t("levelLabel")} number={level.number} />
-              {/* Aviso de progreso sin guardar en la nube, junto al nivel (sin descentrarlo). */}
+              {/* Si el progreso está guardado en la nube: siempre a la vista, al otro lado del nivel. */}
               <View style={styles.cloud}>
-                <CloudStatus />
+                <CloudButton />
               </View>
             </View>
           )}
@@ -191,10 +213,12 @@ function Logo({ width, top, hidden, opening, onPlace }: LogoProps) {
 }
 
 const styles = StyleSheet.create({
+  tilt: { transform: [{ rotate: "-3deg" }] },
   cta: { flexDirection: "row", alignItems: "center", gap: 8 },
   levelRow: { justifyContent: "center" },
+  completedRow: { flexDirection: "row", gap: 18 },
   trophy: { position: "absolute", right: "100%", top: 0, bottom: 0, marginRight: 12, justifyContent: "center" },
-  cloud: { position: "absolute", left: "100%", top: 0, bottom: 0, marginLeft: 6, justifyContent: "center" },
+  cloud: { position: "absolute", left: "100%", top: 0, bottom: 0, marginLeft: 12, justifyContent: "center" },
   ctaText: { color: colors.sky, fontSize: 16, fontWeight: "900" },
   body: { flex: 1, width: "100%", maxWidth: 560, alignSelf: "center", alignItems: "center" },
   logo: { alignItems: "center" },

@@ -1,6 +1,6 @@
 import { LinearGradient } from "expo-linear-gradient";
 import { useRouter } from "expo-router";
-import { ActivityIndicator, Image, Linking, Pressable, StyleSheet, Switch, View } from "react-native";
+import { Image, Linking, Pressable, StyleSheet, Switch, View } from "react-native";
 
 import { unlockedCount } from "@/data/achievements";
 import { LANGUAGES, type LanguageCode } from "@/data/languages";
@@ -9,20 +9,20 @@ import { useProgress } from "@/hooks/useProgress";
 import { useShareImage } from "@/hooks/useShareImage";
 import { useText } from "@/i18n/useText";
 import { showPrivacyOptions } from "@/services/ads";
+import { feel } from "@/services/haptics";
 import { playEffect } from "@/services/sound";
-import { connectCloud, restoreCloudNow, saveCloudNow } from "@/services/cloud";
+import { askReminders, remindersAvailable } from "@/services/reminders";
 import { shareWithLink } from "@/services/share";
-import { closeModal, finishTutorial, openModal, setLanguage, toggleMusic } from "@/store/slices";
+import { closeModal, finishTutorial, openModal, remindersAsked, setLanguage, setReminders, toggleMusic, togglePref } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 import AchievementsModal from "./AchievementsModal";
-import Button from "./Button";
-import CloudStatus from "./CloudStatus";
+import { CloudPanel } from "./CloudStatus";
 import EnergyModal from "./EnergyModal";
 import FinishedModal from "./FinishedModal";
 import { FLAGS } from "./flags";
 import Icon, { type IconName } from "./Icon";
-import Message from "./Message";
 import Popup from "./Popup";
+import RemindersModal from "./RemindersModal";
 import { AccountModal, ProgressModal } from "./ProgressModals";
 import Tutorial from "./Tutorial";
 import Txt from "./Txt";
@@ -32,7 +32,7 @@ import { colors, formatLevel } from "./theme";
 const MODALS = {
   energy: EnergyModal, vip: VipModal, settings: SettingsModal, language: LanguageModal, tutorial: TutorialModal, games: GamesModal,
   progress: ProgressModal, achievements: AchievementsModal, account: AccountModal,
-  finished: FinishedModal,
+  finished: FinishedModal, reminders: RemindersModal, preferences: PreferencesModal,
 };
 
 /** Una sola ventana a la vez, montada únicamente mientras está abierta. */
@@ -80,77 +80,72 @@ function SettingsModal({ onClose }: ModalProps) {
   };
   const router = useRouter();
   const dispatch = useAppDispatch();
-  const musicEnabled = useAppSelector((s) => s.music.enabled);
   const privacyOptions = useAppSelector((s) => s.ui.privacyOptions);
 
   return (
     <Popup icon="settings" title={t("settings")} onClose={onClose}>
-      <View style={styles.option}>
-        <IconTile icon="music" />
-        <Txt style={styles.lineText}>{t("music")}</Txt>
-        <Switch
-          accessibilityLabel={t("music")}
-          value={musicEnabled}
-          onValueChange={() => {
-            dispatch(toggleMusic());
-          }}
-          trackColor={{ false: "#081866", true: colors.green }}
-          thumbColor="#fff"
-        />
+      <View style={styles.group}>
+        <Option icon="options" text={t("preferences")} onPress={() => dispatch(openModal("preferences"))} />
       </View>
       <CloudSection />
-      <Option icon="trophy" text={t("achievements")} onPress={() => dispatch(openModal("achievements"))} />
-      <Option icon="help" text={t("howToPlay")} onPress={() => dispatch(openModal("tutorial"))} />
-      <Option icon="share" text={t("share")} onPress={shareGame} />
-      <Option icon="grid" text={t("moreGames")} onPress={() => dispatch(openModal("games"))} />
-      <Option
-        icon="shield"
-        text={t("privacyPolicy")}
-        onPress={() => {
-          dispatch(closeModal());
-          router.push("/privacy");
-        }}
-      />
-      {privacyOptions && <Option icon="options" text={t("privacyOptions")} onPress={showPrivacyOptions} />}
+      <View style={styles.group}>
+        <Option icon="help" text={t("howToPlay")} onPress={() => dispatch(openModal("tutorial"))} />
+        <Option divided icon="share" text={t("share")} onPress={shareGame} />
+        <Option divided icon="grid" text={t("moreGames")} onPress={() => dispatch(openModal("games"))} />
+        <Option
+          divided
+          icon="shield"
+          text={t("privacyPolicy")}
+          onPress={() => {
+            dispatch(closeModal());
+            router.push("/privacy");
+          }}
+        />
+        {privacyOptions && <Option divided icon="lock" text={t("privacyOptions")} onPress={showPrivacyOptions} />}
+      </View>
       {stage}
     </Popup>
   );
 }
 
-/** Progreso en la nube con Google Play Juegos: conectar, guardar ahora y recuperar. */
+/** Lo que cada jugador enciende o apaga a su gusto, en su propia ventana para no llenar la de Ajustes. */
+function PreferencesModal({ onClose }: ModalProps) {
+  const t = useText();
+  const dispatch = useAppDispatch();
+  const musicEnabled = useAppSelector((s) => s.music.enabled);
+  const prefs = useAppSelector((s) => s.prefs);
+  /** Al encenderla, se nota en la mano. */
+  const toggleVibration = () => {
+    dispatch(togglePref("vibration"));
+    if (!prefs.vibration) setTimeout(() => feel("finale"), 60);
+  };
+  const reminders = useAppSelector((s) => s.reminders.enabled);
+  const toggleReminders = async () => {
+    dispatch(remindersAsked());
+    dispatch(setReminders(!reminders && (await askReminders(t("reminders")))));
+  };
+
+  return (
+    <Popup icon="options" title={t("preferences")} onClose={onClose}>
+      <View style={styles.group}>
+        <Toggle icon="music" text={t("music")} value={musicEnabled} onChange={() => dispatch(toggleMusic())} />
+        <Toggle divided icon="sound" text={t("sounds")} value={prefs.sounds} onChange={() => dispatch(togglePref("sounds"))} />
+        <Toggle divided icon="vibration" text={t("vibration")} value={prefs.vibration} onChange={toggleVibration} />
+        {remindersAvailable() && <Toggle divided icon="bell" text={t("notifications")} value={reminders} onChange={toggleReminders} />}
+        <Toggle divided icon="gary" text={t("garyMate")} value={prefs.gary} onChange={() => dispatch(togglePref("gary"))} />
+      </View>
+    </Popup>
+  );
+}
+
+/** Progreso en la nube con Google Play Juegos y, debajo, la entrada a gestionarlo: cambiar de cuenta y empezar de cero. */
 function CloudSection() {
   const t = useText();
   const dispatch = useAppDispatch();
-  const { cloud, cloudBusy, cloudMessage } = useAppSelector((s) => s.ui);
+  const cloudBusy = useAppSelector((s) => s.ui.cloudBusy);
   return (
     <View style={styles.group}>
-      <View style={styles.line}>
-        <IconTile icon="cloud" />
-        <View style={styles.cloudTexts}>
-          <Txt style={styles.lineText}>{t("cloudTitle")}</Txt>
-          <Txt style={styles.cloudHint}>{t(cloud === "unavailable" ? "cloudUnavailable" : "cloudHint")}</Txt>
-        </View>
-        {cloudBusy && <ActivityIndicator color={colors.gold} />}
-      </View>
-      <View style={[styles.cloudStatus, styles.divider]}>
-        <CloudStatus inline />
-      </View>
-      {cloud === "signedOut" && (
-        <View style={[styles.cloudActions, styles.divider]}>
-          <Button tight look="gold" icon="cloud" label={t("cloudConnect")} disabled={cloudBusy} onPress={() => dispatch(connectCloud())} />
-        </View>
-      )}
-      {cloud === "ready" && (
-        <View style={[styles.cloudActions, styles.cloudRow, styles.divider]}>
-          <View style={styles.cloudButton}>
-            <Button tight look="gold" icon="cloud" label={t("cloudSave")} disabled={cloudBusy} onPress={() => dispatch(saveCloudNow())} />
-          </View>
-          <View style={styles.cloudButton}>
-            <Button tight look="soft" icon="retry" label={t("cloudRestore")} disabled={cloudBusy} onPress={() => dispatch(restoreCloudNow())} />
-          </View>
-        </View>
-      )}
-      {/* La cuenta donde se guarda, y empezar de cero en un idioma o en todos. */}
+      <CloudPanel title={t("cloudTitle")} />
       <Pressable
         accessibilityRole="button"
         disabled={cloudBusy}
@@ -164,11 +159,6 @@ function CloudSection() {
         <Txt style={styles.lineText}>{t("progressManage")}</Txt>
         <Icon name="next" size={18} color={colors.muted} />
       </Pressable>
-      {cloudMessage && (
-        <View style={styles.cloudMessage}>
-          <Message text={t(cloudMessage.key)} ok={cloudMessage.ok} />
-        </View>
-      )}
     </View>
   );
 }
@@ -238,16 +228,39 @@ function LanguageCard({ code, name, active, onPress }: { code: LanguageCode; nam
   );
 }
 
-function IconTile({ icon }: { icon: IconName }) {
+/** `gary`: su cara, en vez de un icono. */
+function IconTile({ icon }: { icon: IconName | "gary" }) {
   return (
     <View style={styles.tile}>
-      <Icon name={icon} size={18} color={colors.sky} />
+      {icon === "gary" ? (
+        <Image source={require("@/assets/images/gary/idle.webp")} style={styles.garyFace} fadeDuration={0} />
+      ) : (
+        <Icon name={icon} size={18} color={colors.sky} />
+      )}
     </View>
   );
 }
 
+type RowProps = {
+  icon: IconName | "gary";
+  text: string;
+  /** Va debajo de otra fila. */
+  divided?: boolean;
+};
 
-function Option({ icon, text, onPress }: { icon: IconName; text: string; onPress: () => void }) {
+function Toggle({ icon, text, divided, value, onChange }: RowProps & { value: boolean; onChange: () => void }) {
+  return (
+    <View style={[styles.line, divided && styles.divider]}>
+      <IconTile icon={icon} />
+      <Txt style={styles.lineText} numberOfLines={2} adjustsFontSizeToFit minimumFontScale={0.8}>
+        {text}
+      </Txt>
+      <Switch accessibilityLabel={text} value={value} onValueChange={onChange} trackColor={{ false: "#081866", true: colors.green }} thumbColor="#fff" />
+    </View>
+  );
+}
+
+function Option({ icon, text, divided, onPress }: RowProps & { onPress: () => void }) {
   return (
     <Pressable
       accessibilityRole="button"
@@ -255,7 +268,7 @@ function Option({ icon, text, onPress }: { icon: IconName; text: string; onPress
         playEffect("wind");
         onPress();
       }}
-      style={({ pressed }) => [styles.option, pressed && styles.pressed]}
+      style={({ pressed }) => [styles.line, divided && styles.divider, pressed && styles.pressed]}
     >
       <IconTile icon={icon} />
       <Txt style={styles.lineText}>{text}</Txt>
@@ -355,22 +368,12 @@ const styles = StyleSheet.create({
   },
   downloadText: { color: colors.navy, fontSize: 16, fontWeight: "900" },
   group: { borderRadius: 20, backgroundColor: colors.well, paddingHorizontal: 14 },
-  line: { minHeight: 56, flexDirection: "row", alignItems: "center", gap: 12, paddingVertical: 8 },
+  line: { minHeight: 50, flexDirection: "row", alignItems: "center", gap: 12, paddingVertical: 6 },
   divider: { borderTopWidth: 1, borderTopColor: colors.line },
-  lineText: { flex: 1, color: colors.text, fontSize: 15, fontWeight: "800" },
+  lineText: { flex: 1, minWidth: 0, color: colors.text, fontSize: 15, fontWeight: "800" },
   tile: { width: 36, height: 36, borderRadius: 11, alignItems: "center", justifyContent: "center", backgroundColor: "#3f86ff4d" },
-  cloudTexts: { flex: 1, gap: 2 },
-  cloudHint: { color: colors.muted, fontSize: 12, lineHeight: 16, fontWeight: "700" },
-  cloudActions: { paddingVertical: 10 },
-  cloudRow: { flexDirection: "row", gap: 8 },
-  cloudButton: { flex: 1 },
-  cloudMessage: { paddingBottom: 10 },
-  cloudStatus: { paddingVertical: 10 },
   pressed: { opacity: 0.7 },
-  option: {
-    minHeight: 56, flexDirection: "row", alignItems: "center", gap: 12, paddingHorizontal: 14, paddingVertical: 8,
-    borderRadius: 20, backgroundColor: colors.well,
-  },
+  garyFace: { width: 34, height: 34, marginTop: 2 },
   languages: { flexDirection: "row", flexWrap: "wrap", gap: 10 },
   language: {
     flexGrow: 1, flexBasis: "46%", minWidth: 128, gap: 7, paddingHorizontal: 11, paddingVertical: 10, borderRadius: 16, borderWidth: 2, borderColor: "transparent", backgroundColor: colors.well,

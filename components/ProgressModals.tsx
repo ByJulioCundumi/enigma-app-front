@@ -7,12 +7,12 @@ import { LANGUAGES, type LanguageCode } from "@/data/languages";
 import { TOTAL_LEVELS } from "@/data/levels";
 import { solved, type LanguageProgress, type ProgressMap } from "@/data/progress";
 import { useText } from "@/i18n/useText";
-import { connectCloud, eraseProgress, openAccountSettings, resolveConflict } from "@/services/cloud";
+import { eraseProgress, openAccountSettings, resolveConflict } from "@/services/cloud";
 import { playEffect } from "@/services/sound";
 import { closeModal } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 import Button from "./Button";
-import CloudStatus from "./CloudStatus";
+import { CloudPanel } from "./CloudStatus";
 import { FLAGS } from "./flags";
 import Icon, { type IconName } from "./Icon";
 import Popup from "./Popup";
@@ -40,7 +40,7 @@ export function ProgressModal({ onClose }: ModalProps) {
   const levelText = useLevelText();
   const dispatch = useAppDispatch();
   const langs = useAppSelector((s) => s.progress.langs);
-  const { cloud, cloudBusy, cloudPlayer } = useAppSelector((s) => s.ui);
+  const { cloud, cloudPlayer } = useAppSelector((s) => s.ui);
   const [erasing, setErasing] = useState<LanguageCode | "all" | null>(null);
   const [steps, setSteps] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -74,21 +74,10 @@ export function ProgressModal({ onClose }: ModalProps) {
 
   return (
     <Popup icon="cloud" title={t("progressManage")} onClose={onClose}>
-      <View style={styles.group}>
-        <View style={styles.line}>
-          <Round icon="person" />
-          <View style={styles.texts}>
-            <Txt style={styles.name} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.7}>
-              {cloud === "ready" && cloudPlayer ? t("cloudAccountName", { n: cloudPlayer }) : t("cloudTitle")}
-            </Txt>
-            <CloudStatus inline />
-          </View>
-          {cloudBusy && <ActivityIndicator color={colors.gold} />}
-        </View>
-        {cloud === "signedOut" && (
-          <Button tight look="gold" icon="cloud" label={t("cloudConnect")} disabled={cloudBusy} onPress={() => dispatch(connectCloud())} />
-        )}
-        {cloud !== "unavailable" && (
+      <View style={[styles.group, styles.cloud]}>
+        <CloudPanel title={cloud === "ready" && cloudPlayer ? t("cloudAccountName", { n: cloudPlayer }) : t("cloudTitle")} />
+        {/* Sin sesión, la cuenta se elige al conectar. */}
+        {cloud === "ready" && (
           <Button tight look="soft" icon="person" label={t("cloudSwitch")} onPress={() => setSteps(!steps)} />
         )}
         {steps && (
@@ -134,7 +123,7 @@ export function ProgressModal({ onClose }: ModalProps) {
           ))}
         </View>
       )}
-      {list.length > 0 && <Button look="red" icon="trash" label={t("eraseAll")} onPress={() => setErasing("all")} />}
+      {list.length > 0 && <Button look="soft" icon="trash" label={t("eraseAll")} onPress={() => setErasing("all")} />}
     </Popup>
   );
 }
@@ -215,6 +204,7 @@ function Round({ icon }: { icon: IconName }) {
 
 const styles = StyleSheet.create({
   group: { gap: 10, padding: 14, borderRadius: 20, backgroundColor: colors.well },
+  cloud: { paddingVertical: 2, paddingBottom: 6 },
   line: { flexDirection: "row", alignItems: "center", gap: 12 },
   round: { width: 36, height: 36, borderRadius: 11, alignItems: "center", justifyContent: "center", backgroundColor: "#3f86ff4d" },
   texts: { flex: 1, gap: 3 },

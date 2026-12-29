@@ -1,5 +1,5 @@
 import * as Sharing from "expo-sharing";
-import { useEffect, useRef, useState, type ComponentRef, type ReactNode } from "react";
+import { useEffect, useEffectEvent, useRef, useState, type ComponentRef, type ReactNode } from "react";
 import { StyleSheet, View } from "react-native";
 import { captureRef } from "react-native-view-shot";
 
@@ -44,11 +44,13 @@ export function useShareImage(): { share: (content: ShareContent, title: string,
   };
 
   // Por si el logo no avisa de que cargó: se captura igual al poco rato.
+  // Solo depende de `job`: la partida se redibuja con el reloj y, si no, la espera empezaría de nuevo cada vez.
+  const sendAnyway = useEffectEvent(() => void send());
   useEffect(() => {
     if (!job) return;
-    const timeout = setTimeout(send, 1500);
+    const timeout = setTimeout(() => sendAnyway(), 1500);
     return () => clearTimeout(timeout);
-  });
+  }, [job]);
 
   const share = (content: ShareContent, title: string, fallback: () => void) => {
     if (job) return;

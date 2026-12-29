@@ -58,7 +58,7 @@ export default function EnergyModal({ onClose }: { onClose: () => void }) {
     if (result !== "earned") return setError("adClosed");
     playEffect("win");
     dispatch(addEnergy(AD_REWARD));
-    dispatch(closeModal());
+    dispatch(closeModal("energy"));
   };
 
   const cardProps = (pack: EnergyPack) => ({

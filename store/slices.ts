@@ -200,6 +200,37 @@ const musicSlice = createSlice({
   },
 });
 
+/** Lo demás que se enciende y se apaga en Ajustes → Preferencias. */
+const prefsSlice = createSlice({
+  name: "prefs",
+  initialState: { sounds: true, vibration: true, gary: true },
+  reducers: {
+    togglePref: (state, { payload }: PayloadAction<"sounds" | "vibration" | "gary">) => {
+      state[payload] = !state[payload];
+    },
+  },
+});
+
+/* ---------- Avisos para volver ---------- */
+
+const remindersSlice = createSlice({
+  name: "reminders",
+  initialState: { enabled: false, asked: false, seenAt: 0 },
+  reducers: {
+    setReminders: (state, { payload }: PayloadAction<boolean>) => {
+      state.enabled = payload;
+    },
+    /** Ya se le ofrecieron: no se insiste, quedan en Ajustes. */
+    remindersAsked: (state) => {
+      state.asked = true;
+    },
+    /** La última vez que pasó por el inicio (ms): Gary nota si llevaba días fuera. */
+    homeSeen: (state, { payload }: PayloadAction<number>) => {
+      state.seenAt = payload;
+    },
+  },
+});
+
 /* ---------- Precio de las ayudas ---------- */
 
 export type HelpKind = "hint" | "time";
@@ -242,10 +273,11 @@ const vipSlice = createSlice({
 /* ---------- Interfaz (no se guarda) ---------- */
 
 export type ModalName =
-  | "energy" | "vip" | "settings" | "language" | "tutorial" | "games" | "progress" | "achievements" | "account" | "finished";
+  | "energy" | "vip" | "settings" | "language" | "tutorial" | "games" | "progress" | "achievements" | "account" | "finished" | "reminders"
+  | "preferences";
 export type StoreMessage = { key: TextKey; ok: boolean };
-/** Estado de Google Play Juegos: sin servicio (Expo Go, web o sin configurar), sin sesión, o conectado. */
-export type CloudStatus = "unavailable" | "signedOut" | "ready";
+/** Estado de Google Play Juegos: aún sin comprobar (al abrir), sin servicio (Expo Go, web o sin configurar), sin sesión, o conectado. */
+export type CloudStatus = "checking" | "unavailable" | "signedOut" | "ready";
 /** Si lo de este teléfono ya está en la nube: con cambios por subir, subiendo, subido o con error. */
 export type CloudSync = "pending" | "saving" | "saved" | "error";
 /** Anuncio propio a la vista (sin internet o en Expo Go): de pantalla completa o con premio. */
@@ -263,11 +295,13 @@ const uiSlice = createSlice({
     packPrices: {} as Record<string, string>,
     /** Los mismos precios en número, para calcular cuánto se ahorra. */
     packValues: {} as Record<string, number>,
-    cloud: "unavailable" as CloudStatus,
+    cloud: "checking" as CloudStatus,
     cloudBusy: false,
     cloudSync: "pending" as CloudSync,
     /** Cuándo se guardó en la nube por última vez (en esta sesión). */
     cloudSavedAt: null as number | null,
+    /** Otro teléfono dejó en la nube un progreso más avanzado: hasta recuperarlo no se escribe encima. */
+    cloudAhead: false,
     cloudMessage: null as StoreMessage | null,
     /** Nombre del jugador en Play Juegos, para que se vea en qué cuenta se guarda. */
     cloudPlayer: null as string | null,
@@ -292,8 +326,9 @@ const uiSlice = createSlice({
       state.storeMessage = null;
       state.cloudMessage = null;
     },
-    closeModal: (state) => {
-      state.modal = null;
+    /** Con `payload`, solo si la abierta es esa: desde el anuncio se pudo pasar ya a la de Plus. */
+    closeModal: (state, { payload }: PayloadAction<ModalName | undefined>) => {
+      if (!payload || state.modal === payload) state.modal = null;
     },
     setVipPrice: (state, { payload }: PayloadAction<string>) => {
       state.vipPrice = payload;
@@ -329,6 +364,9 @@ const uiSlice = createSlice({
     setCloudSync: (state, { payload }: PayloadAction<CloudSync>) => {
       state.cloudSync = payload;
       if (payload === "saved") state.cloudSavedAt = Date.now();
+    },
+    setCloudAhead: (state, { payload }: PayloadAction<boolean>) => {
+      state.cloudAhead = payload;
     },
     setCloudBusy: (state, { payload }: PayloadAction<boolean>) => {
       state.cloudBusy = payload;
@@ -367,9 +405,13 @@ export const helpsReducer = helpsSlice.reducer;
 export const { finishTutorial } = tutorialSlice.actions;
 export const { setLanguage } = languageSlice.actions;
 export const { toggleMusic } = musicSlice.actions;
+export const { togglePref } = prefsSlice.actions;
+export const prefsReducer = prefsSlice.reducer;
+export const { setReminders, remindersAsked, homeSeen } = remindersSlice.actions;
+export const remindersReducer = remindersSlice.reducer;
 export const { unlockVip, revokeVip } = vipSlice.actions;
 export const { openModal, closeModal, setVipPrice, setStoreMessage, setStoreBusy, setPrivacyOptions, setAdShowing, restartAdClock, setHouseAd, setPackPrices, setCloud,
-  setCloudBusy, setCloudSync, setCloudMessage, setCloudPlayer, setCloudConflict, achievementsUnlocked, unlockedSeen, clueRevealed } =
+  setCloudBusy, setCloudAhead, setCloudSync, setCloudMessage, setCloudPlayer, setCloudConflict, achievementsUnlocked, unlockedSeen, clueRevealed } =
   uiSlice.actions;
 
 export const energyReducer = energySlice.reducer;

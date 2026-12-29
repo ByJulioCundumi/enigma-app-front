@@ -77,14 +77,9 @@ const fichas = letras.map((l, i) => {
     <g transform="translate(${x} ${y}) rotate(${giros[i]})"><g mask="url(#m${i})">${ficha({ s })}</g></g>`;
 }).join("");
 
-const destello = (sx, sy, r) =>
-  `<path d="M${sx} ${sy - r}Q${sx + r * 0.16} ${sy - r * 0.16} ${sx + r} ${sy}Q${sx + r * 0.16} ${sy + r * 0.16} ${sx} ${sy + r}Q${sx - r * 0.16} ${sy + r * 0.16} ${sx - r} ${sy}Q${sx - r * 0.16} ${sy - r * 0.16} ${sx} ${sy - r}Z" fill="#fff" stroke="${OUTLINE}" stroke-width="10" stroke-linejoin="round" paint-order="stroke"/>`;
-// En el icono adaptable quedarían cortados por el recorte: solo van en el completo.
-const brillos = capa === "completo" ? `${destello(880, 150, 36)}${destello(140, 880, 26)}` : "";
-
 // El icono adaptable recorta los bordes: su frente cabe entero en el círculo seguro (66 de 108 dp).
 const escala = capa === "completo" ? 0.93 : 0.6;
-const arte = `<g transform="translate(512 512) scale(${escala}) translate(-512 -512)">${fichas}${brillos}</g>`;
+const arte = `<g transform="translate(512 512) scale(${escala}) translate(-512 -512)">${fichas}</g>`;
 
 document.getElementById("icono").innerHTML = `<defs>
     <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">

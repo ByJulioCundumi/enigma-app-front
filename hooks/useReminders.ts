@@ -1,0 +1,42 @@
+import { useEffect } from "react";
+
+import { getLevel, isGameCompleted } from "@/data/levels";
+import { reminderText } from "@/data/reminders";
+import { useText } from "@/i18n/useText";
+import { remindersAllowed, scheduleReminders } from "@/services/reminders";
+import { setReminders } from "@/store/slices";
+import { useAppDispatch, useAppSelector } from "@/store/store";
+import { useAppActive } from "./useAppActive";
+import { useHiddenClues } from "./useHiddenClues";
+import { useProgress } from "./useProgress";
+
+/**
+ * Mantiene programados los avisos con el enigma que toca. Se rehacen al abrir el juego, al salir y al cambiar de nivel o de
+ * idioma, así que solo salen si de verdad lleva días sin jugar.
+ */
+export function useReminders() {
+  const t = useText();
+  const dispatch = useAppDispatch();
+  const active = useAppActive();
+  const enabled = useAppSelector((s) => s.reminders.enabled);
+  const language = useAppSelector((s) => s.language.language);
+  const progress = useProgress();
+  const level = getLevel(language, progress.level, progress);
+  const { hidden } = useHiddenClues(language, progress.seed, level.number);
+  // Con el idioma completado no hay enigma pendiente que enseñar.
+  const pending = enabled && !isGameCompleted(language, progress.level);
+  const { title, body } = reminderText(level.clues, hidden, t("remindNotice"));
+  const channel = t("reminders");
+
+  // Pudo quitar el permiso en los ajustes del teléfono: el interruptor lo refleja.
+  useEffect(() => {
+    if (!enabled || !active) return;
+    remindersAllowed().then((allowed) => {
+      if (!allowed) dispatch(setReminders(false));
+    });
+  }, [enabled, active, dispatch]);
+
+  useEffect(() => {
+    scheduleReminders(pending ? { title, body, channel } : null);
+  }, [pending, active, title, body, channel]);
+}

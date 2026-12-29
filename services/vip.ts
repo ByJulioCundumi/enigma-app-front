@@ -1,4 +1,5 @@
 import type { Purchase } from "expo-iap";
+import { AppState } from "react-native";
 
 import { ENERGY_PACKS, findPack } from "@/data/energy";
 import type { TextKey } from "@/i18n/texts";
@@ -6,6 +7,7 @@ import { creditPack, revokeVip, setPackPrices, setStoreBusy, setStoreMessage, se
 import { persistor, type AppThunk } from "@/store/store";
 import { saveToCloud } from "./cloud";
 import { loadIapSdk } from "./iapNative";
+import { watchOverlay, withTimeout } from "./overlay";
 import { isTestMode } from "./runtime";
 
 /** VIP: sin anuncios y recarga en 10 segundos, para siempre. Compra única. */
@@ -114,6 +116,9 @@ const connect = (): AppThunk<Promise<boolean>> => (dispatch) => {
   return connecting;
 };
 
+/** Lo que se espera a la tienda cuando el jugador toca comprar o restaurar: la ventana no se puede cerrar mientras tanto. */
+const STORE_LIMIT_MS = 15_000;
+
 /** Al abrir la app: conecta con la tienda y entrega en silencio lo pendiente (VIP y energía). */
 export const startStore = (): AppThunk<Promise<void>> => async (dispatch) => {
   if (await dispatch(connect())) await dispatch(findOwned()).catch(() => false);
@@ -124,15 +129,25 @@ const buy =
   async (dispatch) => {
     dispatch(setStoreMessage(null));
     dispatch(setStoreBusy(true));
-    if (!(await dispatch(connect())) || !sdk) {
+    if (!(await withTimeout(dispatch(connect()), STORE_LIMIT_MS, false)) || !sdk) {
       dispatch(message(isTestMode ? "testModeStore" : "storeUnavailable"));
       return;
     }
+    let watch: ReturnType<typeof watchOverlay> | undefined;
     try {
-      await sdk.requestPurchase({ type: "in-app", request: { apple: { sku }, google: { skus: [sku] } } });
+      // Si la ventana de pago desaparece sin respuesta, se libera la tienda; una compra que llegue después la entrega
+      // igual purchaseUpdatedListener.
+      const gone = new Promise<void>((resolve) => {
+        watch = watchOverlay(AppState, () => resolve(), { grace: 5000, open: 20_000 });
+      });
+      await Promise.race([
+        sdk.requestPurchase({ type: "in-app", request: { apple: { sku }, google: { skus: [sku] } } }),
+        gone,
+      ]);
     } catch (error: any) {
       dispatch(sdk.isUserCancelledError(error) ? setStoreMessage(null) : message("purchaseError"));
     } finally {
+      watch?.stop();
       dispatch(setStoreBusy(false));
     }
   };
@@ -145,7 +160,7 @@ export const restoreVip = (): AppThunk<Promise<void>> => async (dispatch) => {
   dispatch(setStoreMessage(null));
   dispatch(setStoreBusy(true));
   try {
-    if (!(await dispatch(connect()))) {
+    if (!(await withTimeout(dispatch(connect()), STORE_LIMIT_MS, false))) {
       dispatch(message(isTestMode ? "testModeStore" : "storeUnavailable"));
       return;
     }

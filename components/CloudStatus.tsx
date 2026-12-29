@@ -1,97 +1,121 @@
+import { useEffect } from "react";
 import { ActivityIndicator, Pressable, StyleSheet, View } from "react-native";
 
+import type { CloudAction, CloudTone } from "@/data/cloudView";
+import { useCloudView } from "@/hooks/useCloudView";
 import type { TextKey } from "@/i18n/texts";
 import { useText } from "@/i18n/useText";
-import { saveCloudNow } from "@/services/cloud";
+import { checkCloud, connectCloud, syncCloudNow } from "@/services/cloud";
 import { playEffect } from "@/services/sound";
 import { openModal } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
+import Button from "./Button";
 import Icon, { type IconName } from "./Icon";
+import Message from "./Message";
 import Txt from "./Txt";
-import { colors } from "./theme";
+import { colors, shadow } from "./theme";
 
-type Tone = "ok" | "info" | "warn" | "bad";
-const TONES: Record<Tone, string> = { ok: "#7dffb3", info: colors.sky, warn: "#ffd66b", bad: "#ffc2c8" };
+const TONES: Record<CloudTone, { color: string; icon: IconName }> = {
+  ok: { color: "#7dffb3", icon: "check" },
+  info: { color: colors.sky, icon: "cloud" },
+  warn: { color: "#ffd66b", icon: "alert" },
+  bad: { color: "#ffb3bc", icon: "alert" },
+};
 
-/** Qué decir según la nube: así el jugador sabe si su progreso está a salvo o si debe guardarlo. */
-function useCloudState(): { text: TextKey; tone: Tone; icon: IconName; busy: boolean } {
-  const { cloud, cloudSync } = useAppSelector((s) => s.ui);
-  if (cloud === "unavailable") return { text: "syncLocal", tone: "warn", icon: "alert", busy: false };
-  if (cloud === "signedOut") return { text: "syncSignedOut", tone: "warn", icon: "alert", busy: false };
-  if (cloudSync === "saving") return { text: "syncSaving", tone: "info", icon: "cloud", busy: true };
-  if (cloudSync === "saved") return { text: "syncSaved", tone: "ok", icon: "check", busy: false };
-  if (cloudSync === "error") return { text: "syncError", tone: "bad", icon: "alert", busy: false };
-  return { text: "syncPending", tone: "warn", icon: "cloud", busy: false };
-}
+const ACTIONS: Record<CloudAction, { label: TextKey; icon: IconName }> = {
+  connect: { label: "cloudKeep", icon: "cloud" },
+  restore: { label: "cloudRestore", icon: "retry" },
+  recover: { label: "cloudRestore", icon: "retry" },
+  save: { label: "cloudSave", icon: "cloud" },
+  retry: { label: "retry", icon: "retry" },
+};
 
-/**
- * Indicador de la nube. En la portada es una píldora que se puede tocar: guarda si hay cambios
- * pendientes o abre Ajustes si falta conectar. En Ajustes (`inline`) es solo la línea de estado.
- */
-export default function CloudStatus({ inline }: { inline?: boolean }) {
+/** En el inicio, siempre a la vista: la nube con su estado en una insignia. Abre la ventana del progreso. */
+export function CloudButton() {
   const t = useText();
   const dispatch = useAppDispatch();
-  const cloud = useAppSelector((s) => s.ui.cloud);
-  const { text, tone, icon, busy } = useCloudState();
-  const color = TONES[tone];
-
-  const content = inline ? (
-    <>
-      <View style={[styles.dot, { backgroundColor: color + "33" }]}>
-        {busy ? <ActivityIndicator size="small" color={color} /> : <Icon name={icon} size={13} color={color} />}
-      </View>
-      <Txt style={[styles.text, { color }]} numberOfLines={2}>
-        {t(text)}
-      </Txt>
-    </>
-  ) : (
-    // En la portada, solo el icono de la nube con un punto de color: el texto queda para lectores de pantalla y Ajustes.
-    <View style={styles.cloud}>
-      <Icon name="cloud" size={20} color={colors.text} />
-      <View style={[styles.badge, { backgroundColor: color }]}>
-        {busy ? <ActivityIndicator size={8} color={colors.navy} /> : <Icon name={icon} size={8} color={colors.navy} />}
-      </View>
-    </View>
-  );
-
-  // En la portada solo aparece cuando hay algo que no está en la nube.
-  if (!inline && text === "syncSaved") return null;
-
-  if (inline) {
-    return (
-      <View style={styles.inline} accessibilityLiveRegion="polite">
-        {content}
-      </View>
-    );
-  }
-
+  const { status, tone, working } = useCloudView();
+  const { color, icon } = TONES[tone];
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityLabel={t(text)}
-      hitSlop={12}
+      accessibilityLabel={`${t("cloudTitle")}: ${status}`}
+      hitSlop={6}
       onPress={() => {
         playEffect("wind");
-        if (cloud === "ready" && !busy && text !== "syncSaved") dispatch(saveCloudNow());
-        else dispatch(openModal("settings"));
+        dispatch(openModal("progress"));
       }}
-      style={({ pressed }) => [styles.pill, pressed && styles.pressed]}
+      style={({ pressed }) => [styles.round, pressed && styles.pressed]}
     >
-      {content}
+      <Icon name="cloud" size={24} color={colors.text} />
+      <View style={[styles.badge, { backgroundColor: color }]}>
+        {working ? <ActivityIndicator size={12} color={colors.navy} /> : <Icon name={icon} size={12} color={colors.navy} />}
+      </View>
     </Pressable>
   );
 }
 
+/**
+ * El progreso en la nube, en Ajustes y en su ventana: cómo está y, solo cuando hace falta, el botón que toca (guardar,
+ * recuperar, conectar o reintentar). Al verse comprueba si otro teléfono dejó en la nube un progreso más avanzado.
+ */
+export function CloudPanel({ title }: { title: string }) {
+  const t = useText();
+  const dispatch = useAppDispatch();
+  const { cloudBusy, cloudMessage } = useAppSelector((s) => s.ui);
+  const { status, tone, hint, action, working } = useCloudView();
+  const { color, icon } = TONES[tone];
+  useEffect(() => void dispatch(checkCloud()), [dispatch]);
+
+  return (
+    <View style={styles.panel}>
+      <View style={styles.line}>
+        <View style={styles.tile}>
+          <Icon name="cloud" size={18} color={colors.sky} />
+        </View>
+        <View style={styles.texts}>
+          <Txt style={styles.title} numberOfLines={2}>
+            {title}
+          </Txt>
+          <Txt style={[styles.status, { color }]} accessibilityLiveRegion="polite">
+            {status}
+          </Txt>
+        </View>
+        <View style={[styles.mark, { backgroundColor: `${color}2e` }]}>
+          {working ? <ActivityIndicator size="small" color={color} /> : <Icon name={icon} size={15} color={color} />}
+        </View>
+      </View>
+      {hint && <Txt style={styles.hint}>{t(hint)}</Txt>}
+      {action && (
+        <Button
+          tight
+          look="gold"
+          icon={ACTIONS[action].icon}
+          label={t(ACTIONS[action].label)}
+          busy={cloudBusy}
+          onPress={() => dispatch(action === "connect" || action === "restore" ? connectCloud() : syncCloudNow())}
+        />
+      )}
+      {cloudMessage && <Message text={t(cloudMessage.key)} ok={cloudMessage.ok} />}
+    </View>
+  );
+}
+
 const styles = StyleSheet.create({
-  // En la portada: solo un icono pequeño y tenue que no compite con el botón de jugar.
-  pill: { alignSelf: "center", padding: 4, opacity: 0.75 },
-  cloud: { width: 24, height: 22, alignItems: "center", justifyContent: "center" },
-  badge: {
-    position: "absolute", right: -3, bottom: -1, width: 12, height: 12, borderRadius: 6, alignItems: "center",
-    justifyContent: "center", borderWidth: 1.5, borderColor: colors.bg,
+  round: {
+    width: 48, height: 48, borderRadius: 24, alignItems: "center", justifyContent: "center", backgroundColor: colors.well,
+    borderWidth: 2, borderColor: "#ffffff2e", ...shadow,
   },
-  inline: { flexDirection: "row", alignItems: "center", gap: 7 },
-  pressed: { opacity: 0.45 },
-  dot: { width: 22, height: 22, borderRadius: 11, alignItems: "center", justifyContent: "center" },
-  text: { flexShrink: 1, fontSize: 12.5, fontWeight: "800" },
+  badge: {
+    position: "absolute", top: -5, right: -5, width: 21, height: 21, borderRadius: 11, alignItems: "center", justifyContent: "center",
+  },
+  pressed: { opacity: 0.75 },
+  panel: { gap: 10, paddingVertical: 12 },
+  line: { flexDirection: "row", alignItems: "center", gap: 12 },
+  tile: { width: 36, height: 36, borderRadius: 11, alignItems: "center", justifyContent: "center", backgroundColor: "#3f86ff4d" },
+  texts: { flex: 1, gap: 2 },
+  title: { color: colors.text, fontSize: 15, fontWeight: "800" },
+  status: { fontSize: 13, lineHeight: 17, fontWeight: "800" },
+  mark: { width: 28, height: 28, borderRadius: 14, alignItems: "center", justifyContent: "center" },
+  hint: { color: colors.muted, fontSize: 13, lineHeight: 18, fontWeight: "700" },
 });

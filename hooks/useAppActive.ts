@@ -1,11 +1,11 @@
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 import { AppState } from "react-native";
 
-export const useAppActive = () => {
-  const [active, setActive] = useState(AppState.currentState !== "background");
-  useEffect(() => {
-    const subscription = AppState.addEventListener("change", (state) => setActive(state === "active"));
-    return () => subscription.remove();
-  }, []);
-  return active;
+const subscribe = (onChange: () => void) => {
+  const subscription = AppState.addEventListener("change", onChange);
+  return () => subscription.remove();
 };
+const isActive = () => AppState.currentState !== "background" && AppState.currentState !== "inactive";
+
+/** La app está a la vista. Se lee siempre del sistema: un cambio justo al montar la pantalla no se pierde. */
+export const useAppActive = () => useSyncExternalStore(subscribe, isActive, () => true);
