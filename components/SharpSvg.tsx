@@ -7,7 +7,7 @@ type Props = SvgProps & { width: number; height: number };
 
 /**
  * Un dibujo vectorial que sigue nítido en las tabletas: Android lo pinta como una imagen del tamaño que mide, y al ampliar
- * la pantalla se vería borroso. Aquí se pinta ya al tamaño final. En los teléfonos es un Svg normal.
+ * la pantalla se vería borroso. Aquí se pinta ya al tamaño final. Donde la pantalla no cambia de tamaño es un Svg normal.
  */
 export default function SharpSvg({ width, height, style, ...props }: Props) {
   const { scale } = useScreen();

@@ -3,7 +3,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { uiScale } from "@/data/screenScale";
 
-/** Las medidas de la pantalla para colocar las cosas: en las tabletas, las del teléfono que se reproduce ampliado (ver Scaled). */
+/** Las medidas de la pantalla para colocar las cosas: en tabletas y teléfonos pequeños, las del teléfono que se reproduce ampliado o reducido (ver Scaled). */
 export const useScreen = () => {
   const { width, height } = useWindowDimensions();
   const scale = uiScale(width, height);

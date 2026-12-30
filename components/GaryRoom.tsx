@@ -2,7 +2,7 @@ import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { StyleSheet } from "react-native";
 
 import { hasMoved, hasRested, mayMove, readingTime, ROOM_MOMENTS, roomTalk, STUCK_MS, type GaryReaction, type RoomTopic } from "@/data/gary";
-import { LOW_REST, PEEK_REST } from "@/data/garyFit";
+import { LOW_REST, PEEK_REST, talkHeight } from "@/data/garyFit";
 import { lasts, type Shot } from "@/data/garyShot";
 import { FACES } from "@/data/garyStick";
 import type { Spoken } from "@/hooks/useGary";
@@ -248,7 +248,7 @@ export default function GaryRoom({ size, cue, timeLeft, playing, covered, solved
   return (
     <GaryStage
       size={size} side={now.side} walking={now.walking} inset={ROOM_INSET} throws={shot?.id} textSize={short ? 13 : 14}
-      talkStyle={short ? styles.low : styles.talk} bubbleStyle={short && styles.slim}
+      talkStyle={[short ? styles.low : styles.talk, { minHeight: talkHeight(size) }]} bubbleStyle={short && styles.slim}
       mood={pose.mood} line={now.line} out={taps.hiding || pose.rest === 0} rest={pose.rest} tap={taps.tap} onTouch={taps.touch} mute={covered}
     />
   );

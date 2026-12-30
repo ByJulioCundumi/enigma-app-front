@@ -4,8 +4,8 @@ import { StyleSheet, View } from "react-native";
 import { useScreen } from "@/hooks/useScreen";
 
 /**
- * Ocupa todo el hueco y, en las tabletas, amplía lo que lleva dentro, que se coloca con las medidas de `useScreen`. Va una
- * sola vez en cada pantalla o ventana (nunca una dentro de otra). En los teléfonos no hace nada.
+ * Ocupa todo el hueco y amplía (tabletas) o reduce (teléfonos pequeños) lo que lleva dentro, que se coloca con las medidas de `useScreen`. Va una
+ * sola vez en cada pantalla o ventana (nunca una dentro de otra). En los demás teléfonos no hace nada.
  */
 export default function Scaled({ children }: { children: ReactNode }) {
   const { scale } = useScreen();

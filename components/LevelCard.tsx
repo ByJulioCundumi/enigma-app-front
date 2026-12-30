@@ -52,8 +52,10 @@ export const cardSize = (maxWidth: number, maxHeight: number) => {
  */
 export const wordSize = (clue: string, size: number, width: number) => {
   const longest = Math.max(1, ...clue.split(/\s+/).map((w) => Array.from(w).reduce((sum, c) => sum + letterWidth(c), 0)));
-  return Math.max(10, Math.min(size, width / longest));
+  return Math.max(MIN_WORD, Math.min(size, width / longest));
 };
+/** Más pequeña no se leería; con 10 aún se partían palabras de 12 letras en las fichas del final. */
+const MIN_WORD = 8;
 /** Ancho medio de una letra gruesa respecto a su tamaño: las cirílicas son más anchas y las japonesas, chinas y coreanas ocupan el cuadro entero. */
 const letterWidth = (c: string) => (c >= "\u1100" ? 1.02 : c >= "\u0400" && c <= "\u04ff" ? 0.7 : 0.62);
 

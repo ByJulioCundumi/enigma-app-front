@@ -62,5 +62,5 @@ const styles = StyleSheet.create({
   layer: { position: "absolute", left: 0, right: 0, bottom: "100%", zIndex: 1 },
   gary: { position: "absolute", bottom: 0 },
   flipped: { transform: [{ scaleX: -1 }] },
-  talk: { position: "absolute", bottom: 0, paddingHorizontal: 5 },
+  talk: { position: "absolute", bottom: 0, paddingHorizontal: 5, justifyContent: "center" },
 });

@@ -9,7 +9,7 @@ import { Path } from "react-native-svg";
 import { useBottomSpace } from "@/hooks/useBottomSpace";
 import { useCelebration } from "@/hooks/useCelebration";
 import { useFrame } from "@/hooks/useFrame";
-import { garySize } from "@/data/garyFit";
+import { garySize, talkHeight } from "@/data/garyFit";
 import { commentsEnd, endTopic, gestureFor, readingTime } from "@/data/gary";
 import { choose, defeats, victories } from "@/data/garyMemory";
 import { useGary } from "@/hooks/useGary";
@@ -322,7 +322,7 @@ function GaryCorner({ on, seconds, tries, left, lost }: {
         <GaryPeek size={size} rest={0.9} mood={taps.mood ?? mood} line={said} out={!shown || taps.hiding} tap={taps.tap} onTouch={taps.touch} />
       </View>
       {/* Aparte: él se asoma por detrás del botón, pero lo que dice va por encima de todo. */}
-      <View style={[styles.garyTalk, { left: GARY_LEFT + size }]} pointerEvents="none">
+      <View style={[styles.garyTalk, { left: GARY_LEFT + size, minHeight: talkHeight(size) }]} pointerEvents="none">
         {said && <GaryBubble text={said} side="left" size={tight ? 13 : 15} delay={taps.mood ? 0 : 260} />}
       </View>
     </>
@@ -548,6 +548,7 @@ const styles = StyleSheet.create({
   gary: { position: "absolute", bottom: "100%", left: GARY_LEFT, marginBottom: -2 },
   /** Apoyada justo encima del botón: si la frase es larga, la nube crece hacia arriba. */
   garyTalk: {
-    position: "absolute", bottom: "100%", right: 0, zIndex: 1, alignItems: "flex-start", paddingLeft: 4, paddingBottom: 9,
+    position: "absolute", bottom: "100%", right: 0, zIndex: 1, alignItems: "flex-start", justifyContent: "center",
+    paddingLeft: 4, paddingBottom: 9,
   },
 });

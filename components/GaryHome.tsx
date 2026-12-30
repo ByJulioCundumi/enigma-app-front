@@ -1,9 +1,8 @@
 import { useEffect, useEffectEvent, useRef, useState } from "react";
-import { StyleSheet } from "react-native";
 
 import { ENERGY_COST } from "@/data/energy";
 import { CHATTER_MS, GREET_AGAIN_MS, greeting, hasMoved, mayMove, readingTime } from "@/data/gary";
-import { PEEK_REST } from "@/data/garyFit";
+import { PEEK_REST, talkHeight } from "@/data/garyFit";
 import { lookRound } from "@/data/garyLooks";
 import { useAppActive } from "@/hooks/useAppActive";
 import { useGary, type Spoken } from "@/hooks/useGary";
@@ -131,15 +130,11 @@ export default function GaryHome({ size, completed, delay, busy, onRise }: Props
   }, [risen, onRise]);
 
   return (
+    // En pantallas bajas la nube se apoya abajo: si la frase es larga crece hacia arriba, no por detrás del tablero.
     <GaryStage
-      home size={size} side={now.side} walking={now.walking} inset={low ? 1 : 14} textSize={low ? 13 : 15} talkStyle={low ? styles.lowTalk : [styles.talk, { height: size }]}
+      home size={size} side={now.side} walking={now.walking} inset={low ? 1 : 14} textSize={low ? 13 : 15} talkStyle={low ? { minHeight: talkHeight(size), paddingBottom: 6 } : { height: size }}
       mood={now.mood} line={now.line} rest={now.rest} out={taps.hiding || now.hidden} tap={taps.tap} onTouch={taps.touch}
     />
   );
 }
 
-const styles = StyleSheet.create({
-  talk: { justifyContent: "center" },
-  /** En pantallas bajas, apoyado abajo: si la frase es larga crece hacia arriba, no por detrás del tablero. */
-  lowTalk: { paddingBottom: 6 },
-});
