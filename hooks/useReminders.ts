@@ -12,7 +12,7 @@ import { useProgress } from "./useProgress";
 
 /**
  * Mantiene programados los avisos con el enigma que toca. Se rehacen al abrir el juego, al salir y al cambiar de nivel o de
- * idioma, así que solo salen si de verdad lleva días sin jugar.
+ * idioma, siempre desde el día siguiente: el día que ya ha entrado no sale ninguno.
  */
 export function useReminders() {
   const t = useText();

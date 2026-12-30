@@ -3,18 +3,28 @@ import { test } from "node:test";
 
 import { FIRST_HOUR, LAST_HOUR, REMINDER_DAYS, reminderText, reminderTimes } from "../data/reminders.ts";
 
-test("los avisos salen a la hora a la que juega, a los 1, 3, 7, 14 y 30 días", () => {
+test("un aviso al día desde mañana, a la hora a la que juega", () => {
   const times = reminderTimes(new Date(2026, 11, 29, 17, 25));
-  assert.deepEqual(times.map((d) => [d.getMonth(), d.getDate(), d.getHours(), d.getMinutes()]), [
-    [11, 30, 17, 25], [0, 1, 17, 25], [0, 5, 17, 25], [0, 12, 17, 25], [0, 28, 17, 25],
+  assert.deepEqual(times.slice(0, 3).map((d) => [d.getMonth(), d.getDate(), d.getHours(), d.getMinutes()]), [
+    [11, 30, 17, 25], [11, 31, 17, 25], [0, 1, 17, 25],
   ]);
+});
+
+test("nunca hoy, que ya ha entrado, ni dos el mismo día", () => {
+  for (let hour = 0; hour < 24; hour++) {
+    const now = new Date(2026, 1, 20, hour, 5);
+    const days = reminderTimes(now).map((d) => d.toDateString());
+    assert.equal(new Set(days).size, REMINDER_DAYS);
+    assert.ok(!days.includes(now.toDateString()));
+    assert.equal(days[0], new Date(2026, 1, 21).toDateString());
+  }
 });
 
 test("nunca de noche ni antes de medio día sin abrir el juego", () => {
   for (let hour = 0; hour < 24; hour++) {
     const now = new Date(2026, 5, 10, hour, 40);
     const times = reminderTimes(now);
-    assert.equal(times.length, REMINDER_DAYS.length);
+    assert.equal(times.length, REMINDER_DAYS);
     for (const at of times) {
       const h = at.getHours() + at.getMinutes() / 60;
       assert.ok(h >= FIRST_HOUR && h <= LAST_HOUR, `${hour} -> ${h}`);

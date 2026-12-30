@@ -1,7 +1,7 @@
-/** Los avisos para volver a jugar: pocos y cada vez más espaciados. Tras el último ya no se insiste. */
+/** Los avisos para volver a jugar: uno al día, y solo los días en que no ha entrado. */
 
-/** Días sin abrir el juego en los que sale un aviso. Al volver a abrirlo, la cuenta empieza otra vez. */
-export const REMINDER_DAYS = [1, 3, 7, 14, 30] as const;
+/** Días seguidos que quedan programados, desde mañana. Al abrir el juego se rehacen; tras un mes sin volver ya no se insiste. */
+export const REMINDER_DAYS = 30;
 /** Nunca antes ni después de estas horas. */
 export const FIRST_HOUR = 10;
 export const LAST_HOUR = 20;
@@ -10,9 +10,9 @@ export const REMINDERS_FROM = 3;
 
 /** Cuándo salen, contando desde `now`: a la hora a la que suele jugar, llevada al horario permitido. */
 export const reminderTimes = (now: Date): Date[] =>
-  REMINDER_DAYS.map((days) => {
+  Array.from({ length: REMINDER_DAYS }, (_, i) => {
     const at = new Date(now);
-    at.setDate(at.getDate() + days);
+    at.setDate(at.getDate() + i + 1);
     if (at.getHours() < FIRST_HOUR) at.setHours(FIRST_HOUR, 0, 0, 0);
     else if (at.getHours() >= LAST_HOUR) at.setHours(LAST_HOUR, 0, 0, 0);
     return at;

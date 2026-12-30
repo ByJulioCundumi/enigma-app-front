@@ -62,7 +62,8 @@ export const scheduleReminders = (reminder: Reminder | null) =>
     for (const [i, date] of reminderTimes(new Date()).entries()) {
       await api.scheduleNotificationAsync({
         identifier: `${ID}${i}`,
-        content: { title, body },
+        // Si no abre ninguno en varios días, se ven juntos y no uno debajo de otro.
+        content: { title, body, threadIdentifier: CHANNEL },
         trigger: { type: api.SchedulableTriggerInputTypes.DATE, date, channelId: CHANNEL },
       });
     }
