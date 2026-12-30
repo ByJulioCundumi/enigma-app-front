@@ -32,6 +32,14 @@ const EFFECTS = {
   garyWhisper: require("@/assets/sounds/garyWhisper.mp3"),
   garyUp: require("@/assets/sounds/garyUp.mp3"),
   garyDown: require("@/assets/sounds/garyDown.mp3"),
+  garyToss: require("@/assets/sounds/garyToss.mp3"),
+  garySling: require("@/assets/sounds/garySling.mp3"),
+  garyWhack: require("@/assets/sounds/garyWhack.mp3"),
+  garyTug: require("@/assets/sounds/garyTug.mp3"),
+  garyPop: require("@/assets/sounds/garyPop.mp3"),
+  garyBoing: require("@/assets/sounds/garyBoing.mp3"),
+  garySnap: require("@/assets/sounds/garySnap.mp3"),
+  garyPoke: require("@/assets/sounds/garyPoke.mp3"),
 };
 /** La melodía de los videos del juego (scripts/marca/melodia.py): entera en el inicio, muy baja y sin batería jugando, y su parte
  * alegre al superar un nivel. */

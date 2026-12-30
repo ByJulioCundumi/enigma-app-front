@@ -67,7 +67,7 @@ export default function Home() {
   const logoWidth = Math.min(440, width * 0.9, (height * (short ? 0.14 : 0.18)) / LOGO_RATIO);
   // El tablero ocupa lo que dejan libre el logo, el nivel y el botón (con aire para la inclinación).
   const wanted = cardSize(Math.min(area.width, 460) * 0.86, area.height * 0.88);
-  // Entre el lema y el tablero queda el sitio de Gary: callado, asoma hasta los ojos sin tapar nada. Al hablar o señalar sale
+  // Entre el lema y el tablero queda el sitio de Gary: callado, asoma hasta el bigote sin tapar nada. Al hablar o señalar sale
   // más y, si no cabe, el lema se aparta.
   const size = garySize(height);
   const { above, height: cardHeight } = garyFit(area.height, wanted.height, size);

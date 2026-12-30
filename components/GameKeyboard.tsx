@@ -1,6 +1,6 @@
 import { LinearGradient } from "expo-linear-gradient";
 import { useEffect, useState, type ReactNode } from "react";
-import { Pressable, StyleSheet, View } from "react-native";
+import { Pressable, StyleSheet, View, type ViewInstance } from "react-native";
 import Animated, {
   cancelAnimation, Easing, FadeIn, useAnimatedStyle, useSharedValue, withDelay, withRepeat, withSequence, withTiming,
   ZoomIn,
@@ -12,7 +12,7 @@ import Txt from "./Txt";
 import { colors } from "./theme";
 
 /** `removed`: la descartó una pista porque no está en la palabra; queda su hueco tachado y no se puede tocar. `hinted`: la puso una pista. `settled`: ya estaba así al entrar en el nivel, sin animación. */
-export type Key = { letter: string; used: boolean; removed?: boolean; hinted?: boolean; settled?: boolean };
+export type Key = { letter: string; used: boolean; removed?: boolean; hinted?: boolean; settled?: boolean; /** Lo que tarda en irse: Gary le está apuntando (ms). */ wait?: number };
 
 type Props = {
   rows: Key[][];
@@ -24,6 +24,8 @@ type Props = {
   /** En el tutorial: la tecla (contando desde la primera) que hay que tocar. */
   glow?: number;
   onPressKey: (row: number, col: number) => void;
+  /** Dónde queda una letra descartada, contando desde la primera. */
+  onPlace?: (key: number, view: ViewInstance | null) => void;
 };
 
 const GAP = 6;
@@ -37,7 +39,7 @@ export const TRAY_BORDER = 2;
  * Teclado de fichas blancas: al empezar el nivel caen una tras otra; al usar una deja su hueco con la letra en sombra,
  * para saber cuál falta, y al devolverla vuelve con un saltito.
  */
-export default function GameKeyboard({ rows, width, maxKeyHeight = 54, disabled, glow = -1, onPressKey }: Props) {
+export default function GameKeyboard({ rows, width, maxKeyHeight = 54, disabled, glow = -1, onPressKey, onPlace }: Props) {
   const perRow = Math.max(8, ...rows.map((r) => r.length));
   const keyWidth = Math.max(26, Math.min(52, (Math.min(width, 500) + GAP) / perRow - GAP));
   const keyHeight = Math.max(32, Math.min(keyWidth * 1.12, maxKeyHeight));
@@ -58,7 +60,7 @@ export default function GameKeyboard({ rows, width, maxKeyHeight = 54, disabled,
         <View key={r} style={[styles.row, glow >= 0 && row.includes(rows.flat()[glow]) && styles.top]}>
           {row.map((key, c) => {
             const order = index++;
-            if (key.removed) return <OffKey key={`${r}-${c}-off`} letter={key.letter} width={keyWidth} height={keyHeight} radius={radius} settled={key.settled} />;
+            if (key.removed) return <OffKey key={`${r}-${c}-off`} letter={key.letter} width={keyWidth} height={keyHeight} radius={radius} settled={key.settled} wait={key.wait} place={onPlace && ((view) => onPlace(order, view))} />;
             return key.used ? (
               <Animated.View
                 key={`${r}-${c}-hole`}
@@ -106,18 +108,23 @@ const part = (p: number, from: number, to: number) => {
   return Math.max(0, Math.min(1, (p - from) / (to - from)));
 };
 
+type OffKeyProps = {
+  letter: string; width: number; height: number; radius: number; settled?: boolean; wait?: number;
+  place?: (view: ViewInstance | null) => void;
+};
+
 /**
  * Una letra que descartó la pista, en dos tiempos: primero la tecla se pone roja, dice que no con la cabeza y se cae; después,
  * una línea tacha la letra que queda en su hueco. Ya no se puede tocar.
  */
-function OffKey({ letter, width, height, radius, settled = false }: { letter: string; width: number; height: number; radius: number; settled?: boolean }) {
+function OffKey({ letter, width, height, radius, settled = false, wait = 0, place }: OffKeyProps) {
   const small = Math.min(width, height);
   const length = small * 0.88;
   const time = useSharedValue(settled ? 1 : 0);
   useEffect(() => {
     if (settled) return;
-    time.set(withTiming(1, { duration: DISCARD_MS, easing: Easing.linear }));
-  }, [time, settled]);
+    time.set(withDelay(wait, withTiming(1, { duration: DISCARD_MS, easing: Easing.linear })));
+  }, [time, settled, wait]);
   const body = useAnimatedStyle(() => {
     const shake = part(time.get(), 0, 0.34);
     const fall = part(time.get(), 0.34, 0.6);
@@ -137,7 +144,7 @@ function OffKey({ letter, width, height, radius, settled = false }: { letter: st
   });
   const stroke = { width: length, height: Math.max(3, small * 0.1), borderRadius: small * 0.05 };
   return (
-    <View style={styles.top} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+    <View ref={place} style={styles.top} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
       <View style={[styles.hole, { width, height, borderRadius: radius }]}>
         <Txt allowFontScaling={false} style={[styles.ghost, styles.offLetter, { fontSize: small * 0.46 }]}>{letter}</Txt>
       </View>

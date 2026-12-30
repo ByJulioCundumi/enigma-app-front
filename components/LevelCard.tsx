@@ -1,10 +1,11 @@
 import { memo, useEffect } from "react";
-import { StyleSheet, View } from "react-native";
+import { StyleSheet, View, type ViewInstance } from "react-native";
 import Reanimated, {
   cancelAnimation, Easing as REasing, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
 } from "react-native-reanimated";
 import Svg, { Circle, Path } from "react-native-svg";
 
+import type { Strike } from "@/data/garyShot";
 import { useText } from "@/i18n/useText";
 import ClueCard from "./ClueCard";
 import Star from "./Star";
@@ -20,6 +21,10 @@ type Props = {
   hidden?: readonly number[];
   onReveal?: (clue: number) => void;
   revealPrice?: number;
+  /** Los golpes de Gary con el palo; el último es el de ahora. */
+  strikes?: readonly Strike[];
+  /** Dónde queda cada pista. */
+  onPlace?: (clue: number, view: ViewInstance | null) => void;
   /** En el tutorial: la pista oculta que hay que tocar. */
   glow?: number;
   /** Inclinado, como el tablero de la portada de Focus. */
@@ -51,7 +56,7 @@ export const wordSize = (clue: string, size: number, width: number) => {
 /** Ancho medio de una letra gruesa respecto a su tamaño: las cirílicas son más anchas y las japonesas, chinas y coreanas ocupan el cuadro entero. */
 const letterWidth = (c: string) => (c >= "\u1100" ? 1.02 : c >= "\u0400" && c <= "\u04ff" ? 0.7 : 0.62);
 
-export default memo(function LevelCard({ number, clues, completed, hidden, onReveal, revealPrice, glow, tilt, inset = 0, width, height }: Props) {
+export default memo(function LevelCard({ number, clues, completed, hidden, onReveal, revealPrice, strikes, onPlace, glow, tilt, inset = 0, width, height }: Props) {
   const t = useText();
   const pad = Math.max(10, width * 0.045);
   const gap = Math.max(10, width * 0.04);
@@ -91,6 +96,9 @@ export default memo(function LevelCard({ number, clues, completed, hidden, onRev
               hidden={hidden?.includes(index) ?? false}
               onReveal={onReveal && (() => onReveal(index))}
               price={revealPrice}
+              strike={strikes?.find(({ at }) => at === index)}
+              jolt={strikes?.at(-1)?.at === index ? undefined : strikes?.at(-1)}
+              place={onPlace && ((view) => onPlace(index, view))}
               glow={glow === index}
             >
               <Tile size={boxWidth} height={boxHeight} look={look}>

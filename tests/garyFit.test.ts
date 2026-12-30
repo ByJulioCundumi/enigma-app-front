@@ -12,12 +12,12 @@ test("Gary mide lo mismo en cualquier teléfono o tableta, algo menos si la pant
   assert.deepEqual([640, 789, 790, 915, 1280].map(garySize), [80, 80, 96, 96, 96]);
 });
 
-test("el tablero cabe siempre con el sitio de Gary encima, y encoge un 10 % como mucho", () => {
+test("el tablero cabe siempre con el sitio de Gary encima, y encoge un 14 % como mucho", () => {
   for (const [screen, width, area] of screens) {
     const want = wanted(width, area);
     const { above, height } = garyFit(area, want, garySize(screen));
     assert.ok(above + height <= area, `${width}x${area}`);
-    assert.ok(height >= want * 0.9, `${width}x${area}: ${height} de ${want}`);
+    assert.ok(height >= want * 0.86, `${width}x${area}: ${height} de ${want}`);
   }
 });
 

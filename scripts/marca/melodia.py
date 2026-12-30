@@ -202,10 +202,101 @@ def slide(name, start, end, seconds):
     mix.save(f"{name}.mp3", -24)
 
 
+def sling():
+    """El tirachinas de Gary: la goma que se suelta («tuang») y el soplo de lo que sale volando."""
+    mix = Mix(0.34)
+    n = round(0.26 * SR)
+    t = np.arange(n) / SR
+    pitch = hz(57) * (1 + 0.5 * np.exp(-t * 45)) * (1 + 0.05 * np.sin(2 * np.pi * 34 * t))
+    phase = np.cumsum(pitch) / SR * 2 * np.pi
+    mix.put(0, (np.sin(phase) + 0.5 * np.sin(2 * phase) + 0.25 * np.sin(3 * phase)) * np.exp(-t * 15), 0.4)
+    air = np.convolve(mix.rng.uniform(-1, 1, n), np.ones(8) / 8, "same")
+    mix.put(0.02, air * np.exp(-((t - 0.07) ** 2) * 700), 0.4)
+    mix.snap(0, 0.2)
+    mix.save("garySling.mp3", -21)
+
+
+def toss():
+    """Gary lanza una letra: un soplo que sube."""
+    mix = Mix(0.36)
+    n = round(0.3 * SR)
+    p = np.arange(n) / n
+    shape = np.sin(np.pi * p) ** 1.5
+    phase = np.cumsum(hz(60) * 2 ** (p * 1.1)) / SR * 2 * np.pi
+    mix.put(0, np.sin(phase) * shape, 0.16)
+    mix.put(0, np.convolve(mix.rng.uniform(-1, 1, n), np.ones(10) / 10, "same") * shape, 0.6)
+    mix.save("garyToss.mp3", -24)
+
+
+def whack():
+    """El palo de Gary contra una tarjeta: un «¡poc!» de coco hueco, de dibujos animados."""
+    mix = Mix(0.42)
+    mix.snap(0, 0.4)
+    n = round(0.3 * SR)
+    t = np.arange(n) / SR
+    phase = np.cumsum(hz(62) * (1 + 0.9 * np.exp(-t * 55))) / SR * 2 * np.pi
+    mix.put(0, (np.sin(phase) + 0.4 * np.sin(2.4 * phase) * np.exp(-t * 30)) * np.exp(-t * 19), 0.6)
+    mix.kick(0, 0.45)
+    mix.save("garyWhack.mp3", -17)
+
+
+def bubble(mix, at, midi, level):
+    """Un «plop» que sube: el palo al salir de un tirón."""
+    n = round(0.1 * SR)
+    t = np.arange(n) / SR
+    phase = np.cumsum(hz(midi) * 2 ** (np.minimum(1, t / 0.06) * 0.9)) / SR * 2 * np.pi
+    mix.put(at, np.sin(phase) * np.minimum(1, t * 700) * np.exp(-t * 34), level)
+
+
+def stick():
+    """Los demás sonidos del palo: los tirones, el muelle, el trozo que sube silbando y cae, y el toquecito."""
+    mix = Mix(0.3)
+    bubble(mix, 0, 57, 0.5)
+    bubble(mix, 0.13, 62, 0.5)
+    mix.save("garyTug.mp3", -21)
+
+    mix = Mix(0.18)
+    bubble(mix, 0, 67, 0.5)
+    mix.save("garyPop.mp3", -21)
+
+    # «¡Boing-oing-oing!»: el tono tiembla cada vez más deprisa y se apaga.
+    mix = Mix(0.95)
+    n = round(0.9 * SR)
+    t = np.arange(n) / SR
+    wobble = np.sin(2 * np.pi * np.cumsum(9.4 + 5 * t) / SR)
+    phase = np.cumsum(hz(50) * 2 ** (0.42 * wobble * np.exp(-t * 1.6))) / SR * 2 * np.pi
+    mix.put(0, (np.sin(phase) + 0.5 * np.sin(2 * phase) + 0.3 * np.sin(3 * phase)) * np.minimum(1, t * 400) * np.exp(-t * 4.2), 0.4)
+    mix.save("garyBoing.mp3", -22)
+
+    # Crac, el silbido sube y baja con el trozo, y a los 780 ms, clonc.
+    mix = Mix(1.25)
+    mix.snap(0, 0.5)
+    mix.snap(0.035, 0.35)
+    n = round(0.72 * SR)
+    p = np.arange(n) / n
+    phase = np.cumsum(hz(74) * 2 ** (np.where(p < 0.42, 1 - (1 - p / 0.42) ** 2, 1 - 1.6 * np.maximum(0, (p - 0.42) / 0.58) ** 1.6))) / SR * 2 * np.pi
+    mix.put(0.05, (np.sin(phase) + 0.15 * np.sin(2 * phase)) * np.sin(np.pi * p ** 0.8) ** 0.6, 0.13)
+    mix.snap(0.78, 0.25)
+    mix.marimba(0.78, 69, 0.6, ring=15)
+    mix.marimba(0.782, 76, 0.3, ring=18)
+    for i, note in enumerate((88, 91, 95)):
+        mix.ding(0.86 + i * 0.09, note, 0.05)
+    mix.save("garySnap.mp3", -21)
+
+    mix = Mix(0.3)
+    bubble(mix, 0, 74, 0.45)
+    mix.marimba(0.02, 74, 0.25, ring=22)
+    mix.save("garyPoke.mp3", -22)
+
+
 # El volumen de cada voz, para que al oído todas suenen igual: las graves se oyen menos.
 def voices():
     slide("garyUp", 62, 81, 0.24)
     slide("garyDown", 79, 58, 0.24)
+    sling()
+    toss()
+    whack()
+    stick()
     # Las sílabas y su duración, las mismas que VOICES en components/Gary.tsx: así la boca va con la voz.
     gary("garyTalk", [4, 7, 5, 9, 7, 4, 8, 12], loudness=-18)
     gary("garyRead", [5, 7, 4, 7, 2, 5, 4, 0, 4, 5, 7, 9, 8, 13], loudness=-18)

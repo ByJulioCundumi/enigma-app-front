@@ -5,6 +5,7 @@ import Animated, {
 } from "react-native-reanimated";
 import Svg, { Path } from "react-native-svg";
 
+import { LAUNCH_MS } from "@/data/garyShot";
 import { hushVoice, playEffect, type Effect } from "@/services/sound";
 import { useAppSelector } from "@/store/store";
 import Txt from "./Txt";
@@ -46,11 +47,21 @@ const POSES = {
   hat: [require("@/assets/images/gary/hat.webp"), require("@/assets/images/gary/hatMore.webp")],
   twirl: [require("@/assets/images/gary/twirl.webp"), require("@/assets/images/gary/twirlMore.webp")],
   nervous: [require("@/assets/images/gary/nervous.webp"), require("@/assets/images/gary/nervousMore.webp")],
+  toss: [require("@/assets/images/gary/toss.webp"), require("@/assets/images/gary/tossMore.webp")],
+  sling: [require("@/assets/images/gary/sling.webp"), require("@/assets/images/gary/slingMore.webp")],
+  // Con el palo: apunta, hace fuerza, vibra, mira caer el trozo, ve estrellas, se queda a cuadros al fallar y queda contento.
+  whack: [require("@/assets/images/gary/whack.webp"), require("@/assets/images/gary/whack.webp")],
+  strain: [require("@/assets/images/gary/strain.webp"), require("@/assets/images/gary/strainMore.webp")],
+  shaken: [require("@/assets/images/gary/shaken.webp"), require("@/assets/images/gary/shakenMore.webp")],
+  snapped: [require("@/assets/images/gary/snapped.webp"), require("@/assets/images/gary/snapped.webp")],
+  bonked: [require("@/assets/images/gary/bonked.webp"), require("@/assets/images/gary/bonkedMore.webp")],
+  missed: [require("@/assets/images/gary/missed.webp"), require("@/assets/images/gary/missedMore.webp")],
+  whacked: [require("@/assets/images/gary/whackMore.webp"), require("@/assets/images/gary/whackMore.webp")],
 };
 export type GaryMood = keyof typeof POSES;
 
 /** Callado, mirando a un sitio u otro: parpadea. Con las manos ocupadas (señala, aplaude, saluda con el sombrero…), las mueve. */
-const QUIET = ["wink", "nap", "think", "idle", "lookUp", "lookDown", "lookLeft", "pointUp", "pointDown", "clap", "hat", "twirl", "nervous"] as const;
+const QUIET = ["wink", "nap", "think", "idle", "lookUp", "lookDown", "lookLeft", "pointUp", "pointDown", "clap", "hat", "twirl", "nervous", "toss", "sling", "whack", "strain", "shaken", "snapped", "bonked", "missed", "whacked"] as const;
 type QuietMood = (typeof QUIET)[number];
 /** Los gestos con los que puede hablar. */
 export type SpokenMood = Exclude<GaryMood, QuietMood>;
@@ -85,13 +96,20 @@ const SETTLE_MS = 140;
 const PANIC_EVERY_MS = 3600;
 /** Cómo se mueve en cada gesto: lo que dura media vuelta. En los demás, solo respira. */
 const PACE: Partial<Record<GaryMood, number>> = {
-  cheer: 190, panic: 45, laugh: 85, angry: 60, dizzy: 420, idea: 190, clap: 170, nervous: 50, cry: 80, sing: 400, love: 620, yawn: 1500,
+  cheer: 190, panic: 45, laugh: 85, angry: 60, dizzy: 420, idea: 190, clap: 170, nervous: 50, cry: 80, sing: 400, love: 620, yawn: 1500, strain: 45, shaken: 38, bonked: 300,
 };
 const BREATH_MS = 1100;
 const BLINK_EVERY_MS = 3200;
 const BLINK_MS = 130;
 /** Callado con las manos ocupadas: lo que tardan en ir, y en volver. */
-const HANDS_MS: Partial<Record<GaryMood, number>> = { pointUp: 260, pointDown: 260, clap: 170, hat: 620, twirl: 240, nervous: 300 };
+const HANDS_MS: Partial<Record<GaryMood, number>> = { pointUp: 260, pointDown: 260, clap: 170, hat: 620, twirl: 240, nervous: 300, strain: 60, shaken: 60, bonked: 130, missed: 260 };
+
+/** Lanza una vez y se queda así: no va y viene. */
+const ONCE: readonly GaryMood[] = ["toss", "sling"];
+/** Con el palo, de una cara a otra cambia al instante: van con los golpes. */
+const STICK: readonly GaryMood[] = ["whack", "strain", "shaken", "snapped", "bonked", "missed", "whacked"];
+/** Lo que lleva preparándose cuando ya se le ve con el gesto puesto. */
+const AIM_MS = LAUNCH_MS - SETTLE_MS;
 
 type Props = {
   /** Alto y ancho del dibujo: un busto con las manos en el borde de abajo. */
@@ -103,6 +121,8 @@ type Props = {
   wait?: number;
   /** Cuántas veces lo han tocado: con cada una da un respingo. */
   tap?: number;
+  /** Cuántas ha lanzado: con cada una se prepara otra vez. */
+  throws?: number;
   /** Hay algo encima de él: no suena. */
   mute?: boolean;
 };
@@ -123,7 +143,7 @@ const useGarySound = (mute = false) => {
  * Gary, el de los videos. Respira y parpadea; contento, salta; con prisa, tiembla. La boca y la voz salen de aquí, sílaba a
  * sílaba: nunca mueve la boca en silencio.
  */
-export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, mute }: Props) {
+export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, throws = 0, mute }: Props) {
   /** El gesto de ahora: va detrás del que se le pide, porque antes termina el movimiento del anterior. */
   const [mood, setMood] = useState(wanted);
   const [second, setSecond] = useState(false);
@@ -156,7 +176,8 @@ export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, mute
       if (!over) timer = setTimeout(speak, ms / 2, half + 1);
       else if (mood === "panic") timer = setTimeout(speak, PANIC_EVERY_MS, 0);
     };
-    if (isQuiet(mood)) timer = setTimeout(blink, hands ?? BLINK_EVERY_MS / 2, true);
+    if (ONCE.includes(mood)) timer = setTimeout(setSecond, AIM_MS, true);
+    else if (isQuiet(mood)) timer = setTimeout(blink, hands ?? BLINK_EVERY_MS / 2, true);
     else if (speaks) timer = setTimeout(speak, wait, 0);
     return () => {
       clearTimeout(timer);
@@ -164,7 +185,7 @@ export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, mute
       // Si cambia de gesto a media frase, la voz se corta con la boca.
       if (speaking && !isQuiet(mood)) hushVoice(VOICES[mood].sound);
     };
-  }, [mood, line, speaks, wait]);
+  }, [mood, line, speaks, wait, throws]);
 
   useEffect(() => {
     if (wanted === mood) {
@@ -172,7 +193,7 @@ export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, mute
       return;
     }
     // De una mirada a otra no hay movimiento que terminar.
-    const still = isQuiet(wanted) && isQuiet(mood) && !PACE[mood];
+    const still = isQuiet(wanted) && isQuiet(mood) && (!PACE[mood] || (STICK.includes(wanted) && STICK.includes(mood)));
     if (!still) force.set(withTiming(0, { duration: SETTLE_MS, easing: Easing.out(Easing.quad) }));
     const timer = setTimeout(() => setMood(wanted), still ? 0 : SETTLE_MS);
     return () => clearTimeout(timer);
@@ -181,6 +202,10 @@ export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, mute
   useEffect(() => {
     if (tap) squash.set(withSequence(withTiming(1, { duration: 70 }), withSpring(0, { mass: 1, damping: 7, stiffness: 260 })));
   }, [tap, squash]);
+  // El trozo del palo, en el sombrero.
+  useEffect(() => {
+    if (mood === "bonked") squash.set(withSequence(withTiming(2, { duration: 60 }), withSpring(0, { mass: 1, damping: 6, stiffness: 240 })));
+  }, [mood, squash]);
 
   useEffect(() => {
     move.set(0);
@@ -204,6 +229,9 @@ export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, mute
     else if (mood === "cry") x = (m - 0.5) * 0.012;
     else if (mood === "sing") [turn, y] = [(m - 0.5) * 9, -Math.abs(m - 0.5) * 0.03];
     else if (mood === "love") turn = (m - 0.5) * 5;
+    else if (mood === "strain") x = (m - 0.5) * 0.03;
+    else if (mood === "shaken") [x, turn] = [(m - 0.5) * 0.11, (m - 0.5) * 5];
+    else if (mood === "bonked") turn = (m - 0.5) * 16;
     else if (mood === "yawn") tall = 1 + m * 0.04;
     return {
       transform: [

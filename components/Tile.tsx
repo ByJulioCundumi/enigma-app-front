@@ -20,17 +20,20 @@ type Props = {
   height?: number;
   look?: TileLook | TileColors;
   letter?: string;
+  /** Tamaño de la letra; sin él, la mitad del lado corto. */
+  letterSize?: number;
   /** Sin brillo: teclas y letras de la palabra, donde una cara limpia se lee mejor. */
   flat?: boolean;
   children?: ReactNode;
 };
 
 /** Una ficha con su canto y su brillo. La usan las pistas, las casillas, el teclado, las ventanas y los resultados. */
-export default function Tile({ size, height = size, look = "blank", letter, flat, children }: Props) {
+export default function Tile({ size, height = size, look = "blank", letter, letterSize, flat, children }: Props) {
   const { face, edge, ink } = typeof look === "string" ? TILE_LOOKS[look] : look;
   const small = Math.min(size, height);
   const depth = Math.max(3, small * 0.08);
   const radius = Math.min(small * 0.24, 26);
+  const type = letterSize ?? small * 0.5;
   return (
     <View style={{ width: size, height, borderRadius: radius, backgroundColor: edge }}>
       <View style={[styles.face, { height: height - depth, borderRadius: radius, backgroundColor: face }]}>
@@ -39,7 +42,7 @@ export default function Tile({ size, height = size, look = "blank", letter, flat
         {letter !== undefined && (
           <Text
             allowFontScaling={false}
-            style={[styles.letter, { color: ink, fontSize: small * 0.5, lineHeight: small * 0.66 }]}
+            style={[styles.letter, { color: ink, fontSize: type, lineHeight: type * 1.32 }]}
           >
             {letter}
           </Text>

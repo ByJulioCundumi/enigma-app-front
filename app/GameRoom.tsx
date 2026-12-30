@@ -1,8 +1,10 @@
 import { useRouter } from "expo-router";
 import { useEffect, useEffectEvent, useMemo, useRef, useState } from "react";
-import { Animated, BackHandler, StyleSheet, useWindowDimensions, View } from "react-native";
+import { Animated, BackHandler, StyleSheet, useWindowDimensions, View, type ViewInstance } from "react-native";
 
-import GaryRoom, { type GaryCue } from "@/components/GaryRoom";
+import GaryRoom, { ROOM_INSET, type GaryCue } from "@/components/GaryRoom";
+import GaryShot from "@/components/GaryShot";
+import type { GarySide } from "@/components/GaryStage";
 import GameActions from "@/components/GameActions";
 import GameKeyboard, { KeyTray, TRAY_BORDER, TRAY_PADDING, type Key } from "@/components/GameKeyboard";
 import LevelCard, { cardSize } from "@/components/LevelCard";
@@ -12,8 +14,8 @@ import ConfettiRain from "@/components/ConfettiRain";
 import { LoseScreen, WinScreen } from "@/components/ResultScreen";
 import TimeBar from "@/components/TimeBar";
 import TopBar from "@/components/TopBar";
-import { colors, formatLevel, formatTime } from "@/components/theme";
-import WordInputBox, { type ValidationState } from "@/components/WordInputBox";
+import { formatLevel, formatTime } from "@/components/theme";
+import WordInputBox, { WORD_TRAY_SPACE, WordTray, type ValidationState } from "@/components/WordInputBox";
 import { ENERGY_COST, helpPrice, helpStep, levelReward } from "@/data/energy";
 import { BLIND_BONUS } from "@/data/hidden";
 import { spareKeys } from "@/data/hints";
@@ -22,6 +24,8 @@ import { pastTime, triesOf, tryId } from "@/data/tries";
 import { hintsOf, startBoard, usedIn } from "@/data/used";
 import { useAppActive } from "@/hooks/useAppActive";
 import { garySize } from "@/data/garyFit";
+import { landsAt, type Shot, type ShotKind, type Strike } from "@/data/garyShot";
+import { nextGag, type Gag } from "@/data/garyStick";
 import { useArea } from "@/hooks/useArea";
 import { useShareImage } from "@/hooks/useShareImage";
 import { useLevelTimer } from "@/hooks/useLevelTimer";
@@ -148,9 +152,37 @@ export default function GameRoom() {
   const [cue, setCue] = useState<GaryCue | null>(null);
   // En pantallas bajas, una sola: un globo de dos renglones taparía las pistas.
   const garyOnClue = () => gary.about(garyClues(level.clues, hidden, height >= 700));
-  const garyDoes = (what: Pick<GaryCue, "mood" | "line">) => setCue((last) => ({ id: (last?.id ?? 0) + 1, ...what }));
+  const garyDoes = (what: Pick<GaryCue, "mood" | "line" | "patient">) => setCue((last) => ({ id: (last?.id ?? 0) + 1, ...what }));
+  /** Las pistas que lanza o dispara; la última es la de ahora. Con `side` null no puede, y la pista se pone sola, como sin él. */
+  const [shots, setShots] = useState<(Shot & { side: GarySide })[]>([]);
+  const [garySide, setGarySide] = useState<GarySide | null>(null);
+  const lastShot = useRef(0);
+  const lastGag = useRef<Gag | null>(null);
+  const shot = shots.at(-1) ?? null;
+  const strikes = useMemo(() => shots.flatMap(({ id, at, gag }): Strike[] => (gag ? [{ id, at, wait: landsAt("whack", gag), strong: gag !== "miss" }] : [])), [shots]);
+  const edge = useRef<ViewInstance | null>(null);
+  const boxViews = useRef(new Map<number, ViewInstance | null>());
+  const keyViews = useRef(new Map<number, ViewInstance | null>());
+  const clueViews = useRef(new Map<number, ViewInstance | null>());
+  /** Le pide a Gary que lance la pista; dice lo que tardará en llegar, o nada si esta vez no la lanza él. */
+  const garyThrows = (kind: ShotKind, at: number, letter?: string) => {
+    if (!garySide) {
+      setShots([]);
+      return undefined;
+    }
+    const id = ++lastShot.current;
+    const gag = kind === "whack" ? nextGag(lastGag.current, Math.random()) : undefined;
+    if (gag) lastGag.current = gag;
+    setShots((all) => [...all.slice(-3), { id, kind, letter, at, gag, side: garySide }]);
+    return landsAt(kind, gag);
+  };
   /** Reacciona a algo de la partida con un gesto; de vez en cuando, además lo comenta. */
   const garyReacts = (topic: "hint" | "time" | "reveal") => garyDoes(feelsLikeTalking() ? gary.say({ topic }) : { mood: gestureFor(topic) });
+  /** Tras una pista. Si la puso él (`took`: lo que tardó), ese ya es su gesto: a veces, después, lo comenta. */
+  const garyFollows = (topic: "hint" | "reveal", took?: number) => {
+    if (!took) garyReacts(topic);
+    else if (feelsLikeTalking()) garyDoes({ ...gary.say({ topic }), patient: true });
+  };
   /** Las palabras equivocadas de este nivel. */
   const fails = useRef<string[]>([]);
   /** Ante un fallo: un gesto casi siempre; a veces lo comenta (la palabra que escribió, o sin más), se burla con cariño o, si van muchos, anima. */
@@ -265,6 +297,7 @@ export default function GameRoom() {
     countStart(i);
     // Lo que Gary decía era del nivel anterior, o de otro idioma.
     setCue((last) => last && { ...last, stale: true });
+    setShots([]);
     fails.current = [];
     const board = boardFor(i);
     setBoxes(board.boxes);
@@ -409,10 +442,9 @@ export default function GameRoom() {
     if (status !== "playing" || hintDisabled || !dispatch(spendEnergy(hintPrice))) return;
     dispatch(helpBought({ kind: "hint", step: hintStep }));
     playEffect("action");
-    if (canPlace && (spares.length === 0 || Math.random() < 0.5)) placeHint();
-    else removeHint();
+    const thrown = canPlace && (spares.length === 0 || Math.random() < 0.5) ? placeHint() : removeHint();
     setHintsUsed(hintsUsed + 1);
-    garyReacts("hint");
+    garyFollows("hint", thrown);
   };
 
   /** Lo que puso o quitó la pista se guarda: al volver a este nivel estará igual. */
@@ -422,21 +454,24 @@ export default function GameRoom() {
   /** Apaga en el teclado una letra que sobra; si estaba en una casilla, la deja vacía. */
   const removeHint = () => {
     const key = spares[Math.floor(Math.random() * spares.length)];
-    const nextKeys = keys.map((k, i) => (i === key ? { ...k, used: false, removed: true } : k));
+    const wait = garyThrows("sling", key);
+    const nextKeys = keys.map((k, i) => (i === key ? { ...k, used: false, removed: true, wait } : k));
     setKeys(nextKeys);
     keepHints(nextKeys, locked, sources);
     const box = sources.indexOf(key);
-    if (box === -1) return;
+    if (box === -1) return wait;
     setBoxes(boxes.map((l, i) => (i === box ? "" : l)));
     setSources(sources.map((s, i) => (i === box ? null : s)));
     setSelected(box);
     setValidation("idle");
+    return wait;
   };
 
   /** Pone una letra correcta en una casilla al azar y la deja fija. */
   const placeHint = () => {
     const box = wrongBoxes[Math.floor(Math.random() * wrongBoxes.length)];
     const letter = level.letters[box];
+    const wait = garyThrows("toss", box, letter);
     // Si todas las teclas de esa letra están usadas, alguna está en una casilla equivocada: se libera.
     const workingBoxes = [...boxes];
     const workingSources = [...sources];
@@ -468,13 +503,16 @@ export default function GameRoom() {
     setSelected(nextEmpty(box, workingBoxes));
     keepHints(workingKeys, nextLocked, workingSources);
     check(workingBoxes, true);
+    return wait;
   };
 
   const reveal = (clue: number) => {
     if (status !== "playing" || !hidden.includes(clue) || !dispatch(spendEnergy(revealPrice))) return;
     playEffect("action");
+    // La pista se voltea con el golpe de su palo.
+    const struck = garyThrows("whack", clue);
     dispatch(clueRevealed({ language, id: levelId, clue }));
-    garyReacts("reveal");
+    garyFollows("reveal", struck);
   };
 
   const addTime = () => {
@@ -564,8 +602,9 @@ export default function GameRoom() {
   const { ref: cardAreaRef, area: cardArea, onLayout } = useArea();
   // Algo menor que su hueco, para que respire entre el reloj y las casillas.
   const card = cardSize(Math.min(width - 28, 500) * 0.95, cardArea.height * 0.96);
-  /** Ancho útil dentro de los paneles. */
-  const inner = Math.min(width - 28, 520) - 2 * (TRAY_PADDING + TRAY_BORDER);
+  const panel = Math.min(width - 28, 520);
+  /** Ancho útil dentro de la bandeja del teclado. */
+  const inner = panel - 2 * (TRAY_PADDING + TRAY_BORDER);
 
   return (
     <Page
@@ -618,13 +657,17 @@ export default function GameRoom() {
               hidden={status === "solved" ? undefined : hidden}
               onReveal={status === "playing" ? reveal : undefined}
               revealPrice={revealPrice}
+              strikes={strikes}
+              onPlace={(clue, view) => clueViews.current.set(clue, view)}
               width={card.width}
               height={card.height}
             />
           )}
         </View>
-        <View>
+        <View ref={edge}>
           {garyOn && <GaryRoom
+            shot={shot}
+            onReady={setGarySide}
             size={garySize(height)}
             react={(kind) => (kind === "clue" ? garyOnClue() : gary.say({ topic: kind }))}
             typed={boxes.join("")}
@@ -636,19 +679,22 @@ export default function GameRoom() {
             clock={playing && endsAt !== null ? { from: endsAt - timer.clock.total * 1000, total: timer.clock.total * 1000 } : null}
             onTalk={garyTalks}
           />}
-          <View style={styles.answer}>
+          <WordTray state={validation}>
             <WordInputBox
               letters={boxes}
               locked={locked}
               selectedIndex={selected}
               validationState={validation}
-              width={inner}
+              width={panel - WORD_TRAY_SPACE}
               maxSide={short ? 42 : 56}
+              fill
               disabled={status !== "playing"}
               onPressBox={pressBox}
+              onPlace={(box, view) => boxViews.current.set(box, view)}
+              landing={shot?.kind === "toss" ? landsAt("toss") : undefined}
               shakeAnim={shake}
             />
-          </View>
+          </WordTray>
         </View>
         <GameActions
           hintCost={hintPrice}
@@ -667,8 +713,15 @@ export default function GameRoom() {
             maxKeyHeight={short ? 42 : 54}
             disabled={status !== "playing"}
             onPressKey={pressKey}
+            onPlace={(key, view) => keyViews.current.set(key, view)}
           />
         </KeyTray>
+        {shots.map(({ side, ...one }) => (
+          <GaryShot
+            key={one.id} shot={one} side={side} gone={one.id !== shot?.id || status !== "playing"} size={garySize(height)} inset={ROOM_INSET}
+            edge={() => edge.current} target={() => ({ toss: boxViews, sling: keyViews, whack: clueViews })[one.kind].current.get(one.at) ?? null}
+          />
+        ))}
       </View>
     </Page>
   );
@@ -677,9 +730,4 @@ export default function GameRoom() {
 const styles = StyleSheet.create({
   body: { flex: 1, width: "100%", maxWidth: 520, alignSelf: "center" },
   cardArea: { flex: 1, minHeight: 160, alignItems: "center", justifyContent: "center" },
-  // La respuesta, con el mismo marco que el reloj.
-  answer: {
-    paddingVertical: 7, paddingHorizontal: 4, borderRadius: 22, backgroundColor: colors.deck, borderWidth: 1.5,
-    borderColor: colors.deckLine,
-  },
 });

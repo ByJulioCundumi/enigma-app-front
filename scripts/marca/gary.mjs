@@ -106,6 +106,23 @@ const POSES = {
   twirlMore: { ...REST, mood: "picaro", boca: "sonrisa", eyes: [0.7, -0.4], headR: 0.07, over: [[92, -392]] },
   nervous: { ...REST, mood: "asombro", boca: "dientes", eyes: [-0.8, -0.7], headY: 4, sweat: 0.2, over: [[-34, -330], [34, -330]] },
   nervousMore: { ...REST, mood: "asombro", boca: "dientes", eyes: [0.8, -0.7], headY: 7, sweat: 0.3, over: [[-30, -338], [38, -326]] },
+  // Con la pista: lanza la letra a su casilla, o dispara con el tirachinas a la que sobra. El segundo dibujo, ya la soltó.
+  toss: { ...REST, handL: [-152, -470], mood: "picaro", boca: "lado", eyes: [-0.9, 0.7], headR: 0.1, headX: 8, lean: 0.05, gear: "tile" },
+  tossMore: { ...REST, handL: [-184, -350], mood: "feliz", boca: "sonrisa", headR: -0.12, headX: -10, headY: -4, lean: -0.05 },
+  sling: { ...REST, handL: [-158, -346], mood: "picaro", boca: "lado", eyes: [-1, 0.6], headR: -0.06, headX: 6, over: [[74, -318]], gear: "sling" },
+  slingMore: { ...REST, handL: [-164, -350], mood: "feliz", boca: "sonrisa", headR: 0.06, headY: -8, over: [[98, -338]], gear: "slingFree" },
+  // Golpea con un palo la pista oculta. El palo lo pone el juego (GaryShot), que sabe hasta dónde llega; la mano no se mueve.
+  whack: { ...REST, handL: [-142, -440], mood: "picaro", boca: "lado", eyes: [-0.9, -0.8], headR: 0.1, headX: 10, lean: 0.05 },
+  strain: { ...REST, handL: [-142, -440], mood: "gruñon", boca: "dientes", eyes: [-0.7, -0.9], headR: 0.16, headX: 14, headY: 6, lean: 0.09, sweat: 0.2 },
+  strainMore: { ...REST, handL: [-142, -440], mood: "gruñon", boca: "dientes", eyes: [-0.7, -0.9], headR: 0.18, headX: 16, headY: 9, lean: 0.09, sweat: 0.45 },
+  shaken: { ...REST, handL: [-142, -440], mood: "asombro", boca: "dientes", eyes: [-0.5, 0.4], headR: -0.09, headX: -9, headY: -4 },
+  shakenMore: { ...REST, handL: [-142, -440], mood: "asombro", boca: "ola", eyes: [0.5, -0.4], headR: 0.09, headX: 9, headY: 4 },
+  snapped: { ...REST, handL: [-142, -440], mood: "asombro", boca: "recta", eyes: [-0.3, -1], headR: -0.05, headY: -8 },
+  bonked: { ...REST, mood: "ko", boca: "ola", headR: -0.12, headY: 12, prop: "stars" },
+  bonkedMore: { ...REST, mood: "ko", boca: "ola", headR: 0.06, headY: 12, prop: "starsMore" },
+  missed: { ...REST, handL: [-142, -440], mood: "asombro", boca: "recta", eyes: [-1, 0.2], headR: -0.04, headY: -6 },
+  missedMore: { ...REST, handL: [-142, -440], mood: "asombro", boca: "triste", eyes: [0.1, 0.3], headR: 0.05, headY: -2 },
+  whackMore: { ...REST, handL: [-142, -440], mood: "feliz", boca: "sonrisa", headR: -0.1, headX: -4, headY: -6, lean: -0.05 },
 };
 
 /** Lo que acompaña a la cara, en las medidas de su cabeza (el centro es 0, 0; el sombrero acaba en -196). */
@@ -114,7 +131,11 @@ const note = (g, x, y, k = 1) => { const c = C.gold; line(g, [[x + 13 * k, y], [
 const tear = (g, s, y, k) => shape(g, (g) => { g.moveTo(s * 62, y - 26 * k); g.quadraticCurveTo(s * 62 + 24 * k, y + 8 * k, s * 62, y + 20 * k); g.quadraticCurveTo(s * 62 - 24 * k, y + 8 * k, s * 62, y - 26 * k); }, "#8fd3ff", { line: 6 });
 const bulb = (g, on) => { const x = -146, y = -128; if (on) for (let i = 0; i < 7; i++) { const a = Math.PI * (0.75 + i / 4); line(g, [[x + Math.cos(a) * 52, y + Math.sin(a) * 52], [x + Math.cos(a) * 68, y + Math.sin(a) * 68]], 9, C.gold); }
   shape(g, (g) => g.rect(x - 14, y + 26, 28, 24), "#9fb0d8", { line: 7 }); shape(g, ell(x, y, 36, 36), on ? C.gold : "#fff3c4", { line: 8 }); };
+// Las estrellas que ve al recibir el golpe, dando vueltas alrededor del sombrero: las de atrás, más pequeñas.
+const star = (g, x, y, r) => shape(g, (g) => { for (let i = 0; i < 10; i++) { const a = Math.PI * i / 5 - Math.PI / 2, k = i % 2 ? r * 0.48 : r; g[i ? "lineTo" : "moveTo"](x + Math.cos(a) * k, y + Math.sin(a) * k); } g.closePath(); }, C.gold, { line: 7 });
+const stars = (g, turn) => { for (const i of [0, 1, 2, 3]) { const a = turn + i * Math.PI / 2; star(g, Math.cos(a) * 146, -96 + Math.sin(a) * 34, 25 + Math.sin(a) * 6); } };
 const PROPS = {
+  stars: (g) => stars(g, 0.2), starsMore: (g) => stars(g, 0.95),
   glasses: (g) => { line(g, [[-118, -14], [118, -14]], 13); for (const s of [-1, 1]) shape(g, (g) => { g.moveTo(s * 6, -26); g.lineTo(s * 88, -26); g.quadraticCurveTo(s * 92, 34, s * 48, 34); g.quadraticCurveTo(s * 10, 34, s * 6, -26); }, "#1b2a6b", { line: 8, shade: (g) => { g.fillStyle = "rgba(255,255,255,.4)"; g.beginPath(); g.moveTo(s * 47 - 24, -30); g.lineTo(s * 47 - 4, -30); g.lineTo(s * 47 - 26, 40); g.lineTo(s * 47 - 46, 40); g.fill(); } }); },
   hearts: (g) => { D.heart(g, -150, -120, 40, { r: -0.2 }); D.heart(g, 156, -40, 30, { r: 0.2 }); },
   heartsUp: (g) => { D.heart(g, -152, -146, 46, { r: 0.1 }); D.heart(g, 158, -72, 36, { r: -0.1 }); },
@@ -123,6 +144,26 @@ const PROPS = {
   bulb: (g) => bulb(g, false), bulbOn: (g) => bulb(g, true),
   tears: (g) => { for (const s of [-1, 1]) { tear(g, s, 52, 1); } },
   tearsMore: (g) => { for (const s of [-1, 1]) { tear(g, s, 38, 0.8); tear(g, s * 1.25, 84, 1.1); } },
+};
+// Lo que lleva en la mano izquierda (x, y); la derecha (a, b) tira de la goma.
+const slingshot = (g, x, y, a, b, taut) => {
+  const wood = "#b9793a", tips = [[x - 34, y - 44], [x + 14, y - 62]], fork = [x - 4, y - 18];
+  const bands = tips.map((tip) => (taut ? [tip, [a, b]] : [tip, [x + 6, y - 22, x + 20, y - 34]]));
+  const back = (i) => { line(g, bands[i], 13, C.ink); line(g, bands[i], 6, "#ff7a5c"); };
+  back(1);
+  for (const [w, c] of [[25, C.ink], [12, wood]]) { line(g, [[x + 6, y + 30], fork], w, c); for (const tip of tips) line(g, [fork, tip], w, c); }
+  back(0);
+  shape(g, ell(x, y + 8, 17, 15), C.skin, { line: 7 });
+  if (taut) { shape(g, ell(a - 12, b - 2, 13, 13), C.gold, { line: 7 }); }
+};
+const GEAR = {
+  tile: (g, x, y) => {
+    g.save(); g.translate(x - 6, y - 34); g.rotate(-0.22);
+    shape(g, (g) => g.roundRect(-34, -34, 68, 68, 17), "#d48700", { line: 8 }); shape(g, (g) => g.roundRect(-34, -34, 68, 59, 17), C.gold, { line: 0 });
+    g.restore(); shape(g, ell(x, y + 4, 17, 15), C.skin, { line: 7 });
+  },
+  sling: (g, x, y, a, b) => slingshot(g, x, y, a, b, true),
+  slingFree: (g, x, y) => slingshot(g, x, y, 0, 0, false),
 };`;
 
 const PAGE = `<!doctype html><script type="module">
@@ -146,6 +187,7 @@ window.draw = async (pose) => {
     }
     line(g, [[s * 46, -296], [out[0], out[1] + 26, x, y]], 13); shape(g, ell(x, y, r, r * 0.9), C.skin, { line: 7 });
   }
+  GEAR[pose.gear]?.(g, ...pose.handL, ...(over[0] ?? []));
   if (pose.finger?.[0] === "LR") {
     // Las palmas hacia arriba.
     for (const [s, [x, y]] of [[-1, pose.handL], [1, pose.handR]]) shape(g, ell(x + s * 8, y, 25, 12), C.skin, { line: 7 });

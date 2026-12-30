@@ -13,9 +13,6 @@ export const colors = {
   tray: "#07124a8c",
   /** Huecos vacíos (casillas, teclas usadas, barra del reloj). */
   hole: "#050d3ab3",
-  /** Los mandos de la partida (reloj, palabra y teclado): un añil oscuro con borde lila, sobre el violeta. */
-  deck: "#1d0a66b3",
-  deckLine: "#cdb8ff59",
   line: "#ffffff24",
   blue: "#3f86ff",
   blueEdge: "#1f4fc9",

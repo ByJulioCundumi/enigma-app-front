@@ -3,7 +3,7 @@ import { StyleSheet } from "react-native";
 
 import { ENERGY_COST } from "@/data/energy";
 import { CHATTER_MS, GREET_AGAIN_MS, greeting, hasMoved, mayMove, readingTime } from "@/data/gary";
-import { HOME_REST } from "@/data/garyFit";
+import { LOW_REST, PEEK_REST } from "@/data/garyFit";
 import { useAppActive } from "@/hooks/useAppActive";
 import { useGary, type Spoken } from "@/hooks/useGary";
 import { useGaryTaps } from "@/hooks/useGaryTaps";
@@ -20,7 +20,7 @@ const BUBBLE_MS = 4200;
 const HANDS_REST = 0.89;
 const HANDS: readonly GaryMood[] = ["think", "pointUp", "pointDown", "hat", "twirl", "clap", "yawn"];
 /** Callado, mira lo que hay en la pantalla (el logo, las pistas del tablero, el botón de jugar y a ti) y a veces lo señala. A la larga se duerme un rato. */
-const LOOKS: readonly { mood: GaryMood; ms: number }[] = [
+const LOOKS: readonly { mood: GaryMood; ms: number; /** Agachado, solo hasta los ojos. */ low?: boolean }[] = [
   { mood: "lookUp", ms: 2600 },
   { mood: "lookLeft", ms: 2800 },
   { mood: "lookDown", ms: 2400 },
@@ -33,6 +33,7 @@ const LOOKS: readonly { mood: GaryMood; ms: number }[] = [
   { mood: "lookDown", ms: 2400 },
   { mood: "lookLeft", ms: 2800 },
   { mood: "pointUp", ms: 2100 },
+  { mood: "lookUp", ms: 2400, low: true },
   { mood: "hat", ms: 1900 },
   { mood: "lookDown", ms: 2400 },
   { mood: "yawn", ms: 1700 },
@@ -59,7 +60,7 @@ type Props = {
 
 /**
  * Gary en el inicio, asomado por detrás del tablero: saluda al llegar, conversa si nadie hace nada y
- * reacciona cuando lo tocan. Mientras calla se queda asomado hasta los ojos, mirando lo que hay en la pantalla.
+ * reacciona cuando lo tocan. Mientras calla se queda asomado hasta el bigote, mirando lo que hay en la pantalla.
  */
 export default function GaryHome({ size, completed, delay, busy, onRise }: Props) {
   const dispatch = useAppDispatch();
@@ -138,13 +139,13 @@ export default function GaryHome({ size, completed, delay, busy, onRise }: Props
 
   const said = taps.mood ? taps.line : line;
   const low = size < 94;
-  const rest = said || taps.mood ? 1 : HANDS.includes(mood) ? HANDS_REST : HOME_REST;
+  const rest = said || taps.mood ? 1 : HANDS.includes(mood) ? HANDS_REST : LOOKS[look].low && !strolling ? LOW_REST : PEEK_REST;
   const free = !said && !taps.mood;
   const walking = free && strolling === "walk";
   const hidden = free && strolling === "sneak";
   // Antes de hablar o de otra cosa, llega adonde iba.
   const now = useTurns({ mood: taps.mood ?? mood, line: said, rest, side, walking, hidden }, `${taps.mood ?? mood} ${said ?? ""} ${rest} ${side} ${walking} ${hidden}`, walking ? WALK_MS : 0);
-  const raised = now.rest > HOME_REST && !taps.hiding;
+  const raised = now.rest > PEEK_REST && !taps.hiding;
   useEffect(() => {
     onRise(raised);
     return () => onRise(false);
