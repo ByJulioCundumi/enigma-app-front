@@ -1,8 +1,8 @@
-"""La melodía de Enigma, la misma de los videos de Enigma Shorts (motor/piezas.js, estilo «sigilo»): cuerdas pellizcadas,
-marimba y chasquidos a 120 golpes por minuto; en la menor cuando hay misterio y en do mayor cuando se resuelve.
+"""La melodía de Enigma, la misma de los videos de Enigma Shorts (motor/piezas.js, estilo «sigilo»): cuerdas pellizcadas
+y marimba, sin batería ni bajo, a 120 golpes por minuto; en la menor cuando hay misterio y en do mayor cuando se resuelve.
 - assets/sounds/musicHome.mp3: inicio. Empieza con el misterio y pasa a la parte alegre; se repite sin cortes.
 - assets/sounds/musicWin.mp3: nivel superado. Solo la parte alegre, con más cuerpo; se repite sin cortes.
-- assets/sounds/musicGame.mp3: partida. El misterio sin batería ni maracas, para no mezclarse con los golpes del reloj, y muy
+- assets/sounds/musicGame.mp3: partida. El misterio sin maracas, para no mezclarse con los golpes del reloj, y muy
   bajo: el protagonista es el tic tac (tictac.py).
 - assets/sounds/star1.mp3, star2.mp3, star3.mp3: cada estrella al caer, cada una más aguda.
 - assets/sounds/garyTalk.mp3, garyRead.mp3, garyCheer.mp3, garySad.mp3, garyPanic.mp3, garyHello.mp3, garyLaugh.mp3, garyWow.mp3,
@@ -20,7 +20,7 @@ SR = 48000
 BEAT = 0.5
 # Volumen medio de cada una (dB). En el inicio y al ganar, por debajo de los efectos y sin tapar la voz de Gary; en la partida
 # se oye de fondo, unos 8 dB por debajo del reloj.
-HOME_LEVEL, WIN_LEVEL, GAME_LEVEL = -22, -20.5, -31
+HOME_LEVEL, WIN_LEVEL, GAME_LEVEL = -28, -26.5, -38
 
 # Cuatro compases por vuelta. Misterio: La menor; alegre: Do mayor.
 MINOR = [[57, 60, 64], [57, 60, 64], [50, 53, 57], [52, 56, 59]]
@@ -49,8 +49,8 @@ class Mix:
         both = np.column_stack([wave * level * min(1, 1 - pan), wave * level * min(1, 1 + pan)])
         np.add.at(self.x, i[keep] % self.n, both[keep])
 
-    def pluck(self, at, midi, level, length, bright, pan=0.0):
-        """Cuerda pellizcada (Karplus-Strong), calculada vuelta a vuelta."""
+    def pluck(self, at, midi, level, length, bright, pan=0.0, attack=0.0):
+        """Cuerda pellizcada (Karplus-Strong), calculada vuelta a vuelta. `attack`: segundos que tarda en entrar, para que no golpee."""
         f = hz(midi)
         size = max(2, round(SR / f))
         string, low = np.empty(size), 0.0
@@ -67,6 +67,8 @@ class Mix:
             fresh[-1] = (string[-1] + fresh[0]) * loss
             string = fresh
         wave = np.concatenate(turns)[:total]
+        if attack:
+            wave = wave * np.sin(np.pi / 2 * np.minimum(1, np.arange(total) / (attack * SR))) ** 2
         self.put(at, wave * (1 - np.arange(total) / total) ** 0.6, level * 2, pan)
 
     def marimba(self, at, midi, level, pan=0.0, ring=9.0):
@@ -116,20 +118,16 @@ class Mix:
 
 
 def song(parts, name, loudness):
-    """`parts`: una letra por vuelta de cuatro compases: m misterio, s misterio sin batería, t igual y sin maracas, a alegre, A alegre con más cuerpo."""
+    """`parts`: una letra por vuelta de cuatro compases: m misterio, s misterio más suave, t igual y sin maracas, a alegre, A alegre con más cuerpo."""
     mix = Mix(len(parts) * 16 * BEAT, loop=True)
     for b in range(len(parts) * 16):
         part, bar, at = parts[b // 16], b // 4 % 4, b * BEAT
         happy, soft, full = part in "aA", part in "st", part == "A"
         chord = (MAJOR if happy else MINOR)[bar]
         tune = (MAJOR_TUNE if happy else MINOR_TUNE)[bar]
-        mix.pluck(at, chord[2 if b % 2 else 0] - 24, 0.34, 0.5, 0.35)
-        if not soft:
-            mix.kick(at, 0.12 if b % 2 else 0.34)
-            if b % 2:
-                mix.snap(at, 0.2)
+        # Sin batería ni bajo: un golpe grave en cada pulso cansaba («tun, tun, tun»). El acorde, suave y entre pulsos.
         for n in chord:
-            mix.pluck(at + BEAT / 2, n + 12, 0.05 if soft else 0.09, 0.22, 0.8, (n % 3 - 1) * 0.4)
+            mix.pluck(at + BEAT / 2, n + 12, 0.035 if soft else 0.055, 0.22, 0.45, (n % 3 - 1) * 0.4, attack=0.012)
         for k in range(2):
             if part != "t":
                 mix.shaker(at + k * BEAT / 2, 0.07 if k else 0.04)
