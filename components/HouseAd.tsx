@@ -1,12 +1,12 @@
 import { LinearGradient } from "expo-linear-gradient";
 import { useEffect, useState } from "react";
-import { Image, Modal, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from "react-native";
+import { Image, Modal, Pressable, ScrollView, StyleSheet, View } from "react-native";
 import Animated, { FadeIn, ZoomIn } from "react-native-reanimated";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { AD_REWARD } from "@/data/energy";
 import { useBottomSpace } from "@/hooks/useBottomSpace";
 import { useAppActive } from "@/hooks/useAppActive";
+import { useInsets, useScreen } from "@/hooks/useScreen";
 import { useText } from "@/i18n/useText";
 import { playEffect } from "@/services/sound";
 import { closeHouseAd } from "@/store/actions";
@@ -16,6 +16,7 @@ import Icon from "./Icon";
 import { TileWall } from "./Page";
 import PlanCompare from "./PlanCompare";
 import PlusOffer from "./PlusOffer";
+import Scaled from "./Scaled";
 import Txt from "./Txt";
 import { colors, gradients } from "./theme";
 
@@ -37,11 +38,11 @@ export default function HouseAd() {
 function HouseAdScreen({ kind }: { kind: HouseAdKind }) {
   const t = useText();
   const dispatch = useAppDispatch();
-  const insets = useSafeAreaInsets();
+  const insets = useInsets();
   const bottomSpace = useBottomSpace();
   const active = useAppActive();
   // En pantallas bajas el logo cede sitio a la comparación.
-  const logo = useWindowDimensions().height < 760 ? 190 : 270;
+  const logo = useScreen().height < 760 ? 190 : 270;
   const total = SECONDS[kind];
   const [left, setLeft] = useState<number>(total);
   const done = left === 0;
@@ -67,62 +68,64 @@ function HouseAdScreen({ kind }: { kind: HouseAdKind }) {
 
   return (
     <Modal visible transparent animationType="fade" statusBarTranslucent navigationBarTranslucent onRequestClose={close}>
-      <Animated.View entering={FadeIn.duration(180)} style={styles.screen} accessibilityViewIsModal>
-        <LinearGradient colors={gradients.home} locations={[0, 0.35, 0.7, 1]} style={StyleSheet.absoluteFill} />
-        <TileWall />
-        <View style={[styles.top, { paddingTop: Math.max(insets.top, 14) }]}>
-          <View style={styles.adTag}>
-            <Txt style={styles.adTagText}>{t("adLabel")}</Txt>
-          </View>
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel={done ? t("close") : `${left}`}
-            accessibilityState={{ disabled: !done }}
-            disabled={!done}
-            hitSlop={10}
-            onPress={close}
-            style={[styles.timer, done && styles.timerDone]}
-          >
-            {done ? <Icon name="close" size={20} color={colors.navy} /> : <Txt style={styles.timerText}>{left}</Txt>}
-          </Pressable>
-        </View>
-
-        <ScrollView contentContainerStyle={[styles.content, { paddingBottom: bottomSpace + 8 }]}>
-          <Animated.View entering={ZoomIn.delay(80).springify()}>
-            <Image
-              source={require("@/assets/images/logo.webp")}
-              style={{ width: logo, height: logo * LOGO_RATIO }}
-              resizeMode="contain"
-              fadeDuration={0}
-            />
-          </Animated.View>
-          <View style={styles.heading}>
-            <Txt style={styles.title}>{t("houseTitle")}</Txt>
-            <Txt style={styles.pitch}>{t("vipSubtitle")}</Txt>
-          </View>
-          <View style={styles.offer}>
-            <PlanCompare />
-          </View>
-          <View style={styles.offer}>
-            <PlusOffer onPress={buy} />
-          </View>
-
-          <View style={styles.progressBox}>
-            <View style={styles.progress}>
-              <View style={[styles.fill, { width: `${((total - left) / total) * 100}%` }]} />
+      <Scaled>
+        <Animated.View entering={FadeIn.duration(180)} style={styles.screen} accessibilityViewIsModal>
+          <LinearGradient colors={gradients.home} locations={[0, 0.35, 0.7, 1]} style={StyleSheet.absoluteFill} />
+          <TileWall />
+          <View style={[styles.top, { paddingTop: Math.max(insets.top, 14) }]}>
+            <View style={styles.adTag}>
+              <Txt style={styles.adTagText}>{t("adLabel")}</Txt>
             </View>
-            <Txt style={[styles.progressText, done && rewarded && styles.earned]}>
-              {rewarded
-                ? done
-                  ? t("rewardReady", { n: AD_REWARD })
-                  : t("rewardIn", { n: left })
-                : done
-                  ? t("canClose")
-                  : t("closeIn", { n: left })}
-            </Txt>
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={done ? t("close") : `${left}`}
+              accessibilityState={{ disabled: !done }}
+              disabled={!done}
+              hitSlop={10}
+              onPress={close}
+              style={[styles.timer, done && styles.timerDone]}
+            >
+              {done ? <Icon name="close" size={20} color={colors.navy} /> : <Txt style={styles.timerText}>{left}</Txt>}
+            </Pressable>
           </View>
-        </ScrollView>
-      </Animated.View>
+
+          <ScrollView contentContainerStyle={[styles.content, { paddingBottom: bottomSpace + 8 }]}>
+            <Animated.View entering={ZoomIn.delay(80).springify()}>
+              <Image
+                source={require("@/assets/images/logo.webp")}
+                style={{ width: logo, height: logo * LOGO_RATIO }}
+                resizeMode="contain"
+                fadeDuration={0}
+              />
+            </Animated.View>
+            <View style={styles.heading}>
+              <Txt style={styles.title}>{t("houseTitle")}</Txt>
+              <Txt style={styles.pitch}>{t("vipSubtitle")}</Txt>
+            </View>
+            <View style={styles.offer}>
+              <PlanCompare />
+            </View>
+            <View style={styles.offer}>
+              <PlusOffer onPress={buy} />
+            </View>
+
+            <View style={styles.progressBox}>
+              <View style={styles.progress}>
+                <View style={[styles.fill, { width: `${((total - left) / total) * 100}%` }]} />
+              </View>
+              <Txt style={[styles.progressText, done && rewarded && styles.earned]}>
+                {rewarded
+                  ? done
+                    ? t("rewardReady", { n: AD_REWARD })
+                    : t("rewardIn", { n: left })
+                  : done
+                    ? t("canClose")
+                    : t("closeIn", { n: left })}
+              </Txt>
+            </View>
+          </ScrollView>
+        </Animated.View>
+      </Scaled>
     </Modal>
   );
 }

@@ -1,6 +1,8 @@
 import { useLayoutEffect, useRef, useState } from "react";
 import type { LayoutChangeEvent, ViewInstance } from "react-native";
 
+import { useScreen } from "./useScreen";
+
 type Area = { width: number; height: number };
 
 /**
@@ -9,6 +11,7 @@ type Area = { width: number; height: number };
  */
 export const useArea = () => {
   const ref = useRef<ViewInstance | null>(null);
+  const { scale } = useScreen();
   const [area, setArea] = useState<Area>({ width: 0, height: 0 });
 
   const update = ({ width, height }: Area) =>
@@ -16,7 +19,9 @@ export const useArea = () => {
 
   useLayoutEffect(() => {
     const rect = ref.current?.getBoundingClientRect();
-    if (rect) update(rect);
+    // El rectángulo viene ya ampliado; `onLayout`, no.
+    if (rect) update({ width: rect.width / scale, height: rect.height / scale });
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- solo al montar: después avisa `onLayout`.
   }, []);
 
   return { ref, area, onLayout: (e: LayoutChangeEvent) => update(e.nativeEvent.layout) };

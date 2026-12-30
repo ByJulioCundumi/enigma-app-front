@@ -3,20 +3,21 @@ import { Image, Pressable, StyleSheet, View, type StyleProp, type ViewStyle } fr
 import Animated, {
   cancelAnimation, Easing, FadeOut, useAnimatedStyle, useSharedValue, withDelay, withRepeat, withSequence, withSpring, withTiming, ZoomIn,
 } from "react-native-reanimated";
-import Svg, { Path } from "react-native-svg";
+import { Path } from "react-native-svg";
 
 import { LAUNCH_MS } from "@/data/garyShot";
 import { hushVoice, playEffect, type Effect } from "@/services/sound";
 import { useAppSelector } from "@/store/store";
 import Txt from "./Txt";
 import { cloudPath, puffPath } from "./cloud";
+import Svg from "./SharpSvg";
 import { colors } from "./theme";
 
 /** Los dibuja el mismo código de los videos (scripts/marca/gary.mjs): boca cerrada y boca abierta. */
 const POSES = {
   idle: [require("@/assets/images/gary/idle.webp"), require("@/assets/images/gary/blink.webp")],
   wink: [require("@/assets/images/gary/wink.webp"), require("@/assets/images/gary/blink.webp")],
-  nap: [require("@/assets/images/gary/blink.webp"), require("@/assets/images/gary/blink.webp")],
+  nap: [require("@/assets/images/gary/doze.webp"), require("@/assets/images/gary/dozeMore.webp")],
   think: [require("@/assets/images/gary/think.webp"), require("@/assets/images/gary/thinkBlink.webp")],
   lookUp: [require("@/assets/images/gary/lookUp.webp"), require("@/assets/images/gary/lookUpBlink.webp")],
   lookDown: [require("@/assets/images/gary/lookDown.webp"), require("@/assets/images/gary/lookDownBlink.webp")],
@@ -57,11 +58,29 @@ const POSES = {
   bonked: [require("@/assets/images/gary/bonked.webp"), require("@/assets/images/gary/bonkedMore.webp")],
   missed: [require("@/assets/images/gary/missed.webp"), require("@/assets/images/gary/missedMore.webp")],
   whacked: [require("@/assets/images/gary/whackMore.webp"), require("@/assets/images/gary/whackMore.webp")],
+  // Callado en el inicio.
+  lookRight: [require("@/assets/images/gary/lookRight.webp"), require("@/assets/images/gary/lookRightBlink.webp")],
+  glance: [require("@/assets/images/gary/glance.webp"), require("@/assets/images/gary/glanceMore.webp")],
+  amazed: [require("@/assets/images/gary/amazed.webp"), require("@/assets/images/gary/amazedBlink.webp")],
+  grin: [require("@/assets/images/gary/grin.webp"), require("@/assets/images/gary/grinMore.webp")],
+  groove: [require("@/assets/images/gary/groove.webp"), require("@/assets/images/gary/grooveMore.webp")],
+  dance: [require("@/assets/images/gary/dance.webp"), require("@/assets/images/gary/danceMore.webp")],
+  inspect: [require("@/assets/images/gary/inspect.webp"), require("@/assets/images/gary/inspectMore.webp")],
+  scratch: [require("@/assets/images/gary/scratch.webp"), require("@/assets/images/gary/scratchMore.webp")],
+  drum: [require("@/assets/images/gary/drum.webp"), require("@/assets/images/gary/drumMore.webp")],
+  stretch: [require("@/assets/images/gary/stretch.webp"), require("@/assets/images/gary/stretchMore.webp")],
+  shades: [require("@/assets/images/gary/shades.webp"), require("@/assets/images/gary/shadesMore.webp")],
+  adore: [require("@/assets/images/gary/adore.webp"), require("@/assets/images/gary/adoreMore.webp")],
+  spark: [require("@/assets/images/gary/spark.webp"), require("@/assets/images/gary/sparkMore.webp")],
+  peekaboo: [require("@/assets/images/gary/peekaboo.webp"), require("@/assets/images/gary/peekabooMore.webp")],
+  phew: [require("@/assets/images/gary/phew.webp"), require("@/assets/images/gary/phewMore.webp")],
 };
 export type GaryMood = keyof typeof POSES;
 
 /** Callado, mirando a un sitio u otro: parpadea. Con las manos ocupadas (señala, aplaude, saluda con el sombrero…), las mueve. */
-const QUIET = ["wink", "nap", "think", "idle", "lookUp", "lookDown", "lookLeft", "pointUp", "pointDown", "clap", "hat", "twirl", "nervous", "toss", "sling", "whack", "strain", "shaken", "snapped", "bonked", "missed", "whacked"] as const;
+const QUIET = ["wink", "nap", "think", "idle", "lookUp", "lookDown", "lookLeft", "pointUp", "pointDown", "clap", "hat", "twirl", "nervous", "toss", "sling", "whack", "strain", "shaken", "snapped", "bonked", "missed", "whacked",
+  "lookRight", "glance", "amazed", "grin", "groove", "dance", "inspect", "scratch", "drum", "stretch", "shades", "adore", "spark", "peekaboo", "phew",
+] as const;
 type QuietMood = (typeof QUIET)[number];
 /** Los gestos con los que puede hablar. */
 export type SpokenMood = Exclude<GaryMood, QuietMood>;
@@ -96,13 +115,15 @@ const SETTLE_MS = 140;
 const PANIC_EVERY_MS = 3600;
 /** Cómo se mueve en cada gesto: lo que dura media vuelta. En los demás, solo respira. */
 const PACE: Partial<Record<GaryMood, number>> = {
-  cheer: 190, panic: 45, laugh: 85, angry: 60, dizzy: 420, idea: 190, clap: 170, nervous: 50, cry: 80, sing: 400, love: 620, yawn: 1500, strain: 45, shaken: 38, bonked: 300,
+  cheer: 190, panic: 45, laugh: 85, angry: 60, dizzy: 420, idea: 190, clap: 170, nervous: 50, cry: 80, sing: 400, love: 620, yawn: 1500, groove: 520, dance: 340, adore: 620, strain: 45, shaken: 38, bonked: 300,
 };
 const BREATH_MS = 1100;
 const BLINK_EVERY_MS = 3200;
 const BLINK_MS = 130;
 /** Callado con las manos ocupadas: lo que tardan en ir, y en volver. */
-const HANDS_MS: Partial<Record<GaryMood, number>> = { pointUp: 260, pointDown: 260, clap: 170, hat: 620, twirl: 240, nervous: 300, strain: 60, shaken: 60, bonked: 130, missed: 260 };
+const HANDS_MS: Partial<Record<GaryMood, number>> = { pointUp: 260, pointDown: 260, clap: 170, hat: 620, twirl: 240, nervous: 300, strain: 60, shaken: 60, bonked: 130, missed: 260,
+  nap: 1100, glance: 800, grin: 460, groove: 520, dance: 340, inspect: 900, scratch: 170, drum: 200, stretch: 900, shades: 650, adore: 620, spark: 560, peekaboo: 850, phew: 430,
+};
 
 /** Lanza una vez y se queda así: no va y viene. */
 const ONCE: readonly GaryMood[] = ["toss", "sling"];
@@ -125,11 +146,16 @@ type Props = {
   throws?: number;
   /** Hay algo encima de él: no suena. */
   mute?: boolean;
+  /** Está en el inicio: tiene sus propios gestos callados. */
+  home?: boolean;
 };
 
 /** Lo demás se monta cuando la pantalla ya está puesta. */
 const LOAD_MS = 500;
 const ALL = Object.keys(POSES) as GaryMood[];
+/** Los que solo salen en el inicio o solo fuera de él: en el otro sitio no se cargan, para no gastar memoria. */
+const HOME_ONLY: readonly GaryMood[] = ["nap", "lookRight", "glance", "amazed", "grin", "groove", "dance", "inspect", "scratch", "drum", "stretch", "shades", "adore", "spark", "peekaboo", "phew"];
+const NOT_HOME: readonly GaryMood[] = ["nervous", ...ONCE, ...STICK];
 
 /** Sus sonidos callan mientras sale un anuncio, y con `mute`. */
 const useGarySound = (mute = false) => {
@@ -143,7 +169,7 @@ const useGarySound = (mute = false) => {
  * Gary, el de los videos. Respira y parpadea; contento, salta; con prisa, tiembla. La boca y la voz salen de aquí, sílaba a
  * sílaba: nunca mueve la boca en silencio.
  */
-export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, throws = 0, mute }: Props) {
+export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, throws = 0, mute, home = false }: Props) {
   /** El gesto de ahora: va detrás del que se le pide, porque antes termina el movimiento del anterior. */
   const [mood, setMood] = useState(wanted);
   const [second, setSecond] = useState(false);
@@ -228,7 +254,9 @@ export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, thro
     else if (mood === "nervous") x = (m - 0.5) * 0.012;
     else if (mood === "cry") x = (m - 0.5) * 0.012;
     else if (mood === "sing") [turn, y] = [(m - 0.5) * 9, -Math.abs(m - 0.5) * 0.03];
-    else if (mood === "love") turn = (m - 0.5) * 5;
+    else if (mood === "love" || mood === "adore") turn = (m - 0.5) * 5;
+    else if (mood === "groove") [turn, y] = [(m - 0.5) * 6, -Math.abs(m - 0.5) * 0.03];
+    else if (mood === "dance") [turn, y] = [(m - 0.5) * 8, -Math.abs(m - 0.5) * 0.06];
     else if (mood === "strain") x = (m - 0.5) * 0.03;
     else if (mood === "shaken") [x, turn] = [(m - 0.5) * 0.11, (m - 0.5) * 5];
     else if (mood === "bonked") turn = (m - 0.5) * 16;
@@ -247,7 +275,7 @@ export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, thro
     const timer = setTimeout(() => setLoaded(true), LOAD_MS);
     return () => clearTimeout(timer);
   }, []);
-  const drawn = loaded ? ALL : [mood];
+  const drawn = loaded ? ALL.filter((name) => name === mood || !(home ? NOT_HOME : HOME_ONLY).includes(name)) : [mood];
   return (
     <Animated.View style={[{ width: size, height: size, transformOrigin: "bottom" }, style]} pointerEvents="none">
       {drawn.map((name) =>

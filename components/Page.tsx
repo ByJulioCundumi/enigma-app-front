@@ -1,7 +1,6 @@
 import { LinearGradient } from "expo-linear-gradient";
 import { memo, useEffect, useMemo, type ReactNode } from "react";
 import { StyleSheet, View } from "react-native";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Animated, {
   cancelAnimation, Easing, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
 } from "react-native-reanimated";
@@ -9,7 +8,9 @@ import Svg from "react-native-svg";
 
 import { useBottomSpace } from "@/hooks/useBottomSpace";
 import { useFrame } from "@/hooks/useFrame";
+import { useInsets } from "@/hooks/useScreen";
 import { BlurredQuestions, questionAt } from "./Questions";
+import Scaled from "./Scaled";
 import { colors, gradients } from "./theme";
 
 type Props = {
@@ -20,26 +21,28 @@ type Props = {
 
 /** Fondo azul con la pared de «?» y márgenes seguros. `overlay` cubre la pantalla entera. */
 export default function Page({ children, overlay, look = "game" }: Props) {
-  const insets = useSafeAreaInsets();
+  const insets = useInsets();
   const bottomSpace = useBottomSpace();
   return (
     <View style={styles.root}>
       <LinearGradient colors={gradients[look]} locations={[0, 0.35, 0.7, 1]} style={StyleSheet.absoluteFill} />
-      <TileWall />
-      <View
-        style={[
-          styles.content,
-          {
-            paddingTop: Math.max(insets.top, 14),
-            paddingBottom: bottomSpace,
-            paddingLeft: Math.max(insets.left, 14),
-            paddingRight: Math.max(insets.right, 14),
-          },
-        ]}
-      >
-        {children}
-      </View>
-      {overlay}
+      <Scaled>
+        <TileWall />
+        <View
+          style={[
+            styles.content,
+            {
+              paddingTop: Math.max(insets.top, 14),
+              paddingBottom: bottomSpace,
+              paddingLeft: Math.max(insets.left, 14),
+              paddingRight: Math.max(insets.right, 14),
+            },
+          ]}
+        >
+          {children}
+        </View>
+        {overlay}
+      </Scaled>
     </View>
   );
 }

@@ -24,7 +24,7 @@ const roll = (seed: number, number: number) => {
 /** De cada diez niveles, a cuántos les tocan pistas ocultas en el sorteo. */
 const ODDS = 6;
 /** Como mucho, niveles seguidos sin ninguna: si pasan estos, el siguiente las lleva aunque no le tocaran. */
-export const MAX_WITHOUT = 3;
+export const MAX_WITHOUT = 1;
 
 /**
  * Qué pistas (0 a 3) empiezan ocultas en el nivel `number`: una o dos; si son dos, en diagonal. Cada nivel se sortea por

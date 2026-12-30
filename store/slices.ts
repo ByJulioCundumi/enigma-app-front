@@ -13,6 +13,7 @@ import { diaryOf, gameOf, writeDown, type Diaries, type Played } from "@/data/ga
 import { afterInvite, afterPlay, afterShare, afterSolve, entryOf, freshProgress, habitsOf, replay, type ProgressMap, type Solve } from "@/data/progress";
 import { countTry, keepTime, type Tries } from "@/data/tries";
 import { usedIn, type Used, type UsedHints } from "@/data/used";
+import { NO_REVIEW, type ReviewTrack } from "@/data/review";
 import type { TextKey } from "@/i18n/texts";
 
 export const deviceLanguage = (): LanguageCode => {
@@ -294,6 +295,16 @@ const remindersSlice = createSlice({
   },
 });
 
+/* ---------- Reseña en Google Play ---------- */
+
+const reviewSlice = createSlice({
+  name: "review",
+  initialState: NO_REVIEW,
+  reducers: {
+    reviewAsked: (_, { payload }: PayloadAction<ReviewTrack>) => payload,
+  },
+});
+
 /* ---------- Precio de las ayudas ---------- */
 
 export type HelpKind = "hint" | "time";
@@ -475,6 +486,8 @@ export const { togglePref } = prefsSlice.actions;
 export const prefsReducer = prefsSlice.reducer;
 export const { setReminders, remindersAsked, homeSeen } = remindersSlice.actions;
 export const remindersReducer = remindersSlice.reducer;
+export const { reviewAsked } = reviewSlice.actions;
+export const reviewReducer = reviewSlice.reducer;
 export const { unlockVip, revokeVip } = vipSlice.actions;
 export const { openModal, closeModal, setVipPrice, setStoreMessage, setStoreBusy, setPrivacyOptions, setAdShowing, restartAdClock, setHouseAd, setPackPrices, setCloud,
   setCloudBusy, setCloudAhead, setCloudSync, setCloudMessage, setCloudPlayer, setCloudConflict, achievementsUnlocked, unlockedSeen, setOnline } =

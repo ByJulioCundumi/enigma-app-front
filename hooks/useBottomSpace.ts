@@ -1,5 +1,6 @@
 import { Platform } from "react-native";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
+
+import { useInsets } from "./useScreen";
 
 /** Margen inferior en Android: algo más que a los lados, para que el teclado no quede pegado al borde. */
 const ANDROID_SPACE = 40;
@@ -11,6 +12,6 @@ const EDGE = 14;
  * teléfonos siguen informando de su alto (48 en un Samsung A13) y el hueco cambiaba de uno a otro: se usa uno fijo.
  */
 export const useBottomSpace = () => {
-  const { bottom } = useSafeAreaInsets();
+  const { bottom } = useInsets();
   return Platform.OS === "android" ? ANDROID_SPACE : Math.max(bottom, EDGE);
 };

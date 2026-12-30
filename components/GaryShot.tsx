@@ -4,6 +4,7 @@ import Animated, { Easing, useAnimatedStyle, useSharedValue, withDelay, withTimi
 
 import { FLIGHT_MS, HANDS, LAUNCH_MS, pathAt, type Shot, type Spot } from "@/data/garyShot";
 import { FALL_MS, HIT_MS, POKE_MS, STICK_MS, SWING_MS, touchAt, TUGS, type Gag } from "@/data/garyStick";
+import { useScreen } from "@/hooks/useScreen";
 import { playEffect, type Effect } from "@/services/sound";
 import GaryBurst from "./GaryBurst";
 import type { GarySide } from "./GaryStage";
@@ -24,10 +25,10 @@ type Props = {
   gone: boolean;
 };
 
-/** Una medida de la pantalla, contada desde la esquina de `layer`. */
-const within = (view: ViewInstance, layer: ViewInstance) => {
+/** Una medida de la pantalla, contada desde la esquina de `layer` y sin la ampliación de las tabletas. */
+const within = (view: ViewInstance, layer: ViewInstance, scale: number) => {
   const a = view.getBoundingClientRect(), b = layer.getBoundingClientRect();
-  return { x: a.x - b.x, y: a.y - b.y, width: a.width, height: a.height };
+  return { x: (a.x - b.x) / scale, y: (a.y - b.y) / scale, width: a.width / scale, height: a.height / scale };
 };
 
 /**
@@ -35,6 +36,7 @@ const within = (view: ViewInstance, layer: ViewInstance) => {
  * la tecla que sobra; o el palo con el que golpea la pista oculta. Va por encima de todo y no se puede tocar. Al llegar desaparece: lo demás lo hacen la casilla y la tecla.
  */
 export default function GaryShot({ shot, side, size, inset, edge, target, gone }: Props) {
+  const { scale } = useScreen();
   const [layer, setLayer] = useState<ViewInstance | null>(null);
   const [way, setWay] = useState<{ from: Spot; to: Spot; hat: Spot; width: number; height: number; /** Cuándo sale el palo. */ start: number } | null>(null);
   const [landed, setLanded] = useState(false);
@@ -45,7 +47,7 @@ export default function GaryShot({ shot, side, size, inset, edge, target, gone }
   const aimed = useEffectEvent((start: number) => {
     const border = edge(), aim = target();
     if (!layer || !border || !aim) return;
-    const line = within(border, layer), goal = within(aim, layer), hand = HANDS[shot.kind];
+    const line = within(border, layer, scale), goal = within(aim, layer, scale), hand = HANDS[shot.kind];
     const corner = side === "left" ? line.x + inset : line.x + line.width - inset - size;
     setWay({
       start,

@@ -1,10 +1,11 @@
 import { useEffect } from "react";
 import { StyleSheet } from "react-native";
 import Animated, { Easing, useAnimatedStyle, useSharedValue, withDelay, withTiming, type SharedValue } from "react-native-reanimated";
-import Svg, { Path } from "react-native-svg";
+import { Path } from "react-native-svg";
 
 import type { Spot } from "@/data/garyShot";
 import Star from "./Star";
+import Svg from "./SharpSvg";
 import { colors } from "./theme";
 
 const SIZE = 118;

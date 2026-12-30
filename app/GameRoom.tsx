@@ -1,6 +1,6 @@
 import { useRouter } from "expo-router";
 import { useEffect, useEffectEvent, useMemo, useRef, useState } from "react";
-import { Animated, BackHandler, StyleSheet, useWindowDimensions, View, type ViewInstance } from "react-native";
+import { Animated, BackHandler, StyleSheet, View, type ViewInstance } from "react-native";
 
 import GaryRoom, { ROOM_INSET, type GaryCue } from "@/components/GaryRoom";
 import GaryShot from "@/components/GaryShot";
@@ -26,6 +26,7 @@ import { useAppActive } from "@/hooks/useAppActive";
 import { garySize } from "@/data/garyFit";
 import { landsAt, type Shot, type ShotKind, type Strike } from "@/data/garyShot";
 import { nextGag, type Gag } from "@/data/garyStick";
+import { useScreen } from "@/hooks/useScreen";
 import { useArea } from "@/hooks/useArea";
 import { useShareImage } from "@/hooks/useShareImage";
 import { useLevelTimer } from "@/hooks/useLevelTimer";
@@ -39,7 +40,7 @@ import { useProgress } from "@/hooks/useProgress";
 import { feel } from "@/services/haptics";
 import { playEffect, setMusicTrack, setTicking } from "@/services/sound";
 import { shareWithLink } from "@/services/share";
-import { countShare, loseLevel, playInterstitial, solveLevel, spendEnergy } from "@/store/actions";
+import { countShare, loseLevel, offerReview, playInterstitial, solveLevel, spendEnergy } from "@/store/actions";
 import { addEnergy, clueRevealed, helpBought, hintsKept, helpsAfterSolve, levelRemembered, levelStarted, openModal, timeKept } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 
@@ -71,7 +72,7 @@ export default function GameRoom() {
   const t = useText();
   const router = useRouter();
   const dispatch = useAppDispatch();
-  const { width, height } = useWindowDimensions();
+  const { width, height } = useScreen();
   const appActive = useAppActive();
   const language = useAppSelector((s) => s.language.language);
   const isVip = useAppSelector((s) => s.vip.isVip);
@@ -250,9 +251,17 @@ export default function GameRoom() {
   const [winMusic, setWinMusic] = useState(false);
   const track = adShowing ? null : playing ? "game" : winMusic ? "win" : null;
   useEffect(() => setMusicTrack(track), [track]);
-  /** Si ya va de vuelta al inicio, allí suena la suya. */
+  /** En esta pausa ya salió un anuncio: no se le pide nada más. */
+  const adSeen = useRef(false);
+  /** Google Play está sacando su ventana de reseña: los botones esperan, para que no caiga sobre el nivel siguiente. */
+  const [reviewing, setReviewing] = useState(false);
+  /** Acabó la celebración. Si ya va de vuelta al inicio, allí suena su melodía. */
   const startWinMusic = () => {
-    if (!leaving.current) setWinMusic(true);
+    if (leaving.current) return;
+    setWinMusic(true);
+    if (adSeen.current || adWaiting || !appActive) return;
+    setReviewing(true);
+    dispatch(offerReview(stars)).finally(() => setReviewing(false));
   };
 
   // Tic tac mientras corre el tiempo, cada vez más rápido, también con una ventana abierta; con un anuncio a la vista calla.
@@ -269,7 +278,10 @@ export default function GameRoom() {
   useEffect(() => {
     if (!showAd) return;
     // playInterstitial reinicia el minuto para el siguiente.
-    const timeout = setTimeout(() => dispatch(playInterstitial()), adDelay);
+    const timeout = setTimeout(() => {
+      adSeen.current = true;
+      dispatch(playInterstitial());
+    }, adDelay);
     return () => clearTimeout(timeout);
   }, [showAd, adDelay, dispatch]);
 
@@ -311,6 +323,7 @@ export default function GameRoom() {
     setHintsUsed(board.hints);
     setShowWin(false);
     setWinMusic(false);
+    adSeen.current = false;
     timer.start(levelTime(next.letters.length));
     setStatus("playing");
   };
@@ -620,7 +633,7 @@ export default function GameRoom() {
             <WinScreen
               {...result}
               left={Math.max(0, timer.clock.total - solvedIn)}
-              busy={changing || adWaiting || adShowing}
+              busy={changing || adWaiting || adShowing || reviewing}
               onMusic={startWinMusic}
               onNext={next}
               onShare={shareWin}

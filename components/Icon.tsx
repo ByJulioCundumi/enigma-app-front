@@ -1,8 +1,9 @@
 import { memo } from "react";
 import type { StyleProp, ViewStyle } from "react-native";
-import Svg, { Path } from "react-native-svg";
+import { Path } from "react-native-svg";
 
 import { ICON_BOX, ICON_PATHS } from "./iconPaths";
+import Svg from "./SharpSvg";
 import { EXTRA_PATHS } from "./iconPathsExtra";
 
 const PATHS = { ...ICON_PATHS, ...EXTRA_PATHS };

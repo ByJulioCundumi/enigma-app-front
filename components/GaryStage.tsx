@@ -28,7 +28,7 @@ type Props = Omit<ComponentProps<typeof GaryPeek>, "style"> & {
  * habla o anda. Mira siempre hacia dentro o hacia donde va, y su nube sale por el lado libre.
  */
 export default function GaryStage({ side, inset, textSize, talkStyle, bubbleStyle, ...gary }: Props) {
-  const { size, line, walking = false } = gary;
+  const { size, line, mood, walking = false } = gary;
   const [width, setWidth] = useState(0);
   const target = side === "left" ? Math.min(0, size + inset * 2 - width) : 0;
   const x = useSharedValue(0);
@@ -38,7 +38,8 @@ export default function GaryStage({ side, inset, textSize, talkStyle, bubbleStyl
   useEffect(() => () => cancelAnimation(x), [x]);
   const place = useAnimatedStyle(() => ({ transform: [{ translateX: x.get() }] }));
   // Los dibujos miran y señalan a la izquierda, que es hacia dentro cuando está a la derecha.
-  const flipped = (side === "left") !== walking;
+  // Dormido no se le da la vuelta: las «Z» saldrían del revés.
+  const flipped = (side === "left") !== walking && mood !== "nap";
 
   return (
     <View style={[styles.layer, { height: size }]} pointerEvents="box-none" onLayout={(e) => setWidth(e.nativeEvent.layout.width)}>

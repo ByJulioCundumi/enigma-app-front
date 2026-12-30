@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Animated as RNAnimated, Pressable, StyleSheet, useWindowDimensions, View } from "react-native";
+import { Animated as RNAnimated, Pressable, StyleSheet, View } from "react-native";
 import Animated, { FadeIn, FadeOut, ZoomIn } from "react-native-reanimated";
 
 import { AD_REWARD, ENERGY_COST, HELP_COST, helpPrice, MAX_ENERGY, MAX_HELP_COST } from "@/data/energy";
@@ -9,6 +9,7 @@ import {
   actStep, enterStep, isFull, nextKey, sceneAt, TUTORIAL_STEPS, tutorialKeys, type TutorialStep,
 } from "@/data/tutorial";
 import type { TextKey } from "@/i18n/texts";
+import { useScreen } from "@/hooks/useScreen";
 import { useText } from "@/i18n/useText";
 import { playEffect } from "@/services/sound";
 import { useAppSelector } from "@/store/store";
@@ -50,7 +51,7 @@ const mix = (list: string[]) => {
  */
 export default function Tutorial({ onClose }: { onClose: () => void }) {
   const t = useText();
-  const { width: windowWidth, height } = useWindowDimensions();
+  const { width: windowWidth, height } = useScreen();
   const language = useAppSelector((s) => s.language.language);
   const level = getLevel(language, 0);
   const { letters } = level;

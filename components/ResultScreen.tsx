@@ -4,8 +4,7 @@ import { ScrollView, StyleSheet, View } from "react-native";
 import Animated, {
   cancelAnimation, Easing, FadeIn, FadeInDown, useAnimatedStyle, useSharedValue, withRepeat, withSequence, withTiming, ZoomIn,
 } from "react-native-reanimated";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
-import Svg, { Path } from "react-native-svg";
+import { Path } from "react-native-svg";
 
 import { useBottomSpace } from "@/hooks/useBottomSpace";
 import { useCelebration } from "@/hooks/useCelebration";
@@ -16,6 +15,7 @@ import { choose, defeats, victories } from "@/data/garyMemory";
 import { useGary } from "@/hooks/useGary";
 import { useGaryTaps } from "@/hooks/useGaryTaps";
 import { useProgress } from "@/hooks/useProgress";
+import { useInsets } from "@/hooks/useScreen";
 import { useText } from "@/i18n/useText";
 import { useAppSelector } from "@/store/store";
 import Button, { TextButton } from "./Button";
@@ -37,6 +37,7 @@ import Tile, { type TileColors } from "./Tile";
 import Txt from "./Txt";
 import UnsavedNotice from "./UnsavedNotice";
 import VipButton from "./VipButton";
+import Svg from "./SharpSvg";
 import { CLUE_LOOKS, colors, formatTime, gradients, rose } from "./theme";
 
 export type WinResult = {
@@ -431,7 +432,7 @@ function Board({ clues, solved, look = CLUE_LOOKS[0] }: { clues: readonly string
 type ScreenProps = { look: "win" | "lose"; top: ReactNode; backdrop?: ReactNode; overlay?: ReactNode; children: ReactNode };
 
 function Screen({ look, top, backdrop, overlay, children }: ScreenProps) {
-  const insets = useSafeAreaInsets();
+  const insets = useInsets();
   const bottomSpace = useBottomSpace();
   return (
     <Animated.View entering={FadeIn.duration(200)} style={styles.screen} accessibilityViewIsModal>

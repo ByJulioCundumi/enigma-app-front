@@ -4,6 +4,7 @@ import { Modal, Pressable, ScrollView, StyleSheet, View } from "react-native";
 
 import { useText } from "@/i18n/useText";
 import Icon, { type IconName } from "./Icon";
+import Scaled from "./Scaled";
 import Tile from "./Tile";
 import Txt from "./Txt";
 import { colors, gradients } from "./theme";
@@ -36,36 +37,38 @@ export default function Popup({ title, subtitle, icon, mustChoose = false, closa
 
   return (
     <Modal visible transparent animationType="fade" statusBarTranslucent navigationBarTranslucent onRequestClose={close}>
-      <View style={styles.overlay}>
-        <Pressable style={StyleSheet.absoluteFill} onPress={close} accessibilityElementsHidden importantForAccessibility="no" />
-        <View style={[styles.wrap, compact && styles.compactWrap]}>
-          <View style={styles.card}>
-            <LinearGradient colors={gradients.popup} style={StyleSheet.absoluteFill} />
-            <ScrollView bounces={false} contentContainerStyle={[styles.body, compact && styles.compactBody]}>
-              <Txt style={[styles.title, compact && styles.compactTitle]}>{title}</Txt>
-              {subtitle && <Txt style={styles.subtitle}>{subtitle}</Txt>}
-              {children}
-            </ScrollView>
+      <Scaled>
+        <View style={styles.overlay}>
+          <Pressable style={StyleSheet.absoluteFill} onPress={close} accessibilityElementsHidden importantForAccessibility="no" />
+          <View style={[styles.wrap, compact && styles.compactWrap]}>
+            <View style={styles.card}>
+              <LinearGradient colors={gradients.popup} style={StyleSheet.absoluteFill} />
+              <ScrollView bounces={false} contentContainerStyle={[styles.body, compact && styles.compactBody]}>
+                <Txt style={[styles.title, compact && styles.compactTitle]}>{title}</Txt>
+                {subtitle && <Txt style={styles.subtitle}>{subtitle}</Txt>}
+                {children}
+              </ScrollView>
+            </View>
+            <View style={styles.medal}>
+              <Tile size={MEDAL} look="gold">
+                <Icon name={icon} size={MEDAL * 0.5} color={colors.navy} />
+              </Tile>
+            </View>
+            {!mustChoose && <Pressable
+              accessibilityRole="button"
+              accessibilityLabel={t("close")}
+              accessibilityState={{ disabled: !closable }}
+              hitSlop={10}
+              disabled={!closable}
+              onPress={close}
+              style={({ pressed }) => [styles.close, (pressed || !closable) && styles.dim]}
+            >
+              <Icon name="close" size={20} color={colors.text} />
+            </Pressable>}
           </View>
-          <View style={styles.medal}>
-            <Tile size={MEDAL} look="gold">
-              <Icon name={icon} size={MEDAL * 0.5} color={colors.navy} />
-            </Tile>
-          </View>
-          {!mustChoose && <Pressable
-            accessibilityRole="button"
-            accessibilityLabel={t("close")}
-            accessibilityState={{ disabled: !closable }}
-            hitSlop={10}
-            disabled={!closable}
-            onPress={close}
-            style={({ pressed }) => [styles.close, (pressed || !closable) && styles.dim]}
-          >
-            <Icon name="close" size={20} color={colors.text} />
-          </Pressable>}
+          {overlay}
         </View>
-        {overlay}
-      </View>
+      </Scaled>
     </Modal>
   );
 }

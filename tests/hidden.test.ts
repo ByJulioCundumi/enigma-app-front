@@ -8,6 +8,7 @@ test("pistas ocultas: ninguna al empezar y, después, una o dos (en diagonal) al
     for (let n = 1; n < HIDDEN_FROM; n++) assert.equal(hiddenClues(seed, n).length, 0);
     const sets = new Map<string, number>();
     const counts = [0, 0, 0];
+    assert.equal(MAX_WITHOUT, 1);
     let without = HIDDEN_FROM - 1;
     let row = 0;
     let longest = 0;
@@ -21,9 +22,9 @@ test("pistas ocultas: ninguna al empezar y, después, una o dos (en diagonal) al
       counts[hidden.length]++;
       if (hidden.length > 0) sets.set(hidden.join(), (sets.get(hidden.join()) ?? 0) + 1);
     }
-    // Algo más de la mitad de los niveles, y casi por igual los de una y los de dos. También salen en varios seguidos.
+    // Unos siete de cada diez niveles, y casi por igual los de una y los de dos. También salen en varios seguidos.
     const some = counts[1] + counts[2];
-    assert.ok(some > 9600 * 0.58 && some < 9600 * 0.65, `${some}`);
+    assert.ok(some > 9600 * 0.68 && some < 9600 * 0.75, `${some}`);
     assert.ok(Math.abs(counts[1] - counts[2]) < some * 0.08, counts.join());
     assert.ok(longest >= 6);
     // Salen las seis combinaciones, sin dos en la misma fila o columna y sin que ninguna se repita mucho más que las demás.

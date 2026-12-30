@@ -1,10 +1,11 @@
 import { memo } from "react";
 import { StyleSheet, View } from "react-native";
-import Svg, { Circle, Defs, LinearGradient, Path, Stop } from "react-native-svg";
+import { Circle, Defs, LinearGradient, Path, Stop } from "react-native-svg";
 
 import type { Achievement, AchievementKind, Tier } from "@/data/achievements";
 import Icon, { type IconName } from "./Icon";
 import Txt from "./Txt";
+import Svg from "./SharpSvg";
 import { colors, formatLevel } from "./theme";
 
 /** Luz, cara y canto de cada metal. */

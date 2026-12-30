@@ -1,15 +1,16 @@
 import { useEffect } from "react";
 import { Pressable, StyleSheet, View } from "react-native";
 import Animated, { FadeInUp, FadeOutUp } from "react-native-reanimated";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { ACHIEVEMENTS } from "@/data/achievements";
 import { useAchievementTitle } from "@/hooks/useAchievementTitle";
+import { useInsets } from "@/hooks/useScreen";
 import { useText } from "@/i18n/useText";
 import { openModal, unlockedSeen } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 import EnergyChip from "./EnergyChip";
 import Medal from "./Medal";
+import Scaled from "./Scaled";
 import Txt from "./Txt";
 import { colors } from "./theme";
 
@@ -19,7 +20,7 @@ const SHOW_MS = 3600;
 export default function AchievementToast() {
   const t = useText();
   const title = useAchievementTitle();
-  const insets = useSafeAreaInsets();
+  const insets = useInsets();
   const dispatch = useAppDispatch();
   const next = useAppSelector((s) => s.ui.unlocked[0]);
   // Con un anuncio o una ventana encima no se vería: espera su turno.
@@ -34,30 +35,32 @@ export default function AchievementToast() {
 
   if (!achievement || covered) return null;
   return (
-    <View style={[styles.layer, { top: Math.max(insets.top, 14) }]} pointerEvents="box-none">
-      <Animated.View key={achievement.id} entering={FadeInUp.springify().damping(15)} exiting={FadeOutUp.duration(200)} style={styles.shadow}>
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLiveRegion="polite"
-          onPress={() => {
-            dispatch(unlockedSeen());
-            dispatch(openModal("achievements"));
-          }}
-          style={styles.toast}
-        >
-          <Medal achievement={achievement} size={54} />
-          <View style={styles.texts}>
-            <Txt style={styles.label} numberOfLines={1} adjustsFontSizeToFit>
-              {t("achUnlocked")}
-            </Txt>
-            <Txt style={styles.title} numberOfLines={2}>
-              {title(achievement)}
-            </Txt>
-          </View>
-          {next.energy > 0 && <EnergyChip amount={next.energy} />}
-        </Pressable>
-      </Animated.View>
-    </View>
+    <Scaled>
+      <View style={[styles.layer, { top: Math.max(insets.top, 14) }]} pointerEvents="box-none">
+        <Animated.View key={achievement.id} entering={FadeInUp.springify().damping(15)} exiting={FadeOutUp.duration(200)} style={styles.shadow}>
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLiveRegion="polite"
+            onPress={() => {
+              dispatch(unlockedSeen());
+              dispatch(openModal("achievements"));
+            }}
+            style={styles.toast}
+          >
+            <Medal achievement={achievement} size={54} />
+            <View style={styles.texts}>
+              <Txt style={styles.label} numberOfLines={1} adjustsFontSizeToFit>
+                {t("achUnlocked")}
+              </Txt>
+              <Txt style={styles.title} numberOfLines={2}>
+                {title(achievement)}
+              </Txt>
+            </View>
+            {next.energy > 0 && <EnergyChip amount={next.energy} />}
+          </Pressable>
+        </Animated.View>
+      </View>
+    </Scaled>
   );
 }
 

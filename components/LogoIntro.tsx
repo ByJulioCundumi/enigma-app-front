@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState, type ComponentRef } from "react";
-import { Image, StyleSheet, useWindowDimensions, View } from "react-native";
+import { Image, StyleSheet, View } from "react-native";
 import Animated, {
   Easing, FadeOut, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withSequence, withSpring, withTiming,
   type SharedValue,
 } from "react-native-reanimated";
 
+import { useScreen } from "@/hooks/useScreen";
 import { LETTERS, TILES } from "./introPieces";
 import { colors } from "./theme";
 
@@ -38,7 +39,9 @@ type Props = {
  * logo; la lupa llega la última, late y suelta un destello mientras una ola recorre la palabra.
  */
 export default function LogoIntro({ target, onDone }: Props) {
-  const { width, height } = useWindowDimensions();
+  const { width, height, scale: ui } = useScreen();
+  // La pantalla de carga la pone Android, sin ampliar: las fichas salen de su mismo tamaño.
+  const splash = SPLASH_SCALE / ui;
   const calm = useReducedMotion();
   const layer = useRef<ComponentRef<typeof View>>(null);
   const [offset, setOffset] = useState<{ x: number; y: number } | null>(null);
@@ -85,7 +88,7 @@ export default function LogoIntro({ target, onDone }: Props) {
       ref={layer}
       exiting={FadeOut.duration(60)}
       style={styles.layer}
-      onLayout={() => layer.current?.measureInWindow((x, y) => setOffset({ x: x || 0, y: y || 0 }))}
+      onLayout={() => layer.current?.measureInWindow((x, y) => setOffset({ x: (x || 0) / ui, y: (y || 0) / ui }))}
       accessibilityElementsHidden
       importantForAccessibility="no-hide-descendants"
     >
@@ -103,9 +106,10 @@ export default function LogoIntro({ target, onDone }: Props) {
             letter={letter}
             tile={tile}
             scale={scale}
+            splash={splash}
             from={{
-              x: width / 2 + (tile.x + tile.w / 2 - 270) * SPLASH_SCALE,
-              y: height / 2 + (tile.y + tile.h / 2 - 270) * SPLASH_SCALE,
+              x: width / 2 + (tile.x + tile.w / 2 - 270) * splash,
+              y: height / 2 + (tile.y + tile.h / 2 - 270) * splash,
             }}
             to={{ x: logoX + (letter.x + letter.w / 2) * scale, y: logoY + (letter.y + letter.h / 2) * scale }}
             onImage={onImage}
@@ -123,13 +127,15 @@ type PieceProps = {
   letter: (typeof LETTERS)[number];
   tile: (typeof TILES)[number];
   scale: number;
+  /** Lo que miden las fichas en la pantalla de carga. */
+  splash: number;
   from: Point;
   to: Point;
   onImage: () => void;
 };
 
 /** Una ficha que vuela hasta su sitio en el logo; a mitad de camino se pone de canto y sale convertida en letra. */
-function Piece({ index, go, letter, tile, scale, from, to, onImage }: PieceProps) {
+function Piece({ index, go, letter, tile, scale, splash, from, to, onImage }: PieceProps) {
   const fly = useSharedValue(0);
   const squeeze = useSharedValue(1);
   const hop = useSharedValue(0);
@@ -149,8 +155,8 @@ function Piece({ index, go, letter, tile, scale, from, to, onImage }: PieceProps
     )));
   }, [go, fly, squeeze, hop, index, isGlass]);
 
-  const tileW = tile.w * SPLASH_SCALE;
-  const tileH = tile.h * SPLASH_SCALE;
+  const tileW = tile.w * splash;
+  const tileH = tile.h * splash;
   const letterW = letter.w * scale;
   const letterH = letter.h * scale;
   const side = index % 2 ? 1 : -1;

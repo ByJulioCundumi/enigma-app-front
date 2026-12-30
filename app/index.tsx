@@ -1,8 +1,8 @@
 import { useRouter } from "expo-router";
 import { useEffect, useRef, useState, type ComponentRef } from "react";
-import { Image, StyleSheet, useWindowDimensions, View } from "react-native";
+import { Image, StyleSheet, View } from "react-native";
 import Animated, {
-  cancelAnimation, Easing, FadeIn, FadeInDown, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
+  cancelAnimation, Easing, FadeIn, FadeInDown, useAnimatedStyle, useSharedValue, withDelay, withRepeat, withTiming,
 } from "react-native-reanimated";
 
 import Button from "@/components/Button";
@@ -16,11 +16,12 @@ import TopBar from "@/components/TopBar";
 import UnsavedNotice, { UNSAVED_SIZE } from "@/components/UnsavedNotice";
 import { colors } from "@/components/theme";
 import Txt from "@/components/Txt";
-import { garyFit, garySize } from "@/data/garyFit";
+import { coversMotto, garySize } from "@/data/garyFit";
 import { ENERGY_COST } from "@/data/energy";
 import { solvedTotal } from "@/data/progress";
 import { REMINDERS_FROM } from "@/data/reminders";
 import { getLevel, isGameCompleted } from "@/data/levels";
+import { useScreen } from "@/hooks/useScreen";
 import { useArea } from "@/hooks/useArea";
 import { useText } from "@/i18n/useText";
 import { remindersAvailable } from "@/services/reminders";
@@ -38,6 +39,8 @@ import { useAppDispatch, useAppSelector } from "@/store/store";
 const LOGO_RATIO = 300 / 1000;
 /** El anuncio que toca sale tras este rato en el inicio, no nada más llegar ni al volver de otra app. */
 const HOME_AD_DELAY_MS = 2000;
+/** El lema espera un poco antes de volver, por si Gary solo está cambiando de gesto o de lado. */
+const MOTTO_BACK_MS = 1200;
 /** Idiomas en los que ya se felicitó por completar el juego en esta sesión. */
 const congratulated = new Set<string>();
 
@@ -45,7 +48,7 @@ export default function Home() {
   const t = useText();
   const router = useRouter();
   const dispatch = useAppDispatch();
-  const { width, height } = useWindowDimensions();
+  const { width, height } = useScreen();
   const language = useAppSelector((s) => s.language.language);
   const isVip = useAppSelector((s) => s.vip.isVip);
   const garyOn = useAppSelector((s) => s.prefs.gary);
@@ -59,19 +62,18 @@ export default function Home() {
   const [intro, setIntro] = useState(introPending);
   const [opening] = useState(intro);
   const [logoRect, setLogoRect] = useState<Rect | null>(null);
-  const [garyRaised, setGaryRaised] = useState(false);
+  /** Cuánto asoma Gary ahora, de 0 a 1. */
+  const [garyRest, setGaryRest] = useState(0);
   const arrive = (delay: number) => (opening ? FadeInDown.delay(delay).duration(420) : undefined);
   const { ref: areaRef, area, onLayout } = useArea();
 
   const short = height < 700;
   const logoWidth = Math.min(440, width * 0.9, (height * (short ? 0.14 : 0.18)) / LOGO_RATIO);
   // El tablero ocupa lo que dejan libre el logo, el nivel y el botón (con aire para la inclinación).
-  const wanted = cardSize(Math.min(area.width, 460) * 0.86, area.height * 0.88);
-  // Entre el lema y el tablero queda el sitio de Gary: callado, asoma hasta el bigote sin tapar nada. Al hablar o señalar sale
-  // más y, si no cabe, el lema se aparta.
+  const card = cardSize(Math.min(area.width, 460) * 0.86, area.height * 0.88);
+  // Gary asoma por encima de lo que haya y no ocupa sitio: el tablero está donde estaría sin él.
   const size = garySize(height);
-  const { above, height: cardHeight } = garyFit(area.height, wanted.height, size);
-  const card = cardSize(wanted.width, cardHeight);
+  const above = (area.height - card.height) / 2;
 
   useEffect(() => setMusicTrack("home"), []);
 
@@ -124,12 +126,12 @@ export default function Home() {
     <Page look="home" overlay={intro && <LogoIntro target={logoRect} onDone={() => setIntro(false)} />}>
       <TopBar />
       <View style={styles.body}>
-        <Logo width={logoWidth} top={Math.round(height * (short ? 0.025 : 0.045))} hidden={intro} covered={garyOn && garyRaised && size > above} opening={opening} onPlace={setLogoRect} />
+        <Logo width={logoWidth} top={Math.round(height * (short ? 0.025 : 0.045))} hidden={intro} covered={garyOn && coversMotto(above, size, garyRest)} opening={opening} onPlace={setLogoRect} />
         <View ref={areaRef} style={styles.cardArea} onLayout={onLayout}>
           {area.height > 0 && (
             // Gary se asoma por detrás del tablero, igual de inclinado y por encima de lo que haya: no ocupa sitio ni mueve nada.
-            <Animated.View entering={arrive(620)} style={[styles.tilt, { marginTop: above }]}>
-              {garyOn && <GaryHome key={language} size={size} completed={completed} busy={busy} delay={opening ? 1500 : 250} onRise={setGaryRaised} />}
+            <Animated.View entering={arrive(620)} style={styles.tilt}>
+              {garyOn && <GaryHome key={language} size={size} completed={completed} busy={busy} delay={opening ? 1500 : 250} onRise={setGaryRest} />}
               <LevelCard
                 number={level.number}
                 clues={level.clues}
@@ -187,14 +189,15 @@ function Logo({ width, top, hidden, covered, opening, onPlace }: LogoProps) {
     return () => cancelAnimation(float);
   }, [float, hidden]);
 
+  const { scale } = useScreen();
   const place = useRef<ComponentRef<typeof View>>(null);
-  const measure = () => place.current?.measureInWindow((x, y) => onPlace({ x, y, width }));
+  const measure = () => place.current?.measureInWindow((x, y) => onPlace({ x: x / scale, y: y / scale, width }));
 
   // Sube y baja unos pocos píxeles, despacio: se nota vivo sin distraer. Sale de su sitio exacto, donde lo deja la entrada.
   const style = useAnimatedStyle(() => ({ transform: [{ translateY: -float.get() * 8 }] }));
 
   const motto = useSharedValue(1);
-  useEffect(() => motto.set(withTiming(covered ? 0 : 1, { duration: 200 })), [covered, motto]);
+  useEffect(() => motto.set(covered ? withTiming(0, { duration: 200 }) : withDelay(MOTTO_BACK_MS, withTiming(1, { duration: 200 }))), [covered, motto]);
   const mottoStyle = useAnimatedStyle(() => ({ opacity: motto.get() }));
 
   return (
@@ -228,7 +231,7 @@ const styles = StyleSheet.create({
     color: "#fff", fontSize: 16, fontWeight: "900", letterSpacing: 3, textAlign: "center", marginTop: 2, textTransform: "uppercase",
     textShadowColor: "#0a2a7a", textShadowOffset: { width: 0, height: 2 }, textShadowRadius: 4,
   },
-  cardArea: { flex: 1, alignSelf: "stretch", alignItems: "center", minHeight: 190 },
+  cardArea: { flex: 1, alignSelf: "stretch", alignItems: "center", justifyContent: "center", minHeight: 190 },
   bottom: { alignSelf: "stretch", alignItems: "center", paddingTop: 8, paddingBottom: 4 },
   play: { width: "100%", maxWidth: 320 },
 });

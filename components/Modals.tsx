@@ -13,6 +13,7 @@ import { showPrivacyOptions } from "@/services/ads";
 import { feel } from "@/services/haptics";
 import { playEffect } from "@/services/sound";
 import { askReminders, remindersAvailable } from "@/services/reminders";
+import { openStorePage } from "@/services/review";
 import { shareWithLink } from "@/services/share";
 import { countShare } from "@/store/actions";
 import { closeModal, finishTutorial, openModal, remindersAsked, setLanguage, setReminders, toggleMusic, togglePref } from "@/store/slices";
@@ -105,6 +106,7 @@ function SettingsModal({ onClose }: ModalProps) {
       <View style={styles.group}>
         <Option icon="help" text={t("howToPlay")} onPress={() => dispatch(openModal("tutorial"))} />
         <Option divided icon="share" text={t("share")} onPress={shareGame} />
+        <Option divided icon="star" text={t("rateGame")} onPress={openStorePage} />
         <Option divided icon="grid" text={t("moreGames")} onPress={() => dispatch(openModal("games"))} />
         <Option
           divided

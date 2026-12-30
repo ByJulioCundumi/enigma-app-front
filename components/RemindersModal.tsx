@@ -1,12 +1,13 @@
 import { LinearGradient } from "expo-linear-gradient";
 import { useEffect, useState } from "react";
-import { Image, StyleSheet, useWindowDimensions, View } from "react-native";
+import { Image, StyleSheet, View } from "react-native";
 import Animated, { cancelAnimation, useAnimatedStyle, useSharedValue, withDelay, withSpring } from "react-native-reanimated";
 
 import { getLevel } from "@/data/levels";
 import { FIRST_HOUR, LAST_HOUR, reminderText } from "@/data/reminders";
 import { useHiddenClues } from "@/hooks/useHiddenClues";
 import { useProgress } from "@/hooks/useProgress";
+import { useScreen } from "@/hooks/useScreen";
 import { useText } from "@/i18n/useText";
 import { askReminders } from "@/services/reminders";
 import { remindersAsked, setReminders } from "@/store/slices";
@@ -27,7 +28,7 @@ export default function RemindersModal({ onClose }: { onClose: () => void }) {
   const language = useAppSelector((s) => s.language.language);
   const [busy, setBusy] = useState(false);
   // En pantallas bajas, solo el aviso, sin el teléfono: así los botones quedan siempre a la vista.
-  const short = useWindowDimensions().height < 720;
+  const short = useScreen().height < 720;
   useEffect(() => void dispatch(remindersAsked()), [dispatch]);
 
   const clock = (hour: number) => new Date(2026, 0, 1, hour).toLocaleTimeString(language, { hour: "numeric", minute: "2-digit" });

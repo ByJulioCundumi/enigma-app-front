@@ -3,10 +3,12 @@ import type { UnknownAction } from "@reduxjs/toolkit";
 import { newlyUnlocked, unpaid } from "@/data/achievements";
 import { ENERGY_COST } from "@/data/energy";
 import type { LanguageCode } from "@/data/languages";
-import { entryOf, type Solve } from "@/data/progress";
+import { entryOf, solvedTotal, type Solve } from "@/data/progress";
+import { reviewDue } from "@/data/review";
 import { isOnline, showInterstitial, showRewarded } from "@/services/ads";
+import { askReview, reviewAvailable } from "@/services/review";
 import {
-  achievementsUnlocked, consumeEnergy, levelCompleted, levelLost, openModal, payAchievements, refreshEnergy, restartAdClock, setAdShowing, setHouseAd, shareCounted,
+  achievementsUnlocked, consumeEnergy, levelCompleted, levelLost, openModal, payAchievements, refreshEnergy, restartAdClock, reviewAsked, setAdShowing, setHouseAd, shareCounted,
   type HouseAdKind,
 } from "./slices";
 import type { AppThunk } from "./store";
@@ -42,6 +44,25 @@ export const loseLevel = (): AppThunk => advance(levelLost);
 /** Compartió un nivel o, sin `level`, el juego. */
 export const countShare = (level?: number): AppThunk => advance((language) => shareCounted(language, level));
 
+/* ---------- Reseña en Google Play ---------- */
+
+/**
+ * Tras un nivel superado con `stars` estrellas, pide la reseña si toca: con internet, sin otra ventana ni un logro por
+ * anunciar. Termina cuando el jugador puede seguir.
+ */
+export const offerReview = (stars: number): AppThunk<Promise<void>> => async (dispatch, getState) => {
+  const quiet = () => {
+    const { ui } = getState();
+    return ui.online && ui.modal === null && !ui.adShowing && ui.houseAd === null && ui.unlocked.length === 0;
+  };
+  const solved = solvedTotal(getState().progress.langs);
+  const now = Date.now();
+  if (!quiet() || !reviewDue(getState().review, solved, stars, now)) return;
+  if (!(await reviewAvailable()) || !quiet()) return;
+  dispatch(reviewAsked({ at: now, solved }));
+  await askReview();
+};
+
 /* ---------- Anuncio propio ---------- */
 
 let finishHouseAd: ((earned: boolean) => void) | null = null;
@@ -70,12 +91,12 @@ export const closeHouseAd =
 const INTERSTITIAL_GAP_MS = 30 * 1000;
 let lastInterstitialAt = 0;
 /** Con internet, la oferta de Plus sale cada tantos anuncios reales. */
-const REAL_ADS_PER_OFFER = 2;
+const REAL_ADS_PER_OFFER = 3;
 /** Los reales que han salido desde la última oferta. */
 let realAds = 0;
 
 /**
- * Anuncio de pantalla completa (nunca para VIP). Con internet, dos reales y después la oferta de Plus;
+ * Anuncio de pantalla completa (nunca para VIP). Con internet, tres reales y después la oferta de Plus;
  * si le toca al real y aún no está listo, no sale nada y el turno sigue siendo suyo. Sin internet (o en Expo Go), el propio.
  * Mientras se ve, `ui.adShowing` evita que salga otro encima.
  */

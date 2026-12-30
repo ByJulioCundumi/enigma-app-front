@@ -95,6 +95,53 @@ export const POSES = {
   twirlMore: { ...REST, mood: "picaro", boca: "sonrisa", eyes: [0.7, -0.4], headR: 0.07, over: [[92, -392]] },
   nervous: { ...REST, mood: "asombro", boca: "dientes", eyes: [-0.8, -0.7], headY: 4, sweat: 0.2, over: [[-34, -330, -112, -236], [34, -330, 112, -236]] },
   nervousMore: { ...REST, mood: "asombro", boca: "dientes", eyes: [0.8, -0.7], headY: 7, sweat: 0.3, over: [[-30, -338, -112, -236], [38, -326, 112, -236]] },
+  // Callado en el inicio, para que no se repita: la boca es la misma en los dos dibujos, porque solo la mueve al hablar.
+  lookRight: { ...REST, mood: "normal", boca: "sonrisa", eyes: [1, 0.25], headR: 0.06 },
+  lookRightBlink: { ...REST, mood: "normal", boca: "sonrisa", eyes: [1, 0.25], headR: 0.06, blink: 1 },
+  // Mira de reojo a un lado y a otro.
+  glance: { ...REST, mood: "picaro", boca: "lado", eyes: [-1, 0.1], headR: -0.03 },
+  glanceMore: { ...REST, mood: "picaro", boca: "lado", eyes: [1, 0.1], headR: 0.03 },
+  // Algo le sorprende.
+  amazed: { ...REST, mood: "asombro", boca: "recta", eyes: [-0.6, 0.4], headY: -9 },
+  amazedBlink: { ...REST, mood: "asombro", boca: "recta", eyes: [-0.6, 0.4], headY: -5, blink: 1 },
+  // Contento, se mece.
+  grin: { ...REST, mood: "feliz", boca: "sonrisa", headR: -0.08 },
+  grinMore: { ...REST, mood: "feliz", boca: "sonrisa", headR: 0.08 },
+  // Sigue la música del inicio con la cabeza; o la baila.
+  groove: { ...REST, mood: "normal", blink: 1, boca: "sonrisa", headR: -0.1, prop: "notes" },
+  grooveMore: { ...REST, mood: "normal", blink: 1, boca: "sonrisa", headR: 0.1, headY: 5, prop: "notesUp" },
+  dance: { handL: [-158, -456], handR: [138, -318], mood: "feliz", boca: "sonrisa", headR: -0.1, headX: -7, lean: -0.05 },
+  danceMore: { handL: [-138, -318], handR: [158, -456], mood: "feliz", boca: "sonrisa", headR: 0.1, headX: 7, lean: 0.05 },
+  // Investiga con la lupa.
+  inspect: { ...REST, mood: "normal", boca: "lado", eyes: [-0.8, 0.2], headR: -0.04, over: [[128, -330]], gear: "lens" },
+  inspectMore: { ...REST, mood: "normal", boca: "lado", eyes: [0.8, 0.3], headR: 0.03, headY: 4, over: [[134, -336]], gear: "lens" },
+  // Se rasca la cabeza.
+  scratch: { ...REST, mood: "normal", boca: "recta", eyes: [-0.5, -0.9], headR: 0.07, over: [[116, -508]] },
+  scratchMore: { ...REST, mood: "normal", boca: "recta", eyes: [-0.5, -0.9], headR: 0.05, over: [[100, -524]] },
+  // Espera, tamborileando en el borde.
+  drum: { handL: [-118, -254], handR: [118, -296], mood: "aburrido", boca: "recta", eyes: [0.5, -0.7], headR: 0.04 },
+  drumMore: { handL: [-118, -296], handR: [118, -254], mood: "aburrido", boca: "recta", eyes: [0.5, -0.7], headR: 0.04 },
+  // Se estira.
+  stretch: { handL: [-148, -560], handR: [148, -560], mood: "normal", blink: 1, boca: "recta", headR: -0.05, headY: 4 },
+  stretchMore: { handL: [-122, -628], handR: [122, -628], mood: "normal", blink: 1, boca: "recta", headR: 0.07, headY: -8 },
+  // Se coloca las gafas de sol.
+  shades: { ...REST, mood: "normal", boca: "sonrisa", headR: 0.03, over: [[112, -430]], prop: "glasses" },
+  shadesMore: { ...REST, mood: "normal", boca: "sonrisa", headR: 0.09, headY: -7, over: [[118, -444]], prop: "glasses" },
+  // Con cariño.
+  adore: { front: true, handL: [-34, -262], handR: [34, -262], mood: "feliz", boca: "sonrisa", headR: 0.08, prop: "hearts" },
+  adoreMore: { front: true, handL: [-30, -268], handR: [30, -268], mood: "feliz", boca: "sonrisa", headR: -0.05, headY: -5, prop: "heartsUp" },
+  // Se le enciende la bombilla.
+  spark: { ...REST, mood: "normal", boca: "sonrisa", eyes: [-0.8, -0.9], prop: "bulb" },
+  sparkMore: { ...REST, mood: "asombro", boca: "sonrisa", eyes: [-0.8, -0.8], headY: -8, prop: "bulbOn" },
+  // Cucú: se tapa los ojos y se destapa.
+  peekaboo: { ...REST, mood: "normal", blink: 1, boca: "sonrisa", headY: 5, over: [[-46, -440], [46, -440]] },
+  peekabooMore: { handL: [-150, -424], handR: [150, -424], mood: "feliz", boca: "sonrisa", headY: -7 },
+  // Se seca la frente.
+  phew: { ...REST, mood: "normal", blink: 1, boca: "sonrisa", headR: 0.03, over: [[34, -486]] },
+  phewMore: { ...REST, mood: "normal", blink: 1, boca: "sonrisa", headR: 0.07, headY: 4, over: [[96, -478]] },
+  // Duerme.
+  doze: { ...REST, mood: "normal", blink: 1, boca: "recta", headR: 0.09, headY: 8, prop: "zzz" },
+  dozeMore: { ...REST, mood: "normal", blink: 1, boca: "recta", headR: 0.12, headY: 13, prop: "zzzUp" },
   // Con la pista: lanza la letra a su casilla, o dispara con el tirachinas a la que sobra. El segundo dibujo, ya la soltó.
   toss: { ...REST, handL: [-152, -470], mood: "picaro", boca: "lado", eyes: [-0.9, 0.7], headR: 0.1, headX: -8, lean: 0.05, gear: "tile" },
   tossMore: { ...REST, handL: [-184, -350], mood: "feliz", boca: "sonrisa", headR: -0.12, headX: 9, headY: -4, lean: -0.05 },
@@ -126,6 +173,7 @@ const bulb = (g, on) => { const x = -138, y = -134; if (on) for (let i = 0; i < 
 // Las estrellas que ve al recibir el golpe, dando vueltas alrededor del sombrero: las de atrás, más pequeñas.
 const star = (g, x, y, r) => shape(g, (g) => { for (let i = 0; i < 10; i++) { const a = Math.PI * i / 5 - Math.PI / 2, k = i % 2 ? r * 0.48 : r; g[i ? "lineTo" : "moveTo"](x + Math.cos(a) * k, y + Math.sin(a) * k); } g.closePath(); }, C.gold, { line: 7 });
 const stars = (g, turn) => { for (const i of [0, 1, 2, 3]) { const a = turn + i * Math.PI / 2; star(g, Math.cos(a) * 146, -96 + Math.sin(a) * 34, 25 + Math.sin(a) * 6); } };
+const zed = (g, x, y, r) => { const z = [[x - r, y - r], [x + r, y - r], [x - r, y + r], [x + r, y + r]]; line(g, z, r * 0.95, C.ink); line(g, z, r * 0.42, "#fff"); };
 const PROPS = {
   stars: (g) => stars(g, 0.2), starsMore: (g) => stars(g, 0.95),
   glasses: (g) => { line(g, [[-118, -14], [118, -14]], 13); for (const s of [-1, 1]) shape(g, (g) => { g.moveTo(s * 6, -26); g.lineTo(s * 88, -26); g.quadraticCurveTo(s * 92, 34, s * 48, 34); g.quadraticCurveTo(s * 10, 34, s * 6, -26); }, "#1b2a6b", { line: 8, shade: (g) => { g.fillStyle = "rgba(255,255,255,.4)"; g.beginPath(); g.moveTo(s * 47 - 24, -30); g.lineTo(s * 47 - 4, -30); g.lineTo(s * 47 - 26, 40); g.lineTo(s * 47 - 46, 40); g.fill(); } }); },
@@ -133,6 +181,8 @@ const PROPS = {
   heartsUp: (g) => { D.heart(g, -152, -146, 46, { r: 0.1 }); D.heart(g, 158, -72, 36, { r: -0.1 }); },
   notes: (g) => { note(g, 138, -20); note(g, -178, -112, 0.8); },
   notesUp: (g) => { note(g, 144, -120, 0.85); note(g, -180, 0); },
+  zzz: (g) => { zed(g, 122, -104, 22); zed(g, 156, -152, 14); },
+  zzzUp: (g) => { zed(g, 118, -128, 25); zed(g, 152, -182, 16); },
   bulb: (g) => bulb(g, false), bulbOn: (g) => bulb(g, true),
   tears: (g) => { for (const s of [-1, 1]) { tear(g, s, 52, 1); } },
   tearsMore: (g) => { for (const s of [-1, 1]) { tear(g, s, 38, 0.8); tear(g, s * 1.25, 84, 1.1); } },
@@ -154,6 +204,17 @@ const GEAR = {
     g.save(); g.translate(x + s * 6, y - 34); g.rotate(s * 0.22);
     shape(g, (g) => g.roundRect(-34, -34, 68, 68, 17), "#d48700", { line: 8 }); shape(g, (g) => g.roundRect(-34, -34, 68, 59, 17), C.gold, { line: 0 });
     g.restore(); D.bolita(g, x, y + 4);
+  },
+  // La lupa, delante del ojo: detrás del cristal se ve enorme.
+  lens: (g, x, y, a, b, eyes) => {
+    const cx = a - 76, cy = b - 112;
+    line(g, [[cx + 34, cy + 50], [a, b]], 27, C.ink); line(g, [[cx + 34, cy + 50], [a, b]], 13, "#8a5638");
+    shape(g, ell(cx, cy, 62, 62), "#d8efff", { line: 0 });
+    D.eye(g, cx, cy, 43, "normal", { look: eyes, skin: "#d8efff" });
+    line(g, [[cx - 40, cy - 14], [cx - 30, cy - 38, cx - 10, cy - 45]], 7, "#fff");
+    g.lineWidth = 25; g.strokeStyle = C.ink; g.beginPath(); g.arc(cx, cy, 62, 0, 7); g.stroke();
+    g.lineWidth = 11; g.strokeStyle = C.gold; g.beginPath(); g.arc(cx, cy, 62, 0, 7); g.stroke();
+    D.bolita(g, a, b);
   },
   sling: (g, x, y, a, b) => slingshot(g, x, y, a, b, true),
   slingFree: (g, x, y) => slingshot(g, x, y, 0, 0, false),
@@ -181,6 +242,6 @@ function dibuja(g, size, pose) {
     g.save(); g.translate(0, -150); g.rotate(pose.lean ?? 0); g.translate(0, 150);
     line(g, [[-62, -300], [(x - 62) / 2 + (x > -62 ? 20 : -20), (y - 300) / 2 + 34, x, y]], 16); D.bolita(g, x, y); g.restore();
   }
-  GEAR[pose.gear]?.(g, ...pose[pose.gearHand ?? "handL"], ...(over[0] ?? []));
+  GEAR[pose.gear]?.(g, ...pose[pose.gearHand ?? "handL"], ...(over[0] ?? []).slice(0, 2), pose.eyes);
   g.restore();
 }`;

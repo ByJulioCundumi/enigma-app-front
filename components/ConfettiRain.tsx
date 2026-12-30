@@ -1,7 +1,8 @@
 import { useEffect } from "react";
-import { StyleSheet, useWindowDimensions, View } from "react-native";
+import { StyleSheet, View } from "react-native";
 import Animated, { cancelAnimation, Easing, useAnimatedStyle, useSharedValue, withTiming, type SharedValue } from "react-native-reanimated";
 
+import { useScreen } from "@/hooks/useScreen";
 import { colors } from "./theme";
 
 /** Lo que dura, en segundos. Al final los papelitos ya han caído y se apagan. */
@@ -37,7 +38,7 @@ type Piece = (typeof PIECES)[number];
  * se frenan y caen dando vueltas. Solo Views (nada de SVG): son muchos y se mueven a la vez.
  */
 export default function ConfettiRain() {
-  const { width, height } = useWindowDimensions();
+  const { width, height } = useScreen();
   const time = useSharedValue(0);
 
   useEffect(() => {

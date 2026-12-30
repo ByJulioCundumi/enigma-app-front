@@ -1,5 +1,6 @@
 import { memo } from "react";
-import Svg, { Path } from "react-native-svg";
+import { Path } from "react-native-svg";
+import Svg from "./SharpSvg";
 
 const POINTS = Array.from({ length: 10 }, (_, i) => {
   const angle = (Math.PI * i) / 5 - Math.PI / 2;

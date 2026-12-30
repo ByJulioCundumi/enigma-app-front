@@ -3,7 +3,7 @@ import { StyleSheet, View, type ViewInstance } from "react-native";
 import Reanimated, {
   cancelAnimation, Easing as REasing, useAnimatedStyle, useSharedValue, withRepeat, withTiming,
 } from "react-native-reanimated";
-import Svg, { Circle, Path } from "react-native-svg";
+import { Circle, Path } from "react-native-svg";
 
 import type { Strike } from "@/data/garyShot";
 import { useText } from "@/i18n/useText";
@@ -11,6 +11,7 @@ import ClueCard from "./ClueCard";
 import Star from "./Star";
 import Tile from "./Tile";
 import Txt from "./Txt";
+import Svg from "./SharpSvg";
 import { CLUE_LOOKS, colors } from "./theme";
 
 type Props = {
