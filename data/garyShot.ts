@@ -16,7 +16,7 @@ export const landsAt = (kind: ShotKind, gag: Gag = "boing") => (kind === "whack"
 const SHOT_MS = 1250;
 export const lasts = ({ gag }: Shot) => (gag ? STICK_MS + GAG_MS[gag] : SHOT_MS);
 /** De dónde sale, en partes del dibujo: desde su borde izquierdo y por encima del de abajo. */
-export const HANDS = { toss: { x: 0.13, y: 0.6 }, sling: { x: 0.12, y: 0.32 }, whack: { x: 0.17, y: 0.45 } } as const;
+export const HANDS = { toss: { x: 0.13, y: 0.6 }, sling: { x: 0.12, y: 0.32 }, whack: { x: 0.13, y: 0.45 } } as const;
 
 /** Por dónde va, de 0 (en su mano) a 1 (llegó). La letra hace un arco; la bolita va recta. */
 export const pathAt = (p: number, from: Spot, to: Spot, arc: boolean): Spot => {

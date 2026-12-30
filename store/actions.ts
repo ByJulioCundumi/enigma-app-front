@@ -69,11 +69,13 @@ export const closeHouseAd =
 /** Entre dos anuncios de pantalla completa pasa al menos este tiempo, para que no salgan dos seguidos al cambiar de pantalla. */
 const INTERSTITIAL_GAP_MS = 30 * 1000;
 let lastInterstitialAt = 0;
-/** Con internet se turnan el anuncio real y la oferta de Plus: tras uno real, el siguiente es el propio. */
-let plusTurn = false;
+/** Con internet, la oferta de Plus sale cada tantos anuncios reales. */
+const REAL_ADS_PER_OFFER = 2;
+/** Los reales que han salido desde la última oferta. */
+let realAds = 0;
 
 /**
- * Anuncio de pantalla completa (nunca para VIP). Con internet, uno real y al siguiente la oferta de Plus, por turnos;
+ * Anuncio de pantalla completa (nunca para VIP). Con internet, dos reales y después la oferta de Plus;
  * si le toca al real y aún no está listo, no sale nada y el turno sigue siendo suyo. Sin internet (o en Expo Go), el propio.
  * Mientras se ve, `ui.adShowing` evita que salga otro encima.
  */
@@ -88,14 +90,17 @@ export const playInterstitial = (): AppThunk<Promise<void>> => async (dispatch, 
   lastInterstitialAt = Date.now();
   dispatch(setAdShowing(true));
   try {
-    if (plusTurn && (await isOnline())) {
-      plusTurn = false;
+    if (realAds >= REAL_ADS_PER_OFFER && (await isOnline())) {
+      realAds = 0;
       await dispatch(showHouseAd("interstitial"));
       return;
     }
     const result = await showInterstitial();
-    if (result === "shown") plusTurn = true;
-    if (result === "offline") await dispatch(showHouseAd("interstitial"));
+    if (result === "shown") realAds++;
+    if (result === "offline") {
+      realAds = 0;
+      await dispatch(showHouseAd("interstitial"));
+    }
   } finally {
     dispatch(setAdShowing(false));
     lastInterstitialAt = Date.now();

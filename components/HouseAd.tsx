@@ -24,7 +24,7 @@ const SECONDS = { interstitial: 10, rewarded: 20 } as const;
 const LOGO_RATIO = 300 / 1000;
 
 /**
- * Anuncio propio a pantalla completa: siempre la oferta de Plus, comparada con jugar gratis. Con internet sale por turnos con el real; sin internet (o en
+ * Anuncio propio a pantalla completa: siempre la oferta de Plus, comparada con jugar gratis. Con internet sale cada dos anuncios reales; sin internet (o en
  * Expo Go), en su lugar. Lo decide store/actions.ts. Se puede cerrar al acabar la cuenta atrás; el de energía da el premio
  * entonces. Los otros juegos no se anuncian: solo están en Ajustes.
  */

@@ -33,6 +33,8 @@ const HELLO = { topic: "hello", mood: "wave" }, WIN = { topic: "win", line: 2, m
  * Metro las publica (todas pasan por Object.defineProperty).
  */
 const DIRECTOR = `(()=>{
+  // El icono de desarrollo de Expo, que sale al cambiar un archivo, fuera.
+  addEventListener('DOMContentLoaded',()=>{const s=document.createElement('style');s.textContent='.__expo_fast_refresh{display:none!important}';document.head.append(s)});
   const raf=requestAnimationFrame.bind(window),timer=setTimeout.bind(window);
   window.requestAnimationFrame=(f)=>raf((t)=>{if(!window.frozen)f(t)});
   window.setTimeout=(f,ms,...a)=>timer(()=>{if(!window.frozen)f(...a)},ms);
