@@ -1,6 +1,6 @@
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 
-import type { GaryMood } from "@/components/Gary";
+import type { Spoken } from "@/hooks/useGary";
 import { reactionTo, readingTime, type GaryReaction } from "@/data/gary";
 import { feel } from "@/services/haptics";
 
@@ -8,18 +8,14 @@ const DIZZY_MS = 1900;
 /** Lo que pasa escondido tras marearse. */
 const HIDE_MS = 1300;
 
-const MOODS: Record<GaryReaction, GaryMood> = {
-  guess: "talk", clue: "read", team: "cheer", laugh: "laugh", wow: "wow", angry: "angry", dizzy: "dizzy",
-};
-
-type Now = { tap: number; kind: GaryReaction; line: string; hiding: boolean };
+type Now = Spoken & { tap: number; kind: GaryReaction; hiding: boolean };
 
 /**
  * Lo que hace Gary cuando lo tocan: cosquillas, susto o su respuesta; si insisten se enfada, se marea y se esconde un rato.
  * Con cada toque da un respingo al momento, pero termina lo que estaba haciendo antes de reaccionar otra vez.
- * `say`: su frase para cada reacción. `inRoom`: en la partida, donde ayuda. `busy`: está con otra cosa; solo da el respingo.
+ * `say`: su frase y su gesto para cada reacción. `inRoom`: en la partida, donde ayuda. `busy`: está con otra cosa; solo da el respingo.
  */
-export const useGaryTaps = (say: (kind: GaryReaction) => string, inRoom = false, busy = false) => {
+export const useGaryTaps = (say: (kind: GaryReaction) => Spoken, inRoom = false, busy = false) => {
   const [now, setNow] = useState<Now | null>(null);
   const [tap, setTap] = useState(0);
   /** Los toques seguidos, también los que llegan a media reacción. */
@@ -27,7 +23,7 @@ export const useGaryTaps = (say: (kind: GaryReaction) => string, inRoom = false,
 
   const react = () => {
     const kind = reactionTo(inRow.current, now?.kind, inRoom);
-    setNow({ tap: inRow.current, kind, line: say(kind), hiding: false });
+    setNow({ tap: inRow.current, kind, ...say(kind), hiding: false });
   };
   const finish = useEffectEvent(() => {
     if (now?.kind === "dizzy" && !now.hiding) return setNow({ ...now, hiding: true });
@@ -51,5 +47,5 @@ export const useGaryTaps = (say: (kind: GaryReaction) => string, inRoom = false,
     if (!now) react();
   };
   /** `mood` y `line` valen por encima de lo demás; sin toques, undefined. `tap`: cuántos toques van, para el respingo. */
-  return { touch, tap, mood: now ? MOODS[now.kind] : undefined, line: now && !now.hiding ? now.line : undefined, hiding: now?.hiding ?? false };
+  return { touch, tap, mood: now?.mood, line: now && !now.hiding ? now.line : undefined, hiding: now?.hiding ?? false };
 };

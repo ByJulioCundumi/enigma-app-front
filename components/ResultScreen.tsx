@@ -11,7 +11,8 @@ import { useBottomSpace } from "@/hooks/useBottomSpace";
 import { useCelebration } from "@/hooks/useCelebration";
 import { useFrame } from "@/hooks/useFrame";
 import { garySize } from "@/data/garyFit";
-import { commentsEnd, endTopic, readingTime } from "@/data/gary";
+import { commentsEnd, endTopic, gestureFor, readingTime } from "@/data/gary";
+import { choose, defeats, victories } from "@/data/garyMemory";
 import { useGary } from "@/hooks/useGary";
 import { useGaryTaps } from "@/hooks/useGaryTaps";
 import { useProgress } from "@/hooks/useProgress";
@@ -21,7 +22,7 @@ import Button, { TextButton } from "./Button";
 import ClueBack from "./ClueBack";
 import Confetti from "./Confetti";
 import ConfettiRain from "./ConfettiRain";
-import { GaryBubble, GaryPeek } from "./Gary";
+import { GaryBubble, GaryPeek, type GaryMood } from "./Gary";
 import EnergyStat from "./EnergyStat";
 import FlipTile from "./FlipTile";
 import Glow from "./Glow";
@@ -44,7 +45,9 @@ export type WinResult = {
   /** Las cuatro pistas, ya todas a la vista. */
   clues: readonly string[];
   stars: number;
+  /** El tiempo de todas sus partidas en este nivel. */
   seconds: number;
+  /** Las pistas usadas, con las ocultas que volteó. */
   hints: number;
   /** Cuántas partidas le tomó superarlo. */
   tries: number;
@@ -55,6 +58,8 @@ export type WinResult = {
 };
 
 type WinProps = WinResult & {
+  /** Los segundos que sobraban al acertar. */
+  left: number;
   busy: boolean;
   /** Acaba la fanfarria: entra la melodía. */
   onMusic: () => void;
@@ -144,7 +149,7 @@ function Breathe({ on, children }: { on: boolean; children: ReactNode }) {
  * Nivel superado: la tarjeta con el resultado y los botones para seguir, presumirlo o volver al inicio. Se celebra: las
  * estrellas caen una a una con su golpe y, tras la última, suena la fanfarria, salta el confeti y entra la melodía.
  */
-export function WinScreen({ busy, onMusic, onNext, onShare, onHome, ...result }: WinProps) {
+export function WinScreen({ busy, left, onMusic, onNext, onShare, onHome, ...result }: WinProps) {
   const t = useText();
   // En pantallas bajas se aprieta para que los dos botones quepan sin desplazar.
   const short = useFrame().height < 700;
@@ -153,7 +158,7 @@ export function WinScreen({ busy, onMusic, onNext, onShare, onHome, ...result }:
     <Screen look="win" top={<><UnsavedNotice /><View style={styles.push} /><Status /></>} backdrop={<Rays />} overlay={finale && <ConfettiRain />}>
       <WinCard {...result} go={go} finale={finale} />
       <View style={[styles.actions, short && styles.shortActions]}>
-        <GaryCorner on={finale} mood="cheer" seconds={result.seconds} tries={result.tries} />
+        <GaryCorner on={finale} seconds={result.seconds} tries={result.tries} left={left} />
         <Breathe on={finale}>
           <Button big label={t("next")} busy={busy} onPress={onNext} />
         </Breathe>
@@ -182,6 +187,8 @@ type LoseProps = {
   hints: number;
   /** Cuántas partidas lleva en este nivel. */
   tries: number;
+  /** Los niveles que llevaba seguidos sin perder. */
+  run: number;
   cost: number | "free";
   /** Sale un anuncio: los botones esperan. */
   busy: boolean;
@@ -196,7 +203,7 @@ type LoseProps = {
  * jugador llevaba escrito y sus datos. La palabra no se revela (el nivel se repite, así que sería regalarlo).
  * Arriba, Plus y energía por si falta.
  */
-export function LoseScreen({ number, clues, letters, locked, seconds, hints, tries, cost, busy, onRetry, onShare, onHome }: LoseProps) {
+export function LoseScreen({ number, clues, letters, locked, seconds, hints, tries, run, cost, busy, onRetry, onShare, onHome }: LoseProps) {
   const t = useText();
   const { width, height } = useFrame();
   // En pantallas bajas se aprieta para que los dos botones quepan sin desplazar.
@@ -247,7 +254,7 @@ export function LoseScreen({ number, clues, letters, locked, seconds, hints, tri
         <LevelBadge number={number} color={rose.deep} />
       </Animated.View>
       <View style={[styles.actions, styles.loseActions, short && styles.shortActions]}>
-        <GaryCorner on={!busy} mood="sad" seconds={seconds} tries={tries} />
+        <GaryCorner on={!busy} seconds={seconds} tries={tries} lost={{ run, empty: letters.filter((l) => l === "").length }} />
         {/* Sin icono en «Reintentar»: comparte fila y tiene que caber lo que cuesta. */}
         <View style={styles.pair}>
           <View style={styles.shareHalf}>
@@ -269,17 +276,29 @@ export function LoseScreen({ number, clues, letters, locked, seconds, hints, tri
 }
 
 /**
- * Gary asomado tras el primer botón: al ganar se apunta el mérito y al perder le echa la culpa a otro. Su sitio está siempre
- * reservado, para que nada se mueva cuando sale; en pantallas bajas no cabe.
+ * Gary asomado tras el primer botón: al ganar se apunta el mérito y al perder le echa la culpa a otro. Va por encima de la
+ * tarjeta y no ocupa sitio: nada se mueve por él. En pantallas bajas taparía los datos y no sale.
  */
-function GaryCorner({ on, mood, seconds, tries }: { on: boolean; mood: "cheer" | "sad"; seconds: number; tries: number }) {
+function GaryCorner({ on, seconds, tries, left, lost }: {
+  on: boolean;
+  seconds: number;
+  tries: number;
+  /** Los segundos que sobraban al acertar. */
+  left?: number;
+  /** Si perdió: los niveles que llevaba seguidos y las casillas que le quedaron vacías. */
+  lost?: { run: number; empty: number };
+}) {
   const progress = useProgress();
   const { height } = useFrame();
   const gary = useGary(progress.level, progress);
   const garyOn = useAppSelector((s) => s.prefs.gary);
   // Muchas veces basta con su gesto; lo comenta menos de la mitad de los niveles.
-  const [topic] = useState(() => (commentsEnd() ? endTopic(mood === "cheer", seconds, tries) : null));
-  const [line, setLine] = useState(() => (topic ? gary.say(topic) : undefined));
+  const [{ mood, line: comment }] = useState<{ mood: GaryMood; line?: string }>(() => {
+    if (!commentsEnd()) return { mood: gestureFor(lost ? "lost" : "won") };
+    const subjects = lost ? defeats(lost.run, lost.empty, tries) : victories(gary.diary, left ?? 0);
+    return gary.say(choose(subjects, () => endTopic(!lost, seconds, tries)));
+  });
+  const [line, setLine] = useState(comment);
   const [shown, setShown] = useState(false);
   const taps = useGaryTaps(gary.react, false, !shown || line !== undefined);
   const said = taps.mood ? taps.line : shown ? line : undefined;
@@ -298,18 +317,18 @@ function GaryCorner({ on, mood, seconds, tries }: { on: boolean; mood: "cheer" |
   const size = garySize(height);
   return (
     <>
-      <View style={[styles.gary, tight && styles.tightGary]} pointerEvents="box-none">
-        <GaryPeek size={size} mood={taps.mood ?? (topic === "teaseLose" && line ? "laugh" : mood)} line={said} out={!shown || taps.hiding} tap={taps.tap} onTouch={taps.touch} style={styles.garyPeek} />
+      <View style={styles.gary} pointerEvents="box-none">
+        <GaryPeek size={size} rest={0.9} mood={taps.mood ?? mood} line={said} out={!shown || taps.hiding} tap={taps.tap} onTouch={taps.touch} />
       </View>
       {/* Aparte: él se asoma por detrás del botón, pero lo que dice va por encima de todo. */}
-      <View style={[styles.garyTalk, tight && styles.tightGary, { left: GARY_LEFT + size }]} pointerEvents="none">
+      <View style={[styles.garyTalk, { left: GARY_LEFT + size }]} pointerEvents="none">
         {said && <GaryBubble text={said} side="left" size={tight ? 13 : 15} delay={taps.mood ? 0 : 260} />}
       </View>
     </>
   );
 }
 const GARY_LEFT = 6;
-/** Alto de pantalla desde el que cabe. */
+/** Alto de pantalla desde el que no tapa los datos. */
 const GARY_FROM = 720;
 
 /** Arriba, Plus y la energía, que ya cuenta el premio. */
@@ -328,11 +347,13 @@ function Stat({ icon, color, label, value }: { icon: IconName; color: string; la
   // Van cuatro en una fila: en pantallas estrechas se encogen.
   const room = cardInner(width) / 4 - 9;
   const narrow = width < 390;
+  // Un tiempo de varios intentos puede llevar muchas cifras: se encoge para que se lea entero.
+  const size = Math.min(narrow ? 17 : 20, (room - (narrow ? 21 : 24)) / (value.length * 0.6));
   return (
     <View style={styles.stat} accessible accessibilityLabel={`${label}: ${value}`}>
       <View style={styles.statRow}>
         <Icon name={icon} size={narrow ? 16 : 19} color={color} />
-        <Txt style={[styles.statValue, narrow && styles.narrowStat]} numberOfLines={1}>
+        <Txt style={[styles.statValue, { fontSize: size }]} numberOfLines={1}>
           {value}
         </Txt>
       </View>
@@ -358,9 +379,8 @@ function LevelBadge({ number, color = "#0d1a5e" }: { number: number; color?: str
 function Board({ clues, solved, look = CLUE_LOOKS[0] }: { clues: readonly string[]; solved?: boolean; look?: TileColors }) {
   const { width, height, still } = useFrame();
   // Cuanto más alta la pantalla, más grandes: en las bajas todo tiene que caber sin desplazar.
-  // En las medianas ceden algo más, por el sitio de Gary (que no sale en las imágenes de compartir).
-  const garyOn = useAppSelector((s) => s.prefs.gary);
-  const spare = still || !garyOn || height < GARY_FROM ? 0 : Math.max(0, Math.min(16, (830 - height) * 0.2));
+  // En las medianas ceden algo más, para que los botones de abajo quepan (en las imágenes de compartir no hay).
+  const spare = still || height < 700 ? 0 : Math.max(0, Math.min(16, (830 - height) * 0.2));
   const tall = Math.round(Math.max(60, Math.min(108, 68 + (height - 640) * 0.15 - spare)));
   const wide = Math.min((cardInner(width) - BOARD_GAP) / 2, tall * 1.2);
   return (
@@ -491,8 +511,7 @@ const styles = StyleSheet.create({
   statSlot: { flex: 1, flexDirection: "row" },
   stat: { flex: 1, alignItems: "center", gap: 1, paddingHorizontal: 3 },
   statRow: { flexDirection: "row", alignItems: "center", gap: 5 },
-  statValue: { color: colors.text, fontSize: 20, lineHeight: 24, fontWeight: "900", fontVariant: ["tabular-nums"] },
-  narrowStat: { fontSize: 17 },
+  statValue: { color: colors.text, lineHeight: 24, fontWeight: "900", fontVariant: ["tabular-nums"] },
   statLabel: { color: colors.muted, fontSize: 12.5, lineHeight: 16, fontWeight: "800" },
   board: { alignSelf: "center", flexDirection: "row", flexWrap: "wrap", gap: BOARD_GAP },
   lens: { position: "absolute", top: 8, right: 8, opacity: 0.28 },
@@ -524,11 +543,10 @@ const styles = StyleSheet.create({
   note: { color: colors.muted, fontSize: 15, fontWeight: "800", textAlign: "center" },
   actions: { width: "100%", maxWidth: 320, gap: 4, marginTop: 4 },
   loseActions: { maxWidth: 400 },
-  gary: { height: 48, marginTop: -8, marginBottom: -6, flexDirection: "row", alignItems: "flex-end" },
-  tightGary: { height: 38 },
-  garyPeek: { marginLeft: GARY_LEFT },
+  /** Sobre el borde del primer botón, que se dibuja después y le tapa las manos. */
+  gary: { position: "absolute", bottom: "100%", left: GARY_LEFT, marginBottom: -2 },
   /** Apoyada justo encima del botón: si la frase es larga, la nube crece hacia arriba. */
   garyTalk: {
-    position: "absolute", top: -8, right: 0, height: 48, zIndex: 1, alignItems: "flex-start", justifyContent: "flex-end", paddingLeft: 4, paddingBottom: 9,
+    position: "absolute", bottom: "100%", right: 0, zIndex: 1, alignItems: "flex-start", paddingLeft: 4, paddingBottom: 9,
   },
 });

@@ -9,8 +9,9 @@ import type { Achievement } from "@/data/achievements";
 import { markOf, type SavedMark } from "@/data/unsaved";
 import { isLanguage, LANGUAGES, type LanguageCode } from "@/data/languages";
 import { randomSeed } from "@/data/levels";
+import { diaryOf, gameOf, writeDown, type Diaries, type Played } from "@/data/garyMemory";
 import { afterSolve, freshProgress, replay, type ProgressMap, type Solve } from "@/data/progress";
-import { countTry, type Tries } from "@/data/tries";
+import { countTry, keepTime, type Tries } from "@/data/tries";
 import { usedIn, type Used, type UsedHints } from "@/data/used";
 import type { TextKey } from "@/i18n/texts";
 
@@ -140,13 +141,32 @@ const progressSlice = createSlice({
 
 /* ---------- Intentos ---------- */
 
-/** Cuántas veces se ha empezado el nivel que toca en cada idioma. Se queda en el teléfono: no va a la nube. */
+/** Cuántas veces se ha empezado el nivel que toca en cada idioma y cuánto se ha tardado. Se queda en el teléfono: no va a la nube. */
 const triesSlice = createSlice({
   name: "tries",
   initialState: {} as Tries,
   reducers: {
     levelStarted: (state, { payload }: PayloadAction<{ language: LanguageCode; id: string }>) =>
       countTry(state, payload.language, payload.id),
+    timeKept: (state, { payload }: PayloadAction<{ language: LanguageCode; id: string; seconds: number }>) =>
+      keepTime(state, payload.language, payload.id, payload.seconds),
+  },
+});
+
+/* ---------- El diario de Gary ---------- */
+
+/** Cómo le fue al jugador en sus últimos niveles, para que Gary se acuerde. Se queda en el teléfono: no va a la nube. */
+const diarySlice = createSlice({
+  name: "diary",
+  initialState: {} as Diaries,
+  reducers: {
+    levelRemembered: {
+      prepare: (language: LanguageCode, game: Parameters<typeof gameOf>[0], level: Played) => withNow({ language, game: gameOf(game), level }),
+      reducer: (state, { payload, meta }: Timed<{ language: LanguageCode; game: string; level: Played }>) => ({
+        ...state,
+        [payload.language]: writeDown(diaryOf(state as Diaries, payload.language, payload.game), payload.level, meta.now),
+      }),
+    },
   },
 });
 
@@ -422,8 +442,10 @@ const uiSlice = createSlice({
 
 export const { addEnergy, claimEnergyGift, consumeEnergy, creditPack, refreshEnergy } = energySlice.actions;
 export const { levelCompleted, levelLost, replayLanguage, resetProgress } = progressSlice.actions;
-export const { levelStarted } = triesSlice.actions;
+export const { levelStarted, timeKept } = triesSlice.actions;
 export const triesReducer = triesSlice.reducer;
+export const { levelRemembered } = diarySlice.actions;
+export const diaryReducer = diarySlice.reducer;
 export const { clueRevealed, hintsKept } = usedSlice.actions;
 export const usedReducer = usedSlice.reducer;
 export const { setPlayerId, progressSaved } = accountSlice.actions;

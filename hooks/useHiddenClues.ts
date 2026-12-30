@@ -12,6 +12,6 @@ export function useHiddenClues(language: LanguageCode, progress: Pick<LanguagePr
   const { clues } = usedIn(used, language, id);
   const all = hiddenClues(progress.seed, number);
   const hidden = all.filter((i) => !clues.includes(i));
-  const price = revealPrice(all.length - hidden.length);
-  return { id, hidden, price, blind: all.length > 0 && hidden.length === all.length };
+  const revealed = all.length - hidden.length;
+  return { id, hidden, revealed, price: revealPrice(revealed), blind: all.length > 0 && hidden.length === all.length };
 }

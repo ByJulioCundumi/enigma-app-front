@@ -1,4 +1,5 @@
 import { getLevel, getLevels, levelIdAt, shuffle, totalLevels, type LevelOrder } from "./levels.ts";
+import type { GaryMood, SpokenMood } from "../components/Gary.tsx";
 import type { GaryTopic } from "../i18n/gary/index.ts";
 import type { LanguageCode } from "./languages.ts";
 
@@ -15,9 +16,11 @@ const plain = (text: string) => text.normalize("NFD").replace(/[^\p{L}\p{N}]/gu,
 
 /** La palabra de cada nivel; `phrase`: son varias, y pegadas no se leerían. */
 type WordAt = (index: number) => { word: string; letters: readonly string[]; clues?: readonly string[]; phrase?: boolean };
-const wordsOf = (language: LanguageCode, order: LevelOrder): WordAt => {
+const wordsOf = (language: LanguageCode, order: LevelOrder): WordAt => (at) => ({ ...getLevel(language, at, order), phrase: isPhrase(language, at, order) });
+/** Si la solución del nivel son varias palabras. */
+export const isPhrase = (language: LanguageCode, at: number, order: LevelOrder) => {
   const levels = getLevels(language);
-  return (at) => ({ ...getLevel(language, at, order), phrase: /\s/.test(levels[levelIdAt(at, levels.length, order)].word.trim()) });
+  return /\s/.test(levels[levelIdAt(at, levels.length, order)].word.trim());
 };
 
 /**
@@ -69,6 +72,38 @@ export const pickLine = (lines: readonly string[], random: () => number = Math.r
   return line;
 };
 const history = new WeakMap<readonly string[], { left: string[]; last: string }>();
+
+/** Los gestos con los que dice cada cosa. */
+const TOPIC_MOODS: Record<GaryTopic, readonly SpokenMood[]> = {
+  welcome: ["wave"], morning: ["wave", "yawn"], afternoon: ["wave", "cool"], night: ["wave", "yawn"], back: ["cheer", "love", "wave"],
+  home: ["talk", "talk", "proud", "shrug", "cool"], joke: ["talk", "whisper"], tips: ["idea", "talk"], remember: ["proud", "love", "talk"],
+  milestone: ["cheer", "proud"], lowEnergy: ["yawn", "sad"],
+  fact: ["idea", "talk", "wow"], sing: ["sing"], love: ["love"], yawn: ["yawn"], idea: ["idea"], whisper: ["whisper"], shrug: ["shrug"],
+  proud: ["proud", "cool"], cry: ["cry"],
+  memFast: ["wow", "cool", "proud"], memHard: ["proud", "talk"], memHints: ["idea", "whisper"], memClean: ["love", "cheer", "proud"], memLost: ["whisper", "angry", "talk"],
+  cleanRun: ["wow", "love", "cheer"], winRun: ["cheer", "cool", "wow"], today: ["proud", "cheer", "wow"], nextLevel: ["whisper", "cool", "talk"],
+  start: ["wave", "cool", "talk"], read: ["read"], clue: ["read"], team: ["cheer", "love"], stuck: ["idea", "talk"], playing: ["talk", "shrug", "whisper"],
+  guess: ["idea", "proud", "talk"], wrong: ["shrug", "facepalm", "talk"], tease: ["laugh"], hint: ["idea", "cheer"], time: ["laugh", "cool"], reveal: ["wow", "love"],
+  longWord: ["wow", "facepalm"], shortWord: ["whisper", "talk"], tryAgain: ["cool", "cheer", "talk"], afterFast: ["cool", "wow"], afterHard: ["proud", "talk"],
+  afterHints: ["cool", "whisper"], missing: ["cheer", "idea"], hurry: ["wow", "cheer"], wrongWord: ["shrug", "facepalm", "talk", "laugh"], sameWrong: ["facepalm", "laugh"],
+  win: ["cheer", "proud", "cool", "love", "sing"], winFast: ["wow", "cool"], winHard: ["proud", "cheer", "cry"], winRecord: ["wow", "cheer"], winTight: ["facepalm", "wow"],
+  winClean: ["love", "cheer", "proud"], winHints: ["idea", "cheer"],
+  lose: ["sad", "shrug", "facepalm"], loseMany: ["love", "talk"], teaseLose: ["laugh"], loseClose: ["cry", "facepalm"], loseAgain: ["proud", "talk"], loseRun: ["cry", "sad"],
+  laugh: ["laugh"], wow: ["wow"], angry: ["angry"], dizzy: ["dizzy"],
+};
+const any = <T,>(items: readonly T[], random: () => number): T => items[Math.floor(random() * items.length)];
+/** Con qué gesto lo dice. */
+export const moodFor = (topic: GaryTopic, random: () => number = Math.random): SpokenMood => any(TOPIC_MOODS[topic], random);
+
+/** Lo que hace, sin decir nada, ante algo de la partida o al ver cómo acabó el nivel. */
+const GESTURES = {
+  hint: ["idea", "clap", "cheer"],
+  time: ["cool", "laugh", "clap"],
+  reveal: ["wow", "clap", "love"],
+  won: ["cheer", "clap", "proud", "love", "cool", "twirl"],
+  lost: ["sad", "facepalm", "cry", "shrug"],
+} as const satisfies Record<string, readonly GaryMood[]>;
+export const gestureFor = (event: keyof typeof GESTURES, random: () => number = Math.random): GaryMood => any<GaryMood>(GESTURES[event], random);
 
 /** Cuándo se nota que faltó: a los dos días. */
 const AWAY_MS = 2 * 24 * 3600_000;
@@ -141,8 +176,9 @@ const NO_JOKES_FROM = 4;
 export const wrongTopic = (fails: number, random: () => number = Math.random): "tease" | "wrong" | "team" =>
   fails >= NO_JOKES_FROM ? (random() < 0.5 ? "team" : "wrong") : random() < 0.5 ? "tease" : "wrong";
 
-/** Su gesto ante la palabra equivocada número `fails` del nivel: sorpresa, risa, pena y, a la cuarta, le da vueltas la cabeza. */
-export const garyOnWrong = (fails: number) => (["dizzy", "wow", "laugh", "sad"] as const)[fails % 4];
+const ON_WRONG = ["wow", "facepalm", "laugh", "shrug", "sad", "dizzy", "cry"] as const;
+/** Su gesto ante la palabra equivocada número `fails` del nivel: cada vez otro. */
+export const garyOnWrong = (fails: number) => ON_WRONG[(fails - 1) % ON_WRONG.length];
 
 /** Más largas no caben en su globo: una pista sola, o dos juntas. */
 const MAX_CLUE = 18;
@@ -164,11 +200,11 @@ export const readingTime = (line: string) =>
 export const CHATTER_MS = [40_000, 90_000, 180_000] as const;
 
 /** De qué conversa en el inicio cuando no hay nada especial. `jokes`: puede contar un chiste, que va en dos globos. */
-export const chatTopic = (jokes: boolean, random: () => number = Math.random): "guess" | "home" | "joke" | "tips" | "remember" => {
-  const dice = random();
-  if (jokes && dice < 0.2) return "joke";
-  return dice < 0.55 ? "home" : dice < 0.72 ? "guess" : dice < 0.86 ? "tips" : "remember";
-};
+export const chatTopic = (jokes: boolean, random: () => number = Math.random): GaryTopic => any(jokes ? ["joke", "joke", ...CHAT] : CHAT, random);
+/** Cada tema, tantas veces como le toca salir. */
+const CHAT: readonly GaryTopic[] = [
+  "home", "home", "home", "fact", "fact", "guess", "guess", "idea", "idea", "remember", "tips", "nextLevel", "whisper", "shrug", "proud", "sing", "love", "yawn", "cry",
+];
 
 /** Si comenta el final del nivel. */
 export const commentsEnd = () => Math.random() < 0.4;

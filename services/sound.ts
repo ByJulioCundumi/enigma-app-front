@@ -27,6 +27,9 @@ const EFFECTS = {
   garyWow: require("@/assets/sounds/garyWow.mp3"),
   garyAngry: require("@/assets/sounds/garyAngry.mp3"),
   garyDizzy: require("@/assets/sounds/garyDizzy.mp3"),
+  garySing: require("@/assets/sounds/garySing.mp3"),
+  garyYawn: require("@/assets/sounds/garyYawn.mp3"),
+  garyWhisper: require("@/assets/sounds/garyWhisper.mp3"),
   garyUp: require("@/assets/sounds/garyUp.mp3"),
   garyDown: require("@/assets/sounds/garyDown.mp3"),
 };
@@ -147,7 +150,7 @@ export const setSoundsEnabled = (enabled: boolean) => {
 };
 
 /** La voz de Gary: si empieza otra frase, deja la que iba diciendo. */
-const VOICES: ReadonlySet<Effect> = new Set(["garyRead", "garyTalk", "garyCheer", "garySad", "garyPanic", "garyHello", "garyLaugh", "garyWow", "garyAngry", "garyDizzy"]);
+const VOICES: ReadonlySet<Effect> = new Set(["garyRead", "garyTalk", "garyCheer", "garySad", "garyPanic", "garyHello", "garyLaugh", "garyWow", "garyAngry", "garyDizzy", "garySing", "garyYawn", "garyWhisper"]);
 let voice: AudioPlayer | null = null;
 
 /** Corta esa voz de Gary si aún suena: dejó la frase a medias. */

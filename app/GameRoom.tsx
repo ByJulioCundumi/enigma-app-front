@@ -18,7 +18,7 @@ import { ENERGY_COST, helpPrice, helpStep, levelReward } from "@/data/energy";
 import { BLIND_BONUS } from "@/data/hidden";
 import { spareKeys } from "@/data/hints";
 import { buildKeyboard, getFillers, getLevel, isGameCompleted, KEYBOARD_ROWS, levelTime } from "@/data/levels";
-import { triesOf, tryId } from "@/data/tries";
+import { pastTime, triesOf, tryId } from "@/data/tries";
 import { hintsOf, startBoard, usedIn } from "@/data/used";
 import { useAppActive } from "@/hooks/useAppActive";
 import { garySize } from "@/data/garyFit";
@@ -27,7 +27,8 @@ import { useShareImage } from "@/hooks/useShareImage";
 import { useLevelTimer } from "@/hooks/useLevelTimer";
 import { useText } from "@/i18n/useText";
 import { useAdDue } from "@/hooks/useAdDue";
-import { feelsLikeTalking, garyClues, garyOnWrong, WRONG_CHANCE, wrongTopic, type RoomTopic } from "@/data/gary";
+import { feelsLikeTalking, garyClues, garyOnWrong, gestureFor, isPhrase, WRONG_CHANCE, wrongTopic, type RoomTopic } from "@/data/gary";
+import { choose, hurry, midway, onWrongWord, openings } from "@/data/garyMemory";
 import { useGary } from "@/hooks/useGary";
 import { useHiddenClues } from "@/hooks/useHiddenClues";
 import { useProgress } from "@/hooks/useProgress";
@@ -35,7 +36,7 @@ import { feel } from "@/services/haptics";
 import { playEffect, setMusicTrack, setTicking } from "@/services/sound";
 import { shareWithLink } from "@/services/share";
 import { playInterstitial, solveLevel, spendEnergy } from "@/store/actions";
-import { addEnergy, clueRevealed, helpBought, hintsKept, helpsAfterSolve, levelLost, levelStarted, openModal } from "@/store/slices";
+import { addEnergy, clueRevealed, helpBought, hintsKept, helpsAfterSolve, levelLost, levelRemembered, levelStarted, openModal, timeKept } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 
 const EXTRA_SECONDS = 60;
@@ -47,6 +48,8 @@ const LOSE_AD_DELAY_MS = 1200;
 const WIN_AD_DELAY_MS = 600;
 
 type Status = "playing" | "solved" | "lost";
+/** Una menos si usó pistas y otra si compró tiempo. */
+const starsFor = (hints: boolean, time: boolean) => 3 - (hints ? 1 : 0) - (time ? 1 : 0);
 
 /** Reparte las teclas en filas de 8, 8 y 6 (o de 8 si la palabra es muy larga). */
 const toRows = (keys: Key[]): Key[][] => {
@@ -71,7 +74,7 @@ export default function GameRoom() {
   const modalOpen = useAppSelector((s) => s.ui.modal !== null);
   const adShowing = useAppSelector((s) => s.ui.adShowing || s.ui.houseAd !== null);
   // El avance del idioma, con su orden propio: el número de nivel sigue seguido, la palabra no.
-  const { level: savedLevel, seed, base, resetAt } = useProgress();
+  const { level: savedLevel, seed, base, resetAt, streak } = useProgress();
   const order = useMemo(() => ({ seed, base }), [seed, base]);
   const tutorialSeen = useAppSelector((s) => s.tutorial.seen);
 
@@ -79,8 +82,8 @@ export default function GameRoom() {
   const [index, setIndex] = useState(() => getLevel(language, savedLevel, order).index);
   const level = getLevel(language, index, order);
   const fillers = getFillers(language);
-  // Pistas que siguen boca abajo; `blind`: el nivel las tiene y no ha volteado ninguna.
-  const { id: levelId, hidden, price: revealPrice, blind } = useHiddenClues(language, { seed, resetAt }, level.number);
+  // Pistas que siguen boca abajo; `revealed`: cuántas ha volteado; `blind`: el nivel las tiene y no ha volteado ninguna.
+  const { id: levelId, hidden, revealed, price: revealPrice, blind } = useHiddenClues(language, { seed, resetAt }, level.number);
   const visibleClues = level.clues.map((clue, i) => (hidden.includes(i) ? "?" : clue));
 
   const [status, setStatus] = useState<Status>("playing");
@@ -102,11 +105,13 @@ export default function GameRoom() {
   const [changing, setChanging] = useState(false);
   /** Las de este nivel, también las de partidas anteriores: siguen puestas. */
   const [hintsUsed, setHintsUsed] = useState(first.hints);
-  /** Segundos que se tardó en acertar; se muestra en la pantalla de nivel superado. */
+  /** Segundos que se tardó en acertar en esta partida. */
   const [solvedIn, setSolvedIn] = useState(0);
   /** Pasó un minuto desde el último anuncio: sale en la próxima pausa (nivel superado o perdido). */
   const adDue = useAdDue();
   const [showWin, setShowWin] = useState(false);
+  /** Los niveles que llevaba seguidos al perder: al apuntarlo vuelven a cero. */
+  const [lostRun, setLostRun] = useState(0);
   const [shake] = useState(() => new Animated.Value(0));
   const keyboardRows = useMemo(() => toRows(keys), [keys]);
 
@@ -117,6 +122,7 @@ export default function GameRoom() {
     playing,
     () => {
       setStatus("lost");
+      setLostRun(streak);
       dispatch(levelLost(language));
       // Si el tiempo se acabó mientras estaba en otra app, el golpe lo verá al volver, sin vibrarle fuera del juego.
       if (!appActive) return;
@@ -142,22 +148,44 @@ export default function GameRoom() {
   const [cue, setCue] = useState<GaryCue | null>(null);
   // En pantallas bajas, una sola: un globo de dos renglones taparía las pistas.
   const garyOnClue = () => gary.about(garyClues(level.clues, hidden, height >= 700));
-  const garyDoes = (mood: GaryCue["mood"], line?: string) => setCue((last) => ({ id: (last?.id ?? 0) + 1, mood, line }));
+  const garyDoes = (what: Pick<GaryCue, "mood" | "line">) => setCue((last) => ({ id: (last?.id ?? 0) + 1, ...what }));
   /** Reacciona a algo de la partida con un gesto; de vez en cuando, además lo comenta. */
-  const garyReacts = (topic: "hint" | "time" | "reveal", mood: GaryCue["mood"]) =>
-    garyDoes(mood, feelsLikeTalking() ? gary.say(topic) : undefined);
-  /** Ante un fallo: un gesto casi siempre; a veces lo comenta, se burla con cariño o, si van muchos, anima. */
-  const garyOnFail = (count: number) => {
-    if (!feelsLikeTalking(WRONG_CHANCE)) return garyDoes(garyOnWrong(count));
-    const topic = wrongTopic(count);
-    garyDoes(({ tease: "laugh", team: "cheer", wrong: "talk" } as const)[topic], gary.say(topic));
-  };
-  const garyTalks = (topic: RoomTopic) =>
-    topic === "read" ? garyDoes("read", garyOnClue()) : garyDoes(topic === "start" ? "wave" : topic === "team" ? "cheer" : "talk", gary.say(topic));
+  const garyReacts = (topic: "hint" | "time" | "reveal") => garyDoes(feelsLikeTalking() ? gary.say({ topic }) : { mood: gestureFor(topic) });
   /** Las palabras equivocadas de este nivel. */
-  const fails = useRef(0);
+  const fails = useRef<string[]>([]);
+  /** Ante un fallo: un gesto casi siempre; a veces lo comenta (la palabra que escribió, o sin más), se burla con cariño o, si van muchos, anima. */
+  const garyOnFail = (word: string) => {
+    const before = fails.current;
+    fails.current = [...before, word];
+    const count = fails.current.length;
+    garyDoes(feelsLikeTalking(WRONG_CHANCE) ? gary.say(choose(onWrongWord(word, before), () => wrongTopic(count), 0.6)) : { mood: garyOnWrong(count) });
+  };
+  /** Le toca hablar: de cómo es este nivel y cómo va, si hay algo que contar. */
+  const garyTalks = (topic: RoomTopic) => {
+    if (topic === "read") return garyDoes(garyOnClue());
+    const left = midway(boxes.filter((l) => l === "").length, boxes.length);
+    const subjects = {
+      start: () => openings(gary.diary, language, level.letters.length, tries),
+      playing: () => left,
+      stuck: () => left,
+      team: () => [...left, ...hurry(timer.left)],
+      guess: () => [],
+    }[topic]();
+    garyDoes(gary.say(choose(subjects, () => topic, topic === "stuck" ? 0.3 : 0.7)));
+  };
 
   /* ---------- Ciclo de vida ---------- */
+
+  // Lo que duran las partidas que no ganó: se apunta al perder y al salir, y también al dejar la app, por si no vuelve.
+  const past = useAppSelector((s) => pastTime(s.tries, language, levelId));
+  const saveTime = (left = timer.left) => dispatch(timeKept({ language, id: levelId, seconds: Math.max(0, timer.clock.total - left) }));
+  const onPause = useEffectEvent(() => {
+    if (status === "lost") saveTime(0);
+    else if (playing) saveTime();
+  });
+  useEffect(() => {
+    if (!appActive || status === "lost") onPause();
+  }, [appActive, status]);
 
   // Una sola salida: con dos toques seguidos (o el botón y «atrás» a la vez) se navegaría dos veces.
   const leaving = useRef(false);
@@ -165,6 +193,7 @@ export default function GameRoom() {
   const goHome = () => {
     if (changing || leaving.current) return;
     leaving.current = true;
+    if (playing) saveTime();
     playEffect("wind");
     router.replace("/");
   };
@@ -236,7 +265,7 @@ export default function GameRoom() {
     countStart(i);
     // Lo que Gary decía era del nivel anterior, o de otro idioma.
     setCue((last) => last && { ...last, stale: true });
-    fails.current = 0;
+    fails.current = [];
     const board = boardFor(i);
     setBoxes(board.boxes);
     setSources(board.sources);
@@ -295,8 +324,7 @@ export default function GameRoom() {
       shake.setValue(0);
       Animated.timing(shake, { toValue: 1, duration: 400, useNativeDriver: true }).start(() => shake.setValue(0));
       feel("wrong");
-      fails.current++;
-      garyOnFail(fails.current);
+      garyOnFail(current.join(""));
       return;
     }
     setValidation("correct");
@@ -304,8 +332,12 @@ export default function GameRoom() {
     const seconds = Math.max(0, timer.clock.total - timer.left);
     setSolvedIn(seconds);
     playEffect("win");
+    const helped = byHint || hintsUsed > 0;
+    dispatch(levelRemembered(language, { seed, resetAt }, {
+      word: isPhrase(language, index, order) ? "" : level.word, seconds: past + seconds, tries, hints: hintsUsed + (byHint ? 1 : 0) + revealed, stars: starsFor(helped, extraTimes > 0),
+    }));
     dispatch(solveLevel({ index, seconds, perfect: !byHint && hintsUsed === 0 && extraTimes === 0 }));
-    dispatch(helpsAfterSolve({ hint: byHint || hintsUsed > 0, time: extraTimes > 0 }));
+    dispatch(helpsAfterSolve({ hint: helped, time: extraTimes > 0 }));
     dispatch(addEnergy(reward));
   };
 
@@ -380,7 +412,7 @@ export default function GameRoom() {
     if (canPlace && (spares.length === 0 || Math.random() < 0.5)) placeHint();
     else removeHint();
     setHintsUsed(hintsUsed + 1);
-    garyReacts("hint", "cheer");
+    garyReacts("hint");
   };
 
   /** Lo que puso o quitó la pista se guarda: al volver a este nivel estará igual. */
@@ -442,7 +474,7 @@ export default function GameRoom() {
     if (status !== "playing" || !hidden.includes(clue) || !dispatch(spendEnergy(revealPrice))) return;
     playEffect("action");
     dispatch(clueRevealed({ language, id: levelId, clue }));
-    garyReacts("reveal", "wow");
+    garyReacts("reveal");
   };
 
   const addTime = () => {
@@ -452,7 +484,7 @@ export default function GameRoom() {
     playEffect("action");
     setExtraTimes(extraTimes + 1);
     timer.add(EXTRA_SECONDS);
-    garyReacts("time", "laugh");
+    garyReacts("time");
   };
 
   /* ---------- Fin del nivel ---------- */
@@ -476,7 +508,7 @@ export default function GameRoom() {
   }, [status]);
 
   // 3 estrellas sin ayudas; una menos por usar pistas y otra por pedir tiempo.
-  const stars = 3 - (hintsUsed > 0 ? 1 : 0) - (extraTimes > 0 ? 1 : 0);
+  const stars = starsFor(hintsUsed > 0, extraTimes > 0);
 
   /* ---------- Compartir el nivel ---------- */
 
@@ -496,9 +528,12 @@ export default function GameRoom() {
       shareAsText
     );
 
-  /** Lo que enseñan la pantalla de nivel superado y su imagen de compartir. */
+  /**
+   * Lo que enseñan la pantalla de nivel superado y su imagen de compartir. El tiempo es el de todos los intentos, y entre las
+   * pistas van también las ocultas que volteó (que no quitan estrella).
+   */
   const result = {
-    number: level.number, word: level.word, clues: level.clues, stars, seconds: solvedIn, hints: hintsUsed, tries, reward,
+    number: level.number, word: level.word, clues: level.clues, stars, seconds: past + solvedIn, hints: hintsUsed + revealed, tries, reward,
     last: isGameCompleted(language, index + 1),
   };
 
@@ -509,7 +544,7 @@ export default function GameRoom() {
       t("shareLevel"),
       () =>
         shareWithLink(
-          t("wonMessage", { n: formatLevel(level.number), w: level.word, s: formatTime(solvedIn) }),
+          t("wonMessage", { n: formatLevel(level.number), w: level.word, s: formatTime(result.seconds) }),
           t("shareLevel")
         )
     );
@@ -540,6 +575,7 @@ export default function GameRoom() {
           {status === "solved" && showWin && (
             <WinScreen
               {...result}
+              left={Math.max(0, timer.clock.total - solvedIn)}
               busy={changing || adWaiting || adShowing}
               onMusic={startWinMusic}
               onNext={next}
@@ -551,6 +587,7 @@ export default function GameRoom() {
           {status === "solved" && <ConfettiRain key={level.number} />}
           {status === "lost" && (
             <LoseScreen
+              run={lostRun}
               number={level.number}
               clues={visibleClues}
               letters={boxes}
@@ -589,7 +626,7 @@ export default function GameRoom() {
         <View>
           {garyOn && <GaryRoom
             size={garySize(height)}
-            react={(kind) => (kind === "clue" ? garyOnClue() : gary.say(kind))}
+            react={(kind) => (kind === "clue" ? garyOnClue() : gary.say({ topic: kind }))}
             typed={boxes.join("")}
             cue={cue}
             timeLeft={timer.left}

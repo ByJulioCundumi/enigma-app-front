@@ -68,6 +68,52 @@ export type GaryTexts = {
   wow: readonly string[];
   angry: readonly string[];
   dizzy: readonly string[];
+
+  /** Conversación según el humor que tenga: datos curiosos de verdad, canciones, cariño, sueño, ideas, secretos, filosofía, presumir, pena. */
+  fact: readonly string[];
+  sing: readonly string[];
+  love: readonly string[];
+  yawn: readonly string[];
+  idea: readonly string[];
+  whisper: readonly string[];
+  shrug: readonly string[];
+  proud: readonly string[];
+  cry: readonly string[];
+  /** Se acuerda de un nivel concreto, `{w}`: rápido (`{s}` segundos), tras `{t}` intentos, con pistas o con las 3 estrellas. */
+  memFast: readonly string[];
+  memHard: readonly string[];
+  memHints: readonly string[];
+  memClean: readonly string[];
+  /** El nivel que toca se quedó a medias. */
+  memLost: readonly string[];
+  /** Lleva `{k}` niveles seguidos con las 3 estrellas, sin perder, u hoy. */
+  cleanRun: readonly string[];
+  winRun: readonly string[];
+  today: readonly string[];
+  /** El nivel que toca, `{n}`. */
+  nextLevel: readonly string[];
+  /** Al empezar: la palabra es larga o corta (`{l}` letras), va por el intento `{t}`, o cómo fue el nivel anterior. */
+  longWord: readonly string[];
+  shortWord: readonly string[];
+  tryAgain: readonly string[];
+  afterFast: readonly string[];
+  afterHard: readonly string[];
+  afterHints: readonly string[];
+  /** A media partida: quedan `{k}` casillas vacías, o `{s}` segundos. */
+  missing: readonly string[];
+  hurry: readonly string[];
+  /** La palabra que acaba de fallar, `{x}`; o la misma otra vez. No dicen nunca si se acerca. */
+  wrongWord: readonly string[];
+  sameWrong: readonly string[];
+  /** Nivel superado: su mejor tiempo (`{s}`), por los pelos (sobraban `{s}`), `{k}` seguidos con las 3 estrellas, o con ayuda. */
+  winRecord: readonly string[];
+  winTight: readonly string[];
+  winClean: readonly string[];
+  winHints: readonly string[];
+  /** Perdido: casi lo tenía, en el intento `{t}`, o se corta una racha de `{k}`. */
+  loseClose: readonly string[];
+  loseAgain: readonly string[];
+  loseRun: readonly string[];
 };
 export type GaryTopic = Exclude<keyof GaryTexts, "hello">;
 

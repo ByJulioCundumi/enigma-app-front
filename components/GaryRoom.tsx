@@ -2,6 +2,7 @@ import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { StyleSheet } from "react-native";
 
 import { hasMoved, hasRested, mayMove, readingTime, ROOM_MOMENTS, roomTalk, STUCK_MS, type GaryReaction, type RoomTopic } from "@/data/gary";
+import type { Spoken } from "@/hooks/useGary";
 import { useGaryTaps } from "@/hooks/useGaryTaps";
 import { useTurns } from "@/hooks/useTurns";
 import { type GaryMood } from "./Gary";
@@ -30,10 +31,13 @@ const LOOKS: readonly { mood: GaryMood; rest: number; ms: number; next: number }
   { mood: "idle", rest: 0, ms: 7000, next: 6 },
   { mood: "lookLeft", rest: REST, ms: WALK_MS, next: 0 },
   { mood: "idle", rest: 0, ms: SNEAK_MS, next: 3 },
+  { mood: "hat", rest: 0.96, ms: 1900, next: 0 },
+  { mood: "twirl", rest: 0.92, ms: 2000, next: 0 },
+  { mood: "nervous", rest: 0.86, ms: 2200, next: 0 },
 ];
 /** La mirada cuando el jugador acaba de escribir; desde esta, está pendiente de lo que escribe. */
 const TYPING = 4;
-/** De vez en cuando, tras mirarte, te guiña un ojo. */
+/** De vez en cuando, tras mirarte, te guiña un ojo, se levanta el sombrero o se retuerce el bigote. */
 const YOU = 3;
 const WINK = 6;
 /** Tras mirar las letras, a menudo lo piensa o las señala; tras estirarse a ver las pistas, a veces las señala. */
@@ -52,15 +56,22 @@ const AWAY_SWAP = 0.5;
 const WALK = 11;
 /** Se agacha y, al momento, asoma por el otro lado. */
 const SNEAK = 12;
+const HAT = 13;
+const TWIRL = 14;
+/** Con poco tiempo, antes del pánico, se come las uñas. */
+const NERVOUS = 15;
+const NERVOUS_AT = 22;
+const NERVOUS_CHANCE = 0.4;
 const isHidden = (look: number) => look === AWAY || look === SNEAK;
 /** Lo que puede hacer tras cada mirada, y con qué frecuencia; si no toca nada, la siguiente. */
 const WHIMS: Partial<Record<number, readonly (readonly [look: number, chance: number])[]>> = {
-  [YOU]: [[WINK, 0.3], [AWAY, 0.12], [WALK, 0.2], [SNEAK, 0.15]],
+  [YOU]: [[WINK, 0.2], [HAT, 0.12], [TWIRL, 0.15], [AWAY, 0.12], [WALK, 0.2], [SNEAK, 0.15]],
   [LETTERS]: [[THINK, 0.35], [POINT_DOWN, 0.3]],
   [CLUES]: [[POINT_UP, 0.35]],
 };
-/** La mirada que sigue a esta. */
-const after = (look: number) => {
+/** La mirada que sigue a esta; `left`: los segundos que quedan. */
+const after = (look: number, left: number) => {
+  if (look !== NERVOUS && !isHidden(look) && left <= NERVOUS_AT && Math.random() < NERVOUS_CHANCE) return NERVOUS;
   let dice = Math.random();
   for (const [whim, chance] of WHIMS[look] ?? []) {
     if (dice < chance) return (whim === WALK || whim === SNEAK) && !mayMove() ? LOOKS[look].next : whim;
@@ -70,7 +81,7 @@ const after = (look: number) => {
 };
 
 /** Lo que hace ante algo de la partida: con `line` lo dice; sin ella, es solo un gesto. `stale`: era del nivel anterior. */
-export type GaryCue = { id: number; mood: "talk" | "read" | "wow" | "sad" | "dizzy" | "laugh" | "cheer" | "wave"; line?: string; stale?: boolean };
+export type GaryCue = { id: number; mood: GaryMood; line?: string; stale?: boolean };
 /** Lo que dura un gesto. */
 const GESTURE_MS = 1500;
 /** Lo mínimo que dura una mirada, y un susto con su grito. */
@@ -90,8 +101,8 @@ type Props = {
   solved: boolean;
   /** Le toca hablar por su cuenta, de esto. */
   onTalk: (topic: RoomTopic) => void;
-  /** Su frase cuando lo tocan. */
-  react: (kind: GaryReaction) => string;
+  /** Lo que hace cuando lo tocan. */
+  react: (kind: GaryReaction) => Spoken;
   /** Las letras puestas: al cambiar, mira cómo se escribe. */
   typed: string;
   /** Cuándo empezó y cuánto dura el nivel (ms); null si el reloj no corre. */
@@ -169,6 +180,7 @@ export default function GaryRoom({ size, cue, timeLeft, playing, covered, solved
   const panic = active && !watching && timeLeft > 0 && timeLeft <= PANIC_AT;
   const quiet = active && !busy && !panic && !taps.mood;
   const away = isHidden(look);
+  const follow = useEffectEvent((from: number) => after(from, timeLeft));
   /** Cada letra alarga la mirada a lo que se escribe, pero no el escondite. */
   const following = away ? "" : typed;
   useEffect(() => {
@@ -176,7 +188,7 @@ export default function GaryRoom({ size, cue, timeLeft, playing, covered, solved
     if (!quiet && !away && look !== WALK) return;
     const timer = setTimeout(() => {
       if (!quiet) return setLook(0);
-      const next = after(look);
+      const next = follow(look);
       setLook(next);
       if (next === WALK || look === SNEAK || (look === AWAY && mayMove() && Math.random() < AWAY_SWAP)) {
         setSide(otherSide);

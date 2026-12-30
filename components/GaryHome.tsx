@@ -2,13 +2,12 @@ import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { StyleSheet } from "react-native";
 
 import { ENERGY_COST } from "@/data/energy";
-import { CHATTER_MS, chatTopic, GREET_AGAIN_MS, greeting, hasMoved, mayMove, readingTime } from "@/data/gary";
+import { CHATTER_MS, GREET_AGAIN_MS, greeting, hasMoved, mayMove, readingTime } from "@/data/gary";
 import { HOME_REST } from "@/data/garyFit";
 import { useAppActive } from "@/hooks/useAppActive";
-import { useGary } from "@/hooks/useGary";
+import { useGary, type Spoken } from "@/hooks/useGary";
 import { useGaryTaps } from "@/hooks/useGaryTaps";
 import { useProgress } from "@/hooks/useProgress";
-import type { GaryTopic } from "@/i18n/gary";
 import { homeSeen } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 import { useTurns } from "@/hooks/useTurns";
@@ -17,9 +16,9 @@ import GaryStage, { otherSide, SNEAK_MS, WALK_MS, type GarySide } from "./GarySt
 
 /** Lo que dura su globo, como poco. */
 const BUBBLE_MS = 4200;
-/** Pensando o señalando, algo más: que se le vean las manos. */
+/** Pensando, señalando o con las manos en algo, sale más: que se le vean. */
 const HANDS_REST = 0.89;
-const HANDS: readonly GaryMood[] = ["think", "pointUp", "pointDown"];
+const HANDS: readonly GaryMood[] = ["think", "pointUp", "pointDown", "hat", "twirl", "clap", "yawn"];
 /** Callado, mira lo que hay en la pantalla (el logo, las pistas del tablero, el botón de jugar y a ti) y a veces lo señala. A la larga se duerme un rato. */
 const LOOKS: readonly { mood: GaryMood; ms: number }[] = [
   { mood: "lookUp", ms: 2600 },
@@ -29,21 +28,23 @@ const LOOKS: readonly { mood: GaryMood; ms: number }[] = [
   { mood: "wink", ms: 800 },
   { mood: "think", ms: 3400 },
   { mood: "pointDown", ms: 2100 },
+  { mood: "twirl", ms: 2000 },
   { mood: "lookUp", ms: 2600 },
   { mood: "lookDown", ms: 2400 },
   { mood: "lookLeft", ms: 2800 },
   { mood: "pointUp", ms: 2100 },
+  { mood: "hat", ms: 1900 },
+  { mood: "lookDown", ms: 2400 },
+  { mood: "yawn", ms: 1700 },
   { mood: "nap", ms: 4200 },
   { mood: "idle", ms: 1600 },
 ];
 /** De vez en cuando, tras una mirada, se va al otro lado del tablero: andando, o escondiéndose y asomando por allí. */
 const MOVE_CHANCE = 0.12;
 const SNEAK_CHANCE = 0.45;
-/** Su gesto con cada tema; con los demás, habla sin más. */
-const MOODS: Partial<Record<GaryTopic, GaryMood>> = {
-  welcome: "wave", morning: "wave", afternoon: "wave", night: "wave", back: "cheer", milestone: "cheer", win: "cheer", lowEnergy: "sad",
-};
-type Saying = { line: string; mood: GaryMood; /** La segunda parte, si es un chiste. */ then?: string };
+/** Al llegar, a veces empieza por un recuerdo en vez de saludar. */
+const RECALL_CHANCE = 0.35;
+type Saying = Spoken & { /** La segunda parte, si es un chiste. */ then?: string };
 /** Ya saludó desde que se abrió el juego: las siguientes veces solo acompaña y, si nadie hace nada, conversa. */
 let greeted = false;
 
@@ -75,20 +76,20 @@ export default function GaryHome({ size, completed, delay, busy, onRise }: Props
   const [strolling, setStrolling] = useState<"walk" | "sneak" | null>(null);
   const mood: GaryMood = saying?.mood ?? (strolling === "walk" ? "lookLeft" : LOOKS[look].mood);
 
-  const tell = (topic: GaryTopic) => {
-    const [first, then] = gary.say(topic).split("|");
-    setSaying({ line: first, then, mood: MOODS[topic] ?? "talk" });
+  const tell = ({ line, mood }: Spoken) => {
+    const [first, then] = line.split("|");
+    setSaying({ line: first, then, mood });
   };
   const speak = useEffectEvent(() => {
     setSpoken(spoken + 1);
-    if (completed && greeted) return tell("win");
-    if (spoken > 0) return tell(chatTopic(true));
+    if (completed && greeted) return tell(gary.say({ topic: "win" }));
+    if (spoken > 0) return tell(gary.chat(true));
     const now = new Date();
     const topic = greeting({ index: progress.level, hour: now.getHours(), away: seenAt ? now.getTime() - seenAt : 0, lowEnergy, first: !greeted });
     greeted = true;
     dispatch(homeSeen(now.getTime()));
     if (topic === "hello") setSaying({ line: gary.hello, mood: "wave" });
-    else tell(topic === "chat" ? chatTopic(true) : topic);
+    else tell(topic === "chat" ? gary.chat(true) : topic === "welcome" ? gary.recall(() => topic, RECALL_CHANCE) : gary.say({ topic }));
   });
   const taps = useGaryTaps(gary.react, false, line !== undefined);
   // Saluda al llegar y, si nadie hace nada, comenta algo de vez en cuando. Nunca debajo de una ventana o de un anuncio.

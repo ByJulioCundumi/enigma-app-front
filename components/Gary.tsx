@@ -32,12 +32,28 @@ const POSES = {
   wow: [require("@/assets/images/gary/wow.webp"), require("@/assets/images/gary/wowOpen.webp")],
   angry: [require("@/assets/images/gary/angry.webp"), require("@/assets/images/gary/angryOpen.webp")],
   dizzy: [require("@/assets/images/gary/dizzy.webp"), require("@/assets/images/gary/dizzyOpen.webp")],
+  proud: [require("@/assets/images/gary/proud.webp"), require("@/assets/images/gary/proudOpen.webp")],
+  cool: [require("@/assets/images/gary/cool.webp"), require("@/assets/images/gary/coolOpen.webp")],
+  love: [require("@/assets/images/gary/love.webp"), require("@/assets/images/gary/loveOpen.webp")],
+  sing: [require("@/assets/images/gary/sing.webp"), require("@/assets/images/gary/singOpen.webp")],
+  yawn: [require("@/assets/images/gary/yawn.webp"), require("@/assets/images/gary/yawnOpen.webp")],
+  idea: [require("@/assets/images/gary/idea.webp"), require("@/assets/images/gary/ideaOpen.webp")],
+  shrug: [require("@/assets/images/gary/shrug.webp"), require("@/assets/images/gary/shrugOpen.webp")],
+  facepalm: [require("@/assets/images/gary/facepalm.webp"), require("@/assets/images/gary/facepalmOpen.webp")],
+  whisper: [require("@/assets/images/gary/whisper.webp"), require("@/assets/images/gary/whisperOpen.webp")],
+  cry: [require("@/assets/images/gary/cry.webp"), require("@/assets/images/gary/cryOpen.webp")],
+  clap: [require("@/assets/images/gary/clap.webp"), require("@/assets/images/gary/clapMore.webp")],
+  hat: [require("@/assets/images/gary/hat.webp"), require("@/assets/images/gary/hatMore.webp")],
+  twirl: [require("@/assets/images/gary/twirl.webp"), require("@/assets/images/gary/twirlMore.webp")],
+  nervous: [require("@/assets/images/gary/nervous.webp"), require("@/assets/images/gary/nervousMore.webp")],
 };
 export type GaryMood = keyof typeof POSES;
 
-/** Callado, mirando a un sitio u otro: parpadea. Si señala algo, insiste con el dedo. */
-const QUIET = ["wink", "nap", "think", "idle", "lookUp", "lookDown", "lookLeft", "pointUp", "pointDown"] as const;
+/** Callado, mirando a un sitio u otro: parpadea. Con las manos ocupadas (señala, aplaude, saluda con el sombrero…), las mueve. */
+const QUIET = ["wink", "nap", "think", "idle", "lookUp", "lookDown", "lookLeft", "pointUp", "pointDown", "clap", "hat", "twirl", "nervous"] as const;
 type QuietMood = (typeof QUIET)[number];
+/** Los gestos con los que puede hablar. */
+export type SpokenMood = Exclude<GaryMood, QuietMood>;
 const isQuiet = (mood: GaryMood): mood is QuietMood => (QUIET as readonly GaryMood[]).includes(mood);
 
 /** Su voz en cada gesto: las sílabas y lo que dura cada una, las mismas que en el sonido (scripts/marca/melodia.py). */
@@ -52,17 +68,30 @@ const VOICES = {
   wow: { sound: "garyWow", syllables: 3, ms: 170 },
   angry: { sound: "garyAngry", syllables: 6, ms: 130 },
   dizzy: { sound: "garyDizzy", syllables: 7, ms: 170 },
+  proud: { sound: "garyTalk", syllables: 8, ms: 130 },
+  cool: { sound: "garyTalk", syllables: 8, ms: 130 },
+  shrug: { sound: "garyTalk", syllables: 8, ms: 130 },
+  love: { sound: "garyHello", syllables: 7, ms: 130 },
+  idea: { sound: "garyCheer", syllables: 8, ms: 120 },
+  facepalm: { sound: "garySad", syllables: 6, ms: 180 },
+  cry: { sound: "garySad", syllables: 6, ms: 180 },
+  sing: { sound: "garySing", syllables: 9, ms: 200 },
+  yawn: { sound: "garyYawn", syllables: 6, ms: 240 },
+  whisper: { sound: "garyWhisper", syllables: 10, ms: 110 },
 } as const;
 /** Lo que tarda en quedarse quieto antes de otro gesto, y en arrancar con él. */
 const SETTLE_MS = 140;
 /** Asustado, vuelve a gritar cada tanto. */
 const PANIC_EVERY_MS = 3600;
-/** Cómo se mueve en cada gesto: lo que dura media vuelta. */
-const PACE: Record<Exclude<GaryMood, Exclude<QuietMood, "idle">>, number> = { idle: 1100, talk: 1100, read: 1100, sad: 1100, wave: 1100, cheer: 190, panic: 45, laugh: 85, wow: 1100, angry: 60, dizzy: 420 };
+/** Cómo se mueve en cada gesto: lo que dura media vuelta. En los demás, solo respira. */
+const PACE: Partial<Record<GaryMood, number>> = {
+  cheer: 190, panic: 45, laugh: 85, angry: 60, dizzy: 420, idea: 190, clap: 170, nervous: 50, cry: 80, sing: 400, love: 620, yawn: 1500,
+};
+const BREATH_MS = 1100;
 const BLINK_EVERY_MS = 3200;
 const BLINK_MS = 130;
-/** Señalando: lo que tarda el dedo en ir, y en volver. */
-const POINT_MS = 260;
+/** Callado con las manos ocupadas: lo que tardan en ir, y en volver. */
+const HANDS_MS: Partial<Record<GaryMood, number>> = { pointUp: 260, pointDown: 260, clap: 170, hat: 620, twirl: 240, nervous: 300 };
 
 type Props = {
   /** Alto y ancho del dibujo: un busto con las manos en el borde de abajo. */
@@ -101,7 +130,8 @@ export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, mute
   const move = useSharedValue(0);
   /** Cuánto se nota el movimiento, de 0 (quieto) a 1: baja antes de cambiar de gesto y sube después. */
   const force = useSharedValue(1);
-  const motion = isQuiet(mood) ? "idle" : mood;
+  /** Los gestos que solo respiran comparten el movimiento: de uno a otro no se corta. */
+  const motion = PACE[mood] ? mood : "idle";
   const squash = useSharedValue(0);
 
   const play = useEffectEvent(useGarySound(mute));
@@ -109,11 +139,11 @@ export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, mute
   useEffect(() => {
     let timer: ReturnType<typeof setTimeout>;
     let speaking = false;
-    const pointing = mood === "pointUp" || mood === "pointDown";
-    /** Un parpadeo corto de vez en cuando; señalando, el dedo va y viene. */
+    const hands = HANDS_MS[mood];
+    /** Un parpadeo corto de vez en cuando; con las manos ocupadas, van y vienen. */
     const blink = (closed: boolean) => {
       setSecond(closed);
-      timer = setTimeout(blink, pointing ? POINT_MS : closed ? BLINK_MS : BLINK_EVERY_MS, !closed);
+      timer = setTimeout(blink, hands ? hands : closed ? BLINK_MS : BLINK_EVERY_MS, !closed);
     };
     /** Media sílaba con la boca abierta y media cerrada. */
     const speak = (half: number) => {
@@ -126,7 +156,7 @@ export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, mute
       if (!over) timer = setTimeout(speak, ms / 2, half + 1);
       else if (mood === "panic") timer = setTimeout(speak, PANIC_EVERY_MS, 0);
     };
-    if (isQuiet(mood)) timer = setTimeout(blink, pointing ? POINT_MS : BLINK_EVERY_MS / 2, true);
+    if (isQuiet(mood)) timer = setTimeout(blink, hands ?? BLINK_EVERY_MS / 2, true);
     else if (speaks) timer = setTimeout(speak, wait, 0);
     return () => {
       clearTimeout(timer);
@@ -142,7 +172,7 @@ export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, mute
       return;
     }
     // De una mirada a otra no hay movimiento que terminar.
-    const still = isQuiet(wanted) && isQuiet(mood);
+    const still = isQuiet(wanted) && isQuiet(mood) && !PACE[mood];
     if (!still) force.set(withTiming(0, { duration: SETTLE_MS, easing: Easing.out(Easing.quad) }));
     const timer = setTimeout(() => setMood(wanted), still ? 0 : SETTLE_MS);
     return () => clearTimeout(timer);
@@ -154,7 +184,7 @@ export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, mute
 
   useEffect(() => {
     move.set(0);
-    move.set(withRepeat(withTiming(1, { duration: PACE[motion], easing: motion === "cheer" ? Easing.out(Easing.quad) : Easing.inOut(Easing.quad) }), -1, true));
+    move.set(withRepeat(withTiming(1, { duration: PACE[motion] ?? BREATH_MS, easing: motion === "cheer" || motion === "idea" ? Easing.out(Easing.quad) : Easing.inOut(Easing.quad) }), -1, true));
     return () => cancelAnimation(move);
   }, [motion, move]);
   const style = useAnimatedStyle(() => {
@@ -168,6 +198,13 @@ export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, mute
     else if (mood === "laugh") [y, tall] = [-m * 0.03, 0.97 + m * 0.03];
     else if (mood === "angry") x = (m - 0.5) * 0.02;
     else if (mood === "dizzy") turn = (m - 0.5) * 14;
+    else if (mood === "idea") [y, tall] = [-m * 0.04, 0.98 + m * 0.03];
+    else if (mood === "clap") [y, tall] = [-m * 0.02, 0.98 + m * 0.02];
+    else if (mood === "nervous") x = (m - 0.5) * 0.012;
+    else if (mood === "cry") x = (m - 0.5) * 0.012;
+    else if (mood === "sing") [turn, y] = [(m - 0.5) * 9, -Math.abs(m - 0.5) * 0.03];
+    else if (mood === "love") turn = (m - 0.5) * 5;
+    else if (mood === "yawn") tall = 1 + m * 0.04;
     return {
       transform: [
         { translateX: k * x * size }, { translateY: k * y * size }, { rotate: `${k * turn}deg` }, { scaleX: 1 + s * 0.08 },

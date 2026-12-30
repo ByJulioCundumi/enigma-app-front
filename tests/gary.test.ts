@@ -72,7 +72,8 @@ test("entre dos comentarios descansa, y ante los fallos cambia de gesto", () => 
   assert.equal(hasRested(100_000), true);
   assert.equal(hasRested(121_000), false);
   assert.equal(hasRested(123_000), true);
-  assert.deepEqual([1, 2, 3, 4, 5].map(garyOnWrong), ["wow", "laugh", "sad", "dizzy", "wow"]);
+  assert.deepEqual([1, 2, 3, 4, 8].map(garyOnWrong), ["wow", "facepalm", "laugh", "shrug", "wow"]);
+  for (let fails = 1; fails < 30; fails++) assert.notEqual(garyOnWrong(fails), garyOnWrong(fails + 1));
 });
 
 test("se burla solo a veces, y nunca de quien ya lleva muchos fallos", () => {
@@ -86,7 +87,9 @@ test("se burla solo a veces, y nunca de quien ya lleva muchos fallos", () => {
 
 test("conversa de todo; los chistes, solo donde caben en dos partes", () => {
   const topics = (jokes: boolean) => new Set(Array.from({ length: 500 }, () => chatTopic(jokes)));
-  assert.deepEqual([...topics(true)].sort(), ["guess", "home", "joke", "remember", "tips"]);
+  assert.deepEqual([...topics(true)].sort(), [
+    "cry", "fact", "guess", "home", "idea", "joke", "love", "nextLevel", "proud", "remember", "shrug", "sing", "tips", "whisper", "yawn",
+  ]);
   assert.ok(!topics(false).has("joke"));
 });
 
@@ -131,7 +134,8 @@ test("Gary tiene el mismo repertorio en los diez idiomas, con sus huecos, y cabe
   assert.equal(all.length, 10);
   const topics = Object.keys(GARY.es).filter((key) => key !== "hello") as GaryTopic[];
   const holes = (line: string) => (line.match(/\{\w+\}/g) ?? []).sort().join();
-  const short = new Set(["start", "read", "clue", "team", "stuck", "playing", "guess", "wrong", "tease", "hint", "time", "reveal"]);
+  const short = new Set(["start", "read", "clue", "team", "stuck", "playing", "guess", "wrong", "tease", "hint", "time", "reveal",
+    "longWord", "shortWord", "tryAgain", "afterFast", "afterHard", "afterHints", "missing", "hurry", "wrongWord", "sameWrong"]);
   for (const [language, texts] of all) {
     let total = 0;
     for (const topic of topics) {
@@ -146,7 +150,7 @@ test("Gary tiene el mismo repertorio en los diez idiomas, con sus huecos, y cabe
         assert.ok(parts.every((part) => part.length <= (short.has(topic) ? 48 : 54)), `${language}: ${line}`);
       });
     }
-    assert.ok(total > 350);
+    assert.ok(total >= 1000, `${language}: ${total}`);
   }
 });
 

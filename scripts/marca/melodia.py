@@ -6,7 +6,7 @@ y marimba, sin batería ni bajo, a 120 golpes por minuto; en la menor cuando hay
   bajo: el protagonista es el tic tac (tictac.py).
 - assets/sounds/star1.mp3, star2.mp3, star3.mp3: cada estrella al caer, cada una más aguda.
 - assets/sounds/garyTalk.mp3, garyRead.mp3, garyCheer.mp3, garySad.mp3, garyPanic.mp3, garyHello.mp3, garyLaugh.mp3, garyWow.mp3,
-  garyAngry.mp3, garyDizzy.mp3: el murmullo de Gary, como en los videos cuando no hay voz grabada.
+  garyAngry.mp3, garyDizzy.mp3, garySing.mp3, garyYawn.mp3, garyWhisper.mp3: el murmullo de Gary, como en los videos cuando no hay voz grabada.
 - assets/sounds/fanfare.mp3: el remate cuando ya cayeron todas, en el tono de la música que sigue.
 Uso: python scripts/marca/melodia.py  (necesita numpy y soundfile: guarda el MP3 con la marca que permite repetirlo sin
 silencio entre vueltas)."""
@@ -217,6 +217,9 @@ def voices():
     gary("garyWow", [4, 14, 19], 0.17, 140, -20)
     gary("garyAngry", [-2, 0, -2, 3, -3, -5], 0.13, 112, -15.5)
     gary("garyDizzy", [9, 5, 8, 3, 5, 0, -4], 0.17, 122, -17)
+    gary("garySing", [7, 11, 14, 11, 16, 14, 11, 14, 19], 0.2, 130, -19.5)
+    gary("garyYawn", [2, 9, 12, 7, 0, -6], 0.24, 112, -18)
+    gary("garyWhisper", [4, 6, 4, 8, 6, 4, 6, 3, 6, 9], 0.11, 124, -24)
 
 
 def songs():

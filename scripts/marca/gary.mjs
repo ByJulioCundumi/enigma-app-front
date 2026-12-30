@@ -3,7 +3,7 @@
  * Lo dibuja el mismo código de los videos (motor/dibujos.js), así que es idéntico. Cada gesto es un busto cuadrado cortado
  * por el pecho, con las manos sobre el borde de abajo: en el juego siempre se asoma por detrás de algo.
  * wink, think y thinkBlink no salen de aquí: están compuestos a partir de idle, lookUp y lookUpBlink.
- * Uso: node scripts/marca/gary.mjs [carpeta de Enigma Shorts] [carpeta de salida]   (necesita Chrome)
+ * Uso: node scripts/marca/gary.mjs [carpeta de Enigma Shorts] [carpeta de salida] [gesto,gesto…]   (necesita Chrome)
  */
 import { spawn } from "node:child_process";
 import { mkdtempSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -14,6 +14,8 @@ import { fileURLToPath } from "node:url";
 
 const SHORTS = process.argv[2] ?? join(homedir(), "OneDrive/Desktop/Enigma Shorts");
 const OUT = process.argv[3] ?? join(dirname(fileURLToPath(import.meta.url)), "../../assets/images/gary");
+/** Solo estos gestos (con su segundo dibujo); sin valor, todos. */
+const ONLY = process.argv[4]?.split(",");
 const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
 /** De sobra para lo grande que sale (92 puntos) en un teléfono de mucha densidad. */
 const SIZE = 320;
@@ -66,17 +68,88 @@ const POSES = {
   dizzyOpen: { ...REST, mood: "ko", boca: "o", headR: 0.12 },
   sad: { ...REST, mood: "enfermo", boca: "triste", eyes: [0.3, 0.7], headR: -0.06, headY: 8 },
   sadOpen: { ...REST, mood: "enfermo", boca: "o", eyes: [0.3, 0.4], headR: -0.04, headY: 4 },
+  // Presume, con el pulgar hacia sí mismo; o con gafas de sol.
+  proud: { ...REST, over: [[-26, -286, 19]], mood: "picaro", boca: "sonrisa", eyes: [0.5, -0.5], headR: 0.07, headY: -12 },
+  proudOpen: { ...REST, over: [[-22, -292, 19]], mood: "picaro", boca: "o", eyes: [0.5, -0.5], headR: 0.1, headY: -17 },
+  cool: { ...REST, handR: [160, -400], finger: ["R", 275], mood: "normal", boca: "lado", headR: 0.06, prop: "glasses" },
+  coolOpen: { ...REST, handR: [168, -424], finger: ["R", 285], mood: "normal", boca: "o", headR: 0.1, headY: -5, prop: "glasses" },
+  // Cariñoso, con corazones.
+  love: { handL: [-34, -262], handR: [34, -262], mood: "feliz", boca: "sonrisa", headR: 0.1, prop: "hearts" },
+  loveOpen: { handL: [-30, -270], handR: [30, -270], mood: "feliz", boca: "o", headR: -0.06, headY: -6, prop: "heartsUp" },
+  // Canta.
+  sing: { handL: [-150, -330], handR: [120, -300], mood: "feliz", boca: "sonrisa", headR: -0.1, prop: "notes" },
+  singOpen: { handL: [-130, -300], handR: [156, -340], mood: "feliz", boca: "o", headR: 0.1, headY: -7, prop: "notesUp" },
+  // Bosteza, con la mano cerca de la boca.
+  yawn: { ...REST, mood: "aburrido", boca: "recta", eyes: [0.1, 0.8], headR: 0.05, headY: 8, over: [[64, -318]] },
+  yawnOpen: { ...REST, mood: "aburrido", boca: "o", eyes: [0, -0.2], blink: 1, headR: -0.05, headY: -8, over: [[58, -330]] },
+  // Tiene una idea.
+  idea: { ...REST, handR: [166, -430], finger: ["R", 275], mood: "asombro", boca: "sonrisa", eyes: [0.5, -0.8], headY: 6, prop: "bulb" },
+  ideaOpen: { ...REST, handR: [172, -462], finger: ["R", 275], mood: "asombro", boca: "o", eyes: [0.5, -0.8], headY: 0, prop: "bulbOn" },
+  // No tiene ni idea: las manos abiertas.
+  shrug: { handL: [-168, -340], handR: [168, -340], mood: "aburrido", boca: "lado", eyes: [0.6, -0.6], headR: 0.1, headY: 6, finger: ["LR", 0] },
+  shrugOpen: { handL: [-174, -372], handR: [174, -372], mood: "aburrido", boca: "o", eyes: [0.6, -0.6], headR: 0.14, headY: 12, finger: ["LR", 0] },
+  // «¡Ay, no!»: la mano en la cara.
+  facepalm: { ...REST, mood: "normal", blink: 1, boca: "triste", headR: -0.08, headY: 10, over: [[-14, -424, 0]] },
+  facepalmOpen: { ...REST, mood: "normal", blink: 1, boca: "o", headR: 0.02, headY: 6, over: [[-10, -428, 0]] },
+  // Cuenta un secreto, con la mano junto a la boca.
+  whisper: { ...REST, mood: "picaro", boca: "lado", eyes: [-0.9, 0.1], headR: -0.1, headX: -8, over: [[78, -340, 20]] },
+  whisperOpen: { ...REST, mood: "picaro", boca: "o", eyes: [-0.9, 0.1], headR: -0.14, headX: -12, over: [[74, -346, 20]] },
+  // Llora a mares, de broma.
+  cry: { handL: [-112, -330], handR: [112, -330], mood: "enfermo", boca: "triste", eyes: [0, 0.2], headY: 6, prop: "tears" },
+  cryOpen: { handL: [-116, -344], handR: [116, -344], mood: "enfermo", boca: "o", eyes: [0, -0.3], headY: 0, prop: "tearsMore" },
+  // Callado: aplaude, saluda con el sombrero, se atusa el bigote y se come las uñas. El segundo dibujo es el movimiento.
+  clap: { handL: [-74, -296], handR: [74, -296], mood: "feliz", boca: "sonrisa", headR: -0.03 },
+  clapMore: { handL: [-13, -290], handR: [13, -290], mood: "feliz", boca: "sonrisa", headR: 0.03, headY: -4 },
+  hat: { ...REST, mood: "picaro", boca: "sonrisa", eyes: [-0.4, 0.2], headR: 0.04, over: [[128, -524]] },
+  hatMore: { ...REST, mood: "picaro", boca: "sonrisa", eyes: [-0.4, 0.5], headR: 0.13, headY: 6, over: [[122, -512]] },
+  twirl: { ...REST, mood: "picaro", boca: "lado", eyes: [0.7, -0.2], headR: 0.04, over: [[82, -374]] },
+  twirlMore: { ...REST, mood: "picaro", boca: "sonrisa", eyes: [0.7, -0.4], headR: 0.07, over: [[92, -392]] },
+  nervous: { ...REST, mood: "asombro", boca: "dientes", eyes: [-0.8, -0.7], headY: 4, sweat: 0.2, over: [[-34, -330], [34, -330]] },
+  nervousMore: { ...REST, mood: "asombro", boca: "dientes", eyes: [0.8, -0.7], headY: 7, sweat: 0.3, over: [[-30, -338], [38, -326]] },
 };
+
+/** Lo que acompaña a la cara, en las medidas de su cabeza (el centro es 0, 0; el sombrero acaba en -196). */
+const PROPS = `
+const note = (g, x, y, k = 1) => { const c = C.gold; line(g, [[x + 13 * k, y], [x + 13 * k, y - 62 * k], [x + 40 * k, y - 48 * k]], 19 * k, C.ink); shape(g, ell(x, y, 17 * k, 13 * k), c, { line: 7 }); line(g, [[x + 13 * k, y], [x + 13 * k, y - 62 * k], [x + 40 * k, y - 48 * k]], 8 * k, c); };
+const tear = (g, s, y, k) => shape(g, (g) => { g.moveTo(s * 62, y - 26 * k); g.quadraticCurveTo(s * 62 + 24 * k, y + 8 * k, s * 62, y + 20 * k); g.quadraticCurveTo(s * 62 - 24 * k, y + 8 * k, s * 62, y - 26 * k); }, "#8fd3ff", { line: 6 });
+const bulb = (g, on) => { const x = -146, y = -128; if (on) for (let i = 0; i < 7; i++) { const a = Math.PI * (0.75 + i / 4); line(g, [[x + Math.cos(a) * 52, y + Math.sin(a) * 52], [x + Math.cos(a) * 68, y + Math.sin(a) * 68]], 9, C.gold); }
+  shape(g, (g) => g.rect(x - 14, y + 26, 28, 24), "#9fb0d8", { line: 7 }); shape(g, ell(x, y, 36, 36), on ? C.gold : "#fff3c4", { line: 8 }); };
+const PROPS = {
+  glasses: (g) => { line(g, [[-118, -14], [118, -14]], 13); for (const s of [-1, 1]) shape(g, (g) => { g.moveTo(s * 6, -26); g.lineTo(s * 88, -26); g.quadraticCurveTo(s * 92, 34, s * 48, 34); g.quadraticCurveTo(s * 10, 34, s * 6, -26); }, "#1b2a6b", { line: 8, shade: (g) => { g.fillStyle = "rgba(255,255,255,.4)"; g.beginPath(); g.moveTo(s * 47 - 24, -30); g.lineTo(s * 47 - 4, -30); g.lineTo(s * 47 - 26, 40); g.lineTo(s * 47 - 46, 40); g.fill(); } }); },
+  hearts: (g) => { D.heart(g, -150, -120, 40, { r: -0.2 }); D.heart(g, 156, -40, 30, { r: 0.2 }); },
+  heartsUp: (g) => { D.heart(g, -152, -146, 46, { r: 0.1 }); D.heart(g, 158, -72, 36, { r: -0.1 }); },
+  notes: (g) => { note(g, 138, -20); note(g, -178, -112, 0.8); },
+  notesUp: (g) => { note(g, 144, -120, 0.85); note(g, -180, 0); },
+  bulb: (g) => bulb(g, false), bulbOn: (g) => bulb(g, true),
+  tears: (g) => { for (const s of [-1, 1]) { tear(g, s, 52, 1); } },
+  tearsMore: (g) => { for (const s of [-1, 1]) { tear(g, s, 38, 0.8); tear(g, s * 1.25, 84, 1.1); } },
+};`;
 
 const PAGE = `<!doctype html><script type="module">
 import * as D from "/motor/dibujos.js";
 import { C, ell, line, shape } from "/motor/motor.js";
+${PROPS}
 window.draw = async (pose) => {
   const c = new OffscreenCanvas(${SIZE}, ${SIZE}), g = c.getContext("2d");
   // El cuadro va de -215 a 215 a lo ancho y de 676 a 246 por encima del suelo.
   g.scale(${SIZE} / 430, ${SIZE} / 430); g.translate(215, 676);
-  D.person(g, { x: 0, y: 0, noLegs: true, ...pose });
-  if (pose.finger) {
+  // Una mano por delante de la cara: el otro dibujo la pondría detrás, así que ese brazo se dibuja al final.
+  const over = pose.over ?? [], far = [0, -200], free = over.map(([x]) => (x < 0 ? "handL" : "handR"));
+  D.person(g, { x: 0, y: 0, noLegs: true, ...pose, ...Object.fromEntries(free.map((hand) => [hand, far])), cabeza: PROPS[pose.prop] });
+  for (const [x, y, r = 17] of over) {
+    const s = Math.sign(x), out = [s * 128, -300];
+    if (!r) {
+      // La mano abierta, tapándole la cara.
+      line(g, [[s * 46, -296], [s * 150, -330, x - 44, y + 14]], 13);
+      shape(g, (g) => { g.save(); g.translate(x, y); g.rotate(-0.25); for (const k of [0, 1, 2]) g.roundRect(-22, -36 + k * 23, 92 - Math.abs(k - 1) * 14, 23, 11); g.roundRect(-52, -34, 50, 66, 22); g.restore(); }, C.skin, { line: 7 });
+      continue;
+    }
+    line(g, [[s * 46, -296], [out[0], out[1] + 26, x, y]], 13); shape(g, ell(x, y, r, r * 0.9), C.skin, { line: 7 });
+  }
+  if (pose.finger?.[0] === "LR") {
+    // Las palmas hacia arriba.
+    for (const [s, [x, y]] of [[-1, pose.handL], [1, pose.handR]]) shape(g, ell(x + s * 8, y, 25, 12), C.skin, { line: 7 });
+  } else if (pose.finger) {
     const [side, turn] = pose.finger, [x, y] = side === "L" ? pose.handL : pose.handR, a = turn * Math.PI / 180;
     const finger = [[x, y], [x + Math.cos(a) * 42, y + Math.sin(a) * 42]];
     line(g, finger, 25, C.ink); shape(g, ell(x, y, 15), C.skin, { line: 7 }); line(g, finger, 12, C.skin);
@@ -116,6 +189,7 @@ try {
   for (let i = 0; i < 40 && !(await run("window.ready")).result.value; i++) await wait(250);
   mkdirSync(OUT, { recursive: true });
   for (const [name, pose] of Object.entries(POSES)) {
+    if (ONLY && !ONLY.includes(name.replace(/(Open|More|Blink)$/, ""))) continue;
     const { result, exceptionDetails } = await run(`draw(${JSON.stringify(pose)})`);
     if (exceptionDetails) throw new Error(exceptionDetails.exception?.description ?? "No se pudo dibujar");
     const bytes = Buffer.from(result.value, "base64");
