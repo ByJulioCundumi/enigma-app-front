@@ -3,10 +3,12 @@ import { Image, Pressable, StyleSheet, View, type StyleProp, type ViewStyle } fr
 import Animated, {
   cancelAnimation, Easing, FadeOut, useAnimatedStyle, useSharedValue, withDelay, withRepeat, withSequence, withSpring, withTiming, ZoomIn,
 } from "react-native-reanimated";
+import Svg, { Path } from "react-native-svg";
 
 import { hushVoice, playEffect, type Effect } from "@/services/sound";
 import { useAppSelector } from "@/store/store";
 import Txt from "./Txt";
+import { cloudPath, puffPath } from "./cloud";
 import { colors } from "./theme";
 
 /** Los dibuja el mismo código de los videos (scripts/marca/gary.mjs): boca cerrada y boca abierta. */
@@ -18,6 +20,8 @@ const POSES = {
   lookUp: [require("@/assets/images/gary/lookUp.webp"), require("@/assets/images/gary/lookUpBlink.webp")],
   lookDown: [require("@/assets/images/gary/lookDown.webp"), require("@/assets/images/gary/lookDownBlink.webp")],
   lookLeft: [require("@/assets/images/gary/lookLeft.webp"), require("@/assets/images/gary/lookLeftBlink.webp")],
+  pointUp: [require("@/assets/images/gary/pointUp.webp"), require("@/assets/images/gary/pointUpMore.webp")],
+  pointDown: [require("@/assets/images/gary/pointDown.webp"), require("@/assets/images/gary/pointDownMore.webp")],
   read: [require("@/assets/images/gary/read.webp"), require("@/assets/images/gary/readOpen.webp")],
   talk: [require("@/assets/images/gary/talk.webp"), require("@/assets/images/gary/talkOpen.webp")],
   panic: [require("@/assets/images/gary/panic.webp"), require("@/assets/images/gary/panicOpen.webp")],
@@ -31,8 +35,8 @@ const POSES = {
 };
 export type GaryMood = keyof typeof POSES;
 
-/** Callado, mirando a un sitio u otro: parpadea. */
-const QUIET = ["wink", "nap", "think", "idle", "lookUp", "lookDown", "lookLeft"] as const;
+/** Callado, mirando a un sitio u otro: parpadea. Si señala algo, insiste con el dedo. */
+const QUIET = ["wink", "nap", "think", "idle", "lookUp", "lookDown", "lookLeft", "pointUp", "pointDown"] as const;
 type QuietMood = (typeof QUIET)[number];
 const isQuiet = (mood: GaryMood): mood is QuietMood => (QUIET as readonly GaryMood[]).includes(mood);
 
@@ -56,6 +60,9 @@ const PANIC_EVERY_MS = 3600;
 /** Cómo se mueve en cada gesto: lo que dura media vuelta. */
 const PACE: Record<Exclude<GaryMood, Exclude<QuietMood, "idle">>, number> = { idle: 1100, talk: 1100, read: 1100, sad: 1100, wave: 1100, cheer: 190, panic: 45, laugh: 85, wow: 1100, angry: 60, dizzy: 420 };
 const BLINK_EVERY_MS = 3200;
+const BLINK_MS = 130;
+/** Señalando: lo que tarda el dedo en ir, y en volver. */
+const POINT_MS = 260;
 
 type Props = {
   /** Alto y ancho del dibujo: un busto con las manos en el borde de abajo. */
@@ -102,10 +109,11 @@ export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, mute
   useEffect(() => {
     let timer: ReturnType<typeof setTimeout>;
     let speaking = false;
-    /** Un parpadeo corto de vez en cuando. */
+    const pointing = mood === "pointUp" || mood === "pointDown";
+    /** Un parpadeo corto de vez en cuando; señalando, el dedo va y viene. */
     const blink = (closed: boolean) => {
       setSecond(closed);
-      timer = setTimeout(blink, closed ? 130 : BLINK_EVERY_MS, !closed);
+      timer = setTimeout(blink, pointing ? POINT_MS : closed ? BLINK_MS : BLINK_EVERY_MS, !closed);
     };
     /** Media sílaba con la boca abierta y media cerrada. */
     const speak = (half: number) => {
@@ -118,7 +126,7 @@ export default function Gary({ size, mood: wanted, line, wait = 0, tap = 0, mute
       if (!over) timer = setTimeout(speak, ms / 2, half + 1);
       else if (mood === "panic") timer = setTimeout(speak, PANIC_EVERY_MS, 0);
     };
-    if (isQuiet(mood)) timer = setTimeout(blink, BLINK_EVERY_MS / 2, true);
+    if (isQuiet(mood)) timer = setTimeout(blink, pointing ? POINT_MS : BLINK_EVERY_MS / 2, true);
     else if (speaks) timer = setTimeout(speak, wait, 0);
     return () => {
       clearTimeout(timer);
@@ -191,6 +199,9 @@ export function GaryStill({ size, mood, onLoad }: { size: number; mood: GaryMood
   return <Image source={POSES[mood][isQuiet(mood) ? 0 : 1]} style={{ width: size, height: size }} fadeDuration={0} onLoad={onLoad} />;
 }
 
+/** Lo que dura un paso, y cuánto se agacha en cada uno. */
+const STEP_MS = 170;
+const STEP_DIP = 0.07;
 /** Desde aquí está fuera del todo. */
 const FULL = 0.9;
 
@@ -198,6 +209,8 @@ type PeekProps = Props & {
   out?: boolean;
   rest?: number;
   delay?: number;
+  /** Va andando: sube y baja con cada paso. */
+  walking?: boolean;
   style?: StyleProp<ViewStyle>;
   /** Lo tocan con el dedo; escondido no se puede. */
   onTouch?: () => void;
@@ -207,7 +220,7 @@ type PeekProps = Props & {
  * Gary asomándose por detrás de un borde: sube con un rebote y, con `out`, vuelve a esconderse. Se coloca con el borde de
  * abajo donde está lo que lo tapa. `rest`: cuánto asoma, de 0 a 1.
  */
-export function GaryPeek({ out = false, rest = 1, delay = 0, style, onTouch, ...gary }: PeekProps) {
+export function GaryPeek({ out = false, rest = 1, delay = 0, walking = false, style, onTouch, ...gary }: PeekProps) {
   const { size } = gary;
   const up = useSharedValue(0);
   const play = useEffectEvent(useGarySound(gary.mute));
@@ -228,10 +241,15 @@ export function GaryPeek({ out = false, rest = 1, delay = 0, style, onTouch, ...
     up.set(out ? withTiming(0, { duration: 220, easing: Easing.in(Easing.quad) }) : withDelay(delay, withSpring(rest, { mass: 1, damping: 13, stiffness: 190 })));
     return () => cancelAnimation(up);
   }, [out, rest, delay, up]);
+  const step = useSharedValue(0);
+  useEffect(() => {
+    step.set(walking ? withRepeat(withTiming(1, { duration: STEP_MS, easing: Easing.inOut(Easing.quad) }), -1, true) : withTiming(0, { duration: STEP_MS }));
+    return () => cancelAnimation(step);
+  }, [walking, step]);
   // Lo que se pasa al rebotar no lo despega del borde: el dibujo se estira un poco en vez de subir.
   const rise = useAnimatedStyle(() => {
     const u = up.get();
-    return { transform: [{ translateY: (1 - Math.min(1, u)) * size * 1.05 }, { scaleY: Math.max(1, u) }] };
+    return { transform: [{ translateY: ((1 - Math.min(1, u)) * 1.05 + step.get() * STEP_DIP) * size }, { scaleY: Math.max(1, u) }] };
   });
   return (
     <View style={[{ width: size, height: size * 1.14 }, styles.window, style]} pointerEvents={onTouch && !out ? "box-none" : "none"}>
@@ -246,14 +264,25 @@ export function GaryPeek({ out = false, rest = 1, delay = 0, style, onTouch, ...
   );
 }
 
-/** Lo que dice, en un globo blanco con el pico hacia él. */
+/** Lo que sobresale del globo por cada lado: las burbujas que llevan hasta él y la sombra. */
+const SPILL = 20;
+
+/** Lo que dice, en una nube de pensamiento con dos burbujas que llevan hasta él. */
 export function GaryBubble({ text, side, size = 15, delay = 0, style }: { text: string; side: "left" | "right"; size?: number; delay?: number; style?: StyleProp<ViewStyle> }) {
+  const [box, setBox] = useState<{ width: number; height: number }>();
+  const shape = box && cloudPath(box.width, box.height) + puffPath(box.width, box.height, side);
   return (
     <Animated.View
       key={text} entering={ZoomIn.delay(delay).springify().mass(1).damping(15).stiffness(220)} exiting={FadeOut.duration(140)}
+      onLayout={(e) => setBox({ width: e.nativeEvent.layout.width, height: e.nativeEvent.layout.height })}
       style={[styles.bubble, style]} pointerEvents="none" accessible accessibilityLiveRegion="polite" accessibilityLabel={`Gary: ${text}`}
     >
-      <View style={[styles.tail, side === "right" ? { right: -5 } : { left: -5 }]} />
+      {box && (
+        <Svg style={styles.cloud} width={box.width + SPILL * 2} height={box.height + SPILL * 2} viewBox={`${-SPILL} ${-SPILL} ${box.width + SPILL * 2} ${box.height + SPILL * 2}`}>
+          <Path d={shape} fill="#041033" stroke="#041033" strokeWidth={3} opacity={0.28} transform="translate(0 1.5)" />
+          <Path d={shape} fill="#ffffff" />
+        </Svg>
+      )}
       <Txt style={[styles.text, { fontSize: size, lineHeight: size * 1.25 }]} numberOfLines={3} adjustsFontSizeToFit minimumFontScale={0.75}>
         {text}
       </Txt>
@@ -265,10 +294,7 @@ const styles = StyleSheet.create({
   window: { overflow: "hidden", justifyContent: "flex-end" },
   pose: { position: "absolute", left: 0, top: 0, width: "100%", height: "100%" },
   off: { opacity: 0 },
-  bubble: { borderRadius: 15, paddingVertical: 5, paddingHorizontal: 12, backgroundColor: "#ffffff", boxShadow: "0 3px 10px #04103355" },
-  tail: {
-    position: "absolute", top: "50%", width: 13, height: 13, marginTop: -6.5, borderRadius: 3, backgroundColor: "#ffffff",
-    transform: [{ rotate: "45deg" }],
-  },
+  bubble: { paddingVertical: 8, paddingHorizontal: 15 },
+  cloud: { position: "absolute", left: -SPILL, top: -SPILL },
   text: { color: colors.navy, fontWeight: "900", textAlign: "center" },
 });

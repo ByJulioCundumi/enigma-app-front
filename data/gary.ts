@@ -123,6 +123,14 @@ export const hasRested = (now: number = Date.now()) => {
   talkedAt = now;
   return true;
 };
+/** Tras cambiar de lado se queda ahí un buen rato, en el inicio y en la partida: si no, distrae. */
+export const STAY_MS = 50_000;
+let movedAt = Date.now();
+/** Si ya puede cambiar de lado otra vez. */
+export const mayMove = (now: number = Date.now()) => now - movedAt >= STAY_MS;
+export const hasMoved = (now: number = Date.now()) => {
+  movedAt = now;
+};
 /** Comenta lo que pasa pocas veces (`chance`, de 0 a 1); las demás basta un gesto. */
 export const feelsLikeTalking = (chance = 0.2) => Math.random() < chance && hasRested();
 /** Un fallo lo comenta algo más. */

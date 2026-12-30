@@ -1,8 +1,9 @@
 import { useEffect, useEffectEvent, useRef, useState } from "react";
-import { StyleSheet, View } from "react-native";
+import { StyleSheet } from "react-native";
 
 import { ENERGY_COST } from "@/data/energy";
-import { CHATTER_MS, chatTopic, GREET_AGAIN_MS, greeting, readingTime } from "@/data/gary";
+import { CHATTER_MS, chatTopic, GREET_AGAIN_MS, greeting, hasMoved, mayMove, readingTime } from "@/data/gary";
+import { HOME_REST } from "@/data/garyFit";
 import { useAppActive } from "@/hooks/useAppActive";
 import { useGary } from "@/hooks/useGary";
 import { useGaryTaps } from "@/hooks/useGaryTaps";
@@ -10,15 +11,16 @@ import { useProgress } from "@/hooks/useProgress";
 import type { GaryTopic } from "@/i18n/gary";
 import { homeSeen } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
-import { GaryBubble, GaryPeek, type GaryMood } from "./Gary";
+import { useTurns } from "@/hooks/useTurns";
+import { type GaryMood } from "./Gary";
+import GaryStage, { otherSide, SNEAK_MS, WALK_MS, type GarySide } from "./GaryStage";
 
 /** Lo que dura su globo, como poco. */
 const BUBBLE_MS = 4200;
-/** Lo que asoma callado: hasta los ojos, sin tapar el lema. */
-const REST = 0.72;
-/** Pensando, algo más: que se le vea la mano en la barbilla. */
-const THINK_REST = 0.89;
-/** Callado, mira lo que hay en la pantalla: el logo, las pistas del tablero, el botón de jugar y a ti. A la larga se duerme un rato. */
+/** Pensando o señalando, algo más: que se le vean las manos. */
+const HANDS_REST = 0.89;
+const HANDS: readonly GaryMood[] = ["think", "pointUp", "pointDown"];
+/** Callado, mira lo que hay en la pantalla (el logo, las pistas del tablero, el botón de jugar y a ti) y a veces lo señala. A la larga se duerme un rato. */
 const LOOKS: readonly { mood: GaryMood; ms: number }[] = [
   { mood: "lookUp", ms: 2600 },
   { mood: "lookLeft", ms: 2800 },
@@ -26,12 +28,17 @@ const LOOKS: readonly { mood: GaryMood; ms: number }[] = [
   { mood: "idle", ms: 1800 },
   { mood: "wink", ms: 800 },
   { mood: "think", ms: 3400 },
+  { mood: "pointDown", ms: 2100 },
   { mood: "lookUp", ms: 2600 },
   { mood: "lookDown", ms: 2400 },
   { mood: "lookLeft", ms: 2800 },
+  { mood: "pointUp", ms: 2100 },
   { mood: "nap", ms: 4200 },
   { mood: "idle", ms: 1600 },
 ];
+/** De vez en cuando, tras una mirada, se va al otro lado del tablero: andando, o escondiéndose y asomando por allí. */
+const MOVE_CHANCE = 0.12;
+const SNEAK_CHANCE = 0.45;
 /** Su gesto con cada tema; con los demás, habla sin más. */
 const MOODS: Partial<Record<GaryTopic, GaryMood>> = {
   welcome: "wave", morning: "wave", afternoon: "wave", night: "wave", back: "cheer", milestone: "cheer", win: "cheer", lowEnergy: "sad",
@@ -40,11 +47,20 @@ type Saying = { line: string; mood: GaryMood; /** La segunda parte, si es un chi
 /** Ya saludó desde que se abrió el juego: las siguientes veces solo acompaña y, si nadie hace nada, conversa. */
 let greeted = false;
 
+type Props = {
+  size: number;
+  completed: boolean;
+  delay: number;
+  busy: boolean;
+  /** Avisa cuando sale más de lo normal, para hablar o señalar, y cuando vuelve a su sitio. */
+  onRise: (raised: boolean) => void;
+};
+
 /**
  * Gary en el inicio, asomado por detrás del tablero: saluda al llegar, conversa si nadie hace nada y
  * reacciona cuando lo tocan. Mientras calla se queda asomado hasta los ojos, mirando lo que hay en la pantalla.
  */
-export default function GaryHome({ size, completed, delay, busy }: { size: number; completed: boolean; delay: number; busy: boolean }) {
+export default function GaryHome({ size, completed, delay, busy, onRise }: Props) {
   const dispatch = useAppDispatch();
   const progress = useProgress();
   const gary = useGary(progress.level, progress);
@@ -55,7 +71,9 @@ export default function GaryHome({ size, completed, delay, busy }: { size: numbe
   const lowEnergy = useAppSelector((s) => !s.vip.isVip && s.energy.energy < ENERGY_COST);
   const seenAt = useAppSelector((s) => s.reminders.seenAt);
   const [look, setLook] = useState(0);
-  const mood: GaryMood = saying?.mood ?? LOOKS[look].mood;
+  const [side, setSide] = useState<GarySide>("right");
+  const [strolling, setStrolling] = useState<"walk" | "sneak" | null>(null);
+  const mood: GaryMood = saying?.mood ?? (strolling === "walk" ? "lookLeft" : LOOKS[look].mood);
 
   const tell = (topic: GaryTopic) => {
     const [first, then] = gary.say(topic).split("|");
@@ -95,10 +113,21 @@ export default function GaryHome({ size, completed, delay, busy }: { size: numbe
     return () => clearTimeout(timer);
   }, [quiet, spoken, delay]);
   useEffect(() => {
-    if (quiet) return;
-    const timer = setTimeout(() => setLook((look + 1) % LOOKS.length), LOOKS[look].ms);
+    // Si algo lo interrumpe de camino, al terminar ya está donde iba.
+    if (quiet && !strolling) return;
+    const timer = setTimeout(() => {
+      if (quiet) return setStrolling(null);
+      const move = strolling || !mayMove() || Math.random() >= MOVE_CHANCE ? null : Math.random() < SNEAK_CHANCE ? "sneak" : "walk";
+      setStrolling(move);
+      // Andando se le ve cruzar; escondido, cambia de lado antes de volver a salir.
+      if (move === "walk" || strolling === "sneak") {
+        setSide(otherSide);
+        hasMoved();
+      }
+      if (!move) setLook((look + 1) % LOOKS.length);
+    }, quiet ? 0 : strolling === "walk" ? WALK_MS : strolling ? SNEAK_MS : LOOKS[look].ms);
     return () => clearTimeout(timer);
-  }, [quiet, look]);
+  }, [quiet, look, strolling]);
   useEffect(() => {
     if (!saying) return;
     const { line, then } = saying;
@@ -107,27 +136,29 @@ export default function GaryHome({ size, completed, delay, busy }: { size: numbe
   }, [saying]);
 
   const said = taps.mood ? taps.line : line;
-  const low = size < 80;
+  const low = size < 94;
+  const rest = said || taps.mood ? 1 : HANDS.includes(mood) ? HANDS_REST : HOME_REST;
+  const free = !said && !taps.mood;
+  const walking = free && strolling === "walk";
+  const hidden = free && strolling === "sneak";
+  // Antes de hablar o de otra cosa, llega adonde iba.
+  const now = useTurns({ mood: taps.mood ?? mood, line: said, rest, side, walking, hidden }, `${taps.mood ?? mood} ${said ?? ""} ${rest} ${side} ${walking} ${hidden}`, walking ? WALK_MS : 0);
+  const raised = now.rest > HOME_REST && !taps.hiding;
+  useEffect(() => {
+    onRise(raised);
+    return () => onRise(false);
+  }, [raised, onRise]);
 
   return (
-    <View style={[styles.row, { height: size }, low && styles.corner]} pointerEvents="box-none">
-      <View style={[styles.talk, low && styles.lowTalk]} pointerEvents="none">
-        {said && <GaryBubble text={said} side="right" size={low ? 13 : 15} />}
-      </View>
-      <GaryPeek
-        size={size} mood={taps.mood ?? mood} line={said} rest={said || taps.mood ? 1 : mood === "think" ? THINK_REST : REST} out={taps.hiding} tap={taps.tap} onTouch={taps.touch}
-      />
-    </View>
+    <GaryStage
+      size={size} side={now.side} walking={now.walking} inset={low ? 1 : 14} textSize={low ? 13 : 15} talkStyle={low ? styles.lowTalk : [styles.talk, { height: size }]}
+      mood={now.mood} line={now.line} rest={now.rest} out={taps.hiding || now.hidden} tap={taps.tap} onTouch={taps.touch}
+    />
   );
 }
 
 const styles = StyleSheet.create({
-  row: {
-    position: "absolute", left: 0, right: 0, bottom: "100%", flexDirection: "row", alignItems: "flex-end", justifyContent: "flex-end", paddingRight: 14,
-  },
-  /** En pantallas bajas, en la esquina: así no tapa el lema. */
-  corner: { paddingRight: 1 },
-  talk: { flex: 1, height: "100%", alignItems: "flex-end", justifyContent: "center", paddingLeft: 10, paddingRight: 4 },
-  /** Apoyado abajo: si la frase es larga crece hacia arriba, no por detrás del tablero. */
-  lowTalk: { justifyContent: "flex-end", paddingBottom: 6 },
+  talk: { justifyContent: "center" },
+  /** En pantallas bajas, apoyado abajo: si la frase es larga crece hacia arriba, no por detrás del tablero. */
+  lowTalk: { paddingBottom: 6 },
 });

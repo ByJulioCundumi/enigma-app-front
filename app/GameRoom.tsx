@@ -21,6 +21,7 @@ import { buildKeyboard, getFillers, getLevel, isGameCompleted, KEYBOARD_ROWS, le
 import { triesOf, tryId } from "@/data/tries";
 import { hintsOf, startBoard, usedIn } from "@/data/used";
 import { useAppActive } from "@/hooks/useAppActive";
+import { garySize } from "@/data/garyFit";
 import { useArea } from "@/hooks/useArea";
 import { useShareImage } from "@/hooks/useShareImage";
 import { useLevelTimer } from "@/hooks/useLevelTimer";
@@ -587,7 +588,7 @@ export default function GameRoom() {
         </View>
         <View>
           {garyOn && <GaryRoom
-            size={short ? 62 : 78}
+            size={garySize(height)}
             react={(kind) => (kind === "clue" ? garyOnClue() : gary.say(kind))}
             typed={boxes.join("")}
             cue={cue}

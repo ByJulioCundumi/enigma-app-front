@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { chatTopic, endTopic, garyClues, garyOnWrong, greeting, hasRested, pickLine, pickWord, reactionTo, readingTime, roomTalk, wrongTopic } from "../data/gary.ts";
+import { chatTopic, endTopic, garyClues, garyOnWrong, greeting, hasMoved, hasRested, mayMove, pickLine, pickWord, reactionTo, readingTime, roomTalk, STAY_MS, wrongTopic } from "../data/gary.ts";
 import { GARY, type GaryTopic } from "../i18n/gary/index.ts";
 
 test("Gary no repite ninguna frase hasta haberlas dicho todas", () => {
@@ -148,4 +148,12 @@ test("Gary tiene el mismo repertorio en los diez idiomas, con sus huecos, y cabe
     }
     assert.ok(total > 350);
   }
+});
+
+test("tras cambiar de lado, se queda un buen rato antes de volver a moverse", () => {
+  const now = Date.now();
+  hasMoved(now);
+  assert.equal(mayMove(now + 1000), false);
+  assert.equal(mayMove(now + STAY_MS - 1), false);
+  assert.equal(mayMove(now + STAY_MS), true);
 });

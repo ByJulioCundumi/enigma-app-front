@@ -1,18 +1,19 @@
 import { useEffect, useEffectEvent, useRef, useState } from "react";
-import { StyleSheet, View } from "react-native";
+import { StyleSheet } from "react-native";
 
-import { hasRested, readingTime, ROOM_MOMENTS, roomTalk, STUCK_MS, type GaryReaction, type RoomTopic } from "@/data/gary";
+import { hasMoved, hasRested, mayMove, readingTime, ROOM_MOMENTS, roomTalk, STUCK_MS, type GaryReaction, type RoomTopic } from "@/data/gary";
 import { useGaryTaps } from "@/hooks/useGaryTaps";
 import { useTurns } from "@/hooks/useTurns";
-import { GaryBubble, GaryPeek, type GaryMood } from "./Gary";
+import { type GaryMood } from "./Gary";
+import GaryStage, { otherSide, SNEAK_MS, WALK_MS, type GarySide } from "./GaryStage";
 
 /** Con estos segundos por delante le entra el pánico. */
 const PANIC_AT = 10;
 /** Lo que asoma callado: hasta los ojos. */
-const REST = 0.72;
+const REST = 0.65;
 /**
  * Callado, sigue la partida con la mirada: las pistas de arriba, las letras de abajo, se estira a mirar mejor (o se queda
- * pensando, con la mano en la barbilla) y te mira a ti.
+ * pensando, con la mano en la barbilla, o señala con el dedo) y te mira a ti. De vez en cuando se esconde del todo un rato.
  * Cuando el jugador escribe lo acompaña de cerca: mira la tecla y luego la casilla donde cayó la letra.
  */
 const LOOKS: readonly { mood: GaryMood; rest: number; ms: number; next: number }[] = [
@@ -20,24 +21,53 @@ const LOOKS: readonly { mood: GaryMood; rest: number; ms: number; next: number }
   { mood: "lookDown", rest: REST, ms: 2000, next: 2 },
   { mood: "lookUp", rest: 0.94, ms: 2400, next: 3 },
   { mood: "idle", rest: REST, ms: 1500, next: 0 },
-  { mood: "lookDown", rest: 0.8, ms: 420, next: 5 },
-  { mood: "lookLeft", rest: 0.8, ms: 1700, next: 0 },
+  { mood: "lookDown", rest: 0.73, ms: 420, next: 5 },
+  { mood: "lookLeft", rest: 0.73, ms: 1700, next: 0 },
   { mood: "wink", rest: 0.86, ms: 750, next: 0 },
   { mood: "think", rest: 0.96, ms: 3400, next: 3 },
+  { mood: "pointUp", rest: 0.96, ms: 2100, next: 3 },
+  { mood: "pointDown", rest: 0.96, ms: 2100, next: 2 },
+  { mood: "idle", rest: 0, ms: 7000, next: 6 },
+  { mood: "lookLeft", rest: REST, ms: WALK_MS, next: 0 },
+  { mood: "idle", rest: 0, ms: SNEAK_MS, next: 3 },
 ];
 /** La mirada cuando el jugador acaba de escribir; desde esta, está pendiente de lo que escribe. */
 const TYPING = 4;
 /** De vez en cuando, tras mirarte, te guiña un ojo. */
 const YOU = 3;
 const WINK = 6;
-const WINK_CHANCE = 0.4;
-/** Tras mirar las letras, la mitad de las veces lo piensa. */
+/** Tras mirar las letras, a menudo lo piensa o las señala; tras estirarse a ver las pistas, a veces las señala. */
 const LETTERS = 1;
+const CLUES = 2;
 const THINK = 7;
-const THINK_CHANCE = 0.5;
+const POINT_UP = 8;
+const POINT_DOWN = 9;
+/** Escondido del todo: ni se le ve ni se le puede tocar. Vuelve guiñando un ojo, o antes si tiene algo que decir. */
+const AWAY = 10;
+/** Además de lo suyo, hasta esto más: nunca se sabe cuándo vuelve. */
+const AWAY_EXTRA_MS = 7000;
+/** A veces vuelve a salir por el otro lado. */
+const AWAY_SWAP = 0.5;
+/** Se va andando al otro lado. */
+const WALK = 11;
+/** Se agacha y, al momento, asoma por el otro lado. */
+const SNEAK = 12;
+const isHidden = (look: number) => look === AWAY || look === SNEAK;
+/** Lo que puede hacer tras cada mirada, y con qué frecuencia; si no toca nada, la siguiente. */
+const WHIMS: Partial<Record<number, readonly (readonly [look: number, chance: number])[]>> = {
+  [YOU]: [[WINK, 0.3], [AWAY, 0.12], [WALK, 0.2], [SNEAK, 0.15]],
+  [LETTERS]: [[THINK, 0.35], [POINT_DOWN, 0.3]],
+  [CLUES]: [[POINT_UP, 0.35]],
+};
 /** La mirada que sigue a esta. */
-const after = (look: number) =>
-  look === YOU && Math.random() < WINK_CHANCE ? WINK : look === LETTERS && Math.random() < THINK_CHANCE ? THINK : LOOKS[look].next;
+const after = (look: number) => {
+  let dice = Math.random();
+  for (const [whim, chance] of WHIMS[look] ?? []) {
+    if (dice < chance) return (whim === WALK || whim === SNEAK) && !mayMove() ? LOOKS[look].next : whim;
+    dice -= chance;
+  }
+  return LOOKS[look].next;
+};
 
 /** Lo que hace ante algo de la partida: con `line` lo dice; sin ella, es solo un gesto. `stale`: era del nivel anterior. */
 export type GaryCue = { id: number; mood: "talk" | "read" | "wow" | "sad" | "dizzy" | "laugh" | "cheer" | "wave"; line?: string; stale?: boolean };
@@ -69,7 +99,7 @@ type Props = {
 };
 
 /**
- * Gary en la partida, un compañero más: siempre asomado hasta los ojos por detrás de las casillas, siguiendo con la mirada las
+ * Gary en la partida, un compañero más: casi siempre asomado hasta los ojos por detrás de las casillas, siguiendo con la mirada las
  * pistas y lo que se escribe. Casi siempre calla: observa y reacciona con gestos a cómo se juega, y cada uno lo termina antes de
  * empezar otro. De vez en cuando dice algo; se asusta en los últimos segundos y salta al acertar. Reacciona si lo tocan.
  */
@@ -79,6 +109,7 @@ export default function GaryRoom({ size, cue, timeLeft, playing, covered, solved
   /** Lo siguiente, si llegó mientras hacía otra cosa: solo lo último. */
   const waiting = useRef<{ cue: GaryCue; at: number } | null>(null);
   const [look, setLook] = useState(0);
+  const [side, setSide] = useState<GarySide>("right");
   const from = clock?.from ?? 0;
   const total = clock?.total ?? 0;
   const typedAt = useRef(0);
@@ -89,7 +120,8 @@ export default function GaryRoom({ size, cue, timeLeft, playing, covered, solved
     before.current = { typed, from };
     if (last.typed === typed && last.from === from) return;
     // Al empezar otro nivel las casillas se vacían solas: nadie ha escrito, y mira las pistas nuevas.
-    const timer = setTimeout(() => setLook(last.from === from ? TYPING : 0), 0);
+    // Escondido, no sale porque se escriba.
+    const timer = setTimeout(() => setLook((now) => (last.from !== from ? 0 : isHidden(now) ? now : TYPING)), 0);
     return () => clearTimeout(timer);
   }, [typed, from]);
   /** El nivel (por la hora a la que empezó) que ya saludó: con más tiempo no vuelve a empezar. */
@@ -132,40 +164,49 @@ export default function GaryRoom({ size, cue, timeLeft, playing, covered, solved
 
   const active = playing && !covered;
   const busy = active && !taps.mood && acting !== null && !cue?.stale;
-  const watching = look >= TYPING && look !== WINK && look !== THINK;
+  const watching = look === TYPING || look === TYPING + 1;
   // Hasta con el pánico se fija en lo que se escribe.
   const panic = active && !watching && timeLeft > 0 && timeLeft <= PANIC_AT;
   const quiet = active && !busy && !panic && !taps.mood;
+  const away = isHidden(look);
+  /** Cada letra alarga la mirada a lo que se escribe, pero no el escondite. */
+  const following = away ? "" : typed;
   useEffect(() => {
-    if (!quiet) return;
-    const timer = setTimeout(() => setLook(after(look)), LOOKS[look].ms);
+    // Si algo lo hizo salir de su escondite, o lo interrumpió de camino, después sigue donde esté.
+    if (!quiet && !away && look !== WALK) return;
+    const timer = setTimeout(() => {
+      if (!quiet) return setLook(0);
+      const next = after(look);
+      setLook(next);
+      if (next === WALK || look === SNEAK || (look === AWAY && mayMove() && Math.random() < AWAY_SWAP)) {
+        setSide(otherSide);
+        hasMoved();
+      }
+    }, !quiet ? 0 : LOOKS[look].ms + (look === AWAY ? Math.random() * AWAY_EXTRA_MS : 0));
     return () => clearTimeout(timer);
-  }, [quiet, look, typed]);
+  }, [quiet, look, away, following]);
 
   const mood: GaryMood = taps.mood ? taps.mood : solved ? "cheer" : busy ? acting.mood : panic ? "panic" : LOOKS[look].mood;
   const up = solved || busy || panic || !!taps.mood;
   const rest = up ? 1 : LOOKS[look].rest;
   const line = taps.mood ? taps.line : busy ? acting.line : undefined;
-  const ms = busy && !line ? GESTURE_MS : mood === "panic" ? PANIC_MS : LOOK_MS;
+  const walking = !up && look === WALK;
+  const ms = walking ? WALK_MS : busy && !line ? GESTURE_MS : mood === "panic" ? PANIC_MS : LOOK_MS;
   // Al ganar, o con algo encima, no hay nada que terminar.
-  const now = useTurns({ mood, rest, line }, `${mood} ${rest} ${line ?? ""}`, ms, solved || !active);
+  const now = useTurns({ mood, rest, line, side, walking }, `${mood} ${rest} ${side} ${walking} ${line ?? ""}`, ms, solved || !active);
   // En pantallas bajas el globo se pega a las casillas, para no tapar las pistas.
-  const short = size < 70;
+  const short = size <= 80;
   return (
-    <View style={styles.layer} pointerEvents="box-none">
-      <View style={[styles.talk, short && styles.low]} pointerEvents="none">
-        {now.line && <GaryBubble text={now.line} side="right" size={short ? 13 : 14} style={short && styles.slim} />}
-      </View>
-      <GaryPeek
-        size={size} mood={now.mood} line={now.line} out={taps.hiding} rest={now.rest} tap={taps.tap} onTouch={taps.touch} mute={covered}
-      />
-    </View>
+    <GaryStage
+      size={size} side={now.side} walking={now.walking} inset={12} textSize={short ? 13 : 14}
+      talkStyle={short ? styles.low : styles.talk} bubbleStyle={short && styles.slim}
+      mood={now.mood} line={now.line} out={taps.hiding || now.rest === 0} rest={now.rest} tap={taps.tap} onTouch={taps.touch} mute={covered}
+    />
   );
 }
 
 const styles = StyleSheet.create({
-  layer: { position: "absolute", left: 0, right: 0, bottom: "100%", flexDirection: "row", alignItems: "flex-end", justifyContent: "flex-end", paddingRight: 12 },
-  talk: { flex: 1, alignItems: "flex-end", paddingLeft: 12, paddingRight: 4, paddingBottom: 10 },
+  talk: { paddingBottom: 10 },
   low: { paddingBottom: 1 },
-  slim: { paddingVertical: 4 },
+  slim: { paddingVertical: 7 },
 });

@@ -10,6 +10,7 @@ import Svg, { Path } from "react-native-svg";
 import { useBottomSpace } from "@/hooks/useBottomSpace";
 import { useCelebration } from "@/hooks/useCelebration";
 import { useFrame } from "@/hooks/useFrame";
+import { garySize } from "@/data/garyFit";
 import { commentsEnd, endTopic, readingTime } from "@/data/gary";
 import { useGary } from "@/hooks/useGary";
 import { useGaryTaps } from "@/hooks/useGaryTaps";
@@ -294,15 +295,20 @@ function GaryCorner({ on, mood, seconds, tries }: { on: boolean; mood: "cheer" |
   }, [on]);
   if (!garyOn || height < GARY_FROM) return null;
   const tight = height < 790;
+  const size = garySize(height);
   return (
-    <View style={[styles.gary, tight && styles.tightGary]} pointerEvents="box-none">
-      <GaryPeek size={tight ? 80 : 96} mood={taps.mood ?? (topic === "teaseLose" && line ? "laugh" : mood)} line={said} out={!shown || taps.hiding} tap={taps.tap} onTouch={taps.touch} style={styles.garyPeek} />
-      <View style={styles.garyTalk} pointerEvents="none">
+    <>
+      <View style={[styles.gary, tight && styles.tightGary]} pointerEvents="box-none">
+        <GaryPeek size={size} mood={taps.mood ?? (topic === "teaseLose" && line ? "laugh" : mood)} line={said} out={!shown || taps.hiding} tap={taps.tap} onTouch={taps.touch} style={styles.garyPeek} />
+      </View>
+      {/* Aparte: él se asoma por detrás del botón, pero lo que dice va por encima de todo. */}
+      <View style={[styles.garyTalk, tight && styles.tightGary, { left: GARY_LEFT + size }]} pointerEvents="none">
         {said && <GaryBubble text={said} side="left" size={tight ? 13 : 15} delay={taps.mood ? 0 : 260} />}
       </View>
-    </View>
+    </>
   );
 }
+const GARY_LEFT = 6;
 /** Alto de pantalla desde el que cabe. */
 const GARY_FROM = 720;
 
@@ -520,6 +526,9 @@ const styles = StyleSheet.create({
   loseActions: { maxWidth: 400 },
   gary: { height: 48, marginTop: -8, marginBottom: -6, flexDirection: "row", alignItems: "flex-end" },
   tightGary: { height: 38 },
-  garyPeek: { marginLeft: 6 },
-  garyTalk: { flex: 1, height: "100%", alignItems: "flex-start", justifyContent: "center", paddingLeft: 4, paddingBottom: 6 },
+  garyPeek: { marginLeft: GARY_LEFT },
+  /** Apoyada justo encima del botón: si la frase es larga, la nube crece hacia arriba. */
+  garyTalk: {
+    position: "absolute", top: -8, right: 0, height: 48, zIndex: 1, alignItems: "flex-start", justifyContent: "flex-end", paddingLeft: 4, paddingBottom: 9,
+  },
 });

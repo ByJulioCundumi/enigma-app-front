@@ -3,7 +3,7 @@
  * Lo dibuja el mismo código de los videos (motor/dibujos.js), así que es idéntico. Cada gesto es un busto cuadrado cortado
  * por el pecho, con las manos sobre el borde de abajo: en el juego siempre se asoma por detrás de algo.
  * wink, think y thinkBlink no salen de aquí: están compuestos a partir de idle, lookUp y lookUpBlink.
- * Uso: node scripts/marca/gary.mjs [carpeta de Enigma Shorts]   (necesita Chrome)
+ * Uso: node scripts/marca/gary.mjs [carpeta de Enigma Shorts] [carpeta de salida]   (necesita Chrome)
  */
 import { spawn } from "node:child_process";
 import { mkdtempSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -13,7 +13,7 @@ import { dirname, join, normalize } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const SHORTS = process.argv[2] ?? join(homedir(), "OneDrive/Desktop/Enigma Shorts");
-const OUT = join(dirname(fileURLToPath(import.meta.url)), "../../assets/images/gary");
+const OUT = process.argv[3] ?? join(dirname(fileURLToPath(import.meta.url)), "../../assets/images/gary");
 const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
 /** De sobra para lo grande que sale (92 puntos) en un teléfono de mucha densidad. */
 const SIZE = 320;
@@ -23,6 +23,9 @@ const REST = { handL: [-118, -254], handR: [118, -254] };
 const UP = { ...REST, mood: "normal", boca: "recta", eyes: [-0.75, -0.95], headR: -0.05, headY: -4 };
 const DOWN = { ...REST, mood: "normal", boca: "recta", eyes: [-0.6, 1], headR: -0.03, headY: 4 };
 const LEFT = { ...REST, mood: "normal", boca: "sonrisa", eyes: [-1, 0.45], headR: -0.06 };
+// Señala con el dedo: `finger` es la mano que lo saca y hacia dónde apunta (en grados: 0 a la derecha, 90 abajo).
+const POINT_UP = { ...UP, boca: "sonrisa" };
+const POINT_DOWN = { ...DOWN, boca: "sonrisa", eyes: [-0.8, 0.9] };
 const POSES = {
   idle: { ...REST, mood: "normal", boca: "sonrisa", eyes: [0.1, 0.35] },
   blink: { ...REST, mood: "normal", boca: "sonrisa", eyes: [0.1, 0.35], blink: 1 },
@@ -35,11 +38,16 @@ const POSES = {
   lookLeft: LEFT,
   lookLeftBlink: { ...LEFT, blink: 1 },
   // Lee las pistas en voz alta, señalándolas.
-  read: { ...UP, handL: [-160, -440], boca: "lado" },
-  readOpen: { ...UP, handL: [-166, -456], boca: "o", headY: -9 },
+  read: { ...UP, handL: [-160, -440], finger: ["L", 235], boca: "lado" },
+  readOpen: { ...UP, handL: [-166, -456], finger: ["L", 235], boca: "o", headY: -9 },
   // Contesta seguro de sí mismo, con el dedo en alto.
-  talk: { handL: [-118, -254], handR: [165, -430], mood: "picaro", boca: "lado", eyes: [0.4, 0], headR: 0.05 },
-  talkOpen: { handL: [-118, -254], handR: [165, -450], mood: "picaro", boca: "o", eyes: [0.4, 0], headR: 0.07, headY: -5 },
+  talk: { handL: [-118, -254], handR: [165, -430], finger: ["R", 285], mood: "picaro", boca: "lado", eyes: [0.4, 0], headR: 0.05 },
+  talkOpen: { handL: [-118, -254], handR: [165, -450], finger: ["R", 285], mood: "picaro", boca: "o", eyes: [0.4, 0], headR: 0.07, headY: -5 },
+  // Callado, señala lo de arriba (las pistas, el logo) o lo de abajo (las casillas, el tablero); el segundo dibujo insiste.
+  pointUp: { ...POINT_UP, handL: [-150, -424], finger: ["L", 228] },
+  pointUpMore: { ...POINT_UP, handL: [-164, -444], finger: ["L", 228], headR: -0.08 },
+  pointDown: { ...POINT_DOWN, handL: [-146, -352], finger: ["L", 145] },
+  pointDownMore: { ...POINT_DOWN, handL: [-160, -336], finger: ["L", 145], headR: -0.06 },
   panic: { handL: [-128, -400], handR: [128, -400], mood: "asombro", boca: "ola", eyes: [0, -0.4], sweat: 0.35 },
   panicOpen: { handL: [-132, -392], handR: [132, -392], mood: "asombro", boca: "o", eyes: [0.3, -0.4], sweat: 0.62, headX: 3 },
   cheer: { handL: [-170, -580], handR: [170, -580], mood: "feliz", boca: "sonrisa" },
@@ -62,11 +70,17 @@ const POSES = {
 
 const PAGE = `<!doctype html><script type="module">
 import * as D from "/motor/dibujos.js";
+import { C, ell, line, shape } from "/motor/motor.js";
 window.draw = async (pose) => {
   const c = new OffscreenCanvas(${SIZE}, ${SIZE}), g = c.getContext("2d");
   // El cuadro va de -215 a 215 a lo ancho y de 676 a 246 por encima del suelo.
   g.scale(${SIZE} / 430, ${SIZE} / 430); g.translate(215, 676);
   D.person(g, { x: 0, y: 0, noLegs: true, ...pose });
+  if (pose.finger) {
+    const [side, turn] = pose.finger, [x, y] = side === "L" ? pose.handL : pose.handR, a = turn * Math.PI / 180;
+    const finger = [[x, y], [x + Math.cos(a) * 42, y + Math.sin(a) * 42]];
+    line(g, finger, 25, C.ink); shape(g, ell(x, y, 15), C.skin, { line: 7 }); line(g, finger, 12, C.skin);
+  }
   const bytes = new Uint8Array(await (await c.convertToBlob({ type: "image/webp", quality: 0.9 })).arrayBuffer());
   let s = ""; for (const b of bytes) s += String.fromCharCode(b); return btoa(s);
 };
