@@ -1,13 +1,18 @@
 import { Linking } from "react-native";
 
-import { reminderTimes } from "@/data/reminders";
+import { reminderPlan } from "@/data/reminders";
 import { loadNotifications } from "./notificationsNative";
 
 /** Canal de Android: así el jugador también puede callarlos o cambiarlos desde los ajustes del teléfono. */
 const CHANNEL = "reminders";
 const ID = "reminder-";
 
-export type Reminder = { title: string; body: string; channel: string };
+type Notice = { title: string; body: string };
+export type Reminder = Notice & {
+  channel: string;
+  /** El aviso de la noche en que se acabaría la racha, y la racha de la que habla. */
+  streak: Notice & { days: number; lastDay: number };
+};
 
 /** En la web no hay avisos: no se ofrecen. */
 export const remindersAvailable = () => loadNotifications() !== null;
@@ -58,8 +63,8 @@ export const scheduleReminders = (reminder: Reminder | null) =>
     // Los que ya salieron sobran: el jugador está aquí.
     await api.dismissAllNotificationsAsync();
     await createChannel(api, reminder.channel);
-    const { title, body } = reminder;
-    for (const [i, date] of reminderTimes(new Date()).entries()) {
+    for (const [i, { at: date, streak }] of reminderPlan(new Date(), reminder.streak).entries()) {
+      const { title, body } = streak ? reminder.streak : reminder;
       await api.scheduleNotificationAsync({
         identifier: `${ID}${i}`,
         // Si no abre ninguno en varios días, se ven juntos y no uno debajo de otro.

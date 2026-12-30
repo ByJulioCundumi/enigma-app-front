@@ -1,6 +1,6 @@
 import { Linking } from "react-native";
 
-import { cleanMap, cleanProgress, bringsProgress, mergeProgress, solvedTotal, type ProgressMap } from "@/data/progress";
+import { cleanMap, cleanProgress, bringsProgress, mergeProgress, solved, solvedTotal, type ProgressMap } from "@/data/progress";
 import PlayGames from "@/modules/play-games";
 import type { TextKey } from "@/i18n/texts";
 import {
@@ -70,8 +70,8 @@ const withLocalPurchases = (local: CloudSave, cloud: CloudSave): CloudSave => {
   return boughtHere ? { ...cloud, energy: { ...cloud.energy, energy: cloud.energy.energy + local.energy.energy } } : cloud;
 };
 
-/** Este teléfono acaba de empezar: nada jugado, nada borrado y sin Plus. */
-const isFresh = (local: CloudSave) => Object.keys(local.progress.langs).length === 0 && !local.vip.isVip;
+/** Este teléfono acaba de empezar: ningún nivel superado, nada borrado y sin Plus. */
+const isFresh = (local: CloudSave) => Object.values(local.progress.langs).every((p) => !p || (solved(p) === 0 && p.resetAt === 0)) && !local.vip.isVip;
 
 /** A qué idioma pasa el avance único antiguo: al que en este teléfono tiene el mismo orden de niveles, o al que se usa. */
 const oldLanguage = (s: RootState, text: string | null): LanguageCode => {

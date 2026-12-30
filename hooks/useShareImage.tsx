@@ -5,14 +5,15 @@ import { captureRef } from "react-native-view-shot";
 
 import ShareCard, { shareSize, type ShareContent } from "@/components/ShareCard";
 
-type Job = { content: ShareContent; title: string; fallback: () => void };
+type Job = { content: ShareContent; title: string; fallback: () => Promise<boolean>; onShared?: () => void };
+type Share = (content: ShareContent, title: string, fallback: Job["fallback"], onShared?: () => void) => void;
 
 /**
  * Compartir como publicación: monta la tarjeta invisible, la guarda como imagen y abre el menú de compartir.
  * Si no se puede compartir una imagen (web, sin app que la reciba…) llama a `fallback` (compartir texto).
- * `stage` hay que dibujarlo en la pantalla o ventana que comparte.
+ * `onShared`: al volver, si llegó a abrirse el menú. `stage` hay que dibujarlo en la pantalla o ventana que comparte.
  */
-export function useShareImage(): { share: (content: ShareContent, title: string, fallback: () => void) => void; stage: ReactNode } {
+export function useShareImage(): { share: Share; stage: ReactNode } {
   const ref = useRef<ComponentRef<typeof View>>(null);
   const [job, setJob] = useState<Job | null>(null);
   const started = useRef(false);
@@ -36,8 +37,9 @@ export function useShareImage(): { share: (content: ShareContent, title: string,
       if (!(await Sharing.isAvailableAsync())) throw new Error("sharing unavailable");
       if (!mounted.current) return;
       await Sharing.shareAsync(uri, { mimeType: "image/png", dialogTitle: job.title });
+      job.onShared?.();
     } catch {
-      if (mounted.current) job.fallback();
+      if (mounted.current && (await job.fallback())) job.onShared?.();
     } finally {
       if (mounted.current) setJob(null);
     }
@@ -52,10 +54,10 @@ export function useShareImage(): { share: (content: ShareContent, title: string,
     return () => clearTimeout(timeout);
   }, [job]);
 
-  const share = (content: ShareContent, title: string, fallback: () => void) => {
+  const share: Share = (content, title, fallback, onShared) => {
     if (job) return;
     started.current = false;
-    setJob({ content, title, fallback });
+    setJob({ content, title, fallback, onShared });
   };
 
   const stage = job ? (

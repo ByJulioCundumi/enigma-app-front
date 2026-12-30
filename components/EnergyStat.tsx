@@ -37,7 +37,7 @@ export default function EnergyStat({ background = colors.well }: { background?: 
       style={({ pressed }) => [styles.badge, { backgroundColor: background }, pressed && styles.pressed]}
     >
       <Icon name="bolt" size={16} color={colors.gold} />
-      <Txt style={styles.value}>{cooldownEndsAt === null ? formatNumber(energy) : formatTime(seconds)}</Txt>
+      <Txt allowFontScaling={false} numberOfLines={1} style={styles.value}>{cooldownEndsAt === null ? formatNumber(energy) : formatTime(seconds)}</Txt>
       <Animated.View key={giftReady ? "gift" : "add"} entering={still ? undefined : ZoomIn.duration(240)} style={[styles.plus, giftReady && styles.gift]}>
         {giftReady ? <GiftIcon size={15} color={colors.navy} /> : <Icon name="add" size={15} color="#fff" />}
       </Animated.View>

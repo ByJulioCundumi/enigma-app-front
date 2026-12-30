@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 
 import { getLevel, isGameCompleted } from "@/data/levels";
-import { reminderText } from "@/data/reminders";
+import { reminderLine, reminderText } from "@/data/reminders";
 import { useText } from "@/i18n/useText";
 import { remindersAllowed, scheduleReminders } from "@/services/reminders";
 import { setReminders } from "@/store/slices";
@@ -12,7 +12,7 @@ import { useProgress } from "./useProgress";
 
 /**
  * Mantiene programados los avisos con el enigma que toca. Se rehacen al abrir el juego, al salir y al cambiar de nivel o de
- * idioma, siempre desde el día siguiente: el día que ya ha entrado no sale ninguno.
+ * idioma, desde el día siguiente: el día que ya ha entrado no sale ninguno, salvo que se vaya sin jugar y esa noche pierda la racha.
  */
 export function useReminders() {
   const t = useText();
@@ -27,6 +27,9 @@ export function useReminders() {
   const pending = enabled && !isGameCompleted(language, progress.level);
   const { title, body } = reminderText(level.clues, hidden, t("remindNotice"));
   const channel = t("reminders");
+  const { days, lastDay } = progress;
+  const streakTitle = t("remindStreak", { n: days });
+  const streakBody = `${t("remindStreakBody")}\n${reminderLine(level.clues, hidden)}`;
 
   // Pudo quitar el permiso en los ajustes del teléfono: el interruptor lo refleja.
   useEffect(() => {
@@ -37,6 +40,6 @@ export function useReminders() {
   }, [enabled, active, dispatch]);
 
   useEffect(() => {
-    scheduleReminders(pending ? { title, body, channel } : null);
-  }, [pending, active, title, body, channel]);
+    scheduleReminders(pending ? { title, body, channel, streak: { title: streakTitle, body: streakBody, days, lastDay } } : null);
+  }, [pending, active, title, body, channel, streakTitle, streakBody, days, lastDay]);
 }

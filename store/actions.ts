@@ -1,9 +1,12 @@
+import type { UnknownAction } from "@reduxjs/toolkit";
+
 import { newlyUnlocked, unpaid } from "@/data/achievements";
 import { ENERGY_COST } from "@/data/energy";
-import { freshProgress, type Solve } from "@/data/progress";
+import type { LanguageCode } from "@/data/languages";
+import { entryOf, type Solve } from "@/data/progress";
 import { isOnline, showInterstitial, showRewarded } from "@/services/ads";
 import {
-  achievementsUnlocked, consumeEnergy, levelCompleted, openModal, payAchievements, refreshEnergy, restartAdClock, setAdShowing, setHouseAd,
+  achievementsUnlocked, consumeEnergy, levelCompleted, levelLost, openModal, payAchievements, refreshEnergy, restartAdClock, setAdShowing, setHouseAd, shareCounted,
   type HouseAdKind,
 } from "./slices";
 import type { AppThunk } from "./store";
@@ -19,18 +22,25 @@ export const spendEnergy = (amount: number = ENERGY_COST): AppThunk<boolean> => 
   return true;
 };
 
-/** Guarda un nivel superado en el idioma actual y, con los logros que consiga, su energía y su aviso en cola. */
-export const solveLevel = (solve: Solve): AppThunk => (dispatch, getState) => {
+/** Cambia el avance del idioma actual y, con los logros que consiga, da su energía y pone su aviso en cola. */
+const advance = (change: (language: LanguageCode) => UnknownAction): AppThunk => (dispatch, getState) => {
   const { language } = getState().language;
-  const read = () => getState().progress.langs[language] ?? freshProgress(getState().progress.seed);
+  const read = () => entryOf(getState().progress.langs, language, getState().progress.seed);
   const before = read();
-  dispatch(levelCompleted({ language, ...solve }));
+  dispatch(change(language));
   const won = newlyUnlocked(before, read());
   if (won.length === 0) return;
   const pay = unpaid(won, before);
   if (pay.length > 0) dispatch(payAchievements(language, pay));
   dispatch(achievementsUnlocked(won.map((a) => ({ id: a.id, language, energy: pay.includes(a) ? a.energy : 0 }))));
 };
+
+/** Superó un nivel. */
+export const solveLevel = (solve: Solve): AppThunk => advance((language) => levelCompleted({ language, ...solve }));
+/** Perdió el nivel. */
+export const loseLevel = (): AppThunk => advance(levelLost);
+/** Compartió un nivel o, sin `level`, el juego. */
+export const countShare = (level?: number): AppThunk => advance((language) => shareCounted(language, level));
 
 /* ---------- Anuncio propio ---------- */
 

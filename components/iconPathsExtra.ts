@@ -1,5 +1,8 @@
 // Material Icons (Apache 2.0), llevados de la caja de 24 a la de 480. Los demás iconos los genera scripts/marca/iconos.py.
 export const EXTRA_PATHS = {
+  // Este no es de Material: dibujado aquí, con una marca en el día de hoy.
+  calendar:
+    "M130 50h40v40h140V50h40v40h30c22 0 40 18 40 40v250c0 22 -18 40 -40 40H100c-22 0 -40 -18 -40 -40V130c0 -22 18 -40 40 -40h30zM104 196v176c0 3 2 5 5 5h262c3 0 5 -2 5 -5V196zM211 358l-70 -70 28 -28 42 42 100 -100 28 28z",
   trophy:
     "M380 100h-40V60H140v40H100c-22 0 -40 18 -40 40v20c0 51 38 93 88 99 13 30 40 53 72 59V380H140v40h200v-40h-80v-62c33 -7 60 -29 72 -59C382 253 420 211 420 160V140c0 -22 -18 -40 -40 -40zM100 160V140h40v76C117 208 100 186 100 160zm280 0c0 26 -17 48 -40 56V140h40v20z",
   bell:

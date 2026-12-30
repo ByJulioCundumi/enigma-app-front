@@ -17,7 +17,7 @@ export const TIERS: Record<Tier, readonly [string, string, string]> = {
 };
 const LOCKED = ["#6f8fe6", "#3f5fc4", "#1d3488"] as const;
 
-export const KIND_ICONS: Record<AchievementKind, IconName> = { levels: "trophy", perfect: "star", fast: "timer", streak: "flame" };
+export const KIND_ICONS: Record<AchievementKind, IconName> = { levels: "trophy", perfect: "star", fast: "timer", streak: "flame", days: "calendar", shared: "share", invites: "person" };
 
 /** Borde de roseta: 12 ondas alrededor de un círculo, en una caja de 100. */
 const rosette = (drop: number) => {

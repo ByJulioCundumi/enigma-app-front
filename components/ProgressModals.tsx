@@ -5,7 +5,7 @@ import { ActivityIndicator, Image, Pressable, StyleSheet, View } from "react-nat
 import { unlockedCount } from "@/data/achievements";
 import { LANGUAGES, type LanguageCode } from "@/data/languages";
 import { TOTAL_LEVELS } from "@/data/levels";
-import { solved, type LanguageProgress, type ProgressMap } from "@/data/progress";
+import { entryOf, solved, type LanguageProgress, type ProgressMap } from "@/data/progress";
 import { useText } from "@/i18n/useText";
 import { eraseProgress, openAccountSettings, resolveConflict } from "@/services/cloud";
 import { playEffect } from "@/services/sound";
@@ -105,7 +105,7 @@ export function ProgressModal({ onClose }: ModalProps) {
               <Image source={FLAGS[code]} style={styles.flag} fadeDuration={0} />
               <View style={styles.texts}>
                 <Txt style={styles.name}>{name}</Txt>
-                <Txt style={styles.detail}>{`${levelText(p)} · ${t("achievements")}: ${unlockedCount(p)}`}</Txt>
+                <Txt style={styles.detail}>{`${levelText(p)} · ${t("achievements")}: ${unlockedCount(entryOf(langs, code, 0))}`}</Txt>
               </View>
               <Pressable
                 accessibilityRole="button"

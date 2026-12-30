@@ -76,5 +76,9 @@ export const formatCost = (n: number) =>
         ? `${Math.round(n / 1000)}K`
         : `${Math.round(n / 100_000) / 10}M`;
 
-export const formatNumber = (n: number) =>
-  n < 10_000 ? String(n) : n < 1_000_000 ? `${Math.floor(n / 100) / 10}K` : `${Math.floor(n / 100_000) / 10}M`;
+/** La energía que queda, para que quepa siempre en su botón: 9999, 10K, 12K+, 999K+, 1M+… El «+» dice que hay algo más. */
+export const formatNumber = (n: number) => {
+  if (n < 10_000) return String(n);
+  const [unit, letter] = n < 1_000_000 ? [1000, "K"] : [1_000_000, "M"];
+  return `${Math.floor(n / unit)}${letter}${n % unit > 0 ? "+" : ""}`;
+};

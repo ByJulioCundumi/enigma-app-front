@@ -10,7 +10,7 @@ import { markOf, type SavedMark } from "@/data/unsaved";
 import { isLanguage, LANGUAGES, type LanguageCode } from "@/data/languages";
 import { randomSeed } from "@/data/levels";
 import { diaryOf, gameOf, writeDown, type Diaries, type Played } from "@/data/garyMemory";
-import { afterSolve, freshProgress, replay, type ProgressMap, type Solve } from "@/data/progress";
+import { afterInvite, afterPlay, afterShare, afterSolve, entryOf, freshProgress, habitsOf, replay, type ProgressMap, type Solve } from "@/data/progress";
 import { countTry, keepTime, type Tries } from "@/data/tries";
 import { usedIn, type Used, type UsedHints } from "@/data/used";
 import type { TextKey } from "@/i18n/texts";
@@ -103,13 +103,26 @@ const progressSlice = createSlice({
   // Cada idioma lleva su avance; `seed` es el orden de niveles con el que empieza uno nuevo (ver data/levels.ts).
   initialState: () => ({ seed: randomSeed(), langs: {} as ProgressMap }),
   reducers: {
-    levelCompleted: (state, { payload }: PayloadAction<Solve & { language: LanguageCode }>) => {
-      state.langs[payload.language] = afterSolve(state.langs[payload.language] ?? freshProgress(state.seed), payload);
+    levelCompleted: {
+      prepare: (solve: Solve & { language: LanguageCode }) => ({ payload: { ...solve, at: Date.now() } }),
+      reducer: (state, { payload }: PayloadAction<Solve & { language: LanguageCode; at: number }>) => {
+        state.langs[payload.language] = afterPlay(afterSolve(entryOf(state.langs, payload.language, state.seed), payload), new Date(payload.at));
+      },
     },
-    /** Se acabó el tiempo: la racha sin perder vuelve a cero. */
-    levelLost: (state, { payload }: PayloadAction<LanguageCode>) => {
-      const entry = state.langs[payload];
-      if (entry) entry.streak = 0;
+    /** Compartió un nivel (`level`) o el juego. */
+    shareCounted: {
+      prepare: (language: LanguageCode, level?: number) => ({ payload: { language, level, at: Date.now() } }),
+      reducer: (state, { payload: { language, level, at } }: PayloadAction<{ language: LanguageCode; level?: number; at: number }>) => {
+        const entry = entryOf(state.langs, language, state.seed);
+        state.langs[language] = level === undefined ? afterInvite(entry, new Date(at)) : afterShare(entry, level);
+      },
+    },
+    /** Se acabó el tiempo: la racha sin perder vuelve a cero, pero el día cuenta como jugado. */
+    levelLost: {
+      prepare: (language: LanguageCode) => ({ payload: { language, at: Date.now() } }),
+      reducer: (state, { payload: { language, at } }: PayloadAction<{ language: LanguageCode; at: number }>) => {
+        state.langs[language] = afterPlay({ ...entryOf(state.langs, language, state.seed), streak: 0 }, new Date(at));
+      },
     },
     /** Completó el idioma y vuelve a jugar desde el nivel 1 con sus logros. */
     replayLanguage: {
@@ -123,8 +136,11 @@ const progressSlice = createSlice({
     resetProgress: {
       prepare: (language: LanguageCode | "all") => ({ payload: { language, seed: randomSeed(), at: Date.now() } }),
       reducer: (state, { payload }: PayloadAction<{ language: LanguageCode | "all"; seed: number; at: number }>) => {
+        // La racha de días y lo de compartir el juego no son de un idioma: solo se van al borrarlo todo.
+        const habits = payload.language === "all" ? {} : habitsOf(state.langs);
         for (const { code } of LANGUAGES)
-          if (payload.language === "all" || payload.language === code) state.langs[code] = freshProgress(payload.seed, payload.at, state.langs[code]?.paid);
+          if (payload.language === "all" || payload.language === code)
+            state.langs[code] = { ...freshProgress(payload.seed, payload.at, state.langs[code]?.paid), ...habits };
       },
     },
   },
@@ -320,7 +336,7 @@ const vipSlice = createSlice({
 /* ---------- Interfaz (no se guarda) ---------- */
 
 export type ModalName =
-  | "energy" | "vip" | "settings" | "language" | "tutorial" | "games" | "progress" | "achievements" | "account" | "finished" | "reminders"
+  | "energy" | "vip" | "settings" | "language" | "tutorial" | "games" | "progress" | "achievements" | "streak" | "account" | "finished" | "reminders"
   | "preferences";
 export type StoreMessage = { key: TextKey; ok: boolean };
 /** Estado de Google Play Juegos: aún sin comprobar (al abrir), sin servicio (Expo Go, web o sin configurar), sin sesión, o conectado. */
@@ -441,7 +457,7 @@ const uiSlice = createSlice({
 });
 
 export const { addEnergy, claimEnergyGift, consumeEnergy, creditPack, refreshEnergy } = energySlice.actions;
-export const { levelCompleted, levelLost, replayLanguage, resetProgress } = progressSlice.actions;
+export const { levelCompleted, levelLost, replayLanguage, resetProgress, shareCounted } = progressSlice.actions;
 export const { levelStarted, timeKept } = triesSlice.actions;
 export const triesReducer = triesSlice.reducer;
 export const { levelRemembered } = diarySlice.actions;

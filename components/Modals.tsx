@@ -7,12 +7,14 @@ import { LANGUAGES, type LanguageCode } from "@/data/languages";
 import { getLevel, TOTAL_LEVELS } from "@/data/levels";
 import { useProgress } from "@/hooks/useProgress";
 import { useShareImage } from "@/hooks/useShareImage";
+import { useStreak } from "@/hooks/useStreak";
 import { useText } from "@/i18n/useText";
 import { showPrivacyOptions } from "@/services/ads";
 import { feel } from "@/services/haptics";
 import { playEffect } from "@/services/sound";
 import { askReminders, remindersAvailable } from "@/services/reminders";
 import { shareWithLink } from "@/services/share";
+import { countShare } from "@/store/actions";
 import { closeModal, finishTutorial, openModal, remindersAsked, setLanguage, setReminders, toggleMusic, togglePref } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 import AchievementsModal from "./AchievementsModal";
@@ -24,6 +26,7 @@ import Icon, { type IconName } from "./Icon";
 import Popup from "./Popup";
 import RemindersModal from "./RemindersModal";
 import { AccountModal, ProgressModal } from "./ProgressModals";
+import StreakModal from "./StreakModal";
 import Tutorial from "./Tutorial";
 import Txt from "./Txt";
 import VipModal from "./VipModal";
@@ -31,7 +34,7 @@ import { colors, formatLevel } from "./theme";
 
 const MODALS = {
   energy: EnergyModal, vip: VipModal, settings: SettingsModal, language: LanguageModal, tutorial: TutorialModal, games: GamesModal,
-  progress: ProgressModal, achievements: AchievementsModal, account: AccountModal,
+  progress: ProgressModal, achievements: AchievementsModal, streak: StreakModal, account: AccountModal,
   finished: FinishedModal, reminders: RemindersModal, preferences: PreferencesModal,
 };
 
@@ -75,22 +78,25 @@ function SettingsModal({ onClose }: ModalProps) {
     const level = getLevel(language, 252);
     const clues = level.clues.map((clue, i) => (i % 2 ? clue : "?"));
     share({ kind: "game", level: level.number, clues, letters: level.letters.length }, t("share"), () =>
-      shareWithLink(t("shareMessage"), t("share"))
+      shareWithLink(t("shareMessage"), t("share")),
+      () => dispatch(countShare())
     );
   };
   const progress = useProgress();
   const router = useRouter();
   const dispatch = useAppDispatch();
   const privacyOptions = useAppSelector((s) => s.ui.privacyOptions);
+  const { days } = useStreak();
 
   return (
     <Popup icon="settings" title={t("settings")} onClose={onClose}>
-      {/* Lo primero, y siempre a la vista: los logros y si el progreso está a salvo en la nube. */}
+      {/* Lo primero, y siempre a la vista: los logros, la racha de días y si el progreso está a salvo en la nube. */}
       <View style={styles.group}>
         <Option
           icon="trophy" text={t("achievements")} detail={`${unlockedCount(progress)} / ${ACHIEVEMENTS.length}`}
           onPress={() => dispatch(openModal("achievements"))}
         />
+        <Option divided icon="flame" text={t("streak")} detail={formatLevel(days)} onPress={() => dispatch(openModal("streak"))} />
       </View>
       <CloudSection />
       <View style={styles.group}>

@@ -12,6 +12,9 @@ export function useAchievementTitle() {
     if (kind === "perfect") return t("achPerfect", { n });
     if (kind === "fast") return t("achFast", { n, s: FAST_SECONDS });
     if (kind === "streak") return t("achStreak", { n });
+    if (kind === "days") return t("achDays", { n });
+    if (kind === "shared") return goal === 1 ? t("achShareFirst") : t("achShare", { n });
+    if (kind === "invites") return goal === 1 ? t("achInviteFirst") : t("achInvite", { n });
     return goal === 1 ? t("achFirst") : goal >= TOTAL_LEVELS ? t("achAll") : t("achLevels", { n });
   };
 }

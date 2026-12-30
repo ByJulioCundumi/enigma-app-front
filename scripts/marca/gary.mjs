@@ -3,6 +3,7 @@
  * Lo dibuja el mismo código de los videos (motor/dibujos.js), así que es idéntico. Cada gesto es un busto cuadrado cortado
  * por el pecho, con las manos sobre el borde de abajo: en el juego siempre se asoma por detrás de algo.
  * wink, think y thinkBlink no salen de aquí: están compuestos a partir de idle, lookUp y lookUpBlink.
+ * El grande de la ficha (scripts/marca/gary-ficha.webp) es wave con SIZE=900.
  * Uso: node scripts/marca/gary.mjs [carpeta de Enigma Shorts] [carpeta de salida] [gesto,gesto…]   (necesita Chrome)
  */
 import { spawn } from "node:child_process";
@@ -18,7 +19,7 @@ const OUT = process.argv[3] ?? join(dirname(fileURLToPath(import.meta.url)), "..
 const ONLY = process.argv[4]?.split(",");
 const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
 /** De sobra para lo grande que sale (92 puntos) en un teléfono de mucha densidad. */
-const SIZE = 320;
+const SIZE = Number(process.env.SIZE ?? 320);
 
 /** Las manos, apoyadas en el borde. */
 const REST = { handL: [-118, -254], handR: [118, -254] };

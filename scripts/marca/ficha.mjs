@@ -12,7 +12,7 @@ const SHOTS = resolve(process.argv[2]);
 const CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe";
 const PORT = 9300 + (process.pid % 600);
 /** En el orden de la ficha (Google Play admite ocho como mucho); los títulos están en ficha.html. */
-const SCENES = ["1-inicio", "2-cuatro-pistas", "3-una-oculta", "4-dos-ocultas", "5-logros", "6-nivel", "7-idiomas"];
+const SCENES = ["1-inicio", "2-cuatro-pistas", "3-una-oculta", "4-dos-ocultas", "5-gary", "6-logros", "7-nivel", "8-idiomas"];
 
 const icons = {};
 for (const file of ["iconPaths", "iconPathsExtra"])
@@ -53,6 +53,7 @@ try {
   };
 
   const logo = pathToFileURL(join(ROOT, "assets/images/logo.webp")).href;
+  const gary = pathToFileURL(join(ROOT, "scripts/marca/gary-ficha.webp")).href;
   // Los idiomas de los que hay capturas en la carpeta.
   const languages = readdirSync(SHOTS).filter((f) => f.endsWith("-1-inicio.png")).map((f) => f.split("-")[0]).sort();
   for (const language of languages) {
@@ -61,7 +62,7 @@ try {
     for (const [n, scene] of SCENES.entries()) {
       const raw = join(SHOTS, `${language}-${scene}.png`);
       copyFileSync(raw, join(out, `pantalla-${scene}.png`));
-      await draw({ tipo: "captura", n, idioma: language, pantalla: pathToFileURL(raw).href }, 1080, 1920, join(out, `captura-${scene}.png`));
+      await draw({ tipo: "captura", n, idioma: language, pantalla: pathToFileURL(raw).href, ...(scene === "5-gary" && { gary }) }, 1080, 1920, join(out, `captura-${scene}.png`));
     }
     await draw({ tipo: "grafico", idioma: language, carpeta: pathToFileURL(SHOTS).href, logo }, 1024, 500, join(out, "grafico-destacado.png"));
     console.log(language, "listo");

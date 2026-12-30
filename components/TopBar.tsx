@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import { Pressable, StyleSheet, View } from "react-native";
 
 import { useCloudView } from "@/hooks/useCloudView";
@@ -28,6 +28,8 @@ export default function TopBar({ onBack, center, hideVip }: Props) {
   // El progreso no está a salvo: un punto en Ajustes, que es donde se arregla.
   const { tone, action } = useCloudView();
   const attention = tone === "bad" || action === "connect" || action === "recover";
+  // Con un nivel largo y mucha energía no caben iguales: el lado de la energía no baja de lo que ocupa y el centro se corre.
+  const [needed, setNeeded] = useState(0);
   const open = (name: ModalName) => dispatch(openModal(name));
 
   return (
@@ -45,9 +47,11 @@ export default function TopBar({ onBack, center, hideVip }: Props) {
       </View>
       {/* Entre los dos lados, no encima: así un nivel largo (10000) nunca tapa la energía. */}
       {center && <View style={styles.center}>{center}</View>}
-      <View style={[styles.side, center ? [styles.even, styles.end] : null]}>
-        {!hideVip && <VipButton />}
-        <EnergyStat />
+      <View style={[styles.side, center ? [styles.even, styles.end, { minWidth: needed }] : null]}>
+        <View style={styles.side} onLayout={(e) => setNeeded(Math.ceil(e.nativeEvent.layout.width))}>
+          {!hideVip && <VipButton />}
+          <EnergyStat />
+        </View>
       </View>
     </View>
   );
@@ -80,7 +84,7 @@ const styles = StyleSheet.create({
     alignItems: "center", zIndex: 2,
   },
   side: { flexDirection: "row", alignItems: "center", gap: 8 },
-  center: { flexShrink: 1, minWidth: 0, alignItems: "center", justifyContent: "center", paddingHorizontal: 6 },
+  center: { flexShrink: 1, minWidth: 0, alignItems: "center", justifyContent: "center", paddingHorizontal: 3 },
   even: { flexGrow: 1, flexBasis: 0 },
   end: { justifyContent: "flex-end" },
   round: {

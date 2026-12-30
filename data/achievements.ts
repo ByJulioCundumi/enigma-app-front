@@ -1,7 +1,7 @@
 import type { LanguageProgress } from "./progress.ts";
 
 /** Qué mide cada familia de logros. Todos salen del avance del idioma: no hay nada más que guardar. */
-export type AchievementKind = "levels" | "perfect" | "fast" | "streak";
+export type AchievementKind = "levels" | "perfect" | "fast" | "streak" | "days" | "shared" | "invites";
 export type Tier = "bronze" | "silver" | "gold" | "diamond" | "legend";
 
 export interface Achievement {
@@ -9,7 +9,7 @@ export interface Achievement {
   kind: AchievementKind;
   goal: number;
   tier: Tier;
-  /** Energía que da al conseguirlo, una sola vez por idioma. */
+  /** Energía que da al conseguirlo, una sola vez por idioma; los de días seguidos y compartir el juego, una sola vez. */
   energy: number;
 }
 
@@ -31,6 +31,12 @@ export const ACHIEVEMENTS: readonly Achievement[] = [
   ...family("perfect", [[10, "bronze", 15], [50, "silver", 60], [250, "gold", 200], [1000, "diamond", 750]]),
   ...family("fast", [[10, "bronze", 20], [50, "silver", 80], [250, "gold", 300], [1000, "diamond", 1000]]),
   ...family("streak", [[10, "bronze", 15], [25, "silver", 50], [50, "gold", 150], [100, "diamond", 500]]),
+  // Días seguidos jugando (petición del usuario): los que más constancia piden.
+  ...family("days", [[3, "bronze", 15], [7, "silver", 50], [30, "gold", 200], [100, "diamond", 750]]),
+  // Compartir (petición del usuario): niveles distintos, y días en los que compartió el juego. Android no dice si llegó a
+  // enviarse, solo que se abrió el menú: por eso dan menos.
+  ...family("shared", [[1, "bronze", 5], [10, "silver", 25], [50, "gold", 100], [100, "diamond", 250]]),
+  ...family("invites", [[1, "bronze", 5], [5, "silver", 25], [15, "gold", 100], [30, "diamond", 250]]),
 ];
 
 /** De unos logros recién conseguidos, los que aún no se pagaron en ese idioma (se borró el progreso y se repiten: no). */
@@ -42,6 +48,10 @@ const VALUE: Record<AchievementKind, (p: LanguageProgress) => number> = {
   perfect: (p) => p.perfect,
   fast: (p) => p.fast,
   streak: (p) => p.best,
+  // Las partidas guardadas por versiones anteriores no los llevan.
+  days: (p) => p.bestDays ?? 0,
+  shared: (p) => p.shared ?? 0,
+  invites: (p) => p.invites ?? 0,
 };
 
 /** Cuánto lleva de un logro, sin pasar de la meta. */

@@ -39,8 +39,8 @@ import { useProgress } from "@/hooks/useProgress";
 import { feel } from "@/services/haptics";
 import { playEffect, setMusicTrack, setTicking } from "@/services/sound";
 import { shareWithLink } from "@/services/share";
-import { playInterstitial, solveLevel, spendEnergy } from "@/store/actions";
-import { addEnergy, clueRevealed, helpBought, hintsKept, helpsAfterSolve, levelLost, levelRemembered, levelStarted, openModal, timeKept } from "@/store/slices";
+import { countShare, loseLevel, playInterstitial, solveLevel, spendEnergy } from "@/store/actions";
+import { addEnergy, clueRevealed, helpBought, hintsKept, helpsAfterSolve, levelRemembered, levelStarted, openModal, timeKept } from "@/store/slices";
 import { useAppDispatch, useAppSelector } from "@/store/store";
 
 const EXTRA_SECONDS = 60;
@@ -127,7 +127,7 @@ export default function GameRoom() {
     () => {
       setStatus("lost");
       setLostRun(streak);
-      dispatch(levelLost(language));
+      dispatch(loseLevel());
       // Si el tiempo se acabó mientras estaba en otra app, el golpe lo verá al volver, sin vibrarle fuera del juego.
       if (!appActive) return;
       playEffect("fail");
@@ -555,15 +555,19 @@ export default function GameRoom() {
   /** Si no se puede compartir la imagen (web, sin app que la reciba…), se comparte el texto con las pistas. */
   const shareAsText = () => {
     const clues = visibleClues.slice(0, 4).map((c) => `• ${c}`).join("\n");
-    shareWithLink(t("shareLevelMessage", { n: formatLevel(level.number), c: clues }), t("shareLevel"));
+    return shareWithLink(t("shareLevelMessage", { n: formatLevel(level.number), c: clues }), t("shareLevel"));
   };
+
+  /** Compartir el nivel cuenta para sus logros. */
+  const levelShared = () => dispatch(countShare(level.number));
 
   /** La imagen del desafío: el nivel, las pistas, casillas vacías (nunca la respuesta) y el QR de Google Play. */
   const shareLevel = () =>
     share(
       { kind: "level", level: level.number, clues: visibleClues, letters: level.letters.length },
       t("shareLevel"),
-      shareAsText
+      shareAsText,
+      levelShared
     );
 
   /**
@@ -584,12 +588,13 @@ export default function GameRoom() {
         shareWithLink(
           t("wonMessage", { n: formatLevel(level.number), w: level.word, s: formatTime(result.seconds) }),
           t("shareLevel")
-        )
+        ),
+      levelShared
     );
 
   /** Retar con el nivel que se resistió: las pistas y las casillas vacías. La palabra no sale, el nivel se repite. */
   const shareLoss = () =>
-    share({ kind: "lost", level: level.number, clues: visibleClues, letters: level.letters.length }, t("shareLevel"), shareAsText);
+    share({ kind: "lost", level: level.number, clues: visibleClues, letters: level.letters.length }, t("shareLevel"), shareAsText, levelShared);
 
   const retry = () => {
     if (!dispatch(spendEnergy())) return;
