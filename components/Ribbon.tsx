@@ -15,7 +15,7 @@ export default function Ribbon({ number, label, small, background }: Props) {
   const text = typeof number === "number" ? formatLevel(number) : number;
   const side = small ? 34 : 46;
   // Los números largos ensanchan la ficha en vez de encoger la cifra; hasta 5 cifras (10000) caben enteras.
-  // En la pequeña, con menos margen dentro: en la cabecera comparte sitio con la energía, y si no cabe se descentra.
+  // En la pequeña, con menos margen dentro: en la cabecera va centrada y no debe llegar a la energía.
   const width = Math.max(side, side * 0.33 * text.length + side * (small && text.length > 3 ? 0.12 : 0.55));
   return (
     <View

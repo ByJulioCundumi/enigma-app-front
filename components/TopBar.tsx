@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from "react";
+import type { ReactNode } from "react";
 import { Pressable, StyleSheet, View } from "react-native";
 
 import { useCloudView } from "@/hooks/useCloudView";
@@ -28,14 +28,14 @@ export default function TopBar({ onBack, center, hideVip }: Props) {
   // El progreso no está a salvo: un punto en Ajustes, que es donde se arregla.
   const { tone, action } = useCloudView();
   const attention = tone === "bad" || action === "connect" || action === "recover";
-  // Con un nivel largo y mucha energía no caben iguales: el lado de la energía no baja de lo que ocupa y el centro se corre.
-  const [needed, setNeeded] = useState(0);
   const open = (name: ModalName) => dispatch(openModal(name));
 
   return (
     <View style={[styles.bar, center ? styles.room : null]}>
-      {/* Con algo en el centro, los dos lados miden lo mismo: así el centro queda centrado de verdad. */}
-      <View style={[styles.side, center ? styles.even : null]}>
+      {/* En su propia capa, a todo lo ancho: queda centrado desde el primer momento, mida lo que mida la energía. Va antes que los
+          lados, así nunca los tapa. */}
+      {center && <View style={styles.center}>{center}</View>}
+      <View style={styles.side}>
         {onBack ? (
           <RoundButton icon="back" label={t("back")} onPress={onBack} />
         ) : (
@@ -45,13 +45,9 @@ export default function TopBar({ onBack, center, hideVip }: Props) {
           </>
         )}
       </View>
-      {/* Entre los dos lados, no encima: así un nivel largo (10000) nunca tapa la energía. */}
-      {center && <View style={styles.center}>{center}</View>}
-      <View style={[styles.side, center ? [styles.even, styles.end, { minWidth: needed }] : null]}>
-        <View style={styles.side} onLayout={(e) => setNeeded(Math.ceil(e.nativeEvent.layout.width))}>
-          {!hideVip && <VipButton />}
-          <EnergyStat tight={!!center} />
-        </View>
+      <View style={styles.side}>
+        {!hideVip && <VipButton />}
+        <EnergyStat tight={!!center} />
       </View>
     </View>
   );
@@ -86,9 +82,7 @@ const styles = StyleSheet.create({
   // En la partida, igual de ancha que el reloj y el teclado: en una tableta quedan alineados.
   room: { maxWidth: 520 },
   side: { flexDirection: "row", alignItems: "center", gap: 8 },
-  center: { flexShrink: 1, minWidth: 0, alignItems: "center", justifyContent: "center", paddingHorizontal: 3 },
-  even: { flexGrow: 1, flexBasis: 0 },
-  end: { justifyContent: "flex-end" },
+  center: { position: "absolute", left: 0, right: 0, top: 0, bottom: 0, alignItems: "center", justifyContent: "center", pointerEvents: "none" },
   round: {
     height: 40, width: 40, borderRadius: 20, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 5,
     backgroundColor: colors.well, borderWidth: 1, borderColor: colors.line, ...shadow,
