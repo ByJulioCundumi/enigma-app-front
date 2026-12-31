@@ -33,7 +33,7 @@ export default function TopBar({ onBack, center, hideVip }: Props) {
   const open = (name: ModalName) => dispatch(openModal(name));
 
   return (
-    <View style={styles.bar}>
+    <View style={[styles.bar, center ? styles.room : null]}>
       {/* Con algo en el centro, los dos lados miden lo mismo: así el centro queda centrado de verdad. */}
       <View style={[styles.side, center ? styles.even : null]}>
         {onBack ? (
@@ -50,7 +50,7 @@ export default function TopBar({ onBack, center, hideVip }: Props) {
       <View style={[styles.side, center ? [styles.even, styles.end, { minWidth: needed }] : null]}>
         <View style={styles.side} onLayout={(e) => setNeeded(Math.ceil(e.nativeEvent.layout.width))}>
           {!hideVip && <VipButton />}
-          <EnergyStat />
+          <EnergyStat tight={!!center} />
         </View>
       </View>
     </View>
@@ -83,6 +83,8 @@ const styles = StyleSheet.create({
     width: "100%", maxWidth: 560, alignSelf: "center", flexDirection: "row", justifyContent: "space-between",
     alignItems: "center", zIndex: 2,
   },
+  // En la partida, igual de ancha que el reloj y el teclado: en una tableta quedan alineados.
+  room: { maxWidth: 520 },
   side: { flexDirection: "row", alignItems: "center", gap: 8 },
   center: { flexShrink: 1, minWidth: 0, alignItems: "center", justifyContent: "center", paddingHorizontal: 3 },
   even: { flexGrow: 1, flexBasis: 0 },

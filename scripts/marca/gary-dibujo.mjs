@@ -11,6 +11,7 @@ const UP = { ...REST, mood: "normal", boca: "recta", eyes: [-0.75, -0.95], headR
 const DOWN = { ...REST, mood: "normal", boca: "recta", eyes: [-0.6, 1], headR: -0.03, headY: 4 };
 const LEFT = { ...REST, mood: "normal", boca: "sonrisa", eyes: [-1, 0.45], headR: -0.06 };
 // Señala con el brazo estirado.
+// Señala con el dedo: `finger` es la mano que lo saca y hacia dónde apunta (en grados: 0 a la derecha, 90 abajo). Las demás manos son bolitas.
 const POINT_UP = { ...UP, boca: "sonrisa" };
 const POINT_DOWN = { ...DOWN, boca: "sonrisa", eyes: [-0.8, 0.9] };
 export const POSES = {
@@ -29,16 +30,16 @@ export const POSES = {
   lookLeft: LEFT,
   lookLeftBlink: { ...LEFT, blink: 1 },
   // Lee las pistas en voz alta, señalándolas.
-  read: { ...UP, handL: [-175, -461], boca: "lado" },
-  readOpen: { ...UP, handL: [-181, -477], boca: "o", headY: -9 },
-  // Contesta seguro de sí mismo, con la mano en alto.
-  talk: { handL: [-118, -254], handR: [172, -455], mood: "picaro", boca: "lado", eyes: [0.4, 0], headR: 0.05 },
-  talkOpen: { handL: [-118, -254], handR: [172, -475], mood: "picaro", boca: "o", eyes: [0.4, 0], headR: 0.07, headY: -5 },
+  read: { ...UP, handL: [-160, -440], finger: ["L", 235], boca: "lado" },
+  readOpen: { ...UP, handL: [-166, -456], finger: ["L", 235], boca: "o", headY: -9 },
+  // Contesta seguro de sí mismo, con el dedo en alto.
+  talk: { handL: [-118, -254], handR: [165, -430], finger: ["R", 285], mood: "picaro", boca: "lado", eyes: [0.4, 0], headR: 0.05 },
+  talkOpen: { handL: [-118, -254], handR: [165, -450], finger: ["R", 285], mood: "picaro", boca: "o", eyes: [0.4, 0], headR: 0.07, headY: -5 },
   // Callado, señala lo de arriba (las pistas, el logo) o lo de abajo (las casillas, el tablero); el segundo dibujo insiste.
-  pointUp: { ...POINT_UP, handL: [-167, -443] },
-  pointUpMore: { ...POINT_UP, handL: [-181, -463], headR: -0.08 },
-  pointDown: { ...POINT_DOWN, handL: [-167, -337] },
-  pointDownMore: { ...POINT_DOWN, handL: [-181, -321], headR: -0.06 },
+  pointUp: { ...POINT_UP, handL: [-159, -428], finger: ["L", 228] },
+  pointUpMore: { ...POINT_UP, handL: [-168, -446], finger: ["L", 228], headR: -0.08 },
+  pointDown: { ...POINT_DOWN, handL: [-146, -352], finger: ["L", 145] },
+  pointDownMore: { ...POINT_DOWN, handL: [-160, -336], finger: ["L", 145], headR: -0.06 },
   panic: { handL: [-150, -400], handR: [150, -400], mood: "asombro", boca: "ola", eyes: [0, -0.4], sweat: 0.35 },
   panicOpen: { handL: [-154, -392], handR: [154, -392], mood: "asombro", boca: "o", eyes: [0.3, -0.4], sweat: 0.62, headX: 3 },
   cheer: { handL: [-170, -580], handR: [170, -580], mood: "feliz", boca: "sonrisa" },
@@ -241,6 +242,12 @@ function dibuja(g, size, pose) {
     const [x, y] = pose.handL;
     g.save(); g.translate(0, -150); g.rotate(pose.lean ?? 0); g.translate(0, 150);
     line(g, [[-62, -300], [(x - 62) / 2 + (x > -62 ? 20 : -20), (y - 300) / 2 + 34, x, y]], 16); D.bolita(g, x, y); g.restore();
+  }
+  if (pose.finger) {
+    // El dedo sale de la bolita, sin raya entre los dos.
+    const [side, turn] = pose.finger, [x, y] = side === "L" ? pose.handL : pose.handR, a = turn * Math.PI / 180;
+    const finger = [[x, y], [x + Math.cos(a) * 42, y + Math.sin(a) * 42]];
+    line(g, finger, 25, C.ink); D.bolita(g, x, y); line(g, finger, 12, C.skin);
   }
   GEAR[pose.gear]?.(g, ...pose[pose.gearHand ?? "handL"], ...(over[0] ?? []).slice(0, 2), pose.eyes);
   g.restore();

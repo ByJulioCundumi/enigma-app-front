@@ -2,7 +2,7 @@ import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { StyleSheet } from "react-native";
 
 import { hasMoved, hasRested, mayMove, readingTime, ROOM_MOMENTS, roomTalk, STUCK_MS, type GaryReaction, type RoomTopic } from "@/data/gary";
-import { LOW_REST, PEEK_REST, talkHeight } from "@/data/garyFit";
+import { PEEK_REST, talkHeight } from "@/data/garyFit";
 import { lasts, type Shot } from "@/data/garyShot";
 import { FACES } from "@/data/garyStick";
 import type { Spoken } from "@/hooks/useGary";
@@ -15,8 +15,6 @@ import GaryStage, { otherSide, SNEAK_MS, WALK_MS, type GarySide } from "./GarySt
 const PANIC_AT = 10;
 /** Lo que asoma callado: solo hasta el bigote, sin la boca. Así se le ve casi siempre. */
 const REST = PEEK_REST;
-/** A veces se agacha más, hasta los ojos. */
-const LOW = LOW_REST;
 /**
  * Callado, sigue la partida con la mirada: las pistas de arriba, las letras de abajo, se estira a mirar mejor (o se queda
  * pensando, con la mano en la barbilla, o señala con el dedo) y te mira a ti. Muy de vez en cuando se esconde del todo un momento.
@@ -39,7 +37,6 @@ const LOOKS: readonly { mood: GaryMood; rest: number; ms: number; next: number }
   { mood: "hat", rest: 0.96, ms: 1900, next: 0 },
   { mood: "twirl", rest: 0.92, ms: 2000, next: 0 },
   { mood: "nervous", rest: 0.86, ms: 2200, next: 0 },
-  { mood: "lookUp", rest: LOW, ms: 2600, next: 0 },
 ];
 /** La mirada cuando el jugador acaba de escribir; desde esta, está pendiente de lo que escribe. */
 const TYPING = 4;
@@ -67,15 +64,13 @@ const TWIRL = 14;
 /** Con poco tiempo, antes del pánico, se come las uñas. */
 const NERVOUS = 15;
 const NERVOUS_AT = 22;
-/** Agachado, mirando las pistas solo con los ojos. */
-const DUCK = 16;
 const NERVOUS_CHANCE = 0.4;
 const isHidden = (look: number) => look === AWAY || look === SNEAK;
 /** Lo que puede hacer tras cada mirada, y con qué frecuencia; si no toca nada, la siguiente. */
 const WHIMS: Partial<Record<number, readonly (readonly [look: number, chance: number])[]>> = {
-  [YOU]: [[WINK, 0.15], [HAT, 0.12], [TWIRL, 0.15], [AWAY, 0.05], [DUCK, 0.2], [WALK, 0.15], [SNEAK, 0.15]],
+  [YOU]: [[WINK, 0.15], [HAT, 0.12], [TWIRL, 0.15], [AWAY, 0.05], [WALK, 0.15], [SNEAK, 0.15]],
   [LETTERS]: [[THINK, 0.35], [POINT_DOWN, 0.3]],
-  [CLUES]: [[POINT_UP, 0.35], [DUCK, 0.15]],
+  [CLUES]: [[POINT_UP, 0.35]],
 };
 /** La mirada que sigue a esta; `left`: los segundos que quedan. */
 const after = (look: number, left: number) => {

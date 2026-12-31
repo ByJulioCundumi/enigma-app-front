@@ -23,7 +23,7 @@ import { buildKeyboard, getFillers, getLevel, isGameCompleted, KEYBOARD_ROWS, le
 import { pastTime, triesOf, tryId } from "@/data/tries";
 import { hintsOf, startBoard, usedIn } from "@/data/used";
 import { useAppActive } from "@/hooks/useAppActive";
-import { garySize } from "@/data/garyFit";
+import { garySize, isTight } from "@/data/garyFit";
 import { landsAt, type Shot, type ShotKind, type Strike } from "@/data/garyShot";
 import { nextGag, type Gag } from "@/data/garyStick";
 import { useScreen } from "@/hooks/useScreen";
@@ -623,6 +623,8 @@ export default function GameRoom() {
   const panel = Math.min(width - 28, 520);
   /** Ancho útil dentro de la bandeja del teclado. */
   const inner = panel - 2 * (TRAY_PADDING + TRAY_BORDER);
+  // En un teléfono grande sobra aire encima de las pistas: la barra de tiempo queda a la mitad, ni pegada arriba ni lejos de ellas.
+  const barDrop = isTight(height) ? 0 : Math.max(0, Math.round((cardArea.height - card.height) / 4));
 
   return (
     <Page
@@ -665,7 +667,10 @@ export default function GameRoom() {
       {shareStage}
       <TopBar onBack={goHome} hideVip center={<Ribbon small label={t("levelLabel")} number={level.number} />} />
       <View style={[styles.body, { gap: short ? 8 : 12, paddingTop: short ? 8 : 12 }]}>
-        <TimeBar timeLeft={timer.left} totalTime={timer.clock.total} />
+        {/* Baja sin mover nada más. */}
+        <View style={{ transform: [{ translateY: barDrop }] }}>
+          <TimeBar timeLeft={timer.left} totalTime={timer.clock.total} />
+        </View>
         <View ref={cardAreaRef} style={styles.cardArea} onLayout={onLayout}>
           {cardArea.height > 0 && (
             <LevelCard

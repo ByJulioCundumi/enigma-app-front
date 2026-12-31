@@ -376,7 +376,8 @@ export function GaryBubble({ text, side, size = 15, delay = 0, style }: { text: 
           <Path d={shape} fill="#ffffff" />
         </Svg>
       )}
-      <Txt style={[styles.text, { fontSize: size, lineHeight: size * 1.25 }]} numberOfLines={3} adjustsFontSizeToFit minimumFontScale={0.75}>
+      {/* Sin su nube no se ve: nunca queda el texto suelto encima de las pistas. */}
+      <Txt style={[styles.text, { fontSize: size, lineHeight: size * 1.25 }, !box && styles.off]} numberOfLines={3} adjustsFontSizeToFit minimumFontScale={0.75}>
         {text}
       </Txt>
     </Animated.View>

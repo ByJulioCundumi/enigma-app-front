@@ -2,7 +2,7 @@
  * Gary, el personaje de los videos (Enigma Shorts), para dentro del juego: assets/images/gary/*.webp.
  * Lo dibuja el mismo código de los videos (motor/dibujos.js), así que es idéntico. Cada gesto es un busto cuadrado cortado
  * por el pecho, con las manos sobre el borde de abajo: en el juego siempre se asoma por detrás de algo.
- * Las manos son siempre una bolita blanca, sin dedos, como en los videos.
+ * Las manos son una bolita blanca, como en los videos; solo cuando señala saca el dedo.
  * El grande de la ficha (scripts/marca/gary-ficha.webp) es wave con SIZE=900.
  * Uso: node scripts/marca/gary.mjs [carpeta de Enigma Shorts] [carpeta de salida] [gesto,gesto…]   (necesita Chrome)
  */

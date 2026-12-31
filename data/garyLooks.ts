@@ -1,5 +1,5 @@
 import type { GaryMood } from "@/components/Gary";
-import { LOW_REST, PEEK_REST } from "./garyFit.ts";
+import { PEEK_REST } from "./garyFit.ts";
 
 /** Un gesto callado de Gary en el inicio: lo que dura y cuánto asoma. */
 export type Look = { mood: GaryMood; ms: number; rest: number };
@@ -15,8 +15,6 @@ const CALM: readonly Look[] = [
   { mood: "lookDown", ms: 2400, rest: PEEK_REST },
   { mood: "lookRight", ms: 2000, rest: PEEK_REST },
   { mood: "idle", ms: 1900, rest: PEEK_REST },
-  // Agachado, solo hasta los ojos.
-  { mood: "lookUp", ms: 2400, rest: LOW_REST },
 ];
 
 /** Lo que hace entre mirada y mirada. Las de un mismo grupo van seguidas: bosteza, se duerme y se estira al despertar. */
