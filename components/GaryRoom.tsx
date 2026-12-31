@@ -13,7 +13,7 @@ import GaryStage, { otherSide, SNEAK_MS, WALK_MS, type GarySide } from "./GarySt
 
 /** Con estos segundos por delante le entra el pánico. */
 const PANIC_AT = 10;
-/** Lo que asoma callado: hasta el bigote, que se le ve casi siempre. */
+/** Lo que asoma callado: solo hasta el bigote, sin la boca. Así se le ve casi siempre. */
 const REST = PEEK_REST;
 /** A veces se agacha más, hasta los ojos. */
 const LOW = LOW_REST;
@@ -27,9 +27,9 @@ const LOOKS: readonly { mood: GaryMood; rest: number; ms: number; next: number }
   { mood: "lookDown", rest: REST, ms: 2000, next: 2 },
   { mood: "lookUp", rest: 0.94, ms: 2400, next: 3 },
   { mood: "idle", rest: 0.94, ms: 1900, next: 0 },
-  { mood: "lookDown", rest: 0.84, ms: 420, next: 5 },
-  { mood: "lookLeft", rest: 0.84, ms: 1700, next: 0 },
-  { mood: "wink", rest: 0.86, ms: 750, next: 0 },
+  { mood: "lookDown", rest: REST, ms: 420, next: 5 },
+  { mood: "lookLeft", rest: REST, ms: 1700, next: 0 },
+  { mood: "wink", rest: REST, ms: 750, next: 0 },
   { mood: "think", rest: 0.96, ms: 3400, next: 3 },
   { mood: "pointUp", rest: 0.96, ms: 2100, next: 3 },
   { mood: "pointDown", rest: 0.96, ms: 2100, next: 2 },

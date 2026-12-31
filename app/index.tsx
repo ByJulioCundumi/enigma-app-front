@@ -16,7 +16,7 @@ import TopBar from "@/components/TopBar";
 import UnsavedNotice, { UNSAVED_SIZE } from "@/components/UnsavedNotice";
 import { colors } from "@/components/theme";
 import Txt from "@/components/Txt";
-import { coversMotto, garySize } from "@/data/garyFit";
+import { garySize, isTight } from "@/data/garyFit";
 import { ENERGY_COST } from "@/data/energy";
 import { solvedTotal } from "@/data/progress";
 import { REMINDERS_FROM } from "@/data/reminders";
@@ -39,8 +39,10 @@ import { useAppDispatch, useAppSelector } from "@/store/store";
 const LOGO_RATIO = 300 / 1000;
 /** El anuncio que toca sale tras este rato en el inicio, no nada más llegar ni al volver de otra app. */
 const HOME_AD_DELAY_MS = 2000;
-/** El lema espera un poco antes de volver, por si Gary solo está cambiando de gesto o de lado. */
-const MOTTO_BACK_MS = 1200;
+/** El lema espera a que la nube de Gary se haya ido, por si dice algo más. */
+const MOTTO_BACK_MS = 400;
+/** El aire sobre el nivel. El mismo va sobre el tablero, que así queda justo en medio del lema y el nivel. */
+const BOARD_AIR = 8;
 /** Idiomas en los que ya se felicitó por completar el juego en esta sesión. */
 const congratulated = new Set<string>();
 
@@ -62,8 +64,7 @@ export default function Home() {
   const [intro, setIntro] = useState(introPending);
   const [opening] = useState(intro);
   const [logoRect, setLogoRect] = useState<Rect | null>(null);
-  /** Cuánto asoma Gary ahora, de 0 a 1. */
-  const [garyRest, setGaryRest] = useState(0);
+  const [garyTalks, setGaryTalks] = useState(false);
   const arrive = (delay: number) => (opening ? FadeInDown.delay(delay).duration(420) : undefined);
   const { ref: areaRef, area, onLayout } = useArea();
 
@@ -73,7 +74,6 @@ export default function Home() {
   const card = cardSize(Math.min(area.width, 460) * 0.86, area.height * 0.88);
   // Gary asoma por encima de lo que haya y no ocupa sitio: el tablero está donde estaría sin él.
   const size = garySize(height);
-  const above = (area.height - card.height) / 2;
 
   useEffect(() => setMusicTrack("home"), []);
 
@@ -126,12 +126,12 @@ export default function Home() {
     <Page look="home" overlay={intro && <LogoIntro target={logoRect} onDone={() => setIntro(false)} />}>
       <TopBar />
       <View style={styles.body}>
-        <Logo width={logoWidth} top={Math.round(height * (short ? 0.025 : 0.045))} hidden={intro} covered={garyOn && coversMotto(above, size, garyRest)} opening={opening} onPlace={setLogoRect} />
+        <Logo width={logoWidth} smallMotto={isTight(height)} top={Math.round(height * (short ? 0.025 : 0.045))} hidden={intro} covered={garyOn && garyTalks} opening={opening} onPlace={setLogoRect} />
         <View ref={areaRef} style={styles.cardArea} onLayout={onLayout}>
           {area.height > 0 && (
             // Gary se asoma por detrás del tablero, igual de inclinado y por encima de lo que haya: no ocupa sitio ni mueve nada.
             <Animated.View entering={arrive(620)} style={styles.tilt}>
-              {garyOn && <GaryHome key={language} size={size} completed={completed} busy={busy} delay={opening ? 1500 : 250} onRise={setGaryRest} />}
+              {garyOn && <GaryHome key={language} size={size} completed={completed} busy={busy} delay={opening ? 1500 : 250} onTalk={setGaryTalks} />}
               <LevelCard
                 number={level.number}
                 clues={level.clues}
@@ -170,16 +170,18 @@ export default function Home() {
 type LogoProps = {
   width: number;
   top: number;
+  /** En un teléfono pequeño el lema va más pequeño: Gary, a su lado, casi no lo tapa. */
+  smallMotto: boolean;
   /** Mientras dura la entrada, el logo lo dibuja LogoIntro en este mismo sitio. */
   hidden: boolean;
-  /** El lema se aparta mientras algo lo tapa a medias. */
+  /** El lema, que queda detrás de Gary, se aparta mientras sale su nube. */
   covered: boolean;
   opening: boolean;
   onPlace: (rect: Rect) => void;
 };
 
 /** Logo con el lema debajo, flotando suavemente. */
-function Logo({ width, top, hidden, covered, opening, onPlace }: LogoProps) {
+function Logo({ width, top, smallMotto, hidden, covered, opening, onPlace }: LogoProps) {
   const t = useText();
   const float = useSharedValue(0);
 
@@ -212,7 +214,7 @@ function Logo({ width, top, hidden, covered, opening, onPlace }: LogoProps) {
       </View>
       <Animated.View entering={opening ? FadeIn.delay(1300).duration(400) : undefined}>
         <Animated.View style={mottoStyle}>
-          <Txt style={styles.tagline}>{t("whatWord")}</Txt>
+          <Txt style={[styles.tagline, smallMotto && styles.smallTagline]}>{t("whatWord")}</Txt>
         </Animated.View>
       </Animated.View>
     </Animated.View>
@@ -231,7 +233,8 @@ const styles = StyleSheet.create({
     color: "#fff", fontSize: 16, fontWeight: "900", letterSpacing: 3, textAlign: "center", marginTop: 2, textTransform: "uppercase",
     textShadowColor: "#0a2a7a", textShadowOffset: { width: 0, height: 2 }, textShadowRadius: 4,
   },
-  cardArea: { flex: 1, alignSelf: "stretch", alignItems: "center", justifyContent: "center", minHeight: 190 },
-  bottom: { alignSelf: "stretch", alignItems: "center", paddingTop: 8, paddingBottom: 4 },
+  smallTagline: { fontSize: 13, letterSpacing: 2 },
+  cardArea: { flex: 1, alignSelf: "stretch", alignItems: "center", justifyContent: "center", minHeight: 190, paddingTop: BOARD_AIR },
+  bottom: { alignSelf: "stretch", alignItems: "center", paddingTop: BOARD_AIR, paddingBottom: 4 },
   play: { width: "100%", maxWidth: 320 },
 });

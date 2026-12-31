@@ -1,21 +1,22 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { coversMotto, garySize, talkHeight } from "../data/garyFit.ts";
+import { garySize, isTight, LOW_REST, PEEK_REST, talkHeight } from "../data/garyFit.ts";
 
 test("Gary mide lo mismo en cualquier teléfono o tableta, algo menos si la pantalla es baja", () => {
   assert.deepEqual([640, 789, 790, 915, 1280].map(garySize), [80, 80, 96, 96, 96]);
 });
 
-test("el lema se aparta solo si Gary le tapa letras", () => {
-  // Teléfono alto: callado o con las manos en algo no llega; hablando, su nube tampoco.
-  for (const rest of [0, 0.65, 0.8, 0.89, 1]) assert.equal(coversMotto(100, 96, rest), false);
-  // Uno de 360x800: callado cabe y con las manos ya no.
-  assert.equal(coversMotto(64, 96, 0.8), false);
-  assert.equal(coversMotto(64, 96, 0.89), true);
-  // Pantalla baja: lo tapa siempre que asoma, y escondido nunca.
-  assert.equal(coversMotto(19, 80, 0.65), true);
-  assert.equal(coversMotto(19, 80, 0), false);
+test("callado enseña el bigote y no la boca; agachado, los ojos", () => {
+  // En el dibujo el bigote acaba hacia 0.70 de su alto, y debajo está la boca. Escondido baja 1.05 veces su alto.
+  const seen = (rest: number) => 1 - (1 - rest) * 1.05;
+  assert.ok(seen(PEEK_REST) > 0.68 && seen(PEEK_REST) < 0.71, `${seen(PEEK_REST)}`);
+  assert.ok(seen(LOW_REST) > 0.58 && seen(LOW_REST) < 0.64, `${seen(LOW_REST)}`);
+});
+
+test("el lema va más pequeño solo en los teléfonos pequeños", () => {
+  // El alto ya reducido o ampliado: uno de 360x640 y otro de 411x731 dan unos 760; uno normal o una tableta, 800 o más.
+  assert.deepEqual([760, 761, 800, 820, 915].map(isTight), [true, true, false, false, false]);
 });
 
 test("lo que dice sale de su cara y no de los pies, aunque sea una línea", () => {

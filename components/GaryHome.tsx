@@ -30,15 +30,15 @@ type Props = {
   completed: boolean;
   delay: number;
   busy: boolean;
-  /** Avisa de cuánto asoma cada vez que cambia, de 0 (escondido) a 1. */
-  onRise: (rest: number) => void;
+  /** Avisa cuando sale su nube y cuando se va. */
+  onTalk: (talking: boolean) => void;
 };
 
 /**
  * Gary en el inicio, asomado por detrás del tablero: saluda al llegar, conversa si nadie hace nada y
- * reacciona cuando lo tocan. Mientras calla se queda asomado hasta el bigote, mirando lo que hay en la pantalla.
+ * reacciona cuando lo tocan. Mientras calla se queda asomado solo hasta el bigote, mirando lo que hay en la pantalla.
  */
-export default function GaryHome({ size, completed, delay, busy, onRise }: Props) {
+export default function GaryHome({ size, completed, delay, busy, onTalk }: Props) {
   const dispatch = useAppDispatch();
   const progress = useProgress();
   const gary = useGary(progress.level, progress);
@@ -123,11 +123,11 @@ export default function GaryHome({ size, completed, delay, busy, onRise }: Props
   const hidden = free && strolling === "sneak";
   // Antes de hablar o de otra cosa, llega adonde iba.
   const now = useTurns({ mood: taps.mood ?? mood, line: said, rest, side, walking, hidden }, `${taps.mood ?? mood} ${said ?? ""} ${rest} ${side} ${walking} ${hidden}`, walking ? WALK_MS : 0);
-  const risen = taps.hiding || now.hidden ? 0 : now.rest;
+  const talking = now.line !== undefined;
   useEffect(() => {
-    onRise(risen);
-    return () => onRise(0);
-  }, [risen, onRise]);
+    onTalk(talking);
+    return () => onTalk(false);
+  }, [talking, onTalk]);
 
   return (
     // En pantallas bajas la nube se apoya abajo: si la frase es larga crece hacia arriba, no por detrás del tablero.
